@@ -1,0 +1,111 @@
+auto: true
+id: co-unimicron
+name: Unimicron
+ticker: '3037'
+unit: BTWD
+unit_usd: 30324165.0
+industry: electronics
+region_mix:
+  TW: 0.25
+  ASIA: 0.6
+  US: 0.1
+  EU: 0.05
+tax: 0.2
+horizon: 10
+as_of: '2026-11-29'
+market:
+  date: '2026-11-29'
+  price: 646.0
+  shares: 1.653971
+  net_debt: -109.697
+  source: 가격 = TradingView TWSE:3037 11/27 종가 NT$646. 주식 1,642,971,281주 = 공개 시세 개요
+    발행주식(11/25 제한주 소각 감자 등기 반영 — TWSE 중대공시 11/25). 9/30 자본금 NT$16.439B ÷ 액면 NT$10
+    = 1,643.9M주와 0.06% 차이. 현금 NT$159.72B·총차입 NT$50.02B = 9/30 재무상태표(공개 시세 개요, 3Q 슬라이드
+    현금 NT$159.69B와 일치). 3Q에 GDR·현금 증자로 NT$43.25B 유입
+rev0: 191.93
+ic0: 72.374
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.3
+      end: 0.03
+      decay: 0.72
+    margin:
+      m0: 0.168
+      target: 0.24
+      year_target: 2
+      lr: 0.13
+      lam: 0.4
+    s2c: 1.2
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.42
+      end: 0.034999999999999996
+      decay: 0.77
+    margin:
+      m0: 0.168
+      target: 0.26
+      year_target: 2
+      lr: 0.13
+      lam: 0.25
+    s2c: 1.38
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.18
+      end: 0.024999999999999998
+      decay: 0.62
+    margin:
+      m0: 0.168
+      target: 0.22
+      year_target: 2
+      lr: 0.13
+      lam: 0.5
+    s2c: 1.02
+mc:
+  sigma_growth: 0.06
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 191.93
+  growth: 컨센서스 없음 — 기본 10% 가정(약함) → 덮어쓰기 1년차 30.0%
+  margin: 출발 17% → 목표 24%(2년차, 덮어쓰기) → 장기 수렴 13%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 2.317 → 덮어쓰기 1.2
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.25, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +24.0% 아래·강세 +36.0% 위 확률. 내부 관점(컨센서스 +30.0%, σ 12.5%: 추정 범위 없음 — 5% + 0.25
+    × |성장률|) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: '1년차 매출 성장 30%: 10월 월매출 NT$18.99B의 연율 NT$228B는 FY2026 컨센서스 NT$191.9B
+    대비 +19%이고, FY2027 EPS 컨센서스 NT$43.46은 매출 약 +37%·영업이익률 약 27%를 가정해야 나온다 — 둘의 중간(판단).
+    KF 공장 증설은 2Q27부터이고 장비 리드타임(최대 30개월)이 속도를 묶는다. 출발 이익률 16.8% = FY2026 추정(1~3Q 영업이익
+    NT$19.94B + 4Q 추정 NT$12.4B(매출 컨센서스 NT$59.1B × 3Q 영업이익률 21%) ÷ NT$192B). 목표 24%(2년차)는
+    3Q 단독 20.0%와 컨센서스 내포 약 27% 사이. 장기 수렴 13%는 2022년 고점(약 27%)과 2024년 한 자릿수(4Q24 약
+    2%)를 거친 기판 사이클 평균(판단) — 지금 이익률을 영구값으로 두지 않는다. 증분 매출/투하자본 1.2는 대규모 증설 투자(3Q 고정자산
+    취득 NT$10.1B/분기) 판단 — TTM 매출 ÷ 순투하자본 2.32는 증자 현금이 커서 과대'
+  shares: 완전 희석 = 기본 1.642971(2026-11-27) + 옵션·RSU·워런트·전환 0.0110 — 3Q26 기본 EPS NT$6.36
+    vs 희석 NT$6.32(슬라이드) → 희석 약 0.6% ≈ 0.011B
+notes:
+- 자동 생성(build_drivers) 2026-11-29 — 데이터 묶음 2026-11-29
+- '어닝콜 위험: 기판 장비 80% 이상 리드타임 장기화(최대 30개월) — 증설 지연(회사 발언 보도, 메리츠 채널 11/07)'
+- '어닝콜 위험: 엔비디아가 킨서스까지 장기 계약을 넓혔다(11/18) — 고객 몫 분산'
+- '어닝콜 위험: 타오위안 지검 압수수색(2026-08-28, 중국산 수입품 원산지 표기 의혹) — 결과 미확인'
+evidence:
+- '3Q26 실적 슬라이드 공개 요약(Quartr via TradingView, 2026-10-29): https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/'
+- '2Q26 슬라이드 공개 요약(Quartr via TradingView): https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:3918595:0-unimicron-technology-q2-2026-delivered-record-sales-and-profits-led-by-abf-substrates-and-ai-data-center-growth/'
+- 'TWSE OpenAPI 3Q26 누계 손익·재무상태표: https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci'
+- '엔비디아 보도자료 — 공급망 파트너 캐파 확대(2026-10-21): https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout'
+- 엔비디아 8-K(2026-11-12, 5.02항 CEO 교체) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K
+- 엔비디아 8-K EX-99.1(2026-11-23, 젠슨 황 복직) https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm
+- '2026 설비투자·가동률(technews 2026-07-29): https://technews.tw/?p=1594798'
+- '4Q 추정·장비 선주문(工商時報 2026-11-17): https://www.ctee.com.tw/news/20261117700234-430502'
+- 'FactSet 목표가·EPS 컨센서스 인용(理財周刊 2026-11-18): https://www.moneyweekly.com.tw/ArticleData/Info/Article/262992'
+- '후커우 부지 매입(2026-09-30): https://uanalyze.com.tw/articles/2603257795'
+- '일본 법인 매각 결의(2026-10-27): https://uanalyze.com.tw/articles/8656757785'
+- '회장 교체(중앙통신 2026-02-24): https://www.cna.com.tw/news/afe/202602240371.aspx'
+- '원산지 표기 의혹 압수수색(2026-08-31): https://www.mirrormedia.mg/story/20260831edi021'
+- '월매출(MOPS 인용, 메리츠증권 공개 채널 2026-11-07): https://t.me/merITz_tech/19440'
+- '기판 장비 리드타임(메리츠증권 공개 채널 2026-11-26): https://t.me/merITz_tech/19679'
+- '시세·일봉(TradingView): https://www.tradingview.com/symbols/TWSE-3037/'

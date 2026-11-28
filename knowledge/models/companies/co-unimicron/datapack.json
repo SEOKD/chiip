@@ -1,0 +1,2294 @@
+{
+ "id": "co-unimicron",
+ "name": "Unimicron",
+ "ticker": "3037",
+ "as_of": "2026-11-29",
+ "unit": "BTWD",
+ "unit_usd": 30324165.0,
+ "industry": "electronics",
+ "region_mix": {
+  "TW": 0.25,
+  "ASIA": 0.6,
+  "US": 0.1,
+  "EU": 0.05
+ },
+ "tax": 0.2,
+ "profile": {
+  "price": 646.0,
+  "shares_basic": 1.642971,
+  "shares_date": "2026-11-27",
+  "cash": 159.72,
+  "debt": 50.023,
+  "customer_deposits": 0.0,
+  "div_yield": 0.0031,
+  "source": "가격 = TradingView TWSE:3037 11/27 종가 NT$646. 주식 1,642,971,281주 = 공개 시세 개요 발행주식(11/25 제한주 소각 감자 등기 반영 — TWSE 중대공시 11/25). 9/30 자본금 NT$16.439B ÷ 액면 NT$10 = 1,643.9M주와 0.06% 차이. 현금 NT$159.72B·총차입 NT$50.02B = 9/30 재무상태표(공개 시세 개요, 3Q 슬라이드 현금 NT$159.69B와 일치). 3Q에 GDR·현금 증자로 NT$43.25B 유입"
+ },
+ "dilution": {
+  "potential_total": 0.011,
+  "date": "2026-11-27",
+  "source": "3Q26 기본 EPS NT$6.36 vs 희석 NT$6.32(슬라이드) → 희석 약 0.6% ≈ 0.011B주(산술 근사). 1차 무담보 전환사채 '欣興一'(30371) 잔액·전환가는 이번 회차에 공시 원문을 열지 못했다(미확인) — 11/24 TPEx 이상 거래 공시만 확인"
+ },
+ "financials": {
+  "rev_ttm": 167.677,
+  "ebit_ttm": 22.302,
+  "invested_capital": 72.374,
+  "capex_ttm": 27.908,
+  "da_ttm": 20.203,
+  "sbc_ttm": 0.0,
+  "basis": "대만 IFRS 연결",
+  "note": "TTM = 4Q25~3Q26. 매출 34.691 + 37.446 + 42.890 + 52.650 = NT$167.677B, 영업이익 2.366 + 2.757 + 6.651 + 10.528 = NT$22.302B(분기 슬라이드, 1Q26은 TWSE 3Q 누계 19.936 − 2Q − 3Q). 투하자본 = 자본총계 182.071 + 차입 50.023 − 현금 159.72(9/30). 설비투자·감가상각 TTM은 시세 원천 TTM 값(11/16 저장) — 3Q 고정자산 취득 NT$10.10B(현금흐름표)와 같은 방향"
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 191.93
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "n_analysts": 14,
+  "eps": {
+   "FY2026": 23.7,
+   "FY2027": 43.36
+  },
+  "quarters_est": {
+   "2026Q4": 59.075
+  },
+  "quarters_act": {
+   "2025Q4": 34.691,
+   "2026Q1": 37.446,
+   "2026Q2": 42.89,
+   "2026Q3": 52.65
+  },
+  "eps_quarters_est": {},
+  "revisions_90d": {},
+  "ratings": {},
+  "note": "Fiscal.ai·Zacks 미지원. FY2026 매출 NT$191.93B·4Q 추정 NT$59.08B·애널리스트 14명 = 시세 원천(11/16 저장). EPS 컨센서스 FY2026 NT$23.7·FY2027 NT$43.36(FactSet 인용 보도 11/18 — 공개 시세 개요 선행 EPS NT$43.46과 같다), 범위 FY2027 NT$37.1~51.3(블로그 정리, 근거 약함). 목표가 중앙 NT$1,375(직전 1,475)·범위 1,175~1,820(11/17) — 시장 기대의 증거로만 쓴다. FY2027 매출 범위 미확인",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 34691,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2025Q4",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 2.32,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 37446,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 3.28,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 42890,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 8.45,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 52650,
+    "est": 51570,
+    "est_src": "시세 원천",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 6.36,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EBIT",
+    "unit": "NT$M",
+    "actual": 10528,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   }
+  ],
+  "surprise_note": "분기 EPS는 기본 EPS(회사 슬라이드). 2Q26 NT$8.45에는 시그로드(Sigurd) 자산 매각·중국 법인 정리 같은 영업외 이익이 크게 들어 있다(2Q 순이익 NT$13.34B vs 영업이익 NT$6.65B). 발표 전 분기 컨센서스는 3Q 매출만 확인했다",
+  "price_window": {
+   "from": 1100.0,
+   "to": 646.0,
+   "note": "3Q 발표 전날 10/28 종가 NT$1,100 → 11/27 NT$646(TradingView 일봉)"
+  },
+  "eps_low": {
+   "FY2026": 21.2,
+   "FY2027": 37.1
+  },
+  "eps_high": {
+   "FY2026": 25.2,
+   "FY2027": 51.3
+  },
+  "target_price": {
+   "median": 1375,
+   "low": 1175,
+   "high": 1820,
+   "prev_median": 1475,
+   "date": "2026-11-17",
+   "source": "FactSet 집계 인용 보도 https://www.moneyweekly.com.tw/ArticleData/Info/Article/262992"
+  }
+ },
+ "call": {
+  "date": "2026-10-27",
+  "prev_date": "2026-07-29",
+  "tone": "up",
+  "tone_delta": null,
+  "guidance_direction": "raise",
+  "script": null,
+  "kpis": {
+   "rev_3q_b": 52.65,
+   "gpm_3q": 0.288,
+   "opm_3q": 0.2,
+   "op_3q_b": 10.528,
+   "substrate_share": 0.62,
+   "ai_dc_share": 0.68,
+   "ai_dc_yoy": 1.15,
+   "ebitda_3q_b": 19.79,
+   "ocf_3q_b": 11.799,
+   "capex_cash_3q_b": 10.098,
+   "cash_b": 159.694
+  },
+  "guidance_changes": [
+   "회사는 숫자 가이던스를 내지 않는다 — 2Q 발표 때 3Q 매출·매출총이익률 상승을 말했고 3Q 실적(매출 +23% QoQ, GPM 24.8% → 28.8%)이 그대로 나왔다(2Q 요약 기준, 근거 약함)",
+   "10월 월매출 NT$18.99B(+67.6% YoY)로 7개월 연속 최고 — 4Q 매출 컨센서스 NT$59.1B와 비교할 첫 달"
+  ],
+  "new_topics": [
+   "AI 데이터센터 응용이 매출의 68%(+115% YoY) — 분류를 '컴퓨터'에서 'AI 데이터센터'로 바꿔 처음 이렇게 큰 몫을 밝혔다",
+   "GDR·현금 증자 NT$43.25B 유입(3Q 현금흐름표) — 현금 NT$93.1B → NT$159.7B",
+   "엔비디아 기판 파트너십 — KF 공장 2Q27 증설(10/21 엔비디아 발표)",
+   "메이코(Meiko)가 유니마이크론 재팬 지분 인수 기본 합의(10/27) — 일본 PCB 사업 정리"
+  ],
+  "dropped_topics": [
+   "2Q까지의 '자동차 응용 성장' 강조가 3Q에는 사라졌다 — 자동차 매출 −10% YoY",
+   "1Q의 '소비자·기타' 분류가 응용 표에서 빠졌다(분류 변경)"
+  ],
+  "risks": [
+   "기판 장비 80% 이상 리드타임 장기화(최대 30개월) — 증설 지연(회사 발언 보도, 메리츠 채널 11/07)",
+   "엔비디아가 킨서스까지 장기 계약을 넓혔다(11/18) — 고객 몫 분산",
+   "타오위안 지검 압수수색(2026-08-28, 중국산 수입품 원산지 표기 의혹) — 결과 미확인",
+   "증설분 동시 가동 시 공급 과잉(이비덴 3배·삼성전기·킨서스 3.5배)",
+   "영업외 자산 매각 이익이 EPS를 부풀린 분기(2Q26) — 이익의 질"
+  ],
+  "qa_focus": [
+   "어닝콜 원천 없음 — 질의응답 미확인"
+  ],
+  "answer": "미확인 — 콜 전문·질의응답을 구하지 못했다",
+  "source": "콜 원천 없음(①②③ 확인 — Fiscal.ai 커넥터 인증 끊김·XTAI_3037 전문 없음, TradingView 문서함에 전문 없음(슬라이드·중간보고서만), 텔레그램 Fundeasyearnings 글 없음). 대신 3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/ · 2Q26 슬라이드·반기 보고서 요약(TradingView 문서함, 2026-07-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:3918595:0-unimicron-technology-q2-2026-delivered-record-sales-and-profits-led-by-abf-substrates-and-ai-data-center-growth/",
+  "tone_note": "3Q 매출 +23% QoQ, 영업이익 +58% QoQ, 10월 월매출 최고 = up. 순이익은 2Q 일회성 이익 때문에 −22% QoQ",
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "매출총이익률",
+    "label": "GPM 28.8%",
+    "prior": "24.8%(2Q26)",
+    "latest": "28.8%(3Q26)",
+    "driver": "margin_m0",
+    "shift": 0.03,
+    "confidence": 1.0,
+    "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "분기 매출",
+    "label": "3Q 매출 +23% QoQ",
+    "prior": "NT$42.89B(2Q26)",
+    "latest": "NT$52.65B(3Q26)",
+    "driver": "rev0",
+    "shift": 0.03,
+    "confidence": 1.0,
+    "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+   },
+   {
+    "id": "F3",
+    "kind": "신규",
+    "item": "엔비디아 기판 파트너십·KF 공장",
+    "label": "KF 공장 2Q27",
+    "prior": "개별 증설 계획(언급 없음)",
+    "latest": "엔비디아 3년 기판 캐파 2.5배 계획에 포함, KF 공장 2Q27부터",
+    "driver": "growth_start",
+    "shift": 0.02,
+    "confidence": 0.5,
+    "source": "엔비디아 기판 파트너십(Dow Jones 2026-10-21 헤드라인) https://www.tradingview.com/news/DJN_DN20261021003047_20261021003070:0-nvidia-substrate-pacts-with-ibiden-samsung-electro-mechanics-unimicron-tech-to-drive-2-5x-increase-in-capacity-over-next-three-years-nvda/"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "GDR·현금 증자",
+    "label": "증자 NT$43B",
+    "prior": "현금 NT$93.1B(6/30)",
+    "latest": "현금 NT$159.7B(9/30)",
+    "driver": "net_debt",
+    "shift": -0.04,
+    "confidence": 1.0,
+    "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+   },
+   {
+    "id": "F5",
+    "kind": "부정",
+    "item": "고객 기판 공급망 분산",
+    "label": "킨서스 LTA 추가",
+    "prior": "엔비디아 기판 파트너 3곳(10/21)",
+    "latest": "킨서스 추가 — 2H27부터 전용 캐파 3.5배(11/18)",
+    "driver": "growth_end",
+    "shift": -0.005,
+    "confidence": 0.3,
+    "source": "JP모건 APAC 코멘트 요약(공개 채널 2026-11-19) https://t.me/aethersemiconductor/27075"
+   },
+   {
+    "id": "F6",
+    "kind": "부정",
+    "item": "장비 리드타임",
+    "label": "장비 납기 30개월",
+    "prior": "약 6개월",
+    "latest": "최대 30개월(장비 80% 이상 장기화)",
+    "driver": "growth_start",
+    "shift": -0.01,
+    "confidence": 0.3,
+    "source": "메리츠증권 공개 채널(10월 월매출·장비 리드타임, 2026-11-07) https://t.me/merITz_tech/19440"
+   }
+  ]
+ },
+ "overrides": {
+  "growth_base": {
+   "start": 0.3,
+   "end": 0.03,
+   "decay": 0.72
+  },
+  "margin_base": {
+   "m0": 0.168,
+   "target": 0.24,
+   "year_target": 2,
+   "lr": 0.13,
+   "lam": 0.4
+  },
+  "s2c": 1.2,
+  "why": "1년차 매출 성장 30%: 10월 월매출 NT$18.99B의 연율 NT$228B는 FY2026 컨센서스 NT$191.9B 대비 +19%이고, FY2027 EPS 컨센서스 NT$43.46은 매출 약 +37%·영업이익률 약 27%를 가정해야 나온다 — 둘의 중간(판단). KF 공장 증설은 2Q27부터이고 장비 리드타임(최대 30개월)이 속도를 묶는다. 출발 이익률 16.8% = FY2026 추정(1~3Q 영업이익 NT$19.94B + 4Q 추정 NT$12.4B(매출 컨센서스 NT$59.1B × 3Q 영업이익률 21%) ÷ NT$192B). 목표 24%(2년차)는 3Q 단독 20.0%와 컨센서스 내포 약 27% 사이. 장기 수렴 13%는 2022년 고점(약 27%)과 2024년 한 자릿수(4Q24 약 2%)를 거친 기판 사이클 평균(판단) — 지금 이익률을 영구값으로 두지 않는다. 증분 매출/투하자본 1.2는 대규모 증설 투자(3Q 고정자산 취득 NT$10.1B/분기) 판단 — TTM 매출 ÷ 순투하자본 2.32는 증자 현금이 커서 과대"
+ },
+ "raw": {
+  "retrieved_at": "2026-11-29T06:40:00+09:00",
+  "source_note": "원자료 = 공개 시세 개요(yfinance via Easyconomics company_profile, 11/27 종가 기준)·TradingView 일봉·회사 분기 슬라이드·TWSE OpenAPI 누계 손익. fiscal_profile 칸 이름을 쓰지만 Fiscal.ai 자료가 아니다(XTAI_3037은 재무·추정 없음, 11/29 커넥터 인증도 끊김)",
+  "fiscal_profile": {
+   "price": 646.0,
+   "market_cap": 1061.359,
+   "total_cash": 159.72,
+   "total_debt": 50.023,
+   "shares_outstanding": 1.642971,
+   "as_of": "2026-11-27",
+   "balance_date": "2026-09-30",
+   "auditUrl": "https://www.tradingview.com/symbols/TWSE-3037/"
+  },
+  "shares_cover_implied": 1.642971,
+  "quarters_gaap": {
+   "rev": {
+    "2025Q4": 34.691,
+    "2026Q1": 37.446,
+    "2026Q2": 42.89,
+    "2026Q3": 52.65
+   },
+   "op_income": {
+    "2025Q4": 2.366,
+    "2026Q1": 2.757,
+    "2026Q2": 6.651,
+    "2026Q3": 10.528
+   },
+   "note": "분기 슬라이드. 1Q26 영업이익 = TWSE 3Q 누계 NT$19,935,519천 − 2Q 6,651 − 3Q 10,528(백만)"
+  },
+  "twse_ytd_3q26": {
+   "rev": 132.986,
+   "op": 19.936,
+   "nonop": 15.102,
+   "pretax": 35.038,
+   "ni": 29.143,
+   "ni_parent": 28.21,
+   "eps": 17.85,
+   "source": "https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci"
+  },
+  "balance_2026_09_30": {
+   "equity": 182.071,
+   "equity_parent": 177.833,
+   "debt_lt": 50.023,
+   "cash": 159.72,
+   "total_assets": 399.844,
+   "liabilities": 217.774,
+   "source": "TWSE OpenAPI 재무상태표 https://openapi.twse.com.tw/v1/opendata/t187ap07_L_ci · 3Q 슬라이드",
+   "note": "TWSE 재무상태표: 부채총계 NT$217.77B − 유동부채 NT$95.94B = 비유동부채 NT$121.84B. 3Q 현금흐름 '기타 재무활동' 유입이 크다는 업계 보도가 있어 고객 선수금·보증금일 가능성이 있으나 계정 명칭은 확인하지 못했다(미확인) — 고객 선수금이면 순현금에서 빼야 한다",
+   "noncurrent_liab": 121.835
+  },
+  "estimates_sales_m": {
+   "2026Q1": 37446,
+   "2026Q2": 42890,
+   "2026Q3": 52650,
+   "2026Q4": 59075
+  },
+  "monthly_rev": {
+   "2026-08": 17.75,
+   "2026-09": 18.651,
+   "2026-10": 18.986,
+   "source": "MOPS 월매출(knowledge/models/mirror_monthly.csv, Dow Jones 표 헤드라인)"
+  },
+  "sec_checks": {
+   "note": "대만 상장사라 SEC 10-K·10-Q가 없다. 네 곳 대응: ① 구매 약정 — 분기 보고서 주석 미열람(미확인) ② 제한 현금 — 매각 예정 분류 현금 NT$712M(3Q 슬라이드) ③ 10% 초과 고객 — 연차보고서 미열람(미확인) ④ 정부 지원·전략 계약 — 엔비디아 기판 파트너십(선급금 여부·금액 미확인)"
+  },
+  "rf_local": {
+   "TW10Y": 0.01855,
+   "as_of": "2026-11-27",
+   "source": "TradingView TVC:TW10Y"
+  }
+ },
+ "sources": [
+  "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29): https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/",
+  "2Q26 슬라이드 요약(TradingView 문서함): https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:3918595:0-unimicron-technology-q2-2026-delivered-record-sales-and-profits-led-by-abf-substrates-and-ai-data-center-growth/",
+  "TWSE OpenAPI 3Q26 누계 손익·재무상태표: https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci",
+  "엔비디아 보도자료 — 공급망 파트너 캐파 확대(2026-10-21): https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+  "엔비디아 8-K(2026-11-12, 5.02항 CEO 교체) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K",
+  "엔비디아 8-K EX-99.1(2026-11-23, 젠슨 황 복직) https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+  "2026 설비투자·가동률(technews 2026-07-29): https://technews.tw/?p=1594798",
+  "4Q 추정·장비 선주문(工商時報 2026-11-17): https://www.ctee.com.tw/news/20261117700234-430502",
+  "FactSet 목표가·EPS 컨센서스 인용(理財周刊 2026-11-18): https://www.moneyweekly.com.tw/ArticleData/Info/Article/262992",
+  "후커우 부지 매입(2026-09-30): https://uanalyze.com.tw/articles/2603257795",
+  "일본 법인 매각 결의(2026-10-27): https://uanalyze.com.tw/articles/8656757785",
+  "회장 교체(중앙통신 2026-02-24): https://www.cna.com.tw/news/afe/202602240371.aspx",
+  "원산지 표기 의혹 압수수색(2026-08-31): https://www.mirrormedia.mg/story/20260831edi021",
+  "월매출(MOPS 인용, 메리츠증권 공개 채널 2026-11-07): https://t.me/merITz_tech/19440",
+  "기판 장비 리드타임(메리츠증권 공개 채널 2026-11-26): https://t.me/merITz_tech/19679",
+  "시세·일봉(TradingView): https://www.tradingview.com/symbols/TWSE-3037/"
+ ],
+ "quarters_hist": {
+  "source": "회사 분기 실적 발표 슬라이드(공개 요약) — 매출·매출총이익률·영업이익·EPS. 4Q24·2Q25·3Q25 영업이익은 회사가 밝힌 전년·전분기 증감률로 역산, 1Q26은 TWSE 3Q 누계 영업이익 NT$19.94B − 2Q·3Q로 계산. sga 칸 = 매출총이익 − 영업이익(연구개발 포함 영업비용 합계)",
+  "key": "TWSE:3037",
+  "currency": "TWD",
+  "q": [
+   {
+    "period": "2024-12-31",
+    "rev": 29381000000,
+    "cogs": 25972804000,
+    "gp": 3408196000,
+    "sga": 2730196000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 678000000
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 30090000000,
+    "cogs": 26057940000,
+    "gp": 4032060000,
+    "sga": 2765060000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1267000000
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 32466000000,
+    "cogs": 28212954000,
+    "gp": 4253046000,
+    "sga": 2745046000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1508000000
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 33994000000,
+    "cogs": 29438804000,
+    "gp": 4555196000,
+    "sga": 3021196000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1534000000
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 34691000000,
+    "cogs": 29209822000,
+    "gp": 5481178000,
+    "sga": 3115178000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 2366000000
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 37446000000,
+    "cogs": 30705720000,
+    "gp": 6740280000,
+    "sga": 3983780000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 2756500000
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 42890000000,
+    "cogs": 32253280000,
+    "gp": 10636720000,
+    "sga": 3985720000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 6651000000
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 52650000000,
+    "cogs": 37461000000,
+    "gp": 15189000000,
+    "sga": 4661000000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 10528000000
+   }
+  ]
+ },
+ "currency_symbol": "NT$",
+ "usd_per_unit": 0.030324,
+ "industry_why": "IC 기판(ABF·BT)이 매출의 62%, HDI·PCB가 36%(3Q26) — 반도체 패키지 부품 제조사라 등록부 electronics를 쓴다",
+ "region_why": "1H26 지역 부문 매출: 대만 법인 NT$52.28B(65%)·중국 법인 NT$26.71B(33%)·기타 NT$1.35B(2%) — 생산지 기준이다. 고객(엔비디아·인텔·AMD 등 미국 칩 회사)의 소재지와 다르므로 최종 고객 지역은 가정이다(근거 약함)",
+ "main_metric": "eps",
+ "main_metric_why": "흑자 회사이고 감가상각이 EBITDA의 약 3분의 1(3Q26 EBITDA NT$19.79B, 세전이익 NT$13.16B)이라 EPS가 주요 지표다. 다만 2Q26처럼 자산 매각 이익이 EPS를 부풀린 분기가 있어 영업이익을 함께 본다",
+ "leases": {
+  "liab": null,
+  "rate": null,
+  "in_debt": true,
+  "source": "리스 부채 분리값 미열람(분기 보고서 주석 미대조) — 총차입 안에 포함됐다고 본다(근거 약함)"
+ },
+ "peers_basis": "ntm",
+ "peers_source": "공개 시세 개요(11/27 종가, yfinance). 패키지 기판·고급 PCB 5곳 — 이비덴(일본)·킨서스·난야PCB·전딩(대만)·AT&S(오스트리아). Fwd P/E = 종가 ÷ 선행 EPS(시세 개요의 다음 회계연도 추정, 회사마다 결산월이 달라 근사). 금액은 11/27 환율(¥1 = NT$0.205, €1 = NT$36.1)로 대만 달러 환산. 삼성전기는 공개 시세 개요가 한국 종목을 지원하지 않아 뺐다",
+ "peers": [
+  {
+   "ticker": "이비덴",
+   "key": "TSE:4062",
+   "rev": 99.07,
+   "ebit_margin": 0.178,
+   "mcap": 598.96,
+   "pb": 4.8,
+   "debt": 34.76,
+   "cash": 86.2,
+   "ev_sales": 5.54,
+   "growth": 0.421,
+   "pe_fwd": 16.57,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 37.81
+    }
+   ]
+  },
+  {
+   "ticker": "킨서스",
+   "key": "TWSE:3189",
+   "rev": 48.95,
+   "ebit_margin": 0.137,
+   "mcap": 278.2,
+   "pb": 5.93,
+   "debt": 15.65,
+   "cash": 21.33,
+   "ev_sales": 5.76,
+   "growth": 0.404,
+   "pe_fwd": 15.53,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 54.38
+    }
+   ]
+  },
+  {
+   "ticker": "난야PCB",
+   "key": "TWSE:8046",
+   "rev": 52.3,
+   "ebit_margin": 0.182,
+   "mcap": 460.72,
+   "pb": 8.72,
+   "debt": 1.83,
+   "cash": 11.16,
+   "ev_sales": 8.63,
+   "growth": 0.493,
+   "pe_fwd": 13.31,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 57.09
+    }
+   ]
+  },
+  {
+   "ticker": "전딩",
+   "key": "TWSE:4958",
+   "rev": 210.65,
+   "ebit_margin": 0.099,
+   "mcap": 392.43,
+   "pb": 2.34,
+   "debt": 95.37,
+   "cash": 104.62,
+   "ev_sales": 2.11,
+   "growth": 0.364,
+   "pe_fwd": 12.6,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 32.78
+    }
+   ]
+  },
+  {
+   "ticker": "AT&S",
+   "key": "VIE:ATS",
+   "rev": 78.52,
+   "ebit_margin": 0.14,
+   "mcap": 147.26,
+   "pb": 4.38,
+   "debt": 83.68,
+   "cash": 34.65,
+   "ev_sales": 2.5,
+   "growth": 0.524,
+   "pe_fwd": 7.26,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 22.2
+    }
+   ]
+  }
+ ],
+ "multiples_now": {
+  "pe_fwd": 14.9,
+  "pe_fwd2": 12.2,
+  "pe_fwd3": 10.8
+ },
+ "forward": {
+  "as_of": "2026-11-27",
+  "ntm": {
+   "eps": 43.46,
+   "revenue": 262.0,
+   "rev_ttm": 167.677
+  },
+  "horizons": {
+   "2": {
+    "eps": 53.0,
+    "ext": 1
+   },
+   "3": {
+    "eps": 60.0,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "consensus"
+  },
+  "source": "Fwd 1Y = FY2027 EPS 컨센서스 NT$43.46(공개 시세 개요 선행 EPS — 동종과 같은 기준. FactSet 인용 보도 NT$43.36과 같다) → 14.9배. 매출 NT$262B는 그 EPS가 영업이익률 약 27%·순이익률 약 27%(영업외 포함)를 가정할 때의 근사(추정). FY2028 NT$53·FY2029 NT$60은 컨센서스가 공개되지 않아 KF 공장 2Q27 가동과 엔비디아 기판 캐파 3년 2.5배 계획을 놓고 연 22%·13% 증가로 외삽(ext) — 근거가 약하다"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-09-30",
+    "value": 71.6
+   },
+   {
+    "date": "2025-12-31",
+    "value": 50.2
+   },
+   {
+    "date": "2026-03-31",
+    "value": 63.0
+   },
+   {
+    "date": "2026-06-30",
+    "value": 69.1
+   },
+   {
+    "date": "2026-09-30",
+    "value": 57.6
+   }
+  ],
+  "pe_ttm_note": "분기말 종가 ÷ 그 분기까지 4개 분기 기본 EPS 합(회사 슬라이드): 3Q25 NT$2.10·4Q25 4.38·1Q26 7.06·2Q26 15.49·3Q26 20.41. 2Q26부터는 자산 매각 이익이 든 EPS라 배수가 낮게 나온다"
+ },
+ "multiple_view": {
+  "adj": 0,
+  "why": "조정 없음 — 기판 증설 경쟁(엔비디아가 킨서스까지 장기 계약을 넓힘)과 장비 리드타임 지연은 해자 판정(보통)과 내러티브 단계(소멸)에 이미 들어 있다. 단계는 '붕괴'(반증)가 아니다 — 엔비디아 용량 예약 계약과 FY2027 이익 추정은 살아 있고, 주가 하락은 고객 지배구조 사건·업종 매도에서 왔다"
+ },
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "scenario_probs_why": "조정 없음 — 계산된 확률을 그대로 쓴다",
+ "next_event": {
+  "date": "2026-12-10",
+  "tag": "11월 월매출 공시(MOPS, 매월 10일 전후) — 10월 NT$18.99B(+67.6% YoY)를 넘어 8개월 연속 최고인지"
+ },
+ "guidance": {
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "long_term": "회사는 분기 숫자 가이던스를 내지 않는다. 2026 설비투자 계획 NT$53.7B(80~85% ABF), 하반기 AI 비중 65~70%(7월 설명회 발언 보도 https://news.nextapple.com/finance/20260729/4CFD47D4800955B01543F3BFB6825829). 엔비디아는 KF 공장 증설을 용량 예약 계약으로 지원하고 증설분은 2Q27부터 나온다(https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout)",
+  "source": "7월 설명회 발언 보도 https://technews.tw/?p=1594798 · 엔비디아 보도자료 https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+  "capex_fy0": 53.7,
+  "next_note": "회사 분기 가이던스 없음. 4Q 매출 컨센서스 NT$59,075M(시세 원천, 11/16) — 10월 월매출 × 3 = NT$56,958M보다 4% 높다"
+ },
+ "peers_hist_note": "동종 후행 P/E는 11/27 현재값 한 점만(공개 시세 개요) — 동종 분기 EPS 이력을 공개 자료로 받지 못했다",
+ "customers": {
+  "as_of": "2026-11-29",
+  "summary": "회사는 고객 이름과 몫을 분기 자료에서 밝히지 않는다. 응용별로 AI 데이터센터가 3Q26 매출의 68%(+115% YoY)다. 엔비디아는 10/21 보도자료에서 유니마이크론 KF 공장 증설을 '용량 예약 계약'으로 지원한다고 밝혔다 — 금액·몫은 미공시",
+  "items": [
+   {
+    "name": "AI 데이터센터 고객 묶음(GPU·ASIC·서버 CPU 회사)",
+    "share": 0.68,
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "대면적 ABF 기판·HDI",
+    "source": "3Q26 실적 슬라이드 요약(TradingView 문서함) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/",
+    "why": "응용별 매출 — 개별 회사가 아니라 응용 묶음(+115% YoY). 3Q25는 '컴퓨터' 62%로 분류가 달라 직접 비교하지 않는다"
+   },
+   {
+    "name": "엔비디아",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "보도",
+    "buys": "AI 가속기용 ABF 기판(KF 공장 용량 예약 계약)",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+    "why": "엔비디아 보도자료가 유니마이크론 KF 공장 증설을 용량 예약 계약으로 지원한다고 밝혔다 — 매출 몫은 미공시. AI 데이터센터 68% 묶음의 일부이며 단일 고객 몫으로 읽지 않는다"
+   }
+  ],
+  "concentration_note": "10% 초과 고객은 연차보고서 미열람(미확인). AI 데이터센터 68%는 고객 묶음이라 단일 고객 몫으로 읽지 않는다",
+  "period": "3Q26"
+ },
+ "pipeline": {
+  "none": "건별 수주를 공시하지 않는다 — 기판은 고객 장기 계약(LTA)·분기 주문으로 출하하고 수주잔고를 내지 않는다. 엔비디아 파트너십의 물량·금액·선급금은 미공시"
+ },
+ "backlog": {
+  "none": "수주잔고 미공시"
+ },
+ "recurring": {
+  "none": "반복 매출 사업이 아니다 — 기판·PCB는 제품 판매(재료 판가 연동)"
+ },
+ "ma": {
+  "none": "최근 3년 의미 있는 인수가 없다. 반대로 정리 중이다 — 유니마이크론 재팬 지분을 메이코에 넘기는 기본 합의(2026-10-27), 선전 법인 100% 매각 승인, 시그로드에 자산 매각(2026-06, NT$1.52B). 자회사 SI 소수 지분을 사들여 100%로 만든 것은 지배권 변화가 없는 거래다"
+ },
+ "midterm": {
+  "exposure": {
+   "chips_subsidy": 0.05,
+   "tariff_codify": 0.1
+  },
+  "sub": "substrate",
+  "etf": "SMH",
+  "why": "미국 생산이 없어 CHIPS 보조금 노출은 작다. 기판은 대만·중국에서 만들어 아시아 조립 공장으로 가므로 미국 관세 직접 노출도 작고, 고객의 고객인 미국 AI 반도체 수요를 거치는 간접 노출이 대부분이다"
+ },
+ "sync": {
+  "why": "기판·PCB 매출은 대만 PCB 수출과 PCB 생산자 가격을 따라가야 한다",
+  "indicators": [
+   {
+    "label": "대만 PCB PPI",
+    "source": "ppi",
+    "input": "pcb",
+    "country": "tw",
+    "segment": "IC 기판(ABF·BT)",
+    "why": "대만 PCB 생산자 가격 — 판가 인상이 매출에 들어가는지"
+   },
+   {
+    "label": "미국 PCB PPI",
+    "source": "ppi",
+    "input": "pcb",
+    "country": "us",
+    "segment": "IC 기판(ABF·BT)",
+    "why": "고객 쪽 기판 가격"
+   }
+  ]
+ },
+ "pq": {
+  "none": "회사가 출하 면적·평균 단가를 공시하지 않는다. 메리츠 채널은 원재료 상승분을 반영한 판가 인상을 전했지만 수치가 없어 가격·물량 분해를 하지 않는다"
+ },
+ "social": {
+  "none": "Quantral 수록 종목이나 24시간·7일·월간 언급 0건"
+ },
+ "events": [
+  {
+   "date": "2026-07-29",
+   "tag": "2Q26 실적·설비투자 NT$53.7B로 상향 다음 날 −10.0%(764 → 688)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-31",
+   "tag": "타오위안 지검 원산지 표기 의혹 압수수색 — 하한가(1,110 → 999)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-05",
+   "tag": "종가 고점 NT$1,325(장중 NT$1,420)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-21",
+   "tag": "엔비디아 보도자료 — KF 공장 용량 예약 계약",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-28",
+   "tag": "3Q26 실적(10/27 장 마감 뒤) 다음 날 +3.8%(1,060 → 1,100)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-06",
+   "tag": "미국 중간선거 뒤 반도체 급락 — −9.1%(800 → 727)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-16",
+   "tag": "엔비디아 CEO 교체 8-K(11/12) 뒤 첫 거래일 하한가(785 → 707)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-17",
+   "tag": "엔비디아 이사회 '복귀 의사 없음' — 하한가(707 → 637)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "종가 저점 NT$537 — 고점 대비 −59.5%",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "엔비디아 젠슨 황 복직 8-K(11/23) — 상한가(558 → 613)",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-25",
+   "kind": "실적",
+   "tag": "4Q25 실적",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-04-28",
+   "kind": "실적",
+   "tag": "1Q26 실적",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "실적",
+   "tag": "2Q26 실적·자산 매각 이익",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-10-21",
+   "kind": "내러티브",
+   "tag": "엔비디아 기판 파트너십",
+   "source": "엔비디아 기판 파트너십(Dow Jones 2026-10-21 헤드라인) https://www.tradingview.com/news/DJN_DN20261021003047_20261021003070:0-nvidia-substrate-pacts-with-ibiden-samsung-electro-mechanics-unimicron-tech-to-drive-2-5x-increase-in-capacity-over-next-three-years-nvda/"
+  },
+  {
+   "date": "2026-10-27",
+   "kind": "실적",
+   "tag": "3Q26 실적·GPM 28.8%",
+   "q": "3Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "내러티브",
+   "tag": "엔비디아 CEO 교체",
+   "source": "엔비디아 8-K(2026-11-12, 5.02항 CEO 교체) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "내러티브",
+   "tag": "젠슨 황 복직",
+   "source": "엔비디아 8-K EX-99.1(2026-11-23, 젠슨 황 복직) https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+  }
+ ],
+ "terms": {
+  "ABF 기판": "아지노모토 절연 필름을 층층이 쌓아 만든 고성능 칩 패키지 기판 — GPU·CPU·ASIC용",
+  "FC-BGA": "칩을 뒤집어 붙이는 대면적 패키지 기판 — 서버·AI 칩용",
+  "FCCSP": "칩 크기에 가까운 소형 플립칩 기판 — 스마트폰 칩용",
+  "BT 기판": "BT 수지 기반 기판 — 메모리·모바일 칩용",
+  "HDI": "미세 배선·레이저 비아를 쓴 고밀도 인쇄회로기판",
+  "ELIC": "모든 층을 레이저 비아로 잇는 HDI",
+  "FPC": "휘어지는 연성 회로기판",
+  "CoWoP": "ABF 기판 없이 칩 묶음을 PCB에 바로 붙이는 엔비디아 차세대 패키징 방식",
+  "KF 공장": "유니마이크론 대만 광푸(Kuang Fu) 공장 — 엔비디아향 증설 거점",
+  "GDR": "해외 거래소에 상장하는 주식예탁증서 — 해외 투자자용 증자 수단",
+  "LTA": "고객과 맺는 다년 장기 공급 계약",
+  "T글라스": "열을 받아도 덜 늘어나는 저열팽창 유리섬유 — 기판 코어의 휨을 막는다",
+  "글라스 코어 기판": "유기 코어 대신 유리판을 코어로 쓰는 차세대 기판",
+  "MOPS": "대만 증권거래소 공시 시스템",
+  "TWSE": "대만 증권거래소",
+  "TPEx": "대만 장외시장(전환사채 거래)",
+  "mSAP": "얇은 동박 위에 회로를 도금으로 키우는 미세 회로 공정",
+  "BTWD": "10억 대만 달러",
+  "TW": "대만",
+  "ASIA": "아시아(대만 제외)",
+  "ABF": "아지노모토 빌드업 절연 필름 — 고성능 칩 기판의 층간 절연재",
+  "AP": "스마트폰 두뇌 칩(애플리케이션 프로세서)",
+  "BGA": "칩 패키지 바닥의 납볼 배열 접속 방식",
+  "BT": "BT 수지 기판 — 메모리·모바일 칩용",
+  "CCL": "동박적층판 — PCB의 원판",
+  "IC": "집적회로(반도체 칩)",
+  "IoT": "사물인터넷 기기",
+  "KF": "유니마이크론 광푸(Kuang Fu) 공장",
+  "IFRS": "국제회계기준"
+ },
+ "names": [
+  "Unimicron",
+  "유니마이크론",
+  "이비덴",
+  "킨서스",
+  "난야PCB",
+  "전딩",
+  "AT&S",
+  "삼성전기",
+  "엔비디아",
+  "아지노모토",
+  "메이코",
+  "시그로드",
+  "TSMC",
+  "미디어텍",
+  "인텔",
+  "AMD",
+  "Nittobo",
+  "대덕전자",
+  "킨웡",
+  "ASE",
+  "SPIL",
+  "KYEC",
+  "앰코",
+  "메리츠증권",
+  "JP모건",
+  "Dow Jones",
+  "Reuters",
+  "AT",
+  "NT",
+  "TWD",
+  "UMC"
+ ],
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "대만 IFRS",
+  "summary": "1~3Q26 매출총이익률 24.5%(전년 13.3%), 영업비용률 9.5%(전년 8.8%) — 영업이익률이 4.5% → 15.0%로 올랐다. 3Q 단독은 매출총이익률 28.8%·영업이익률 20.0%다. 회사가 원가를 항목별로 나누지 않아 아래 비용 요인은 감가상각(EBITDA − 세전이익으로 계산)을 빼면 추정이다",
+  "periods": [
+   {
+    "period": "1~3Q25",
+    "rev": 96.55,
+    "cogs": 83.71,
+    "rd": 0.0,
+    "sga": 8.53,
+    "other": 0.0
+   },
+   {
+    "period": "1~3Q26",
+    "rev": 132.986,
+    "cogs": 100.432,
+    "rd": 0.0,
+    "sga": 12.679,
+    "other": -0.061
+   }
+  ],
+  "periods_note": "1~3Q26은 TWSE 누계 손익(영업비용 NT$12.679B, 기타 이익 NT$0.061B). 1~3Q25는 분기 슬라이드 합(매출 30.09 + 32.466 + 33.994, 매출총이익률로 역산한 매출원가, 영업이익 1.267 + 1.508 + 1.534로 역산한 영업비용). 연구개발비는 영업비용에 들어 있고 따로 표시하지 않았다",
+  "costs": [
+   {
+    "name": "기판 재료(ABF 필름·코어·동박·금 도금 약품)",
+    "stage": "매출원가",
+    "pct_rev": 0.36,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "ABF 필름·T글라스 코어 공급 부족과 동박 가격(메리츠 채널: 원재료 상승분을 판가에 반영)",
+    "basis": "추정",
+    "source": "메리츠증권 공개 채널(ABF 3사 월매출·판가, 2026-11-07) https://t.me/merITz_tech/19445",
+    "input": "copper"
+   },
+   {
+    "name": "감가상각",
+    "stage": "매출원가",
+    "pct_rev": 0.115,
+    "prior_pct": "미확인",
+    "fixed": 1.0,
+    "driver": "증설 설비 가동(엔비디아향 KF 공장 2Q27)",
+    "basis": "추정",
+    "source": "3Q26 EBITDA NT$19.79B − 세전이익 NT$13.16B = NT$6.63B(이자비용 포함 상한, 매출의 12.6%)에서 이자비용 몫을 뺀 추정. 3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+   },
+   {
+    "name": "제조 인건비",
+    "stage": "매출원가",
+    "pct_rev": 0.12,
+    "prior_pct": "미확인",
+    "fixed": 0.7,
+    "driver": "직원 32,644명(공개 시세 개요) — 증설 인력",
+    "basis": "추정",
+    "source": "미확인(분기 보고서 인건비 주석 미열람)"
+   },
+   {
+    "name": "전력·용수·약품 등 기타 제조원가",
+    "stage": "매출원가",
+    "pct_rev": 0.16,
+    "prior_pct": "미확인",
+    "fixed": 0.5,
+    "driver": "도금·식각 약품, 전력",
+    "basis": "추정",
+    "source": "매출원가 75.5%에서 위 항목을 뺀 나머지",
+    "input": "commercial_power"
+   },
+   {
+    "name": "영업비용(판관비·연구개발)",
+    "stage": "판관비",
+    "pct_rev": 0.095,
+    "prior_pct": 0.088,
+    "fixed": 0.7,
+    "driver": "연구개발·인건비",
+    "basis": "공시",
+    "source": "TWSE OpenAPI 3Q 누계 손익 https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci"
+   }
+  ],
+  "products": [
+   {
+    "name": "IC 기판(ABF·BT)",
+    "rev_share": 0.62,
+    "mix_basis": "3Q26 기술별 매출 비중(3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/)",
+    "gpm": 0.33,
+    "gpm_basis": "추정 — 제품별 매출총이익률 미공시. 전사 28.8%에서 HDI·PCB가 더 낮다는 업계 구조로 범위의 가운데",
+    "bom": [
+     {
+      "item": "ABF 절연 필름",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "기판 원가 구조(업계)",
+      "pass_through": "미확인",
+      "why": "아지노모토가 사실상 독점 공급 — 층수가 늘수록 필름 사용량이 는다"
+     },
+     {
+      "item": "코어(유리섬유 적층판·T글라스)",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "Nittobo 리포트(2026-11-25) 공급 구조",
+      "pass_through": "미확인",
+      "why": "저열팽창 T글라스 부족이 기판 증설의 병목"
+     },
+     {
+      "item": "동박·도금 약품",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "메리츠증권 공개 채널(ABF 3사 월매출·판가, 2026-11-07) https://t.me/merITz_tech/19445",
+      "pass_through": "미확인",
+      "why": "원재료 상승분을 판가에 반영했다는 보도 — 전가 비율 미공시",
+      "input": "copper"
+     },
+     {
+      "item": "감가상각(노광·도금·레이저 드릴 장비)",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "1~3Q26 감가상각 계산 12.5%(전사)",
+      "pass_through": "미확인",
+      "why": "장비 집약 공정 — 장비 리드타임이 최대 30개월"
+     }
+    ]
+   },
+   {
+    "name": "HDI",
+    "rev_share": 0.27,
+    "mix_basis": "3Q26 기술별 매출 비중",
+    "gpm": 0.22,
+    "gpm_basis": "추정 — 미공시",
+    "bom": [
+     {
+      "item": "동박적층판(CCL)",
+      "share": [
+       0.25,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "PCB 원가 구조(업계)",
+      "pass_through": "미확인",
+      "why": "AI 서버용 저손실 CCL 부족(엘리트머티리얼 등)",
+      "input": "pcb"
+     },
+     {
+      "item": "동박·도금 약품",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "업계",
+      "pass_through": "미확인",
+      "why": "구리 가격 연동",
+      "input": "copper"
+     },
+     {
+      "item": "감가상각·인건비",
+      "share": [
+       0.3,
+       0.45
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "레이저 비아·도금 설비"
+     }
+    ]
+   },
+   {
+    "name": "PCB·FPC",
+    "rev_share": 0.1,
+    "mix_basis": "3Q26 PCB 9% + FPC 1%",
+    "gpm": 0.15,
+    "gpm_basis": "추정 — 미공시",
+    "bom": [
+     {
+      "item": "동박적층판(CCL)",
+      "share": [
+       0.3,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "업계",
+      "pass_through": "미확인",
+      "why": "범용 CCL",
+      "input": "pcb"
+     },
+     {
+      "item": "동박·약품",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "업계",
+      "pass_through": "미확인",
+      "why": "구리 가격 연동",
+      "input": "copper"
+     },
+     {
+      "item": "감가상각·인건비",
+      "share": [
+       0.3,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "범용 설비"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-11-29",
+  "summary": "약한 고리는 두 곳이다 — ① 기판 장비(노광·레이저 드릴·도금) 리드타임이 최대 30개월로 늘어 증설이 늦어진다 ② ABF 필름·T글라스 코어는 공급사가 한두 곳뿐이다. 공급사 이름과 계약은 회사가 공시하지 않아 업계 구조로 적었다",
+  "links": [
+   {
+    "item": "ABF 절연 필름",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "아지노모토",
+      "role": "ABF 필름 공급(업계 사실상 독점)",
+      "status": "추정",
+      "source": "업계 구조 — 유니마이크론 계약 미공시"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "AI 기판 층수 증가로 필름 수요 증가(보도) — 유니마이크론 확보 물량 미공시",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 0.9,
+    "region_share": 0.9,
+    "region": "일본",
+    "secured": "미확인",
+    "why": "필름을 대신할 소재가 없어 공급사 증설 속도가 기판 증설 속도를 묶는다. 점유율 90%는 업계 통설(근거 약함)",
+    "relief": "미확인",
+    "source": "업계 구조(미확인)"
+   },
+   {
+    "item": "코어(유리섬유 적층판·T글라스)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Nittobo",
+      "role": "저열팽창 T글라스 유리 클로스(적층판 회사 거쳐 공급)",
+      "status": "추정",
+      "source": "Nittobo 2Q 결산설명자료(2026-11-05) — 유니마이크론 직접 계약 미공시"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "Nittobo: T글라스 수급이 빠듯하고 FY2028 3배 증설(2027년 7월 출하)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 0.9,
+    "region_share": 1.0,
+    "region": "일본",
+    "secured": "미확인",
+    "why": "대면적 AI 기판의 휨을 막는 코어 소재 — 2027년 하반기 전에는 공급이 크게 늘지 않는다",
+    "relief": "2027년 7월 Nittobo 새 공장 출하(설비 반입·수율 확인 전)",
+    "source": "https://ssl4.eir-parts.net/doc/3110/ir_material_for_fiscal_ym3/213884/00.pdf"
+   },
+   {
+    "item": "기판 제조 장비(노광·레이저 드릴·도금)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(일본·대만 장비사)",
+      "role": "기판 공정 장비",
+      "status": "추정",
+      "source": "메리츠증권 공개 채널(장비 리드타임, 2026-11-26) https://t.me/merITz_tech/19679"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "부족",
+    "capacity_basis": "FC-BGA 장비 80% 이상 리드타임 장기화, 일부 6개월 → 최대 30개월(업계 보도, 회사 발언 인용)",
+    "lead_weeks": 130,
+    "lead_normal": 26,
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "일본·대만",
+    "secured": "선급금(대형 기판사 일부 — 보도)",
+    "why": "엔비디아 파트너십의 캐파 증가가 장비 반입 일정에 묶인다 — 금지표대로 증설 발표를 공급 증가로 읽지 않는다",
+    "relief": "미확인",
+    "source": "메리츠증권 공개 채널(장비 리드타임, 2026-11-26) https://t.me/merITz_tech/19679"
+   },
+   {
+    "item": "동박·도금 약품",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "동박·약품",
+      "status": "추정",
+      "source": "미확인"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "균형",
+    "capacity_basis": "가격 상승 문제(판가 반영 보도), 물량 부족 보도는 없다",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "미확인",
+    "why": "구리 가격 연동 원가",
+    "relief": "해당 없음",
+    "source": "메리츠증권 공개 채널(ABF 3사 월매출·판가, 2026-11-07) https://t.me/merITz_tech/19445",
+    "input": "copper"
+   }
+  ]
+ },
+ "moat": {
+  "summary": "해자는 대면적 고층 ABF 기판을 양산 수율로 만드는 공정 능력과 엔비디아 등 AI 칩 고객 인증이다. 다만 엔비디아가 기판 공급사를 이비덴·삼성전기·유니마이크론에서 킨서스까지 넓혔고, 증설은 모두가 한다 — 해자는 '공급이 모자란 동안'에 강하다",
+  "items": [
+   {
+    "kind": "대면적 고층 ABF 기판 양산 능력",
+    "verdict": "보통",
+    "claim": "AI 가속기용 대면적·고층 기판을 양산할 수 있는 회사는 세계에 몇 곳뿐이다",
+    "evidence": "엔비디아가 이비덴·삼성전기·유니마이크론을 기판 파트너로 이름을 밝혔다(2026-10-21). 3Q26 기판 매출 +69% YoY, 매출총이익률 28.8%(3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/)",
+    "quant": "기판 매출 비중 62%, AI 데이터센터 응용 68%",
+    "falsifier": "엔비디아 차세대 기판 물량에서 유니마이크론 몫이 줄었다는 공급망 공시·보도"
+   },
+   {
+    "kind": "고객 인증·장기 계약",
+    "verdict": "보통",
+    "claim": "AI 칩 고객 인증에 1~2년이 걸려 한 번 들어가면 바꾸기 어렵다",
+    "evidence": "엔비디아 기판 파트너십(KF 공장 2Q27 증설). 그러나 엔비디아가 11/18 킨서스와도 장기 계약(2H27부터 전용 캐파 3.5배)을 발표했다",
+    "quant": "선급금·물량 미공시(미확인)",
+    "falsifier": "고객이 선급금 없이 경쟁사 캐파를 먼저 확보"
+   },
+   {
+    "kind": "차세대 패키징 기술 선점(CoWoP·글라스 코어)",
+    "verdict": "약함",
+    "claim": "ABF 기판 없이 PCB에 바로 붙이는 CoWoP 후보 3곳에 남았다는 보도가 있다",
+    "evidence": "디지타임스 인용 보도(2026-03-11, 딘스티커) — 회사 확인 없음",
+    "quant": "미확인",
+    "falsifier": "CoWoP 양산 공급사 발표에서 빠진다"
+   }
+  ]
+ },
+ "segments_hist": {
+  "segments": {
+   "IC 기판(ABF·BT)": [
+    {
+     "period": "2024-12-31",
+     "rev": 18216220000
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 18655800000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 18830280000
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 19716520000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 20467690000
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 22093140000
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 26162900000
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 32643000000
+    }
+   ],
+   "HDI": [
+    {
+     "period": "2024-12-31",
+     "rev": 7639060000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 9090480000
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 9178380000
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 11580300000
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 14215500000
+    }
+   ]
+  },
+  "source": "분기 실적 슬라이드 요약(TradingView 문서함)의 기술별 매출 비중 × 분기 매출(비중은 반올림 정수 % — 금액은 근사). HDI는 비중을 확인한 5개 분기만"
+ },
+ "narrative": {
+  "as_of": "2026-11-29",
+  "stage": "소멸",
+  "crowding": "낮음",
+  "summary": "AI 가속기용 대면적 ABF 기판이 모자라고 엔비디아가 기판 캐파를 3년에 2.5배로 늘리는 파트너로 유니마이크론을 골랐다는 이야기다. 이 이야기로 주가는 1년 전 NT$186.5에서 10월 5일 종가 NT$1,325까지 7배가 됐다. 그 뒤 3Q 이익이 사상 최고였는데도 11월 20일 NT$537까지 59.5% 내렸다 — 외국인 순매도(10/15~11/13), 미국 중간선거 뒤 반도체 급락(11/6), 그리고 최대 고객 엔비디아의 CEO 교체(11/12)와 복직(11/23)이 이어졌다. 이비덴·킨서스·난야PCB·AT&S도 52주 고점 대비 53~63% 내렸다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "FY2026 매출 컨센서스",
+      "NT$191.9B",
+      "애널리스트 14명",
+      "11/16"
+     ],
+     [
+      "FY2027 EPS 컨센서스",
+      "NT$43.46",
+      "Fwd 1Y P/E 14.9배",
+      "11/27"
+     ],
+     [
+      "4Q26 매출 컨센서스",
+      "NT$59.1B",
+      "10월 연율보다 4% 높다",
+      "11/16"
+     ]
+    ],
+    "read": "컨센서스는 FY2027 EPS를 FY2026(1~3Q NT$17.85 + 4Q)의 두 배 가까이로 본다 — 그만큼 이익 추정은 내려오지 않았는데 배수가 반이 됐다. 대만 동박적층판 업종을 다룬 IB 자료(대만 CCL 업종 IB 리포트 요지(마스터 노션, 라이선스 자료 — 외부 공유 금지))도 3Q 마진은 사상 최고인데 12개월 선행 P/E가 6월 20배대 초반에서 10배대 초반으로 내려왔다고 정리했다 — 기판·소재 사슬 전체의 디레이팅이라는 시장 기대의 증거다. 의견 분포·목표가는 공개 자료로 얻지 못했다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "44.6%",
+      "공개 시세 개요",
+      "11/27"
+     ],
+     [
+      "내부자·관계 보유",
+      "15.9%",
+      "공개 시세 개요",
+      "11/27"
+     ],
+     [
+      "GDR·현금 증자",
+      "NT$43.25B",
+      "3Q 유입",
+      "3Q26"
+     ]
+    ],
+    "read": "7월 GDR로 약 $1.4B를 모았다(Reuters 7/6 헤드라인) — 해외 기관이 고점 부근에서 새 주식을 받았다. 13F 같은 분기 보유 변화 자료는 대만에 없어 미확인"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "커뮤니티 언급",
+      "0건",
+      "Quantral 24시간·7일",
+      "11/29"
+     ],
+     [
+      "일 거래량",
+      "11/18 4,810만 주",
+      "60일 평균 약 2,500만 주",
+      "TradingView"
+     ],
+     [
+      "한국 공개 채널",
+      "월매출·장비 리드타임 글",
+      "증권사 채널",
+      "11/7~11/26"
+     ]
+    ],
+    "read": "영어권 커뮤니티 언급은 없다. 한국 증권사 공개 채널은 10월 월매출 최고와 기판 장비 리드타임(최대 30개월)을 전했다 — 채널 글은 시장 반응의 증거이고 사실이 아니다. 11월 급락 구간에 거래량이 평소의 두 배까지 늘었다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "엔비디아 KF 공장 용량 예약 계약",
+      "엔비디아 보도자료",
+      "10/21"
+     ],
+     [
+      "보도 초점",
+      "엔비디아 CEO 교체 → 복직",
+      "엔비디아 8-K",
+      "11/12·11/23"
+     ],
+     [
+      "보도 초점",
+      "원산지 표기 의혹 압수수색(PCB 제품)",
+      "대만 매체",
+      "8/31"
+     ]
+    ],
+    "read": "11월 하락을 대만 매체는 외국인 매도·미국 반도체 급락·엔비디아 지배구조 사건으로 설명했다. 회사 고유 악재(수주 이탈·점유율 하락)를 하락 원인으로 든 보도는 찾지 못했다. 8월 수사는 회사가 기판이 아닌 PCB 제품이라고 밝혔고 이후 사법 진행은 미확인이다"
+   }
+  },
+  "factors": [
+   {
+    "name": "AI 기판 부족과 엔비디아 파트너십",
+    "thesis": "대면적 고층 ABF 기판을 만들 수 있는 회사가 몇 곳뿐이고 엔비디아가 3년 캐파 2.5배를 함께 늘린다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "3Q26 기판 매출 +69% YoY, AI 데이터센터 응용 68%(+115% YoY), KF 공장 2Q27 증설",
+    "status": "유지",
+    "falsifier": "11~12월 월매출이 10월 NT$18.99B 아래로 2개월 연속",
+    "source": "https://www.tradingview.com/news/DJN_DN20261021003047_20261021003070:0-nvidia-substrate-pacts-with-ibiden-samsung-electro-mechanics-unimicron-tech-to-drive-2-5x-increase-in-capacity-over-next-three-years-nvda/"
+   },
+   {
+    "name": "판가 인상과 믹스 개선",
+    "thesis": "원재료 상승분을 판가에 넘기고 AI 기판 비중이 늘어 이익률이 오른다",
+    "inputs": "EPS 리비전",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "revision",
+    "quant": "매출총이익률 13.4%(3Q25) → 18.0% → 24.8% → 28.8%(3Q26), 영업이익률 4.5% → 20.0%",
+    "status": "강화",
+    "falsifier": "4Q26 매출총이익률 26% 미만",
+    "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+   },
+   {
+    "name": "자산 정리와 재무 체력",
+    "thesis": "중국·일본 저수익 자산을 팔고 증자로 현금 NT$160B를 쌓아 증설을 자체 자금으로 한다",
+    "inputs": "할인율",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "현금 NT$60.2B(3/31) → NT$159.7B(9/30), 3Q GDR·현금 증자 NT$43.25B, 유니마이크론 재팬 매각 기본 합의(10/27)",
+    "status": "유지",
+    "falsifier": "4Q 현금 감소가 설비투자보다 크다(선수금 반환 등)",
+    "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+   },
+   {
+    "name": "반대: 최대 고객 한 곳에 묶인 이야기",
+    "thesis": "AI 데이터센터 응용이 매출의 68%이고 엔비디아 사건 하나에 주가가 연속 하한가를 맞았다 — 고객 집중의 할인",
+    "inputs": "할인율",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "강"
+    },
+    "drives": "multiple",
+    "quant": "엔비디아 CEO 교체 8-K(11/12) 뒤 2거래일 −18.9%(785 → 637), 복직 8-K(11/23) 뒤 +9.9%",
+    "status": "약화",
+    "falsifier": "엔비디아 외 AI 칩 고객(ASIC·CPU) 매출 비중 공개 또는 추가 장기 계약",
+    "source": "엔비디아 8-K EX-99.1(2026-11-23, 젠슨 황 복직) https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+   },
+   {
+    "name": "반대: 기판 업종 디레이팅과 공급 과잉 걱정",
+    "thesis": "엔비디아가 기판 공급사를 넓히고 모두가 증설한다 — 2028년에는 남을 수 있다",
+    "inputs": "할인율",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "강"
+    },
+    "drives": "multiple",
+    "quant": "종가 고점 NT$1,325(10/5) → NT$537(11/20) −59.5%. 엔비디아가 킨서스와도 2H27부터 전용 캐파 3.5배 계약(11/18). 이비덴은 오노 공장 3배",
+    "status": "강화",
+    "falsifier": "2027년 상반기 ABF 기판 판가가 오르거나 유지된다는 회사·업계 발표",
+    "source": "https://t.me/aethersemiconductor/27075"
+   },
+   {
+    "name": "반대: 증설 실행 지연",
+    "thesis": "기판 장비 리드타임이 최대 30개월이라 KF 공장 증설이 2027년 계획보다 늦다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "장비 80% 이상 리드타임 장기화, 일부 6개월 → 30개월(보도)",
+    "status": "유지",
+    "falsifier": "KF 공장 2Q27 가동 확인(월매출 계단 상승)",
+    "source": "https://t.me/merITz_tech/19679"
+   },
+   {
+    "name": "반대: 이익의 질(영업외 이익)",
+    "thesis": "2Q26 순이익의 절반 넘게가 자산 매각 같은 영업외 이익이라 EPS 기준 배수가 실제보다 싸 보인다",
+    "inputs": "할인율",
+    "who": {
+     "sell": "약",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "2Q26 영업외 이익 NT$8.93B vs 영업이익 NT$6.65B. 1~3Q 영업외 NT$15.10B",
+    "status": "유지",
+    "falsifier": "4Q26부터 영업외 이익이 분기 NT$1B 아래로 정상화되고 영업이익이 그 몫을 메운다",
+    "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+   }
+  ],
+  "lead": {
+   "summary": "유니마이크론(3037)은 대만 타오위안에 본사를 둔 세계 최대급 IC 기판·PCB 회사다. ABF·BT 기판이 매출의 62%, HDI가 27%이고 AI 데이터센터 응용이 68%다(3Q26). 3Q26 매출 NT$52.65B(+55% YoY)·영업이익 NT$10.53B(+587% YoY)·기본 EPS NT$6.36이고, 10월 월매출 NT$18.99B는 7개월 연속 최고다. 주가는 11/27 NT$646, 시가총액 NT$1.06T(기본 주식 기준)",
+   "value_story": "Fwd 1Y P/E 14.9배(FY2027 EPS 컨센서스 NT$43.46)로 패키지 기판·PCB 동종 5곳 중앙값 13.3배보다 높다. 10월 고점에서는 같은 EPS 기준 30배였다. 가치를 정하는 것은 ① 엔비디아향 KF 공장이 2Q27에 장비 지연 없이 도는지 ② 공급사가 늘어도 ABF 기판 판가와 28%대 매출총이익률이 지켜지는지 ③ 영업외 이익이 빠진 뒤에도 EPS가 컨센서스 경로를 따라가는지다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 14.9배, 동종 5곳 중앙값 13.3배(이비덴 16.6·킨서스 15.5·난야PCB 13.3·전딩 12.6·AT&S 7.3 — 공개 시세 개요의 다음 회계연도 EPS 기준)",
+    "eps": "기본 EPS TTM NT$20.41(4Q25~3Q26, 영업외 이익 포함). FY2027 EPS 컨센서스 NT$43.46 — 영업이익만으로 이 숫자에 닿으려면 매출 약 +37%·영업이익률 약 27%가 필요하다(계산)"
+   },
+   "why_excited": "2026년 2월 4Q25 실적 뒤 NT$446에서 4월 NT$825, 6월 말 NT$1,070으로 올랐고 10월 5일 종가 NT$1,325(장중 NT$1,420)에 닿았다 — 매출총이익률이 분기마다 4~7%p씩 오르고 엔비디아 파트너십 기대가 붙던 때다. 식은 순서는 이렇다. 10/15~11/13 외국인 순매도, 11/6 미국 중간선거 뒤 반도체 급락일 −9.1%, 11/12 엔비디아 CEO 교체 8-K 뒤 11/16·11/17 연속 하한가, 11/20 종가 NT$537. 11/23 젠슨 황 복직 8-K 뒤 11/24 상한가로 NT$646까지 돌아왔다 — 기대가 식은 이유는 회사 실적이 아니라 고객 지배구조 충격과 업종 배수다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "IC 기판(ABF·BT)",
+     "what": "칩과 메인보드를 잇는 다층 패키지 기판 — 대면적 ABF(FC-BGA)와 모바일·메모리용 BT(FCCSP)",
+     "use": "AI GPU·ASIC·서버 CPU 패키지, 스마트폰 AP",
+     "money": "기판 판매(재료 연동 판가)",
+     "rev_share": 0.62,
+     "rev_share_prev": 0.58,
+     "mix_basis": "3Q26 기술별 매출 비중 62%, 3Q25 58%(분기 슬라이드 공개 요약)",
+     "name_en": "large FC-BGA ABF package substrate for AI accelerator",
+     "what_en": "A large square multilayer organic package substrate with a dense array of tiny bump pads in the center and fine copper wiring, used to mount an AI accelerator chip",
+     "use_en": "a dark green-brown square substrate panel about the size of a palm with a gold bump pad grid in the center, shown with a cutaway revealing stacked thin layers and a thicker core",
+     "bom": {
+      "as_of": "2026-11-29",
+      "items": [
+       {
+        "no": 1,
+        "part": "빌드업 절연층(ABF 필름)",
+        "part_en": "build-up dielectric film layers",
+        "kind": "소재",
+        "confidence": "추정",
+        "supplier": "아지노모토(업계 구조 — 계약 미공시)",
+        "source": "업계 구조"
+       },
+       {
+        "no": 2,
+        "part": "코어층(유리섬유 적층판)",
+        "part_en": "glass fiber reinforced core laminate",
+        "kind": "소재",
+        "confidence": "추정",
+        "supplier": "미확인(T글라스는 Nittobo가 대부분 공급 — 보도)",
+        "source": "Nittobo 2Q 결산설명자료"
+       },
+       {
+        "no": 3,
+        "part": "구리 배선층",
+        "part_en": "fine copper circuit wiring layers",
+        "kind": "공정",
+        "confidence": "확인",
+        "supplier": "유니마이크론 자체 공정",
+        "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+       },
+       {
+        "no": 4,
+        "part": "레이저 비아",
+        "part_en": "laser drilled micro vias between layers",
+        "kind": "공정",
+        "confidence": "확인",
+        "supplier": "유니마이크론 자체 공정",
+        "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+       },
+       {
+        "no": 5,
+        "part": "칩 접합 범프 패드",
+        "part_en": "flip chip bump pad array on top surface",
+        "kind": "공정",
+        "confidence": "확인",
+        "supplier": "유니마이크론 자체 공정",
+        "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+       },
+       {
+        "no": 6,
+        "part": "BGA 볼 패드",
+        "part_en": "ball grid array pads on bottom surface",
+        "kind": "공정",
+        "confidence": "확인",
+        "supplier": "유니마이크론 자체 공정",
+        "source": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+       },
+       {
+        "no": 7,
+        "part": "솔더 레지스트",
+        "part_en": "solder resist protective coating",
+        "kind": "소재",
+        "confidence": "추정",
+        "supplier": "미확인",
+        "source": "업계 구조"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "HDI",
+     "what": "레이저 비아로 층을 잇는 고밀도 인쇄회로기판(ELIC 포함)",
+     "use": "스마트폰 메인보드, AI 서버 모듈·가속기 보드",
+     "money": "기판 판매",
+     "rev_share": 0.27,
+     "rev_share_prev": 0.27,
+     "mix_basis": "3Q26·3Q25 기술별 매출 비중",
+     "name_en": "high density interconnect printed circuit board",
+     "what_en": "A thin green high density interconnect circuit board with very fine traces and laser micro vias for a smartphone or server module"
+    },
+    {
+     "kind": "제품",
+     "name": "PCB·FPC",
+     "what": "범용 다층 PCB와 휘어지는 연성 기판",
+     "use": "자동차·통신·산업 기기",
+     "money": "기판 판매",
+     "rev_share": 0.1,
+     "rev_share_prev": null,
+     "mix_basis": "3Q26 PCB 9% + FPC 1%(3Q25는 PCB 11%, FPC 몫 미확인)",
+     "name_en": "multilayer printed circuit board and flexible circuit",
+     "what_en": "A multilayer rigid printed circuit board next to a thin amber flexible printed circuit strip"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "PC·스마트폰 기판 회사에서 AI 데이터센터 기판 회사로 — AI 데이터센터 응용이 3Q26 매출의 68%이고 1년에 +115% 늘었다(3Q25에는 '컴퓨터' 62%로 분류). 중국 선전 법인·일본 법인 정리",
+     "evidence": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "AI 데이터센터 비중이 2개 분기 연속 하락"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "기판 비중 58% → 62%, 매출총이익률 13.4% → 28.8%(1년)",
+     "evidence": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/",
+     "drives": "revision",
+     "status": "강화",
+     "falsifier": "매출총이익률 25% 미만"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "ABF 없이 PCB에 칩을 붙이는 CoWoP 후보 3곳에 남았다는 보도(3월)와 글라스 코어 기판 개발 — 회사 확인 없는 정황",
+     "evidence": "https://t.me/d_ticker/2336",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "엔비디아 CoWoP 양산 공급사 발표에서 빠진다"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(주문→출하 납기를 회사가 공시하지 않는다) — 증설 실행은 장비 리드타임(최대 30개월)에 묶인다. KF 2공장 2Q27 램프",
+     "evidence": "https://t.me/merITz_tech/19679",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "KF 공장 가동 지연 발표",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": [
+       {
+        "name": "이비덴",
+        "value": "미확인"
+       }
+      ],
+      "unit": "주",
+      "basis": "주문→출하 납기는 회사·경쟁사 모두 공시하지 않는다"
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "인수가 아니라 정리 — 유니마이크론 재팬을 메이코에 넘기는 기본 합의(10/27), 선전 법인 100% 매각 승인, 시그로드에 자산 매각(6월). 저수익 자산을 줄이고 AI 기판에 자본을 모은다",
+     "evidence": "2Q26 반기 보고서 · Reuters 헤드라인(10/27)",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "매각 지연·무산"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "기판은 칩 회사의 패키지 재료비다 — 그 위 예산은 클라우드·AI 회사의 데이터센터 CAPEX다. HDI·PCB는 스마트폰·자동차 회사의 부품 구매",
+     "evidence": "사업 구조(설명회 자료 8쪽 응용별 매출)",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "하이퍼스케일러 2027년 설비투자 가이던스 하향",
+     "budgets": [
+      {
+       "business": "IC 기판(ABF·BT)",
+       "budget": "CAPEX",
+       "line": "고객의 고객인 데이터센터 설비투자(칩 회사 재료비를 거침)",
+       "share": 0.62,
+       "driver": "AI 가속기 출하·패키지 대면적화",
+       "evidence": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+      },
+      {
+       "business": "HDI",
+       "budget": "혼합",
+       "line": "스마트폰 부품 구매(OPEX 성격)·AI 서버 보드(CAPEX)",
+       "share": 0.27,
+       "driver": "스마트폰 출하·AI 서버",
+       "evidence": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+      },
+      {
+       "business": "PCB·FPC",
+       "budget": "OPEX",
+       "line": "자동차·통신 회사 부품 구매",
+       "share": 0.1,
+       "driver": "자동차 생산",
+       "evidence": "3Q26 실적 슬라이드 요약(TradingView 문서함, 2026-10-29) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음 — 유니마이크론을 겨냥한 미국·대만 재정정책 미확인. 고객 쪽 반도체 보조금을 유니마이크론 매출로 바로 잇지 않는다(금지표)",
+     "evidence": "미확인",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "관련 논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음 — 기판이 미국 수출통제·관세 행정명령의 직접 대상이라는 1차 자료가 없다. 8월 타오위안 지검 수사는 중국산 수입품 원산지 표기 의혹(대만 사법 사건, 결과 미확인)",
+     "evidence": "Reuters 헤드라인(2026-08-28·29)",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "기판을 겨냥한 통제 품목 추가",
+     "house": {
+      "level": 1,
+      "why": "관련 행정명령·법안 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(회사를 겨냥한 법안 미확인)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    }
+   }
+  }
+ },
+ "capacity": {
+  "as_of": "2026-11-29",
+  "unit": "ABF 기판 캐파 지수(회사·증권사가 연간 증가율로만 말한다)",
+  "summary": "회사는 캐파를 면적·장수로 공시하지 않는다. 7월 설명회에서 ABF 가동률 90% 이상·BT 80~85%라고 했고, 2026 설비투자를 NT$34.0B에서 NT$53.7B로 올렸다(80~85%가 ABF). 엔비디아가 '용량 예약 계약'으로 지원하는 광푸(KF) 2공장은 2Q27부터 램프, 2028년 중반 풀가동이다. 증권사는 2027년 ABF 캐파를 약 +30%로 본다(추정). 장비 리드타임(최대 30개월)이 이 일정의 가장 큰 위험이다",
+  "current": {
+   "nameplate": 1.0,
+   "utilization": 0.9,
+   "basis": "지수 기준(2026 = 1). ABF 가동률 90% 이상(2026-07 설명회 발언 보도) — 절대 캐파 미공시",
+   "source": "https://technews.tw/?p=1594798"
+  },
+  "plans": [
+   {
+    "name": "광푸(KF) 1공장 3기",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "3Q26",
+    "capex": "미확인",
+    "blocker": "수율 안정",
+    "source": "https://vocus.cc/article/6ae2b2b0fd8978000150ef3d"
+   },
+   {
+    "name": "광푸(KF) 2공장 — 엔비디아 용량 예약 계약",
+    "add": 0.3,
+    "stage": "장비 반입",
+    "online": "2Q27(풀가동 2028년 중반)",
+    "capex": "미확인",
+    "blocker": "기판 장비 리드타임 최대 30개월·T글라스 코어 부족",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout · 캐파 +30%는 증권사 추정 https://www.ctee.com.tw/news/20261117700234-430502"
+   },
+   {
+    "name": "양메이 2공장",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "2027~2028(장비 반입)",
+    "capex": "미확인",
+    "blocker": "장비 리드타임",
+    "source": "https://technews.tw/?p=1594798"
+   },
+   {
+    "name": "양메이 3공장",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "미확인(2026년 말~2027년 초 착공 계획)",
+    "capex": "미확인",
+    "blocker": "착공 전",
+    "source": "https://technews.tw/?p=1594798"
+   },
+   {
+    "name": "후커우 토지·공장 매입",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "미확인",
+    "capex": 10.089,
+    "blocker": "용도 미공시",
+    "source": "https://uanalyze.com.tw/articles/2603257795"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2025",
+    "capex": 25.617,
+    "rev": 131.241,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 53.7,
+    "rev": 191.93,
+    "kind": "가이던스"
+   }
+  ],
+  "capex_note": "FY2025 = 고정자산·투자부동산 취득 현금 NT$25.62B(4Q25 슬라이드 공개 요약), 매출 NT$131.24B. FY2026 = 회사 설비투자 계획 NT$53.7B(2025-12 NT$25.4B → 2026-02 NT$34.0B → 7/29 NT$53.7B, 보도 https://technews.tw/?p=1594798), 매출은 FY2026 컨센서스 NT$191.93B. 장납기 장비 선주문은 7월 NT$31.6B, 10월 이사회 약 NT$50.9B 추가 승인(보도 https://www.ctee.com.tw/news/20261117700234-430502). 2027 설비투자 공식 수치 미확인",
+  "facilities": {
+   "count": 6,
+   "count_basis": "보도·공시로 이름과 위치가 확인된 거점만 센다 — 회사 웹사이트 '세계 생산 거점' 쪽은 robots.txt가 막아 열지 않았고 연차보고서 원문도 대조하지 못해 전체 수는 미확인",
+   "source": "엔비디아 보도자료(2026-10-21), 보도(technews 7/29, uanalyze 9/30·10/27, nextapple 7/29)",
+   "items": [
+    {
+     "name": "광푸(KF) 공장",
+     "location": "대만 신주현 후커우",
+     "owned": "미확인",
+     "use": "ABF 기판 — 엔비디아향 증설 거점",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시 — 2공장 2Q27 램프",
+     "status": "증설 중"
+    },
+    {
+     "name": "양메이 공장(2·3공장 증설)",
+     "location": "대만 타오위안 양메이",
+     "owned": "미확인",
+     "use": "IC 기판",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "증설 중"
+    },
+    {
+     "name": "후커우 매입 토지·공장",
+     "location": "대만 신주현 후커우",
+     "owned": "소유",
+     "use": "미공시(2026-09-30 NT$10.09B 매입, 토지 약 19,072평)",
+     "capacity": "미확인",
+     "capacity_basis": "용도 미공시",
+     "status": "계획"
+    },
+    {
+     "name": "태국 공장",
+     "location": "태국",
+     "owned": "미확인",
+     "use": "PCB·HDI",
+     "capacity": "미확인",
+     "capacity_basis": "아직 정식 양산 전(7월 보도)",
+     "status": "건설 중"
+    },
+    {
+     "name": "유니마이크론 재팬",
+     "location": "일본 홋카이도 에니와",
+     "owned": "소유",
+     "use": "PCB·HDI",
+     "capacity": "미확인",
+     "capacity_basis": "매각 결의(10/27) — 캐파 미공시",
+     "status": "매각·폐쇄 예정"
+    },
+    {
+     "name": "선전 법인(聯能科技)",
+     "location": "중국 광둥성 선전",
+     "owned": "소유",
+     "use": "PCB·HDI",
+     "capacity": "미확인",
+     "capacity_basis": "지분 100% 매각 진행(8/28 정정 공시)",
+     "status": "매각·폐쇄 예정"
+    }
+   ]
+  },
+  "sites_none": "시설 좌표를 1차 자료(연차보고서 설비 항목)로 확인하지 못해 위성 판독 등록을 하지 않았다 — 확인 뒤 등록"
+ },
+ "leaders": {
+  "as_of": "2026-11-29",
+  "summary": "회장은 2026년 2월 24일 젠산제(UMC 공동 총경리)로 바뀌었다 — 최대 법인 주주 UMC가 대표자를 바꿔 보냈다. 총경리(CEO)는 이번 회차에 1차로 확인하지 못했다",
+  "people": [
+   {
+    "name": "젠산제",
+    "role": "회장",
+    "since": "2026-02-24",
+    "profile": "UMC 공동 총경리 — 법인 이사 UMC가 대표자를 바꿔 보낸 뒤 이사회가 회장으로 뽑았다(중앙통신 2026-02-24)",
+    "business": "UMC 공동 총경리 겸직 — UMC는 유니마이크론의 법인 이사",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.cna.com.tw/news/afe/202602240371.aspx"
+   },
+   {
+    "name": "총경리(CEO)",
+    "role": "총경리",
+    "since": "미확인",
+    "profile": "미확인 — 공개 보도로 현직 총경리를 확인하지 못했다",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "미확인(연차보고서 원문 미대조)"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "UMC(파운드리) — 법인 이사·회장 파견",
+    "strength": 4,
+    "exposure": 0.0,
+    "basis": "UMC가 유니마이크론 매출을 만든다는 근거는 없다 — 지배구조 연결이라 매출 노출은 0으로 둔다",
+    "evidence": "https://www.cna.com.tw/news/afe/202602240371.aspx"
+   }
+  ]
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익은 사상 최고, 배수는 반이 됐다",
+    "claim": "3Q 영업이익률 20%로 1년 새 네 배가 됐는데 주가는 고점에서 반이 됐다 — 내린 것은 이익 추정이 아니라 배수다",
+    "evidence": "영업이익률 4.5%(3Q25) → 20.0%(3Q26). FY2027 EPS 컨센서스 NT$43.36 기준 P/E는 10/5 종가 30.6배, 11/27 14.9배",
+    "variant": "시장은 엔비디아 사건과 업종 매도를 이익 정점의 신호로 읽었다. 제 판단은 11월 하락의 원인이 고객 지배구조와 거시였고 회사 수요 지표(10월 월매출 최고)는 꺾이지 않았다는 것이다 — 다만 2027년 판가가 지켜진다는 근거는 아직 없다",
+    "proof": "12월 10일 전후 11월 월매출 NT$19B 이상",
+    "source": "3Q26 실적 슬라이드 요약(TradingView 문서함) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+   },
+   {
+    "title": "증설 속도는 장비가 정한다",
+    "claim": "엔비디아 용량 예약 계약으로 KF 2공장 수요는 확보됐지만 장비 리드타임이 최대 30개월이다",
+    "evidence": "2026 설비투자 NT$53.7B, 장납기 장비 선주문 NT$31.6B + 약 NT$50.9B 추가 승인(보도). KF 2공장 2Q27 램프·2028년 중반 풀가동",
+    "variant": "강세 쪽은 엔비디아 3년 2.5배 계획을 그대로 매출로 옮긴다. 제 판단은 2027년 ABF 캐파 +30%(증권사 추정)가 상한이고 그 이상은 2028년 몫이라는 것이다",
+    "proof": "2027년 2Q·3Q 월매출의 계단 상승",
+    "source": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout"
+   },
+   {
+    "title": "EPS 안에 든 영업외 이익을 걷어내야 한다",
+    "claim": "1~3Q 영업외 이익 NT$15.1B는 영업이익 NT$19.9B의 4분의 3이다",
+    "evidence": "2Q26 금융자산 평가이익 약 NT$9.2B(보도), 3Q26 이자수익 증가(증자 현금). TTM EPS NT$20.41 중 영업외 몫이 크다",
+    "variant": "FY2027 컨센서스 NT$43.36은 영업이익이 두 배 넘게 느는 경로를 전제한다. 지금 배수가 싸 보이는 몫의 일부는 일회성 이익이다",
+    "proof": "4Q26 영업외 이익이 NT$2B 아래로 내려가고 영업이익이 NT$12B 이상",
+    "source": "https://tw.stock.yahoo.com/news/%E6%AC%A3%E8%88%88q2-eps-8-24%E5%85%83-%E6%9C%AC%E6%A5%AD%E8%B2%A2%E7%8D%BB%E9%80%BE4%E6%88%90-035259610.html"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-07-29",
+    "status": "완료",
+    "kind": "생성",
+    "event": "2Q26 실적·설비투자 NT$53.7B 상향",
+    "reaction": "-10.0%"
+   },
+   {
+    "date": "2026-10-21",
+    "status": "완료",
+    "kind": "생성",
+    "event": "엔비디아 KF 공장 용량 예약 계약 발표",
+    "reaction": "+4.3%"
+   },
+   {
+    "date": "2026-10-28",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q26 실적(GPM 28.8%) 다음 날",
+    "reaction": "+3.8%"
+   },
+   {
+    "date": "2026-11-16",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "엔비디아 CEO 교체 뒤 첫 거래일",
+    "reaction": "-9.9%"
+   },
+   {
+    "date": "2026-11-24",
+    "status": "완료",
+    "kind": "생성",
+    "event": "젠슨 황 복직 뒤 첫 거래일",
+    "reaction": "+9.9%"
+   },
+   {
+    "date": "2026-12-10(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "11월 월매출",
+    "check": "NT$19.0B 이상(8개월 연속 최고)",
+    "then": "넘으면 4Q 매출 컨센서스 NT$59.1B 달성 경로(기본), NT$18B 아래면 업종 정점 우려 확인(약세)"
+   },
+   {
+    "date": "2027-02 말(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적",
+    "check": "매출총이익률 30% 이상, 영업외 이익 정상화",
+    "then": "이상이면 EPS 경로 신뢰 회복(기본~강세), 26% 미만이면 판가 정점(약세)"
+   },
+   {
+    "date": "2027-04~06(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "KF 2공장 램프 시작",
+    "check": "월매출 계단 상승·장비 반입 확인",
+    "then": "지연되면 2027 성장 30% 가정이 깎인다(약세)"
+   },
+   {
+    "date": "2027-01~02(예상)",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "미국 대형 클라우드 회사들의 2027년 설비투자 가이던스",
+    "check": "합산 증가율 유지",
+    "then": "하향이면 기판 사슬 배수가 한 번 더 깎인다"
+   }
+  ],
+  "trade": {
+   "watch": "지금 가격 아래 일봉 지지 구간이다. 11월 20일 종가 NT$537과 11월 23일 장중 저점 NT$484.5가 엔비디아 사건 때 지켜진 자리다",
+   "confirm": "11월 월매출 NT$19B 이상 또는 4Q 매출총이익률 30% 이상, 그리고 주가가 50일선 위에서 주간 마감",
+   "invalid": "월매출이 2개월 연속 NT$18B 아래로 내려가거나, ABF 판가 인하가 회사·업계 발표로 확인된다",
+   "trim": "목표주가 부근은 Fwd 1Y P/E가 동종 중앙값보다 뚜렷이 높아지는 자리다 — 영업외 이익을 뺀 EPS 경로가 확인되기 전에는 그 프리미엄의 근거가 약하다",
+   "style": "11월에만 하한가 4번·상한가 2번이 나왔다. 고객 사건 하나에 하루 ±10%가 움직인다 — 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "AI 데이터센터 응용 매출이 1년에 +115% 늘었고 엔비디아가 KF 2공장을 용량 예약 계약으로 지원한다 — 다만 2027년 캐파는 장비 리드타임에 묶인다",
+    "evidence": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM 영업이익 NT$22.3B를 순투하자본 NT$72.4B(증자 현금 차감)로 나누면 세전 30%대다 — 다만 현금을 빼지 않으면 훨씬 낮고, 업종 사이클에서 이익률이 2%까지 내려간 해(4Q24)가 있다",
+    "evidence": "3Q26 실적 슬라이드 요약(TradingView 문서함) https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4268617:0-unimicron-technology-q3-26-sales-rose-55-yoy-as-ai-data-center-applications-grew-115/"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "2026 설비투자 NT$53.7B는 FY2026 예상 영업현금흐름을 넘고 증자로 메웠다(3Q 현금 증자 NT$43.25B) — 증설분의 수익률은 2027~28년 판가에 달렸다",
+    "evidence": "https://technews.tw/?p=1594798"
+   },
+   "people": {
+    "verdict": "unknown",
+    "why": "회장이 2026년 2월 UMC 파견 인사로 바뀌었고 현 총경리·경영진 지분을 1차로 확인하지 못했다 — 판정할 재료가 없다",
+    "evidence": "https://www.cna.com.tw/news/afe/202602240371.aspx"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "FY2027 EPS 컨센서스 NT$43.36은 FY2026 NT$23.7의 1.8배이고 11월 하락 중에도 추정은 내려오지 않았다(목표가만 −6.8%)",
+    "evidence": "https://www.moneyweekly.com.tw/ArticleData/Info/Article/262992"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "시가총액 NT$1.06T(약 $32B)에서 5년 5배는 연 38% 성장이 필요하다 — 설비 집약 사이클 업종에서는 닿기 어렵다",
+    "evidence": "밸류에이션 계산"
+   }
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "모든 기판사가 동시에 증설한다. 2028년 공급이 늘 때 판가가 내려가면 지금 넣는 NT$53.7B가 자본비용을 못 번다"
+  },
+  "hold": {
+   "kpis": [
+    "월매출(매월 10일)",
+    "분기 매출총이익률",
+    "KF 2공장 램프 일정(2Q27)"
+   ],
+   "rule": "가격만 빠지고 월매출·매출총이익률·증설 일정이 살아 있으면 투자 논리는 유지된다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "사상 최고 이익을 고점의 절반 배수에 준다 — 하락 원인은 고객 지배구조 사건이었고 이미 풀렸다",
+    "evidence": [
+     "FY2027 EPS 컨센서스 기준 P/E 30.6배(10/5) → 14.9배(11/27)",
+     "엔비디아 젠슨 황 복직 8-K(11/23)"
+    ],
+    "falsifier": "11월 월매출 NT$18B 미만"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "엔비디아 용량 예약 계약이 2027~28년 물량을 받친다",
+    "evidence": [
+     "KF 2공장 2Q27 램프·2028년 중반 풀가동(엔비디아 보도자료)",
+     "ABF 가동률 90% 이상(7월 발언 보도)"
+    ],
+    "falsifier": "KF 2공장 가동 지연 발표"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "Fwd 1Y P/E 14.9배는 동종 중앙값 13.3배보다 이미 높다. 영업외 이익을 빼면 더 비싸다",
+    "evidence": [
+     "동종 5곳 중앙값 13.3배",
+     "1~3Q 영업외 이익 NT$15.1B vs 영업이익 NT$19.9B"
+    ],
+    "falsifier": "4Q26 영업이익 NT$12B 이상·영업외 정상화"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "모두가 동시에 증설한다 — 2028년 판가가 버티지 못하면 NT$53.7B 투자가 자본비용을 못 번다",
+    "evidence": [
+     "엔비디아가 킨서스와도 전용 캐파 3.5배 계약(11/18)",
+     "이비덴 오노 공장 3배"
+    ],
+    "falsifier": "2027년 상반기 ABF 판가 유지·인상 발표"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "매출의 68%가 AI 데이터센터이고 고객 사건 하나에 연속 하한가가 났다 — 집중 위험은 그대로다",
+    "evidence": [
+     "엔비디아 CEO 교체 8-K 뒤 2거래일 −18.9%",
+     "AI 데이터센터 응용 68%(3Q26)"
+    ],
+    "falsifier": "엔비디아 외 AI 칩 고객 장기 계약 공개"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "3Q 영업이익률 20.0%는 1년 전 4.5%의 네 배다. 그 사이 주가는 고점에서 반이 됐다"
+     },
+     {
+      "seat": "Buy",
+      "text": "10월 월매출 NT$18.99B는 7개월 연속 최고다. 수요 지표는 11월 급락과 같이 움직이지 않았다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "동종 5곳 중앙값은 13.3배다. 14.9배는 싼 값이 아니라 프리미엄이 남은 값이다"
+     },
+     {
+      "seat": "Sell",
+      "text": "엔비디아는 한 달 만에 기판 파트너를 넷으로 늘렸다. 공급사가 늘면 가격 협상력은 고객에게 간다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "11/16·11/17 연속 하한가는 회사 실적이 아니라 고객 CEO 소식이었다. 같은 일이 또 오면 같은 일이 생긴다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "배수가 반이 된 것은 30배가 지나쳤다는 뜻이기도 하다. 고점 대비 낙폭은 싸다는 근거가 아니다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "킨서스 계약은 2H27부터다. KF 2공장은 2Q27이다 — 먼저 도는 쪽이 먼저 판다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "엔비디아 이사회는 11/23 만장일치로 복직을 결정했다. 지배구조 위험은 일주일 만에 풀렸다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "용량 예약 계약의 금액은 공개되지 않았다. 이비덴은 수십억 달러 선급금을 밝혔는데 유니마이크론은 밝히지 않았다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Neutral",
+      "text": "14.9배의 분모 NT$43.36은 영업이익이 두 배 넘게 느는 경로다. 영업외 이익을 빼면 배수는 더 높다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "동종 중앙값에는 AT&S 7.3배가 들어 있다. AI 기판 비중이 낮은 회사와 같은 배수로 볼 수 없다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "가동률 90%는 7월 발언이다. 장비 리드타임이 최대 30개월이라 2027년 캐파 +30%가 상한이다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "증자로 들어온 NT$43.25B는 주주 돈이다. 증설 투자가 영업현금흐름을 넘는 동안 ROIC는 판가에 달렸다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "AI 데이터센터 68%는 고객 묶음이다. 엔비디아 한 곳 몫은 공시되지 않았다 — 단일 고객으로 읽지 않는다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "2Q EPS NT$8.45의 절반은 금융자산 평가이익이다. 사상 최고 이익의 일부는 반복되지 않는다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "11월 월매출이 NT$19B를 넘으면 지배구조 할인은 남을 이유가 없다"
+     },
+     {
+      "seat": "Buy",
+      "text": "KF 2공장 램프가 2027년 리비전을 위로 끈다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "영업외 이익을 걷어낸 4Q 영업이익을 확인하기 전에는 등급을 옮길 근거가 약하다"
+     },
+     {
+      "seat": "Sell",
+      "text": "2027년 ABF 판가 방향이 이 투자의 수익률을 정한다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "고객 다변화 숫자가 나오기 전에는 집중 할인이 맞다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Sell",
+   "votes": {
+    "Strong Buy": "Neutral",
+    "Buy": "Neutral",
+    "Neutral": "Sell",
+    "Sell": "Sell",
+    "Strong Sell": "Strong Sell"
+   },
+   "reason": "규칙 등급 Strong Sell에서 한 단계 위 Sell로 모였다. 살아남은 반박은 둘이다 — 11월 급락의 큰 몫이 엔비디아 CEO 교체라는 고객 지배구조 사건이었고 11/23 복직으로 풀렸다는 점, 10월 월매출이 7개월 연속 최고로 수요 지표가 꺾이지 않았다는 점이다. 그래도 Neutral까지 올리지 않은 것은 기본 시나리오 주가가 지금보다 31% 낮고, 영업외 이익을 뺀 EPS 경로와 2027년 판가가 아직 확인되지 않았기 때문이다",
+   "dissent": "Strong Sell 자리: 고객 사건 하나로 연속 하한가가 나는 구조는 그대로다"
+  }
+ }
+}
