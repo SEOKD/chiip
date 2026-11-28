@@ -17,6 +17,8 @@ radar_themes:
              co-prysmian, co-nexans, co-nkt, co-taihan, co-lscorp, co-valmont, co-plpc,
              co-quanta-services, co-mastec, co-myr, co-primoris, co-emcor, co-comfort, co-sterling, co-ies, co-argan, co-dycom, co-bakerhughes, co-itron, co-mirion]
 extra:
+  # HPE 4Q FY26 실적(8-K 2026-11-23) 누락 수정 — 유니버스에 없고 SIC 3570이 전체 스캐너에서 빠져 있었다(마스터 지시 2026-11-28)
+  - {id: us-hpe, name: Hewlett Packard Enterprise, code: HPE.US, region: US, sub: ai_server, aliases: ["Hewlett Packard Enterprise", "Hewlett-Packard Enterprise", "HPE"]}
   # 마스터 Stocks (AI 밸류체인 밖일 수 있음)
   - {id: co-quanta-services, name: Quanta Services, code: PWR.US, region: US, sub: power_infra, master: true, aliases: ["Quanta Services"]}
   - {id: co-caci, name: CACI International, code: CACI.US, region: US, sub: software, master: true}
