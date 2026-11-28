@@ -332,12 +332,14 @@ class TestHistoryForecast(unittest.TestCase):
         dp = _dp_cons(a)
         s, r = av.section(dp, 0.1), av.roic_section(dp, 0.1)
         sc = [b["chart"] for b in s["blocks"] if b["type"] == "chart"]
-        self.assertEqual([c["kind"] for c in sc], ["roic", "line"])   # 최근 분기 구성 → 자산별 변화율
+        self.assertEqual([c["kind"] for c in sc], ["roic", "line"])   # 최근 분기 구성 → 자산별 잔액
         self.assertIn("3Q26 분기말", sc[0]["title"])
         ch = sc[1]
         self.assertEqual(ch["est_from"], "4Q26")
         self.assertEqual(len(ch["series"][0]["points"]), 16)   # 12개 분기 + 4개 분기 추정
-        self.assertEqual(ch["series"][0]["points"][0][1], 0.0)
+        self.assertGreater(ch["series"][0]["points"][0][1], 0)   # 절대 금액(마스터 지시 2026-11-28)
+        self.assertEqual(ch["unit"], "$M")
+        self.assertTrue(ch["title"].startswith("자산별 잔액"))
         rc = [b["chart"] for b in r["blocks"] if b["type"] == "chart"]
         self.assertTrue(rc[0]["title"].startswith("ROIC 추이"))
         self.assertEqual(rc[0]["est_from"], "4Q26")

@@ -487,22 +487,20 @@ def mix_chart(a, cur, unit):
             "note": "운전자본 = 매출채권 + 재고 + 선급 − 매입채무 − 미지급 − 선수수익(현금 제외)"}
 
 
-def change_chart(H, F):
-    """자산별 최근 12개 분기 변화율(첫 분기 = 0%) + 다음 4개 분기 추정 — 잔액이 큰 자산 5개와 투하자본 합계"""
+def change_chart(H, F, cur="$", unit="M"):
+    """자산별 잔액(절대 금액) 최근 12개 분기 + 다음 4개 분기 추정 — 잔액이 큰 자산 5개와 투하자본 합계
+    (마스터 지시 2026-11-28 "자산별 변화율 말고 자산의 절대 수치(금액)를 넣도록 하라")"""
     if len(H) < 2:
         return None
     rows = H[-12:] + F
-    base = rows[0]
     last = H[-1]["bal"]
-    cand = [k for k in ASSET_LINES if (base["bal"].get(k) or 0) > 0 and (last.get(k) or 0) > 0]
+    cand = [k for k in ASSET_LINES if (last.get(k) or 0) > 0]
     cand = sorted(cand, key=lambda k: -last[k])[:5]
     cols = ["c", "g", "b", "d", "e"]   # 합계 점선(f = 글자색)과 겹치지 않게 a 대신 보라 g(마스터 지시 2026-11-20)
-    series = [{"name": ASSET_LINES[k], "color": cols[i], "points": [[x["q"], _r1((x["bal"][k] / base["bal"][k] - 1) * 100) if x["bal"].get(k) is not None else None] for x in rows]}
+    series = [{"name": ASSET_LINES[k], "color": cols[i], "points": [[x["q"], _r1(x["bal"][k]) if x["bal"].get(k) is not None else None] for x in rows]}
               for i, k in enumerate(cand)]
-    ic0 = sum(cap_of(base).values())
-    if ic0 > 0:
-        series.append({"name": "투하자본 합계", "color": "f", "dash": True, "points": [[x["q"], _r1((sum(cap_of(x).values()) / ic0 - 1) * 100)] for x in rows]})
-    out = {"kind": "line", "title": f"자산별 변화율 — 최근 {len(H[-12:])}개 분기({base['q']} = 0%)" + (f" + 다음 {len(F)}개 분기 추정" if F else ""), "unit": "%", "series": series}
+    series.append({"name": "투하자본 합계", "color": "f", "dash": True, "points": [[x["q"], _r1(sum(cap_of(x).values()))] for x in rows]})
+    out = {"kind": "line", "title": f"자산별 잔액 — 최근 {len(H[-12:])}개 분기 분기말({cur}{unit})" + (f" + 다음 {len(F)}개 분기 추정" if F else ""), "unit": f"{cur}{unit}", "series": series}
     if F:
         out["est_from"] = F[0]["q"]
     return out
