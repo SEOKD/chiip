@@ -47,7 +47,7 @@ def _f(x):
 
 def size_band(mcap, c):
     if mcap is None:
-        return "미확인"
+        return "자료 없음"
     return "소형" if mcap <= c["size"]["small_usd"] else ("대형" if mcap >= c["size"]["large_usd"] else "중형")
 
 
@@ -237,13 +237,13 @@ def for_entity(eid):
 
 # ── 리포트 ──
 def _x(v, fmt):
-    return "미확인" if v is None else format(v, fmt)
+    return "자료 없음" if v is None else format(v, fmt)
 
 
 def summary_item(dp):
     r = classify(from_datapack(dp))
     if r["cat"] == "미확인":
-        return {"q": "피터 린치라면 어느 분류인가?", "a": "분류 미확인 — " + " ".join(r["why"]), "auto": True}
+        return {"q": "피터 린치라면 어느 분류인가?", "a": "분류 보류 — " + " ".join(r["why"]), "auto": True}
     e = r["expect"]
     a = (f"**{r['cat']}({r['en']}) · {r['size']}** — 기대 {e['return']}, 하방 {e['down']}, 위험 {e['risk']}. " + " · ".join(r["why"]) + "."
          + (" 10배 경로가 있는 분류다." if r["tenbagger"] else " 10배 경로가 없는 분류라 텐배거 후보로 보지 않는다.")
@@ -255,13 +255,13 @@ def section(dp):
     x = from_datapack(dp)
     r = classify(x)
     if r["cat"] == "미확인":
-        return {"h2": "피터 린치 분류", "blocks": [{"type": "p", "text": "분류 미확인 — " + " ".join(r["why"])}]}
+        return {"h2": "피터 린치 분류", "blocks": [{"type": "p", "text": "분류 보류 — " + " ".join(r["why"])}]}
     e = r["expect"]
     B = [{"type": "hl", "text": f"**{r['cat']}({r['en']}), {r['size']}.** 린치 표의 기대 수익 {e['return']}, 하방 {e['down']}, 위험 {e['risk']}. "
                                 + ("10배 경로가 있는 분류다(고성장주·회생주·경기순환주)." if r["tenbagger"] else "10배 경로가 없는 분류다 — 기대치를 그 분류에 맞춘다.")},
          {"type": "table", "title": "분류 근거 — 크기 먼저, 다음은 이야기 유형", "headers": ["항목", "값"],
           "rows": [["크기", f"{r['size']}(시가총액 {_x((x['mcap_usd'] or 0) / 1e9 if x['mcap_usd'] else None, ',.1f')}B$)"],
-                   ["장기 성장", f"{_x(x['growth'] * 100 if x['growth'] is not None else None, '.1f')}%({x.get('growth_basis') or '미확인'})"],
+                   ["장기 성장", f"{_x(x['growth'] * 100 if x['growth'] is not None else None, '.1f')}%({x.get('growth_basis') or '자료 없음'})"],
                    ["린치 비율((성장% + 배당%) ÷ P/E)", _x(r["lynch_ratio"], ".2f") + (" — 2 이상 매력, 1 미만 비싸다" if r["lynch_ratio"] is not None else "")],
                    ["PEG(P/E ÷ 성장%)", _x(r["peg"], ".2f") + (" — 1 적정, 0.5 매우 매력, 2 매우 불리" if r["peg"] is not None else "")],
                    ["근거", " · ".join(r["why"])], ["반대 근거", " · ".join(r["against"]) or "없음"]]},

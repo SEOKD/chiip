@@ -70,11 +70,11 @@ class TestSection(unittest.TestCase):
     def test_section_with_judgment(self):
         sec = gv.section(dict(DP, guru=guru()), None, wacc=0.10, c=CFG, liq=LIQ)
         self.assertEqual(sec["h2"], "구루 교차 점검")
-        self.assertIn("통과 4 · 미달 1 · 미확인 1", sec["blocks"][0]["text"])
+        self.assertIn("통과 4 · 미달 1", sec["blocks"][0]["text"])
         self.assertIn("가장 약한 관점은 5배 경로와 시장이 모르는 이유", sec["blocks"][0]["text"])
         boxes = next(b for b in sec["blocks"] if b["type"] == "boxes")["items"]
         self.assertEqual([b["title"] for b in boxes], [CFG["views"][k]["name"] for k in gv.ORDER])
-        self.assertEqual([b["tag"] for b in boxes], ["통과", "통과", "미확인", "통과", "통과", "미달"])
+        self.assertEqual([b["tag"] for b in boxes], ["통과", "통과", "판정 보류", "통과", "통과", "미달"])
         t = texts(sec)
         self.assertIn("매출 경로 FY2026→FY2028 연 30.0%", t)
         self.assertIn("ROIC 15.0% · 자본비용 10.0%", t)
@@ -92,18 +92,18 @@ class TestSection(unittest.TestCase):
     def test_section_without_judgment_shows_numbers_only(self):
         sec = gv.section(DP, None, wacc=None, c=CFG, liq=LIQ)
         t = texts(sec)
-        self.assertIn("판정은 미확인", sec["blocks"][0]["text"])
+        self.assertIn("판정은 아직 없다", sec["blocks"][0]["text"])
         boxes = next(b for b in sec["blocks"] if b["type"] == "boxes")["items"]
-        self.assertTrue(all(b["tag"] == "미확인" for b in boxes))
+        self.assertTrue(all(b["tag"] == "판정 보류" for b in boxes))
         self.assertIn("ROIC 15.0%", t)
         self.assertNotIn("· 자본비용", t)                             # 자본비용을 모르면 숫자 줄에 싣지 않는다
         self.assertNotIn("판정은 자체추론", t)
 
     def test_unknown_numbers_stay_unknown(self):
         t = texts(gv.section({}, None, c=CFG, liq=("미확인", "금리·신용 스프레드 자료 없음")))
-        self.assertIn("매출 경로 미확인", t)
-        self.assertIn("ROIC 미확인", t)
-        self.assertIn("2년 뒤 EPS 미확인", t)
+        self.assertIn("매출 경로 자료 없음", t)
+        self.assertIn("ROIC 자료 없음", t)
+        self.assertIn("2년 뒤 EPS 자료 없음", t)
 
     def test_asset_light_reinvestment_wording(self):
         dp = dict(DP, financials=dict(DP["financials"], capex_ttm=3))      # 설비투자 3 < 감가상각 4
@@ -147,14 +147,14 @@ class TestSummary(unittest.TestCase):
         self.assertEqual(s["q"], gv.Q)
         self.assertTrue(s["a"].startswith("**피터 린치 분류:**"))   # 린치는 구루 줄 안(2026-11-27)
         self.assertTrue(s["auto"])
-        self.assertIn("**통과 4 · 미달 1 · 미확인 1**", s["a"])
+        self.assertIn("**통과 4 · 미달 1**", s["a"])
         self.assertIn("판단 기간 7년, 그 안에 10배면 연 38.9%가 필요하다", s["a"])
         self.assertIn("가격이 성장을 이미 담았다. ", s["a"])              # 마침표가 겹치지 않는다
         self.assertNotIn("..", s["a"])
 
     def test_summary_without_judgment(self):
         s = gv.summary_item(DP, None, c=CFG, liq=LIQ)
-        self.assertIn("여섯 관점 판정 미확인", s["a"])
+        self.assertIn("여섯 관점 판정 전", s["a"])
         self.assertIn("ROIC 15.0%", s["a"])
 
 
