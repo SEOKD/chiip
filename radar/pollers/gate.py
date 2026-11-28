@@ -71,8 +71,26 @@ def watch_ids():
         ids = {u["id"] for u in (common.load_yaml("config/valuation.yaml") or {}).get("universe", [])}
         ids |= {u["id"] for u in (common.load_yaml("config/earnings_watch.yaml") or {}).get("extra") or []}
         ids |= set((common.load_yaml("config/entity_overrides.yaml") or {}).get("always_watch") or [])   # 실체 보정 파일의 상시 감시(2026-11-10 jp-sbg)
+        ids |= expanded_ids() - ids
         _CACHE["watch"] = ids
     return _CACHE["watch"]
+
+
+def expanded_ids():
+    """감시 확장(마스터 지시 2026-11-28 "감시 목록의 범위를 100% 이상 넓혀라", HPE 실적 누락 뒤) —
+    발굴 후보·커버리지·텐배거 시드(common.discovery_entities)와 TradingView 와치리스트 대응표 종목을 감시에 더한다.
+    config/earnings_watch.yaml watch_expand로 원천을 고른다(비우면 확장 끔)"""
+    if "expanded" not in _CACHE:
+        src = set((common.load_yaml("config/earnings_watch.yaml") or {}).get("watch_expand") or [])
+        ids = set()
+        if "discovery" in src:
+            ids |= {c for c, _, _ in common.discovery_entities()}
+        if "tradingview" in src:
+            import csv
+            with (common.ROOT / "config" / "tradingview_symbols.csv").open(encoding="utf-8", newline="") as fh:
+                ids |= {r["entity_id"] for r in csv.DictReader(fh) if r.get("entity_id")}
+        _CACHE["expanded"] = ids
+    return _CACHE["expanded"]
 
 
 def news_allowed(item):

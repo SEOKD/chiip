@@ -72,6 +72,15 @@ def watch_tickers():
     return ids
 
 
+def expanded_tickers():
+    """감시 확장 종목(gate.expanded_ids) 중 미국 티커 — sec_filings가 돌지 않는 종목이라 이 스캐너가 실적 8-K를 받는다"""
+    import csv
+    from . import gate
+    ids = gate.expanded_ids()
+    with (common.ROOT / "config" / "tradingview_symbols.csv").open(encoding="utf-8", newline="") as fh:
+        return {r["ticker"].upper() for r in csv.DictReader(fh) if r["entity_id"] in ids and r["tv_symbol"].split(":")[0] in ("NASDAQ", "NYSE", "AMEX", "NYSEARCA")}
+
+
 def public_float(cik):
     try:
         f = json.loads(common.http_get(FACTS.format(cik=cik), headers={"User-Agent": sec_filings._ua()}, timeout=40))
@@ -97,7 +106,7 @@ def scan(days=2):
         name, ticker, cik = parse_name((s.get("display_names") or [""])[0])
         if not ticker or ticker.upper() in watch:
             continue           # 감시 목록은 sec_filings 담당
-        seg = relevant(sic)
+        seg = relevant(sic) or ("감시 확장" if ticker.upper() in expanded_tickers() else "")   # 확장 감시 종목은 업종 코드와 무관(2026-11-28)
         if not seg:
             continue
         fl = public_float(cik)
