@@ -62,10 +62,9 @@ holdings:
     related: ["Figure AI", "Optimus", "Apptronik", "Boston Dynamics", "Unitree", "GXO"]
     kind: spac                              # 스팩 — 합병 대상 Agility Robotics(휴머노이드), 합병 후 티커 AGLT·회사명 Agility Robotics, Inc.
     since: 2026-11-03                       # 2026-10-30 종료 후 마스터 지시로 와치리스트 재등록
-    status: 종료
-    ended: 2026-11-20
-    end_reason: "알파 4.33 < 6.0 — 장부 자동 제외(마스터 지시 2026-11-20)"
+    status: 관심                    # 2026-11-29 마스터 지시 "관심 종목은 AGLT, VMI" — 재등록(옛 종료 2026-11-20 알파 4.33 < 6.0 자동 제외)
     pin: true                    # 마스터 직접 지정 유지(2026-11-17 마스터 지시 "pin 달아 유지" — 알파 6 미만이어도 자동 제외·표기 관문 예외)
+    master_watch: true            # 마스터 지정 관심 — 알파가 낮아도 장부가 빼지 않고 재점검(2026-11-29)
   - id: us-taco
     ticker: TACO
     name: Berto Acquisition Corp.
@@ -219,6 +218,193 @@ holdings:
     reentry: true
     added_by: earnings-sweep                 # 실적 발표 알파 점검 2026-10-01_2026-11-07 — 알파 7.2 ≥ 7.0
     alpha_floor: 7.0
+  - id: co-valmont
+    ticker: "VMI"
+    name: "Valmont Industries"
+    names: ["Valmont Industries"]
+    related: []
+    sub: power_infra
+    since: 2026-11-29
+    status: 관심
+    added_by: master                # 2026-11-29 마스터 지시 "관심 종목은 AGLT, VMI"
+    pin: true
+    master_watch: true            # 마스터 지정 관심 — 알파가 낮아도 장부가 빼지 않고 재점검(2026-11-29)
+  - id: co-ttm
+    ticker: "TTMI"
+    name: "TTM Technologies, Inc."
+    names: ["TTM Technologies, Inc."]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 7.3 · Buy · 업사이드 +25% · 손익비 1.7 (리포트 2026-11-08)
+  - id: co-daeduck
+    ticker: "353200"
+    name: "대덕전자"
+    names: ["대덕전자"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.7 · Buy · 업사이드 +77% · 손익비 20.2 (리포트 2026-11-01)
+  - id: co-broadcom
+    ticker: "AVGO"
+    name: "Broadcom Inc."
+    names: ["Broadcom Inc."]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.4 · Buy · 업사이드 +34% · 손익비 5.2 (리포트 2026-11-07)
+  - id: us-cohu
+    ticker: "COHU"
+    name: "Cohu"
+    names: ["Cohu"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.4 · Buy · 업사이드 +31% · 손익비 3.4 (리포트 2026-11-03)
+  - id: co-skhynix
+    ticker: "000660"
+    name: "SK하이닉스"
+    names: ["SK하이닉스"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.4 · Strong Buy · 업사이드 +63% · 손익비 4.1 (리포트 2026-11-02)
+  - id: co-coherent
+    ticker: "COHR"
+    name: "Coherent"
+    names: ["Coherent"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.4 · Buy · 업사이드 +25% · 손익비 6.7 (리포트 2026-11-13)
+  - id: us-psix
+    ticker: "PSIX"
+    name: "Power Solutions International, Inc."
+    names: ["Power Solutions International, Inc."]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.3 · Buy · 업사이드 +39% · 손익비 5.9 (리포트 2026-11-07)
+  - id: us-acmr
+    ticker: "ACMR"
+    name: "ACM Research"
+    names: ["ACM Research"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.3 · Buy · 업사이드 +20% · 손익비 2.3 (리포트 2026-11-13)
+  - id: co-doosan
+    ticker: "000150"
+    name: "두산"
+    names: ["두산"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.2 · Buy · 업사이드 +29% · 손익비 2.5 (리포트 2026-11-14)
+  - id: co-celestica
+    ticker: "CLS"
+    name: "Celestica"
+    names: ["Celestica"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.1 · Buy · 업사이드 +32% · 손익비 3.3 (리포트 2026-11-04)
+  - id: us-ceco
+    ticker: "CECO"
+    name: "CECO Environmental"
+    names: ["CECO Environmental"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 6.1 · Buy · 업사이드 +58% · 손익비 6.9 (리포트 2026-11-23)
+  - id: co-ftai
+    ticker: "FTAI"
+    name: "FTAI Aviation Ltd."
+    names: ["FTAI Aviation Ltd."]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.8 · Buy · 업사이드 +64% · 손익비 14.9 (리포트 2026-11-11)
+  - id: co-sandisk
+    ticker: "SNDK"
+    name: "SanDisk"
+    names: ["SanDisk"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.8 · Strong Buy · 업사이드 +62% · 손익비 52.4 (리포트 2026-11-10)
+  - id: jp-towa
+    ticker: "6315"
+    name: "TOWA"
+    names: ["TOWA"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.8 · Buy · 업사이드 +44% · 손익비 9.7 (리포트 2026-11-12)
+  - id: us-flex
+    ticker: "FLEX"
+    name: "Flex Ltd."
+    names: ["Flex Ltd."]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.8 · Buy · 업사이드 +25% · 손익비 2.4 (리포트 2026-11-12)
+  - id: us-fps
+    ticker: "FPS"
+    name: "Forgent Power Solutions"
+    names: ["Forgent Power Solutions"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.6 · Buy · 업사이드 +31% · 손익비 4.2 (리포트 2026-11-17)
+  - id: co-generac
+    ticker: "GNRC"
+    name: "Generac"
+    names: ["Generac"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.5 · Buy · 업사이드 +27% · 손익비 5.9 (리포트 2026-11-19)
+  - id: us-hnrg
+    ticker: "HNRG"
+    name: "Hallador Energy"
+    names: ["Hallador Energy"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.4 · Buy · 업사이드 +31% · 손익비 4.0 (리포트 2026-11-16)
+  - id: co-primoris
+    ticker: "PRIM"
+    name: "Primoris Services"
+    names: ["Primoris Services"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.4 · Buy · 업사이드 +24% · 손익비 5.4 (리포트 2026-11-14)
+  - id: us-riot
+    ticker: "RIOT"
+    name: "Riot Platforms"
+    names: ["Riot Platforms"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.4 · Buy · 업사이드 +48% · 손익비 17.2 (리포트 2026-11-06)
+  - id: us-bdc
+    ticker: "BDC"
+    name: "Belden"
+    names: ["Belden"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.4 · Buy · 업사이드 +26% · 손익비 9.7 (리포트 2026-11-20)
+  - id: co-oracle
+    ticker: "ORCL"
+    name: "Oracle"
+    names: ["Oracle"]
+    related: []
+    since: 2026-11-29
+    status: 관심
+    added_by: tenbagger-gate                 # Ten-bagger 관문(scripts/portfolio/tenbagger_gate.py) — 알파 5.2 · Buy · 업사이드 +31% · 손익비 10.6 (리포트 2026-11-02)
 
 # 날짜가 확정된 일정(1차 출처 있는 것만). 관문이 D-1·당일에 알린다. 치입이 실적일·IR 행사·투표일을 확인하면 여기에 추가한다.
 # time은 현지 시각과 KST를 함께. confirmed: false는 추정(알림에 '미확정' 표시).

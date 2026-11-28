@@ -48,7 +48,8 @@ def jload(p, default):
 def settings():
     a = yaml.safe_load((ROOT / "config" / "alpha.yaml").read_text(encoding="utf-8")) or {}
     w = yaml.safe_load((ROOT / "config" / "watchlist.yaml").read_text(encoding="utf-8")) or {}
-    return {"stale_days": int(a.get("stale_days", 14)), "alpha_min": float((w.get("add") or {}).get("alpha_min", 6.0))}
+    return {"stale_days": int(a.get("stale_days", 14)), "alpha_min": float((w.get("add") or {}).get("alpha_min", 6.0)),
+            "gate_alpha_min": float((w.get("tenbagger_gate") or {}).get("alpha_min", 5.0))}
 
 
 def next_earnings(today):
@@ -77,13 +78,16 @@ def judge(holdings, alpha_rows, calls, killed, cfg, today, earn=None):
                "pin": bool(h.get("pin")), "alpha": tot, "delta": r.get("delta"), "scored_on": so or None, "age": age,
                "grade": c.get("grade_now"), "upside": c.get("upside"), "next_earnings": earn.get((h.get("ticker") or "").upper())}
         fresh = tot is not None and age is not None and age <= cfg["stale_days"]
-        low = fresh and tot < cfg["alpha_min"] - 1e-9
+        floor = cfg["gate_alpha_min"] if h.get("added_by") == "tenbagger-gate" else cfg["alpha_min"]   # Ten-bagger 관문 편입분은 관문 문턱 5.0(마스터 지시 2026-11-29)
+        low = fresh and tot < floor - 1e-9
         if h["status"] == "관심" and killed.get(h["id"]):
             row.update(verdict="제외", reason="킬 조건 발동")
         elif not fresh:
             row.update(verdict="재채점", reason="알파 없음" if tot is None else f"알파 {age}일 전 산정(기준 {cfg['stale_days']}일)")
+        elif h["status"] == "관심" and low and h.get("master_watch"):   # 마스터 지정 관심(2026-11-29 "관심 종목은 AGLT, VMI")은 빼지 않고 재점검
+            row.update(verdict="재점검", reason=f"마스터 지정 관심 · 알파 {tot:.2f} < {floor:.1f} — 투자 논리·킬 조건 점검")
         elif h["status"] == "관심" and low:
-            row.update(verdict="제외", reason=f"알파 {tot:.2f} < {cfg['alpha_min']:.1f}")
+            row.update(verdict="제외", reason=f"알파 {tot:.2f} < {floor:.1f}")
         elif h["status"] == "보유" and low:
             row.update(verdict="재점검", reason=f"보유 · 알파 {tot:.2f} < {cfg['alpha_min']:.1f} — 투자 논리·킬 조건 점검")
         else:
