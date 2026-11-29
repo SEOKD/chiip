@@ -1,0 +1,78 @@
+id: co-nrg
+name: NRG Energy
+ticker: NRG
+unit: B$
+unit_usd: 1000000000
+industry: power_ipp
+region_mix:
+  US: 0.97
+  ROW: 0.03
+tax: 0.21
+horizon: 10
+as_of: '2026-11-11'
+market:
+  date: '2026-11-11'
+  price: 97.11
+  shares: 0.20998
+  net_debt: 22.98
+  source: 가격 = 2026-11-10 종가 $97.11, 주식 수 209,982,924주, 현금 $0.148B·차입 $23.13B(Easyconomics company_profile(yfinance) 2026-11-11)
+    — 10-Q 대조 전(근거 약함). $4B 자산 매각·자사주 $3B는 미반영
+rev0: 34.96
+ic0: 27.6
+scenarios:
+  base:
+    prob: 0.45
+    growth:
+      start: 0.05
+      end: 0.025
+      decay: 0.4
+    margin:
+      m0: 0.11
+      target: 0.12
+      year_target: 3
+      lr: 0.11
+      lam: 0.35
+    s2c: 1.3
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.08
+      end: 0.03
+      decay: 0.4
+    margin:
+      m0: 0.11
+      target: 0.14
+      year_target: 3
+      lr: 0.12
+      lam: 0.25
+    s2c: 1.5
+  bear:
+    prob: 0.3
+    growth:
+      start: 0.0
+      end: 0.02
+      decay: 0.4
+    margin:
+      m0: 0.11
+      target: 0.09
+      year_target: 3
+      lr: 0.1
+      lam: 0.5
+    s2c: 1.1
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+notes:
+- '작성 2026-11-11(chiip-valuation-queue-2): 3Q 실적 8-K(11/9) — 조정 EPS $4.68, 조정 EBITDA $2,013M, 2026 가이던스 재확인, 2027 조정 EPS $8.05~10.05·EBITDA
+  $5.5~6.0B 개시, 가스 발전 6곳(4.9GW) $4B 매각, 자사주 $3B(2026~27)'
+- rev0 = TTM 매출 $34.96B(yfinance). 1년차 +5%(2027 EBITDA 가이던스 중간 $5.75B, 2026 중간 $5.575B 대비 +3% + 소매 성장, 근거 약함). 매각 효과는 가이던스에
+  미반영이라 동인에도 미반영
+- 영업이익률 11%(TTM 11.6%) → 기본 12%. 컨센서스 미입력
+- ic0 = 차입 $23.1B + 자기자본 약 $4.6B(P/B 4.41 역산) − 현금 ≈ $27.6B
+- '확률: 약세 0.3(AI 전력 프리미엄 소멸·가스 가격), 강세 0.25(하이퍼스케일러 장기 계약) — 내러티브 knowledge/narratives/companies/co-nrg.md(소멸)'
+evidence:
+- https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm
+- Easyconomics company_profile(yfinance) 2026-11-11
+- knowledge/narratives/companies/co-nrg.md
