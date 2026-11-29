@@ -171,10 +171,27 @@ def offered(now=None, hours=6):
     common.save_state(STATE, st)
 
 
+DISCONNECT = re.compile(r"needs_auth|미연결|연결 끊|끊김|세션에 없|목록에 없|not connected|disconnected|unauthori[sz]ed|401", re.I)
+
+
 def report(channel, error, now=None):
-    """모델이 MCP 장애를 만났을 때 — Fiscal.ai·Zacks·Easyconomics는 스크립트가 직접 부르지 못해 모델이 알린다"""
+    """모델이 MCP 장애를 만났을 때 — Fiscal.ai·Zacks·Easyconomics는 스크립트가 직접 부르지 못해 모델이 알린다.
+    커넥터 연결이 끊긴 장애(로그인 만료 등)는 모델도 고칠 수 없으니 기다리지 않고 바로 개인 텔레그램 1통(하루 한 번)
+    (마스터 지시 2026-11-29 — Fiscal.ai가 끊긴 채 Analysis 12·18시가 0건으로 지나갔고, 알림은 '재실행 거부'뿐이었다)"""
+    now = now or common.now_kst()
     st = common.load_state(STATE, {})
-    st.setdefault("reported", {})[channel] = {"at": common.iso(now or common.now_kst()), "error": str(error)[:240]}
+    st.setdefault("reported", {})[channel] = {"at": common.iso(now), "error": str(error)[:240]}
+    if DISCONNECT.search(str(error)):
+        day = now.date().isoformat()
+        sent = st.setdefault("disconnect_told", {})
+        if sent.get(channel) != day:
+            import notify
+            try:
+                notify.send(f"Chiip 커넥터 연결 끊김: {channel}\n- 내용: {str(error)[:160]}\n- 할 일: claude.ai 설정 → Connectors에서 다시 로그인·켜기"
+                            "\n- 그동안: 이 커넥터가 꼭 필요한 회차(Analysis 등)는 0건으로 지나간다", "P1")
+                sent[channel] = day
+            except Exception:
+                pass
     common.save_state(STATE, st)
 
 

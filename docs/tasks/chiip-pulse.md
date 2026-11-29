@@ -9,6 +9,8 @@
 
 ## 지시문
 
+**커넥터 사전 점검(맨 먼저, 2026-11-29 마스터 지시 — Fiscal.ai가 끊긴 채 Analysis 12·18시가 0건으로 지나감):** `mcp__ccd_connectors__session_connectors_status`로 Fiscal.ai·TradingView·Easyconomics 상태를 본다. `failed`면 `mcp__ccd_connectors__reconnect_session_connector`로 다시 붙이고 다음 턴에 상태를 다시 본다. `needs_auth`이거나 목록에 아예 없으면 고칠 수 없는 장애다 — 곧바로 `py radar/self_heal.py --report fiscal "needs_auth: 커넥터 목록에 없음 — <회차>"`(개인 텔레그램 즉시 1통, 하루 한 번)를 남기고, 그 커넥터가 꼭 필요한 일만 미루고 나머지(시세·자료 수집)는 그대로 한다.
+
 **노션 자료 참조(필수, 마스터 지시 2026-11-01):** `docs/channels/notion.md` '노션 자료실'대로 한다. 판단 건의 종목마다 `--need`를 돌려 이미 있는 요지를 읽는다. 5분 주기를 지키기 위해 색인 갱신과 새 요지 작성은 하지 않는다.
 
 
