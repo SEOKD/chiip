@@ -89,6 +89,8 @@ def brand(text):
     text = re.sub(r"\A([^\n]*?)칼럼", r"\1해설", text)
     for ko, en in LABELS:
         text = text.replace(ko, en)
+    # Pulse 피드는 '[Chiip Pulse]' 머리표 없이 제목만(마스터 지시 2026-11-29 "Chiip Pulse로 제공하는 모든 텔레그램 피드에 [Chiip Pulse]를 빼고 제목만")
+    text = re.sub(r"(?m)^([ \t>*]*)(?:\[Chiip Pulse[^\]\n]*\][ \t]*|Chiip Pulse\s*(?:[·—–:|-]\s*)?(?=\S))", r"\1", text).lstrip("\n")
     return readable(code_gloss(money_units(LEVEL_WORD_RE.sub("", LEVEL_TAG_RE.sub("", text)))))   # 금액 $25B·$M·$T(마스터 지시 2026-10-29, radar/units.py)
 
 

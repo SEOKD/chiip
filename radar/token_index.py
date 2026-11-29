@@ -153,8 +153,8 @@ def chart(path=PNG):
     doc = pymupdf.open()
     page = doc.new_page(width=720, height=420)
     page.draw_rect(page.rect, color=None, fill=(1, 1, 1))
-    _txt(page, (36, 34), "LLM 토큰 가격 지수 YTD(Silicon Data SDLLMTK)", 15, (0.05, 0.05, 0.05))
-    _txt(page, (36, 52), f"혼합 추론 토큰 가격 지수 · {YTD_START} ~ {rs[-1]['date'] if rs else ''}", 8.5, (0.4, 0.4, 0.4))
+    _txt(page, (36, 34), "LLM 토큰 가격 지수", 15, (0.05, 0.05, 0.05))
+    _txt(page, (36, 52), f"USD/100만 토큰 · {YTD_START} ~ {rs[-1]['date'] if rs else ''}", 8.5, (0.4, 0.4, 0.4))
     x0, y0, x1, y1 = 60, 80, 640, 360
     ys = [r["value"] for r in rs + ap]
     step = _nice(max(max(ys) - min(ys), 0.2) / 5)
@@ -179,26 +179,34 @@ def chart(path=PNG):
         page.draw_circle((X(r["date"]), Y(r["value"])), 2.6, color=red, fill=red)
         _txt(page, (X(r["date"]) + 6, Y(r["value"]) + 3), f"{r['value']:.4f}", 8, red)
     page.draw_line((x0, 382), (x0 + 22, 382), color=(0.6, 0.6, 0.6), width=1.2, dashes="[3 2] 0")
-    _txt(page, (x0 + 28, 385), "1/1~11/19 판독 근사(마스터 제공 그래프 눈금 판독, 실측 아님)", 7.5, (0.4, 0.4, 0.4))
-    page.draw_line((x0 + 300, 382), (x0 + 322, 382), color=red, width=1.8)
-    _txt(page, (x0 + 328, 385), "Chiip 수집(11/22부터, 공개 헤드라인 값 하루 1점)", 7.5, (0.4, 0.4, 0.4))
-    _txt(page, (36, 408), "자료: Silicon Data LLM Token Expenditure Index 공개 페이지 헤드라인 값 인용(데이터셋·API 미사용)", 7, (0.5, 0.5, 0.5))
+    _txt(page, (x0 + 28, 385), "근사값", 7.5, (0.4, 0.4, 0.4))
+    _txt(page, (36, 408), "자료: Silicon Data", 7, (0.5, 0.5, 0.5))
     page.get_pixmap(dpi=150).save(str(path))
     return path
 
 
 def caption(s, read):
-    pct = lambda x: f"{x:+.1%}" if x is not None else "비교 불가(쌓인 지 1주 미만)"   # noqa: E731
-    lines = [f"[Chiip Pulse] LLM 토큰 가격 지수 — {s['last']} {s['value']:.4f}",
-             f"■ 전주 대비 {pct(s['wow'])}" + (f"({s['wow_base']} 대비)" if s.get("wow_base") else ""),
-             f"■ 개방형 모델 {s.get('open') or '-'} · 독점형 모델 {s.get('proprietary') or '-'}",
-             f"■ 연초 대비 {pct(s['ytd'])}(1/1 판독 근사 {s['ytd_base']:.2f} 기준)" if s.get("ytd") is not None else "",
-             *([f"■ 추적 이후 고점 {s['peak']:.4f}({s['peak_date']}) 대비 {pct(s['from_peak'])}"] if s.get("n", 0) >= 5 else [])]
+    """마스터 양식(2026-11-29): 제목 + ■ 전주 대비 · ■ 지난 12개월간 · ■ 전고점 대비. 비교 기준은 근사값(1/1~11/19) + 수집값을 이은 한 계열"""
+    pct = lambda x: f"{x:+.1%}" if x is not None else "비교 불가"   # noqa: E731
+    lines = ["LLM 토큰 가격 지수",
+             f"■ 전주 대비 {pct(s.get('wow'))}",
+             f"■ 지난 12개월간 {pct(s.get('y12'))}",
+             f"■ 전고점 대비 {pct(s.get('dd'))}"]
     if read:
         lines += ["", read.strip()]
-    lines += ["", "■ 자료: Silicon Data LLM Token Expenditure Index(SDLLMTK) 공개 헤드라인 값 — 혼합 추론 토큰 가격(USD/100만 토큰 정규화)"]
     text = "\n".join(lines)
     return text if len(text) <= 1000 else text[:997] + "…"
+
+
+def long_stats(s):
+    """근사값 + 수집값을 이은 계열로 12개월 변화·전고점 대비 — 12개월 전 점이 없으면 가장 오래된 점(1/1 근사값) 기준"""
+    seq = sorted({r["date"]: r["value"] for r in approx_rows() + rows()}.items())
+    if not seq or not s.get("value"):
+        return s
+    cut = (date.fromisoformat(s["last"]) - timedelta(days=365)).isoformat()
+    base = next(((d, v) for d, v in seq if d >= cut), seq[0])
+    peak = max(seq, key=lambda x: x[1])
+    return {**s, "y12": round(s["value"] / base[1] - 1, 4), "y12_base": base[0], "dd": round(s["value"] / peak[1] - 1, 4), "dd_peak": peak}
 
 
 def send(path, now=None):
@@ -210,7 +218,7 @@ def send(path, now=None):
         return False
     read = json.loads(Path(path).read_text(encoding="utf-8")).get("read", "") if path else ""
     # 쌓인 점이 3개 미만이면 그림 없이 글만(점 하나짜리 그림은 뜻이 없다)
-    ok = notify.send_photo(chart(), caption(s, read), "P2")   # YTD 그림(판독 근사 + 수집값, 2026-11-22 마스터 지시)
+    ok = notify.send_photo(chart(), caption(long_stats(s), read), "P2")   # YTD 그림(판독 근사 + 수집값, 2026-11-22 마스터 지시)
     if ok:
         st = common.load_state(STATE, {})
         st["sent_week"] = week_key(now)

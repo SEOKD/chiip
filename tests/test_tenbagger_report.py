@@ -45,7 +45,7 @@ class TestRender(unittest.TestCase):
         self.assertIn("Chiip View", h)
         sys.path.insert(0, str(ROOT / "radar"))
         import notify
-        self.assertEqual(notify.brand("[치입 펄스 16:04] 치입은"), "[Chiip Pulse 16:04] Chiip은")
+        self.assertEqual(notify.brand("[치입 펄스 16:04] 치입은"), "Chiip은")
 
     def test_required_fields(self):
         d = self.base()
