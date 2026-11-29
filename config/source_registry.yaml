@@ -1315,6 +1315,7 @@
   entry: poll
   method: api
   endpoint_doc: "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+  endpoint_live: "https://mops.twse.com.tw/mops/api/t05st02"   # 당일 실시간(2026-11-29 마스터 승인 — OpenAPI 지연 11~23시간). 감시 종목만 상세 조회
   auth: none
   scope: [글로벌]
   interval_min: 30

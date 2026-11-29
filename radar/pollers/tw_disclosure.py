@@ -2,6 +2,8 @@
 
 TWSE OpenAPI 上市公司每日重大訊息(t187ap04_L, 공식 공개 API)에서 config/discovery.yaml·config/coverage.yaml의 대만 종목만 거른다.
 회사가 직접 낸 공시라 '원문'이다(event_gate의 1차 자료). 월매출은 src-twse-monthly가 따로 받는다.
+MOPS 當日重大訊息(mops.twse.com.tw/mops/api/t05st02, 새 사이트의 화면 API)를 먼저 본다 — OpenAPI는 하루 두 번 몰아 갱신해
+11~23시간 늦었다(3135 법설회 공고 11.5시간, 마스터 승인 2026-11-29). 같은 공시는 uid로 한 번만 낸다.
 TPEx(上櫃) 종목은 mopsfin_t187ap04_O(같은 모양, 필드 이름만 영문)로 받는다(2026-11-07). 이사회 재무보고 승인 공고(第31款)는
 대만 공시 재무 감시 목록 전체(tw_financials.universe)에서 누계 숫자를 뽑아 tw_financials에 넘긴다 — 재무제표 표보다 며칠 먼저 나온다.
 
@@ -89,18 +91,65 @@ def update_profile(code, name, conf, announced):
     return p
 
 
+MOPS = "https://mops.twse.com.tw/mops/api/"
+
+
+def _mops(api, body):
+    import json
+    return _post(MOPS + api, body)
+
+
+def _post(url, body):
+    import json
+    import urllib.request
+    req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return json.loads(r.read())
+
+
+def mops_rows(codes):
+    """MOPS 當日重大訊息(t05st02) → OpenAPI와 같은 키의 행. 저녁 공시는 다음 날짜 목록에 들어가 오늘·내일을 본다.
+    說明(본문)은 감시 종목만 상세(t05st02_detail)로 받는다 — 하루 몇 건(2026-11-29 마스터 승인)"""
+    import time
+    from datetime import timedelta
+    out, now = [], datetime.now(common.KST)
+    for d in (now, now + timedelta(days=1)):
+        res = _post(MOPS + "t05st02", {"year": str(d.year - 1911), "month": str(d.month), "day": str(d.day)})
+        for row in ((res.get("result") or {}).get("data") or []):
+            date, tm, code, name, subj, meta = row[:6]
+            code = str(code).strip()
+            r = {"公司代號": code, "公司名稱": name, "主旨": subj, "發言日期": date.replace("/", ""), "發言時間": str(int(tm.replace(":", ""))), "說明": ""}
+            if code in codes:
+                try:
+                    det = _post(MOPS + "t05st02_detail", (meta or {}).get("parameters") or {})
+                    r["說明"] = ((det.get("result") or {}).get("data") or [[""] * 10])[0][9]
+                except Exception:
+                    pass
+                time.sleep(0.5)
+            out.append(r)
+        time.sleep(0.5)
+    return out
+
+
 def poll(env=None):
     import json
     from pollers import tw_financials
     codes, fin = tw_codes(), tw_financials.universe()
     items = []
+    seen = set()
+    sources = []
     for market, api in APIS.items():
         try:
-            rows = json.loads(common.http_get(api, timeout=30))
+            sources.append((market, api, json.loads(common.http_get(api, timeout=30))))
         except Exception:
             if market == "twse":
                 raise
             continue   # TPEx가 막혀도 TWSE 항목은 낸다
+    try:   # MOPS 당일 重大訊息 — OpenAPI는 하루 두 번 몰아 갱신해 11~23시간 늦다(마스터 승인 2026-11-29)
+        sources.insert(0, ("mops", API, mops_rows(codes)))
+    except Exception as exc:
+        print("MOPS 당일 공시 실패:", type(exc).__name__)
+    for market, api, rows in sources:
         for r in rows:
             code = str(r.get("公司代號") or r.get("SecuritiesCompanyCode") or "").strip()
             if code not in codes and code not in fin:
@@ -116,7 +165,10 @@ def poll(env=None):
             c = codes[code]
             title = f"{local or c.get('name')}({code}) 重大訊息: {subj}"
             uid = hashlib.sha1(f"{code}|{r.get('發言日期')}|{r.get('發言時間')}|{subj}".encode()).hexdigest()[:16]
-            extra = {"entities_matched": [c["id"]], "publisher": "TWSE 重大訊息" if market == "twse" else "TPEx 重大訊息"}
+            if uid in seen:
+                continue   # MOPS에서 먼저 받은 건은 OpenAPI 중복을 건너뛴다(같은 uid)
+            seen.add(uid)
+            extra = {"entities_matched": [c["id"]], "publisher": {"twse": "TWSE 重大訊息", "mops": "MOPS 當日重大訊息"}.get(market, "TPEx 重大訊息")}
             if CONF_RE.search(subj):   # 召開法人說明會 — 법설회 확보 절차 시작점(펄스 ⑥, 등급은 모델이 확보 후 부여)
                 conf = parse_conference(f"{subj} {r.get('說明', '')}")
                 update_profile(code, c.get("name"), conf, when)
