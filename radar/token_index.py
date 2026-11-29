@@ -154,7 +154,7 @@ def chart(path=PNG):
     page = doc.new_page(width=720, height=420)
     page.draw_rect(page.rect, color=None, fill=(1, 1, 1))
     _txt(page, (36, 34), "LLM 토큰 가격 지수", 15, (0.05, 0.05, 0.05))
-    _txt(page, (36, 52), f"USD/100만 토큰 · {YTD_START} ~ {rs[-1]['date'] if rs else ''}", 8.5, (0.4, 0.4, 0.4))
+    _txt(page, (36, 52), f"USD/100만 토큰 · 최신 {rs[-1]['date'] if rs else ''}", 8.5, (0.4, 0.4, 0.4))
     x0, y0, x1, y1 = 60, 80, 640, 360
     ys = [r["value"] for r in rs + ap]
     step = _nice(max(max(ys) - min(ys), 0.2) / 5)
@@ -170,17 +170,15 @@ def chart(path=PNG):
         dm = date(d0.year, m, 1)
         if dm <= d1:
             _txt(page, (X(dm.isoformat()) - 6, y1 + 14), f"{m}월", 7, (0.45, 0.45, 0.45))
-    for a, b in zip(ap, ap[1:]):
-        page.draw_line((X(a["date"]), Y(a["value"])), (X(b["date"]), Y(b["value"])), color=(0.6, 0.6, 0.6), width=1.2, dashes="[3 2] 0")
     red = (0.85, 0.15, 0.2)
-    for a, b in zip(rs, rs[1:]):
-        page.draw_line((X(a["date"]), Y(a["value"])), (X(b["date"]), Y(b["value"])), color=red, width=1.8)
-    for r in rs[-1:]:
-        page.draw_circle((X(r["date"]), Y(r["value"])), 2.6, color=red, fill=red)
-        _txt(page, (X(r["date"]) + 6, Y(r["value"]) + 3), f"{r['value']:.4f}", 8, red)
-    page.draw_line((x0, 382), (x0 + 22, 382), color=(0.6, 0.6, 0.6), width=1.2, dashes="[3 2] 0")
-    _txt(page, (x0 + 28, 385), "근사값", 7.5, (0.4, 0.4, 0.4))
-    _txt(page, (36, 408), "자료: Silicon Data", 7, (0.5, 0.5, 0.5))
+    seq = sorted({r["date"]: r["value"] for r in ap + rs}.items())   # 근사값과 수집값을 한 계열 실선으로(마스터 지시 2026-11-29)
+    for (da, va), (db, vb) in zip(seq, seq[1:]):
+        page.draw_line((X(da), Y(va)), (X(db), Y(vb)), color=red, width=1.6)
+    if seq:
+        d, v = seq[-1]
+        page.draw_circle((X(d), Y(v)), 2.6, color=red, fill=red)
+        _txt(page, (X(d) + 6, Y(v) + 3), f"{v:.4f}", 8, red)
+    _txt(page, (36, 408), "자료: Silicon Data · 개방형 모델 200개 이상, 독점형 모델 120개 이상 모델을 추적", 7, (0.5, 0.5, 0.5))
     page.get_pixmap(dpi=150).save(str(path))
     return path
 
