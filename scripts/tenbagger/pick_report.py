@@ -28,6 +28,8 @@ LOG = ROOT / "outputs" / "tenbagger" / "reports" / "log.csv"
 QUEUE = ROOT / "knowledge" / "models" / "tenbagger" / "report_queue.txt"
 FIELDS = ["date", "id", "ticker", "html", "view"]
 REPEAT_DAYS = 30
+MIN_UPSIDE = 0.10    # 업사이드 +10% 미만 종목은 Analysis로 다루지 않는다(마스터 지시 2026-11-29 "업사이드가 +10% 이상인 종목만 다뤄라") — 마스터 요청 대기열은 예외
+UPSIDE_DAYS = 120    # 등급 원장의 지난 업사이드를 이 기간까지 믿는다(그 뒤 종가로 다시 환산)
 REPEAT_MIN_DAYS = 7    # 주중 매시간 회차에서 후보가 바닥났을 때만 — 이보다 짧으면 같은 내용 반복이다
 
 
@@ -39,6 +41,40 @@ def recent(today, days=REPEAT_DAYS):
         rows = [r for r in csv.DictReader(f) if r["date"] >= cut]
     import report_request   # 마스터 요청 리포트(Pulse가 씀, 정기 순번에는 안 셈)도 30일 재선정 금지에는 넣는다(2026-11-15)
     return {r["id"] for r in rows} | {r["ticker"] for r in rows if r.get("ticker")} | report_request.recent_ids(cut)
+
+
+def low_upside(today, uni):
+    """지난 리포트 목표주가 기준 지금 업사이드가 MIN_UPSIDE 미만인 id·티커 — 고르기 전에 거른다(2026-11-29).
+    목표주가 = 원장 가격 × (1 + 업사이드), 지금 가격 = knowledge/models/valuation/prices/<id>.csv 마지막 종가(없으면 원장 업사이드 그대로)"""
+    led = ROOT / "knowledge" / "models" / "tenbagger" / "rating_ledger.csv"
+    if not led.exists():
+        return set()
+    cut = (today - timedelta(days=UPSIDE_DAYS)).isoformat()
+    last = {}
+    with led.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r.get("date", "") >= cut and r.get("upside") not in (None, ""):
+                last[r["ticker"]] = r
+    ids = {}
+    for k, u in uni.items():
+        ids.setdefault(str(u.get("ticker") or ""), k)
+    out = set()
+    for tk, r in last.items():
+        up = float(r["upside"])
+        eid = ids.get(tk)
+        try:
+            px0 = float(r.get("price") or 0)
+            pf = ROOT / "knowledge" / "models" / "valuation" / "prices" / f"{eid}.csv"
+            if px0 > 0 and eid and pf.exists():
+                rows = [x for x in pf.read_text(encoding="utf-8").splitlines()[1:] if x.strip()]
+                px = float(rows[-1].split(",")[1]) if rows else 0
+                if px > 0:
+                    up = px0 * (1 + up) / px - 1
+        except (ValueError, IndexError):
+            pass
+        if up < MIN_UPSIDE:
+            out |= {tk} | ({eid} if eid else set())
+    return out
 
 
 def _universe():
@@ -112,7 +148,7 @@ def non_ai_turn(today):
 BLOCKED = ROOT / "outputs" / "tenbagger" / "reports" / "blocked.json"
 BLOCK_HOURS = 20   # 막힌 종목은 이만큼 건너뛰고 다음 후보로 — 같은 날 남은 회차가 같은 종목에서 다시 멈추지 않게
 # 다음 실적 시즌 전에는 풀리지 않는 사유는 길게 건너뛴다(2026-11-19 22시: 이오테크닉스가 11/16·11/19 두 번 '어닝콜 스크립트 없음'으로 회차를 날렸다)
-BLOCK_LONG = {"어닝콜 스크립트": 24 * 45, "Fiscal.ai에 없": 24 * 45, "Company not found": 24 * 45}   # Fiscal 미수록(OTC 등)도 다음 시즌까지(2026-11-20 Netlist)
+BLOCK_LONG = {"업사이드": 24 * 14, "어닝콜 스크립트": 24 * 45, "Fiscal.ai에 없": 24 * 45, "Company not found": 24 * 45}   # Fiscal 미수록(OTC 등)도 다음 시즌까지(2026-11-20 Netlist)
 
 
 def kr_no_script(k, uni):
@@ -160,6 +196,7 @@ def pick(today=None):
             hit = uni.get(key) or next((u for u in uni.values() if (u.get("ticker") or "").upper() == key.upper()), None)
             base = hit or {"id": f"us-{key.lower()}" if key.isalpha() and q["mode"] else key, "name": key, "ticker": key}
             return {**base, "reason": "마스터 요청 대기열", **({"mode": q["mode"], "note": q["note"]} if q["mode"] else {})}
+    done = done | low_upside(today, uni)   # 업사이드 +10% 미만은 대기열 밖에서 고르지 않는다(2026-11-29)
     hit = notion_pick(today, uni)
     if hit:
         return hit

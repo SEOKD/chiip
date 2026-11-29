@@ -12,6 +12,8 @@
 
 **커넥터 사전 점검(맨 먼저, 2026-11-29 마스터 지시 — Fiscal.ai가 끊긴 채 Analysis 12·18시가 0건으로 지나감):** `mcp__ccd_connectors__session_connectors_status`로 Fiscal.ai·TradingView·Easyconomics 상태를 본다. `failed`면 `mcp__ccd_connectors__reconnect_session_connector`로 다시 붙이고 다음 턴에 상태를 다시 본다. `needs_auth`이거나 목록에 아예 없으면 고칠 수 없는 장애다 — 곧바로 `py radar/self_heal.py --report fiscal "needs_auth: 커넥터 목록에 없음 — <회차>"`(개인 텔레그램 즉시 1통, 하루 한 번)를 남기고, 그 커넥터가 꼭 필요한 일만 미루고 나머지(시세·자료 수집)는 그대로 한다.
 
+**업사이드 +10% 관문(2026-11-29 마스터 지시 "요새 Upside가 -%인 종목을 많이 Analysis로 다룬다. 업사이드가 +10% 이상인 종목만 다뤄라"):** `pick_report.py`는 대기열 밖 후보 중 등급 원장(rating_ledger.csv, 120일)의 목표주가를 지금 종가로 환산한 업사이드가 +10% 미만인 종목을 고르지 않는다. 새로 계산한 목표주가의 업사이드가 +10% 미만이면 `v2_to_report --merge`가 멈추고 그 종목을 14일 건너뜀으로 기록한다 — 발행(렌더·노션·텔레그램·`--done`)하지 말고 같은 회차에서 `pick_report.py`로 다음 종목을 받는다(한 회차 세 종목까지). 마스터 요청 대기열·마스터 지정 종목만 `--any-upside`로 넘는다.
+
 **마스터 지정 종목(2026-11-08):** 회차를 시작할 때 `radar/state/analysis_pick.json`이 있고 `used`가 false이며 `for`("YYYY-MM-DD HH", KST)가 이 회차의 날짜·시와 같으면, 종목 선정을 건너뛰고 그 종목으로 쓴다(`note`를 따른다). 리포트를 낸 뒤 `used: true`로 바꾼다.
 
 공개 텔레그램 채널(2026-11-01 마스터 지시): 고른 종목마다 `py radar/pollers/tg_channels.py --about <이름 티커>`를 돌려 내러티브·리테일 재료로 참조한다. 채널 글은 시장 반응의 증거이고 사실이 아니다(`docs/channels/telegram.md`).

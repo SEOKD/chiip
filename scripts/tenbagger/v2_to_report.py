@@ -331,6 +331,7 @@ def main(argv):
     ap.add_argument("--out")
     ap.add_argument("--draws", type=int, default=3000)
     ap.add_argument("--legacy", action="store_true", help="datapack에 narrative.lead·ladder가 없는 옛 리포트 정정용")
+    ap.add_argument("--any-upside", action="store_true", help="마스터 요청 대기열·마스터 지정 종목만 — 업사이드 +10% 관문을 건너뛴다")
     a = ap.parse_args(argv)
     sec, r = build(a.entity, a.draws)
     esec = earnings_section(a.entity, r)
@@ -386,6 +387,12 @@ def main(argv):
             p.write_text(json.dumps(report_html.clean_vendor(d), ensure_ascii=False, indent=1), encoding="utf-8")
             v = d["verdict"]
             print(f"[양식 3] {p} · 구매 등급 {v['rating']} · 업사이드 {v['upside']:+.0%} · 다운사이드 {v['downside']:+.0%} · 손익비 {v['rr']:.1f} · 선정 멀티플 {sel['value']:.1f}배")
+            import pick_report   # 업사이드 +10% 미만은 발행하지 않는다(마스터 지시 2026-11-29 "업사이드가 +10% 이상인 종목만 다뤄라")
+            if not a.any_upside and not a.legacy and v.get("upside") is not None and float(v["upside"]) < pick_report.MIN_UPSIDE:
+                why = f"업사이드 {float(v['upside']):+.1%} < +{pick_report.MIN_UPSIDE:.0%}"
+                pick_report.block(a.entity, why)
+                raise SystemExit(f"[업사이드 관문] {why} — 발행하지 않는다(렌더·노션·텔레그램·--done 금지). 14일 건너뜀으로 기록했다. "
+                                 "같은 회차에서 py scripts/tenbagger/pick_report.py 로 다음 종목을 받아 쓴다(한 회차 세 종목까지).")
             return 0
         d["sections"] = [s for s in d.get("sections") or [] if not _strip_no(s.get("h2")).startswith(("밸류에이션 — 맥킨지", "어닝콜 변화·컨센서스") + EXTRA_H2)]
         idx = next((i for i, s in enumerate(d["sections"]) if "시나리오" in s.get("h2", "")), len(d["sections"]))
