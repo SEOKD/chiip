@@ -1,43 +1,40 @@
 {
- "as_of": "2026-11-22T03:40:42+09:00",
- "day": "2026-11-22",
+ "as_of": "2026-11-29T07:11:26+09:00",
+ "day": "2026-11-29",
  "rising": {
   "apple": [
    {
     "source": "apple",
     "country": "us",
     "feed": "top-free",
-    "rank": 6,
+    "rank": 2,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Quince: Luxury Essentials",
-    "artist": "Lastbrand Inc",
+    "name": "Trump Accounts: Official App",
+    "artist": "U.S. Department of the Treasury",
     "issuer": null
    },
    {
     "source": "apple",
     "country": "us",
     "feed": "top-free",
-    "rank": 7,
+    "rank": 15,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Google Home",
-    "artist": "Google",
+    "name": "Lowe's Home Improvement",
+    "artist": "Lowe's Companies, Inc.",
     "issuer": null
    },
    {
     "source": "apple",
     "country": "us",
     "feed": "top-free",
-    "rank": 12,
-    "prev_rank": 92,
-    "kind": "급상승",
-    "name": "PlayStation App",
-    "artist": "PlayStation Mobile Inc.",
-    "issuer": {
-     "ticker": "SONY/6758.T",
-     "company": "소니"
-    }
+    "rank": 19,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Old Navy: Shop for New Clothes",
+    "artist": "Gap Inc.",
+    "issuer": null
    },
    {
     "source": "apple",
@@ -46,181 +43,263 @@
     "rank": 10,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Face Witness",
-    "artist": "Denis Michkarev",
+    "name": "IvyPod",
+    "artist": "Jeremy Siegel",
     "issuer": null
    },
    {
     "source": "apple",
     "country": "us",
     "feed": "top-paid",
-    "rank": 20,
+    "rank": 18,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Little Light: Daily Gospel",
-    "artist": "BRADLEY HOGAN,RIVAS DEVINE",
+    "name": "PropHatCat Sky Simulation",
+    "artist": "Marcus Miller",
     "issuer": null
    },
    {
     "source": "apple",
     "country": "us",
+    "feed": "top-paid",
+    "rank": 19,
+    "prev_rank": 78,
+    "kind": "급상승",
+    "name": "My Earthquake Alerts Pro",
+    "artist": "JRustonApps B.V.",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "jp",
+    "feed": "top-free",
+    "rank": 10,
+    "prev_rank": 88,
+    "kind": "급상승",
+    "name": "イオンモールアプリ",
+    "artist": "イオンモール株式会社",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "jp",
+    "feed": "top-free",
+    "rank": 12,
+    "prev_rank": 81,
+    "kind": "급상승",
+    "name": "ファミマのアプリ「ファミペイ」",
+    "artist": "FamilyMart Co.,Ltd.",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "jp",
+    "feed": "top-free",
+    "rank": 15,
+    "prev_rank": 91,
+    "kind": "급상승",
+    "name": "Yahoo!ショッピング-PayPayポイントが貯まる通販",
+    "artist": "Yahoo Japan Corporation",
+    "issuer": {
+     "ticker": "4689.T",
+     "company": "LY(라인야후)"
+    }
+   },
+   {
+    "source": "apple",
+    "country": "jp",
+    "feed": "top-free",
+    "rank": 16,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "YOASOBI LIGHT \"SUPER PLANET\"",
+    "artist": "PIKABON CO. LTD.",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "jp",
+    "feed": "top-free",
+    "rank": 21,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "LDH LIVE-EXPO 2026 FAN LIGHT",
+    "artist": "PIKABON CO. LTD.",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "jp",
     "feed": "top-paid",
     "rank": 24,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "Satisfy: ASMR Fidget Toys",
-    "artist": "Pietro Messineo (CZ)",
+    "prev_rank": 90,
+    "kind": "급상승",
+    "name": "LumaFusion",
+    "artist": "Luma Touch LLC",
     "issuer": null
    },
    {
     "source": "apple",
-    "country": "jp",
+    "country": "gb",
     "feed": "top-free",
-    "rank": 2,
+    "rank": 1,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Kaoポチモ！",
-    "artist": "Kao Corporation",
+    "name": "Muse from Meta",
+    "artist": "Meta Platforms, Inc.",
     "issuer": null
    },
    {
     "source": "apple",
-    "country": "jp",
-    "feed": "top-free",
-    "rank": 7,
+    "country": "gb",
+    "feed": "top-paid",
+    "rank": 12,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Qoo10(キューテン)",
-    "artist": "eBay Japan G.K.",
-    "issuer": {
-     "ticker": "EBAY",
-     "company": "이베이"
-    }
+    "name": "IvyPod",
+    "artist": "Jeremy Siegel",
+    "issuer": null
    },
    {
     "source": "apple",
-    "country": "jp",
+    "country": "de",
     "feed": "top-free",
     "rank": 11,
-    "prev_rank": 76,
-    "kind": "급상승",
-    "name": "UNIQLOアプリ-ユニクロアプリ",
-    "artist": "UNIQLO CO., LTD.",
-    "issuer": {
-     "ticker": "9983.T",
-     "company": "패스트리테일링"
-    }
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "YouPlay: AdBlock für YouTube",
+    "artist": "Simon Zvara",
+    "issuer": null
    },
    {
     "source": "apple",
-    "country": "jp",
+    "country": "de",
+    "feed": "top-free",
+    "rank": 12,
+    "prev_rank": 80,
+    "kind": "급상승",
+    "name": "Takko Friends",
+    "artist": "Takko Holding GmbH",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
     "feed": "top-free",
     "rank": 20,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "PUNIKKO",
-    "artist": "LIFESTYLE CO., LTD. (App)",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "jp",
-    "feed": "top-free",
-    "rank": 25,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "イオンお買物",
-    "artist": "AEON RETAIL Co.,Ltd",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "jp",
-    "feed": "top-paid",
-    "rank": 3,
-    "prev_rank": 77,
+    "prev_rank": 92,
     "kind": "급상승",
-    "name": "Auday - Watch録音とAIの振り返り",
-    "artist": "航江 郭",
+    "name": "NEW YORKER - Mode & Lifestyle",
+    "artist": "New Yorker",
     "issuer": null
    },
    {
     "source": "apple",
-    "country": "jp",
+    "country": "de",
+    "feed": "top-free",
+    "rank": 21,
+    "prev_rank": 83,
+    "kind": "급상승",
+    "name": "i-Kfz",
+    "artist": "Kraftfahrt-Bundesamt",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
     "feed": "top-paid",
-    "rank": 15,
+    "rank": 5,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Trila",
-    "artist": "Yoshinori Suzuki",
+    "name": "Teevy",
+    "artist": "Buzzle Partners LLP",
     "issuer": null
    },
    {
     "source": "apple",
-    "country": "jp",
+    "country": "de",
+    "feed": "top-paid",
+    "rank": 10,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "PhotoPills",
+    "artist": "PhotoPills S.L.",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
+    "feed": "top-paid",
+    "rank": 12,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Kings Chat",
+    "artist": "Kings Chat",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
     "feed": "top-paid",
     "rank": 19,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "BiuBiuBiu - 空気銃",
-    "artist": "承远 李",
+    "name": "Race Calendar 2027",
+    "artist": "Nikolai Sahattchiev",
     "issuer": null
    },
    {
     "source": "apple",
-    "country": "gb",
-    "feed": "top-free",
-    "rank": 4,
+    "country": "de",
+    "feed": "top-paid",
+    "rank": 21,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Google Home",
-    "artist": "Google",
+    "name": "ROLLIE'S: Analoge Filmkamera",
+    "artist": "마야크루",
     "issuer": null
    },
    {
     "source": "apple",
-    "country": "gb",
-    "feed": "top-free",
-    "rank": 8,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "Flying Tiger Copenhagen Club",
-    "artist": "Flying Tiger Copenhagen",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "gb",
-    "feed": "top-free",
-    "rank": 13,
-    "prev_rank": 65,
+    "country": "de",
+    "feed": "top-paid",
+    "rank": 23,
+    "prev_rank": 82,
     "kind": "급상승",
-    "name": "McDonald’s U.K.",
-    "artist": "McDonald's Restaurants",
-    "issuer": {
-     "ticker": "MCD",
-     "company": "맥도날드"
-    }
+    "name": "Jump Desktop (RDP, VNC, Fluid)",
+    "artist": "Phase Five Systems",
+    "issuer": null
    },
    {
     "source": "apple",
-    "country": "gb",
+    "country": "fr",
     "feed": "top-free",
     "rank": 18,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "PlayStation App",
-    "artist": "PlayStation Mobile Inc.",
+    "prev_rank": 69,
+    "kind": "급상승",
+    "name": "SEPHORA - Maquillage, Parfum",
+    "artist": "Sephora",
     "issuer": {
-     "ticker": "SONY/6758.T",
-     "company": "소니"
+     "ticker": "MC.PA",
+     "company": "LVMH(세포라)"
     }
    },
    {
     "source": "apple",
-    "country": "gb",
+    "country": "fr",
     "feed": "top-paid",
-    "rank": 6,
+    "rank": 2,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "ROLLIE'S: Photo argentique",
+    "artist": "마야크루",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "fr",
+    "feed": "top-paid",
+    "rank": 8,
     "prev_rank": null,
     "kind": "신규 진입",
     "name": "Subwhere AR",
@@ -229,57 +308,24 @@
    },
    {
     "source": "apple",
-    "country": "gb",
+    "country": "fr",
     "feed": "top-paid",
-    "rank": 14,
+    "rank": 12,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Face Witness",
-    "artist": "Denis Michkarev",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "de",
-    "feed": "top-free",
-    "rank": 17,
-    "prev_rank": 67,
-    "kind": "급상승",
-    "name": "Roborock",
-    "artist": "Beijing Roborock Technology Co., Ltd.",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "de",
-    "feed": "top-paid",
-    "rank": 22,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "MobileFamilyTree 11",
-    "artist": "Synium Software GmbH",
+    "name": "Heredis 2027",
+    "artist": "HEREDIS",
     "issuer": null
    },
    {
     "source": "apple",
     "country": "fr",
     "feed": "top-paid",
-    "rank": 20,
+    "rank": 18,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Face Witness",
-    "artist": "Denis Michkarev",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "fr",
-    "feed": "top-paid",
-    "rank": 21,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "MobileFamilyTree 11",
-    "artist": "Synium Software GmbH",
+    "name": "PhotoPills",
+    "artist": "PhotoPills S.L.",
     "issuer": null
    },
    {
@@ -289,8 +335,8 @@
     "rank": 23,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "HeartWatch: Moniteur Cardiaque",
-    "artist": "Tantsissa",
+    "name": "SHRED A BILLION",
+    "artist": "RENIO FAREN",
     "issuer": null
    }
   ],
@@ -298,19 +344,31 @@
    {
     "source": "steam",
     "country": "us",
-    "rank": 1,
+    "rank": 5,
     "kind": "신규 진입",
-    "name": "Steam Machine",
+    "name": "Cyberpunk 2077",
+    "publisher": "CD PROJEKT RED",
+    "issuer": {
+     "ticker": "CDR.WA",
+     "company": "CD프로젝트"
+    }
+   },
+   {
+    "source": "steam",
+    "country": "us",
+    "rank": 6,
+    "kind": "신규 진입",
+    "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
     "publisher": "",
     "issuer": null
    },
    {
     "source": "steam",
     "country": "us",
-    "rank": 2,
+    "rank": 9,
     "kind": "신규 진입",
-    "name": "Steam Machine",
-    "publisher": "",
+    "name": "Cyberpunk 2077: Ultimate Edition",
+    "publisher": "LucasArts|Lucasfilm|Disney",
     "issuer": null
    },
    {
@@ -318,44 +376,32 @@
     "country": "us",
     "rank": 10,
     "kind": "신규 진입",
-    "name": "Ghost of Tsushima DIRECTOR'S CUT",
-    "publisher": "PlayStation Publishing LLC",
+    "name": "Cyberpunk 2077: Phantom Liberty",
+    "publisher": "CD PROJEKT RED",
     "issuer": {
-     "ticker": "SONY/6758.T",
-     "company": "소니"
+     "ticker": "CDR.WA",
+     "company": "CD프로젝트"
     }
-   },
-   {
-    "source": "steam",
-    "country": "jp",
-    "rank": 1,
-    "kind": "신규 진입",
-    "name": "WITCH ON THE HOLY NIGHT",
-    "publisher": "Aniplex Inc.",
-    "issuer": null
    },
    {
     "source": "steam",
     "country": "jp",
     "rank": 2,
     "kind": "신규 진입",
-    "name": "DRAGON QUEST MONSTERS: The Withered World",
-    "publisher": "Square Enix",
-    "issuer": {
-     "ticker": "9684.T",
-     "company": "스퀘어에닉스"
-    }
+    "name": "No Asteroids",
+    "publisher": "Unruled Games",
+    "issuer": null
    },
    {
     "source": "steam",
     "country": "jp",
-    "rank": 3,
+    "rank": 4,
     "kind": "신규 진입",
-    "name": "FINAL FANTASY VII REBIRTH",
-    "publisher": "Square Enix",
+    "name": "Cyberpunk 2077",
+    "publisher": "CD PROJEKT RED",
     "issuer": {
-     "ticker": "9684.T",
-     "company": "스퀘어에닉스"
+     "ticker": "CDR.WA",
+     "company": "CD프로젝트"
     }
    },
    {
@@ -363,11 +409,11 @@
     "country": "jp",
     "rank": 5,
     "kind": "신규 진입",
-    "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-    "publisher": "Square Enix",
+    "name": "SILENT HILL f",
+    "publisher": "KONAMI",
     "issuer": {
-     "ticker": "9684.T",
-     "company": "스퀘어에닉스"
+     "ticker": "9766.T",
+     "company": "코나미"
     }
    },
    {
@@ -375,20 +421,20 @@
     "country": "jp",
     "rank": 6,
     "kind": "신규 진입",
-    "name": "Magical Girl Witch Trials",
-    "publisher": "Re,AER|CIRCLE LINE GAMES",
+    "name": "Cyberpunk 2077: Ultimate Edition",
+    "publisher": "LucasArts|Lucasfilm|Disney",
     "issuer": null
    },
    {
     "source": "steam",
     "country": "jp",
-    "rank": 7,
+    "rank": 8,
     "kind": "신규 진입",
-    "name": "Ghost of Tsushima DIRECTOR'S CUT",
-    "publisher": "PlayStation Publishing LLC",
+    "name": "Grand Theft Auto V Enhanced",
+    "publisher": "Rockstar Games",
     "issuer": {
-     "ticker": "SONY/6758.T",
-     "company": "소니"
+     "ticker": "TTWO",
+     "company": "테이크투"
     }
    },
    {
@@ -396,11 +442,11 @@
     "country": "jp",
     "rank": 9,
     "kind": "신규 진입",
-    "name": "DEATH STRANDING 2: ON THE BEACH",
-    "publisher": "PlayStation Publishing LLC|KOJIMA PRODUCTIONS",
+    "name": "Grand Theft Auto V Enhanced",
+    "publisher": "Rockstar Games",
     "issuer": {
-     "ticker": "SONY/6758.T",
-     "company": "소니"
+     "ticker": "TTWO",
+     "company": "테이크투"
     }
    },
    {
@@ -408,16 +454,19 @@
     "country": "de",
     "rank": 1,
     "kind": "신규 진입",
-    "name": "Steam Machine",
-    "publisher": "",
-    "issuer": null
+    "name": "Cyberpunk 2077",
+    "publisher": "CD PROJEKT RED",
+    "issuer": {
+     "ticker": "CDR.WA",
+     "company": "CD프로젝트"
+    }
    },
    {
     "source": "steam",
     "country": "de",
     "rank": 2,
     "kind": "신규 진입",
-    "name": "Steam Machine",
+    "name": "Warhammer 40,000: Dawn of War IV Commander Edition",
     "publisher": "",
     "issuer": null
    },
@@ -426,32 +475,17 @@
     "country": "de",
     "rank": 3,
     "kind": "신규 진입",
-    "name": "Grand Theft Auto V Enhanced",
-    "publisher": "Rockstar Games",
-    "issuer": {
-     "ticker": "TTWO",
-     "company": "테이크투"
-    }
+    "name": "Cyberpunk 2077: Ultimate Edition",
+    "publisher": "LucasArts|Lucasfilm|Disney",
+    "issuer": null
    },
    {
     "source": "steam",
     "country": "de",
     "rank": 4,
     "kind": "신규 진입",
-    "name": "Grand Theft Auto V Enhanced",
-    "publisher": "Rockstar Games",
-    "issuer": {
-     "ticker": "TTWO",
-     "company": "테이크투"
-    }
-   },
-   {
-    "source": "steam",
-    "country": "de",
-    "rank": 5,
-    "kind": "신규 진입",
-    "name": "Steam Controller",
-    "publisher": "Valve",
+    "name": "No Asteroids",
+    "publisher": "Unruled Games",
     "issuer": null
    },
    {
@@ -459,32 +493,32 @@
     "country": "de",
     "rank": 6,
     "kind": "신규 진입",
-    "name": "EA SPORTS FC™ 27",
-    "publisher": "Electronic Arts",
-    "issuer": {
-     "ticker": "EA",
-     "company": "일렉트로닉아츠"
-    }
+    "name": "007 First Light",
+    "publisher": "IO Interactive A/S",
+    "issuer": null
    },
    {
     "source": "steam",
     "country": "de",
-    "rank": 9,
+    "rank": 7,
     "kind": "신규 진입",
-    "name": "Forza Horizon 6",
-    "publisher": "Xbox Game Studios",
-    "issuer": null
+    "name": "Cyberpunk 2077: Phantom Liberty",
+    "publisher": "CD PROJEKT RED",
+    "issuer": {
+     "ticker": "CDR.WA",
+     "company": "CD프로젝트"
+    }
    },
    {
     "source": "steam",
     "country": "de",
     "rank": 10,
     "kind": "신규 진입",
-    "name": "Ghost of Tsushima DIRECTOR'S CUT",
-    "publisher": "PlayStation Publishing LLC",
+    "name": "Red Dead Redemption 2",
+    "publisher": "Rockstar Games",
     "issuer": {
-     "ticker": "SONY/6758.T",
-     "company": "소니"
+     "ticker": "TTWO",
+     "company": "테이크투"
     }
    }
   ],
@@ -492,10 +526,10 @@
    {
     "source": "wiki",
     "project": "en.wikipedia",
-    "title": "Grand Theft Auto (video game)",
-    "views7": 146807,
-    "base7": 0,
-    "accel": 146808.0,
+    "title": "Grand Theft Auto IV",
+    "views7": 204509,
+    "base7": 46343,
+    "accel": 4.4,
     "brand": {
      "ticker": "TTWO",
      "company": "테이크투",
@@ -503,206 +537,14 @@
      "group": "f9"
     },
     "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "en.wikipedia",
-    "title": "Grand Theft Auto: Vice City",
-    "views7": 146227,
-    "base7": 0,
-    "accel": 146228.0,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto",
-     "group": "f9"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "en.wikipedia",
-    "title": "Grand Theft Auto: San Andreas",
-    "views7": 145198,
-    "base7": 0,
-    "accel": 145199.0,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto",
-     "group": "f9"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
+    "through": "2026-11-27"
    },
    {
     "source": "wiki",
     "project": "en.wikipedia",
     "title": "Grand Theft Auto III",
-    "views7": 126653,
-    "base7": 0,
-    "accel": 126654.0,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto",
-     "group": "f9"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "en.wikipedia",
-    "title": "Grand Theft Auto VI",
-    "views7": 2225340,
-    "base7": 201964,
-    "accel": 11.0,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto vi",
-     "group": "b26"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "en.wikipedia",
-    "title": "Grand Theft Auto IV",
-    "views7": 177095,
-    "base7": 2069,
-    "accel": 85.5,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto",
-     "group": "f9"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "en.wikipedia",
-    "title": "Grand Theft Auto",
-    "views7": 535201,
-    "base7": 23788,
-    "accel": 22.5,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto",
-     "group": "f9"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "en.wikipedia",
-    "title": "Grand Theft Auto V",
-    "views7": 384551,
-    "base7": 46845,
-    "accel": 8.2,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto",
-     "group": "f9"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "de.wikipedia",
-    "title": "Grand Theft Auto",
-    "views7": 116868,
-    "base7": 6099,
-    "accel": 19.2,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto",
-     "group": "f9"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "de.wikipedia",
-    "title": "Grand Theft Auto VI",
-    "views7": 204086,
-    "base7": 20399,
-    "accel": 10.0,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto vi",
-     "group": "b26"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "de.wikipedia",
-    "title": "Grand Theft Auto V",
-    "views7": 50605,
-    "base7": 3644,
-    "accel": 13.9,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto",
-     "group": "f9"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "fr.wikipedia",
-    "title": "Grand Theft Auto",
-    "views7": 81403,
-    "base7": 3492,
-    "accel": 23.3,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto",
-     "group": "f9"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "fr.wikipedia",
-    "title": "Grand Theft Auto VI",
-    "views7": 123646,
-    "base7": 13820,
-    "accel": 8.9,
-    "brand": {
-     "ticker": "TTWO",
-     "company": "테이크투",
-     "term": "grand theft auto vi",
-     "group": "b26"
-    },
-    "kind": "브랜드",
-    "through": "2026-11-20"
-   },
-   {
-    "source": "wiki",
-    "project": "fr.wikipedia",
-    "title": "Grand Theft Auto V",
-    "views7": 40581,
-    "base7": 8044,
+    "views7": 156986,
+    "base7": 31663,
     "accel": 5.0,
     "brand": {
      "ticker": "TTWO",
@@ -711,102 +553,164 @@
      "group": "f9"
     },
     "kind": "브랜드",
-    "through": "2026-11-20"
+    "through": "2026-11-27"
+   },
+   {
+    "source": "wiki",
+    "project": "en.wikipedia",
+    "title": "Grand Theft Auto: Vice City",
+    "views7": 168893,
+    "base7": 36557,
+    "accel": 4.6,
+    "brand": {
+     "ticker": "TTWO",
+     "company": "테이크투",
+     "term": "grand theft auto",
+     "group": "f9"
+    },
+    "kind": "브랜드",
+    "through": "2026-11-27"
+   },
+   {
+    "source": "wiki",
+    "project": "en.wikipedia",
+    "title": "Grand Theft Auto: San Andreas",
+    "views7": 168144,
+    "base7": 36300,
+    "accel": 4.6,
+    "brand": {
+     "ticker": "TTWO",
+     "company": "테이크투",
+     "term": "grand theft auto",
+     "group": "f9"
+    },
+    "kind": "브랜드",
+    "through": "2026-11-27"
+   },
+   {
+    "source": "wiki",
+    "project": "en.wikipedia",
+    "title": "Red Dead Redemption 2",
+    "views7": 115110,
+    "base7": 22194,
+    "accel": 5.2,
+    "brand": {
+     "ticker": "TTWO",
+     "company": "테이크투",
+     "term": "red dead redemption",
+     "group": "f9"
+    },
+    "kind": "브랜드",
+    "through": "2026-11-27"
+   },
+   {
+    "source": "wiki",
+    "project": "en.wikipedia",
+    "title": "Grand Theft Auto (video game)",
+    "views7": 144099,
+    "base7": 36702,
+    "accel": 3.9,
+    "brand": {
+     "ticker": "TTWO",
+     "company": "테이크투",
+     "term": "grand theft auto",
+     "group": "f9"
+    },
+    "kind": "브랜드",
+    "through": "2026-11-27"
    }
   ],
   "trends": []
  },
  "alerts": [
   {
-   "source": "apple",
-   "country": "jp",
-   "feed": "top-free",
-   "rank": 7,
-   "prev_rank": null,
+   "source": "steam",
+   "country": "us",
+   "rank": 5,
    "kind": "신규 진입",
-   "name": "Qoo10(キューテン)",
-   "artist": "eBay Japan G.K.",
+   "name": "Cyberpunk 2077",
+   "publisher": "CD PROJEKT RED",
    "issuer": {
-    "ticker": "EBAY",
-    "company": "이베이"
+    "ticker": "CDR.WA",
+    "company": "CD프로젝트"
    },
-   "headline": "이베이 앱 'Qoo10(キューテン)' JP 무료 7위 신규 진입"
+   "headline": "CD프로젝트 게임 'Cyberpunk 2077' 스팀 US 판매 5위 신규 진입"
   },
   {
    "source": "steam",
    "country": "us",
    "rank": 10,
    "kind": "신규 진입",
-   "name": "Ghost of Tsushima DIRECTOR'S CUT",
-   "publisher": "PlayStation Publishing LLC",
+   "name": "Cyberpunk 2077: Phantom Liberty",
+   "publisher": "CD PROJEKT RED",
    "issuer": {
-    "ticker": "SONY/6758.T",
-    "company": "소니"
+    "ticker": "CDR.WA",
+    "company": "CD프로젝트"
    },
-   "headline": "소니 게임 'Ghost of Tsushima DIRECTOR'S C' 스팀 US 판매 10위 신규 진입"
+   "headline": "CD프로젝트 게임 'Cyberpunk 2077: Phantom Libert' 스팀 US 판매 10위 신규 진입"
   },
   {
    "source": "steam",
    "country": "jp",
-   "rank": 2,
+   "rank": 4,
    "kind": "신규 진입",
-   "name": "DRAGON QUEST MONSTERS: The Withered World",
-   "publisher": "Square Enix",
+   "name": "Cyberpunk 2077",
+   "publisher": "CD PROJEKT RED",
    "issuer": {
-    "ticker": "9684.T",
-    "company": "스퀘어에닉스"
+    "ticker": "CDR.WA",
+    "company": "CD프로젝트"
    },
-   "headline": "스퀘어에닉스 게임 'DRAGON QUEST MONSTERS: The Wit' 스팀 JP 판매 2위 신규 진입"
-  },
-  {
-   "source": "steam",
-   "country": "jp",
-   "rank": 3,
-   "kind": "신규 진입",
-   "name": "FINAL FANTASY VII REBIRTH",
-   "publisher": "Square Enix",
-   "issuer": {
-    "ticker": "9684.T",
-    "company": "스퀘어에닉스"
-   },
-   "headline": "스퀘어에닉스 게임 'FINAL FANTASY VII REBIRTH' 스팀 JP 판매 3위 신규 진입"
+   "headline": "CD프로젝트 게임 'Cyberpunk 2077' 스팀 JP 판매 4위 신규 진입"
   },
   {
    "source": "steam",
    "country": "jp",
    "rank": 5,
    "kind": "신규 진입",
-   "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-   "publisher": "Square Enix",
+   "name": "SILENT HILL f",
+   "publisher": "KONAMI",
    "issuer": {
-    "ticker": "9684.T",
-    "company": "스퀘어에닉스"
+    "ticker": "9766.T",
+    "company": "코나미"
    },
-   "headline": "스퀘어에닉스 게임 'FINAL FANTASY VII REMAKE INTER' 스팀 JP 판매 5위 신규 진입"
+   "headline": "코나미 게임 'SILENT HILL f' 스팀 JP 판매 5위 신규 진입"
   },
   {
    "source": "steam",
    "country": "jp",
-   "rank": 7,
+   "rank": 8,
    "kind": "신규 진입",
-   "name": "Ghost of Tsushima DIRECTOR'S CUT",
-   "publisher": "PlayStation Publishing LLC",
+   "name": "Grand Theft Auto V Enhanced",
+   "publisher": "Rockstar Games",
    "issuer": {
-    "ticker": "SONY/6758.T",
-    "company": "소니"
+    "ticker": "TTWO",
+    "company": "테이크투"
    },
-   "headline": "소니 게임 'Ghost of Tsushima DIRECTOR'S C' 스팀 JP 판매 7위 신규 진입"
+   "headline": "테이크투 게임 'Grand Theft Auto V Enhanced' 스팀 JP 판매 8위 신규 진입"
+  },
+  {
+   "source": "steam",
+   "country": "jp",
+   "rank": 9,
+   "kind": "신규 진입",
+   "name": "Grand Theft Auto V Enhanced",
+   "publisher": "Rockstar Games",
+   "issuer": {
+    "ticker": "TTWO",
+    "company": "테이크투"
+   },
+   "headline": "테이크투 게임 'Grand Theft Auto V Enhanced' 스팀 JP 판매 9위 신규 진입"
   }
  ],
  "baseline_days": {
-  "apple": 9,
-  "steam": 9,
-  "wiki": 43,
-  "trends": 9
+  "apple": 16,
+  "steam": 16,
+  "wiki": 50,
+  "trends": 16
  },
  "baseline_from": {
-  "apple": "2026-11-15",
-  "steam": "2026-11-15"
+  "apple": "2026-11-22",
+  "steam": "2026-11-22"
  },
  "collected": {
   "apple": 10,
