@@ -1,0 +1,102 @@
+auto: true
+id: us-lasr
+name: nLIGHT
+ticker: LASR
+unit: B$
+unit_usd: 1000000000.0
+industry: semiconductor
+region_mix:
+  US: 0.71
+  EU: 0.16
+  ROW: 0.13
+tax: 0.21
+horizon: 10
+as_of: '2026-11-29'
+market:
+  date: '2026-11-29'
+  price: 36.8
+  shares: 0.061334
+  net_debt: -0.2949
+  source: 가격 = 2026-11-27 종가(TradingView). 주식 수 = 3Q 10-Q 표지 58,234,103주. 현금 = 현금
+    $279.4M + 단기 투자 $34.8M(10-Q 2026-09-30), 차입 = 리스 부채 $19.3M(금융 차입 없음 — 2Q에 신용한도
+    $20M 상환)
+rev0: 0.3235
+ic0: 0.1483
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.0819
+      end: 0.035
+      decay: 0.9
+    margin:
+      m0: -0.02
+      target: 0.12
+      year_target: 5
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - -0.032
+      - -0.014
+    s2c: 2.142
+  bull:
+    prob: 0.4
+    growth:
+      start: 0.1901
+      end: 0.04
+      decay: 0.9
+    margin:
+      m0: -0.02
+      target: 0.14
+      year_target: 5
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - -0.032
+      - -0.014
+    s2c: 2.463
+  bear:
+    prob: 0.35
+    growth:
+      start: -0.0572
+      end: 0.030000000000000002
+      decay: 0.8
+    margin:
+      m0: -0.02
+      target: 0.1
+      year_target: 5
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - -0.032
+      - -0.014
+    s2c: 1.821
+mc:
+  sigma_growth: 0.0618
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.3205, 0.3265] (3Q26 실적 보도자료·콜(2026-11-05): 4Q 매출 $84~90M(공급
+    제약으로 약 $15M을 1H27로 이연, 가이던스에 미포함), 조정 EBITDA $12~18M)'
+  growth: 컨센서스 1년차 8.2%, 2년차 12.9%
+  margin: 1~2년차 컨센서스 -3.2%, -1.4% 고정 → 목표 12%(5년차, 덮어쓰기) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 2.142
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -5.7%~19.0%
+  probs: '근거 계산 {''bear'': 0.35, ''base'': 0.25, ''bull'': 0.4} — 다음 해 매출 성장 분포로 계산
+    — 약세 +1.2% 아래·강세 +13.6% 위 확률. 내부 관점(컨센서스 +8.2%, σ 18.0%: 범위 24.7% ÷ d2(4) × 1.5)
+    70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  overrides: 제품 매출총이익률 40% 이상 유지(3Q 콜) + 방산 레이저 믹스로 5년차 비GAAP EBIT 12%, 장기 15%(가정).
+    SBC 13.7%를 차감하면 GAAP 기준은 그 아래다
+  shares: '완전 희석 = 기본 0.058234(2026-11-02) + 옵션·RSU·워런트·전환 0.0031 — 3Q 10-Q: 성과조건
+    RSU(PRSU) 약 310만 주. 일반 RSU·옵션 잔량은 이번 회차에 대조하지 '
+notes:
+- 자동 생성(build_drivers) 2026-11-29 — 데이터 묶음 2026-11-29
+- '어닝콜 위험: 중국 광부품 공급 제약'
+- '어닝콜 위험: 방산 프로그램 일정'
+- '어닝콜 위험: 국방 예산'
+evidence:
+- nLIGHT 3Q26 10-Q(SEC) https://www.sec.gov/Archives/edgar/data/1124796/000112479626000043/lasr-20260930.htm
+- nLIGHT FY2025 10-K(SEC) https://www.sec.gov/Archives/edgar/data/1124796/000112479626000012/lasr-20251231.htm
+- 3Q26 실적 보도자료(8-K, 2026-11-05) https://www.sec.gov/Archives/edgar/data/1124796/000112479626000041/lasr-20261105.htm
+- 3Q26 어닝콜(2026-11-05)
