@@ -1,0 +1,107 @@
+auto: true
+id: us-diod
+name: Diodes
+ticker: DIOD
+unit: B$
+unit_usd: 1000000000.0
+industry: semiconductor
+region_mix:
+  ASIA: 0.79
+  EU: 0.11
+  US: 0.1
+tax: 0.18
+horizon: 10
+as_of: '2026-11-29'
+market:
+  date: '2026-11-29'
+  price: 79.77
+  shares: 0.046376
+  net_debt: -0.1069
+  source: 가격 = 2026-11-27 종가(TradingView). 주식 수 = 3Q 10-Q 표지 45,700,303주(2026-10-30).
+    현금 = 현금 $563.4M + 제한 현금 $2.8M + 단기 투자 $11.5M(10-Q 2026-09-30), 차입 = 단기 차입 $21.0M
+    + 장기 차입 유동분 $1.6M + 장기 차입 $381.9M(0% 전환사채 2031 순액 $364.9M 포함) + 리스 $66.2M
+rev0: 1.9336
+ic0: 1.8424
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.1895
+      end: 0.03
+      decay: 0.3
+    margin:
+      m0: 0.083
+      target: 0.143
+      year_target: 3
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.13
+      - 0.143
+    s2c: 0.964
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.3446
+      end: 0.034999999999999996
+      decay: 0.35
+    margin:
+      m0: 0.083
+      target: 0.173
+      year_target: 3
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.13
+      - 0.143
+    s2c: 1.109
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.0085
+      end: 0.024999999999999998
+      decay: 0.3
+    margin:
+      m0: 0.083
+      target: 0.113
+      year_target: 3
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.13
+      - 0.143
+    s2c: 0.819
+mc:
+  sigma_growth: 0.084
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [1.9171, 1.9501] (3Q26 실적 보도자료·콜(2026-11-05): 4Q 매출 약 $550M ±3%,
+    비GAAP 매출총이익률 37.0% ±1%p, 비GAAP EPS $1.35 ±$0.10. 연 매출 약 +30%(중간값))'
+  growth: 컨센서스 1년차 18.9%, 2년차 6.5%
+  margin: 1~2년차 컨센서스 13.0%, 14.3% 고정 → 목표 14%(3년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.964
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 0.8%~34.5%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.25, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +9.9% 아래·강세 +26.7% 위 확률. 내부 관점(컨센서스 +18.9%, σ 19.9%: 범위 33.6% ÷ d2(6) × 1.5)
+    70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  shares: '완전 희석 = 기본 0.0457003(2026-10-30) + 옵션·RSU·워런트·전환 0.0007 — 3Q 10-Q: 희석 가중
+    주식 46.2M − 기본 45.878M = 약 0.32M + 반희석으로 빠진 주식'
+notes:
+- 자동 생성(build_drivers) 2026-11-29 — 데이터 묶음 2026-11-29
+- '어닝콜 위험: 리드타임 연장·공급 빠듯'
+- '어닝콜 위험: PC·노트북 4Q 둔화'
+- '어닝콜 위험: 유통 매출 비중 65%(이중 주문 위험)'
+evidence:
+- Diodes 3Q26 10-Q(SEC) https://www.sec.gov/Archives/edgar/data/29002/000119312526450082/diod-20260930.htm
+- Diodes FY2025 10-K(SEC) https://www.sec.gov/Archives/edgar/data/29002/000119312526044918/diod-20251231.htm
+- 3Q26 실적 보도자료(8-K EX-99.1, 2026-11-05) https://www.sec.gov/Archives/edgar/data/29002/000119312526450100/diod-ex99_1.htm
+- 3Q26 어닝콜 전문(8-K EX-99.1, 2026-11-12) https://www.sec.gov/Archives/edgar/data/29002/000119312526458676/diod-ex99_1.htm
+- 2Q26 어닝콜 전문(8-K EX-99.1, 2026-08-12) https://www.sec.gov/Archives/edgar/data/29002/000119312526345311/diod-ex99_1.htm
+- ElevATE 인수 발표(8-K EX-99.1, 2026-07-14) https://www.sec.gov/Archives/edgar/data/29002/000119312526302584/diod-ex99_1.htm
+- ElevATE 인수 완료(8-K EX-99.1, 2026-08-27) https://www.sec.gov/Archives/edgar/data/29002/000119312526371294/diod-ex99_1.htm
+- 0% 전환사채 가격 결정(8-K EX-99.2, 2026-08-18) https://www.sec.gov/Archives/edgar/data/29002/000119312526355410/diod-ex99_2.htm
+- Fiscal.ai 표준 재무·추정·Forward 배수 https://fiscal.ai/company/NasdaqGS-DIOD
+- TradingView NASDAQ:DIOD 일봉
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
