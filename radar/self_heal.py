@@ -13,6 +13,7 @@ run_hourly가 한 시간마다 돈다(모델 없음). 복구 단계:
 import argparse
 import importlib
 import json
+import os
 import re
 import sys
 from datetime import datetime, timedelta
@@ -181,7 +182,8 @@ def report(channel, error, now=None):
     now = now or common.now_kst()
     st = common.load_state(STATE, {})
     st.setdefault("reported", {})[channel] = {"at": common.iso(now), "error": str(error)[:240]}
-    if DISCONNECT.search(str(error)):
+    # 문턱 대리 회차(CLI 장기 토큰)에는 claude.ai 커넥터가 원래 실리지 않는다 — 끊김이 아니다(2026-11-30 Fiscal 오경보)
+    if DISCONNECT.search(str(error)) and os.environ.get("CHIIP_PULSE_VIA") != "trigger-model":
         day = now.date().isoformat()
         sent = st.setdefault("disconnect_told", {})
         if sent.get(channel) != day:

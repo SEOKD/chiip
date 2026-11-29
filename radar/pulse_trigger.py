@@ -127,7 +127,8 @@ def app_stalled(c, now=None):
     if not app:
         return None
     mark = max(app)   # 앱 예약 회차의 마지막 관문(새 자료가 없어 '종료'한 회차도 센다)
-    lim = s.get("weekend" if now.weekday() >= 5 else "weekday", 30)
+    # 한도는 마지막 회차가 속한 예약의 주기로 — 일요일 23시대(주말 1시간 주기) 회차 뒤 월요일 0시에 주중 20분을 대면 오경보(2026-11-30)
+    lim = s.get("weekend" if datetime.fromisoformat(mark).weekday() >= 5 else "weekday", 30)
     return mark if datetime.fromisoformat(mark) < now - timedelta(minutes=lim) else None
 
 
