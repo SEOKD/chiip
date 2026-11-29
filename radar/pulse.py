@@ -1047,6 +1047,13 @@ def run(now=None, peek=False):
             "also", "forwarded_from", "link", "kind", "period", "doc_date", "local_pdf", "prev_text", "prev_url", "prev_period", "grade", "tier", "fallback", "material", "consumer_spike", "consumer_trend", "channel_lead", "relay")   # IR 자료·Q&A·소비재 필드(2026-10-30)
     keep = keep + ("fulltext",)
     picked = select(sources)
+    try:   # 재색인된 옛 기사 거르기(마스터 지적 2026-11-29 — 8/30 기사가 11/28 날짜로 들어옴) — Google News 건만 같은 제목을 이전 날짜로 재검색
+        import freshness
+        picked, stale = freshness.drop_stale(picked, errors)
+        if stale:
+            errors.append("옛 기사 제외: " + "; ".join(f"{s.get('title', '')[:60]} (첫 색인 {s['stale_first_seen'][:10]})" for s in stale[:5]))
+    except Exception as exc:
+        errors.append(f"옛 기사 확인: {type(exc).__name__}")
     try:   # 원문 열람(마스터 지시 2026-11-13) — 실적·공시·보도자료는 본문·첨부(EX-99.1)를 읽어 숫자 문장을 붙인다. 실패면 사유·재시도
         import fulltext
         fulltext.enrich(picked, now, all_types=True)   # 보낼 수 있는 건은 유형과 무관하게 연다(2026-11-14)

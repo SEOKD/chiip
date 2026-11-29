@@ -190,6 +190,11 @@ def fast_lane(items):
                 notes.append((it, "규칙 없음"))
                 continue
             lvl = promote.level_for(it, why)
+            import freshness   # 재색인된 옛 기사(Google News 날짜만 새것) — 같은 제목이 7일 넘게 앞서 있으면 보내지 않는다(마스터 지적 2026-11-29)
+            fs = freshness.stale_of(it)
+            if fs:
+                notes.append((it, f"옛 기사 재색인(첫 색인 {fs[:10]})"))
+                continue
             it = origin.apply(it)   # 재인용 기사는 원보도로(2026-11-02 마스터 지시)
             dup = promote.duplicate_of(it)
             if dup:
@@ -214,6 +219,8 @@ def fast_lane(items):
                 import fulltext
                 fulltext.release(it["item_id"], "sent")
             e = dict(extra.get(it["item_id"]) or {})
+            if e.get("title_ko"):
+                it["title_ko"] = e["title_ko"]
             if it.get("_headline"):   # 헤드라인 공유 건 — 본문 미확인과 알파 영향 두 줄을 맨 앞에(모델 요약은 제목 사실만)
                 import fulltext
                 fulltext.release(it["item_id"], "sent_headline")
@@ -398,7 +405,7 @@ def fast_sweep(exclude=(), hours=SWEEP_H):
 
 FAST_SCHEMA = {"type": "object", "properties": {"results": {"type": "array", "items": {"type": "object", "properties": {
     "item_id": {"type": "string"}, "points": {"type": "array", "items": {"type": "string"}},
-    "profile": {"type": "array", "items": {"type": "string"}}, "synergy": {"type": "string"}}, "required": ["item_id"]}}}, "required": ["results"]}
+    "profile": {"type": "array", "items": {"type": "string"}}, "synergy": {"type": "string"}, "title_ko": {"type": "string"}}, "required": ["item_id"]}}}, "required": ["results"]}
 FAST_PROMPT = (
     "radar/state/fast_batch.json의 뉴스 항목마다 한국어로 쓴다(마스터 지시 2026-10-29 실시간 알림 양식). "
     "① points: 핵심 내용 최대 3줄(각 60자 안팎) — 무엇이 일어났나·숫자(단위 그대로, 금액은 $50.6B·$420M 표기)·왜 중요한가. "
@@ -407,7 +414,9 @@ FAST_PROMPT = (
     "각 줄 45자 안팎(휴대폰 한 줄), '모델:'·'성장:'·'내러티브:' 같은 머리말 없이 내용만(마스터 지시 2026-10-30). "
     "known_line·narrative가 있으면 그것과 맞게 쓴다. 확실히 아는 사실만, 모르면 빈 배열. "
     "③ synergy: M&A(인수·합병·사업부 매각) 기사일 때만 한 줄(70자 안팎) — 인수기업과 피인수기업의 비즈니스 모델·제품 포트폴리오를 놓고 무엇이 이어지나(교차판매·제품 공백 메우기·기술 내재화·고객·원가). "
-    "기사에 없는 판단이므로 끝에 '(추정)'을 붙인다. 피인수기업 사업을 모르면 '피인수기업 사업 미확인'이라고 쓴다. M&A가 아니면 비운다. 매수·매도 표현 금지. 결과는 구조화 출력만.")
+    "기사에 없는 판단이므로 끝에 '(추정)'을 붙인다. 피인수기업 사업을 모르면 '피인수기업 사업 미확인'이라고 쓴다. M&A가 아니면 비운다. "
+    "④ title_ko: 제목 번역(마스터 지시 2026-11-29): 영어·일본어·중국어 기사 제목은 title_ko에 자연스러운 한국어로 옮기고 끝의 ' - 매체'는 원문 그대로 붙인다(예: 'INTC 주가, 다음 상승 모멘텀이 다가올 수도 있다: 인텔, 한국의 SK하이닉스를 주요 고객사로 확보할 수 있다는 보도 - Stocktwits'). 앞의 [협업 흔적] 같은 머리표는 빼고, 티커·회사명·숫자는 그대로 둔다. 한국어 제목이면 비운다. "
+    "매수·매도 표현 금지. 결과는 구조화 출력만.")
 
 
 def enrich(items):

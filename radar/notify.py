@@ -626,7 +626,11 @@ def format_item(level, item, what=None, impact=None, card_id=None, biz=None, poi
         • 시너지: M&A 기사일 때만 — 인수기업·피인수기업 사업과 포트폴리오로 본 효과 한 줄(2026-10-30)
     등급 코드는 드러내지 않는다(html_mode=True로 보낼 것). points·profile은 판정 모델 출력, 없으면 저장된 설명·요약문으로 채운다.
     level·what·impact·card_id는 호출 호환용(표기 안 함)"""
-    title = html.escape(item.get("title") or "")
+    raw = item.get("title") or ""
+    if item.get("title_ko"):   # 외국어 제목은 한국어 번역 + ' - 매체'(마스터 지시 2026-11-29). 머리표([협업 흔적] 등)는 살린다
+        tag = re.match(r"\[[^\]]*\]\s*", raw)
+        raw = (tag.group(0) if tag else "") + item["title_ko"]
+    title = html.escape(raw)
     url = item.get("url") or ""
     art = f'<a href="{html.escape(url, quote=True)}">{title}</a>' if url else title
     parts = [f"{html.escape(stock_label(item.get('entities_matched')))}｜{art}｜{alert_time(item)}"]

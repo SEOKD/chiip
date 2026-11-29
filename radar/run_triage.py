@@ -41,6 +41,7 @@ SCHEMA = {
             "points": {"type": "array", "items": {"type": "string"}},
             "profile": {"type": "array", "items": {"type": "string"}},
             "synergy": {"type": "string"},
+            "title_ko": {"type": "string"},
             "card_path": {"type": "string"}},
         "required": ["item_id", "level", "reason"]}}},
     "required": ["results"]}
@@ -209,8 +210,15 @@ def main(argv=None):
             card = Path(r.get("card_path") or "").stem or None
             if lvl in ("P0", "P1") and r.get("profile"):   # 회사 설명 3줄 저장(30일) — 다음 알림은 다시 묻지 않는다
                 notify.remember_profile(it.get("entities_matched"), r["profile"])
+            if r.get("title_ko"):
+                it["title_ko"] = r["title_ko"]   # 한국어 제목(마스터 지시 2026-11-29)
             msg = notify.format_item(lvl, it, r.get("what"), r.get("impact"), card, r.get("biz"), r.get("points"), r.get("profile"), r.get("synergy"))
             ok, why = notify.telegram_allowed(it)
+            if ok and lvl in ("P0", "P1"):   # 재색인된 옛 기사(마스터 지적 2026-11-29)
+                import freshness
+                fs = freshness.stale_of(it)
+                if fs:
+                    ok, why = False, f"옛 기사 재색인(첫 색인 {fs[:10]})"
             if ok and not gate.is_fresh(it, "alert"):  # 판정 사이 시간이 지나 오래된 자료는 보내지 않음
                 ok, why = False, f"오래됨(공개 {str(it.get('published_at', ''))[:16]})"
             if lvl in ("P0", "P1") and not ok:
