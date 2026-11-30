@@ -179,8 +179,35 @@ def blocked_ids(now=None):
     return {k for k, v in d.items() if datetime.fromisoformat(v["at"]) + _td(hours=_hours(v.get("why"))) > now}
 
 
+def _fix(t):
+    """Windows 명령줄 인자가 깨져 들어온 한글(서로게이트) 복구 — 11/30 blocked.json 사유가 깨져 저장됐다"""
+    try:
+        return str(t).encode("utf-8", "surrogateescape").decode("utf-8", "replace")
+    except UnicodeError:
+        return str(t)
+
+
+def report_low(eid, why):
+    """업사이드 미달 종목을 개인 텔레그램 피드로 보고(마스터 지시 2026-11-30 "미달 종목도 텔레그램 피드로 보고하라")"""
+    try:
+        u = _universe().get(eid) or {}
+        sys.path.insert(0, str(ROOT / "radar"))
+        import notify
+        nm, tk = u.get("name") or eid, u.get("ticker") or ""
+        line = notify.company_line([eid]) if hasattr(notify, "company_line") else ""
+        parts = ["Chiip Analysis — 업사이드 미달로 건너뜀", nm + (f"({tk})" if tk else ""), line or "",
+                 f"사유: {why}", f"기준: 목표주가 업사이드 +{MIN_UPSIDE:.0%} 이상만 리포트(14일 뒤 다시 후보)"]
+        txt = "\n".join(x for x in parts if x)
+        notify.send(txt, level="P2")
+    except Exception as e:   # 보고 실패가 회차를 멈추지 않게
+        print(f"[미달 보고 실패] {type(e).__name__}: {e}")
+
+
 def block(eid, why):
     from datetime import datetime
+    why = _fix(why)
+    if "업사이드" in why:
+        report_low(eid, why)
     d = json.loads(BLOCKED.read_text(encoding="utf-8")) if BLOCKED.exists() else {}
     d[eid] = {"at": datetime.now().isoformat(timespec="minutes"), "why": why}
     BLOCKED.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")

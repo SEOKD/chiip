@@ -34,6 +34,14 @@ class TestLowUpside(unittest.TestCase):
         self.assertEqual(pr._hours("업사이드 -3.0% < +10%"), 24 * 14)
         self.assertEqual(pr.MIN_UPSIDE, 0.10)
 
+    def test_low_upside_is_reported_and_text_repaired(self):
+        bad = "업사이드 -18.5% < +10%".encode("utf-8").decode("utf-8", "surrogateescape")
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(pr, "BLOCKED", Path(t) / "b.json"),                 mock.patch.object(pr, "report_low") as rep:
+            pr.block("co-x", bad)
+            saved = (Path(t) / "b.json").read_text(encoding="utf-8")
+        rep.assert_called_once_with("co-x", "업사이드 -18.5% < +10%")
+        self.assertIn("업사이드 -18.5%", saved)
+
 
 if __name__ == "__main__":
     unittest.main()
