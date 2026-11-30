@@ -221,6 +221,8 @@ def fast_lane(items):
             e = dict(extra.get(it["item_id"]) or {})
             if e.get("title_ko"):
                 it["title_ko"] = e["title_ko"]
+            if it.get("_tdnet"):   # 적시공시 제목만 — 본문 미확인 한 줄을 맨 앞에(금액·시점은 원문 확인 뒤)
+                e["points"] = ["본문 미확인 · 적시공시 원제목 기준(원문 PDF 미열람 — 금액·시점 미확인)"] + [p for p in (e.get("points") or []) if "본문" not in p][:2]
             if it.get("_headline"):   # 헤드라인 공유 건 — 본문 미확인과 알파 영향 두 줄을 맨 앞에(모델 요약은 제목 사실만)
                 import fulltext
                 fulltext.release(it["item_id"], "sent_headline")
@@ -260,6 +262,9 @@ def body_gate(go_list, fetch=None, judge=None):
     moves = headline_alpha([it for it, _, _ in unread], judge) if unread else {}
     for it, lvl, why in go_list:
         if (it.get("fulltext") or {}).get("status") == "ok":
+            out.append((it, lvl, why))
+        elif fulltext.tdnet_title(it):   # 일본 적시공시 원제목 — 본문을 못 열어도 제목 자체가 공시라 바로 보낸다(2026-12-01 마스터 결정)
+            it["_tdnet"] = True
             out.append((it, lvl, why))
         elif moves.get(it.get("item_id")):
             it["_headline"] = moves[it["item_id"]]

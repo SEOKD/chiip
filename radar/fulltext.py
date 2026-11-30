@@ -159,6 +159,51 @@ def from_url(url):
     return (text, "") if len(text) >= 400 else (None, "본문 짧음")
 
 
+# ---- 일본 적시공시 원문(2026-12-01 마스터 결정 "Both, Kabutan bot-only") ----
+# 11-30 이비덴 설비투자 적시공시(15:40)를 15:47에 잡았지만 구글 뉴스 중계 주소라 본문을 못 열어 보류 → 끝내 안 나갔다.
+# TDnet·XjStorage·닛케이는 robots가 막고, 회사 IR 사이트(이비덴)는 적시공시를 올리지 않는다.
+# 가부탄(kabutan.jp)은 종목 뉴스 목록에 적시공시를 싣고 원문 PDF를 tdnet-pdf.kabutan.jp에 둔다 — robots 허용(Crawl-delay 3).
+# 약관 제4조는 축적·복제·법인 사업 이용을 금지한다 → 마스터 결정: 개인 봇 한정. PDF 전문은 git 제외 폴더(radar/inbox/jp_tdnet/)에만,
+# 산출물은 요지·숫자만 개인 텔레그램으로. 노션·리포트·공개 산출물·커밋에 원문을 쓰지 않는다(KABUTAN_INTERNAL).
+KABUTAN_INTERNAL = True
+TDNET_TITLE = re.compile(r"^\s*(?P<name>[^\[［]{1,40})[\[［](?P<code>[0-9A-Z]{4})[\]］][：:](?P<doc>.+?)\s+\d{4}年\d{1,2}月\d{1,2}日\s*\(適時開示\)")
+KB_DIR = common.ROOT / "radar" / "inbox" / "jp_tdnet"
+
+
+def tdnet_title(item):
+    """'회사[코드]：공시 제목 YYYY年M月D日(適時開示)' — 적시공시 미러 제목이면 {name, code, doc}, 아니면 None"""
+    m = TDNET_TITLE.match(item.get("title") or "")
+    return m.groupdict() if m else None
+
+
+def from_kabutan(item):
+    """가부탄 종목 뉴스 목록에서 같은 제목의 적시공시 → 원문 PDF 텍스트. (text, pdf_url, why)"""
+    t = tdnet_title(item)
+    if not t:
+        return None, None, "적시공시 제목 아님"
+    import html as _h
+    import pymupdf
+    page = _get(f"https://kabutan.jp/stock/news?code={t['code']}")
+    time.sleep(3)   # robots Crawl-delay 3
+    want = re.sub(r"\s+", "", t["doc"])
+    for href, title in re.findall(r'<a href="(https://kabutan\.jp/disclosures/pdf/\d{8}/\d+/?)"[^>]*>([^<]+)<', page):
+        if re.sub(r"\s+", "", _h.unescape(title)) != want:
+            continue
+        m = re.search(r"/pdf/(\d{8})/(\d+)", href)
+        pdf_url = f"https://tdnet-pdf.kabutan.jp/{m.group(1)}/{m.group(2)}.pdf"
+        req = __import__("urllib.request").request.Request(pdf_url, headers={"User-Agent": "Mozilla/5.0 (ChiipResearch)"})
+        with __import__("urllib.request").request.urlopen(req, timeout=30) as r:
+            data = r.read()
+        time.sleep(3)
+        if not data.startswith(b"%PDF"):
+            return None, pdf_url, "가부탄 PDF 아님"
+        text = "".join(p.get_text() for p in pymupdf.open(stream=data, filetype="pdf"))
+        KB_DIR.mkdir(parents=True, exist_ok=True)
+        (KB_DIR / f"{m.group(1)}_{t['code']}_{m.group(2)}.txt").write_text(text, encoding="utf-8")
+        return re.sub(r"[ 	]+", " ", text), pdf_url, ""
+    return None, None, "가부탄 목록에 같은 제목 없음"
+
+
 def is_relay(url):
     return "news.google.com" in (url or "")
 
@@ -265,6 +310,14 @@ def fetch(item, now=None):
     """항목 → fulltext dict(네트워크). 캐시·재시도는 enrich가 다룬다"""
     whys = []
     url = item.get("url") or ""
+    if tdnet_title(item):   # 일본 적시공시 — 가부탄 원문 PDF(개인 봇 한정, 2026-12-01)
+        try:
+            text, purl, why = from_kabutan(item)
+        except Exception as exc:
+            text, purl, why = None, None, f"가부탄 {type(exc).__name__}"
+        if text:
+            return done(text, "적시공시 원문 PDF(가부탄 사본)", purl)
+        whys.append(why)
     if is_sec(url):
         text, why = from_sec(item)
         if text:
