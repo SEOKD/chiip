@@ -30,11 +30,14 @@ STATE = "dx_spot"
 TABLES = {   # 표 머리 → (키, 저장 table 칸, 제목)
     "DRAM Spot Price": ("dram", "DRAM", "DRAM Spot Price"),
     "Module Spot Price": ("module", "DRAM 모듈", "DRAM Spot Price"),
-    "Wafer Spot Price": ("wafer", "NAND 웨이퍼", "NAND Wafer Spot Price — 512Gb TLC"),
+    "Wafer Spot Price": ("wafer", "NAND 웨이퍼", "NAND Wafer Spot Price (TLC)"),
 }
-WAFER_KEEP = "Wafer 512Gb TLC"   # NAND는 512Gb TLC 웨이퍼만(마스터 지시)
+WAFER_KEEP = "Wafer 512Gb TLC"
+# 2026-12-01 마스터 지시 "NAND Wafer Spot Price는 512Gb TLC와 함께 256Gb, 128Gb도 함께 제공하라. 하나의 그래프에 넣어라"
+WAFERS = ["Wafer 512Gb TLC", "Wafer 256Gb TLC", "Wafer 128Gb TLC"]
+LINE = [(0.165, 0.471, 0.839), (0.80, 0.33, 0.10), (0.20, 0.60, 0.35)]
 # 2026-12-01 마스터 지시 "DRAM Spot Price에 아래 항목만 그려라" — 모듈표의 두 품목만 'DRAM Spot Price'로 그린다. 칩 현물표(dram)는 저장만, 그림·발송 없음
-KEEP = {"module": ["DDR5 RDIMM 32GB 4800/5600", "DDR5 UDIMM 16GB 4800/5600"], "wafer": [WAFER_KEEP]}
+KEEP = {"module": ["DDR5 RDIMM 32GB 4800/5600", "DDR5 UDIMM 16GB 4800/5600"], "wafer": WAFERS}
 SEND = ("module", "wafer")
 
 
@@ -72,7 +75,7 @@ def parse(text):
         item = _item(key, x)
         if key == "dram" and not item.startswith("DDR") and re.fullmatch(r"DDR\d\w*", c[i - 1].strip()):
             item = f"{c[i - 1].strip()} {item}"   # 'DDR3' 칸이 따로 붙은 줄 → 'DDR3 4Gb 512Mx8 1600/1866'(아카이브 이력과 같은 이름)
-        if key == "wafer" and item != WAFER_KEEP:
+        if key == "wafer" and item not in WAFERS:
             continue
         rows.append({"date": when[:10], "updated": when, "table": TABLES[[k for k, v in TABLES.items() if v[0] == key][0]][1],
                      "item": item, "high": nums[2], "low": nums[3], "avg": nums[4], "chg": pct, "source": "live", "url": URL})
@@ -129,6 +132,8 @@ def chart(key, rows=None, today=None, path=None):
     S = [(it, p) for it, p in S if p]
     if not S:
         return None
+    if key == "wafer":
+        return _one(key, title, S, since, path)
     cols = 1 if len(S) == 1 else 2
     nr = math.ceil(len(S) / cols)
     ph, W = 170, 720
@@ -152,6 +157,58 @@ def chart(key, rows=None, today=None, path=None):
     return path, S
 
 
+def _one(key, title, S, since, path=None):
+    """여러 품목을 한 그림에 — 웨이퍼 128·256·512Gb TLC(마스터 지시 2026-12-01). y축은 셋을 합친 기간 최저~최고"""
+    import pymupdf
+    from memory_spot import _nice, _txt
+    W, H = 720, 420
+    x0, y0, x1, y1 = 78, 110, 690, 370
+    doc = pymupdf.open()
+    page = doc.new_page(width=W, height=H)
+    page.draw_rect(page.rect, color=None, fill=T.SURF)
+    last = max(p[-1][0] for _, p in S)
+    d0 = min(p[0][0] for _, p in S)
+    _txt(page, (30, 32), f"{title} — 지난 12개월", 14, T.INK)
+    _txt(page, (30, 50), f"Session Average(달러) · {since.strftime('%y/%m/%d')} ~ {last.strftime('%y/%m/%d')} · y축은 기간 최저~최고에 맞춤 · 주 1회 갱신", 8, T.INK2)
+    ys = [v for _, p in S for _, v in p]
+    lo, hi = min(ys), max(ys)
+    pad = (hi - lo) * 0.06 or hi * 0.02 or 1
+    step = _nice((hi - lo + 2 * pad) / 6)
+    lo, hi = math.floor((lo - pad) / step) * step, math.ceil((hi + pad) / step) * step
+    span = max((last - d0).days, 1)
+    X = lambda d: x0 + (x1 - x0) * (d - d0).days / span   # noqa: E731
+    Y = lambda v: y1 - (y1 - y0) * (v - lo) / (hi - lo)    # noqa: E731
+    v = lo
+    while v <= hi + 1e-9:
+        page.draw_line((x0, Y(v)), (x1, Y(v)), color=T.GRID, width=0.5)
+        _txt(page, (x0 - 4, Y(v) + 3), f"${v:,.0f}" if step >= 1 else f"${v:,.2f}", 7.5, T.MUTED, right=True)
+        v += step
+    m = date(d0.year, d0.month, 1)
+    while m <= last:
+        if m >= d0:
+            _txt(page, (X(m) - 6, y1 + 13), f"{m.month}월", 7.5, T.MUTED)
+        m = date(m.year + (m.month == 12), m.month % 12 + 1, 1)
+    lx = 30
+    for n, (it, p) in enumerate(S):
+        col = LINE[n % len(LINE)]
+        xy = [(X(d), Y(v)) for d, v in p]
+        if len(xy) > 1:
+            page.draw_polyline(xy, color=col, width=1.6)
+        for q in xy:
+            page.draw_circle(q, 1.3, color=col, fill=col)
+        page.draw_circle(xy[-1], 3.0, color=T.SURF, fill=col, width=1.0)
+        _txt(page, (xy[-1][0] - 4, xy[-1][1] - 6), f"${p[-1][1]:,.2f}", 8, col, right=True)
+        page.draw_line((lx, 78), (lx + 16, 78), color=col, width=2.2)
+        lab = it.replace("Wafer ", "")
+        _txt(page, (lx + 20, 81), lab, 9, T.INK)
+        lx += 40 + len(lab) * 6
+    _txt(page, (30, H - 14), "자료: DRAMeXchange 공개 가격표(개인 열람용, 재배포 금지). 점은 관측일, 사이는 선으로 이었다.", 7, T.MUTED)
+    T.OUT.mkdir(parents=True, exist_ok=True)
+    path = Path(path or T.OUT / f"dx_{key}_{last.strftime('%Y%m%d')}.png")
+    page.get_pixmap(dpi=150).save(str(path))
+    return path, S
+
+
 def caption(key, S):
     title = next(v[2] for v in TABLES.values() if v[0] == key)
     L = [f"■{title}", ""]
@@ -164,12 +221,12 @@ def caption(key, S):
     return "\n".join(L)
 
 
-def backfill(since="20251125", pause=6.0):
+def backfill(since="20251125", pause=6.0, done_key="wb_done"):
     """인터넷 아카이브의 첫 화면 스냅숏(하루 1장)을 다시 읽어 모듈표 등 12개월 이력 채우기 — 이어받기 가능, 6초 간격"""
     import time
     import gpu_daily
     st = common.load_state(STATE, {})
-    done = set(st.get("wb_done") or [])
+    done = set(st.get(done_key) or [])
     snaps = json.loads(gpu_daily._wb_get(f"{gpu_daily.CDX}?url=www.dramexchange.com/&from={since}&output=json&filter=statuscode:200&collapse=timestamp:8&fl=timestamp,original"))[1:]
     total = 0
     for ts, orig in snaps:
@@ -185,7 +242,7 @@ def backfill(since="20251125", pause=6.0):
         n = T.merge([{**r, "source": f"wayback:{ts}", "url": url} for r in got])
         total += n
         done.add(ts)
-        st["wb_done"] = sorted(done)
+        st[done_key] = sorted(done)
         common.save_state(STATE, st)
         print(f"[DX] {ts[:8]} {len(got)}행 새 {n}", flush=True)
     return total
@@ -225,6 +282,8 @@ def main(argv):
     sys.stdout.reconfigure(encoding="utf-8")
     if argv[:1] == ["--backfill"]:
         print(f"[DX] 새 {backfill(argv[1] if len(argv) > 1 else '20251125')}행")
+    elif argv[:1] == ["--backfill-wafer"]:   # 256·128Gb 웨이퍼 이력(2026-12-01 이전 소급분은 512Gb만 읽었다) — 스냅숏을 다시 읽는다
+        print(f"[DX] 새 {backfill(argv[1] if len(argv) > 1 else '20251125', done_key='wb_wafer')}행")
     elif argv[:1] == ["--chart"]:
         out = chart(argv[1] if len(argv) > 1 else "dram")
         print(out[0] if out else "자료 없음")
