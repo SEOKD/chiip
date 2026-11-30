@@ -57,6 +57,9 @@ def _v(a, i):
 def _m(v, cur="$", unit="M"):
     if v is None:
         return UNKNOWN
+    if unit == "M" and abs(v) >= 1000:   # $1,000M 이상은 $B(마스터 지시 2026-10-29 금액 단위, 발행 전 점검 '금액 표기')
+        v, unit = v / 1000, "B"
+        return f"−{cur}{abs(v):,.2f}{unit}" if v < 0 else f"{cur}{v:,.2f}{unit}"
     return f"−{cur}{abs(v):,.1f}{unit}" if v < 0 else f"{cur}{v:,.1f}{unit}"
 
 
