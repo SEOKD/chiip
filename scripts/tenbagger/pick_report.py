@@ -148,7 +148,7 @@ def non_ai_turn(today):
 BLOCKED = ROOT / "outputs" / "tenbagger" / "reports" / "blocked.json"
 BLOCK_HOURS = 20   # 막힌 종목은 이만큼 건너뛰고 다음 후보로 — 같은 날 남은 회차가 같은 종목에서 다시 멈추지 않게
 # 다음 실적 시즌 전에는 풀리지 않는 사유는 길게 건너뛴다(2026-11-19 22시: 이오테크닉스가 11/16·11/19 두 번 '어닝콜 스크립트 없음'으로 회차를 날렸다)
-BLOCK_LONG = {"업사이드": 24 * 14, "어닝콜 스크립트": 24 * 45, "Fiscal.ai에 없": 24 * 45, "Company not found": 24 * 45}   # Fiscal 미수록(OTC 등)도 다음 시즌까지(2026-11-20 Netlist)
+BLOCK_LONG = {"업사이드": 24 * 14, "< 5.0": 24 * 14, "어닝콜 스크립트": 24 * 45, "Fiscal.ai에 없": 24 * 45, "Company not found": 24 * 45}   # Fiscal 미수록(OTC 등)도 다음 시즌까지(2026-11-20 Netlist)
 
 
 def kr_no_script(k, uni):
@@ -224,22 +224,29 @@ def pick(today=None):
             base = hit or {"id": f"us-{key.lower()}" if key.isalpha() and q["mode"] else key, "name": key, "ticker": key}
             return {**base, "reason": "마스터 요청 대기열", **({"mode": q["mode"], "note": q["note"]} if q["mode"] else {})}
     done = done | low_upside(today, uni)   # 업사이드 +10% 미만은 대기열 밖에서 고르지 않는다(2026-11-29)
+    al = ROOT / "knowledge" / "models" / "alpha" / "latest.json"
+    d = json.loads(al.read_text(encoding="utf-8")) if al.exists() else {}
+    th = float(d.get("threshold", 5.0))
+    tk2id = {str(u.get("ticker") or "").upper(): k for k, u in uni.items()}
+
+    def alpha_ok(k, tk=None):
+        """알파 5.0 이상만 대기열 밖에서 고른다(마스터 지시 2026-11-30 "Chiip Ten-bagger 시스템에서 알파 점수 5.0 이상 받는 종목이어야 한다")"""
+        row = (d.get("rows") or {}).get(k) or (d.get("rows") or {}).get(tk2id.get(str(tk or "").upper()), {})
+        return (row.get("total") or 0) >= th
     hit = notion_pick(today, uni)
-    if hit:
+    if hit and alpha_ok(hit["id"], hit.get("ticker")):
         return hit
     tb = ROOT / "knowledge" / "models" / "tenbagger" / "watch.csv"
     if tb.exists():
         with tb.open(encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
-                if r.get("status") != "종료" and r.get("cand_id") and r["cand_id"] not in done and (r.get("ticker") or "") not in done:   # 후보 번호(TB-…)와 티커 둘 다로 중복 확인(2026-10-30 INIO 재선택 버그)
+                if r.get("status") != "종료" and r.get("cand_id") and r["cand_id"] not in done and (r.get("ticker") or "") not in done and alpha_ok(r["cand_id"], r.get("ticker")):   # 후보 번호(TB-…)와 티커 둘 다로 중복 확인(2026-10-30 INIO 재선택 버그)
                     return {"id": r["cand_id"], "name": r.get("company"), "ticker": r.get("ticker"), "reason": "텐배거 추적 후보"}
     cov = yaml.safe_load((ROOT / "config" / "coverage.yaml").read_text(encoding="utf-8")) if (ROOT / "config" / "coverage.yaml").exists() else {}
     for c in (cov or {}).get("companies") or []:   # 발굴 위원회 통과(커버리지 focus) — 아직 리포트가 없으면 우선
-        if c.get("stage", "focus") == "focus" and c["id"] not in done:
+        if c.get("stage", "focus") == "focus" and c["id"] not in done and alpha_ok(c["id"], c.get("code")):
             return {"id": c["id"], "name": c.get("name"), "ticker": str(c.get("code")), "market": c.get("market"), "reason": "Chiip Ten-bagger 커버리지"}
-    al = ROOT / "knowledge" / "models" / "alpha" / "latest.json"
     if al.exists():
-        d = json.loads(al.read_text(encoding="utf-8"))
         rows = sorted(((k, v) for k, v in (d.get("rows") or {}).items() if (v.get("total") or 0) >= float(d.get("threshold", 5.0))),
                       key=lambda kv: -(kv[1].get("total") or 0))
         bal = non_ai_turn(today)
@@ -255,19 +262,18 @@ def pick(today=None):
                 return {"id": k, "name": v.get("name") or u.get("name"), "ticker": u.get("ticker"), "reason": f"알파 {v.get('total')}(최고 순)"}
     pf = yaml.safe_load((ROOT / "config" / "portfolio.yaml").read_text(encoding="utf-8")) or {}
     for h in pf.get("holdings") or []:
-        if h.get("status", "보유") == "보유" and h["id"] not in done and h["ticker"] not in done:
+        if h.get("status", "보유") == "보유" and h["id"] not in done and h["ticker"] not in done and alpha_ok(h["id"], h["ticker"]):
             return {"id": h["id"], "name": h["name"], "ticker": h["ticker"], "reason": "보유 종목"}
     if al.exists():
-        th = float(d.get("threshold", 5.0))
         scored = sorted(((k, v) for k, v in (d.get("rows") or {}).items() if v.get("total") is not None and (uni.get(k) or {}).get("ticker")), key=lambda kv: -kv[1]["total"])
         for k, v in scored:
-            if v["total"] < th and k not in done and uni[k]["ticker"] not in done:
+            if False and v["total"] < th and k not in done and uni[k]["ticker"] not in done:   # 알파 5.0 미만은 고르지 않는다(2026-11-30) — 코드 삭제 금지라 끈다
                 return {"id": k, "name": v.get("name") or uni[k].get("name"), "ticker": uni[k]["ticker"], "reason": f"알파 {v['total']}(5.0 이상 후보 소진)"}
         soon = recent(today, REPEAT_MIN_DAYS)
         for k, v in scored:
             if v["total"] >= th and k not in soon and uni[k]["ticker"] not in soon:
                 return {"id": k, "name": v.get("name") or uni[k].get("name"), "ticker": uni[k]["ticker"], "reason": f"알파 {v['total']}(후보 소진, {REPEAT_MIN_DAYS}일 지난 재작성)"}
-    return {"id": None, "reason": f"후보 없음(모두 {REPEAT_MIN_DAYS}일 안에 작성)"}
+    return {"id": None, "reason": f"후보 없음(알파 5.0 이상·업사이드 관문 통과 후보 소진 — 시장 전체 스크리너로)"}
 
 
 def done(eid, ticker, html_path, view, today=None):
