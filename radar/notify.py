@@ -279,7 +279,22 @@ def guidance_est(text):
 def send(text, level="P1", ref=None, html_mode=False, md=False, buttons=None):
     if not html_mode:
         text = guidance_est(text)
+    row = None
+    if level == "PULSE":   # 이미 보낸 사건이면 막고, 보낸 뒤 장부에 남긴다(2026-12-01 CORZ 21:06·21:10 이중 발송, radar/story_ledger.direct)
+        try:
+            import story_ledger
+            dup, row = story_ledger.direct(text)
+            if dup:
+                _log(f"[차단:이미 보낸 사건 {dup.get('why')} · {(dup.get('at') or '')[11:16]} {(dup.get('text') or '')[:40]}][{level}] {text[:60]}")
+                return False
+        except Exception:
+            row = None
     ok = _send(text, level, ref, html_mode, md, buttons)
+    if ok and row:
+        try:
+            story_ledger.record([row])
+        except Exception:
+            pass
     run_ledger.send_row(text, level, ok)
     if ok:   # 피드 가독성 채점·양식 개선용 보관(마스터 지시 2026-11-04 "가독성 있게 쓰도록 보고 양식을 지속 개선") — git 제외
         try:

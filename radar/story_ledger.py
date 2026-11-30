@@ -110,6 +110,56 @@ def record(rows, now=None):
     common.save_state(STATE, st)
 
 
+# ---- Pulse 직접 발송(pulse_feed를 거치지 않은 PULSE 글) — 2026-12-01 마스터 지시 "이건 왜 같은 내용을 두 번이나 전달하는 거야?"
+# 11-30 Pulse 회차가 양식 조립기(pulse_feed)를 건너뛰고 notify.send(level=PULSE)로 직접 보냈다 → 장부에 안 남아
+# 4분 뒤 같은 IR 원문을 실시간 알림(P1)이 다시 보냈고(CORZ 21:06·21:10), Pulse끼리도 19분 사이 같은 사건을 두 번(CoreWeave 21:47·22:06).
+# notify.send가 PULSE 글마다 여기서 재고(이미 보낸 사건이면 막고), 보낸 뒤 장부에 남긴다.
+URL_RX = re.compile(r"https?://[^\s)\]>\"'｜]+")
+
+
+def _headline(text):
+    for ln in (text or "").splitlines():
+        ln = re.sub(r"<[^>]+>|\*\*|^﻿", "", ln).strip()
+        if ln and not ln.startswith("[Chiip"):
+            return ln[:200]
+    return ""
+
+
+def _codes_in(text):
+    """머리줄에 나온 종목코드·회사 이름(감시 목록) → 종목코드"""
+    try:
+        import notify
+        tk = notify._tickers()
+    except Exception:
+        return set()
+    out = set()
+    for name, code in tk.values():
+        if not code:
+            continue
+        c = str(code).upper()
+        if re.search(rf"(?<![A-Za-z0-9]){re.escape(c)}(?![A-Za-z0-9])", text) and (len(c) >= 3 or not c.isalpha()):
+            out.add(c)
+        elif name and len(name) >= 4 and re.search(rf"(?<![A-Za-z]){re.escape(name)}(?![A-Za-z])", text, re.I):
+            out.add(c)
+    return out
+
+
+def direct(text, now=None):
+    """PULSE 글 → (같은 사건 장부 줄 또는 None, 남길 줄). pulse_feed가 방금(30분 안) 남긴 자기 묶음이면 (None, None) — 그대로 보낸다"""
+    now = now or common.now_kst()
+    urls = {norm_url(u.rstrip(".,")) for u in URL_RX.findall(text or "")}
+    head = _headline(text)
+    codes = _codes_in(head)
+    for e in recent(now, 0.5):
+        if e["ch"] == "pulse" and e.get("feed") and not str(e.get("feed")).startswith("direct") and (
+                urls & set(e.get("urls") or []) or any(t and t[:30] in (text or "") for t in [e.get("text")] + list(e.get("titles") or []))):
+            return None, None
+    row = {"feed": f"direct:{now:%Y%m%d_%H%M%S}", "codes": sorted(codes), "text": head, "titles": [head], "urls": sorted(urls)}
+    if not head:
+        return None, None
+    return match(codes, [head], urls, now), row
+
+
 def forget_feed(feed):
     """같은 묶음을 다시 만들 때 앞서 남긴 줄을 지운다(재실행해도 한 번만 남게)"""
     st = common.load_state(STATE, {"rows": []})
