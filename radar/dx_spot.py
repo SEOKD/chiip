@@ -29,10 +29,13 @@ URL = "https://www.dramexchange.com/"
 STATE = "dx_spot"
 TABLES = {   # 표 머리 → (키, 저장 table 칸, 제목)
     "DRAM Spot Price": ("dram", "DRAM", "DRAM Spot Price"),
-    "Module Spot Price": ("module", "DRAM 모듈", "DRAM Module Spot Price"),
+    "Module Spot Price": ("module", "DRAM 모듈", "DRAM Spot Price"),
     "Wafer Spot Price": ("wafer", "NAND 웨이퍼", "NAND Wafer Spot Price — 512Gb TLC"),
 }
 WAFER_KEEP = "Wafer 512Gb TLC"   # NAND는 512Gb TLC 웨이퍼만(마스터 지시)
+# 2026-12-01 마스터 지시 "DRAM Spot Price에 아래 항목만 그려라" — 모듈표의 두 품목만 'DRAM Spot Price'로 그린다. 칩 현물표(dram)는 저장만, 그림·발송 없음
+KEEP = {"module": ["DDR5 RDIMM 32GB 4800/5600", "DDR5 UDIMM 16GB 4800/5600"], "wafer": [WAFER_KEEP]}
+SEND = ("module", "wafer")
 
 
 def _item(key, name):
@@ -121,7 +124,7 @@ def chart(key, rows=None, today=None, path=None):
     since = today - timedelta(days=365)
     table, title = next((v[1], v[2]) for v in TABLES.values() if v[0] == key)
     items = (common.load_state(STATE, {}).get("items") or {}).get(key) or sorted({r["item"] for r in rows if r.get("table") == table})   # 대시보드 순서
-    items = [WAFER_KEEP] if key == "wafer" else items   # NAND는 512Gb TLC 웨이퍼만
+    items = KEEP.get(key, items)
     S = [(it, [p for p in T.wafer_series(it, rows) if p[0] >= since] if key == "wafer" else _series(it, since, rows)) for it in items]
     S = [(it, p) for it, p in S if p]
     if not S:
@@ -207,7 +210,7 @@ def run(send=True):
         if seen.get(k) is None and not st.get("primed"):
             seen[k] = when   # 첫 실행은 기준선만(이미 나간 값 재발송 방지)
             continue
-        out = chart(k)
+        out = chart(k) if k in SEND else None
         if out and send:
             notify.send_photo(out[0], caption(k, out[1]), level="P2")
         seen[k] = when
