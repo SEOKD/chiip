@@ -269,7 +269,7 @@ def pick(today=None):
         for k, v in scored:
             if False and v["total"] < th and k not in done and uni[k]["ticker"] not in done:   # 알파 5.0 미만은 고르지 않는다(2026-11-30) — 코드 삭제 금지라 끈다
                 return {"id": k, "name": v.get("name") or uni[k].get("name"), "ticker": uni[k]["ticker"], "reason": f"알파 {v['total']}(5.0 이상 후보 소진)"}
-        soon = recent(today, REPEAT_MIN_DAYS)
+        soon = recent(today, REPEAT_MIN_DAYS) | blocked_ids() | low_upside(today, uni)   # 막힌 종목·원장 업사이드 +10% 미만도 재작성에서 뺀다(2026-12-01 — AXTI·WDC가 관문 미달인데 다시 뽑혔다)
         for k, v in scored:
             if v["total"] >= th and k not in soon and uni[k]["ticker"] not in soon:
                 return {"id": k, "name": v.get("name") or uni[k].get("name"), "ticker": uni[k]["ticker"], "reason": f"알파 {v['total']}(후보 소진, {REPEAT_MIN_DAYS}일 지난 재작성)"}
