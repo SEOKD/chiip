@@ -1,0 +1,2499 @@
+{
+ "id": "co-melco",
+ "name": "Mitsubishi Electric",
+ "ticker": "6503",
+ "as_of": "2026-11-30",
+ "unit": "BJPY",
+ "currency_symbol": "¥",
+ "unit_usd": 6451612.9,
+ "usd_per_unit": 0.0064516,
+ "industry": "electrical_equipment",
+ "industry_why": "FA 기기·공조·빌딩·전력·방위·파워 반도체를 함께 하는 일본 종합 전기기기 회사다. 1H FY3/27 매출 비중은 라이프(공조·빌딩) 42%, 인더스트리·모빌리티(FA·자동차기기) 29%, 인프라(사회·에너지·방위우주) 22%, 반도체·디바이스 5%다(2Q 결산설명자료 22쪽, 소거 전 합계 기준)",
+ "region_mix": {
+  "JP": 0.454,
+  "US": 0.143,
+  "CN": 0.113,
+  "ASIA": 0.125,
+  "EU": 0.146,
+  "OTHER": 0.019
+ },
+ "region_why": "1H FY3/27 향선지별 매출(2Q 결산설명자료 15쪽): 일본 ¥1,418.2B, 북미 ¥447.9B, 중국 ¥352.4B, 아시아(중국 제외) ¥390.1B, 유럽 ¥455.9B, 기타 ¥60.3B ÷ ¥3,125.1B. US 칸은 북미 전체다",
+ "tax": 0.24,
+ "main_metric": "eps",
+ "main_metric_why": "흑자 회사이고 감가상각(TTM ¥230B)이 조정 영업이익(TTM ¥641B)의 약 3분의 1이라 EPS가 주요 지표다. 회사 가이던스도 순이익·EPS(¥227.20)로 낸다",
+ "sbc_pct_rev": 0.0,
+ "sbc_why": "회사 기준 '조정 영업이익'은 사업·자산 매각 손익과 감손을 뺀 값이고 주식 보상을 더하지 않는다 — 일본 회사의 주식 보상은 매출 대비 미미해 0으로 둔다",
+ "profile": {
+  "price": 4817.0,
+  "shares_basic": 2.046880069,
+  "shares_date": "2026-09-30",
+  "cash": 956.448,
+  "debt": 338.802,
+  "customer_deposits": 0.0,
+  "div_yield": 0.0125,
+  "source": "가격 = TradingView TSE:6503 11/30 종가 ¥4,817. 주식 = 발행 2,113,201,551주 − 자기주식 66,321,482주(9/30, 2Q 결산단신 2쪽). 현금 ¥956,448M, 사채·차입·리스 부채 ¥338,802M(9/30, 2Q 결산단신 4쪽). 배당 연 ¥60 예상 ÷ ¥4,817"
+ },
+ "leases": {
+  "liab": 0.0,
+  "rate": null,
+  "in_debt": true,
+  "source": "결산단신은 리스 부채를 사채·차입금과 합쳐 '사채·차입금 및 리스 부채 잔고' ¥338,802M로 적는다 — 위 debt에 이미 들어 있다(따로 분리 미공시)"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "options": 0.0,
+  "rsu": 0,
+  "warrants": 0,
+  "converts_shares": 0.0,
+  "date": "2026-09-30",
+  "source": "2Q 결산단신 1쪽 — 기본 EPS ¥145.12와 희석 EPS ¥145.12가 같다(희석 잠재주식 없음). 임원 주식 보상은 신탁 보유 자기주식으로 준다"
+ },
+ "financials": {
+  "rev_ttm": 6287.2,
+  "ebit_ttm": 566.7,
+  "invested_capital": 4078.336,
+  "capex_ttm": 264.52,
+  "da_ttm": 230.401,
+  "sbc_ttm": 0.0,
+  "rnd_ttm": 242.4,
+  "acq_ttm": 179.05,
+  "basis": "IFRS 연결. ebit_ttm은 공시 영업이익(기타 손익 포함). 회사 기준 조정 영업이익 TTM은 ¥641.4B(FY3/26 ¥501.2B − 1H FY3/26 ¥204.6B + 1H FY3/27 ¥344.8B)",
+  "note": "TTM = FY3/26 − 1H FY3/26 + 1H FY3/27. 매출 ¥5,894.7B − ¥2,732.5B + ¥3,125.1B = ¥6,287.3B(분기 합 ¥6,287.2B). 영업이익 3Q26 ¥70.3B·4Q26 ¥138.3B(구조 개혁 손실 포함)·1Q27 ¥137.3B·2Q27 ¥220.8B. 설비투자 = 유형자산 취득 현금 ¥196.2B − ¥87.1B + ¥155.5B. 감가상각 = ¥233.8B − ¥107.8B + ¥104.5B. 연구개발 = FY3/26 ¥235.9B − 1H ¥113.7B + 1H ¥120.2B. 인수 지출 = 자회사 취득 ¥158.1B − ¥6.3B + ¥29.2B. 투하자본 = 모회사 귀속 자본 ¥4,696.0B + 사채·차입·리스 ¥338.8B − 현금 ¥956.4B. 퇴직급여 자산 ¥655.1B(3월 말 ¥967.3B)이 자본에 들어 있다"
+ },
+ "peers_basis": "ntm",
+ "peers_source": "공개 시세 개요(11/30 종가, Easyconomics 경유 yfinance). 일본 종합 전기·FA 4곳(히타치·후지전기·야스카와전기·화낙)과 유럽 2곳(Siemens·Schneider Electric). 선행 P/E는 시세 개요 값이라 집계 기준(회계연도·조정 여부)이 회사마다 다를 수 있다",
+ "peers": [
+  {
+   "ticker": "히타치",
+   "key": "TSE:6501",
+   "rev": 11413.4,
+   "ebit_margin": 0.119,
+   "mcap": 24434.0,
+   "pb": 3.75,
+   "debt": 1028.9,
+   "cash": 1967.5,
+   "ev_sales": 1.95,
+   "growth": 0.148,
+   "pe_fwd": 30.9
+  },
+  {
+   "ticker": "후지전기",
+   "key": "TSE:6504",
+   "rev": 1277.8,
+   "ebit_margin": 0.119,
+   "mcap": 1611.7,
+   "pb": 1.98,
+   "debt": 57.3,
+   "cash": 75.5,
+   "ev_sales": 1.22,
+   "growth": 0.084,
+   "pe_fwd": 18.2
+  },
+  {
+   "ticker": "야스카와전기",
+   "key": "TSE:6506",
+   "rev": 567.5,
+   "ebit_margin": 0.079,
+   "mcap": 924.6,
+   "pb": 1.83,
+   "debt": 125.3,
+   "cash": 66.1,
+   "ev_sales": 1.67,
+   "growth": 0.09,
+   "pe_fwd": 17.4
+  },
+  {
+   "ticker": "화낙",
+   "key": "TSE:6954",
+   "rev": 924.0,
+   "ebit_margin": 0.232,
+   "mcap": 5069.5,
+   "pb": 2.68,
+   "debt": 0.0,
+   "cash": 787.1,
+   "ev_sales": 4.51,
+   "growth": 0.149,
+   "pe_fwd": 31.7
+  },
+  {
+   "ticker": "Siemens",
+   "key": "XETR:SIE",
+   "rev": 15007.0,
+   "ebit_margin": 0.135,
+   "mcap": 34967.3,
+   "pb": 2.83,
+   "debt": 8500.0,
+   "cash": 2323.1,
+   "ev_sales": 2.83,
+   "growth": 0.105,
+   "pe_fwd": 19.1
+  },
+  {
+   "ticker": "Schneider Electric",
+   "key": "EPA:SU",
+   "rev": 7567.6,
+   "ebit_margin": 0.179,
+   "mcap": 23756.8,
+   "pb": 5.16,
+   "debt": 3745.6,
+   "cash": 813.2,
+   "ev_sales": 3.34,
+   "growth": 0.098,
+   "pe_fwd": 17.8
+  }
+ ],
+ "peers_note": "유럽 2곳의 유로 금액은 ¥180/€로 환산(2Q 결산설명자료 1H 평균 ¥185, 하반기 가정 ¥175의 가운데)",
+ "scenario_probs_why": "조정 없음 — 계산된 확률을 그대로 쓴다",
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "multiple_view": {
+  "adj": 0,
+  "why": "조정 없음 — 자동차기기 지분 50% 매각·배전제어기기 지분법 전환으로 매출이 줄어드는 몫은 시나리오 EPS(FY3/28 기본 ¥280)에 넣었고 배수에서 다시 깎지 않는다"
+ },
+ "next_event": {
+  "date": "2027-02-03",
+  "tag": "3Q FY3/27 결산 발표(예상 — 지난해 3Q 발표일 2/3 기준, 회사 확정 공지 전) — FA 수주 증가율이 2Q +54%에서 유지되는지, 통기 조정 영업이익 ¥710B 달성 경로"
+ },
+ "guidance": {
+  "rev_fy0": [
+   6550.0,
+   6550.0
+  ],
+  "op_fy0": 710.0,
+  "ebit_margin_fy0": 0.1084,
+  "ni_fy0": 465.0,
+  "eps_fy0": 227.2,
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "long_term": "중기 경영 전략(2026-05-29 발표, FY2026~2030): 데이터센터 관련 매출 FY2030 ¥0.4T(FY3/27 ¥200B 초과 예상), 주주환원 누계 ¥1.6T·총환원성향 60% 이상, 배당은 조정 DOE 3% 기준(2Q 질의응답). 영업이익률 목표 수치는 이번 회차에 중기 전략 원문을 열지 못해 미확인",
+  "history": "FY3/27 가이던스: 4/28 첫 가이던스(이번 회차 미열람) → 7/31 매출 ¥6,270B·조정 영업이익 ¥620B·순이익 ¥495B → 10/30 매출 ¥6,550B·조정 영업이익 ¥710B·순이익 ¥465B(EPS ¥227.20). 순이익만 내린 것은 자동차기기 사업 양도 계약에 따른 하반기 감손 약 ¥100B 때문이다(2Q 질의응답)",
+  "source": "2Q 결산단신 1쪽·결산설명자료 17·24쪽(2026-10-30) https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf",
+  "next": {
+   "period": "3Q27",
+   "rev": 1640000,
+   "rev_cons": 1569450,
+   "eps": null,
+   "eps_cons": 66.49,
+   "unit": "¥M",
+   "note": "회사는 분기 가이던스를 내지 않는다. 3Q 매출 ¥1,640,000M은 하반기 계획(통기 ¥6,550B − 상반기 ¥3,125.1B = ¥3,424.9B)의 절반 근사(계산). 컨센서스는 시세 원천의 다음 분기 추정"
+  }
+ },
+ "consensus": {
+  "rev": {
+   "FY2027": 6524.0
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "ebit_margin": {
+   "FY2027": 0.1084
+  },
+  "n_analysts": null,
+  "revisions_90d": {},
+  "quarters_est": {
+   "2027Q3": 1569.45,
+   "2027Q4": 1829.55
+  },
+  "quarters_act": {
+   "2026Q3": 1423.5,
+   "2026Q4": 1738.7,
+   "2027Q1": 1496.6,
+   "2027Q2": 1628.4
+  },
+  "eps_quarters_est": {
+   "2027Q3": 66.49
+  },
+  "eps_fy": {
+   "FY2027": 256.53
+  },
+  "ratings": {},
+  "note": "Fiscal.ai·Zacks가 일본 추정을 내지 않는다(Fiscal.ai 미수록). 연간 매출 ¥6,524.0B·EPS ¥256.53과 다음 분기 추정은 시세 원천 칸(11/15 저장, jp_consensus.csv). 이익률은 연간 조정 영업이익 컨센서스를 확인하지 못해 회사 가이던스 10.8%를 넣었다. 애널리스트 수·범위·투자의견 분포는 미확인. 11/16 대형 증권사 두 곳이 목표주가 ¥6,400(미국계 '강세' 유지·하향, 일본계 '강세'로 상향 — 아이피스 株予報 제목 기준)",
+  "surprise": [
+   {
+    "period": "2027Q2",
+    "metric": "매출",
+    "unit": "백만 엔",
+    "actual": 1628400,
+    "est": 1574024,
+    "est_src": "시세 원천 발표 전 추정(11/2 저장)",
+    "basis": "gaap"
+   },
+   {
+    "period": "2027Q2",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 92.3,
+    "est": 78.28,
+    "est_src": "시세 원천 발표 전 추정(11/2 저장)",
+    "basis": "gaap"
+   },
+   {
+    "period": "2027Q1",
+    "metric": "매출",
+    "unit": "백만 엔",
+    "actual": 1496600,
+    "est": null,
+    "est_src": "미확인",
+    "basis": "gaap"
+   },
+   {
+    "period": "2027Q1",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 52.8,
+    "est": null,
+    "est_src": "미확인",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q4",
+    "metric": "매출",
+    "unit": "백만 엔",
+    "actual": 1738700,
+    "est": null,
+    "est_src": "미확인",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q4",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 53.5,
+    "est": null,
+    "est_src": "미확인",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "매출",
+    "unit": "백만 엔",
+    "actual": 1423500,
+    "est": null,
+    "est_src": "미확인",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 53.1,
+    "est": null,
+    "est_src": "미확인",
+    "basis": "gaap"
+   }
+  ],
+  "surprise_note": "분기 EPS = 그 분기 모회사 귀속 순이익 ÷ 기중 평균 주식(계산). 2Q27 ¥92.3 = 상반기 ¥145.12 − 1Q ¥52.8(순이익 ¥108.1B ÷ 2,046.7M주). 2Q 매출 실적은 회사 ¥1,628.4B, 시세 원천 저장값 ¥1,628,038M. 1Q27·4Q26·3Q26 발표 전 추정은 보도 인용을 확인하지 못해 비웠다",
+  "price_window": {
+   "from": 5318.0,
+   "to": 4817.0,
+   "note": "1Q 발표 전날 7/30 종가 ¥5,318 → 11/30 ¥4,817(TradingView 일봉)"
+  }
+ },
+ "multiples_now": {
+  "pe_fwd": 17.2,
+  "pe_fwd2": 16.1,
+  "pe_fwd3": 15.0
+ },
+ "forward": {
+  "as_of": "2026-11-30",
+  "ntm": {
+   "eps": 280.0,
+   "ebitda": 905.0,
+   "ebit": 685.0,
+   "revenue": 5940.0,
+   "rev_ttm": 6287.2
+  },
+  "horizons": {
+   "2": {
+    "eps": 300.0,
+    "ext": 1
+   },
+   "3": {
+    "eps": 322.0,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "model"
+  },
+  "source": "Fwd 1Y = 다음 회계연도 FY3/28(Chiip 추정 — FY3/28 컨센서스 미확인). 매출 ¥5,940B = FY3/27 가이던스 ¥6,550B − 자동차기기 ¥870B(지분 50% 양도 뒤 지분법) − 배전제어기기 약 ¥100B(지분법 전환) + PCI 약 ¥25B, 나머지 +6%. 조정 영업이익 ¥685B(이익률 11.5%) = 가이던스 ¥710B − 자동차기기 ¥84B + 나머지 사업 증익 약 ¥55B + Nozomi 비용 감소 약 ¥5B. 순이익 ¥563B = (영업이익 ¥685B + 지분법 약 ¥125B − 금융 ¥5B) × 0.70(세금·비지배, FY3/27 가이던스 비율 근사). 배전제어기기 지분법 전환 이익 약 ¥90B는 일회성이라 뺐다. 주식 2,010M주(자사주 ¥200B 반영) → EPS ¥280. FY3/29 ¥300·FY3/30 ¥322는 +7% 성장 가정(추정)"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-30",
+    "value": 25.3
+   },
+   {
+    "date": "2026-03-31",
+    "value": 25.2
+   },
+   {
+    "date": "2026-06-30",
+    "value": 28.4
+   },
+   {
+    "date": "2026-09-30",
+    "value": 20.7
+   }
+  ],
+  "pe_ttm_source": "분기말 종가(TradingView) ÷ 그 분기까지 4개 분기 EPS 합(결산단신): 12/30 ¥4,585 ÷ ¥181.4, 3/31 ¥4,988 ÷ ¥198.31, 6/30 ¥5,876 ÷ ¥207.1, 9/30 ¥5,205 ÷ ¥251.69(계산)"
+ },
+ "overrides": {
+  "growth_base": {
+   "start": -0.08,
+   "end": 0.03,
+   "decay": 0.6
+  },
+  "margin_base": {
+   "target": 0.115,
+   "year_target": 2,
+   "lr": 0.11,
+   "lam": 0.4
+  },
+  "s2c": 1.5,
+  "why": "FY3/28 매출은 자동차기기(¥870B) 지분 50% 양도와 배전제어기기(약 ¥100B) 지분법 전환으로 연결에서 빠져 약 −9%(추정)다 — 남는 사업은 FA·방위·공조 수요로 +6% 안팎. 조정 영업이익률은 저마진 자동차기기(9.7%)가 빠지고 FA(16.0%)·반도체(20.0%)·방위(11.2%) 비중이 커져 11.5%로 본다. 장기 이익률 11%는 FA 수요가 FY2028 뒤 식는 경우를 넣은 값이다. 자본 회전 1.5는 TTM 매출 ÷ 투하자본(1.54). 지분법으로 바뀌는 자동차기기 50%·배전제어기기 지분 가치는 DCF 현금흐름에 들어가지 않는다 — 보수 쪽 치우침"
+ },
+ "raw": {
+  "retrieved_at": "2026-11-30T23:10:00+09:00",
+  "easyconomics_profile": {
+   "ticker": "6503.T",
+   "price": 4817.0,
+   "market_cap": 9859.822,
+   "total_cash": 956.448,
+   "total_debt": 338.802,
+   "shares_outstanding": 2.046880068,
+   "as_of": "2026-11-30",
+   "balance_date": "2026-09-30",
+   "note": "Easyconomics company_profile(jp, yfinance 출처) — 가격·시가총액·현금·차입이 결산단신 9/30 값과 같다. forward_pe 29.2·eps_forward ¥165.14는 결산단신 가이던스 ¥227.20과 맞지 않아 쓰지 않는다"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2026Q3": 1423.5,
+    "2026Q4": 1738.7,
+    "2027Q1": 1496.6,
+    "2027Q2": 1628.4
+   },
+   "op_income": {
+    "2026Q3": 70.3,
+    "2026Q4": 138.3,
+    "2027Q1": 137.3,
+    "2027Q2": 220.8
+   },
+   "adj_op": {
+    "H2 FY3/26": 296.7,
+    "2027Q1": 142.1,
+    "2027Q2": 202.6
+   },
+   "note": "회계연도 분기(3월 결산): 2027Q1 = 2026년 4~6월. 3Q26·4Q26은 FY3/26 결산단신 '분기별 실적'(억 엔), 2027Q1·Q2는 2Q 결산단신 분기표. 영업이익은 공시 영업이익(기타 손익 포함). 조정 영업이익은 FY3/26 3Q·4Q를 따로 공시하지 않는다(하반기 합 ¥296.7B)"
+  },
+  "balance_2026_09_30": {
+   "equity": 4695.982,
+   "debt_lt": 338.802,
+   "leases": 0.0,
+   "cash": 956.448,
+   "st_investments": 0.0,
+   "inventory": 1298.25,
+   "receivables": 1070.298,
+   "contract_assets": 600.928,
+   "equity_method_investments": 332.422,
+   "other_financial_assets_nc": 297.722,
+   "ppe": 1129.338,
+   "goodwill_intangibles": 522.949,
+   "pension_asset": 655.133,
+   "total_assets": 7385.602,
+   "nci": 136.378,
+   "source": "2Q 결산단신 4쪽 요약 재무상태표 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf"
+  },
+  "estimates_sales_m": {
+   "2027Q1(실적)": 1496600,
+   "2027Q2(실적)": 1628400,
+   "2027Q3": 1569450,
+   "2027Q4": 1829550
+  },
+  "estimates_note": "단위 ¥백만. 2027Q3 = 시세 원천 다음 분기 추정(¥1,569,450M). 2027Q4 = 연간 컨센서스 ¥6,524.0B − 앞 세 분기(계산)",
+  "consensus_sources": {
+   "2Q": "2Q 매출 ¥1,628.4B vs 추정 ¥1,574.0B(+3.4%), EPS ¥92.3 vs ¥78.28(+18%) — 시세 원천 저장값",
+   "3Q": "다음 분기 매출 추정 ¥1,569.5B·EPS ¥66.49",
+   "FY3/27": "연간 매출 ¥6,524.0B·EPS ¥256.53(시세 원천, 11/15). 회사 가이던스 EPS ¥227.20은 감손 약 ¥100B를 넣은 값이라 컨센서스가 감손을 빼고 본 것으로 보인다(가설)",
+   "FY3/28": "컨센서스 미확인"
+  },
+  "sec_checks": {
+   "note": "일본 상장사라 SEC 10-K·10-Q가 없다. 네 곳 대응: ① 구매 약정 — 결산단신에 없음(미확인) ② 제한 현금 — 결산단신에 없음(미확인) ③ 10% 초과 고객 — 결산단신·설명자료에 고객 공시 없음 ④ 정부 지원·전략 계약 — 방위성 대형 수주(방위·우주 수주 1H ¥284.2B)와 방위 통신 정지위성 수주(2Q 질의응답)만 확인"
+  },
+  "source_coverage": {
+   "fiscal": "미수록(XJPX_6503 Company not found)",
+   "easyconomics": "company_profile(jp) 대상·동종 6곳 · earnings_summary_dates는 미국 전용",
+   "yfinance": "Easyconomics 경유 개요",
+   "zacks": "미지원",
+   "tradingview": "시세·일봉 760개·다음 분기 추정(저장값)",
+   "company": "2Q·FY3/26·FY3/25 결산단신, 2Q 결산설명자료, 2Q·1Q 질의응답 요지"
+  },
+  "rf_local": {
+   "JP10Y": 0.02758,
+   "as_of": "2026-11-11",
+   "source": "기존 동인 파일 값(TradingView TVC:JP10Y)"
+  },
+  "shares_cover_implied": 2.046880068
+ },
+ "events": [
+  {
+   "date": "2026-02-04",
+   "tag": "3Q FY3/26 결산 다음 날 +7.7%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-05-25",
+   "tag": "종가 고점 ¥6,560(장중 고점은 5/27 ¥6,686)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-06-01",
+   "tag": "중기 경영 전략 발표(5/29) 다음 거래일 −7.2%",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-31",
+   "tag": "1Q FY3/27 결산·통기 상향 당일 +11.2%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-03",
+   "tag": "1Q 결산 다음 거래일 −6.4% — 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-16",
+   "tag": "자동차기기 지분 50% 폭스콘 계열 양도 계약 +1.8%",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-30",
+   "tag": "2Q 결산·통기 상향·자사주 ¥200B 당일 −4.2%(다음 거래일 +2.5%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-09",
+   "tag": "+7.3% — 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-16",
+   "tag": "대형 증권사 2곳 목표주가 ¥6,400(한 곳 강세 상향, 한 곳 하향)",
+   "kind": "의견 변경"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "+5.9% — 원인 미확인",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-03",
+   "kind": "실적",
+   "tag": "3Q FY3/26 결산",
+   "q": "3Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-04-28",
+   "kind": "실적",
+   "tag": "FY3/26 결산·첫 가이던스",
+   "q": "4Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-29",
+   "kind": "내러티브",
+   "tag": "중기 경영 전략 — 데이터센터 ¥0.4T·환원 ¥1.6T"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "실적",
+   "tag": "1Q27 결산·통기 상향",
+   "q": "1Q27",
+   "session": "after"
+  },
+  {
+   "date": "2026-10-30",
+   "kind": "실적",
+   "tag": "2Q27 결산·통기 재상향·자사주",
+   "q": "2Q27",
+   "session": "after"
+  }
+ ],
+ "quarters_hist": {
+  "source": "결산단신 '분기별 실적'(억 엔). FY3/25 1H와 FY3/26 3Q·4Q는 FY3/26 결산단신, FY3/26 1Q·2Q와 FY3/27 1Q·2Q는 2Q 결산단신 — 영업이익은 공시 영업이익(조정 전). FY3/25 1Q·2Q는 반기 합만 열어 비웠다",
+  "key": "TSE:6503",
+  "currency": "JPY",
+  "q": [
+   {
+    "period": "2024-12-31",
+    "rev": 1356700000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 126800000000.0
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 1521300000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 88200000000.0
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 1312800000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 112000000000.0
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 1419600000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 112300000000.0
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 1423500000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 70300000000.0
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 1738700000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 138300000000.0
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 1496600000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 137300000000.0
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 1628400000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 220800000000.0
+   }
+  ]
+ },
+ "segments_hist": {
+  "segments": {
+   "FA 시스템": [
+    {
+     "period": "2025-06-30",
+     "rev": 180000000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 198000000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 234200000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 248100000000.0
+    }
+   ],
+   "공조·가전": [
+    {
+     "period": "2025-06-30",
+     "rev": 418400000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 410800000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 470500000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 469300000000.0
+    }
+   ],
+   "빌딩 시스템": [
+    {
+     "period": "2025-06-30",
+     "rev": 154300000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 172100000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 166600000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 192300000000.0
+    }
+   ],
+   "자동차기기": [
+    {
+     "period": "2025-06-30",
+     "rev": 203500000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 219200000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 216700000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 218600000000.0
+    }
+   ],
+   "방위·우주": [
+    {
+     "period": "2025-06-30",
+     "rev": 62000000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 94600000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 84800000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 123500000000.0
+    }
+   ],
+   "에너지 시스템": [
+    {
+     "period": "2025-06-30",
+     "rev": 97200000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 107600000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 109800000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 127000000000.0
+    }
+   ],
+   "사회 시스템": [
+    {
+     "period": "2025-06-30",
+     "rev": 106600000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 114000000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 103800000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 129100000000.0
+    }
+   ],
+   "반도체·디바이스": [
+    {
+     "period": "2025-06-30",
+     "rev": 68400000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 72100000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 78800000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 81300000000.0
+    }
+   ],
+   "디지털 이노베이션": [
+    {
+     "period": "2025-06-30",
+     "rev": 31500000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 40300000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 33700000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 48300000000.0
+    }
+   ]
+  },
+  "source": "2Q 결산단신 16쪽 분기별 부문 매출(억 엔, 소거 전). FY3/26 1Q·2Q와 FY3/27 1Q·2Q 네 분기만 — 그 앞은 부문 재편(2026년도 '기타' 일부를 공조·가전으로 이동) 전 값이라 넣지 않았다"
+ },
+ "call": {
+  "date": "2026-10-30",
+  "prev_date": "2026-07-31",
+  "tone": "up",
+  "tone_delta": null,
+  "guidance_direction": "raise",
+  "script": {
+   "kind": "Q&A 정리",
+   "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf",
+   "date": "2026-10-30",
+   "via": "company"
+  },
+  "source": "2Q 결산설명회 질의응답 요지(2026-11-06 회사 게시, 보도·기관투자가 질의) https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf · 2Q 결산설명자료 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf — 직전 콜 = 1Q 질의응답 요지 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/0731_co3.pdf",
+  "kpis": {
+   "rev_1h_b": 3125.1,
+   "adj_op_1h_b": 344.8,
+   "adj_opm_1h": 0.11,
+   "rev_2q_b": 1628.4,
+   "adj_op_2q_b": 202.6,
+   "adj_opm_2q": 0.124,
+   "fa_opm_1h": 0.171,
+   "fa_orders_2q_yoy": 0.54,
+   "semi_orders_2q_yoy": 0.79,
+   "power_semi_orders_yoy": 0.74,
+   "dc_rev_fy_b": 200.0,
+   "buyback_b": 200.0,
+   "total_payout": 0.69,
+   "fcf_1h_b": 363.4,
+   "dep_method_gain_1h_b": 19.65,
+   "fx_usd_2h": 155
+  },
+  "guidance_changes": [
+   "FY3/27 매출 ¥6,270B → ¥6,550B, 조정 영업이익 ¥620B → ¥710B(이익률 9.9% → 10.8%)",
+   "순이익 ¥495B → ¥465B — 자동차기기 양도 계약에 따른 하반기 감손 약 ¥100B(EPS ¥227.20)",
+   "FA 시스템 통기 조정 영업이익 ¥120B → ¥158B(이익률 16.0%), 반도체·디바이스 ¥43B → ¥66B(20.0%)",
+   "하반기 달러 가정 ¥150 → ¥155(1엔당 연간 영업이익 약 ¥5B)",
+   "자사주 최대 ¥200B 취득 결정, 총환원성향 69% 예상"
+  ],
+  "new_topics": [
+   "FA 고수요가 FY2028(FY3/29) 무렵까지 이어진다고 처음 시계를 넓혔다(1Q에는 '적어도 올해')",
+   "데이터센터 관련 매출(UPS·IT 쿨링·EML)이 FY3/27 ¥200B를 넘고, 가공기·NC 같은 간접 관련도 ¥100B 이상이라고 숫자를 냈다",
+   "파워 반도체 수주 +74%, 적어도 내년까지 견조 — 데이터센터 800V급에서는 SiC 모듈 기회",
+   "배전제어기기(매출 약 ¥100B, 이익률 수 %)를 지분법으로 돌려 FA 이익률 약 +1%p, FY3/28 약 ¥90B 이익",
+   "PCI Energy Solutions 완전 자회사화 — 매출 ¥20~30B, PPA 상각 약 ¥5B",
+   "북미 IT 쿨링 생산 거점 설립, 가공기 2027년 봄까지 20~30% 증산"
+  ],
+  "dropped_topics": [
+   "1Q에 걱정하던 구마모토 지진 피해는 2Q 자료·질의응답에서 다시 나오지 않았다",
+   "1Q의 '폭스콘과 협의 중' 단계는 10/16 지분 50% 양도 계약 체결로 끝났다"
+  ],
+  "risks": [
+   "조달 원가 상승(통기 −¥112B)이 가격 개선(+¥92B)보다 크고 전가에 시차",
+   "전자부품·메모리·PCB 일부 조달 빠듯",
+   "하반기 FA 이익률 하락(위안화 엔고 가정·피지컬 AI 개발 투자)",
+   "디지털 이노베이션 이익 0(Nozomi PPA 상각·일회성 비용 약 ¥15B)",
+   "로옴·도시바와 파워 반도체 통합 협의는 기한 없음"
+  ],
+  "qa_focus": [
+   "FA 이익률 개선 요인과 수요 지속 기간",
+   "파워 반도체 수요와 로옴·도시바 통합 일정",
+   "데이터센터 관련 매출 규모",
+   "조달 원가와 가격 전가 시차",
+   "자사주 규모·총환원성향",
+   "공조 지역별 수요"
+  ],
+  "answer": "쟁점(FA 고수요가 사이클 정점이 아닌가)에 CFO는 '고객과 최종 수요가 처한 상황을 보면 FY2028 무렵까지 높은 수요가 이어진다'고 답했고, 공급 쪽은 서보 증강·가공기 20~30% 증산으로 대응하며 전자부품·메모리·PCB 조달이 일부 빠듯하지만 생산에 영향은 없다고 했다(2Q 질의응답)",
+  "tone_note": "매출·조정 영업이익 가이던스 상향, 자사주 ¥200B, FA 수요 시계 확대 — 순이익 하향은 감손이라 영업 톤은 up",
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "통기 매출 가이던스",
+    "label": "매출 ¥6,550B 상향",
+    "prior": "¥6,270B(7/31)",
+    "latest": "¥6,550B(10/30)",
+    "driver": "rev0",
+    "shift": 0.0447,
+    "confidence": 0.8,
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "통기 조정 영업이익 가이던스",
+    "label": "조정 영업익 ¥710B",
+    "prior": "¥620B·9.9%(7/31)",
+    "latest": "¥710B·10.8%(10/30)",
+    "driver": "margin_m0",
+    "shift": 0.0095,
+    "confidence": 0.8,
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf"
+   },
+   {
+    "id": "F3",
+    "kind": "신규",
+    "item": "FA 고수요 지속 기간",
+    "label": "FA 수요 FY2028까지",
+    "prior": "적어도 올해(1Q 질의응답)",
+    "latest": "FY2028 무렵까지(2Q 질의응답)",
+    "driver": "growth_start",
+    "shift": 0.01,
+    "confidence": 0.5,
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "데이터센터 관련 매출",
+    "label": "DC 매출 ¥200B 돌파",
+    "prior": "UPS 약 ¥100B(+15%)만 언급",
+    "latest": "UPS·IT 쿨링·EML 합계 ¥200B 초과, FY2030 ¥0.4T 유지",
+    "driver": "growth_end",
+    "shift": 0.002,
+    "confidence": 0.5,
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   {
+    "id": "F5",
+    "kind": "부정",
+    "item": "감손",
+    "label": "자동차기기 감손 ¥100B",
+    "prior": "폭스콘과 협의 중",
+    "latest": "지분 50% 양도 계약·하반기 감손 약 ¥100B",
+    "driver": "net_debt",
+    "shift": 0.0,
+    "confidence": 1.0,
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   {
+    "id": "F6",
+    "kind": "업데이트",
+    "item": "조달 원가 vs 가격 개선",
+    "label": "원가−가격 −¥20B",
+    "prior": "가격 +¥45B·원가 −¥59B(1Q)",
+    "latest": "가격 +¥92B·원가 −¥112B(2Q)",
+    "driver": "margin_target",
+    "shift": -0.002,
+    "confidence": 0.8,
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   {
+    "id": "F7",
+    "kind": "신규",
+    "item": "주주환원",
+    "label": "자사주 ¥200B",
+    "prior": "없음",
+    "latest": "최대 ¥200B·총환원성향 69%",
+    "driver": "net_debt",
+    "shift": 0.0,
+    "confidence": 1.0,
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "IFRS",
+  "summary": "1H 매출원가율 65.6%(전년 68.3%), 판관비율 23.4%(전년 24.2%) — 조정 영업이익률이 7.5% → 11.0%로 올랐다. 회사 분해로 조정 영업이익 증가 ¥140.2B는 환율 +¥41.0B, 규모·가격 등 +¥99.2B이고, 그 안에서 사업 규모 +¥86B·가격 개선 +¥38B·구조 개혁 효과 +¥22B·조달 원가 −¥47B다. 감가상각 방법 변경(정률 → 정액)이 1H 영업이익을 ¥19.65B 늘렸다(결산단신 8쪽). 비용 항목별 몫은 회사가 내지 않아 추정이다",
+  "periods": [
+   {
+    "period": "1H FY3/26",
+    "rev": 2732.504,
+    "cogs": 1865.509,
+    "rd": 0.0,
+    "sga": 662.439,
+    "other": 0.0
+   },
+   {
+    "period": "1H FY3/27",
+    "rev": 3125.147,
+    "cogs": 2051.36,
+    "rd": 0.0,
+    "sga": 729.009,
+    "other": 0.0
+   }
+  ],
+  "periods_note": "연구개발비(1H ¥120.2B, 매출의 3.8%)는 매출원가·판관비에 들어 있다. 조정 영업이익은 매출 − 원가 − 판관비다",
+  "costs": [
+   {
+    "name": "구리·철강·알루미늄 등 소재",
+    "stage": "매출원가",
+    "pct_rev": 0.14,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "구리·강판·알루미늄 가격 — 공조·전력·FA 공통",
+    "basis": "추정",
+    "source": "2Q 결산설명자료 8·18쪽 '조달 원가(소재·부품)' — 비중 미공시",
+    "input": "copper"
+   },
+   {
+    "name": "전자부품·반도체·PCB",
+    "stage": "매출원가",
+    "pct_rev": 0.12,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "전자부품·메모리·PCB 일부 조달이 빠듯(2Q 질의응답)",
+    "basis": "추정",
+    "source": "2Q 질의응답 — 비중 미공시",
+    "input": "pcb"
+   },
+   {
+    "name": "압축기·모터 등 기계 부품",
+    "stage": "매출원가",
+    "pct_rev": 0.08,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "공조기 핵심 부품(대부분 내제)",
+    "basis": "추정",
+    "source": "비중 미공시",
+    "input": "hvac_compressor"
+   },
+   {
+    "name": "제조 인건비",
+    "stage": "매출원가",
+    "pct_rev": 0.12,
+    "prior_pct": "미확인",
+    "fixed": 0.6,
+    "driver": "연결 인원 약 15만 명(FY3/26 결산단신 14쪽)",
+    "basis": "추정",
+    "source": "비중 미공시"
+   },
+   {
+    "name": "감가상각",
+    "stage": "매출원가",
+    "pct_rev": 0.019,
+    "prior_pct": 0.026,
+    "fixed": 1.0,
+    "driver": "1H 유형자산 감가상각 ¥59.8B(전년 ¥70.9B) — 정액법 전환 효과",
+    "basis": "공시",
+    "source": "2Q 결산단신 15쪽"
+   },
+   {
+    "name": "기타 제조 원가",
+    "stage": "매출원가",
+    "pct_rev": 0.177,
+    "prior_pct": "미확인",
+    "fixed": 0.3,
+    "driver": "외주 가공·물류·에너지·보증",
+    "basis": "추정",
+    "source": "잔여 — 1H 매출원가율 65.6%에서 위 항목을 뺀 값"
+   },
+   {
+    "name": "판매·관리비",
+    "stage": "판관비",
+    "pct_rev": 0.2333,
+    "prior_pct": 0.2424,
+    "fixed": 0.7,
+    "driver": "인건비·연구개발·물류·판매 수수료",
+    "basis": "공시",
+    "source": "2Q 결산단신 2쪽 — ¥729,009M ÷ ¥3,125,147M"
+   }
+  ],
+  "products": [
+   {
+    "name": "공조·가전",
+    "rev_share": 0.301,
+    "mix_basis": "1H 공조·가전 매출 ¥939.8B ÷ 연결 ¥3,125.1B(소거 전 부문 값, 2Q 결산설명자료 22쪽)",
+    "gpm": 0.349,
+    "gpm_basis": "추정 — 부문 매출총이익 미공시. 1H 부문 조정 영업이익률 11.6%에 전사 판관비율 23.3%를 더한 근사(부문별 판관비율은 다를 수 있다)",
+    "bom": [
+     {
+      "item": "압축기",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "에어컨 원가의 가장 큰 단일 부품 — 회사는 압축기를 자체 생산한다(회사 소개)",
+      "input": "hvac_compressor"
+     },
+     {
+      "item": "열교환기(구리·알루미늄)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "구리관·알루미늄 핀 — 소재 가격 영향",
+      "input": "copper"
+     },
+     {
+      "item": "인버터 기판·파워 모듈",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "인버터 제어용 PCB와 파워 반도체(사내 반도체 사업과 연결)",
+      "input": "pcb"
+     }
+    ]
+   },
+   {
+    "name": "FA 시스템",
+    "rev_share": 0.154,
+    "mix_basis": "1H FA 시스템 매출 ¥482.3B ÷ ¥3,125.1B",
+    "gpm": 0.404,
+    "gpm_basis": "추정 — 부문 매출총이익 미공시. 1H 부문 조정 영업이익률 17.1%에 전사 판관비율 23.3%를 더한 근사(부문별 판관비율은 다를 수 있다)",
+    "bom": [
+     {
+      "item": "전자부품·PCB",
+      "share": [
+       0.2,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "2Q 질의응답 — 전자부품·메모리·PCB 조달 빠듯",
+      "pass_through": "미확인",
+      "why": "시퀀서(PLC)·서보 앰프·NC의 제어 기판",
+      "input": "pcb"
+     },
+     {
+      "item": "메모리",
+      "share": [
+       0.03,
+       0.08
+      ],
+      "basis": "추정",
+      "source": "2Q 질의응답",
+      "pass_through": "미확인",
+      "why": "제어기·NC에 들어가는 메모리 — 조달 가격 상승",
+      "input": "memory"
+     },
+     {
+      "item": "모터 소재(전기강판·구리·자석)",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "서보 모터 원가",
+      "input": "copper"
+     }
+    ]
+   },
+   {
+    "name": "자동차기기",
+    "rev_share": 0.139,
+    "mix_basis": "1H ¥435.4B ÷ ¥3,125.1B — 지분 50% 양도 뒤 연결에서 빠진다",
+    "gpm": 0.328,
+    "gpm_basis": "추정 — 부문 매출총이익 미공시. 1H 부문 조정 영업이익률 9.5%에 전사 판관비율 23.3%를 더한 근사(부문별 판관비율은 다를 수 있다)",
+    "bom": [
+     {
+      "item": "파워 반도체·인버터 부품",
+      "share": [
+       0.15,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "전동 파워트레인",
+      "input": "discrete_semi"
+     },
+     {
+      "item": "모터 소재",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "구리·전기강판",
+      "input": "copper"
+     },
+     {
+      "item": "전자부품·PCB",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "차량 제어기",
+      "input": "pcb"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-10-30",
+  "summary": "약한 고리는 전자부품·메모리·PCB다. CFO는 일부 조달이 빠듯하지만 아직 생산에 영향은 없다고 했다. 핵심 부품(압축기·파워 모듈·EML·서보 모터)은 사내에서 만든다. 공급사 이름·리드타임·점유율을 회사가 내지 않아 병목 점수 재료가 모자라다",
+  "links": [
+   {
+    "item": "전자부품·PCB",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(복수 외부 공급사)",
+      "role": "FA 제어기·인버터 기판",
+      "status": "회사 발표",
+      "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "빠듯",
+    "capacity_basis": "CFO: 전자부품·메모리·PCB 일부 조달이 빠듯하나 생산 영향 없음, 내년 조달처 개척(2Q 질의응답)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미공시",
+    "secured": "복수구매",
+    "why": "FA 수주 +54%(2Q)를 매출로 바꾸는 속도를 정한다. 1Q에도 같은 경고가 있었고 회사는 표준화로 피한다고 했다",
+    "relief": "조달처 개척(내년) — 확인 전",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf",
+    "input": "pcb"
+   },
+   {
+    "item": "메모리",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "제어기 메모리",
+      "status": "회사 발표",
+      "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "빠듯",
+    "capacity_basis": "메모리 가격 상승·조달 빠듯(2Q 질의응답)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미공시",
+    "secured": "복수구매",
+    "why": "금액 비중은 작지만 빠지면 출하가 멈춘다",
+    "relief": "미확인",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf",
+    "input": "memory"
+   },
+   {
+    "item": "파워 반도체 웨이퍼 팹",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미쓰비시전기 파워 디바이스 제작소(구마모토 고시)",
+      "role": "파워 모듈 전공정",
+      "status": "회사 발표",
+      "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/0731_co3.pdf"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "균형",
+    "capacity_basis": "7월 구마모토 지진 뒤 순차 재가동, 피해는 2016년의 4분의 1~3분의 1(1Q 질의응답). 2Q 이후 언급 없음",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 1.0,
+    "region": "일본 구마모토",
+    "secured": "내재화",
+    "why": "파워 반도체 수주 +74% — 전공정이 구마모토에 몰려 있어 재해 한 번에 출하가 멈출 수 있다",
+    "relief": "기쿠치 시스이 새 팹(샘플 생산 단계) — 양산 전",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/0731_co3.pdf",
+    "input": "discrete_semi"
+   },
+   {
+    "item": "구리·철강",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "공조·전력·FA 소재",
+      "status": "추정",
+      "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf"
+     }
+    ],
+    "qualified": 3,
+    "capacity": "균형",
+    "capacity_basis": "조달 원가 통기 −¥112B(2Q 결산설명자료 18쪽) — 가격은 오르지만 물량 부족 언급 없음",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미공시",
+    "secured": "복수구매",
+    "why": "물량보다 가격 문제 — 가격 개선이 따라오기까지 시차",
+    "relief": "가격 개선(+¥92B)",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf",
+    "input": "copper"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-10-30",
+  "unit": "배(사업별 생산능력, 2026년 3월 = 1)",
+  "summary": "회사는 사업별 생산능력을 수량으로 밝히지 않는다. 확인된 것은 서보 증강 진행, 가공기 2027년 봄까지 20~30% 증산, 북미 IT 쿨링 거점 설립, 기쿠치 시스이 파워 반도체 새 팹(샘플 생산)이다. 설비투자는 FY3/26 ¥310.7B(반도체 ¥105.1B)로 늘었고 FY3/27 계획도 ¥310B다",
+  "current": {
+   "nameplate": 1.0,
+   "utilization": "미확인",
+   "basis": "지수 기준(2026년 3월 = 1). CFO: 매출 규모 확대로 생산 가동률이 올라 FA 이익률이 개선(2Q 질의응답) — 수치 미공시",
+   "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+  },
+  "plans": [
+   {
+    "name": "가공기 증산(FA)",
+    "add": 0.25,
+    "stage": "가동",
+    "online": "2027-04",
+    "capex": "미확인",
+    "blocker": "전자부품·PCB 조달",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf",
+    "add_note": "가공기 20~30% 증산의 가운데(지수, FA 전체가 아니라 가공기만)"
+   },
+   {
+    "name": "서보 생산 증강(FA)",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "증강 폭 미공시",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   {
+    "name": "기쿠치 시스이 파워 반도체 새 팹",
+    "add": "미확인",
+    "stage": "장비 반입",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "샘플 생산 단계(1Q 질의응답) — 양산 시점 미공시",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/0731_co3.pdf"
+   },
+   {
+    "name": "북미 IT 쿨링 생산 거점",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "위치·규모 미공시",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY3/25",
+    "capex": 230.7,
+    "rev": 5521.711,
+    "kind": "실적"
+   },
+   {
+    "period": "FY3/26",
+    "capex": 310.7,
+    "rev": 5894.747,
+    "kind": "실적"
+   },
+   {
+    "period": "FY3/27",
+    "capex": 310.0,
+    "rev": 6524.0,
+    "kind": "가이던스"
+   }
+  ],
+  "capex_note": "회사 집계 설비투자(유형자산 + 사용권 자산, FY3/26 결산단신 14쪽): FY3/25 ¥230.7B, FY3/26 ¥310.7B(반도체·디바이스 ¥105.1B — 전년의 3배), FY3/27 계획 ¥310.0B. FY3/27 매출은 컨센서스 ¥6,524.0B로 비중을 잰다",
+  "facilities": {
+   "count": 4,
+   "count_basis": "이번 회차에 연 1차 자료(결산단신·질의응답)에 이름이 나온 생산 거점만 센다. 유가증권보고서 '설비 현황'의 제작소 전체 목록은 열지 못했다(미확인)",
+   "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/0731_co3.pdf",
+   "items": [
+    {
+     "name": "파워 디바이스 제작소(고시)",
+     "location": "일본 구마모토현 고시시",
+     "owned": "소유",
+     "use": "파워 반도체 전공정",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동",
+     "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/0731_co3.pdf"
+    },
+    {
+     "name": "시스이 공장(새 팹)",
+     "location": "일본 구마모토현 기쿠치시",
+     "owned": "소유",
+     "use": "파워 반도체(SiC) 새 팹 — 샘플 생산",
+     "capacity": "미확인",
+     "capacity_basis": "미공시",
+     "status": "증설 중",
+     "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/0731_co3.pdf"
+    },
+    {
+     "name": "북미 IT 쿨링 생산 거점",
+     "location": "북미(세부 위치 미공시)",
+     "owned": "미확인",
+     "use": "데이터센터 IT 쿨링",
+     "capacity": "미확인",
+     "capacity_basis": "미공시",
+     "status": "건설 중",
+     "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+    },
+    {
+     "name": "오하이오 제조 시설",
+     "location": "미국 오하이오주",
+     "owned": "미확인",
+     "use": "미확인",
+     "capacity": "미확인",
+     "capacity_basis": "회사 개요의 '추가 제조 시설' 표기만 확인",
+     "status": "가동",
+     "source": "Easyconomics company_profile 회사 개요"
+    }
+   ]
+  },
+  "sites_none": "위성 판독 등록부는 이번 회차에 만들지 않았다 — 제작소 목록(유가증권보고서)을 열지 못해 위치 근거가 모자라다"
+ },
+ "customers": {
+  "none": "회사가 10% 초과 고객과 고객 이름을 결산단신·설명자료에서 밝히지 않는다(유가증권보고서 미열람). 공시된 것은 부문 × 향선지 지역 매출 묶음뿐이다 — 일본 45%, 유럽 15%, 북미 14%, 아시아(중국 제외) 13%, 중국 11%(1H FY3/27). 방위·우주(1H 매출 ¥208.4B, 연결의 6.7%)의 주 고객은 일본 정부(방위성)로 보이나 비중 공시는 없다(가설)"
+ },
+ "pipeline": {
+  "as_of": "2026-10-30",
+  "summary": "회사는 수주잔고를 공시하지 않는다. 수주형 사업의 1H 수주는 FA ¥592.6B(+48%), 인프라 ¥913.7B(+20%), 반도체·디바이스 ¥210.1B(+68%), 빌딩 ¥398.6B(+8%)다. 건별 금액이 나온 수주는 없다",
+  "items": [
+   {
+    "name": "FA 시스템 1H 수주",
+    "short": "FA 수주",
+    "region": "일본·중국·한국",
+    "status": "확정",
+    "total": 592.6,
+    "progress": "미확인",
+    "progress_basis": "1H 매출 ¥482.3B — 수주가 매출을 웃돈다",
+    "margin": 0.16,
+    "start": "2026-04",
+    "end": "2027-03",
+    "blockers": [
+     "전자부품·PCB 조달",
+     "위안화 엔고"
+    ],
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf",
+    "margin_basis": "부문 통기 조정 영업이익률 가이던스(2Q 결산설명자료 24쪽) — 건별 마진 아님"
+   },
+   {
+    "name": "방위·우주 시스템 1H 수주(방위 통신 정지위성 포함)",
+    "short": "방위·우주 수주",
+    "region": "일본",
+    "status": "확정",
+    "total": 284.2,
+    "progress": "미확인",
+    "progress_basis": "건별 진척 미공시 — 통기 매출 계획 ¥570B",
+    "margin": 0.112,
+    "start": "2026-04",
+    "end": "미확인",
+    "blockers": [
+     "정부 예산 성립·조달 계획"
+    ],
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf",
+    "margin_basis": "부문 통기 조정 영업이익률 가이던스(2Q 결산설명자료 24쪽) — 건별 마진 아님"
+   },
+   {
+    "name": "반도체·디바이스 1H 수주",
+    "short": "반도체 수주",
+    "region": "세계",
+    "status": "확정",
+    "total": 210.1,
+    "progress": "미확인",
+    "progress_basis": "1H 매출 ¥160.2B",
+    "margin": 0.2,
+    "start": "2026-04",
+    "end": "2027-03",
+    "blockers": [
+     "구마모토 팹 집중"
+    ],
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf",
+    "margin_basis": "부문 통기 조정 영업이익률 가이던스(2Q 결산설명자료 24쪽) — 건별 마진 아님"
+   },
+   {
+    "name": "에너지 시스템 1H 수주",
+    "short": "에너지 수주",
+    "region": "일본·해외",
+    "status": "확정",
+    "total": 349.0,
+    "progress": "미확인",
+    "progress_basis": "1H 매출 ¥236.8B",
+    "margin": 0.117,
+    "start": "2026-04",
+    "end": "미확인",
+    "blockers": [
+     "대형 안건 공정"
+    ],
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf",
+    "margin_basis": "부문 통기 조정 영업이익률 가이던스(2Q 결산설명자료 24쪽) — 건별 마진 아님"
+   },
+   {
+    "name": "다이키샤와 AI 데이터센터 냉각 협업",
+    "short": "다이키샤 냉각 MOU",
+    "region": "일본",
+    "status": "MOU",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "blockers": [
+     "기본 합의 단계 — 계약·물량 없음"
+    ],
+    "source": "닛케이 보도 제목(2026-11-27)"
+   },
+   {
+    "name": "로옴·도시바와 파워 반도체 사업 통합",
+    "short": "파워 반도체 통합",
+    "region": "일본",
+    "status": "협상",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "blockers": [
+     "출자 비율·합작사 사업 범위 협의 중, 기한 없음(2Q 질의응답)"
+    ],
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   }
+  ]
+ },
+ "backlog": {
+  "none": "수주잔고·book-to-bill 미공시 — 부문별 반기 수주만 공시한다"
+ },
+ "recurring": {
+  "share": null,
+  "kind": "보수·서비스(빌딩 리뉴얼·유지보수, FA 보수)",
+  "base": "엘리베이터·공조·FA 설치 기반 — 대수 미공시",
+  "years_to_recurring": 0,
+  "source": "서비스 매출 비중 미공시. 회사는 '컴포넌트·보수·서비스 규모 확대로 안정 수익'을 새 중기 전략 방향으로 적었다(2Q 결산단신 8쪽 감가상각 방법 변경 주석)"
+ },
+ "sync": {
+  "none": "회사 매출이 FA·공조·방위·전력 등 여러 사업의 합이라 하나의 무역·PPI 지표와 맞대면 상관이 섞인다. 부문 분기 이력이 4개 분기뿐이라 시차 상관을 잴 표본도 없다"
+ },
+ "pq": {
+  "none": "회사가 사업별 출하량·평균 단가를 공시하지 않는다. 회사가 밝힌 가격 개선(통기 +¥92B)과 규모 증가(+¥154B) 분해만 있다(2Q 결산설명자료 18쪽)"
+ },
+ "ma": {
+  "none": "Nozomi Networks(2026-01 인수)는 인수가·대상 매출·시너지 규모를 1차 자료에 숫자로 밝히지 않아 시너지 모델 재료가 없다. 회사가 밝힌 것은 PPA 상각·일회성 비용 FY3/27 약 ¥15B·FY3/28 약 ¥10B와 사업 규모 +30%뿐이다(2Q 질의응답). PCI Energy Solutions(매출 ¥20~30B)는 클로징 전이다"
+ },
+ "social": {
+  "none": "Quantral 미수록"
+ },
+ "midterm": {
+  "exposure": {
+   "tariff_codify": 0.14,
+   "infra_grid": 0.05
+  },
+  "sub": "power_infra",
+  "etf": null,
+  "why": "북미 매출 14.3%(1H FY3/27)이고 공조·가전에 미국 관세 환급이 2Q에 잡혔다(2Q 질의응답). 북미 전력 변전 설비·IT 쿨링이 데이터센터 투자에 노출된다. 업종 ETF 반응은 일본 종목이라 재지 않았다"
+ },
+ "moat": {
+  "summary": "해자는 FA 제어 기기(시퀀서·서보·NC)의 설치 기반과 하이엔드 제품군, 그리고 방위 전자·위성처럼 정부 조달 실적이 필요한 사업이다. 지금 FA 이익률은 수요 사이클 정점의 가동률 효과가 크다",
+  "items": [
+   {
+    "kind": "FA 제어 기기 설치 기반·하이엔드 제품",
+    "verdict": "강함",
+    "claim": "공작기계 NC·시퀀서·서보에서 바꾸기 어려운 설치 기반을 갖고 하이엔드 비중이 오른다",
+    "evidence": "CFO: 이익률 개선은 가동률 상승과 데이터센터 중심 고수익·하이엔드 제품 비중 상승(2Q 질의응답). FA 1H 조정 영업이익률 17.1%(전년 8.8%)",
+    "quant": "FA 1H 매출 ¥482.3B(+28%), 조정 영업이익 ¥82.2B(+148%)",
+    "falsifier": "FA 수주 증가율이 2개 분기 연속 마이너스"
+   },
+   {
+    "kind": "방위·우주 전자 조달 실적",
+    "verdict": "보통",
+    "claim": "미사일·레이더·위성처럼 정부가 실적 있는 회사에 맡기는 영역",
+    "evidence": "방위 통신 정지위성 수주, 25년도 계약분부터 우주에도 방위식 계약 방식(2Q 질의응답). 방위·우주 1H 조정 영업이익률 9.7%(전년 5.1%)",
+    "quant": "방위·우주 통기 매출 계획 ¥570B(+35%)",
+    "falsifier": "방위·우주 수주가 2개 반기 연속 감소"
+   },
+   {
+    "kind": "파워 모듈·EML 디바이스",
+    "verdict": "보통",
+    "claim": "산업·전철용 파워 모듈과 데이터센터 광통신 EML",
+    "evidence": "반도체·디바이스 1H 조정 영업이익률 20.6%, 파워 반도체 수주 +74%(2Q 질의응답)",
+    "quant": "통기 조정 영업이익 계획 ¥66B(이익률 20.0%)",
+    "falsifier": "반도체·디바이스 이익률 15% 아래"
+   },
+   {
+    "kind": "공조 브랜드·유통망",
+    "verdict": "보통",
+    "claim": "일본·유럽 가정·업무용 공조와 Air-to-Water에서 가격을 올릴 수 있다",
+    "evidence": "북미 8월 가격 개정, 유럽 ATW +20%(현지 통화, 2Q 질의응답). 공조·가전 1H 이익률 11.6%(전년 8.0%)",
+    "quant": "공조·가전 통기 조정 영업이익 계획 ¥155B",
+    "falsifier": "공조·가전 이익률이 다시 8% 아래"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-11-30",
+  "summary": "집행역 사장은 우루마 게이(결산단신 대표자), CFO는 상무집행역 후지모토 겐이치로(2Q 질의응답 등단자)다. 경력·보상·네트워크는 이번 회차에 유가증권보고서·주총 소집 통지를 열지 못해 대조하지 못했다. 정치·동문 연결은 공개 기록 미확인이다",
+  "people": [
+   {
+    "name": "우루마 게이",
+    "role": "집행역 사장",
+    "since": "미확인",
+    "profile": "2Q 결산단신 대표자 표기. 로옴·도시바 통합 시점에 관한 사장 발언 보도가 있었다(2Q 질의응답 질문 기준)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf"
+   },
+   {
+    "name": "후지모토 겐이치로",
+    "role": "상무집행역 CFO",
+    "since": "미확인",
+    "profile": "1Q·2Q 결산설명회 등단자",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "폭스콘 계열과 자동차기기 합작(지분 50% 양도, 2026-10-16 계약)",
+    "strength": 2,
+    "exposure": 0.0,
+    "basis": "양도 뒤 지분법 — 매출 연결 제외",
+    "evidence": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf"
+   },
+   {
+    "network": "비즈니스",
+    "link": "로옴·도시바와 파워 반도체 통합 협의",
+    "strength": 1,
+    "exposure": 0.0,
+    "basis": "협의 단계",
+    "evidence": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   }
+  ]
+ },
+ "terms": {
+  "FA": "공장 자동화",
+  "시퀀서": "공장 설비를 순서대로 움직이는 제어기(PLC)",
+  "서보": "위치·속도를 정밀하게 맞추는 모터와 구동기",
+  "NC": "공작기계를 숫자로 제어하는 장치",
+  "EML": "데이터센터 광통신에 쓰는 고속 레이저 칩",
+  "UPS": "정전 때 전기를 대는 무정전 전원 장치",
+  "IT 쿨링": "데이터센터 서버를 식히는 냉각 설비",
+  "Air-to-Water": "공기 열로 물을 데우는 히트펌프 난방",
+  "ATW": "Air-to-Water 히트펌프 난방",
+  "SiC": "고전압에 강한 탄화규소 파워 반도체",
+  "GaN": "질화갈륨 파워 반도체",
+  "PPA": "인수 가격을 자산별로 나누는 회계 — 무형자산 상각이 생긴다",
+  "OT 보안": "공장·발전소 제어 시스템 보안",
+  "피지컬 AI": "로봇·설비를 직접 움직이는 AI",
+  "조정 영업이익": "영업이익에서 사업 매각 손익·감손 같은 기타 손익을 뺀 회사 기준 이익",
+  "DOE": "자기자본 대비 배당 비율",
+  "지분법": "지분만큼 이익을 한 줄로 반영하는 회계",
+  "Serendie": "미쓰비시전기의 데이터 활용 디지털 플랫폼",
+  "BJPY": "10억 엔",
+  "JP": "일본",
+  "CN": "중국",
+  "ASIA": "아시아(중국 제외)",
+  "ADAS": "운전자 보조 시스템",
+  "IGBT": "고전압 스위칭용 실리콘 파워 반도체",
+  "MOU": "계약 전 단계의 기본 합의서",
+  "OT": "공장·발전소를 움직이는 운영 기술(제어 시스템)",
+  "PLC": "공장 설비 순서 제어기",
+  "IT": "정보 기술",
+  "IFRS": "국제회계기준"
+ },
+ "names": [
+  "Mitsubishi Electric",
+  "미쓰비시전기",
+  "히타치",
+  "후지전기",
+  "야스카와전기",
+  "화낙",
+  "Siemens",
+  "Schneider Electric",
+  "ABB",
+  "로옴",
+  "도시바",
+  "폭스콘",
+  "Lin Yin",
+  "Nozomi Networks",
+  "PCI Energy Solutions",
+  "다이키샤",
+  "PLD Space",
+  "TradingView",
+  "PCI"
+ ],
+ "narrative": {
+  "as_of": "2026-11-30",
+  "stage": "컨센서스",
+  "crowding": "보통",
+  "summary": "저수익 사업을 덜어 내고 FA·방위·데이터센터 인프라에 집중하는 일본 종합 전기 회사라는 이야기다. 이 이야기로 주가는 2025년 3월 말 ¥2,720에서 2026년 5월 25일 종가 ¥6,560까지 올랐고, 지금은 ¥4,817로 고점보다 27% 낮다. 이익은 그 사이 더 좋아졌다 — 조정 영업이익 가이던스는 두 번 올라 ¥710B다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "목표주가",
+      "대형 증권사 2곳 ¥6,400",
+      "미국계 '강세' 유지·하향, 일본계 '강세'로 상향(제목)",
+      "11/16"
+     ],
+     [
+      "연간 EPS 추정",
+      "¥256.53",
+      "회사 가이던스 ¥227.20보다 높다 — 감손 약 ¥100B를 뺀 값으로 보인다(가설)",
+      "11/15"
+     ],
+     [
+      "다음 분기 추정",
+      "매출 ¥1,569.5B·EPS ¥66.49",
+      "회사 하반기 계획의 분기 평균 ¥1,712.5B보다 낮다",
+      "11월"
+     ]
+    ],
+    "read": "2Q 질문은 FA 이익률이 언제까지 가는지, 파워 반도체 통합 일정, 데이터센터 매출 규모, 조달 원가 전가에 몰렸다. 목표주가 ¥6,400은 지금 주가보다 33% 높지만 한 곳은 하향이었다 — 기대의 증거이지 결론이 아니다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "51.5%",
+      "시세 개요",
+      "11/30"
+     ],
+     [
+      "내부자 보유",
+      "2.6%",
+      "시세 개요",
+      "11/30"
+     ]
+    ],
+    "read": "13F 같은 분기 보유 변화 자료가 일본에는 없고 대량보유 보고는 조회하지 못했다(미확인)"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "커뮤니티 집계",
+      "미수록",
+      "Quantral 미수록",
+      "11/30"
+     ],
+     [
+      "거래량",
+      "11/30 948만 주",
+      "50일 평균의 약 1.4배",
+      "11/30"
+     ],
+     [
+      "한국 공개 채널",
+      "3월 파워 반도체 통합 보도 1건",
+      "그 뒤 언급 적음",
+      "3/26"
+     ]
+    ],
+    "read": "리테일 쪽 숫자는 거의 없다. 한국 공개 채널에서는 로옴·도시바 통합 보도 때만 언급됐다. 채널 글은 시장 반응의 증거이고 사실이 아니다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "FA 이익 2.4배 — '리얼' AI 관련주",
+      "일본 투자 매체 제목",
+      "11/26"
+     ],
+     [
+      "보도 초점",
+      "ABB와 FA 합작",
+      "닛케이 크로스테크 제목",
+      "11/29"
+     ],
+     [
+      "보도 초점",
+      "파워 반도체 '정체 탈출 중', 차세대 산화갈륨",
+      "닛케이 크로스테크 제목",
+      "11/25"
+     ]
+    ],
+    "read": "일본 매체는 '디지털 AI주 경계, 실물 AI주' 틀로 다룬다. ABB 합작 보도는 제목만 확인했고 회사 1차 자료와 대조하지 못했다(배전제어기기 지분법 전환과 같은 건인지 미확인)"
+   }
+  },
+  "factors": [
+   {
+    "name": "FA 업사이클(AI·반도체 설비투자)",
+    "thesis": "반도체·전자부품·서버 공장 투자가 시퀀서·서보·가공기 수요를 끌어올린다",
+    "inputs": "매출 성장·이익률",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "FA 2Q 수주 +54%, 1H 조정 영업이익률 17.1%(전년 8.8%), 통기 이익 계획 ¥158B",
+    "status": "강화",
+    "falsifier": "FA 분기 수주가 전년 대비 감소",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf"
+   },
+   {
+    "name": "포트폴리오 변혁",
+    "thesis": "저수익 사업을 덜어 내 이익률과 ROIC를 올린다",
+    "inputs": "배수",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "자동차기기(매출 ¥870B·이익률 9.7%) 지분 50% 양도, 배전제어기기 지분법 전환(FA 이익률 +1%p, ROIC +0.5%p)",
+    "status": "유지",
+    "falsifier": "양도 클로징 지연 또는 남은 저수익 사업 정리 중단",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   {
+    "name": "방위·우주 성장",
+    "thesis": "일본 방위비 증액과 우주 확대가 수주·이익률을 함께 올린다",
+    "inputs": "EPS 리비전",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "revision",
+    "quant": "방위·우주 통기 매출 ¥570B(+35%), 1H 이익률 9.7%(전년 5.1%)",
+    "status": "강화",
+    "falsifier": "방위·우주 수주가 2개 반기 연속 감소",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   {
+    "name": "데이터센터 인프라(UPS·IT 쿨링·EML)",
+    "thesis": "데이터센터 전원·냉각·광통신 부품 매출이 새 성장 축이 된다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "FY3/27 ¥200B 초과, FY2030 ¥0.4T 목표 유지 — 간접 관련 ¥100B 이상",
+    "status": "유지",
+    "falsifier": "데이터센터 관련 매출 목표 하향",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   {
+    "name": "주주환원 확대",
+    "thesis": "현금 창출이 계획보다 빨라 환원이 늘어난다",
+    "inputs": "배수",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "자사주 최대 ¥200B, 총환원성향 69%, 1H FCF ¥363.4B",
+    "status": "유지",
+    "falsifier": "FY3/28 환원 계획 축소",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf"
+   },
+   {
+    "name": "FA 사이클 정점과 이익의 질(반대 내러티브)",
+    "thesis": "지금 FA 이익률은 사이클 정점의 가동률이고, 원가 상승과 회계 변경이 이익을 부풀렸다",
+    "inputs": "EPS 리비전",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "조달 원가 통기 −¥112B > 가격 개선 +¥92B, 감가상각 정액법 전환 1H +¥19.65B, 하반기 FA 이익률 하락 계획",
+    "status": "유지",
+    "falsifier": "3Q FA 조정 영업이익률 16% 이상",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf"
+   }
+  ],
+  "lead": {
+   "summary": "Mitsubishi Electric(6503)은 도쿄에 본사를 둔 종합 전기기기 회사다. 공조·가전(매출 30%), FA 시스템(15%), 자동차기기(14%), 빌딩, 전력·방위·우주, 파워 반도체를 함께 한다. 1H FY3/27 매출 ¥3,125.1B(+14.4%), 조정 영업이익 ¥344.8B(+68.5%)로 반기 최고였고 통기 조정 영업이익 가이던스를 ¥710B로 두 번째 올렸다",
+   "value_story": "Fwd 1Y P/E 17.2배(FY3/28 EPS ¥280, Chiip 추정)로 동종 6곳 중앙값 18.7배보다 낮다. FY3/28에는 자동차기기·배전제어기기가 연결에서 빠져 매출이 줄지만 이익률은 오른다. 기업가치는 FA 이익률이 사이클 정점인지, 방위·데이터센터가 그 빈자리를 메우는지에 달렸다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 17.2배, 동종 6곳 중앙값 18.7배(히타치 30.9·후지전기 18.2·야스카와전기 17.4·화낙 31.7·Siemens 19.1·Schneider Electric 17.8) — 약 8% 할인. 분기말 후행 P/E는 25.3배(2025년 12월) → 20.7배(2026년 9월)로 이익이 주가보다 빨리 늘었다",
+    "eps": "FY3/26 EPS ¥198.31 → FY3/27 가이던스 ¥227.20(+14.6%, 감손 약 ¥100B 포함). 연간 EPS 컨센서스 ¥256.53. FY3/28은 컨센서스 미확인 — Chiip 추정 ¥280"
+   },
+   "why_excited": "2025년 3월 말 ¥2,720에서 2026년 5월 25일 종가 ¥6,560까지 141% 올랐다 — FA 회복, 방위비 증액, 데이터센터 인프라, 자동차기기 정리 같은 포트폴리오 변혁이 겹쳤다. 5월 29일 중기 경영 전략 발표 다음 거래일 −7.2%를 시작으로 식었고, 이익 가이던스가 두 번 오르는 동안에도 주가는 고점보다 27% 낮다 — 식은 원인을 1차 자료로 가르지는 못했다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "공조·가전",
+     "what": "가정·업무용 에어컨, Air-to-Water 히트펌프, IT 쿨링, 가전",
+     "use": "주택·건물 냉난방, 데이터센터 냉각",
+     "money": "제품 판매(1H 이익률 11.6%)",
+     "name_en": "room air conditioner and heat pump",
+     "what_en": "A white wall-mounted split air conditioner indoor unit and an outdoor heat pump unit with a fan grille",
+     "use_en": "residential and commercial heating and cooling"
+    },
+    {
+     "kind": "제품",
+     "name": "FA 시스템",
+     "what": "시퀀서(PLC)·서보·인버터·NC·레이저 가공기",
+     "use": "반도체·전자부품·서버·공작기계 공장의 자동화",
+     "money": "제품 판매(1H 이익률 17.1%)",
+     "name_en": "factory automation servo motor and controller",
+     "what_en": "An industrial AC servo motor with a black cylindrical body next to a compact servo amplifier unit with heat sink fins",
+     "use_en": "factory automation motion control",
+     "bom": {
+      "as_of": "2026-10-30",
+      "items": [
+       {
+        "no": 1,
+        "part": "서보 모터",
+        "part_en": "cylindrical servo motor body",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "미쓰비시전기 내제(서보 증강 진행)",
+        "source": "2Q 질의응답 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+       },
+       {
+        "no": 2,
+        "part": "서보 앰프 제어 기판(PCB)",
+        "part_en": "printed circuit board inside the servo amplifier",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "외부 조달 포함(공급사 미공시) — PCB 조달 빠듯",
+        "source": "2Q 질의응답 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+       },
+       {
+        "no": 3,
+        "part": "메모리",
+        "part_en": "memory chips on the control board",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "외부 조달(공급사 미공시)",
+        "source": "2Q 질의응답 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+       },
+       {
+        "no": 4,
+        "part": "전자부품",
+        "part_en": "small electronic components on the board",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "외부 조달(공급사 미공시)",
+        "source": "2Q 질의응답 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+       },
+       {
+        "no": 5,
+        "part": "파워 모듈(IGBT)",
+        "part_en": "power module block on the heat sink",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "사내 반도체·디바이스 부문으로 보임(가설)",
+        "source": "미확인"
+       },
+       {
+        "no": 6,
+        "part": "방열판",
+        "part_en": "aluminum heat sink fins",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "미확인",
+        "source": "미확인"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "빌딩 시스템",
+     "what": "엘리베이터·에스컬레이터와 빌딩 관리",
+     "use": "건물 신설·리뉴얼과 유지보수",
+     "money": "설치 + 보수 서비스(1H 이익률 9.1%)",
+     "name_en": "elevator system",
+     "what_en": "A modern elevator car interior with stainless steel walls and the traction machine above",
+     "use_en": "building vertical transportation"
+    },
+    {
+     "kind": "제품",
+     "name": "자동차기기",
+     "what": "전동 파워트레인·ADAS·차량 제어 — 지분 50%를 폭스콘 계열에 양도 예정",
+     "use": "완성차 부품",
+     "money": "차종별 납품(1H 이익률 9.5%)",
+     "name_en": "automotive electric powertrain unit",
+     "what_en": "A compact automotive electric motor and inverter unit",
+     "use_en": "electric vehicle drive"
+    },
+    {
+     "kind": "제품",
+     "name": "방위·우주",
+     "what": "미사일·레이더·지휘통제·위성(방위 통신 정지위성 수주)",
+     "use": "일본 정부 방위·우주",
+     "money": "정부 계약(1H 이익률 9.7%)",
+     "name_en": "satellite",
+     "what_en": "A communications satellite with large solar panels in orbit",
+     "use_en": "defense communications"
+    },
+    {
+     "kind": "제품",
+     "name": "에너지 시스템",
+     "what": "변전 설비·송배전·발전 시스템",
+     "use": "전력회사·데이터센터 변전",
+     "money": "프로젝트 수주(1H 이익률 11.0%)",
+     "name_en": "electrical substation equipment",
+     "what_en": "Gas insulated switchgear in an electrical substation",
+     "use_en": "power transmission"
+    },
+    {
+     "kind": "제품",
+     "name": "사회 시스템",
+     "what": "철도 차량 전기품·UPS·공공 시스템",
+     "use": "교통·공공 인프라·데이터센터 전원",
+     "money": "프로젝트 수주(1H 이익률 6.1%)",
+     "name_en": "uninterruptible power supply",
+     "what_en": "Large UPS cabinets in a data center power room",
+     "use_en": "backup power"
+    },
+    {
+     "kind": "제품",
+     "name": "반도체·디바이스",
+     "what": "파워 반도체 모듈(IGBT·SiC)과 광통신 EML·고주파 디바이스",
+     "use": "산업·전철·전력·가전, 데이터센터 광 트랜시버",
+     "money": "부품 판매(1H 이익률 20.6%)",
+     "name_en": "power semiconductor module",
+     "what_en": "A rectangular industrial power module with screw terminals on top",
+     "use_en": "power conversion"
+    },
+    {
+     "kind": "서비스",
+     "name": "디지털 이노베이션",
+     "what": "IT 시스템·OT 보안(Nozomi Networks)·데이터 플랫폼",
+     "use": "제조·인프라 고객의 IT·보안",
+     "money": "시스템·구독(1H 이익률 −0.4%)",
+     "name_en": "OT security software",
+     "what_en": "A control room screen showing industrial network monitoring",
+     "use_en": "industrial cybersecurity"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "자동차기기 지분 50%를 폭스콘 계열에 넘기고 배전제어기기를 지분법으로 돌린다 — 매출은 줄고 이익률·ROIC는 오른다",
+     "evidence": "2Q 결산설명자료 4쪽·2Q 질의응답",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "자동차기기 양도 클로징이 FY3/28 안에 안 된다"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "FA 안에서 데이터센터용 고수익·하이엔드 제품 비중이 오르고, 데이터센터 관련 매출이 ¥200B를 넘는다",
+     "evidence": "2Q 질의응답",
+     "drives": "both",
+     "status": "강화",
+     "falsifier": "FA 이익률이 수요 둔화 없이 내려간다"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "데이터센터 800V급 전원에서 SiC 모듈 기회, 피지컬 AI 실장 개발 가속, 차세대 산화갈륨(보도 제목)",
+     "evidence": "2Q 질의응답 · 닛케이 크로스테크 제목(11/25)",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "SiC 데이터센터 수요가 숫자로 나오지 않는다"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(주문에서 출하까지 기간 미공시) — 회사가 밝힌 것은 가공기 2027년 봄까지 20~30% 증산과 서보 증강뿐이다",
+     "evidence": "2Q 질의응답",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "FA 수주가 매출로 넘어가는 속도가 떨어진다",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": {},
+      "basis": "주문 → 출하 — 회사·동종 모두 수치 미공시"
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "Nozomi Networks(OT 보안) 인수 뒤 PPA 상각·일회성 비용으로 디지털 이노베이션 이익 0, PCI Energy Solutions 완전 자회사화 진행, 로옴·도시바와 파워 반도체 통합 협의",
+     "evidence": "2Q 질의응답",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "Nozomi 사업 성장이 +30%에서 꺾인다"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "매출 대부분이 고객 설비투자(공장·전력·건물·데이터센터)와 정부 방위 예산에서 나온다 — 공조·가전 일부만 가계 소비",
+     "evidence": "2Q 결산설명자료 22쪽",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "반도체·전자부품 설비투자 둔화",
+     "budgets": [
+      {
+       "business": "FA 시스템",
+       "budget": "CAPEX",
+       "line": "반도체·전자부품·서버·공작기계 공장 설비투자",
+       "share": 0.154,
+       "driver": "AI·반도체 투자, 중국 공작기계",
+       "evidence": "2Q 결산설명자료 12쪽"
+      },
+      {
+       "business": "공조·가전",
+       "budget": "혼합",
+       "line": "가계 내구재 소비 + 건물 설비투자",
+       "share": 0.301,
+       "driver": "일본 에너지 절약 기준 개정 전 수요, 유럽 히트펌프",
+       "evidence": "2Q 질의응답"
+      },
+      {
+       "business": "자동차기기",
+       "budget": "해당 없음",
+       "line": "완성차 부품 구매",
+       "share": 0.139,
+       "driver": "신차 판매 — 양도 예정",
+       "evidence": "2Q 결산설명자료 12쪽"
+      },
+      {
+       "business": "빌딩 시스템",
+       "budget": "혼합",
+       "line": "건물 신설·리뉴얼 투자 + 보수 운영비",
+       "share": 0.115,
+       "driver": "일본 리뉴얼 수요",
+       "evidence": "2Q 결산설명자료 13쪽"
+      },
+      {
+       "business": "방위·우주",
+       "budget": "CAPEX",
+       "line": "일본 정부 방위·우주 장비 조달 예산",
+       "share": 0.067,
+       "driver": "방위비 증액·우주 확대",
+       "evidence": "2Q 결산설명자료 11쪽"
+      },
+      {
+       "business": "에너지 시스템",
+       "budget": "CAPEX",
+       "line": "전력회사·데이터센터 변전 설비투자",
+       "share": 0.076,
+       "driver": "재생에너지·데이터센터 증설",
+       "evidence": "2Q 결산설명자료 11쪽"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "일본 방위비 증액과 연말 안보 3문서 개정(드론·우주 '새로운 싸움 방식')이 방위·우주 수주를 받친다 — 회사는 내년도 예산 요구에 기대한다고 답했다",
+     "evidence": "2Q 질의응답",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "내년도 방위 예산에서 장비 조달이 줄어든다",
+     "house": {
+      "level": 3,
+      "why": "일본 중의원 기준 — 안보 3문서 개정은 정부 문서이고 예산 의결 기록은 이번 회차에 확인하지 못했다"
+     },
+     "senate": {
+      "level": 3,
+      "why": "일본 참의원 기준 — 같음"
+     }
+    },
+    "orders": {
+     "change": "미국 관세 환급이 2Q 공조·가전 이익을 늘렸다(금액 미공시). 북미 가격 개정은 8월부터",
+     "evidence": "2Q 질의응답",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "관세 환급 중단·새 관세",
+     "house": {
+      "level": 1,
+      "why": "관세 관련 미국 입법 의결 기록 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(이 회사를 겨냥한 일본·미국 법안 미확인)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    }
+   }
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "남는 사업의 매출은 FA(FY2028 무렵까지 고수요)·방위(+35%)·데이터센터(FY2030 ¥0.4T 목표)로 늘 여지가 있다 — 다만 FY3/28 연결 매출은 사업 양도로 약 9% 줄어든다",
+    "evidence": "2Q 질의응답 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "공시 영업이익 기준 ROIC 10.6%가 자본비용 10.3%를 겨우 넘고, 회사 기준 조정 영업이익으로는 약 12%(¥641.4B × 0.76 ÷ ¥4,078B, 계산)다 — 퇴직급여 자산 ¥655B가 자본을 키워 실제보다 낮게 잡힌다. 넘는 폭이 작아 통과라도 약하다",
+    "evidence": "2Q 결산단신 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "설비투자 TTM ¥264.5B·연구개발 ¥242.4B·인수 ¥179.1B로 넓은 재투자가 크고, 투자처(반도체 새 팹·FA 증산·OT 보안)가 성장 사업에 몰려 있다 — Nozomi 수익성은 아직 확인 전",
+    "evidence": "2Q 결산단신 현금흐름표 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf"
+   },
+   "people": {
+    "verdict": "unknown",
+    "why": "경영진 지분·보상 구조를 유가증권보고서·주총 소집 통지로 대조하지 못했다(일본 공시 시스템 접속 키 대기)",
+    "evidence": "미확인"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "조정 영업이익 가이던스가 7월 ¥620B → 10월 ¥710B로 올랐고 FA 수주는 2Q +54% — 반대로 조달 원가가 가격 개선보다 ¥20B 크다",
+    "evidence": "2Q 결산설명자료 https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5년 5배면 시가총액 약 ¥49T — 연 38% 성장이 필요하고 시가총액 ¥9.9T 종합 전기 회사에는 닿기 어렵다. 2배 경로는 이익률이 12%대로 오르면 열린다",
+    "evidence": "밸류에이션 계산"
+   }
+  },
+  "dissent": {
+   "view": "mispricing",
+   "why": "좋은 변화가 이미 상당 부분 값에 들어 있다 — 동종보다 조금 싼 정도라 큰 재평가 여지가 작다"
+  },
+  "hold": {
+   "kpis": [
+    "FA 분기 수주 증가율",
+    "조정 영업이익률(반기)",
+    "데이터센터 관련 매출"
+   ],
+   "rule": "가격만 빠지고 FA 수주가 전년 대비 늘며 통기 조정 영업이익 ¥710B를 지키면 투자 논리는 유지된다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "이익은 가이던스를 두 번 올렸는데 주가는 고점보다 27% 낮다",
+    "evidence": [
+     "통기 조정 영업이익 ¥620B → ¥710B",
+     "후행 P/E 28.4배(6월 말) → 20.7배(9월 말)"
+    ],
+    "falsifier": "3Q FA 수주 감소"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "포트폴리오를 덜어 내면 이익률이 구조적으로 오른다",
+    "evidence": [
+     "자동차기기 이익률 9.7% 양도",
+     "배전제어기기 지분법으로 FA 이익률 +1%p"
+    ],
+    "falsifier": "FY3/28 조정 영업이익률 11% 미만"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "동종 중앙값보다 약간 싼 것은 FA 정점 위험만큼이다",
+    "evidence": [
+     "Fwd 1Y P/E 17.2배 vs 동종 중앙 18.7배",
+     "하반기 FA 이익률 하락 계획"
+    ],
+    "falsifier": "FA 고수요가 FY2028 뒤까지 확인"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "이익률 개선의 일부는 회계·환율이다",
+    "evidence": [
+     "감가상각 정액법 전환 1H +¥19.65B",
+     "환율 1H +¥41.0B"
+    ],
+    "falsifier": "환율·회계 효과를 빼고도 FA 이익률 15% 이상"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "원가가 가격보다 빨리 오르고 FA는 사이클이다",
+    "evidence": [
+     "조달 원가 −¥112B vs 가격 개선 +¥92B",
+     "FA 2Q 수주 +54%는 사이클 고점 신호"
+    ],
+    "falsifier": "가격 개선이 조달 원가를 넘는다"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "반기 최고 이익에 가이던스 두 번 상향, 자사주 ¥200B다. 그런데 주가는 5월보다 27% 낮다"
+     },
+     {
+      "seat": "Buy",
+      "text": "자동차기기를 덜어 내면 연결 매출은 줄지만 조정 영업이익률은 11%대로 올라선다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "17.2배는 동종보다 8% 싸다. FA 정점 위험을 감안하면 크게 싸지 않다"
+     },
+     {
+      "seat": "Sell",
+      "text": "1H 조정 영업이익 증가 ¥140B 가운데 환율 ¥41B, 감가상각 변경 ¥20B다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "조달 원가가 가격 개선보다 ¥20B 크고, FA는 늘 정점에서 가장 좋아 보인다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "후행 P/E가 내려온 것은 이익이 늘어서다. 그 이익에 FA 정점이 들어 있으면 싸진 것이 아니다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "환율은 하반기 가정 ¥155로 이미 낮췄다. 감가상각 변경을 빼도 FA 이익률은 15%를 넘는다(추정)"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "자동차기기를 빼면 지분법 이익만 남는다. 영업이익률은 오르지만 이익 총액은 준다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "CFO는 고수요가 FY2028 무렵까지 간다고 했다. 수주 +54%는 정점이 아니라 증산 신호다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "회사 전망이다. 1Q에는 '올해'라고 했던 시계를 한 분기 만에 늘렸다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "동종 중앙값에는 히타치·화낙의 30배가 섞여 있다. 일본 FA 동종만 보면 17~18배다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "이익률이 11.5%로 올라도 매출 ¥600B가 빠진다. EPS 증가는 자사주와 지분법이 받친다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "목표주가 ¥6,400 가운데 한 곳은 하향이었다. 시장은 이미 정점을 따지기 시작했다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "가격 전가는 시차 문제라고 회사가 말했다. 북미 공조 가격 개정은 8월에 시작했다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "시차가 길어지면 그 사이 FA가 식는다. 원가는 이미 올랐고 가격은 아직이다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "FA 정점 위험은 인정한다. 그래도 방위·데이터센터가 빈자리를 메운다",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "이익률 구조 개선은 살아남았다. 환율 몫은 깎는다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "3Q FA 수주가 가른다. 지금은 값이 이익보다 조금 싸다"
+     },
+     {
+      "seat": "Sell",
+      "text": "회계·환율 몫은 크지만 FA 이익률 15% 이상이라는 반박은 맞다",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "고수요 시계가 회사 말뿐이라는 점은 그대로다",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "가이던스 두 번 상향·포트폴리오 이익률 개선·자사주 반박이 살아남았고, 회계·환율 몫과 조달 원가 시차 반박도 살아남았다.",
+   "dissent": "Strong Sell 자리: FA 고수요 시계를 회사가 한 분기 만에 늘렸고 원가가 가격보다 먼저 올랐다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "FA 이익률은 가동률과 믹스가 같이 올렸다",
+    "claim": "FA 이익률 17%는 수요 정점만이 아니라 하이엔드·데이터센터 비중 상승의 결과다",
+    "evidence": "FA 1H 매출 ¥482.3B(+28%)·조정 영업이익 ¥82.2B(이익률 17.1%, 전년 8.8%), 2Q 수주 +54%, 통기 이익 계획 ¥158B(16.0%). CFO: 가동률 상승 + 고수익 하이엔드 제품 비중 상승",
+    "variant": "시장은 FA 이익을 사이클 정점으로 할인한다. 제 판단은 하반기 이익률이 낮아져도 15% 위를 지키고 FY3/28에도 수요가 이어진다는 것이다 — 근거는 수주가 매출보다 빠르게 는다는 점(1H 수주 ¥592.6B vs 매출 ¥482.3B)이다",
+    "proof": "2027년 2월 3Q 결산 — FA 수주 증가, 조정 영업이익률 15% 이상",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-2.pdf"
+   },
+   {
+    "title": "덜어 내는 매출보다 오르는 이익률이 크다",
+    "claim": "자동차기기·배전제어기기를 빼면 매출은 약 9% 줄지만 조정 영업이익률은 11%대로 오른다",
+    "evidence": "자동차기기 FY3/27 계획 매출 ¥870B·이익률 9.7%, 배전제어기기 매출 약 ¥100B·이익률 수 %. CFO: 배전제어기기 지분법 전환으로 FA 이익률 약 +1%p, ROIC +0.5%p",
+    "variant": "매출 감소를 성장 둔화로 읽는 시각이 있다. 제 판단은 FY3/28 EPS가 자사주와 지분법 이익으로 ¥280(Chiip 추정)까지 늘어 연결 매출 감소가 EPS를 깎지 않는다는 것이다",
+    "proof": "2027년 4월 FY3/28 첫 가이던스 — 조정 영업이익률 11% 이상",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   },
+   {
+    "title": "방위·데이터센터가 다음 축이다",
+    "claim": "방위·우주와 데이터센터 인프라가 FA 이후 성장 축을 맡는다",
+    "evidence": "방위·우주 통기 매출 ¥570B(+35%)·1H 이익률 9.7%, 데이터센터 관련(UPS·IT 쿨링·EML) FY3/27 ¥200B 초과·FY2030 ¥0.4T 목표, 북미 IT 쿨링 거점 설립",
+    "variant": "시장은 이 둘을 FA의 보조로 본다. 제 판단은 FY2030까지 두 사업이 조정 영업이익의 4분의 1 안팎을 낸다는 것이다(추정) — 회사 숫자로 아직 확인되지 않았다",
+    "proof": "연말 안보 3문서 개정과 내년도 방위 예산, 2027년 4월 데이터센터 관련 매출 실적",
+    "source": "https://www.MitsubishiElectric.co.jp/ja/pr/2026/pdf/1030_co1-3.pdf"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-02-04",
+    "status": "완료",
+    "kind": "생성",
+    "event": "3Q FY3/26 결산 다음 날",
+    "reaction": "+7.7%"
+   },
+   {
+    "date": "2026-06-01",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "중기 경영 전략 발표(5/29) 다음 거래일 — 5/25 종가 고점 ¥6,560 직후",
+    "reaction": "-7.2%"
+   },
+   {
+    "date": "2026-07-31",
+    "status": "완료",
+    "kind": "생성",
+    "event": "1Q 결산·통기 상향",
+    "reaction": "+11.2%"
+   },
+   {
+    "date": "2026-10-16",
+    "status": "완료",
+    "kind": "확인",
+    "event": "자동차기기 지분 50% 양도 계약",
+    "reaction": "+1.8%"
+   },
+   {
+    "date": "2026-10-30",
+    "status": "완료",
+    "kind": "확인",
+    "event": "2Q 결산·통기 재상향·자사주 ¥200B",
+    "reaction": "-4.2%"
+   },
+   {
+    "date": "2026-12 말(예상)",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "일본 안보 3문서 개정",
+    "check": "드론·우주 조달 확대 문구와 내년도 예산",
+    "then": "확대면 방위 축 강세 쪽, 축소면 기본"
+   },
+   {
+    "date": "2027-02-03(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "3Q FY3/27 결산",
+    "check": "FA 수주 전년 대비 증가·FA 조정 영업이익률 15% 이상",
+    "then": "충족이면 기본~강세, FA 수주 감소면 약세"
+   },
+   {
+    "date": "2027-04 말(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY3/27 결산·FY3/28 첫 가이던스",
+    "check": "조정 영업이익률 11% 이상·자동차기기 양도 일정",
+    "then": "충족이면 기본, 이익률 10% 미만이면 약세"
+   }
+  ],
+  "trade": {
+   "watch": "지금 가격이 200일선(¥5,544)과 50일선(¥4,917) 아래다. 아래 지지는 2026년 1월 거래대(¥4,600~4,800)와 2025년 12월 저점 ¥4,233 부근이다",
+   "confirm": "3Q FA 수주 증가와 조정 영업이익률 유지, 그리고 주가가 50일선 위에서 주간 마감",
+   "invalid": "3Q FA 수주가 전년 대비 줄거나 통기 조정 영업이익 ¥710B를 낮춘다",
+   "trim": "목표주가 부근은 Fwd 1Y P/E가 동종 중앙값을 넘는 자리다 — FA 고수요가 FY2028까지 숫자로 확인되기 전에는 그 프리미엄 근거가 약하다",
+   "style": "하루 5% 넘게 움직인 날이 최근 150거래일에 17번이다. 결산 당일·다음 날 방향이 엇갈린 적이 많다 — 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ },
+ "people_pack": {
+  "route": "edinet",
+  "note": "일본 공시 시스템 접속 키 대기 — 유가증권보고서 임원 현황은 회사 IR 자료실로 본다"
+ }
+}
