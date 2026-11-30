@@ -1,0 +1,236 @@
+"""DRAMeXchange 대시보드 현물가격 — Session Average가 바뀔 때마다 12개월 그림(마스터 지시 2026-11-30
+"DRAM Spot Price와 DRAM Module Spot Price를 dramexchange.com 대시보드에서 가져와라. Session Average가 업데이트될 때마다
+그래프를 그려 제공하라. 지난 12개월 시계열. NAND Spot Price는 512Gb TLC Wafer Spot Price만. y축을 늘려 변화가 극적으로 보이도록").
+
+원천: www.dramexchange.com 첫 화면(로그인 없이 보이는 표) — 'DRAM Spot Price'(하루 2회 11:00·18:10 GMT+8),
+  'Module Spot Price'·'Wafer Spot Price'(주 1회). robots.txt 없음(404).
+약관: DRAMeXchange는 TrendForce 사이트다 — 이용약관이 서면 동의 없는 크롤러 수집·복제를 금지한다.
+  마스터 결정(2026-11-19 "켜라(개인 봇 한정)", radar/trendforce_spot.py와 같은 조건): 수치는 git 제외 폴더(radar/inbox/trendforce_spot/rows.csv)에만,
+  그림은 마스터 개인 텔레그램으로만. 노션·리포트·공개 산출물·커밋에 쓰지 않는다.
+갱신 판정: 표마다 'Last Update' 시각을 상태에 적어 두고, 바뀐 표만 그림 1장(그 표의 품목 전부) + 캡션 1통.
+그림: 지난 365일, y축은 기간 최저~최고에 맞춰 좁힌다(0에서 시작하지 않는다 — 변화를 크게 보이게, 마스터 지시).
+run(): run_hourly 60분(모델 없음).
+사용: py radar/dx_spot.py            # 읽고 바뀐 표만 보내기(run)
+      py radar/dx_spot.py --backfill [20251125]   # 아카이브 스냅숏으로 12개월 이력(모듈표)
+      py radar/dx_spot.py --chart dram|module|wafer   # 그림만 만들어 경로 출력(보내지 않음)
+"""
+import json
+import math
+import re
+import sys
+from datetime import date, timedelta
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pollers import common  # noqa: E402
+import trendforce_spot as T  # noqa: E402   저장 장부(rows.csv)·날짜 읽기·병합을 같이 쓴다
+
+URL = "https://www.dramexchange.com/"
+STATE = "dx_spot"
+TABLES = {   # 표 머리 → (키, 저장 table 칸, 제목)
+    "DRAM Spot Price": ("dram", "DRAM", "DRAM Spot Price"),
+    "Module Spot Price": ("module", "DRAM 모듈", "DRAM Module Spot Price"),
+    "Wafer Spot Price": ("wafer", "NAND 웨이퍼", "NAND Wafer Spot Price — 512Gb TLC"),
+}
+WAFER_KEEP = "Wafer 512Gb TLC"   # NAND는 512Gb TLC 웨이퍼만(마스터 지시)
+
+
+def _item(key, name):
+    name = re.sub(r"\s+", " ", name).strip()
+    return T.canon(name) if key == "dram" else ("Wafer " + name if key == "wafer" else name)
+
+
+def parse(text):
+    """첫 화면 → ({키: 갱신시각}, [행]). 세 표만 읽는다"""
+    import gpu_daily
+    c = gpu_daily._cells(text)
+    upd, rows, key, when = {}, [], None, None
+    for i, x in enumerate(c):
+        if x.startswith("Last Update"):
+            head = c[i - 1].strip() if i else ""
+            hit = TABLES.get(head)
+            key, when = (hit[0], T._updated(x)) if hit else (None, None)
+            if key and when:
+                upd[key] = when
+            continue
+        if not key or not when or x in ("Item", "History", "<Price Notice>") or re.fullmatch(r"[-+0-9.,% ]+", x):
+            continue
+        nums, pct = [], None
+        for y in c[i + 1:i + 9]:
+            if re.fullmatch(r"[-+]?[0-9][0-9,]*\.?\d*", y):
+                nums.append(T._num(y))
+            elif re.fullmatch(r"[-+]?[0-9.]+\s*%", y):
+                pct = T._num(y.rstrip("% "))
+                break
+            else:
+                break
+        if len(nums) < 5:
+            continue
+        item = _item(key, x)
+        if key == "dram" and not item.startswith("DDR") and re.fullmatch(r"DDR\d\w*", c[i - 1].strip()):
+            item = f"{c[i - 1].strip()} {item}"   # 'DDR3' 칸이 따로 붙은 줄 → 'DDR3 4Gb 512Mx8 1600/1866'(아카이브 이력과 같은 이름)
+        if key == "wafer" and item != WAFER_KEEP:
+            continue
+        rows.append({"date": when[:10], "updated": when, "table": TABLES[[k for k, v in TABLES.items() if v[0] == key][0]][1],
+                     "item": item, "high": nums[2], "low": nums[3], "avg": nums[4], "chg": pct, "source": "live", "url": URL})
+    return upd, rows
+
+
+def _series(item, since, rows):
+    pts = sorted((date.fromisoformat(r["date"]), float(r["avg"])) for r in rows if r["item"] == item and r["avg"] not in ("", None))
+    return [p for p in pts if p[0] >= since]
+
+
+def _panel(page, box, item, pts):
+    from memory_spot import _nice, _txt
+    x0, y0, x1, y1 = box
+    ys = [v for _, v in pts]
+    lo, hi = min(ys), max(ys)
+    pad = (hi - lo) * 0.06 or hi * 0.02 or 1
+    step = _nice((hi - lo + 2 * pad) / 6)
+    lo, hi = math.floor((lo - pad) / step) * step, math.ceil((hi + pad) / step) * step   # 0이 아니라 최저 근처에서 — 변화가 크게 보이게
+    d0, d1 = pts[0][0], pts[-1][0]
+    span = max((d1 - d0).days, 1)
+    X = lambda d: x0 + (x1 - x0) * (d - d0).days / span   # noqa: E731
+    Y = lambda v: y1 - (y1 - y0) * (v - lo) / (hi - lo)    # noqa: E731
+    _txt(page, (x0, y0 - 8), item.replace("Wafer ", "웨이퍼 "), 9.5, T.INK)
+    v = lo
+    while v <= hi + 1e-9:
+        page.draw_line((x0, Y(v)), (x1, Y(v)), color=T.GRID, width=0.5)
+        _txt(page, (x0 - 4, Y(v) + 3), f"${v:,.0f}" if step >= 1 else f"${v:,.2f}", 7, T.MUTED, right=True)
+        v += step
+    m = date(d0.year, d0.month, 1)
+    while m <= d1:
+        if m >= d0:
+            _txt(page, (X(m) - 6, y1 + 11), f"{m.month}월", 7, T.MUTED)
+        m = date(m.year + (m.month == 12), m.month % 12 + 1, 1)
+    xy = [(X(d), Y(v)) for d, v in pts]
+    if len(xy) > 1:
+        page.draw_polyline(xy, color=T.BLUE, width=1.5)
+    page.draw_circle(xy[-1], 2.8, color=T.SURF, fill=T.BLUE, width=1.0)
+    yr = [p for p in pts if p[0] <= d1 - timedelta(days=330)]
+    tail = f" · 12개월 {pts[-1][1] / yr[-1][1] - 1:+.0%}" if yr else f" · {d0.strftime('%y/%m/%d')} 대비 {pts[-1][1] / pts[0][1] - 1:+.0%}"
+    _txt(page, (x1, y0 - 8), f"${pts[-1][1]:,.2f}{tail}", 8.5, T.INK, right=True)
+
+
+def chart(key, rows=None, today=None, path=None):
+    import pymupdf
+    from memory_spot import _txt
+    rows = rows if rows is not None else T.read_rows()
+    today = today or common.now_kst().date()
+    since = today - timedelta(days=365)
+    table, title = next((v[1], v[2]) for v in TABLES.values() if v[0] == key)
+    items = (common.load_state(STATE, {}).get("items") or {}).get(key) or sorted({r["item"] for r in rows if r.get("table") == table})   # 대시보드 순서
+    items = [WAFER_KEEP] if key == "wafer" else items   # NAND는 512Gb TLC 웨이퍼만
+    S = [(it, [p for p in T.wafer_series(it, rows) if p[0] >= since] if key == "wafer" else _series(it, since, rows)) for it in items]
+    S = [(it, p) for it, p in S if p]
+    if not S:
+        return None
+    cols = 1 if len(S) == 1 else 2
+    nr = math.ceil(len(S) / cols)
+    ph, W = 170, 720
+    H = 90 + nr * (ph + 40) + 30
+    doc = pymupdf.open()
+    page = doc.new_page(width=W, height=H)
+    page.draw_rect(page.rect, color=None, fill=T.SURF)
+    last = max(p[-1][0] for _, p in S)
+    _txt(page, (30, 32), f"{title} — 지난 12개월", 14, T.INK)
+    _txt(page, (30, 50), f"Session Average(달러) · {since.strftime('%y/%m/%d')} ~ {last.strftime('%y/%m/%d')} · y축은 기간 최저~최고에 맞춤", 8, T.INK2)
+    cw = (W - 60) / cols
+    for n, (it, p) in enumerate(S):
+        r, cc = divmod(n, cols)
+        x0 = 30 + cc * cw + 48
+        y0 = 90 + r * (ph + 40)
+        _panel(page, (x0, y0, x0 + cw - 66, y0 + ph), it, p)
+    _txt(page, (30, H - 14), "자료: DRAMeXchange 공개 가격표(개인 열람용, 재배포 금지). 관측이 없는 날은 선으로 이었다.", 7, T.MUTED)
+    T.OUT.mkdir(parents=True, exist_ok=True)
+    path = Path(path or T.OUT / f"dx_{key}_{last.strftime('%Y%m%d')}.png")
+    page.get_pixmap(dpi=150).save(str(path))
+    return path, S
+
+
+def caption(key, S):
+    title = next(v[2] for v in TABLES.values() if v[0] == key)
+    L = [f"■{title}", ""]
+    for it, p in S:
+        d, v = p[-1]
+        prev = [q for q in p if q[0] < d]
+        chg = f" · 직전 대비 {v / prev[-1][1] - 1:+.1%}" if prev else ""
+        L.append(f"{it.replace('Wafer ', '')}  ${v:,.2f}{chg}")
+    L += ["", f"※ 자료: DRAMeXchange · Session Average · {S[0][1][-1][0].strftime('%m/%d')}"]
+    return "\n".join(L)
+
+
+def backfill(since="20251125", pause=6.0):
+    """인터넷 아카이브의 첫 화면 스냅숏(하루 1장)을 다시 읽어 모듈표 등 12개월 이력 채우기 — 이어받기 가능, 6초 간격"""
+    import time
+    import gpu_daily
+    st = common.load_state(STATE, {})
+    done = set(st.get("wb_done") or [])
+    snaps = json.loads(gpu_daily._wb_get(f"{gpu_daily.CDX}?url=www.dramexchange.com/&from={since}&output=json&filter=statuscode:200&collapse=timestamp:8&fl=timestamp,original"))[1:]
+    total = 0
+    for ts, orig in snaps:
+        if ts in done:
+            continue
+        time.sleep(pause)
+        url = f"https://web.archive.org/web/{ts}id_/{orig}"
+        try:
+            _, got = parse(gpu_daily._wb_get(url).decode("utf-8", "ignore"))
+        except Exception as e:
+            print(f"[DX] {ts} 실패 {type(e).__name__}")
+            continue
+        n = T.merge([{**r, "source": f"wayback:{ts}", "url": url} for r in got])
+        total += n
+        done.add(ts)
+        st["wb_done"] = sorted(done)
+        common.save_state(STATE, st)
+        print(f"[DX] {ts[:8]} {len(got)}행 새 {n}", flush=True)
+    return total
+
+
+def run(send=True):
+    import notify
+    _, rows = parse(common.http_get(URL, timeout=40).decode("utf-8", "ignore"))
+    upd = {}
+    for r in rows:
+        k = next(v[0] for v in TABLES.values() if v[1] == r["table"])
+        upd[k] = max(upd.get(k, ""), r["updated"])
+    T.merge(rows)
+    st = common.load_state(STATE, {})
+    for k in upd:
+        st.setdefault("items", {})[k] = list(dict.fromkeys(r["item"] for r in rows if next(v[0] for v in TABLES.values() if v[1] == r["table"]) == k))
+    seen = st.setdefault("updated", {})
+    sent = []
+    for k, when in upd.items():
+        if seen.get(k) == when:
+            continue
+        if seen.get(k) is None and not st.get("primed"):
+            seen[k] = when   # 첫 실행은 기준선만(이미 나간 값 재발송 방지)
+            continue
+        out = chart(k)
+        if out and send:
+            notify.send_photo(out[0], caption(k, out[1]), level="P2")
+        seen[k] = when
+        sent.append(k)
+    st["primed"] = True
+    st["last_run"] = common.iso(common.now_kst())
+    common.save_state(STATE, st)
+    return f"DRAMeXchange 현물 {len(rows)}행 · 갱신 {', '.join(sent) or '없음'}"
+
+
+def main(argv):
+    sys.stdout.reconfigure(encoding="utf-8")
+    if argv[:1] == ["--backfill"]:
+        print(f"[DX] 새 {backfill(argv[1] if len(argv) > 1 else '20251125')}행")
+    elif argv[:1] == ["--chart"]:
+        out = chart(argv[1] if len(argv) > 1 else "dram")
+        print(out[0] if out else "자료 없음")
+        if out:
+            print(caption(argv[1] if len(argv) > 1 else "dram", out[1]))
+    else:
+        print(run())
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
