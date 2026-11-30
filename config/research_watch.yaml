@@ -212,3 +212,10 @@ accounts:
     why: "칩 분해·공정 분석 — 신제품의 실제 공정·메모리 탑재 확인"
     feed: "https://www.techinsights.com/rss.xml"
     pulse: true
+  # 2026-11-30 마스터 지시 "이 사이트도 파이프라인에 넣고 Pulse로" — RSS 없음, robots 전체 허용. 첫 페이지 /post/ 목록의 새 링크만
+  - id: rw-amodei
+    name: Dario Amodei(Anthropic CEO) 에세이
+    kind: AI기업 경영진
+    why: "프론티어 AI 개발 속도·안전 규제·수출통제 입장 — 학습 일정·컴퓨트 수요 경로"
+    html_list: {url: "https://darioamodei.com/", pattern: 'href="(/post/[a-z0-9-]+)"', base: "https://darioamodei.com"}
+    pulse: true
