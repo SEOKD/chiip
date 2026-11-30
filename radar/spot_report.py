@@ -96,13 +96,16 @@ def _panel(page, box, pts, color, title, source, d0, d1, money=True):
     if len(pts) < 2:
         _txt(page, (x0 + 10, (y0 + y1) / 2), "자료 부족 — 수집 중", 9, MUT)
         return
-    hi = max(v for _, v in pts) * 1.12
-    step = _nice(hi / 4)
-    top = step * (int(hi / step) + 1)
+    # y축은 0이 아니라 기간 최저~최고에 맞춘다 — 변화가 크게 보이게(마스터 지시 2026-12-01 "y축이 더 극적으로 보이게")
+    import math
+    lo, hi = min(v for _, v in pts), max(v for _, v in pts)
+    pad = (hi - lo) * 0.06 or hi * 0.02 or 1
+    step = _nice((hi - lo + 2 * pad) / 8)
+    bot, top = math.floor((lo - pad) / step) * step, math.ceil((hi + pad) / step) * step
     span = max((d1 - d0).days, 1)
     X = lambda d: x0 + (x1 - x0) * (d - d0).days / span      # noqa: E731
-    Y = lambda v: y1 - (y1 - y0) * v / top                    # noqa: E731
-    v = 0.0
+    Y = lambda v: y1 - (y1 - y0) * (v - bot) / (top - bot)  # noqa: E731
+    v = bot
     while v <= top + 1e-9:
         page.draw_line((x0, Y(v)), (x1, Y(v)), color=GRID, width=0.5)
         _txt(page, (x0 - 6, Y(v) + 3), f"{v:,.0f}" if step >= 1 else f"{v:,.1f}", 7.5, MUT, right=True)
