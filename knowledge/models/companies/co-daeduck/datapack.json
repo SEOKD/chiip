@@ -2,65 +2,72 @@
  "id": "co-daeduck",
  "name": "대덕전자",
  "ticker": "353200",
- "as_of": "2026-10-30",
+ "as_of": "2026-11-30",
  "unit": "BKRW",
  "currency_symbol": "₩",
  "unit_usd": 743000.0,
  "industry": "electronics",
  "region_mix": {
-  "KR": 1.0
+  "KR": 0.54,
+  "CN": 0.18,
+  "US": 0.14,
+  "other": 0.14
  },
  "tax": 0.22,
  "main_metric": "eps",
  "main_metric_why": "증권사가 EPS × P/E로 값을 매기고 회사가 EBITDA 가이던스를 내지 않는다",
  "profile": {
-  "price": 119400,
-  "shares_basic": 0.049808,
-  "shares_date": "2026-10-30",
-  "cash": 277.0,
-  "debt": 8.17,
-  "source": "가격·시가총액 = TradingView 10/30. 주식 수 = 시가총액 ÷ 가격. 네이버 인용 기사 종가는 116,400원으로 다르다. 차입 = 2Q 값. 현금 = 2026년 말 증권사 추정(현금 ₩77B + 단기금융 ₩200B), 반기 실측 미확인"
+  "price": 80000,
+  "shares_basic": 0.05154,
+  "shares_date": "2026-09-30",
+  "cash": 109.3,
+  "debt": 3.8,
+  "customer_deposits": null,
+  "source": "가격 = TradingView KRX:353200 11/30 종가 ₩80,000. 주식 0.05154B주 = 9M26 지배주주 순이익 ₩157.6B ÷ 9M 기본 EPS ₩3,058(보통주+우선주, 우선주를 보통주 가격으로 근사). 현금 ₩109.3B·차입 ₩3.8B(단기차입 ₩2.1B + 유동성 장기차입 ₩1.7B) = 9/30 분기보고서 요약. 비유동부채가 2Q ₩82.6B → 3Q ₩208.1B로 늘었는데 9M에 채권·주식 발행이 없고 차입은 줄었다 — 고객 장기 선수금일 가능성이 높지만 계정 이름은 미확인이라 순현금에서 빼지도 더하지도 않았다"
  },
  "dilution": {
   "potential_total": 0.0,
-  "date": "2026-10-30",
-  "source": "희석 증권 미확인 — DART는 robots.txt로 막혀 사업보고서를 대조하지 못했다"
+  "date": "2026-09-30",
+  "source": "9M26 희석 EPS = 기본 EPS(분기보고서 요약 — 희석 효과 없음)"
  },
  "financials": {
-  "rev_ttm": 1483.292,
-  "ebit_ttm": 238.5,
-  "invested_capital": 707.97,
-  "capex_ttm": 67.14,
-  "da_ttm": 85.0,
+  "rev_ttm": 1483.3,
+  "ebit_ttm": 238.4,
+  "invested_capital": 921.6,
+  "capex_ttm": 320.0,
+  "da_ttm": 88.0,
   "sbc_ttm": 0.0,
-  "s2c": 2.09,
+  "s2c": 1.61,
   "rev_growth_ttm": 0.555,
   "basis": "K-IFRS 연결",
-  "note": "TTM = 4Q25~3Q26. 3Q는 잠정치. 설비투자는 FY2025 값이고 2026년 집행액은 미공시. 감가상각은 2Q EBITDA와 영업이익 차이 연환산 근사"
+  "acq_ttm": 52.8,
+  "rnd_ttm": 19.0,
+  "note": "TTM = 4Q25~3Q26. 매출 317.9 + 346.3 + 401.0 + 418.1 = ₩1,483.3B, 영업이익 29.0 + 51.3 + 70.3 + 87.9 = ₩238.5B(분기 IR). 투하자본 = 자본 ₩1,027.9B + 차입 ₩3.8B − 현금 ₩109.3B(9/30). 설비투자 TTM ₩320B = 9M26 유형자산 취득 현금 ₩299.6B + 4Q25 추정 약 ₩20B(추정). 감가상각 = 3Q EBITDA ₩110.8B − 영업이익 ₩87.9B = ₩22.9B × 4(근사). 인수 ₩52.8B = 뉴프렉스 안산 공장(10/22 보도, 집행 시점 미확인). 연구개발 TTM ≈ 9M ₩14.1B + 4Q25 약 ₩4.9B(FY25 ₩16.7B 기준 추정)"
  },
  "consensus": {
   "rev": {
-   "FY2026": 1612.748,
-   "FY2027": 2077.1
+   "FY2026": 1587.7,
+   "FY2027": 2050.0
   },
   "rev_basis": "gaap",
   "ebit_margin": {
-   "FY2026": 0.178,
-   "FY2027": 0.2
+   "FY2026": 0.186,
+   "FY2027": 0.205
   },
   "margin_basis": "gaap",
-  "n_analysts": 9,
+  "n_analysts": 4,
   "revisions_90d": {},
   "quarters_est": {
-   "2026Q4": 447.344
+   "2026Q4": 422.3
   },
   "quarters_act": {
-   "2026Q1": 346.314,
-   "2026Q2": 400.975,
-   "2026Q3": 418.115
+   "2025Q4": 317.9,
+   "2026Q1": 346.3,
+   "2026Q2": 401.0,
+   "2026Q3": 418.1
   },
   "eps_quarters_est": {
-   "2026Q4": 815
+   "2026Q4": 1090
   },
   "surprise": [
    {
@@ -79,7 +86,7 @@
     "actual": 290,
     "est": null,
     "est_src": null,
-    "basis": null
+    "basis": "gaap"
    },
    {
     "period": "2025Q4",
@@ -88,7 +95,7 @@
     "actual": 497,
     "est": null,
     "est_src": null,
-    "basis": null
+    "basis": "gaap"
    },
    {
     "period": "2026Q1",
@@ -106,7 +113,7 @@
     "actual": 513,
     "est": null,
     "est_src": null,
-    "basis": null
+    "basis": "gaap"
    },
    {
     "period": "2026Q1",
@@ -115,7 +122,7 @@
     "actual": 883,
     "est": null,
     "est_src": null,
-    "basis": null
+    "basis": "gaap"
    },
    {
     "period": "2026Q2",
@@ -133,7 +140,7 @@
     "actual": 703,
     "est": null,
     "est_src": null,
-    "basis": null
+    "basis": "gaap"
    },
    {
     "period": "2026Q2",
@@ -142,7 +149,7 @@
     "actual": 1120,
     "est": null,
     "est_src": null,
-    "basis": null
+    "basis": "gaap"
    },
    {
     "period": "2026Q3",
@@ -158,9 +165,9 @@
     "metric": "EBIT",
     "unit": "억 원",
     "actual": 879,
-    "est": 766,
-    "est_src": "증권사 공개 추정",
-    "basis": null
+    "est": 776,
+    "est_src": "시장 컨센서스(신한 인용)",
+    "basis": "gaap"
    },
    {
     "period": "2026Q3",
@@ -169,25 +176,61 @@
     "actual": 1056,
     "est": null,
     "est_src": null,
-    "basis": null
+    "basis": "gaap"
    }
   ],
   "ratings": {
-   "strong_buy": 9,
+   "strong_buy": 4,
    "buy": 0,
    "hold": 0,
    "sell": 0,
    "strong_sell": 0,
-   "as_of": "2026-11-01"
+   "as_of": "2026-11-27"
   },
-  "target_mean": 196111,
-  "note": "FY2026 매출 = 1~3Q 실적 + 4Q 컨센서스. 4Q 컨센서스 EPS 815원은 FY2026 EPS 4,654원과 맞지 않아 낡은 값으로 본다. FY2027 매출·영업이익은 키움(10/12)·iM(10/19) 공개 추정. 3Q 매출 추정은 키움·iM·교보 평균, 영업이익 766억 원은 iM 기사에서 역산한 컨센서스"
+  "target_mean": 160000,
+  "note": "3Q 뒤 공개된 증권사 4곳만 셌다(하나·신한·다올·키움, 모두 매수). FY2026 = 9M 실적 + 4Q 키움 추정(매출 ₩422.3B·영업이익 ₩86.0B). FY2027 EPS는 공개 범위 ₩6,530(iM 10/19, 3Q 전)~₩7,780(다올 목표가 ₩140,000 ÷ 적용 P/E 18배, 역산 추정)의 가운데 ₩7,000으로 둔다 — 전체 컨센서스 집계는 미확인. 신한은 3Q 뒤 2027 EPS를 올렸다(수치 미확인). FY2027 매출 ₩2.05T는 iM 증설 경로(₩2.1~2.2T @2028)와 키움 4Q 경로 사이의 추정. FY2027 매출 범위 ₩1.95T~₩2.2T는 증권사 공개 추정의 폭(iM 증설 경로 ₩2.1~2.2T @2028, 키움 4Q 경로 외삽)으로 잡은 추정",
+  "eps": {
+   "FY2026": 4150,
+   "FY2027": 7000
+  },
+  "eps_low": {
+   "FY2027": 6530
+  },
+  "eps_high": {
+   "FY2027": 7780
+  },
+  "target_price": {
+   "mean": 160000,
+   "low": 140000,
+   "high": 180000,
+   "date": "2026-11-27",
+   "n": 4,
+   "source": "하나 ₩180,000(11/1)·신한 ₩170,000(11/2)·다올 ₩140,000(11/24)·키움 ₩150,000(11/27) — 모두 매수 유지·목표가 하향"
+  },
+  "price_window": {
+   "from": 138200,
+   "to": 80000,
+   "note": "3Q 잠정실적 전날 10/29 종가 ₩138,200 → 11/30 ₩80,000(TradingView 일봉)"
+  },
+  "revisions": {
+   "note": "3Q 뒤 목표가는 4곳 모두 하향(평균 약 −30%) — 이익 추정은 신한·다올이 올렸고 키움은 4Q 영업이익 ₩86.0B(−2.1% QoQ)로 둔화를 봤다. 같은 분기끼리 비교할 분기 컨센서스 이력은 미확인"
+  },
+  "rev_low": {
+   "FY2027": 1950.0
+  },
+  "rev_high": {
+   "FY2027": 2200.0
+  }
  },
  "guidance": {
   "rev_fy0": null,
-  "long_term": "숫자 가이던스 없음. 3Q 자료에 4Q 정성 전망만 있다",
-  "source": "미제공 — 회사가 숫자 가이던스를 내지 않는다",
-  "next": {}
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "long_term": "숫자 가이던스 없음. 3Q26 자료의 4Q 전망은 정성 — 패키지 기판 '견조한 수요 기반 성장세 지속, Mix 개선 중심 수익성 향상', MLB '생산능력 확대 기반 견조한 성장, AI 가속기向 차세대 제품 양산 매출 기여 기대'",
+  "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf",
+  "capex_fy0": null,
+  "next": {},
+  "next_note": "회사 분기 가이던스 없음. 4Q 매출 추정 ₩422.3B·영업이익 ₩86.0B(키움 11/27) — 3Q 대비 +1%·−2%"
  },
  "call": {
   "date": "2026-10-30",
@@ -195,36 +238,59 @@
   "tone": "up",
   "tone_delta": 0.5,
   "guidance_direction": "maintain",
+  "script": {
+   "kind": "Q&A 정리",
+   "source": "메리츠증권 NDR 후기(11/3~5 기관 NDR 회사 답변 정리) https://t.me/merITz_tech/19459 · 보고서 원문 요지(노션 IB Report 261109)",
+   "date": "2026-11-05",
+   "via": "telegram"
+  },
   "kpis": {
    "rev_3q": 418.1,
    "opm_3q": 0.21,
    "pkg_3q": 346.3,
-   "mlb_3q": 71.8
+   "mlb_3q": 71.8,
+   "ebitda_3q": 110.8,
+   "backlog_3q": 484.7,
+   "util_9m": 0.88,
+   "cash_3q": 109.3
   },
+  "guidance_changes": [
+   "숫자 가이던스 없음 — 4Q 전망은 '견조한 수요 기반 성장세 지속'(패키지)·'AI 가속기向 차세대 제품 매출 기여'(MLB)로 2Q 때와 같은 방향",
+   "NDR(11/3~5): 2026년분 LTA 선수금 협상 완료, 2027년분 협상 중 — 금액 미공개"
+  ],
   "new_topics": [
-   "AI용 대면적 FC-BGA 양산 시작",
-   "연내 세 번째 대형 투자 ₩615B"
+   "AI向 대면적(Large Body) FC-BGA 양산 개시(3Q26 자료)",
+   "MLB에 AI 가속기向 차세대 제품 양산 — 4Q부터 매출 기여 기대",
+   "LTA를 골라서 맺는다는 답변(NDR) — 공급자 우위 신호",
+   "증설 1차분 가동 시점 제시: FC-BGA 2Q27·FC-CSP 3Q27, 2차분 2H28(NDR)"
   ],
-  "dropped_topics": [],
+  "dropped_topics": [
+   "2Q까지 강조하던 '환율 영향' 설명이 3Q 자료에서 '환율 하락 영향에도'로 줄었다"
+  ],
   "risks": [
-   "영업외 손실 약 ₩21.9B, 원인 미확인",
-   "패키지기판 +1% QoQ로 정체",
-   "증설 재원에 외부 차입 포함"
+   "3Q 세전이익 ₩66.0B(−12% QoQ) — 영업외 손실 약 ₩21.9B, 원인 미확인",
+   "패키지 기판 매출 +1% QoQ로 정체(판가 인상분 3Q에 대부분 반영 — 키움)",
+   "₩1.4T 증설과 업계 동시 증설 — 2028년 공급 과잉 위험",
+   "기판 장비 리드타임 최대 30개월 — 1차 증설 일정 지연 위험",
+   "경영진 장내 매도 5건(2026년), 매수 없음"
   ],
-  "qa_focus": [],
-  "source": "10/30 잠정실적 공시 보도와 2Q 경영실적 자료 대조. 3Q 콜 전문 없음. 기관 설명회는 11/4",
+  "qa_focus": [
+   "메리츠(NDR 주관): LTA 체결·선수금 규모, FC-BGA 라지바디 진입·고객 확대, 패키지 기판 추가 판가 여력, MLB 중장기 성장 동력"
+  ],
+  "answer": "회사 답변(NDR 요지): 증설 총액 약 ₩1.4T(FC-CSP·ABF 각 약 ₩0.7T), 매출 환산 캐파 FC-CSP ₩0.95T→₩1.2T→₩1.4T, ABF ₩0.45T→₩0.65T→₩0.98T. 2026년분 선수금 협상 완료, 2027년분 협상 중. 유상증자 루머 부인 — 재원은 보유 현금 약 ₩200B·고객 선수금·차입",
+  "source": "3Q26 IR 자료(10/30) + 기관 NDR 회사 답변 정리(11/3~5). 콜 전문 없음 — 대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf · 메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459",
   "deltas": [
    {
     "id": "F1",
     "kind": "업데이트",
     "item": "영업이익률",
     "label": "OPM 21%",
-    "prior": "17.5%(2Q)",
-    "latest": "21.0%(3Q)",
+    "prior": "17.5%(2Q26)",
+    "latest": "21.0%(3Q26)",
     "driver": "margin_m0",
     "shift": 0.02,
     "confidence": 1.0,
-    "source": "3Q 잠정실적"
+    "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
    },
    {
     "id": "F2",
@@ -236,190 +302,237 @@
     "driver": "growth_start",
     "shift": 0.02,
     "confidence": 1.0,
-    "source": "3Q 잠정실적"
+    "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
    },
    {
     "id": "F3",
     "kind": "부정",
-    "item": "패키지기판 매출",
+    "item": "패키지 기판 매출",
     "label": "기판 +1% QoQ",
     "prior": "+18% QoQ(2Q)",
     "latest": "+1% QoQ(3Q)",
     "driver": "growth_start",
     "shift": -0.03,
     "confidence": 1.0,
-    "source": "3Q 잠정실적"
+    "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
    },
    {
     "id": "F4",
     "kind": "신규",
-    "item": "연내 세 번째 시설투자",
-    "label": "₩615B 추가 투자",
-    "prior": "₩710B",
-    "latest": "₩1.325T",
-    "driver": "s2c",
-    "shift": -0.2,
-    "confidence": 0.8,
-    "source": "10/22 공시 보도"
+    "item": "증설 캐파 경로",
+    "label": "캐파 ₩1.4T→₩2.4T",
+    "prior": "투자 공시 ₩1.325T(금액만)",
+    "latest": "매출 환산 캐파 ₩1.4T → ₩2.38T(FC-CSP+ABF), 1차 2Q27~3Q27",
+    "driver": "growth_end",
+    "shift": 0.01,
+    "confidence": 0.5,
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
    },
    {
     "id": "F5",
     "kind": "신규",
-    "item": "AI용 대면적 FC-BGA",
-    "label": "대면적 양산",
-    "prior": "개발 대응",
-    "latest": "양산 시작",
-    "driver": "growth_end",
-    "shift": 0.005,
+    "item": "LTA 선수금",
+    "label": "2026 선수금 완료",
+    "prior": "LTA 협의 중(10월 보도)",
+    "latest": "2026년분 협상 완료·2027년분 협상 중, 금액 미공개",
+    "driver": "net_debt",
+    "shift": -0.02,
     "confidence": 0.5,
-    "source": "3Q 보도"
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
+   },
+   {
+    "id": "F6",
+    "kind": "업데이트",
+    "item": "수주잔고",
+    "label": "수주잔고 ₩485B",
+    "prior": "₩216.8B(2025년 말)",
+    "latest": "₩484.7B(9/30)",
+    "driver": "rev0",
+    "shift": 0.02,
+    "confidence": 1.0,
+    "source": "3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/"
    }
   ]
  },
- "peers_basis": "ttm",
- "peers_source": "TradingView 2026-11-01. Fwd 1Y는 진행 중인 회계연도 추정(대덕 FY2026 추정, Ibiden FY3/27 추정)으로 맞춘 근사. 다음 해 EPS는 동종사 칸이 없어 비교하지 않는다",
+ "peers_basis": "ntm",
+ "peers_source": "동종 = 해외 ABF·기판 6곳(이비덴·킨서스·난야PCB·전딩·AT&S는 11/27 TradingView 공개 시세 개요의 선행 EPS 기준, 유니마이크론은 11/30 종가 NT$710 ÷ FY2027 EPS NT$43.46). 한국 기판사(심텍·이수페타시스·코리아써키트·삼성전기)는 3Q 뒤 선행 EPS 컨센서스를 공개 자료로 맞추지 못해 뺐다. 다올은 국내외 기판 8곳의 2027 P/E 평균을 반영해 적정 배수를 18배로 내렸다",
  "peers": [
   {
-   "ticker": "심텍",
-   "key": "222800",
-   "rev": 1703.13,
-   "ebit_margin": 0.0417,
-   "mcap": 4427.6,
-   "pb": 7.19,
-   "debt": 795.57,
-   "cash": 91.06,
-   "ev_sales": 3.01,
-   "growth": 0.3408,
-   "pe_fwd": 22.2,
-   "ntm_ebit_margin": 0.0417,
-   "ntm_growth": 0.223
+   "ticker": "이비덴",
+   "key": "TSE:4062",
+   "rev": 99.07,
+   "ebit_margin": 0.178,
+   "mcap": 598.96,
+   "pb": 4.8,
+   "debt": 34.76,
+   "cash": 86.2,
+   "ev_sales": 5.54,
+   "growth": 0.421,
+   "pe_fwd": 16.57,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 37.81
+    }
+   ]
   },
   {
-   "ticker": "이수페타시스",
-   "key": "007660",
-   "rev": 1314.29,
-   "ebit_margin": 0.1981,
-   "mcap": 6181.06,
-   "pb": 7.19,
-   "debt": 274.96,
-   "cash": 234.14,
-   "ev_sales": 4.73,
-   "growth": 0.4187,
-   "pe_fwd": 22.3,
-   "ntm_ebit_margin": 0.1981,
-   "ntm_growth": 0.257
-  },
-  {
-   "ticker": "코리아써키트",
-   "key": "007810",
-   "rev": 1650.87,
-   "ebit_margin": 0.0576,
-   "mcap": 1678.88,
-   "pb": 3.78,
-   "debt": 371.49,
-   "cash": 184.66,
-   "ev_sales": 1.13,
-   "growth": 0.2116,
-   "pe_fwd": 17.1,
-   "ntm_ebit_margin": 0.0576,
-   "ntm_growth": 0.083
-  },
-  {
-   "ticker": "삼성전기",
-   "key": "009150",
-   "rev": 13331.74,
-   "ebit_margin": 0.1239,
-   "mcap": 88125.9,
-   "pb": null,
-   "debt": 0,
-   "cash": 0,
-   "ev_sales": 6.61,
-   "growth": 0.2226,
-   "pe_fwd": 53.4,
-   "ntm_ebit_margin": 0.1239,
-   "ntm_growth": 0.086
-  },
-  {
-   "ticker": "Ibiden",
-   "key": "4062.T",
-   "rev": 483.26,
-   "ebit_margin": 0.1796,
-   "mcap": 4731.81,
-   "pb": 7.84,
-   "debt": 162.09,
-   "cash": 420.49,
-   "ev_sales": 9.26,
-   "growth": 0.2607,
-   "pe_fwd": 53.3,
-   "ntm_ebit_margin": 0.1796,
-   "ntm_growth": 0.144
-  },
-  {
-   "ticker": "Unimicron",
-   "key": "3037.TW",
-   "rev": 167.68,
-   "ebit_margin": 0.1326,
-   "mcap": 1593.83,
-   "pb": 9.14,
-   "debt": 50.02,
-   "cash": 159.87,
-   "ev_sales": 8.85,
-   "growth": 0.3315,
-   "pe_fwd": 43.1,
-   "ntm_ebit_margin": 0.1326,
-   "ntm_growth": 0.132
-  },
-  {
-   "ticker": "Kinsus",
-   "key": "3189.TW",
+   "ticker": "킨서스",
+   "key": "TWSE:3189",
    "rev": 48.95,
    "ebit_margin": 0.137,
-   "mcap": 491.08,
-   "pb": null,
-   "debt": 0,
-   "cash": 0,
-   "ev_sales": 10.03,
-   "growth": 0.3381,
-   "pe_fwd": 75.0,
-   "ntm_ebit_margin": 0.137,
-   "ntm_growth": 0.108
+   "mcap": 278.2,
+   "pb": 5.93,
+   "debt": 15.65,
+   "cash": 21.33,
+   "ev_sales": 5.76,
+   "growth": 0.404,
+   "pe_fwd": 15.53,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 54.38
+    }
+   ]
   },
   {
-   "ticker": "Nan Ya PCB",
-   "key": "8046.TW",
-   "rev": 46.88,
-   "ebit_margin": 0.1245,
-   "mcap": 768.94,
-   "pb": 15.61,
-   "debt": 1.11,
-   "cash": 10.55,
-   "ev_sales": 16.2,
-   "growth": 0.3356,
-   "pe_fwd": 64.7,
-   "ntm_ebit_margin": 0.1245,
-   "ntm_growth": 0.275
+   "ticker": "난야PCB",
+   "key": "TWSE:8046",
+   "rev": 52.3,
+   "ebit_margin": 0.182,
+   "mcap": 460.72,
+   "pb": 8.72,
+   "debt": 1.83,
+   "cash": 11.16,
+   "ev_sales": 8.63,
+   "growth": 0.493,
+   "pe_fwd": 13.31,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 57.09
+    }
+   ]
+  },
+  {
+   "ticker": "전딩",
+   "key": "TWSE:4958",
+   "rev": 210.65,
+   "ebit_margin": 0.099,
+   "mcap": 392.43,
+   "pb": 2.34,
+   "debt": 95.37,
+   "cash": 104.62,
+   "ev_sales": 2.11,
+   "growth": 0.364,
+   "pe_fwd": 12.6,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 32.78
+    }
+   ]
+  },
+  {
+   "ticker": "AT&S",
+   "key": "VIE:ATS",
+   "rev": 78.52,
+   "ebit_margin": 0.14,
+   "mcap": 147.26,
+   "pb": 4.38,
+   "debt": 83.68,
+   "cash": 34.65,
+   "ev_sales": 2.5,
+   "growth": 0.524,
+   "pe_fwd": 7.26,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-11-27",
+     "pe_ttm": 22.2
+    }
+   ]
+  },
+  {
+   "ticker": "유니마이크론",
+   "key": "TWSE:3037",
+   "rev": 167.68,
+   "ebit_margin": 0.133,
+   "mcap": 1166.5,
+   "pb": 6.4,
+   "debt": 50.02,
+   "cash": 159.72,
+   "ev_sales": 6.3,
+   "growth": 0.33,
+   "pe_fwd": 16.34,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 57.6
+    }
+   ]
   }
  ],
  "events": [
   {
+   "date": "2026-10-22",
+   "tag": "₩615B 시설투자 공시(연내 세 번째)",
+   "kind": "8-K"
+  },
+  {
    "date": "2026-10-30",
-   "tag": "3Q 잠정실적. 장중 업종 −9.33%",
+   "tag": "3Q 잠정실적 — 영업이익 ₩87.9B, 컨센서스 +13%. 당일 −13.6%",
    "kind": "earnings"
   },
   {
-   "date": "2026-10-22",
-   "tag": "₩615B 시설투자 공시",
-   "kind": "8-K"
+   "date": "2026-11-02",
+   "tag": "하나 ₩250,000→₩180,000·신한 ₩200,000→₩170,000 목표가 하향(매수 유지)",
+   "kind": "의견 변경"
   },
   {
-   "date": "2026-07-20",
-   "tag": "₩497B 시설투자 공시",
-   "kind": "8-K"
+   "date": "2026-11-05",
+   "tag": "−19.8%(₩99,500→₩79,800) — 미국 반도체 급락 구간, 회사 고유 원인 미확인",
+   "kind": "업종"
   },
   {
-   "date": "2026-05-11",
-   "tag": "₩213B 시설투자 공시",
-   "kind": "8-K"
+   "date": "2026-11-06",
+   "tag": "−10.8%, 종가 저점 ₩71,200",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-11",
+   "tag": "+13.9%(₩80,000→₩91,100) — 메리츠 NDR 후기(11/9) 뒤 반등, 원인 연결은 정황",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-16",
+   "tag": "엔비디아 CEO 교체 8-K(11/12) 뒤 −9.5%",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "다올 목표가 ₩230,000→₩140,000. 젠슨 황 복직(11/23) 랠리 +5.1%",
+   "kind": "의견 변경"
+  },
+  {
+   "date": "2026-11-25",
+   "tag": "필라델피아 반도체지수 −7.88% 다음 날 코스피 −6.2% — −12.7%(₩78,000→₩68,100)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-27",
+   "tag": "키움 목표가 ₩240,000→₩150,000(4Q 영업이익 −2.1% QoQ 추정)",
+   "kind": "의견 변경"
+  },
+  {
+   "date": "2026-11-30",
+   "tag": "+9.7%(₩72,900→₩80,000)",
+   "kind": "업종"
   }
  ],
  "sources": [
@@ -429,77 +542,113 @@
   "디일렉 ₩615B 투자 https://www.thelec.kr/news/articleView.html?idxno=64153"
  ],
  "raw": {
-  "retrieved_at": "2026-11-01T13:30:00+09:00",
-  "shares_cover_implied": 0.049808,
+  "retrieved_at": "2026-12-01T08:15:00+09:00",
+  "shares_cover_implied": 0.05154,
+  "source_note": "Fiscal.ai 미수록. 원자료 = TradingView 시세·일봉, 회사 3Q26 IR 자료, TradingView 문서함 분기·사업보고서 요약. fiscal_profile 칸 이름을 쓰지만 Fiscal.ai 자료가 아니다",
   "fiscal_profile": {
    "companyKey": "TradingView KRX:353200 — Fiscal.ai 미제공",
-   "price": 119400,
-   "market_cap": 5947.111,
-   "total_cash": 277.0,
-   "total_debt": 8.17,
-   "as_of": "2026-10-30",
-   "balance_date": "2026-06-30"
+   "price": 80000,
+   "market_cap": 4123.2,
+   "total_cash": 109.3,
+   "total_debt": 3.8,
+   "as_of": "2026-11-30",
+   "balance_date": "2026-09-30",
+   "auditUrl": "https://www.tradingview.com/symbols/KRX-353200/"
   },
   "quarters_gaap": {
    "rev": {
-    "2025Q4": 317.888,
-    "2026Q1": 346.314,
-    "2026Q2": 400.975,
-    "2026Q3": 418.115
+    "2025Q4": 317.9,
+    "2026Q1": 346.3,
+    "2026Q2": 401.0,
+    "2026Q3": 418.1
    },
    "op_income": {
     "2025Q4": 29.0,
     "2026Q1": 51.3,
     "2026Q2": 70.3,
     "2026Q3": 87.9
+   },
+   "net_income": {
+    "2025Q4": 26.8,
+    "2026Q1": 45.5,
+    "2026Q2": 57.7,
+    "2026Q3": 54.4
    }
   },
-  "balance_2026_06_30": {
-   "equity": 976.8,
-   "cash": 77.0,
-   "st_investments": 200.0,
-   "debt_current": 8.17,
-   "debt_lt": 0,
+  "balance_2026_09_30": {
+   "equity": 1027.9,
+   "cash": 109.3,
+   "debt_current": 3.8,
+   "debt_lt": 0.0,
    "lease_current": 0,
    "lease_lt": 0,
-   "total_assets": 1367.8,
-   "liabilities": 390.9
+   "total_assets": 1569.5,
+   "liabilities": 541.5,
+   "current_liab": 333.4,
+   "noncurrent_liab": 208.1,
+   "inventory": 254.7,
+   "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf · 3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/"
   },
+  "cash_flow_9m26": {
+   "ocf": 321.8,
+   "icf": -183.2,
+   "ppe_purchases": 299.6,
+   "ppe_additions": 340.5,
+   "dividends": 25.8
+  },
+  "order_backlog": {
+   "2025-12-31": 216.8,
+   "2026-09-30": 484.7,
+   "source": "3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/ · FY2025 사업보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/"
+  },
+  "utilization": {
+   "9M26": {
+    "prod_m2": 597000,
+    "cap_m2": 681000,
+    "rate": 0.88
+   },
+   "FY2025": {
+    "prod_m2": 759000,
+    "cap_m2": 1002000,
+    "rate": 0.76
+   }
+  },
+  "region_9m26": {
+   "KR": 630.4,
+   "CN": 210.5,
+   "US": 161.8,
+   "other": 162.7
+  },
+  "source_coverage": "Fiscal.ai 미제공. Easyconomics 한국 시장 미지원, Zacks 미제공 — 컨센서스는 증권사 공개 보고서 보도",
   "estimates_sales_m": {
-   "2026Q1": 346314,
-   "2026Q2": 400975,
-   "2026Q3": 418115,
-   "2026Q4": 447344
-  },
-  "tv_consensus_fy2026": {
-   "rev": 1620.811,
-   "eps": 4653.67
-  },
-  "close_conflict": "TradingView 119,400 vs 네이버 인용 기사 116,400(−15.77%). 시가·고가·저가·거래량은 같다",
-  "source_coverage": "Fiscal.ai 미제공. Easyconomics는 한국 종목 지원 중단 응답, Zacks 미제공"
+   "2026Q1": 346300,
+   "2026Q2": 401000,
+   "2026Q3": 418100,
+   "2026Q4": 422300
+  }
  },
  "multiples_now": {
-  "pe_fwd": 25.66,
-  "pe_fwd2": 18.28,
-  "pe_fwd3": 12.84,
+  "pe_fwd": 11.43,
+  "pe_fwd2": 8.6,
+  "pe_fwd3": 7.84,
   "ev_ebitda_fwd": null
  },
  "forward": {
-  "as_of": "2026-10-30",
+  "as_of": "2026-11-30",
   "ntm": {
-   "eps": 4653.67,
-   "ebit": 288.0,
-   "revenue": 1612.7,
-   "rev_ttm": 1483.292
+   "eps": 7000,
+   "ebit": 420.0,
+   "revenue": 2050.0,
+   "rev_ttm": 1483.3
   },
   "horizons": {
    "2": {
-    "eps": 6530,
-    "ext": 0
+    "eps": 9300,
+    "ext": 1
    },
    "3": {
-    "eps": 9300,
-    "ext": 3
+    "eps": 10200,
+    "ext": 1
    }
   },
   "guided": {
@@ -507,28 +656,52 @@
    "ebitda": false
   },
   "src": {
-   "pe_fwd": "tradingview"
+   "pe_fwd": "consensus"
   },
-  "source": "TradingView·증권사 공개 추정. FY2028 EPS는 iM 영업이익 ₩600B에서 모델 추정"
+  "source": "Fwd 1Y = FY2027 EPS ₩7,000(공개 범위 ₩6,530~₩7,780의 가운데, 추정) → 11.4배. FY2028 ₩9,300은 iM 영업이익 ₩600B 경로(10/19)에서 세율 22%·주식 0.0515B주로 계산한 추정(ext), FY2029 ₩10,200은 2차 증설 2H28 가동을 보고 +10% 외삽(ext) — 근거가 약하다"
  },
- "history": {},
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-30",
+    "value": 51.0
+   },
+   {
+    "date": "2026-06-30",
+    "value": 52.0
+   },
+   {
+    "date": "2026-09-30",
+    "value": 37.3
+   }
+  ],
+  "pe_ttm_note": "분기말 종가 ÷ 4개 분기 기본 EPS 합: FY25 ₩924(12/30 종가 ₩47,100), 3Q25~2Q26 ₩2,952(6/30 ₩153,600), 4Q25~3Q26 ₩3,555(9/30 ₩132,500). 1Q26 시점은 1Q25 분기 EPS를 확인하지 못해 뺐다. 지금(11/30 ₩80,000) 후행 P/E는 22.5배"
+ },
  "overrides": {
-  "margin_base": {
-   "target": 0.2,
-   "year_target": 2,
-   "lr": 0.15,
-   "lam": 0.35
+  "growth_base": {
+   "start": 0.29,
+   "end": 0.03,
+   "decay": 0.72
   },
-  "s2c": 1.4,
-  "why": "장기 이익률 15%는 기판 사이클 평균을 감안한 값이다. 매출÷투하자본 1.4는 FY2025 자기자본의 1.5배인 ₩1.325T 투자를 반영했다"
+  "margin_base": {
+   "m0": 0.186,
+   "target": 0.21,
+   "year_target": 2,
+   "lr": 0.14,
+   "lam": 0.4
+  },
+  "s2c": 1.2,
+  "why": "1년차 매출 성장 29% = FY2027 매출 추정 ₩2.05T ÷ FY2026 ₩1.588T. 1차 증설(FC-BGA 2Q27·FC-CSP 3Q27)이 하반기부터 들어오고 수주잔고가 9/30 ₩484.7B로 연초의 2.2배다. 출발 이익률 18.6% = FY2026 추정(9M ₩209.4B + 4Q 키움 ₩86.0B) ÷ ₩1.588T. 목표 21%(2년차)는 3Q 단독 21.0% 유지 가정 — 감가상각이 증설로 늘어나는 것을 판가·믹스가 상쇄한다는 판단. 장기 수렴 14%는 2022년 고점(3Q22 20.9%)과 2023~25년 한 자릿수를 거친 기판 사이클 평균(판단). 증분 매출/투하자본 1.2는 증설 ₩1.4T로 매출 환산 캐파 약 ₩1.0T를 더하는 계획(NDR)에서 나온 값과 TTM 1.61 사이"
  },
  "multiple_view": {
-  "adj": -0.3,
-  "why": "동종 중앙값은 대만·일본 ABF 회사가 끌어올린다. 한국 상장 기판사는 17~22배이고, 증설로 감가상각이 3배가 되며 사이클이 깊다"
+  "adj": 0,
+  "why": "조정 없음 — 증설 경쟁과 경영진 매도는 해자 판정(보통)과 내러티브 단계에 이미 들어 있다. 한국 기판사가 해외 ABF 동종보다 낮은 배수를 받아 온 점은 동종 레인지 하단으로 반영된다"
  },
  "next_event": {
-  "date": "2026-11-04",
-  "tag": "3Q 기관투자자 설명회"
+  "date": "2027-01-29",
+  "tag": "4Q26 잠정실적(날짜 미공시 — 전년 1월 말 공시 패턴) — 키움 추정 영업이익 ₩86.0B, 20% 영업이익률 유지 여부"
  },
  "terms": {
   "FC-BGA": "서버·네트워크 칩용 대면적 고성능 패키지 기판",
@@ -536,7 +709,6 @@
   "CSP": "칩 크기 패키지 기판",
   "MLB": "다층 인쇄회로기판",
   "LTA": "장기공급계약",
-  "BT 기판": "메모리·모바일에 쓰는 BT 수지 기판",
   "ABF": "절연 필름 기반 고성능 칩 기판",
   "뉴프렉스": "연성회로기판 회사, 안산 공장 매각",
   "SoCAMM": "저전력 서버 메모리 모듈",
@@ -548,39 +720,53 @@
   "SSD": "낸드 기반 저장장치",
   "GDDR7": "그래픽 메모리 7세대",
   "LPDDR5": "저전력 D램 5세대",
-  "KAIST": "한국과학기술원"
+  "KAIST": "한국과학기술원",
+  "NDR": "기관투자자 대상 기업 설명 순회",
+  "Large Body": "AI 칩용 대면적 FC-BGA",
+  "T글라스": "저열팽창 유리섬유 직물(기판 코어 소재)",
+  "ADAS": "첨단 운전자 보조 시스템",
+  "MCP": "여러 메모리 칩을 한 패키지에 담은 제품",
+  "EDA": "반도체 설계 자동화 장비",
+  "DDR5": "서버·PC용 D램 5세대",
+  "FCCSP": "플립칩 칩 크기 패키지 기판",
+  "FCBGA": "플립칩 볼 격자 배열 기판",
+  "CCL": "동박적층판(PCB 원판)",
+  "BT": "메모리·모바일 기판용 BT 수지",
+  "IFRS": "국제회계기준",
+  "DART": "금융감독원 전자공시 시스템",
+  "RPO": "잔여 이행 의무"
  },
  "moat": {
-  "summary": "해자는 고객 인증과 항공·군용 MLB다. 규모는 일본·대만 선두보다 작고 증설 경쟁이 시작됐다.",
+  "summary": "해자는 고객 인증과 항공·방산 MLB, 그리고 지금은 공급 부족이다. 공급 부족은 2028년 업계 증설이 들어오면 줄어드는 해자다.",
   "items": [
    {
     "kind": "고성능 기판 고객 인증",
     "verdict": "보통",
-    "claim": "AI용 대면적 FC-BGA는 고객 인증을 통과해야 양산에 들어간다. 회사가 3Q에 양산을 시작했다.",
-    "evidence": "3Q FC-BGA 비중 22%, 약 ₩92B. 고객명·점유율은 미확인",
-    "quant": "가동률 2분기 말 90% 초반(키움, 라인 구분 없음)",
-    "falsifier": "대면적 제품이 2027년 상반기에도 매출 비중을 못 늘린다"
+    "claim": "메모리·모바일·차량 칩 기판은 고객 인증을 거쳐야 양산에 들어간다. 9M 가동률 88%와 수주잔고 증가가 인증된 물량이 있다는 증거다.",
+    "evidence": "9M26 생산 597천㎡ / 캐파 681천㎡ = 88%(FY25 76%), 9/30 수주잔고 ₩484.7B(2025년 말 ₩216.8B) — 3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/",
+    "quant": "가동률 +12%p, 수주잔고 2.2배",
+    "falsifier": "4Q26 수주잔고가 ₩400B 아래로 내려간다"
    },
    {
-    "kind": "항공·군용 MLB 인증",
+    "kind": "항공·방산·네트워크 MLB 인증",
     "verdict": "보통",
-    "claim": "항공과 군용은 인증 기간이 길고 교체가 드물어 이익률이 높다.",
-    "evidence": "2Q MLB 매출 중 항공 32%, 네트워크 30%, 군용 22%, AI 2%",
-    "quant": "3Q MLB ₩71.8B, +69% YoY",
-    "falsifier": "캐파 증설 뒤 AI 비중이 늘어도 이익률이 내려간다"
+    "claim": "항공·방산은 인증 기간이 길고 교체가 드물다. 3Q MLB 매출 중 항공 34%·네트워크 28%·방산 22%다.",
+    "evidence": "3Q26 MLB ₩71.8B(+69% YoY), 응용 비중 — 대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf",
+    "quant": "MLB 매출 비중 17%(3Q25 15%)",
+    "falsifier": "MLB 매출이 2개 분기 연속 줄어든다"
    },
    {
-    "kind": "고객 자금 증설",
+    "kind": "공급 부족에 따른 선택적 계약(LTA)",
     "verdict": "약함",
-    "claim": "고객 선급금으로 증설하면 수요와 재원이 함께 확보된다. 아직 계약이 확인되지 않았다.",
-    "evidence": "10/22 공시 재원은 보유 자금과 외부 차입이다. 선급금은 언론·증권사 서술이고 금액은 미확인",
+    "claim": "수요가 캐파보다 커서 LTA를 골라 맺고 선수금을 받는다는 답변이다. 금액이 공개되지 않았고, 업계 증설이 2028년에 들어오면 사라질 수 있는 일시적 우위다.",
+    "evidence": "2026년분 선수금 협상 완료·2027년분 협상 중(NDR), 비유동부채 ₩82.6B→₩208.1B(계정 미확인) — 메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459",
     "quant": "미확인",
-    "falsifier": "연내 LTA 공시가 없고 차입이 늘어난다"
+    "falsifier": "2027년분 LTA가 연내 체결되지 않거나 판가가 1H27에 내려간다"
    }
   ]
  },
  "leaders": {
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-30",
   "summary": "전문경영인과 오너 지주사 체제다. 고객 연결을 문서로 확인한 것은 없다.",
   "people": [
    {
@@ -588,7 +774,7 @@
     "role": "대덕전자 대표이사",
     "since": "2020",
     "profile": "삼성전기 출신 전문경영인",
-    "business": "삼성전기 경력. 그 밖의 이력 미확인",
+    "business": "삼성전기 경력. 2026-10-23 장내 매도 ₩88.3M(₩133,000) — 내부자 공시 집계",
     "political": "미확인",
     "alumni": "미확인",
     "social": "미확인",
@@ -637,188 +823,225 @@
   ]
  },
  "pipeline": {
-  "as_of": "2026-10-30",
+  "as_of": "2026-11-30",
   "backlog_label": "수주잔고",
-  "summary": "회사는 수주잔고를 공개하지 않는다. 확인되는 것은 투자 공시와 협의 중인 LTA뿐이다.",
+  "summary": "회사는 건별 수주를 공시하지 않는다. 9/30 PCB 수주잔고는 ₩484.7B(2025년 말 ₩216.8B)이고 주문은 짧은 납기의 주문 생산이다. LTA는 2026년분 선수금 협상이 끝났고 2027년분은 협상 중이다(금액 미공개).",
   "items": [
    {
-    "name": "복수 빅테크 LTA",
+    "name": "전사 PCB 수주잔고",
+    "status": "확정",
+    "total": 484.7,
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-09",
+    "end": "2027-03",
+    "speed": "잔고 ÷ 3Q 월평균 매출 ≈ 3.5개월",
+    "blockers": [
+     "짧은 납기 주문 생산이라 잔고가 곧 매출 가시성은 아니다"
+    ],
+    "source": "3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/"
+   },
+   {
+    "name": "2027년분 LTA(복수 고객)",
     "status": "협상",
     "total": "미확인",
     "progress": "미확인",
     "margin": "미확인",
-    "speed": "iM은 4분기 안 마무리 계획으로 썼다",
+    "speed": "2026년분은 협상 완료(NDR)",
     "blockers": [
-     "체결 미확인",
-     "선급금 금액 미공개"
+     "체결 미공시",
+     "선수금 금액 미공개"
     ],
-    "source": "디일렉 10/22, 스마트투데이 10/19"
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
    },
    {
-    "name": "전사 연 매출 캐파 증설",
+    "name": "FC-BGA·FC-CSP 1차 증설(매출 환산 캐파 +₩0.45T)",
     "status": "파이프라인",
-    "total": 550.0,
+    "total": 450.0,
     "no_sum": true,
     "progress": "미확인",
     "margin": "미확인",
-    "start": "2026-05",
+    "start": "2027-04",
+    "end": "2027-09",
+    "speed": "FC-BGA 2Q27, FC-CSP 3Q27 가동(NDR)",
+    "blockers": [
+     "장비 리드타임 최대 30개월",
+     "고객 인증"
+    ],
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
+   },
+   {
+    "name": "2차 증설(매출 환산 캐파 +₩0.53T)",
+    "status": "파이프라인",
+    "total": 530.0,
+    "no_sum": true,
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2028-07",
     "end": "2028-12",
-    "speed": "₩1.6T(2026) → ₩2.1~2.2T(2028), iM 추정",
+    "speed": "2H28 가동(NDR)",
     "blockers": [
      "장비 반입",
-     "고객 인증",
-     "증설 경쟁"
+     "업계 동시 증설"
     ],
-    "source": "스마트투데이 10/19"
-   },
-   {
-    "name": "MLB 캐파 연 ₩300B",
-    "status": "파이프라인",
-    "total": "미확인",
-    "no_sum": true,
-    "progress": "미확인",
-    "margin": "미확인",
-    "speed": "3Q부터 가동. 안산 약 ₩50B 투입, 2분기 완료",
-    "blockers": [
-     "AI 비중 2%(2Q)"
-    ],
-    "source": "디일렉 3Q, 스마트투데이 10/19"
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
    }
   ]
  },
  "narrative": {
-  "as_of": "2026-11-01",
+  "as_of": "2026-11-30",
   "stage": "컨센서스",
-  "crowding": "식는 중",
-  "summary": "AI 기판 부족과 메모리 기판 값 인상이 이야기의 축이다. 3Q에 이익은 확인됐고, 쟁점은 ₩1.3T 증설이 계약으로 채워지느냐다.",
+  "crowding": "빠짐",
+  "summary": "AI·메모리 호황이 기판 부족과 판가 인상을 부른다는 이야기는 3Q 숫자로 확인됐다. 11월에 깨진 것은 이익이 아니라 배수다 — 증권사 4곳이 이익 추정을 두고 목표가만 평균 30% 내렸다.",
   "layers": {
    "sell_side": {
     "metrics": [
      [
       "애널리스트 의견",
-      "9명 전원 매수",
-      "쏠림이 크다",
-      "공개 집계 11/1"
+      "3Q 뒤 4곳 모두 매수 유지",
+      "쏠림은 그대로다",
+      "하나·신한·다올·키움"
      ],
      [
-      "목표가 평균",
-      "₩196,111",
-      "현재가 대비 +64%. 기대의 증거다",
-      "공개 집계 11/1"
+      "목표가",
+      "₩140,000~₩180,000, 평균 ₩160,000",
+      "모두 하향(배수 하향). 기대의 증거일 뿐이다",
+      "11/1~11/27"
      ],
      [
-      "목표가 일부",
-      "iM ₩190,000, 키움 ₩240,000",
-      "실적 전 값이다. 실적 뒤 변경은 미확인",
-      "스마트투데이 10/12·10/19"
+      "추정 방향",
+      "신한·다올 2027 EPS 상향, 키움 4Q 영업이익 −2.1% QoQ",
+      "이익 추정은 내려오지 않았다",
+      "11/2·11/24·11/27"
      ]
     ],
-    "read": "컨센서스 매수가 이미 완성됐다. 3Q 뒤 목표가 변화는 11/2부터 나온다"
+    "read": "셀사이드는 이익이 아니라 업종 배수를 내렸다"
    },
    "buy_side": {
     "metrics": [
      [
-      "기관·외국인 수급",
-      "미확인",
-      "한국 종목 공개 자료를 받지 못했다",
-      "-"
+      "기관 NDR 관심",
+      "LTA·선수금, 라지바디, 판가 여력, MLB",
+      "증설 재원에 관심이 몰렸다",
+      "메리츠 NDR 11/3~5"
+     ],
+     [
+      "경영진 거래",
+      "2026년 장내 매도 5건, 매수 0건",
+      "내부자 신호는 약하다",
+      "DART 임원 소유 보고"
      ]
     ],
-    "read": "바이사이드 층은 미확인이다"
+    "read": "바이사이드 질문은 증설이 계약으로 채워지느냐에 모였다"
    },
    "retail": {
     "metrics": [
      [
-      "레딧·X",
-      "미수집",
-      "한국 종목이라 집계 대상이 아니다",
-      "-"
+      "커뮤니티 언급",
+      "24시간·7일 0건",
+      "리테일 관심이 낮다",
+      "Quantral 11/30"
      ]
     ],
-    "read": "리테일 층은 미수집이다"
+    "read": "리테일 층은 비어 있다"
    },
    "media": {
     "metrics": [
      [
       "주요 보도",
-      "₩1.325T 투자, 기판 값 인상",
-      "증설이 주제가 됐다",
-      "디일렉·한국경제"
+      "젠슨 황 리스크·AI 사이클 둔화 우려",
+      "기판주가 AI 투자 심리에 묶였다",
+      "한경 11/13·11/24"
      ]
     ],
-    "read": "언론 관심은 실적보다 증설로 옮겨 갔다"
+    "read": "언론은 대덕을 AI 기판 묶음으로 다룬다"
    }
   },
   "factors": [
    {
-    "name": "메모리 기판 값 인상",
+    "name": "메모리 기판 판가 인상",
     "thesis": "메모리 호황이 기판 값으로 번진다",
     "inputs": "이익률",
     "who": {
      "sell": "강",
-     "buy": "-",
+     "buy": "중",
      "retail": "-"
     },
     "drives": "revision",
-    "quant": "10% 인상 시 연 ₩24.7B 증익(iM)",
-    "status": "강화",
-    "falsifier": "4Q에 인상이 확인되지 않는다",
-    "source": "스마트투데이 10/19"
+    "quant": "면적당 매출 FY25 ₩1.40M/㎡ → 9M26 ₩1.95M/㎡(+39%, 추정)",
+    "status": "유지",
+    "falsifier": "4Q 영업이익률이 18% 아래로 내려간다",
+    "source": "메리츠증권 공개 채널(메모리 기판 판가·LTA, 2026-11-12) https://t.me/merITz_tech/19553"
    },
    {
-    "name": "AI 대면적 FC-BGA",
-    "thesis": "AI 서버가 대면적 기판 수요를 키운다",
+    "name": "증설 캐파 1.7배",
+    "thesis": "공급 부족을 캐파로 받는다",
     "inputs": "성장",
     "who": {
      "sell": "강",
-     "buy": "-",
+     "buy": "중",
      "retail": "-"
     },
     "drives": "both",
-    "quant": "3Q FC-BGA 약 ₩92B, 2Q와 같은 수준",
-    "status": "유지",
-    "falsifier": "2027년 상반기까지 FC-BGA 매출이 늘지 않는다",
-    "source": "3Q 잠정실적"
+    "quant": "매출 환산 캐파 ₩1.4T → ₩2.38T(2H28), 1차분 2Q27~3Q27",
+    "status": "강화",
+    "falsifier": "1차 증설 가동이 2027년 하반기 뒤로 밀린다",
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
    },
    {
-    "name": "MLB 캐파 2배",
-    "thesis": "AI·항공 수요를 캐파로 받는다",
+    "name": "AI MLB·대면적 FC-BGA",
+    "thesis": "AI 가속기·네트워크가 고다층 기판 수요를 키운다",
     "inputs": "성장",
     "who": {
      "sell": "중",
-     "buy": "-",
+     "buy": "중",
      "retail": "-"
     },
-    "drives": "revision",
-    "quant": "3Q 증가분 ₩17.1B 중 MLB가 ₩14.3B",
-    "status": "강화",
-    "falsifier": "4Q MLB가 ₩70B 아래로 내려간다",
-    "source": "3Q 잠정실적"
+    "drives": "both",
+    "quant": "3Q MLB ₩71.8B(+69% YoY), FC-BGA 패키지의 27%",
+    "status": "유지",
+    "falsifier": "4Q MLB가 ₩70B 아래",
+    "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
    },
    {
-    "name": "반대: 증설 과잉",
-    "thesis": "모든 회사가 증설하면 값이 먼저 꺾인다",
-    "inputs": "이익률·재투자",
+    "name": "LTA 선수금",
+    "thesis": "고객 돈으로 증설하면 수요·재원이 함께 확보된다",
+    "inputs": "재투자",
     "who": {
-     "sell": "약",
-     "buy": "-",
+     "sell": "중",
+     "buy": "강",
      "retail": "-"
     },
     "drives": "multiple",
-    "quant": "투자 ₩1.325T는 FY2025 자기자본의 148%, 감가상각 ₩84.6B → ₩253.4B(키움, 10/22 공시 전)",
+    "quant": "2026년분 협상 완료, 금액 미공개. 비유동부채 +₩125.5B(3Q, 계정 미확인)",
+    "status": "유지",
+    "falsifier": "2027년분 LTA가 체결되지 않는다",
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
+   },
+   {
+    "name": "반대: AI 사이클 둔화와 동시 증설",
+    "thesis": "AI 투자 둔화 우려에 업종 배수가 내려가고, 2028년 동시 증설이 판가를 깬다",
+    "inputs": "배수·이익률",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "-"
+    },
+    "drives": "multiple",
+    "quant": "다올 적정 P/E 18배로 하향, 목표가 4곳 평균 약 −30%",
     "status": "강화",
-    "falsifier": "LTA로 선급금과 물량이 확정된다",
-    "source": "10/22 공시, 스마트투데이 10/12"
+    "falsifier": "1H27 판가 유지와 2027년분 LTA 체결",
+    "source": "다올투자증권 목표가 하향 요약(2026-11-24) https://t.me/ked_epic_ai/39707"
    }
   ],
   "lead": {
-   "summary": "**시장이 산 이야기는 'AI와 메모리 호황이 기판 부족을 부른다'는 것이다.** 3Q 영업이익률 21%가 숫자로 보여 줬다. 그러나 올해 투자 공시 ₩1.325T는 FY2025 자기자본의 1.5배이고 LTA 체결은 아직 확인되지 않았다. 지금 값은 FY2027 EPS 6,530원(iM)의 18.3배다.",
-   "value_story": "대덕전자는 패키지 기판과 MLB를 만든다. 기업가치는 세 가지로 갈린다. 기판 값 인상이 이어지나, 증설분이 계약으로 채워지나, 감가상각 3배를 이익이 이기느냐다.",
+   "summary": "**시장이 산 이야기는 'AI와 메모리 호황이 기판 부족과 판가 인상을 부른다'는 것이다.** 3Q 영업이익률 21%와 수주잔고 2.2배가 숫자로 보여 줬다. 11월에 주가가 10/29 대비 42% 빠진 것은 이익 추정이 아니라 AI 사이클 둔화 우려로 업종 배수가 내려간 탓이다. 지금 값은 FY2027 EPS 추정 ₩7,000의 11.4배다.",
+   "value_story": "대덕전자는 메모리·모바일·차량 칩용 패키지 기판과 항공·네트워크용 MLB를 만든다. 기업가치는 세 가지로 갈린다 — 판가 인상이 2027년에도 버티나, ₩1.4T 증설이 LTA로 채워지나, 2028년 업계 동시 증설이 판가를 깨느냐다.",
    "premium": {
-    "multiple": "FY2026 추정 P/E 25.7배로 한국 동종 17~22배보다 높고 대만·일본 43~75배보다 낮다.",
-    "eps": "FY2026 추정 4,654원에서 FY2027 추정 6,530원으로 +40%다. 리비전 이력은 미확인이다."
+    "multiple": "Fwd 1Y P/E 11.4배로 해외 기판 동종 6곳 중앙값(약 14.4배)보다 낮다. 후행 P/E는 22.5배다.",
+    "eps": "FY2026 추정 ₩4,150에서 FY2027 ₩7,000으로 +69%다. 3Q 뒤 신한·다올이 2027 EPS를 올렸다."
    },
-   "why_excited": "주가가 2025년 10월 3만 원대에서 2026년 6월 장중 198,000원까지 올랐다. 영업이익이 FY2025 ₩49.1B에서 1~3Q ₩209.4B로 뛰었기 때문이다. 이후 7월 말 74,500원, 10월 161,000원, 10/30 119,400원으로 크게 흔들렸다.",
+   "why_excited": "주가는 2025년 9월 말 ₩28,250에서 2026년 6월 장중 ₩198,000까지 올랐다. 영업이익이 FY2025 ₩49.1B에서 9M26 ₩209.4B로 뛰었다. 10/29 ₩138,200 뒤에는 3Q 발표, 미국 반도체 급락, 엔비디아 CEO 교체 소식, 11/25 필라델피아 반도체지수 −7.88%가 겹쳐 11/25 ₩68,100까지 빠졌고 11/30 ₩80,000이다. 열기는 식었고 이유는 회사 숫자가 아니라 업종 배수다.",
    "lenses": [
     {
      "lens": "구조적 체질 변화",
@@ -846,27 +1069,74 @@
     },
     {
      "lens": "실행 속도",
-     "change": "해당 없음(납기를 숫자로 공개하지 않는다). 대신 증설 속도로 잰다. 안산 MLB 증설은 ₩50B 투입으로 2분기에 끝났다.",
-     "evidence": "디일렉 3Q",
+     "change": "해당 없음(주문→출하 납기를 회사가 공시하지 않는다) — 증설 속도로 보면 1차분이 FC-BGA 2Q27·FC-CSP 3Q27, 2차분이 2H28이다. 업계 장비 리드타임이 6개월에서 최대 30개월로 늘었다",
+     "evidence": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459 · 메리츠증권 공개 채널(기판 장비 리드타임, 2026-11-26) https://t.me/merITz_tech/19679",
      "drives": "revision",
      "status": "진행 중",
-     "falsifier": "2027년 2분기 FC-BGA 증설 지연"
+     "falsifier": "2027년 2분기 FC-BGA 증설 지연",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": [
+       {
+        "name": "이비덴",
+        "value": "미확인"
+       }
+      ],
+      "unit": "주",
+      "basis": "주문→출하 납기는 회사·경쟁사 모두 공시하지 않는다. 수주잔고 ÷ 월매출 = 3.5개월(9/30)"
+     }
     },
     {
      "lens": "M&A",
-     "change": "뉴프렉스 안산 공장을 ₩52.8B에 인수했다.",
+     "change": "뉴프렉스 안산 공장을 ₩52.8B에 매입했다. 회사는 이 부지를 현재 증설 계획에 넣지 않았다(NDR).",
      "evidence": "디일렉 10/22",
      "drives": "revision",
-     "status": "완료 여부 미확인",
+     "status": "보류",
      "falsifier": "공장 전환이 늦어진다"
     },
     {
-     "lens": "CAPEX 낙수효과",
-     "change": "AI 투자가 기판 수요로 내려온다. 대덕의 고객별 매출은 미확인이다.",
-     "evidence": "금지표상 고객 투자가 곧 공급사 매출은 아니다. 3Q FC-BGA는 2Q와 비슷했다",
-     "drives": "revision",
-     "status": "미확인",
-     "falsifier": "LTA 체결이 없다"
+     "lens": "고객의 지출 예산",
+     "change": "기판은 칩 회사의 패키지 재료비다. 그 위 예산은 메모리 회사의 생산(OPEX 성격 재료 구매)과 데이터센터 CAPEX, 스마트폰·자동차 회사의 부품 구매다.",
+     "evidence": "제품 용도(3Q26 IR)",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "메모리 회사 2027년 설비투자·생산 감축 발표",
+     "budgets": [
+      {
+       "business": "FC-CSP",
+       "budget": "혼합",
+       "line": "메모리·모바일 칩 회사 재료 구매(OPEX), 위로는 데이터센터 CAPEX",
+       "share": 0.4,
+       "driver": "DDR5·GDDR7·모바일 AP 출하",
+       "evidence": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+      },
+      {
+       "business": "FC-BGA",
+       "budget": "CAPEX",
+       "line": "데이터센터·자율주행 설비 투자(칩 회사 재료비를 거침)",
+       "share": 0.22,
+       "driver": "AI 서버·네트워크·차량",
+       "evidence": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+      },
+      {
+       "business": "CSP",
+       "budget": "OPEX",
+       "line": "메모리 회사 재료 구매",
+       "share": 0.18,
+       "driver": "NAND·LPDDR5·SoCAMM",
+       "evidence": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+      },
+      {
+       "business": "MLB",
+       "budget": "CAPEX",
+       "line": "통신 장비·항공·방산 설비 조달",
+       "share": 0.17,
+       "driver": "AI 서버·네트워크·항공·방산",
+       "evidence": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+      }
+     ]
     }
    ],
    "products": [
@@ -875,28 +1145,111 @@
      "name": "FC-CSP",
      "what": "모바일 AP, 차량 레이더, SSD 컨트롤러, GDDR7·DDR5용 기판",
      "use": "메모리·모바일·차량",
-     "money": "3Q 비중 43%, 약 ₩180B"
+     "money": "3Q 비중 40%, 약 ₩166B",
+     "rev_share": 0.398,
+     "rev_share_prev": 0.392,
+     "mix_basis": "3Q26 패키지의 48% vs 3Q25 46%(IR)"
     },
     {
      "kind": "제품",
      "name": "FC-BGA",
      "what": "자율주행, 광모듈, 네트워크, 컨트롤러용 대면적 기판",
      "use": "데이터센터·차량",
-     "money": "3Q 비중 22%, 약 ₩92B"
+     "money": "3Q 비중 22%, 약 ₩94B",
+     "rev_share": 0.224,
+     "rev_share_prev": 0.17,
+     "mix_basis": "3Q26 패키지의 27% vs 3Q25 20%(IR)",
+     "name_en": "large FC-BGA package substrate",
+     "what_en": "A large square multilayer organic package substrate with a dense array of tiny bump pads in the center and fine copper wiring, used to mount a high performance chip",
+     "use_en": "a dark green-brown square substrate panel about the size of a palm with a gold bump pad grid in the center, shown with a cutaway revealing stacked thin layers and a thicker core",
+     "bom": {
+      "as_of": "2026-11-30",
+      "items": [
+       {
+        "no": 1,
+        "part": "빌드업 절연층(ABF 필름)",
+        "part_en": "build-up dielectric film layers",
+        "kind": "소재",
+        "confidence": "추정",
+        "supplier": "아지노모토(업계 구조 — 계약 미공시)",
+        "source": "업계 구조"
+       },
+       {
+        "no": 2,
+        "part": "코어층(유리섬유 적층판)",
+        "part_en": "glass fiber reinforced core laminate",
+        "kind": "소재",
+        "confidence": "추정",
+        "supplier": "미확인",
+        "source": "업계 구조"
+       },
+       {
+        "no": 3,
+        "part": "구리 배선층",
+        "part_en": "fine copper circuit wiring layers",
+        "kind": "공정",
+        "confidence": "확인",
+        "supplier": "대덕전자 자체 공정",
+        "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+       },
+       {
+        "no": 4,
+        "part": "레이저 비아",
+        "part_en": "laser drilled micro vias between layers",
+        "kind": "공정",
+        "confidence": "확인",
+        "supplier": "대덕전자 자체 공정",
+        "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+       },
+       {
+        "no": 5,
+        "part": "칩 접합 범프 패드",
+        "part_en": "flip chip bump pad array on top surface",
+        "kind": "공정",
+        "confidence": "확인",
+        "supplier": "대덕전자 자체 공정",
+        "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+       },
+       {
+        "no": 6,
+        "part": "BGA 볼 패드",
+        "part_en": "ball grid array pads on bottom surface",
+        "kind": "공정",
+        "confidence": "확인",
+        "supplier": "대덕전자 자체 공정",
+        "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+       },
+       {
+        "no": 7,
+        "part": "솔더 레지스트",
+        "part_en": "solder resist protective coating",
+        "kind": "공정",
+        "confidence": "확인",
+        "supplier": "대덕전자 자체 공정",
+        "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+       }
+      ]
+     }
     },
     {
      "kind": "제품",
      "name": "CSP",
      "what": "NAND, LPDDR5, SoCAMM, CXL용 기판",
      "use": "메모리",
-     "money": "3Q 비중 18%, 약 ₩75B"
+     "money": "3Q 비중 18%, 약 ₩76B",
+     "rev_share": 0.182,
+     "rev_share_prev": 0.273,
+     "mix_basis": "3Q26 패키지의 22% vs 3Q25 32%(IR)"
     },
     {
      "kind": "제품",
      "name": "MLB",
      "what": "AI 서버, 네트워크, 군용, 항공, 반도체 검사기용 고다층 기판",
      "use": "서버·항공·방산",
-     "money": "3Q ₩71.8B, 비중 17%"
+     "money": "3Q ₩71.8B, 비중 17%",
+     "rev_share": 0.172,
+     "rev_share_prev": 0.148,
+     "mix_basis": "3Q26 ₩71.8B ÷ ₩418.1B vs 3Q25 ₩42.4B ÷ ₩286.2B(IR)"
     }
    ],
    "policy": {
@@ -922,6 +1275,1052 @@
      "falsifier": ""
     }
    }
+  }
+ },
+ "region_why": "9M26 매출 지역(분기보고서 요약): 한국 ₩630.4B, 중국 ₩210.5B, 미국 ₩161.8B, 나머지 ₩162.7B. 한국 매출에는 국내 패키징 회사를 거쳐 수출되는 로컬 수출이 섞여 있다",
+ "quarters_hist": {
+  "source": "회사 분기 IR 자료(2Q26·3Q26)·사업보고서 요약. 1Q25 = FY25 − 2Q25~4Q25, 3Q25 영업이익은 3Q26 +260% YoY로 역산. 분기 매출원가는 공시 분기별 분리가 없어 비웠다. 4Q24 = 4Q25 매출 ₩317.9B ÷ 1.54(+54% YoY), 영업손실 ₩6.0B(4Q25 슬라이드 요약)",
+  "key": "KRX:353200",
+  "currency": "KRW",
+  "q": [
+   {
+    "period": "2024-12-31",
+    "rev": 206400000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": -6000000000.0
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 215300000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": -6300000000.0
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 245900000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1900000000.0
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 286200000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 24500000000.0
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 317900000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 29000000000.0
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 346300000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 51300000000.0
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 401000000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 70300000000.0
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 418100000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 87900000000.0
+   }
+  ]
+ },
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "scenario_probs_why": "조정 없음 — 계산된 확률을 그대로 쓴다",
+ "revision_events": [
+  {
+   "date": "2026-01-30",
+   "kind": "실적",
+   "tag": "4Q25 실적",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-04-30",
+   "kind": "실적",
+   "tag": "1Q26 실적",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "실적",
+   "tag": "2Q26 실적",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "내러티브",
+   "tag": "₩615B 투자(연내 ₩1.325T)",
+   "source": "디일렉 https://www.thelec.kr/news/articleView.html?idxno=64153"
+  },
+  {
+   "date": "2026-10-30",
+   "kind": "실적",
+   "tag": "3Q26 영업이익 ₩87.9B",
+   "q": "3Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-09",
+   "kind": "내러티브",
+   "tag": "NDR: LTA 선별·선수금",
+   "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "내러티브",
+   "tag": "기판 배수 하향(다올 18배)",
+   "source": "다올투자증권 목표가 하향 요약(2026-11-24) https://t.me/ked_epic_ai/39707"
+  }
+ ],
+ "names": [
+  "대덕전자",
+  "㈜대덕",
+  "뉴프렉스",
+  "삼성전기",
+  "심텍",
+  "이수페타시스",
+  "코리아써키트",
+  "LG이노텍",
+  "이비덴",
+  "킨서스",
+  "난야PCB",
+  "전딩",
+  "AT&S",
+  "유니마이크론",
+  "아지노모토",
+  "Nittobo",
+  "미쓰비시가스화학",
+  "삼성전자",
+  "SK하이닉스",
+  "엔비디아",
+  "메리츠증권",
+  "키움증권",
+  "다올투자증권",
+  "신한투자증권",
+  "하나증권",
+  "iM증권",
+  "교보증권",
+  "한경",
+  "디일렉",
+  "우리은행",
+  "TradingView",
+  "Quantral",
+  "DD USA",
+  "DD ELECTRONICS CANADA",
+  "AT",
+  "KRW",
+  "BKRW",
+  "CANADA",
+  "DD",
+  "USA",
+  "IRGO"
+ ],
+ "insiders_note": "2026년 경영진 장내 매도 5건(1/9 ₩58.8M·3/31 ₩828M·6/16 ₩692M·7/13 ₩99.9M·10/23 대표 ₩88.3M), 매수 없음 — DART 임원 소유 보고(Quantral 집계 https://app.quantral.com/companies/6935)",
+ "backlog": {
+  "conversion_months": 3.5,
+  "peer_conversion_months": null,
+  "coverage_next_fy": null,
+  "book_to_bill": 1.2,
+  "rpo_12m_share": null,
+  "rpo_growth": 1.24,
+  "revenue_growth": 0.555,
+  "cancel_rate": null,
+  "top_customer_share": null,
+  "source": "9/30 수주잔고 ₩484.7B ÷ 3Q 월평균 매출 ₩139.4B = 3.5개월. B/B 1.2 = FY2025 수주 ₩1,281.1B ÷ 매출 ₩1,065.3B(최근 4개 분기 수주는 미확인). 잔고 증가율 +124%는 2025년 말 대비 — 3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/ · FY2025 사업보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/"
+ },
+ "recurring": {
+  "none": "반복 매출 사업이 아니다 — 기판·MLB는 주문 생산 제품 판매"
+ },
+ "ma": {
+  "none": "사업 인수가 아니라 공장 자산 매입이다 — 뉴프렉스 안산 공장 ₩52.8B(10/22 보도). 회사는 이 부지를 현재 증설 계획에 넣지 않았다(NDR) — 시너지 모델 대상 아님"
+ },
+ "midterm": {
+  "exposure": {
+   "chips_subsidy": 0.0,
+   "tariff_codify": 0.1
+  },
+  "sub": "substrate",
+  "etf": "SMH",
+  "why": "미국 생산이 없어 CHIPS 보조금 노출은 없다. 미국 직접 매출은 9M 14%이고 기판은 아시아 조립 공장을 거쳐 가므로 관세 직접 노출이 작다"
+ },
+ "sync": {
+  "why": "기판 매출은 PCB 생산자 가격과 구리 가격을 따라가야 한다",
+  "indicators": [
+   {
+    "label": "미국 PCB PPI",
+    "source": "ppi",
+    "input": "pcb",
+    "country": "us",
+    "segment": "FC-CSP",
+    "why": "고객 쪽 기판 가격 — 판가 인상이 매출에 들어가는지"
+   },
+   {
+    "label": "구리 PPI",
+    "source": "ppi",
+    "input": "copper",
+    "country": "us",
+    "segment": "MLB",
+    "why": "동박 원가"
+   }
+  ]
+ },
+ "pq": {
+  "none": "분기 출하 면적·평균 단가를 공시하지 않는다. 연간 자료로 보면 면적당 매출은 FY25 약 ₩1.40M/㎡ → 9M26 약 ₩1.95M/㎡(+39%), 생산 면적은 연환산 +5% — 올해 성장은 물량보다 가격·믹스(P형)다(분기보고서·사업보고서 요약에서 계산, 추정)"
+ },
+ "social": {
+  "none": "Quantral 수록 종목이나 24시간·7일 언급 0건 — 11월 신호는 증권사 노트(하나·신한)와 내부자 매도 공시뿐"
+ },
+ "customers": {
+  "none": "고객 구분을 매길 1차 자료가 없다 — 회사는 고객 이름·몫을 공시하지 않고 10% 초과 단일 고객도 분기·사업보고서 요약에서 확인하지 못했다. 공시된 것은 지역 매출뿐이다(9M26 한국 54%·중국 18%·미국 14% — 분기보고서 요약). 제품 용도(DDR5·GDDR7·LPDDR5·SoCAMM)로 국내 메모리 회사가 큰 고객일 가능성은 높지만 가설이다"
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "K-IFRS 연결",
+  "summary": "9M26 매출총이익률 24.6%(FY25 10.2%), 판관비·연구개발비율 6.6%(FY25 5.6%) — 영업이익률이 4.6% → 18.0%로 올랐다. 3Q 단독 영업이익률 21.0%. 원가를 항목별로 공시하지 않아 아래 매출원가 요인은 감가상각(EBITDA − 영업이익)과 연구개발(공시)을 빼면 추정이다",
+  "periods": [
+   {
+    "period": "FY2025",
+    "rev": 1065.3,
+    "cogs": 957.0,
+    "rd": 16.7,
+    "sga": 42.5,
+    "other": 0.0
+   },
+   {
+    "period": "9M26",
+    "rev": 1165.4,
+    "cogs": 879.2,
+    "rd": 14.1,
+    "sga": 62.7,
+    "other": 0.0
+   }
+  ],
+  "periods_note": "FY2025 = 사업보고서 요약(매출 ₩1,065.3B·매출총이익 ₩108.3B·영업이익 ₩49.1B, 연구개발 ₩16.7B). 9M26 = 분기보고서 요약(매출 ₩1,165.4B·매출총이익 ₩286.2B·영업이익 ₩209.4B, 연구개발 ₩14.1B)",
+  "costs": [
+   {
+    "name": "기판 재료(BT·ABF 수지, 코어, 동박, 금 도금 약품)",
+    "stage": "매출원가",
+    "pct_rev": 0.38,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "원재료 상승분을 판가에 반영(메모리 기판 판가 인상 — 메리츠 채널)",
+    "basis": "추정",
+    "source": "메리츠증권 공개 채널(메모리 기판 판가·LTA, 2026-11-12) https://t.me/merITz_tech/19553",
+    "input": "copper"
+   },
+   {
+    "name": "감가상각",
+    "stage": "매출원가",
+    "pct_rev": 0.06,
+    "prior_pct": "미확인",
+    "fixed": 1.0,
+    "driver": "증설 ₩1.4T 가동 시 감가상각 급증(2027~28)",
+    "basis": "추정",
+    "source": "3Q EBITDA ₩110.8B − 영업이익 ₩87.9B = ₩22.9B(매출의 5.5%), 대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+   },
+   {
+    "name": "제조 인건비",
+    "stage": "매출원가",
+    "pct_rev": 0.13,
+    "prior_pct": "미확인",
+    "fixed": 0.7,
+    "driver": "임직원 2,868명(9/30) — 증설 인력",
+    "basis": "추정",
+    "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+   },
+   {
+    "name": "전력·약품·외주 등 기타 제조원가",
+    "stage": "매출원가",
+    "pct_rev": 0.184,
+    "prior_pct": "미확인",
+    "fixed": 0.5,
+    "driver": "도금·식각 약품, 전력",
+    "basis": "추정",
+    "source": "매출원가 75.4%에서 위 항목을 뺀 나머지",
+    "input": "commercial_power"
+   },
+   {
+    "name": "판관비·연구개발",
+    "stage": "판관비",
+    "pct_rev": 0.066,
+    "prior_pct": 0.056,
+    "fixed": 0.7,
+    "driver": "연구개발 ₩14.1B(9M, 1.21%)·인건비",
+    "basis": "공시",
+    "source": "3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/"
+   }
+  ],
+  "products": [
+   {
+    "name": "FC-CSP",
+    "rev_share": 0.398,
+    "mix_basis": "3Q26 패키지 기판 ₩346.3B의 48% ÷ 전사 ₩418.1B",
+    "gpm": 0.27,
+    "gpm_basis": "추정 — 제품별 매출총이익률 미공시",
+    "bom": [
+     {
+      "item": "BT 수지 적층판(코어)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "업계 구조",
+      "pass_through": "미확인",
+      "why": "메모리·모바일 기판 코어 — 공급사 소수"
+     },
+     {
+      "item": "동박·도금 약품",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "메리츠증권 공개 채널(메모리 기판 판가·LTA, 2026-11-12) https://t.me/merITz_tech/19553",
+      "pass_through": "미확인",
+      "why": "구리 가격 연동, 판가 반영 보도",
+      "input": "copper"
+     },
+     {
+      "item": "감가상각(노광·도금·레이저 드릴 장비)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "감가상각 추정 5.5%(전사)",
+      "pass_through": "미확인",
+      "why": "증설 가동 시 늘어난다"
+     }
+    ]
+   },
+   {
+    "name": "FC-BGA",
+    "rev_share": 0.224,
+    "mix_basis": "3Q26 패키지 기판의 27%",
+    "gpm": 0.22,
+    "gpm_basis": "추정 — 미공시. 대면적 양산 초기라 전사보다 낮다고 본다",
+    "bom": [
+     {
+      "item": "ABF 절연 필름",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "업계 구조",
+      "pass_through": "미확인",
+      "why": "아지노모토가 사실상 독점 공급"
+     },
+     {
+      "item": "코어(유리섬유 적층판·T글라스)",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "업계 구조",
+      "pass_through": "미확인",
+      "why": "저열팽창 T글라스 부족"
+     },
+     {
+      "item": "감가상각(노광·도금·레이저 드릴 장비)",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "업계 구조",
+      "pass_through": "미확인",
+      "why": "장비 집약 공정, 장비 리드타임 최대 30개월"
+     }
+    ]
+   },
+   {
+    "name": "CSP",
+    "rev_share": 0.182,
+    "mix_basis": "3Q26 패키지 기판의 22%",
+    "gpm": 0.25,
+    "gpm_basis": "추정 — 미공시",
+    "bom": [
+     {
+      "item": "BT 수지 적층판(코어)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "업계 구조",
+      "pass_through": "미확인",
+      "why": "메모리 기판"
+     },
+     {
+      "item": "동박·도금 약품",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "메리츠증권 공개 채널(메모리 기판 판가·LTA, 2026-11-12) https://t.me/merITz_tech/19553",
+      "pass_through": "미확인",
+      "why": "구리 가격 연동",
+      "input": "copper"
+     },
+     {
+      "item": "감가상각·인건비",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "설비·인력"
+     }
+    ]
+   },
+   {
+    "name": "MLB",
+    "rev_share": 0.172,
+    "mix_basis": "3Q26 MLB ₩71.8B ÷ 전사 ₩418.1B",
+    "gpm": 0.3,
+    "gpm_basis": "추정 — 미공시. 항공·방산 비중이 높아 전사보다 높다고 본다",
+    "bom": [
+     {
+      "item": "동박적층판(CCL)",
+      "share": [
+       0.25,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "PCB 원가 구조(업계)",
+      "pass_through": "미확인",
+      "why": "저손실 CCL 부족",
+      "input": "pcb"
+     },
+     {
+      "item": "동박·도금 약품",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "업계",
+      "pass_through": "미확인",
+      "why": "구리 가격 연동",
+      "input": "copper"
+     },
+     {
+      "item": "감가상각·인건비",
+      "share": [
+       0.3,
+       0.45
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "고다층 적층·드릴 설비"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-11-30",
+  "summary": "약한 고리는 두 곳이다 — ① FC-BGA 장비 리드타임이 6개월에서 최대 30개월로 늘어 1차 증설(2Q27~3Q27)이 늦어질 수 있다 ② ABF 필름·T글라스 코어는 공급사가 한두 곳뿐이다. 회사는 공급사 이름과 계약을 공시하지 않아 업계 구조로 적었다",
+  "links": [
+   {
+    "item": "ABF 절연 필름",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "아지노모토",
+      "role": "ABF 필름 공급(업계 사실상 독점)",
+      "status": "추정",
+      "source": "업계 구조 — 대덕전자 계약 미공시"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "AI 기판 층수 증가로 필름 수요 증가(보도) — 대덕 확보 물량 미공시",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 0.9,
+    "region_share": 0.9,
+    "region": "일본",
+    "secured": "미확인",
+    "why": "대체 소재가 없다. 점유율 90%는 업계 통설(근거 약함)",
+    "relief": "미확인",
+    "source": "업계 구조(미확인)"
+   },
+   {
+    "item": "코어(유리섬유 적층판·T글라스)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Nittobo",
+      "role": "저열팽창 T글라스(적층판 회사 거쳐 공급)",
+      "status": "추정",
+      "source": "Nittobo 2Q 결산설명자료 — 대덕 직접 계약 미공시"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "Nittobo: T글라스 수급 빠듯, FY2028 3배 증설(2027년 7월 출하)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 0.9,
+    "region_share": 1.0,
+    "region": "일본",
+    "secured": "미확인",
+    "why": "대면적 기판의 휨을 막는 소재",
+    "relief": "2027년 7월 Nittobo 새 공장 출하(설비 반입·수율 확인 전)",
+    "source": "https://ssl4.eir-parts.net/doc/3110/ir_material_for_fiscal_ym3/213884/00.pdf"
+   },
+   {
+    "item": "기판 제조 장비(노광·레이저 드릴·도금)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(일본·국내 장비사)",
+      "role": "기판 공정 장비",
+      "status": "추정",
+      "source": "메리츠증권 공개 채널(기판 장비 리드타임, 2026-11-26) https://t.me/merITz_tech/19679"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "부족",
+    "capacity_basis": "FC-BGA 일부 가공 장비 납기 약 6개월 → 최대 30개월(업계 보도)",
+    "lead_weeks": 130,
+    "lead_normal": 26,
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "일본·한국",
+    "secured": "선급금(대형 기판사 일부 — 보도, 대덕 여부 미확인)",
+    "why": "1차 증설 가동(FC-BGA 2Q27)이 장비 반입 일정에 묶인다 — 금지표대로 투자 공시를 공급 증가로 읽지 않는다",
+    "relief": "미확인",
+    "source": "메리츠증권 공개 채널(기판 장비 리드타임, 2026-11-26) https://t.me/merITz_tech/19679"
+   },
+   {
+    "item": "동박·도금 약품",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "동박·약품",
+      "status": "추정",
+      "source": "미확인"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "균형",
+    "capacity_basis": "가격 상승 문제(판가 반영 보도), 물량 부족 보도 없음",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "미확인",
+    "why": "구리 가격 연동 원가",
+    "relief": "해당 없음",
+    "source": "메리츠증권 공개 채널(메모리 기판 판가·LTA, 2026-11-12) https://t.me/merITz_tech/19553",
+    "input": "copper"
+   },
+   {
+    "item": "동박적층판(CCL)",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "MLB 원판",
+      "status": "추정",
+      "source": "미확인"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "AI 서버용 저손실 CCL 부족 보도(업계)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "대만·한국",
+    "secured": "미확인",
+    "why": "MLB 성장의 원판",
+    "relief": "미확인",
+    "source": "업계 구조",
+    "input": "pcb"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-11-30",
+  "unit": "₩B(매출 환산 캐파, 회사가 NDR에서 쓴 단위)",
+  "summary": "9M26 생산 597천㎡ / 캐파 681천㎡ = 가동률 88%(FY25 76%). 회사는 NDR에서 매출 환산 캐파를 FC-CSP ₩0.95T → ₩1.2T → ₩1.4T, ABF(FC-BGA) ₩0.45T → ₩0.65T → ₩0.98T로 늘린다고 답했다. 1차분은 FC-BGA 2Q27·FC-CSP 3Q27, 2차분은 2H28이다. 장비 리드타임(최대 30개월)이 가장 큰 일정 위험이다",
+  "current": {
+   "nameplate": 1400,
+   "utilization": 0.88,
+   "basis": "FC-CSP ₩0.95T + ABF ₩0.45T(NDR 매출 환산 캐파). 가동률 = 9M 생산 면적 ÷ 캐파 면적",
+   "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459 · 3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/"
+  },
+  "plans": [
+   {
+    "name": "FC-BGA 1차 증설",
+    "add": 200,
+    "stage": "장비 반입",
+    "online": "2Q27",
+    "capex": "미확인",
+    "blocker": "장비 리드타임·대면적 고객 인증",
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
+   },
+   {
+    "name": "FC-CSP 1차 증설",
+    "add": 250,
+    "stage": "장비 반입",
+    "online": "3Q27",
+    "capex": "미확인",
+    "blocker": "장비 리드타임",
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
+   },
+   {
+    "name": "FC-CSP·FC-BGA 2차 증설",
+    "add": 530,
+    "stage": "발표",
+    "online": "2H28",
+    "capex": "미확인",
+    "blocker": "장비 반입 전",
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
+   },
+   {
+    "name": "MLB 증설(안산)",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "3Q26",
+    "capex": 50.0,
+    "blocker": "없음",
+    "source": "디일렉 3Q 보도 https://www.thelec.kr/news/articleView.html?idxno=64624"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2025",
+    "capex": 66.4,
+    "rev": 1065.3,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 420.0,
+    "rev": 1587.7,
+    "kind": "추정"
+   }
+  ],
+  "capex_note": "FY2025 = 유형자산 취득 ₩66.4B(사업보고서 요약). FY2026 = 9M 유형자산 취득 현금 ₩299.6B(분기보고서 요약) + 4Q 추정 약 ₩120B(추정). 2026년 투자 공시 3건 ₩213B(5/11)·₩497B(7/20)·₩615B(10/22) = ₩1.325T는 2030년 말까지 나눠 집행",
+  "facilities": {
+   "count": 2,
+   "count_basis": "국내 생산 사업장만 센다 — 해외 법인(대덕 베트남·상해·DD USA·DD ELECTRONICS CANADA)은 생산 여부를 1차 자료로 확인하지 못해 세지 않았다",
+   "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf · 디일렉 10/22",
+   "items": [
+    {
+     "name": "안산 본사 사업장",
+     "location": "경기도 안산시 단원구 강촌로 230",
+     "owned": "소유",
+     "use": "패키지 기판(FC-CSP·FC-BGA·CSP)·MLB",
+     "capacity": {
+      "value": 681000,
+      "unit": "㎡(9M26 캐파 면적)",
+      "source": "3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/"
+     },
+     "capacity_basis": "전사 캐파 면적 — 시설별 분리 미공시",
+     "status": "증설 중"
+    },
+    {
+     "name": "뉴프렉스 안산 공장(매입)",
+     "location": "경기도 안산",
+     "owned": "소유",
+     "use": "미공시(현재 증설 계획 밖 — NDR)",
+     "capacity": "미확인",
+     "capacity_basis": "용도 미공시",
+     "status": "계획"
+    }
+   ]
+  },
+  "sites_none": "시설 좌표를 1차 자료(사업보고서 설비 항목)로 확인하지 못해 위성 판독 등록을 하지 않았다"
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "9/30 수주잔고가 연초의 2.2배(₩484.7B)이고 매출 환산 캐파를 ₩1.4T에서 ₩2.38T로 늘린다 — 다만 1차분 가동은 장비 리드타임에 묶인다",
+    "evidence": "3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/ · 메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM 영업이익 ₩238.4B ÷ 투하자본 ₩921.6B = 세전 26% — 다만 2023~25년에는 한 자릿수 이익률이었던 사이클 업종이라 지금 수익률을 영구값으로 보지 않는다",
+    "evidence": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "9M 영업현금흐름 ₩321.8B가 유형자산 취득 ₩299.6B를 넘었고 주식·채권 발행이 없다 — 고객 선수금이 재원 일부다(금액 미공개). 반대 근거: 2028년 판가가 내려가면 ₩1.4T가 자본비용을 못 번다",
+    "evidence": "3Q26 분기보고서 요약(TradingView 문서함) https://www.tradingview.com/symbols/KRX-353200/"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "2026년 경영진 장내 매도 5건(대표 10/23 ₩88.3M 포함), 매수는 없다 — 금액은 작지만 내부자가 지금 가격 아래에서 산 기록이 없다",
+    "evidence": "DART 임원 소유 보고(Quantral 내부자 집계) https://app.quantral.com/companies/6935"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "3Q 뒤 신한·다올이 2027 EPS를 올렸고 목표가만 배수 하향으로 내렸다 — 이익 추정 방향은 위다",
+    "evidence": "https://www.tradingview.com/news/hankyung:a9978469665a7:0/"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "시가총액 약 ₩4.1T에서 5년 5배는 연 38% 주가 상승이 필요하다 — FY2029 EPS ₩10,200(외삽)에 18배를 줘도 약 2.3배라 5배 경로는 보이지 않는다",
+    "evidence": "밸류에이션 계산"
+   }
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "모든 기판사가 동시에 증설한다. 2028년 공급이 늘 때 판가가 내려가면 지금 넣는 ₩1.4T가 자본비용을 못 번다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 영업이익률(20% 유지)",
+    "수주잔고(₩400B 이상)",
+    "2027년분 LTA 체결·선수금",
+    "1차 증설 가동(FC-BGA 2Q27)"
+   ],
+   "rule": "가격만 빠지고 영업이익률·수주잔고·증설 일정이 살아 있으면 투자 논리는 유지된다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "이익 추정은 올랐는데 배수만 반이 됐다 — Fwd 1Y P/E 11.4배는 해외 동종 중앙값보다 20% 낮다",
+    "evidence": [
+     "3Q 영업이익 ₩87.9B, 컨센서스 +13%",
+     "신한·다올 3Q 뒤 2027 EPS 상향, 목표가만 하향"
+    ],
+    "falsifier": "4Q 영업이익률 18% 미만"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "수주잔고 2.2배와 증설 일정이 2027년 성장을 받친다",
+    "evidence": [
+     "9/30 수주잔고 ₩484.7B(2025년 말 ₩216.8B)",
+     "1차 증설 FC-BGA 2Q27·FC-CSP 3Q27(NDR)"
+    ],
+    "falsifier": "1차 증설 가동 지연 발표"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "판가 효과는 3Q에 대부분 반영됐다 — 4Q부터 성장이 멈추는 구간이다",
+    "evidence": [
+     "패키지 기판 +1% QoQ(3Q)",
+     "키움 4Q 영업이익 −2.1% QoQ 추정"
+    ],
+    "falsifier": "4Q 영업이익 ₩95B 이상"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "모두가 동시에 증설한다 — 2028년 판가가 꺾이면 ₩1.4T 투자가 자본비용을 못 번다",
+    "evidence": [
+     "대덕 캐파 ₩1.4T → ₩2.38T",
+     "해외 동종도 2027~28년 증설"
+    ],
+    "falsifier": "2027년분 LTA 체결과 1H27 판가 유지"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "AI 사이클 둔화 우려가 이어지면 기판 배수는 더 내려간다. 내부자는 사지 않았다",
+    "evidence": [
+     "11/25 필라델피아 반도체지수 −7.88% 다음 날 −12.7%",
+     "2026년 경영진 장내 매도 5건·매수 0건"
+    ],
+    "falsifier": "경영진 장내 매수 또는 자사주 매입"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "3Q 영업이익률 21.0%는 1년 전 8.5%의 두 배가 넘는다. 같은 기간 주가는 3Q 발표 전날보다 42% 낮아졌다"
+     },
+     {
+      "seat": "Buy",
+      "text": "수주잔고 ₩484.7B는 3Q 월평균 매출의 3.5개월치다. 연초에는 2.4개월치였다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "키움은 4Q 매출 +1%, 영업이익 −2.1%를 본다. 판가 인상이 끝나면 증설 전까지 성장이 쉰다"
+     },
+     {
+      "seat": "Sell",
+      "text": "대덕만 증설하는 게 아니다. 해외 기판 회사들도 2027~28년 캐파를 크게 늘린다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "11월 하락의 대부분은 AI 업종 매도였다. 그 매도가 끝났다는 증거는 없다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "배수가 반이 된 것은 6월 고점 배수가 지나쳤다는 뜻이기도 하다. 후행 P/E는 아직 22.5배다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "후행 배수의 분모에는 영업이익률 한 자릿수였던 4Q25가 들어 있다. FY2027 EPS로는 11.4배다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "2026년분 선수금 협상이 끝났고 회사는 LTA를 골라서 맺는다고 했다. 고객 돈이 증설에 들어간다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "선수금 금액은 공개되지 않았다. 비유동부채 증가분이 선수금인지도 계정으로 확인되지 않았다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "수주잔고는 짧은 납기 주문이다. 3.5개월치는 2027년 하반기를 말해 주지 않는다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Buy",
+      "to": "Neutral",
+      "text": "4Q 정체는 증설 전 캐파 한계 때문이다. 가동률이 이미 88%다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "가동률 88%는 면적 기준이다. 판가가 꺾이면 같은 면적에서 매출이 준다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "9M 영업현금흐름 ₩321.8B가 설비투자 ₩299.6B를 넘었다. 증자 없이 짓고 있다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "현금흐름에는 선수금이 섞였을 가능성이 있다. 그 돈은 물량 약속이고 판가 협상력을 고객에게 준다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "신한·다올이 EPS를 올린 날에도 목표가는 내렸다. 시장이 주는 배수가 결론을 정한다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "4Q 영업이익률이 20%를 지키면 11.4배는 남을 이유가 없다"
+     },
+     {
+      "seat": "Buy",
+      "text": "2027년분 LTA 공시가 증설 리스크를 줄인다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "4Q 실적과 LTA를 보기 전에는 판가 정점 논쟁이 풀리지 않는다"
+     },
+     {
+      "seat": "Sell",
+      "text": "2027년 판가 방향이 이 투자의 수익률을 정한다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "업종 배수가 바닥이라는 신호가 없고 내부자도 사지 않았다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Neutral",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "규칙 등급 Neutral에 그대로 모였다. Buy 쪽 근거 두 가지 — Fwd 1Y P/E 11.4배가 해외 동종 중앙값 14.4배보다 낮다는 점, 3Q 뒤 2027 EPS 추정이 올랐다는 점 — 는 반박을 견뎠다. 그래도 올리지 않은 것은 DCF 기본 가치가 지금 주가보다 12% 낮고 몬테카를로 중앙값도 -20%이기 때문이다. 영업이익률이 장기 사이클 평균으로 돌아가면 지금 가격도 싸지 않다. 4Q 영업이익률과 2027년분 LTA를 보기 전에는 한 단계 올릴 근거가 약하다",
+   "dissent": "Strong Sell 자리: AI 업종 배수 하락이 멈췄다는 증거가 없고 내부자 매수가 없다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익 추정은 올랐고 배수만 깎였다",
+    "claim": "3Q 영업이익이 컨센서스를 13% 넘었고 2027 EPS 추정은 올랐는데 주가는 3Q 발표 전날보다 42% 낮다 — 내린 것은 업종 배수다",
+    "evidence": "3Q 영업이익 ₩87.9B(컨센서스 ₩77.6B). 신한·다올 2027 EPS 상향, 목표가는 4곳 모두 하향(배수 하향). FY2027 EPS ₩7,000 기준 P/E 10/29 19.7배 → 11/30 11.4배",
+    "variant": "시장은 AI 사이클 둔화 우려로 기판 묶음 전체의 배수를 내렸다. 제 판단은 대덕 매출의 다수가 AI 가속기가 아니라 메모리·모바일·차량 기판이라 AI 투자 둔화와의 연결이 해외 ABF 회사보다 느슨하다는 것이다 — 다만 메모리 판가가 꺾이면 이 차이는 사라진다",
+    "proof": "1월 말 4Q 영업이익률 20% 유지",
+    "source": "대덕전자 2026년 3분기 경영실적(IRGO) https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/6Y4NT_V7729WC2G_VYN7KRAKM2XSXX5UY5202611415346.pdf"
+   },
+   {
+    "title": "수주잔고 2.2배, 캐파 1.7배",
+    "claim": "수요는 캐파보다 크고 회사는 캐파를 1.7배로 늘린다",
+    "evidence": "9/30 수주잔고 ₩484.7B(2025년 말 ₩216.8B), 9M 가동률 88%(FY25 76%). 매출 환산 캐파 ₩1.4T → ₩2.38T(2H28), 1차분 2Q27~3Q27",
+    "variant": "강세 쪽은 캐파 증가를 그대로 매출로 옮긴다. 제 판단은 장비 리드타임(최대 30개월) 때문에 2027년 기여는 하반기 일부이고 본격 기여는 2028년이라는 것이다",
+    "proof": "FC-BGA 1차 증설 2Q27 가동, 2Q27 매출 계단 상승",
+    "source": "메리츠증권 NDR 후기(2026-11-09) https://t.me/merITz_tech/19459"
+   },
+   {
+    "title": "판가 효과는 정점 근처다",
+    "claim": "올해 성장은 물량이 아니라 판가·믹스였다 — 판가가 2027년에 버티느냐가 값을 정한다",
+    "evidence": "면적당 매출 FY25 약 ₩1.40M/㎡ → 9M26 약 ₩1.95M/㎡(+39%), 생산 면적 연환산 +5%(추정). 패키지 기판 3Q +1% QoQ, 키움 4Q 영업이익 −2.1% QoQ",
+    "variant": "컨센서스 2027 EPS +69%는 판가 유지와 증설 물량이 함께 와야 나온다. 2026년분 LTA 선수금은 끝났고 2027년분은 협상 중이라 판가 근거는 아직 계약으로 확인되지 않았다",
+    "proof": "2027년분 LTA 체결·판가 조건 공시",
+    "source": "다올투자증권 목표가 하향 요약(2026-11-24) https://t.me/ked_epic_ai/39707"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-07-20",
+    "status": "완료",
+    "kind": "생성",
+    "event": "₩497B 시설투자 공시",
+    "reaction": "미확인"
+   },
+   {
+    "date": "2026-10-30",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q 잠정실적(영업이익 컨센서스 +13%)",
+    "reaction": "-13.6%"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "미국 반도체 급락 구간",
+    "reaction": "-19.8%"
+   },
+   {
+    "date": "2026-11-11",
+    "status": "완료",
+    "kind": "생성",
+    "event": "메리츠 NDR 후기 뒤 반등(정황)",
+    "reaction": "+13.9%"
+   },
+   {
+    "date": "2026-11-25",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "필라델피아 반도체지수 −7.88% 다음 날",
+    "reaction": "-12.7%"
+   },
+   {
+    "date": "2026-12(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "2027년분 LTA 체결·선수금",
+    "check": "공시 또는 회사 확인, 선수금 규모",
+    "then": "체결되면 증설 재원·물량 확인(기본~강세), 1Q27까지 없으면 약세 쪽"
+   },
+   {
+    "date": "2027-01 말(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 잠정실적",
+    "check": "영업이익 ₩86B 이상·영업이익률 20% 이상",
+    "then": "넘으면 판가 정점 우려 완화(기본), 18% 아래면 약세"
+   },
+   {
+    "date": "2027-2Q(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FC-BGA 1차 증설 가동",
+    "check": "2Q27 매출 ₩480B 이상(추정 문턱)",
+    "then": "제때면 기본~강세, 밀리면 약세"
+   }
+  ],
+  "trade": {
+   "watch": "지금 가격 아래 지지 구간은 11월 저점대(₩67,000~₩71,000)다 — 업종 매도가 다시 오면 시험받는 자리",
+   "confirm": "4Q 영업이익률 20% 유지와 2027년분 LTA 체결 확인",
+   "invalid": "4Q 영업이익률 18% 미만, 또는 1H27 메모리 기판 판가 인하 확인",
+   "trim": "목표주가 부근에서는 2028년 동시 증설로 판가가 꺾일 위험이 커진다",
+   "style": "하루 변동 평균 약 9% — 업종 뉴스에 크게 흔들리는 종목이라 이벤트 전후 추격을 경계한다"
   }
  }
 }
