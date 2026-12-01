@@ -9,20 +9,20 @@ region_mix:
   US: 1.0
 tax: 0.21
 horizon: 10
-as_of: '2026-11-06'
+as_of: '2026-12-01'
 market:
-  date: '2026-11-06'
-  price: 39.16
+  date: '2026-12-01'
+  price: 40.34
   shares: 0.023076
   net_debt: -0.0359
-  source: 가격 2026-11-06 종가 $39.16 · 주식 수 23,065,450(2026-10-29, 3Q 10-Q 표지) · 현금 $72.0M(제한
-    현금 $4.5M 별도)·차입 단기 $0.25M + 유동 $0.015M + 장기 $35.9M(10-Q 2026-09-30, 리스 $61.9M
-    제외)
+  source: 가격 2026-12-01 종가 $40.34(Easyconomics 일봉, Fiscal.ai $40.35 대조) · 주식 수 23,065,450(2026-10-29,
+    3Q 10-Q 표지) · 현금 $72.0M(제한 현금 $4.5M 별도)·차입 단기 $0.25M + 유동 $0.015M + 장기 $35.9M(10-Q
+    2026-09-30, 리스 $61.9M 제외)
 rev0: 0.691
 ic0: 0.1972
 scenarios:
   base:
-    prob: 0.5
+    prob: 0.25
     growth:
       start: 0.0854
       end: 0.035
@@ -38,7 +38,7 @@ scenarios:
       - 0.159
     s2c: 3.0
   bull:
-    prob: 0.2
+    prob: 0.4
     growth:
       start: 0.288
       end: 0.04
@@ -54,7 +54,7 @@ scenarios:
       - 0.159
     s2c: 3.45
   bear:
-    prob: 0.3
+    prob: 0.35
     growth:
       start: -0.1172
       end: 0.030000000000000002
@@ -80,19 +80,30 @@ provenance:
   growth: 컨센서스 1년차 8.5%, 2년차 8.0%
   margin: 1~2년차 컨센서스 15.3%, 15.9% 고정 → 목표 16%(3년차, 덮어쓰기) → 장기 수렴 10%
   s2c: TTM 매출 ÷ 투하자본(평균 근사) 3.42 → 덮어쓰기 3.0
-  range: 컨센서스 최저·최고 추정 → 1년차 성장 -11.7%~28.8%
-  probs: '데이터 묶음 지정 {''bear'': 0.3, ''base'': 0.5, ''bull'': 0.2}'
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -11.7%~28.8%
+  probs: '근거 계산 {''bear'': 0.35, ''base'': 0.25, ''bull'': 0.4} — 다음 해 매출 성장 분포로 계산
+    — 약세 -1.6% 아래·강세 +18.7% 위 확률. 내부 관점(컨센서스 +8.5%, σ 35.9%: 범위 40.5% ÷ d2(3) × 1.5)
+    70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
   overrides: '장기 이익률 10%(lr): 3Q 영업이익률 20%는 데이터센터 믹스 정점 — 엔진·발전기 동종 GAAP 6~13%로 수렴(근거
     약함) / 매출÷투하자본 3.0: TTM 3.4 근처(조립 중심 사업)'
   shares: 완전 희석 = 기본 0.023065(2026-10-29) + 옵션·RSU·워런트·전환 0.0000 — 3Q 10-Q 희석 가중 주식
     23,075천 − 기본 23,064천 = 11천 주
 notes:
-- 자동 생성(build_drivers) 2026-11-07 — 데이터 묶음 2026-11-06
-- '어닝콜 위험: Weichai 46%·이사회 과반 지배'
-- '어닝콜 위험: 고객 집중(3분기 22·13·12%)'
-- '어닝콜 위험: 데이터센터 주문 시점에 따른 분기 변동'
+- 자동 생성(build_drivers) 2026-12-02 — 데이터 묶음 2026-12-01
+- '어닝콜 위험: Weichai 46%·이사회 과반 지배, 협력 계약 2026-03-20 만료 후 갱신 협상 중'
+- '어닝콜 위험: CFO 사임(11/27)·이사회 의장 사임(12/1) — 임시 CFO 체제'
+- '어닝콜 위험: 증권 집단소송·주주 대표소송 계류'
 evidence:
 - PSI 3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1137091/000162828026071065/psix-20260930.htm
-- PSI 3Q26 실적 보도자료 https://www.globenewswire.com/news-release/2026/11/05/3397148/17954/en/power-solutions-international-announces-third-quarter-2026-financial-results.html
-- Fiscal.ai 추정·재무·세그먼트 2026-11-07
-- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
+- PSI 3Q26 실적 8-K(Item 2.02, 2026-11-05) https://www.sec.gov/Archives/edgar/data/1137091/000162828026071095/psix-20261105.htm
+- PSI FY2025 10-K https://www.sec.gov/Archives/edgar/data/1137091/000162828026013207/psix-20251231.htm
+- PSI 8-K 2026-11-10 HD건설기계 공급 계약 수정 https://www.sec.gov/Archives/edgar/data/1137091/000119312526454122/d165124d8k.htm
+- PSI 8-K 2026-11-06 CFO 사임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526451805/d43947d8k.htm
+- PSI 8-K 2026-11-19 임시 CFO 선임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526468525/d163385d8k.htm
+- PSI 8-K 2026-12-01 이사회 의장 사임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526483015/d187263d8k.htm
+- PSI 8-K 2026-07-27 CEO 선임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526318071/d138423d8k.htm
+- PSI 8-K 2026-05-13 전 CEO 사임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526221562/d113596d8k.htm
+- PSI 3Q26·2Q26 어닝콜 전문(Fiscal.ai company_ir_events_transcript, 2026-12-02 조회)
+- Fiscal.ai company_estimates·표준화 재무(2026-12-02) — Data provided by Zacks Investment
+  Research, Inc., www.zacksdata.com
+- Easyconomics(yfinance) company_profile·company_price_history 2026-12-02

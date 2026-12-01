@@ -2,7 +2,7 @@
  "id": "us-psix",
  "name": "Power Solutions International",
  "ticker": "PSIX",
- "as_of": "2026-11-06",
+ "as_of": "2026-12-01",
  "unit": "B$",
  "industry": "electrical_equipment",
  "region_mix": {
@@ -10,12 +10,12 @@
  },
  "tax": 0.21,
  "profile": {
-  "price": 39.16,
+  "price": 40.34,
   "shares_basic": 0.023065,
   "shares_date": "2026-10-29",
   "cash": 0.072,
   "debt": 0.0361,
-  "source": "가격 2026-11-06 종가 $39.16 · 주식 수 23,065,450(2026-10-29, 3Q 10-Q 표지) · 현금 $72.0M(제한 현금 $4.5M 별도)·차입 단기 $0.25M + 유동 $0.015M + 장기 $35.9M(10-Q 2026-09-30, 리스 $61.9M 제외)"
+  "source": "가격 2026-12-01 종가 $40.34(Easyconomics 일봉, Fiscal.ai $40.35 대조) · 주식 수 23,065,450(2026-10-29, 3Q 10-Q 표지) · 현금 $72.0M(제한 현금 $4.5M 별도)·차입 단기 $0.25M + 유동 $0.015M + 장기 $35.9M(10-Q 2026-09-30, 리스 $61.9M 제외)"
  },
  "dilution": {
   "potential_total": 1.1e-05,
@@ -26,11 +26,13 @@
   "rev_ttm": 0.6744,
   "ebit_ttm": 0.1004,
   "invested_capital": 0.1972,
-  "capex_ttm": 0.015,
+  "capex_ttm": 0.0083,
   "da_ttm": 0.0064,
   "sbc_ttm": 0.001,
   "basis": "GAAP",
-  "note": "TTM = 4Q25~3Q26 4개 분기 합(Fiscal.ai 표준화 손익, 10-Q 대조). 2Q26에 관세 환급 $22.7M(일회성, IEEPA 판결)이 들어 있다. 투하자본 = 자기자본 $233.0M + 차입 $36.1M − 현금 $72.0M. CAPEX는 유형자산 증가($23.0M → $33.5M, 인수 포함)로 본 추정"
+  "note": "TTM = 4Q25~3Q26 4개 분기 합(Fiscal.ai 표준화 손익, 10-Q 대조). 3Q26 매출원가에 관세 환급 $3.8M(일회성) 차감이 들어 있다 — 2Q에 받은 환급 $22.7M 중 $18.9M는 고객에게 돌려줄 몫이라 손익에 잡히지 않았다(3Q 10-Q). 설비투자 TTM $8.3M·인수 지출 $11.9M(MTL)·연구개발 $19.5M. 투하자본 = 자기자본 $233.0M + 차입 $36.1M − 현금 $72.0M",
+  "acq_ttm": 0.0119,
+  "rnd_ttm": 0.0195
  },
  "consensus": {
   "rev": {
@@ -53,7 +55,7 @@
    "FY2027": 0.89,
    "FY2028": 1.02
   },
-  "source": "Fiscal.ai company_estimates(자체 추정, 애널리스트 3명) 2026-11-07. 이익률 = 조정 EBITDA 추정 − 감가상각 약 1%p(추정). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+  "source": "Fiscal.ai company_estimates(자체 추정, 애널리스트 3명) 2026-12-02 조회 — 11/6 이후 변동 없음. 이익률 = 조정 EBITDA 추정 − 감가상각 약 1%p(추정). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
   "eps_history": {
    "basis": null,
    "updated_at": null,
@@ -232,27 +234,28 @@
   },
   "revisions": {
    "from_date": "2026-08-06",
-   "to_date": "2026-11-07",
+   "to_date": "2026-12-01",
    "from_label": "2Q 실적 직후",
    "source": "추정 이력 없음 — 3명 커버리지. 리비전은 확인하지 못했다",
    "rows": []
   },
   "price_window": {
    "from": 49.43,
-   "to": 39.16,
-   "note": "3Q 실적 전 11/3 종가 → 11/6 종가"
+   "to": 40.34,
+   "note": "3Q 실적 전 11/3 종가 → 12/1 종가"
   },
   "ratings": {
-   "strong_buy": 0,
-   "buy": 3,
+   "strong_buy": 3,
+   "buy": 0,
    "hold": 0,
    "sell": 0,
    "strong_sell": 0,
-   "as_of": "2026-11-07",
-   "source": "yfinance",
-   "target_mean": 72.79,
-   "target_high": 85,
-   "target_low": 63.37
+   "as_of": "2026-12-01",
+   "source": "Zacks(Fiscal.ai company_analyst_ratings) 의견 3명 · 목표가 평균 $82.63(중앙 $85, $70~$92.9, 11/16 기준) / yfinance(Easyconomics) 평균 $72.79($63.37~$85)",
+   "target_mean": 77.71,
+   "target_high": 92.9,
+   "target_low": 63.37,
+   "target_note": "두 원천 평균($82.63·$72.79)의 중간값 — 표본 3명"
   }
  },
  "guidance": {
@@ -262,20 +265,26 @@
   ],
   "rev_basis": "gaap",
   "margin_basis": "non_gaap",
-  "rev_fy0_note": "회사는 수치 가이던스를 내지 않는다 — 9개월 실적 $483.2M + 4Q 컨센서스 $207.8M(Chiip 계산)",
+  "rev_fy0_note": "회사는 수치 가이던스를 내지 않는다 — 9개월 실적 $483.2M + 4Q 컨센서스 $207.8M(계산). 회사 방향 가이던스는 '2026년 하반기 매출이 2025년 하반기($395.1M)를 넘는다' — 4Q 내재 하한 $193.0M, 연간 하한 $676.2M(계산)",
   "source": "3Q26 실적 보도자료 2026-11-05 https://www.globenewswire.com/news-release/2026/11/05/3397148/17954/en/power-solutions-international-announces-third-quarter-2026-financial-results.html — 수치 가이던스 없음",
   "next": {
    "period": "4Q26",
    "rev_cons": 207.8,
    "unit": "$M",
    "note": "회사 수치 가이던스 없음"
-  }
+  },
+  "qualitative": [
+   "2H26 매출 > 2H25(2Q 콜의 '비슷한 수준'에서 상향)",
+   "4Q 매출총이익률은 3Q 29.7%보다 낮다 — 관세 환급 188bp 소멸 + 믹스 악화",
+   "4Q 일부 납품이 자재 수급 제약을 받는다",
+   "2027년 전망은 4Q 실적 때 제시"
+  ]
  },
  "call": {
   "date": "2026-11-05",
   "prev_date": "2026-08-06",
   "tone": "flat",
-  "tone_score": "미확인",
+  "tone_score": "하반기 매출 전망 상향 / 4Q 이익률 하락 예고 — 엇갈림",
   "guidance_direction": "none",
   "kpis": {
    "rev_3q_m": 202.1,
@@ -284,29 +293,40 @@
    "gm_3q": 0.297,
    "op_income_3q_m": 40.9,
    "net_income_3q_m": 29.9,
-   "eps_3q": 1.3
+   "eps_3q": 1.3,
+   "gm_3q_ex_refund": 0.278,
+   "ebitda_3q_m": 42.8,
+   "tariff_refund_3q_m": 3.8
   },
   "guidance_changes": [
-   "수치 가이던스 없음"
+   "수치 가이던스 없음",
+   "하반기 매출: 2Q 콜 '2H25와 비슷' → 3Q 콜 '2H25($395.1M) 초과'",
+   "4Q 매출총이익률: 3Q보다 하락(환급 소멸 188bp + 불리한 믹스)"
   ],
   "new_topics": [
-   "전력 시스템 매출 $163.1M(2Q $122.3M) — 데이터센터·석유가스 제품 믹스",
-   "HSBC $220M 회전 신용(2029-09 만기)로 차입 구조 교체",
-   "위스콘신(Darien·Beloit) 증설 램프 비용",
-   "철강 부품 제작 회사 인수(수직 계열화)"
+   "Power Boost 2030(PSI 2.0) — 산업·석유가스 중심에서 데이터센터 전력까지 넓히는 중기 전략, 2027년 공개",
+   "4Q 일부 납품에 자재 수급 제약",
+   "데이터센터 제품은 석유가스 제품보다 매출총이익률이 낮다",
+   "천연가스 발전기(주전원·브리지 전원) 개발에 엔지니어링 자원 집중",
+   "신임 CEO가 생산 거점 5곳과 핵심 고객 5곳 방문",
+   "HSBC $220M 회전 신용(2029-09 만기)",
+   "관세 환급 $3.8M을 3Q 매출원가에서 차감(EBITDA $42.8M에 포함)"
   ],
   "dropped_topics": [
-   "2Q 관세 환급 $22.7M — 3Q에는 없음"
+   "2Q 콜의 '하반기 매출은 2H25와 비슷' 표현 — '초과'로 바뀜"
   ],
   "analyst_focus": [
-   "Craig-Hallum — 천연가스 발전 전환 속도(직전 콜)"
+   "위스콘신 인클로저 사업의 추가 캐파 필요 여부",
+   "디젤에서 천연가스 발전기로의 전환 속도",
+   "4Q 데이터센터 제품 출하"
   ],
   "risks": [
-   "Weichai 46%·이사회 과반 지배",
+   "Weichai 46%·이사회 과반 지배, 협력 계약 2026-03-20 만료 후 갱신 협상 중",
+   "CFO 사임(11/27)·이사회 의장 사임(12/1) — 임시 CFO 체제",
+   "증권 집단소송·주주 대표소송 계류",
    "고객 집중(3분기 22·13·12%)",
-   "데이터센터 주문 시점에 따른 분기 변동",
-   "공급사 A 매입 28%",
-   "관세 환급 일회성"
+   "4Q 자재 수급 제약과 이익률 하락 예고",
+   "석유가스 수요 약세 지속"
   ],
   "deltas": [
    {
@@ -317,28 +337,6 @@
     "driver": "rev0",
     "shift": 0.03,
     "label": "전력 시스템 +33%",
-    "confidence": 1.0,
-    "source": "3Q 10-Q"
-   },
-   {
-    "item": "매출총이익률",
-    "kind": "업데이트",
-    "prev": "2Q 27.1%(관세 환급 포함)",
-    "now": "3Q 29.7%",
-    "driver": "margin_m0",
-    "shift": 0.01,
-    "label": "GM 29.7%",
-    "confidence": 1.0,
-    "source": "3Q 10-Q"
-   },
-   {
-    "item": "관세 환급",
-    "kind": "부정",
-    "prev": "2Q $22.7M 일회성",
-    "now": "3Q 없음",
-    "driver": "margin_target",
-    "shift": -0.005,
-    "label": "관세 환급 소멸",
     "confidence": 1.0,
     "source": "3Q 10-Q"
    },
@@ -363,9 +361,70 @@
     "label": "위스콘신 증설",
     "confidence": 0.8,
     "source": "3Q 10-Q 위험 문구"
+   },
+   {
+    "item": "매출총이익률",
+    "kind": "업데이트",
+    "prev": "2Q 27.1%",
+    "now": "3Q 29.7%(관세 환급 188bp 포함, 제외 27.8%)",
+    "driver": "margin_m0",
+    "shift": 0.005,
+    "label": "GM 29.7%",
+    "confidence": 1.0,
+    "source": "3Q 콜·10-Q"
+   },
+   {
+    "item": "하반기 매출 전망",
+    "kind": "업데이트",
+    "prev": "2Q 콜: 2H26은 2H25와 비슷",
+    "now": "3Q 콜: 2H26이 2H25($395.1M)를 넘는다",
+    "driver": "rev0",
+    "shift": 0.01,
+    "label": "하반기 전망 상향",
+    "confidence": 0.8,
+    "source": "3Q 콜"
+   },
+   {
+    "item": "4Q 매출총이익률",
+    "kind": "부정",
+    "prev": "전망 없음",
+    "now": "3Q보다 하락 — 환급 소멸 188bp + 믹스",
+    "driver": "margin_m0",
+    "shift": -0.01,
+    "label": "4Q GM 하락 예고",
+    "confidence": 0.8,
+    "source": "3Q 콜"
+   },
+   {
+    "item": "자재 수급 제약",
+    "kind": "부정",
+    "prev": "공급망 요인(일반 문구)",
+    "now": "4Q 일부 납품에 자재 수급 제약",
+    "driver": "rev0",
+    "shift": -0.01,
+    "label": "4Q 자재 제약",
+    "confidence": 0.5,
+    "source": "3Q 콜"
+   },
+   {
+    "item": "천연가스 엔진 물량",
+    "kind": "신규",
+    "prev": "연간 예측 조항(2024-09 부속 합의)",
+    "now": "HD건설기계와 2027~28 GV22TI 롱블록 약 $121.9M, 단가 고정(콜 뒤 11/9 계약)",
+    "driver": "growth_start",
+    "shift": 0.01,
+    "label": "가스엔진 $122M 확보",
+    "confidence": 0.5,
+    "source": "8-K 2026-11-10"
    }
   ],
-  "source": "3Q26 10-Q·실적 보도자료(2026-11-05). 이번 회차는 어닝콜 전문을 확보하지 못했다 — 콜 질의응답은 미확인"
+  "source": "3Q26 어닝콜(2026-11-05)·2Q26 어닝콜(2026-08-06) 전문, 3Q26 10-Q·실적 보도자료",
+  "script": {
+   "kind": "전문",
+   "source": "https://api.fiscal.ai/v1/company/ir-events/transcript/q3-2026?companyKey=NASDAQ_PSIX",
+   "date": "2026-11-05",
+   "via": "fiscal"
+  }
  },
  "overrides": {
   "margin_base": {
@@ -376,21 +435,29 @@
  },
  "sources": [
   "PSI 3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1137091/000162828026071065/psix-20260930.htm",
-  "PSI 3Q26 실적 보도자료 https://www.globenewswire.com/news-release/2026/11/05/3397148/17954/en/power-solutions-international-announces-third-quarter-2026-financial-results.html",
-  "Fiscal.ai 추정·재무·세그먼트 2026-11-07",
-  "Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+  "PSI 3Q26 실적 8-K(Item 2.02, 2026-11-05) https://www.sec.gov/Archives/edgar/data/1137091/000162828026071095/psix-20261105.htm",
+  "PSI FY2025 10-K https://www.sec.gov/Archives/edgar/data/1137091/000162828026013207/psix-20251231.htm",
+  "PSI 8-K 2026-11-10 HD건설기계 공급 계약 수정 https://www.sec.gov/Archives/edgar/data/1137091/000119312526454122/d165124d8k.htm",
+  "PSI 8-K 2026-11-06 CFO 사임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526451805/d43947d8k.htm",
+  "PSI 8-K 2026-11-19 임시 CFO 선임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526468525/d163385d8k.htm",
+  "PSI 8-K 2026-12-01 이사회 의장 사임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526483015/d187263d8k.htm",
+  "PSI 8-K 2026-07-27 CEO 선임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526318071/d138423d8k.htm",
+  "PSI 8-K 2026-05-13 전 CEO 사임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526221562/d113596d8k.htm",
+  "PSI 3Q26·2Q26 어닝콜 전문(Fiscal.ai company_ir_events_transcript, 2026-12-02 조회)",
+  "Fiscal.ai company_estimates·표준화 재무(2026-12-02) — Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+  "Easyconomics(yfinance) company_profile·company_price_history 2026-12-02"
  ],
  "raw": {
-  "retrieved_at": "2026-11-08T00:20:00+09:00",
+  "retrieved_at": "2026-12-02T06:30:00+09:00",
   "fiscal_key": "NASDAQ_PSIX",
   "shares_cover_implied": 0.023065,
   "fiscal_profile": {
-   "price": 39.16,
-   "market_cap": 0.9032,
+   "price": 40.34,
+   "market_cap": 0.9305,
    "total_cash": 0.072,
    "total_debt": 0.0361,
    "balance_date": "2026-09-30",
-   "source": "Easyconomics(yfinance) company_profile 2026-11-07(시가총액), 현금·차입은 10-Q(리스 제외)"
+   "source": "Easyconomics(yfinance) company_profile 2026-12-02 조회(시가총액 $930.5M) · Fiscal.ai calculated_market_cap $930.7M($40.35) 대조, 현금·차입은 10-Q(리스 제외)"
   },
   "quarters_gaap": {
    "rev": {
@@ -428,15 +495,27 @@
     "F": 0.13,
     "C": 0.12
    },
-   "supplier_a": 0.28,
+   "supplier_a": "3Q26 10% 미만(3Q25 28%, 9M25 23%)",
    "tariff_refund_2q": 0.0227,
-   "url": "https://www.sec.gov/Archives/edgar/data/1137091/000162828026071065/psix-20260930.htm"
+   "url": "https://www.sec.gov/Archives/edgar/data/1137091/000162828026071065/psix-20260930.htm",
+   "customers_9m": {
+    "B": 0.19,
+    "C": 0.18
+   },
+   "tariff_refund_recognized_3q": 0.0038,
+   "tariff_refund_to_customers": 0.0189,
+   "weichai_collaboration": "협력 계약 2026-03-20 만료 — 갱신 협상 중",
+   "rpo": 0.0018,
+   "mtl_price": 0.0111,
+   "litigation": "증권 집단소송(추정)·주주 대표소송 계류"
+  },
+  "cashflow_ttm_3q26": {
+   "ocf": 0.112,
+   "capex": 0.0083,
+   "acquisitions": 0.0119,
+   "rnd": 0.0195,
+   "source": "Fiscal.ai 표준화 현금흐름표·손익(4Q25~3Q26 합), 2026-12-02"
   }
- },
- "scenario_probs": {
-  "bear": 0.3,
-  "base": 0.5,
-  "bull": 0.2
  },
  "quarters_hist": {
   "source": "Fiscal.ai company_financials_standardized",
@@ -887,186 +966,290 @@
  },
  "peers": [
   {
-   "name": "Caterpillar",
-   "ticker": "CAT",
-   "mcap": 255.63,
-   "rev": 77.773,
-   "ebit_margin": 0.191,
-   "growth": 0.078,
-   "cash": 7.929,
-   "debt": 45.201,
-   "pb": 11.9,
-   "goodwill": 5.905,
-   "pe_fwd": 19.51,
-   "ev_ebitda_fwd": 14.97,
-   "hist_q": [
-    {
-     "date": "2025-12-31",
-     "pe_fwd": 27.36,
-     "ev_ebitda_fwd": 20.82
-    },
-    {
-     "date": "2026-03-31",
-     "pe_fwd": 29.41,
-     "ev_ebitda_fwd": 22.15
-    },
-    {
-     "date": "2026-06-30",
-     "pe_fwd": 39.46,
-     "ev_ebitda_fwd": 29.79
-    },
-    {
-     "date": "2026-09-30",
-     "pe_fwd": 26.46,
-     "ev_ebitda_fwd": 20.55
-    }
-   ],
-   "pe_fwd2": 16.66,
-   "ev_ebitda_fwd2": 13.89,
-   "pe_fwd3": 14.71,
-   "ev_ebitda_fwd3": 12.92,
-   "ntm_ebit_margin": 0.1987,
-   "ntm_growth": 0.0775
-  },
-  {
-   "name": "Cummins",
-   "ticker": "CMI",
-   "mcap": 61.66,
-   "rev": 35.829,
-   "ebit_margin": 0.1252,
-   "growth": 0.093,
-   "cash": 4.185,
-   "debt": 7.519,
-   "pb": 4.3,
-   "goodwill": 2.221,
-   "pe_fwd": 14.59,
-   "ev_ebitda_fwd": 10.01,
-   "hist_q": [
-    {
-     "date": "2025-12-31",
-     "pe_fwd": 19.74,
-     "ev_ebitda_fwd": 11.86
-    },
-    {
-     "date": "2026-03-31",
-     "pe_fwd": 19.79,
-     "ev_ebitda_fwd": 11.99
-    },
-    {
-     "date": "2026-06-30",
-     "pe_fwd": 22.95,
-     "ev_ebitda_fwd": 14.47
-    },
-    {
-     "date": "2026-09-30",
-     "pe_fwd": 15.17,
-     "ev_ebitda_fwd": 9.75
-    }
-   ],
-   "pe_fwd2": 13.26,
-   "ev_ebitda_fwd2": 8.85,
-   "pe_fwd3": 11.27,
-   "ev_ebitda_fwd3": 7.92,
-   "ntm_ebit_margin": 0.1472,
-   "ntm_growth": 0.0931
-  },
-  {
-   "name": "GE Vernova",
-   "ticker": "GEV",
-   "mcap": 204.89,
-   "rev": 44.041,
-   "ebit_margin": 0.0642,
-   "growth": 0.19,
-   "cash": 16.764,
-   "debt": 2.795,
-   "pb": 16.34,
-   "goodwill": 9.609,
-   "pe_fwd": 37.46,
-   "ev_ebitda_fwd": 23.56,
-   "hist_q": [
-    {
-     "date": "2025-12-31",
-     "pe_fwd": 48.26,
-     "ev_ebitda_fwd": null
-    },
-    {
-     "date": "2026-03-31",
-     "pe_fwd": 55.21,
-     "ev_ebitda_fwd": null
-    },
-    {
-     "date": "2026-06-30",
-     "pe_fwd": 56.73,
-     "ev_ebitda_fwd": 35.85
-    },
-    {
-     "date": "2026-09-30",
-     "pe_fwd": 41.93,
-     "ev_ebitda_fwd": 25.78
-    }
-   ],
-   "pe_fwd2": 30.68,
-   "ev_ebitda_fwd2": 19.89,
-   "pe_fwd3": 23.88,
-   "ev_ebitda_fwd3": 15.69,
-   "ntm_ebit_margin": 0.1326,
-   "ntm_growth": 0.1901
-  },
-  {
    "name": "Generac",
    "ticker": "GNRC",
-   "mcap": 10.43,
+   "key": "NYSE_GNRC",
+   "mcap": 13.602,
    "rev": 4.619,
-   "ebit_margin": 0.1037,
+   "ebit_margin": 0.159,
    "growth": 0.341,
    "cash": 0.394,
    "debt": 1.334,
-   "pb": 3.46,
+   "pb": 4.52,
    "goodwill": 1.649,
-   "pe_fwd": 13.09,
-   "ev_ebitda_fwd": 9.62,
+   "intangibles": 0.673,
+   "pe_fwd": 17.07,
+   "ev_ebitda_fwd": 12.26,
    "hist_q": [
     {
      "date": "2025-12-31",
      "pe_fwd": 16.49,
-     "ev_ebitda_fwd": 10.44
+     "ev_ebitda_fwd": 10.44,
+     "pe_ttm": 50.7
     },
     {
      "date": "2026-03-31",
      "pe_fwd": 22.57,
-     "ev_ebitda_fwd": 13.55
+     "ev_ebitda_fwd": 13.55,
+     "pe_ttm": 61.23
     },
     {
      "date": "2026-06-30",
      "pe_fwd": 31.57,
-     "ev_ebitda_fwd": 18.96
+     "ev_ebitda_fwd": 18.96,
+     "pe_ttm": 67.47
     },
     {
      "date": "2026-09-30",
      "pe_fwd": 19.24,
-     "ev_ebitda_fwd": 12.08
+     "ev_ebitda_fwd": 12.08,
+     "pe_ttm": 40.98
     }
    ],
-   "pe_fwd2": 8.33,
-   "ev_ebitda_fwd2": 6.59,
-   "pe_fwd3": 6.98,
-   "ev_ebitda_fwd3": 5.69,
+   "pe_fwd2": 10.86,
+   "ev_ebitda_fwd2": 8.4,
+   "pe_fwd3": 9.1,
+   "ev_ebitda_fwd3": 7.25,
    "ntm_ebit_margin": 0.1593,
    "ntm_growth": 0.3407
+  },
+  {
+   "name": "Cummins",
+   "ticker": "CMI",
+   "key": "NYSE_CMI",
+   "mcap": 62.505,
+   "rev": 35.829,
+   "ebit_margin": 0.147,
+   "growth": 0.093,
+   "cash": 4.185,
+   "debt": 7.519,
+   "pb": 4.69,
+   "goodwill": 2.221,
+   "intangibles": 2.012,
+   "pe_fwd": 14.79,
+   "ev_ebitda_fwd": 10.14,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 19.74,
+     "ev_ebitda_fwd": 11.86,
+     "pe_ttm": 24.9
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 19.79,
+     "ev_ebitda_fwd": 11.99,
+     "pe_ttm": 27.92
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 22.95,
+     "ev_ebitda_fwd": 14.47,
+     "pe_ttm": 36.44
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 15.17,
+     "ev_ebitda_fwd": 9.75,
+     "pe_ttm": 21.56
+    }
+   ],
+   "pe_fwd2": 13.44,
+   "ev_ebitda_fwd2": 8.97,
+   "pe_fwd3": 11.43,
+   "ev_ebitda_fwd3": 8.02,
+   "ntm_ebit_margin": 0.1472,
+   "ntm_growth": 0.0931
+  },
+  {
+   "name": "Preformed Line Products",
+   "ticker": "PLPC",
+   "key": "NASDAQ_PLPC",
+   "mcap": 1.434,
+   "rev": 0.772,
+   "ebit_margin": 0.116,
+   "growth": 0.1,
+   "cash": 0.099,
+   "debt": 0.056,
+   "pb": 2.8,
+   "goodwill": 0.036,
+   "intangibles": 0.009,
+   "pe_fwd": 20.07,
+   "ev_ebitda_fwd": 11.28,
+   "pe_fwd2": 18.04,
+   "ev_ebitda_fwd2": 10.16,
+   "pe_fwd3": 16.23,
+   "ev_ebitda_fwd3": 9.28,
+   "ntm_ebit_margin": 0.1165,
+   "ntm_growth": 0.0998,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 28.95
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 38.96
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 46.23
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 34.19
+    }
+   ]
+  },
+  {
+   "name": "Powell Industries",
+   "ticker": "POWL",
+   "key": "NASDAQ_POWL",
+   "mcap": 6.653,
+   "rev": 1.256,
+   "ebit_margin": 0.224,
+   "growth": 0.274,
+   "cash": 0.861,
+   "debt": 0.0,
+   "pb": 7.95,
+   "goodwill": 0.006,
+   "intangibles": 0.005,
+   "pe_fwd": 22.38,
+   "ev_ebitda_fwd": 15.79,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 6.7,
+     "ev_ebitda_fwd": 13.87,
+     "pe_ttm": 20.7
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 10.58,
+     "ev_ebitda_fwd": 23.01,
+     "pe_ttm": 35.27
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 46.87,
+     "ev_ebitda_fwd": 34.9,
+     "pe_ttm": 54.93
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 28.23,
+     "ev_ebitda_fwd": 20.05,
+     "pe_ttm": 30.54
+    }
+   ],
+   "pe_fwd2": 19.96,
+   "ev_ebitda_fwd2": 14.31,
+   "pe_fwd3": 18.31,
+   "ev_ebitda_fwd3": 13.41,
+   "ntm_ebit_margin": 0.2239,
+   "ntm_growth": 0.2736
+  },
+  {
+   "name": "Allient",
+   "ticker": "ALNT",
+   "key": "NASDAQ_ALNT",
+   "mcap": 1.418,
+   "rev": 0.6,
+   "ebit_margin": 0.12,
+   "growth": 0.126,
+   "cash": 0.04,
+   "debt": 0.173,
+   "pb": 4.33,
+   "goodwill": 0.133,
+   "intangibles": 0.078,
+   "pe_fwd": 21.38,
+   "ev_ebitda_fwd": 14.85,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 20.36,
+     "ev_ebitda_fwd": 13.28,
+     "pe_ttm": 40.72
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 21.75,
+     "ev_ebitda_fwd": 13.71,
+     "pe_ttm": 41.32
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 36.98,
+     "ev_ebitda_fwd": 22.16,
+     "pe_ttm": 60.55
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 35.62,
+     "ev_ebitda_fwd": 21.83,
+     "pe_ttm": 50.27
+    }
+   ],
+   "pe_fwd2": null,
+   "ev_ebitda_fwd2": 13.33,
+   "pe_fwd3": null,
+   "ev_ebitda_fwd3": 12.5,
+   "ntm_ebit_margin": 0.1198,
+   "ntm_growth": 0.1257
+  },
+  {
+   "name": "Enerflex",
+   "ticker": "EFXT",
+   "key": "NYSE_EFXT",
+   "mcap": 2.521,
+   "rev": 2.416,
+   "ebit_margin": 0.118,
+   "growth": 0.12,
+   "cash": 0.227,
+   "debt": 0.539,
+   "pb": 2.07,
+   "goodwill": 0.414,
+   "intangibles": 0.024,
+   "pe_fwd": 11.71,
+   "ev_ebitda_fwd": 6.46,
+   "pe_fwd2": 9.18,
+   "ev_ebitda_fwd2": 5.44,
+   "pe_fwd3": 7.51,
+   "ev_ebitda_fwd3": 4.72,
+   "ntm_ebit_margin": 0.1175,
+   "ntm_growth": 0.12,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 29.67
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 31.22
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 57
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 39.29
+    }
+   ]
   }
  ],
  "peers_basis": "ntm",
- "peers_source": "Fiscal.ai company_estimates·calculated_market_cap·표준화 재무상태표 최근 분기, 2026-11-07. 성장 = 다음 4분기 매출 추정 ÷ TTM − 1 · Cummins·GE Vernova·Generac 이익률은 조정 EBIT 추정이 없어 GAAP 영업이익 TTM ÷ 매출(Fiscal.ai 표준화)",
+ "peers_source": "Fiscal.ai company_estimates·calculated_market_cap·표준화 재무상태표 최근 분기(2026-09-30), 2026-12-02 조회. 성장 = 다음 4분기 매출 추정 ÷ TTM − 1 · 이익률 = 다음 4분기 EBIT 추정 ÷ 매출 추정. 2026-11-07 판의 동종(Caterpillar·Cummins·GE Vernova·Generac)은 시가총액이 14배 이상 커서 규모가 가까운 전력·산업 장비 회사로 바꿨다(Thermon은 추정 자료 없음 — 제외)",
  "multiples_now": {
-  "pe_fwd": 10.31,
-  "ev_ebitda_fwd": 7.37,
-  "pe_fwd2": 9.65,
-  "ev_ebitda_fwd2": 6.92,
-  "pe_fwd3": 8.68,
-  "ev_ebitda_fwd3": 6.27
+  "pe_fwd": 10.62,
+  "ev_ebitda_fwd": 7.59,
+  "pe_fwd2": 9.94,
+  "ev_ebitda_fwd2": 7.12,
+  "pe_fwd3": 8.94,
+  "ev_ebitda_fwd3": 6.46
  },
  "forward": {
-  "as_of": "2026-11-06",
+  "as_of": "2026-12-01",
   "ntm": {
    "eps": 3.8,
    "ebitda": 127480000,
@@ -1094,80 +1277,143 @@
    "pe_fwd": "fiscal",
    "ev_ebitda_fwd": "fiscal"
   },
-  "source": "Fiscal.ai Forward 배수 → Street Forward. Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
  },
  "history": {
   "pe_fwd": [],
-  "ev_ebitda_fwd": []
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-31",
+    "value": 11.57
+   },
+   {
+    "date": "2026-03-31",
+    "value": 13.71
+   },
+   {
+    "date": "2026-06-30",
+    "value": 13.18
+   },
+   {
+    "date": "2026-09-30",
+    "value": 15.07
+   }
+  ],
+  "pe_ttm_source": null
  },
  "sbc_pct_rev": 0.002,
  "main_metric": "eps",
  "main_metric_why": "회사가 순이익·EPS로 실적을 알리고 감가상각이 작다",
  "multiple_view": {
-  "adj": -0.15,
-  "why": "Weichai가 46%와 이사회 과반을 쥔 지배주주 회사이고, 애널리스트가 3명뿐이며, 고객 3곳이 3분기 매출의 47%라 동종 배수를 다 주지 않는다"
+  "adj": -0.2,
+  "why": "Weichai가 46%와 이사회 과반을 쥐고, 2026년에 CEO 교체(5월 사임·8월 신임)·CFO 사임(11/27)·이사회 의장 사임(12/1)이 이어졌으며, 증권 집단소송이 계류 중이고 애널리스트가 3명뿐이라 동종 배수를 다 주지 않는다. 가스엔진 2027~28 물량 확정은 할인을 일부 줄이는 재료다"
  },
  "next_event": {
   "date": "2027-03-02",
   "tag": "4Q26 실적(날짜 미발표 — 전년 3/2 기준 추정)"
  },
  "moat": {
-  "summary": "해자는 배출가스 인증 엔진·발전 패키지의 맞춤 설계 역량과 Weichai 엔진 조달이다. 둘 다 숫자로 재기 어렵다.",
+  "summary": "해자는 배출가스 인증 엔진·발전 패키지의 맞춤 설계 역량과 엔진 조달선이다. ROIC는 40%로 높지만 조립 중심 사업이라 오래 지킬 장벽인지는 숫자로 확인되지 않는다.",
   "items": [
    {
     "kind": "배출가스 인증·맞춤 패키지",
     "verdict": "보통",
-    "claim": "EPA·CARB 인증 엔진을 OEM 요구에 맞춰 통합한다",
-    "evidence": "10-Q 사업 설명",
-    "quant": "GM 29.7%(3Q)",
+    "claim": "EPA·CARB 인증 엔진을 OEM 요구에 맞춰 통합한다. 인증 뒤에도 분기별 생산 시험과 현장 감사가 따른다",
+    "evidence": "FY25 10-K 사업 설명(인증·사후 시험 의무) https://www.sec.gov/Archives/edgar/data/1137091/000162828026013207/psix-20251231.htm",
+    "quant": "3Q GM 29.7%(환급 제외 27.8%)",
     "falsifier": "대형 엔진사가 같은 맞춤 패키지를 직접 판다"
    },
    {
-    "kind": "Weichai 조달·자본",
+    "kind": "엔진 조달선",
     "verdict": "보통",
-    "claim": "지배주주 Weichai의 엔진과 신용을 쓴다",
-    "evidence": "Weichai 46%·이사회 4석, 공급사 A 매입 28%(10-Q)",
-    "quant": "관계사 매입채무 $18.8M",
-    "falsifier": "미국 규제로 Weichai 관계가 제약된다"
+    "claim": "HD건설기계 22리터 가스엔진 롱블록을 2027~28년 단가 고정으로 확보했고 Weichai 엔진을 북미에 독점 유통한다",
+    "evidence": "8-K 2026-11-10(약 $121.9M, 단가 고정) https://www.sec.gov/Archives/edgar/data/1137091/000119312526454122/d165124d8k.htm · 3Q 10-Q 주석 4",
+    "quant": "2027~28 확정 구매 약 $121.9M",
+    "falsifier": "Weichai 협력 계약 갱신 실패 또는 미국 규제로 조달 제약"
    }
   ]
  },
  "terms": {
-  "Weichai": "중국 엔진 회사 웨이차이동력(PSIX 지배주주)",
   "EPA": "미국 환경보호청",
   "CARB": "캘리포니아 대기자원국",
-  "IEEPA": "국제비상경제권한법(관세 근거 법)",
-  "HSBC": "영국 은행 HSBC",
+  "IEEPA": "국제비상경제권한법, 관세 근거 법",
   "SOFR": "미국 담보부 익일물 금리",
-  "OEM": "주문자 상표 제조사",
-  "GNRC": "미국 Generac",
-  "CMI": "미국 Cummins",
-  "CAT": "미국 Caterpillar",
-  "GEV": "미국 GE Vernova",
-  "Craig-Hallum": "미국 중소형 증권사",
   "Darien": "위스콘신 공장 지역",
   "Beloit": "위스콘신 공장 지역",
-  "GM": "매출총이익률",
-  "GP": "매출총이익",
   "HP": "추세 분리 필터",
-  "Standard Chartered": "영국 은행 스탠다드차타드",
   "PCB": "인쇄회로기판",
-  "GE": "미국 GE(GE Vernova 모회사 계열)"
+  "롱블록": "실린더 블록·헤드·크랭크까지 조립한 엔진 본체",
+  "GV22TI": "22리터 천연가스 엔진 모델",
+  "Power Boost 2030": "회사가 2027년에 공개할 중기 전략",
+  "MTL": "2026년 1월 인수한 철강 부품 제작 회사",
+  "인클로저": "발전기를 감싸는 방음·방수 외함"
  },
  "pipeline": {
-  "none": "개별 수주를 공시하지 않는다. 잔여 이행 의무는 $1.8M로 작다(10-Q) — 단기 주문 사업이다"
+  "none": "개별 수주를 공시하지 않는다. 잔여 이행 의무는 $1.8M(연장 보증)뿐이다(3Q 10-Q) — 단기 주문 사업이다. 2027~28 가스엔진 $121.9M은 회사의 구매 약정이지 수주가 아니다"
  },
  "backlog": {
   "none": "수주잔고를 공시하지 않는다"
  },
  "ma": {
-  "none": "2026년 철강 부품 제작 회사 인수(영업권 $29.8M → $34.9M)는 인수가·시너지를 따로 밝히지 않아 램프 모델을 세우지 않는다"
+  "none": "2026-01-09 철강 부품 제작 회사 MTL을 $11.1M에 인수했다(3Q 10-Q 주석 2). 매출의 2% 미만 규모이고 시너지를 밝히지 않아 램프 모델을 세우지 않는다"
  },
  "pq": {
   "none": "출하 대수·단가를 공시하지 않는다 — 업종 PPI로 대신한다"
  },
  "sync": {
-  "none": "발전기 세트 무역 시계열(HS 8502)이 미국 쪽으로 등록돼 있지 않다"
+  "why": "가스 엔진 발전기 세트(HS 850220)가 주력 제품이다 — 미국 쪽 시계열이 없어 EU 교역을 업황 대용으로 쓴다",
+  "indicators": [
+   {
+    "label": "EU 가스엔진 발전기 수입",
+    "source": "hs",
+    "reporter": "eu",
+    "flow": "import",
+    "hs": "850220",
+    "why": "주력 제품 품목(스파크 점화 엔진 발전기 세트)"
+   },
+   {
+    "label": "EU 디젤 대형 발전기 수입",
+    "source": "hs",
+    "reporter": "eu",
+    "flow": "import",
+    "hs": "850213",
+    "why": "데이터센터 예비 전원 경쟁 품목(375kVA 초과)"
+   },
+   {
+    "label": "미국 변압기 PPI",
+    "source": "ppi",
+    "input": "transformer",
+    "country": "us",
+    "why": "같은 전력 설비 사이클의 가격"
+   }
+  ],
+  "products": [
+   {
+    "name": "데이터센터·대형 발전기(디젤·가스)",
+    "segment": "전력 시스템(발전기·데이터센터)",
+    "hs": "850213",
+    "share": 0.45,
+    "inputs": [
+     "transformer"
+    ],
+    "basis": "발전 세트(375kVA 초과)"
+   },
+   {
+    "name": "가스 발전기",
+    "segment": "전력 시스템(발전기·데이터센터)",
+    "hs": "850220",
+    "share": 0.15,
+    "basis": "불꽃점화 엔진 발전 세트"
+   },
+   {
+    "name": "산업·운송용 엔진",
+    "segment": "산업용 엔진",
+    "hs": "840790",
+    "share": 0.4,
+    "basis": "불꽃점화 피스톤 엔진"
+   }
+  ]
  },
  "segments_hist": {
   "segments": {
@@ -1302,13 +1548,28 @@
  },
  "events": [
   {
+   "date": "2026-12-01",
+   "tag": "이사회 의장(Weichai 지명) 사임 공시, 주가 +12.0%(원인 1차 미확인)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-19",
+   "tag": "임시 CFO 선임 공시(11/28 취임)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-10",
+   "tag": "HD건설기계 가스엔진 2027~28 물량 약 $122M 계약 공시",
+   "kind": "8-K"
+  },
+  {
    "date": "2026-11-06",
-   "tag": "3Q 실적 다음 날 +9.2%",
+   "tag": "3Q 실적 다음 날 +9.2% · CFO 사임 공시",
    "kind": "earnings"
   },
   {
    "date": "2026-11-05",
-   "tag": "3Q 실적 발표, 장중 −9.6%",
+   "tag": "3Q 실적 발표일 −9.6%",
    "kind": "earnings"
   },
   {
@@ -1318,7 +1579,7 @@
   },
   {
    "date": "2026-08-06",
-   "tag": "2Q 실적(관세 환급 포함)",
+   "tag": "2Q 실적",
    "kind": "earnings"
   }
  ],
@@ -1357,12 +1618,26 @@
    "tag": "3Q26 실적, 전력 +33%",
    "q": "3Q26",
    "session": "after"
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "내러티브",
+   "tag": "가스엔진 2027~28 물량 $122M 확정",
+   "q": "",
+   "session": ""
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "내러티브",
+   "tag": "이사회 의장 사임 공시",
+   "q": "",
+   "session": ""
   }
  ],
  "margin": {
   "as_of": "2026-09-30",
   "basis": "GAAP",
-  "summary": "3Q26 매출원가는 매출의 70.3%로 1년 전 76.1%보다 5.8%p 낮다. 전력 시스템(데이터센터·석유가스) 믹스와 가격 덕이다. 판관비는 7.5% → 6.8%다. 2Q에는 관세 환급 $22.7M이 끼어 있어 비교에서 뺐다",
+  "summary": "3Q26 매출원가는 매출의 70.3%로 1년 전 76.1%보다 5.8%p 낮다. 관세 환급 $3.8M(1.9%p)을 빼도 3.9%p 개선이다 — 위스콘신 효율 개선과 믹스 덕이다. 판관비는 7.5% → 6.8%다. 회사는 4Q 매출총이익률이 환급 소멸과 믹스 악화로 3Q보다 낮다고 했다",
   "periods": [
    {
     "period": "3Q25",
@@ -1383,14 +1658,14 @@
   ],
   "costs": [
    {
-    "name": "엔진·엔진 블록(외부 조달, 공급사 A 포함)",
+    "name": "엔진·엔진 블록(외부 조달)",
     "stage": "매출원가",
     "pct_rev": 0.4,
     "prior_pct": 0.44,
     "fixed": 0.0,
     "driver": "엔진 단가·관세",
     "basis": "추정",
-    "source": "10-Q 매출원가 총액 × 공급사 A 매입 28% — 몫 미공시"
+    "source": "10-Q 매출원가 총액 — 몫 미공시(추정)"
    },
    {
     "name": "발전기·교류발전기·전기 부품",
@@ -1540,39 +1815,45 @@
   ]
  },
  "supply": {
-  "as_of": "2026-09-30",
-  "summary": "핵심 투입물은 엔진·엔진 블록이다. 공급사 A 한 곳이 3Q 매입의 28%다(10-Q, 이름 미공시). 관계사(Weichai) 매입채무가 $18.8M다",
+  "as_of": "2026-11-10",
+  "summary": "핵심 투입물은 엔진 롱블록이다. HD건설기계(옛 두산인프라코어)에서 22리터 천연가스 엔진 롱블록을 사고, 2027~28년 물량 약 $121.9M을 단가 고정으로 확정했다(8-K 2026-11-10). 공급사 A는 3Q25 매입의 28%였으나 3Q26에는 10% 아래다(10-Q). Weichai 협력 계약은 2026-03-20에 만료돼 갱신 협상 중이다",
   "links": [
    {
     "item": "엔진·엔진 블록",
     "critical": true,
     "suppliers": [
      {
-      "name": "공급사 A(이름 미공시)",
-      "role": "매입의 28%",
+      "name": "HD건설기계",
+      "role": "GV22TI 22리터 천연가스 엔진 롱블록 — 2027~28 물량 약 $121.9M, 단가 고정, 선급 10%",
       "status": "공시",
-      "source": "3Q 10-Q"
+      "source": "8-K 2026-11-10"
      },
      {
-      "name": "Weichai(관계사)",
-      "role": "엔진·부품",
+      "name": "Weichai 계열사",
+      "role": "엔진·부품(협력 계약 2026-03-20 만료, 갱신 협상 중)",
       "status": "공시",
-      "source": "10-Q 관계사 매입채무"
+      "source": "3Q 10-Q 주석 4"
+     },
+     {
+      "name": "공급사 A",
+      "role": "3Q25 매입의 28% → 3Q26 10% 미만",
+      "status": "공시",
+      "source": "3Q 10-Q"
      }
     ],
-    "qualified": 2,
+    "qualified": 3,
     "capacity": "빠듯",
-    "capacity_basis": "데이터센터 발전기 수요 증가(업계) — 공급사별 여유 미공시",
+    "capacity_basis": "3Q 콜이 4Q 일부 납품의 자재 수급 제약을 밝혔다 — 공급사별 여유 미공시",
     "lead_weeks": "미확인",
     "lead_normal": "미확인",
     "requal_months": 12,
-    "top_share": 0.4,
+    "top_share": "미확인",
     "region_share": 0.6,
     "region": "미국·중국(추정)",
-    "secured": "미확인",
+    "secured": "2027~28 가스엔진 물량 계약(월별 납품 일정, 90% 미만 구매 시 회복 협의)",
     "why": "인증 엔진은 재인증이 길다",
-    "relief": "미확인",
-    "source": "3Q 10-Q"
+    "relief": "가스엔진은 2027~28 물량·단가 확정으로 일부 완화. 4Q 자재 제약은 미해소(3Q 콜)",
+    "source": "3Q 10-Q · 8-K 2026-11-10 · 3Q 콜"
    },
    {
     "item": "교류발전기",
@@ -1604,7 +1885,7 @@
  "capacity": {
   "as_of": "2026-09-30",
   "unit": "분기 매출 $B(명목 캐파 미공시 — 3Q 매출로 대신)",
-  "summary": "회사는 명목 캐파를 밝히지 않는다. 위스콘신(Darien·Beloit) 램프를 진행 중이고 비용·산출이 위험 문구에 있다(10-Q). 유형자산은 $23.0M에서 $33.5M로 늘었다",
+  "summary": "회사는 명목 캐파를 밝히지 않는다. 미국 임차 시설 8곳(약 120만 sq ft) 가운데 생산 거점은 일리노이·위스콘신 5곳이다(3Q 콜). 위스콘신 인클로저 램프는 '계획대로'이고 추가 증설보다 설비 효율 개선이 우선이라고 했다. 유형자산은 $23.0M에서 $33.5M로 늘었다",
   "current": {
    "nameplate": 0.2021,
    "utilization": "미확인",
@@ -1616,18 +1897,30 @@
     "name": "위스콘신 캐파 램프",
     "add": "미확인",
     "stage": "가동",
-    "online": "2026",
+    "online": "2026(램프 중)",
     "capex": "미확인",
-    "blocker": "램프 비용·인력",
-    "source": "3Q 10-Q"
+    "blocker": "램프 비용 지속 — 4Q 매출총이익률에 부담(3Q 콜)",
+    "source": "3Q 콜·10-Q"
    }
   ],
   "capex": [
    {
-    "period": "9M26",
-    "capex": 0.0105,
-    "rev": 0.4832,
-    "kind": "추정"
+    "period": "FY2024",
+    "capex": 0.0046,
+    "rev": 0.476,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2025",
+    "capex": 0.01,
+    "rev": 0.7224,
+    "kind": "실적"
+   },
+   {
+    "period": "TTM 3Q26",
+    "capex": 0.0083,
+    "rev": 0.6744,
+    "kind": "실적"
    },
    {
     "period": "FY2027",
@@ -1636,16 +1929,50 @@
     "kind": "추정"
    }
   ],
-  "capex_source": "9M26 = 유형자산 순증 $10.5M(인수 포함, 근사) · FY2027 = Chiip 추정 — 현금흐름표 CAPEX와 컨센서스는 이번 회차 미확인",
-  "sites_none": "소유·임차 공장(일리노이·위스콘신)이 있으나 이번 회차에 위성 판독 등록을 하지 못했다"
+  "capex_source": "FY2024 $4.6M·FY2025 $10.0M = 10-K 현금흐름표, TTM 3Q26 $8.3M = 분기 현금흐름표 4개 분기 합 · FY2027 = 추정(매출 컨센서스 $750M의 2%)",
+  "sites_none": "소유·임차 공장(일리노이·위스콘신)이 있으나 이번 회차에 위성 판독 등록을 하지 못했다",
+  "facilities": {
+   "count": 8,
+   "count_basis": "FY25 10-K Item 2 — 미국 임차 시설 8곳, 합계 약 120만 sq ft. 3Q 콜은 생산 거점을 5곳이라 했다. 이름을 밝힌 곳은 아래뿐",
+   "source": "https://www.sec.gov/Archives/edgar/data/1137091/000162828026013207/psix-20251231.htm",
+   "items": [
+    {
+     "name": "Wood Dale 본사",
+     "location": "미국 일리노이 Wood Dale(시카고 교외)",
+     "owned": "임차",
+     "use": "본사·제조·조립·엔지니어링",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시(10-K Item 2는 면적·용도만)",
+     "status": "가동"
+    },
+    {
+     "name": "Darien 공장",
+     "location": "미국 위스콘신 Darien",
+     "owned": "임차",
+     "use": "제조·조립·유통",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시(10-K Item 2는 면적·용도만)",
+     "status": "가동"
+    },
+    {
+     "name": "Beloit 공장",
+     "location": "미국 위스콘신 Beloit",
+     "owned": "임차",
+     "use": "제조·조립·유통",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시(10-K Item 2는 면적·용도만)",
+     "status": "가동"
+    }
+   ]
+  }
  },
  "customers": {
   "as_of": "2026-09-30",
   "period": "3Q26",
-  "summary": "10% 넘는 고객 3곳이 3분기 매출의 47%다(B 22%·F 13%·C 12%). 이름은 공시되지 않는다",
+  "summary": "10% 넘는 고객 3곳이 3분기 매출의 47%다(B 22%·F 13%·C 12%). 9개월 누계로는 B 19%·C 18%다. 이름은 공시되지 않는다",
   "items": [
    {
-    "name": "고객 B(이름 미공시)",
+    "name": "고객 B",
     "alias": "Customer B",
     "share": 0.22,
     "prior": 0.18,
@@ -1655,7 +1982,7 @@
     "why": "이름 미공시"
    },
    {
-    "name": "고객 F(이름 미공시)",
+    "name": "고객 F",
     "alias": "Customer F",
     "share": 0.13,
     "prior": 0.17,
@@ -1665,7 +1992,7 @@
     "why": "매출채권의 25%"
    },
    {
-    "name": "고객 C(이름 미공시)",
+    "name": "고객 C",
     "alias": "Customer C",
     "share": 0.12,
     "prior": 0.11,
@@ -1677,29 +2004,51 @@
   ]
  },
  "leaders": {
-  "as_of": "2026-11-07",
-  "summary": "지배주주 Weichai(중국 웨이차이동력)가 46%와 이사회 4석(과반)을 갖는다. 창업자들은 Weichai 안건에 찬성하기로 약정했다(10-Q). 경영진 이름은 이번 회차에 위임장으로 확인하지 못했다",
+  "as_of": "2026-12-01",
+  "summary": "2026년에 경영진이 크게 바뀌었다. CEO가 5/12 사임하고 8/17 새 CEO가 왔으며, CFO는 11/27 사임해 컨설팅사 소속 임시 CFO가 맡았고, Weichai가 지명한 이사회 의장은 12/1 사임했다. 지배주주 Weichai는 46%와 이사 지명권을 갖는다",
   "people": [
    {
-    "name": "미확인",
+    "name": "Nan (Richard) Hu",
     "role": "CEO",
-    "since": "미확인",
-    "profile": "미확인",
-    "business": "미확인",
+    "since": "2026-08-17",
+    "profile": "BorgWarner 터보·열관리 사업 미주 총괄(2020~2026), Delphi Technologies 글로벌 파워트레인 사업 총괄, Eberspächer·Magna Steyr·Magneti Marelli 임원",
+    "business": "자동차 파워트레인 부품 업계 25년",
     "political": "미확인",
     "alumni": "미확인",
     "social": "미확인",
-    "source": "이번 회차 위임장 미확인"
+    "source": "8-K 2026-07-27 https://www.sec.gov/Archives/edgar/data/1137091/000119312526318071/d138423d8k.htm"
+   },
+   {
+    "name": "Robert Losier",
+    "role": "임시 CFO",
+    "since": "2026-11-28",
+    "profile": "Anchor Resource Management 소속 계약직. AlixPartners 디렉터(2009~2022), 구조조정·재무 전환 자문 25년, 공인회계사",
+    "business": "구조조정·턴어라운드 자문",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "8-K 2026-11-19 https://www.sec.gov/Archives/edgar/data/1137091/000119312526468525/d163385d8k.htm"
+   },
+   {
+    "name": "공석",
+    "role": "이사회 의장",
+    "since": "2026-12-01",
+    "profile": "Weichai America가 지명한 Jiwen Zhang 의장이 Weichai America 퇴임과 함께 사임. Weichai가 후임을 지명할 예정",
+    "business": "Weichai 지명 이사",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "8-K 2026-12-01 https://www.sec.gov/Archives/edgar/data/1137091/000119312526483015/d187263d8k.htm"
    }
   ],
   "value": [
    {
     "network": "비즈니스",
-    "link": "Weichai — 지분 46%, 이사 4석, 관계사 매입",
+    "link": "Weichai — 지분 46%, 이사 지명권, 엔진 협력 계약(2026-03-20 만료, 갱신 협상 중)",
     "strength": 5,
     "exposure": 0.6744,
     "basis": "회사 전체 TTM 매출",
-    "evidence": "3Q 10-Q 지배 구조·관계사 거래"
+    "evidence": "3Q 10-Q 주석 4·지배 구조"
    },
    {
     "network": "정계",
@@ -1712,36 +2061,96 @@
   ]
  },
  "social": {
-  "none": "Quantral 미수록 — 이번 회차 미조회"
+  "as_of": "2026-12-01",
+  "summary": "최근 7일 추적 언급이 없다. 2026년 5월 1Q 실적 미달 뒤로 X의 주된 이야기는 'AI 전력 수혜 소형주'에서 '실적 변동과 경영진 불신'으로 바뀌었고, 11/5 콜 뒤에는 4Q 자재 제약 문구가 경고 신호로 돌았다",
+  "narratives": [
+   {
+    "channel": "X",
+    "theme": "실적 변동과 경영진 불신 — 1Q 미달, 실적 전 주가 급락에 대한 의심",
+    "expectation": "하향",
+    "vs_fact": "확인(1Q 매출 −5%·GM 22.9%는 공시와 일치), 정보 유출 의심은 미확인",
+    "share": 0.6
+   },
+   {
+    "channel": "유튜브",
+    "theme": "데이터센터 자가 발전 수요는 유효하지만 이 종목은 보류",
+    "expectation": "혼재",
+    "vs_fact": "확인(회사도 데이터센터 수요 강세·석유가스 약세라고 말함)",
+    "share": 0.3
+   }
+  ],
+  "turn": "2026-05-11 1Q 실적(매출 $128.6M, GM 22.9%) — 기대가 꺾인 시점",
+  "views": [
+   {
+    "side": "새 쟁점",
+    "claim": "3Q 콜의 '4Q 일부 납품이 자재 수급 제약을 받는다'는 문구를 AI 전력 투자 전반의 경고 신호로 읽는다",
+    "basis": "3Q 콜 경영진 발언",
+    "source": "X",
+    "date": "2026-11-05",
+    "check": "확인"
+   },
+   {
+    "side": "약세",
+    "claim": "AI 데이터센터 순풍 이야기만 믿은 사례로 든다 — 1Q 매출 −5%, 순이익 급감, 이익률 하락",
+    "basis": "1Q 실적 발표",
+    "source": "X",
+    "date": "2026-05-11",
+    "check": "확인"
+   },
+   {
+    "side": "약세",
+    "claim": "실적 발표 몇 시간 전 주가가 20% 빠진 것을 두고 정보가 샜다고 의심하고 경영진을 믿지 않는다",
+    "basis": "5/11 장중 급락",
+    "source": "X",
+    "date": "2026-09-09",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "강세",
+    "claim": "데이터센터가 전력망 대신 자가 발전을 늘리는 흐름이 이어져 8월 초 주가가 한 주에 20% 넘게 올랐다고 본다. 다만 보유를 줄일지 저울질한다",
+    "basis": "8월 2Q 실적 뒤 주가",
+    "source": "유튜브",
+    "date": "2026-08-12",
+    "check": "확인"
+   },
+   {
+    "side": "시장과 다른 점",
+    "claim": "커버리지 3곳은 모두 최상위 의견인데 커뮤니티는 손실 경험과 지배구조 불신이 주류다",
+    "basis": "의견 분포와 커뮤니티 글의 방향 차이",
+    "source": "X",
+    "date": "2026-11-05",
+    "check": "확인"
+   }
+  ]
  },
  "narrative": {
-  "as_of": "2026-11-07",
+  "as_of": "2026-12-01",
   "stage": "확산",
   "crowding": "중간",
-  "summary": "'데이터센터 발전기 소형주'가 52주 고점 $106.5를 만들었지만 지금 $39다. 3Q 매출이 +33% QoQ로 돌아섰는데도 시장은 Weichai 지배·고객 집중·커버리지 3명에 할인을 건다",
+  "summary": "'데이터센터 발전기 소형주'가 2/13 종가 $98.77까지 갔지만 지금 $40.34다. 3Q 매출이 +33% QoQ로 돌아섰는데도 시장은 경영진 교체·Weichai 지배·고객 집중·커버리지 3명에 할인을 건다",
   "layers": {
    "sell_side": {
     "metrics": [
      [
       "애널리스트 의견",
-      "3명 — 모두 강력 매수",
+      "3명 — 모두 최상위 의견",
       "커버리지가 얇다",
       "company_analyst_ratings"
      ],
      [
-      "목표가 평균·범위",
-      "$80 ($70~$93)",
-      "현재가 대비 +103% — 기대의 증거일 뿐",
-      "Fiscal.ai"
+      "목표가 평균",
+      "$72.8~$82.6 (범위 $63.4~$92.9)",
+      "현재가 대비 +80~105% — 기대의 증거일 뿐",
+      "컨센서스"
      ]
     ],
-    "read": "표본 3명이라 컨센서스의 정보가 적다"
+    "read": "표본 3명이라 컨센서스의 정보가 적다. 11/6 이후 추정치 변동이 없다"
    },
    "buy_side": {
     "metrics": [
      [
       "기관 보유",
-      "38%",
+      "43%",
       "유통주식의 대부분",
       "yfinance"
      ],
@@ -1756,20 +2165,32 @@
       "63%(yfinance) — 10-Q 기준 Weichai 46%",
       "유통 물량이 적다",
       "yfinance·10-Q"
+     ],
+     [
+      "내부자 장내 매수(12개월)",
+      "0건",
+      "Form 4 9건 중 매수 없음",
+      "SEC Form 4"
      ]
     ],
-    "read": "유통이 적고 공매도가 많아 변동성이 크다"
+    "read": "유통이 적고 공매도가 많아 변동성이 크다. 2025년 8~9월 Weichai 계열과 임원이 $80~$93에서 팔았다(Form 4)"
    },
    "retail": {
     "metrics": [
      [
-      "커뮤니티 수집",
-      "미수집",
-      "이번 회차 미조회",
-      "-"
+      "추적 언급(최근 7일)",
+      "0건",
+      "관심이 식었다",
+      "Quantral"
+     ],
+     [
+      "마지막 언급",
+      "2026-11-05",
+      "3Q 콜의 자재 제약 문구",
+      "Quantral"
      ]
     ],
-    "read": "미확인"
+    "read": "5월 1Q 미달 뒤 약세 글이 주류다"
    },
    "media": {
     "metrics": [
@@ -1777,10 +2198,22 @@
       "3Q 보도자료",
       "매출 $202.1M(+32.5% QoQ)",
       "2026-11-05",
-      "GlobeNewswire"
+      "8-K"
+     ],
+     [
+      "엔진 공급 계약",
+      "2027~28 약 $121.9M",
+      "2026-11-10",
+      "8-K"
+     ],
+     [
+      "경영진 변동",
+      "CFO 사임·의장 사임",
+      "2026-11-06·12-01",
+      "8-K"
      ]
     ],
-    "read": "회사 발표 위주"
+    "read": "회사 공시 위주"
    }
   },
   "factors": [
@@ -1794,14 +2227,29 @@
      "retail": "중"
     },
     "drives": "both",
-    "quant": "전력 시스템 3Q $163.1M(+33% QoQ)",
+    "quant": "전력 시스템 3Q $163.1M(+33% QoQ), 하반기 매출 전망 상향",
     "status": "유지",
     "falsifier": "4Q 전력 시스템 매출 감소(2027-03)",
-    "source": "3Q 10-Q"
+    "source": "3Q 10-Q·3Q 콜"
+   },
+   {
+    "name": "천연가스 발전 전환",
+    "thesis": "증분 수요가 디젤 대기 전원에서 천연가스 주전원·브리지 전원으로 옮겨 간다",
+    "inputs": "성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "22리터 가스엔진 롱블록 2027~28 약 $121.9M 확정",
+    "status": "강화",
+    "falsifier": "2027년 실제 구매가 일정의 90% 미만",
+    "source": "8-K 2026-11-10"
    },
    {
     "name": "이익률 개선",
-    "thesis": "믹스·가격으로 GM이 오른다",
+    "thesis": "위스콘신 효율 개선과 믹스로 GM이 오른다",
     "inputs": "이익률",
     "who": {
      "sell": "중",
@@ -1809,28 +2257,28 @@
      "retail": "약"
     },
     "drives": "revision",
-    "quant": "GM 23.9%(3Q25) → 29.7%(3Q26)",
-    "status": "유지",
-    "falsifier": "GM 25% 아래",
-    "source": "3Q 10-Q"
+    "quant": "GM 23.9%(3Q25) → 29.7%(3Q26, 환급 제외 27.8%)",
+    "status": "약화",
+    "falsifier": "4Q GM 25% 아래",
+    "source": "3Q 콜"
    },
    {
-    "name": "중국 지배주주(약세)",
-    "thesis": "Weichai 지배가 미국 데이터센터 고객·정책에서 할인 요인이다",
+    "name": "경영진 공백·지배구조(약세)",
+    "thesis": "CEO·CFO·의장 교체와 Weichai 지배, 계류 소송이 배수를 누른다",
     "inputs": "할인율",
     "who": {
      "sell": "약",
      "buy": "강",
-     "retail": "중"
+     "retail": "강"
     },
     "drives": "multiple",
-    "quant": "Weichai 46%, 이사 4석",
-    "status": "유지",
-    "falsifier": "지분 매각·지배 구조 변경",
-    "source": "3Q 10-Q"
+    "quant": "Weichai 46%, 2026년 CEO·CFO·의장 교체 3건",
+    "status": "강화",
+    "falsifier": "정식 CFO 선임, 협력 계약 갱신, 소송 종결",
+    "source": "8-K 2026-11-06·11-19·12-01"
    },
    {
-    "name": "고객 집중·변동(약세)",
+    "name": "고객 집중·분기 변동(약세)",
     "thesis": "주문 시점에 따라 분기 매출이 크게 흔들린다",
     "inputs": "배수",
     "who": {
@@ -1839,41 +2287,47 @@
      "retail": "중"
     },
     "drives": "multiple",
-    "quant": "1Q26 매출 $128.6M(−20% 미달) → 3Q $202.1M",
-    "status": "강화",
+    "quant": "1Q26 매출 $128.6M → 3Q $202.1M, 고객 3곳 47%",
+    "status": "유지",
     "falsifier": "4개 분기 연속 컨센서스 상회",
-    "source": "Fiscal.ai·10-Q"
+    "source": "10-Q"
    }
   ],
   "lead": {
-   "summary": "**시장이 산 이야기는 '데이터센터 발전기 수요를 받는 작은 엔진 회사'다.** 3Q 매출 $202.1M(+32.5% QoQ), 전력 시스템 $163.1M, GM 29.7%, EPS $1.30(컨센서스 $0.92~0.96)로 숫자는 다시 좋아졌다. 그런데 주가는 52주 고점 $106.5에서 $39로 −63%이고, 11/4 하루에 −20%였다. 쟁점은 ①Weichai 46%·이사회 과반의 지배 구조 ②고객 3곳 47% 집중과 분기 변동 ③2Q 관세 환급 같은 일회성의 질이다.",
-   "value_story": "값은 전력 시스템 매출 × GM이다. 데이터센터·석유가스 발전 패키지가 전력 시스템의 대부분이고 GM은 믹스로 오른다. 값을 가르는 것은 데이터센터 주문이 분기마다 이어지는지와 지배 구조 할인이 줄어드는지다.",
+   "summary": "**시장이 산 이야기는 '데이터센터 발전기 수요를 받는 작은 엔진 회사'다.** 3Q 매출 $202.1M(+32.5% QoQ), 전력 시스템 $163.1M, GM 29.7%, EPS $1.30(컨센서스 $0.96)로 숫자는 다시 좋아졌고, 회사는 하반기 매출이 전년 하반기를 넘는다고 전망을 올렸다. 그런데 주가는 2/13 종가 고점 $98.77에서 $40.34로 −59%다. 쟁점은 ①1년 사이 CEO·CFO·이사회 의장이 모두 바뀐 경영진 공백과 Weichai 46% 지배 ②고객 3곳 47% 집중과 분기 변동 ③4Q 이익률 하락 예고와 자재 제약이다.",
+   "value_story": "값은 전력 시스템 매출 × GM이다. 데이터센터·석유가스 발전 패키지가 전력 시스템의 대부분인데, 데이터센터 제품은 석유가스 제품보다 GM이 낮다(3Q 콜). 값을 가르는 것은 데이터센터 주문이 분기마다 이어지는지, 석유가스가 돌아오는지, 경영진·지배구조 할인이 줄어드는지다.",
    "premium": {
-    "multiple": "Fwd 1Y P/E 10.3배로 Generac 13.1배·Cummins 14.6배·Caterpillar 19.5배·GE Vernova 37.5배보다 낮다(11/6 종가). Fwd 2Y는 9.7배다.",
-    "eps": "추정 이력이 없어 리비전을 잴 수 없다 — 커버리지 3명"
+    "multiple": "Fwd 1Y P/E 10.6배로 동종 6곳 중앙 18.6배보다 43% 낮다(12/1 종가) — Enerflex 11.7배·Cummins 14.8배·Generac 17.1배·Preformed Line Products 20.1배·Allient 21.4배·Powell 22.4배. Fwd 2Y는 9.9배다.",
+    "eps": "추정 이력이 없어 리비전을 잴 수 없다 — 커버리지 3명. 11/6 이후 추정치 변동 없음"
    },
-   "why_excited": "2025년 데이터센터 발전기 수요로 매출이 크게 늘며 주가가 $106.5까지 갔다. 1Q26 매출이 컨센서스를 20% 밑돌며 식었고, 11/4 AI 전력주 동반 매도 하루 −20%(직접 원인 1차 미확인)가 더해졌다.",
+   "why_excited": "2025년 데이터센터 발전기 수요로 매출이 크게 늘며 2026년 2월 주가가 종가 $98.77까지 갔다. 3/2 4Q 실적 뒤 하루 −29%, 5/11 1Q 매출이 컨센서스를 20% 밑돌고 CEO가 사임하며 식었다. 11월에는 CFO 사임과 AI 전력주 동반 매도가 겹쳐 11/20 종가 $28.27까지 내렸다가 12/1 $40.34로 돌아왔다.",
    "products": [
     {
      "kind": "제품",
      "name": "전력 시스템(발전기·데이터센터)",
      "what": "대기·주전원 발전 패키지, 이동식·고정식 발전기 세트",
      "use": "데이터센터·석유가스·임대·마이크로그리드",
-     "money": "3Q $163.1M(매출 81%)"
+     "money": "3Q $163.1M(매출 81%)",
+     "name_en": "Power systems generator set",
+     "what_en": "Enclosed natural gas and diesel generator set for data center and oilfield power"
     },
     {
      "kind": "제품",
      "name": "산업용 엔진",
      "what": "지게차·작업차·펌프용 인증 엔진",
      "use": "산업 장비 OEM",
-     "money": "3Q $33.7M(17%)"
+     "money": "3Q $33.7M(17%)",
+     "name_en": "Industrial engine",
+     "what_en": "Emission-certified spark-ignited industrial engine for forklifts and industrial equipment"
     },
     {
      "kind": "제품",
      "name": "운송용 엔진",
      "what": "스쿨버스·작업 트럭용 엔진",
      "use": "운송 OEM",
-     "money": "3Q $5.3M(3%)"
+     "money": "3Q $5.3M(3%)",
+     "name_en": "On-road engine",
+     "what_en": "On-road spark-ignited engine for school buses and vocational trucks"
     }
    ],
    "lenses": [
@@ -1887,16 +2341,16 @@
     },
     {
      "lens": "고부가 믹스 확장",
-     "change": "데이터센터 발전 패키지가 GM을 올린다",
-     "evidence": "GM 23.9% → 29.7%",
+     "change": "GM이 올랐지만 데이터센터 제품은 석유가스 제품보다 GM이 낮다 — 데이터센터 비중이 늘수록 믹스는 불리해진다",
+     "evidence": "GM 23.9% → 29.7%(환급 제외 27.8%), 3Q 콜",
      "drives": "revision",
-     "status": "강화",
+     "status": "약화",
      "falsifier": "GM 25% 아래"
     },
     {
      "lens": "기술 혁신",
-     "change": "해당 없음(인증 엔진 통합 회사 — 새 기술 공시 없음)",
-     "evidence": "10-Q",
+     "change": "천연가스 발전기(주전원·브리지 전원) 개발에 엔지니어링 자원을 집중한다고 밝혔다 — 제품 출시·성능 공시는 아직 없다",
+     "evidence": "3Q 콜",
      "drives": "multiple",
      "status": "유지",
      "falsifier": "-"
@@ -1911,19 +2365,45 @@
     },
     {
      "lens": "M&A",
-     "change": "철강 부품 제작 회사 인수로 수직 계열화",
-     "evidence": "영업권 $29.8M → $34.9M(10-Q)",
+     "change": "철강 부품 제작 회사 MTL 인수($11.1M, 2026-01-09)로 인클로저를 수직 계열화",
+     "evidence": "3Q 10-Q 주석 2, 영업권 $29.8M → $34.9M",
      "drives": "revision",
      "status": "유지",
      "falsifier": "인수 손상"
     },
     {
-     "lens": "CAPEX 낙수효과",
-     "change": "하이퍼스케일러 데이터센터 투자가 발전기 수요로 온다. 고객 투자를 PSIX 매출로 바로 옮기지 않는다",
-     "evidence": "고객 3곳 47%(이름 미공시)",
+     "lens": "고객의 지출 예산",
+     "change": "전력 시스템은 고객의 설비 투자(CAPEX) 예산에서 나온다 — 데이터센터 사업자의 전원 설비, 석유가스 사업자의 압축·발전 장비. 산업·운송 엔진은 OEM의 생산 원가다. 고객 투자 발표를 이 회사 매출로 바로 옮기지 않는다",
+     "evidence": "3Q 10-Q 최종 시장별 매출, 고객 3곳 47%(이름 미공시)",
      "drives": "revision",
      "status": "유지",
-     "falsifier": "데이터센터 주문 지연"
+     "falsifier": "데이터센터 주문 지연",
+     "budgets": [
+      {
+       "business": "전력 시스템(발전기·데이터센터)",
+       "budget": "CAPEX",
+       "line": "데이터센터 전원 설비·석유가스 현장 장비 투자",
+       "share": 0.81,
+       "driver": "데이터센터 착공·가동 일정, 유가",
+       "evidence": "3Q 10-Q"
+      },
+      {
+       "business": "산업용 엔진",
+       "budget": "혼합",
+       "line": "산업 장비 OEM의 부품 구매(매출원가)",
+       "share": 0.17,
+       "driver": "지게차·작업 장비 생산량",
+       "evidence": "3Q 10-Q"
+      },
+      {
+       "business": "운송용 엔진",
+       "budget": "혼합",
+       "line": "버스·트럭 OEM의 부품 구매",
+       "share": 0.03,
+       "driver": "스쿨버스·작업 트럭 생산량",
+       "evidence": "3Q 10-Q"
+      }
+     ]
     }
    ],
    "policy": {
@@ -1931,7 +2411,7 @@
      "change": "해당 없음(보조금 의존 사업이 아니다)"
     },
     "orders": {
-     "change": "관세 — IEEPA 판결로 2Q 관세 환급 $22.7M을 받았다. 다른 관세 근거(232조 등)는 계속 원가에 남는다",
+     "change": "관세 — IEEPA 판결로 2Q에 관세 환급 $22.7M을 받았고, 이 중 $3.8M만 3Q 매출원가에서 차감했다($18.9M는 고객 환급분). 다른 관세 근거(232조 등)는 계속 원가에 남는다",
      "evidence": "3Q 10-Q",
      "drives": "revision",
      "status": "시행",
@@ -1959,63 +2439,53 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "name": "한서윤",
-    "house": "가상 리서치 하우스 아라증권",
-    "thesis": "3Q EPS $1.30에 Fwd 1Y P/E 10.3배다",
+    "thesis": "하반기 전망을 올린 회사가 Fwd 1Y P/E 10.6배다",
     "evidence": [
-     "매출 +32.5% QoQ",
-     "GM 29.7%",
-     "순현금"
+     "3Q 매출 +32.5% QoQ",
+     "2H26 매출 > 2H25 전망",
+     "순현금·영업현금흐름 TTM $112M"
     ],
-    "falsifier": "4Q 매출 $180M 아래"
+    "falsifier": "4Q 매출 $193M 미달"
    },
    {
     "seat": "Buy",
-    "name": "오지후",
-    "house": "가상 리서치 하우스 누리리서치",
-    "thesis": "동종 중 가장 싸고 이익률은 오른다",
+    "thesis": "동종 중앙보다 43% 싸고 가스엔진 물량을 잡았다",
     "evidence": [
-     "Generac 13.1배·Cummins 14.6배",
-     "GM +5.8%p YoY",
-     "HSBC $220M 한도"
+     "동종 중앙 18.6배",
+     "2027~28 가스엔진 약 $121.9M 단가 고정",
+     "ROIC 40%"
     ],
-    "falsifier": "GM 하락"
+    "falsifier": "환급 제외 매출총이익률 25% 아래"
    },
    {
     "seat": "Neutral",
-    "name": "배다온",
-    "house": "가상 리서치 하우스 솔빛증권",
-    "thesis": "분기 변동이 너무 크다",
+    "thesis": "4Q 이익률 하락과 경영진 공백을 먼저 봐야 한다",
     "evidence": [
-     "1Q $128.6M → 3Q $202.1M",
-     "고객 3곳 47%",
+     "4Q 매출총이익률 하락 예고",
+     "CFO 사임·임시 CFO",
      "커버리지 3명"
     ],
-    "falsifier": "4개 분기 연속 상회"
+    "falsifier": "정식 CFO 선임과 4Q 이익률 27% 이상"
    },
    {
     "seat": "Sell",
-    "name": "권태하",
-    "house": "가상 리서치 하우스 다솜리서치",
-    "thesis": "중국 지배주주 할인은 구조적이다",
+    "thesis": "1년에 CEO·CFO·의장이 바뀐 회사에 동종 배수를 줄 수 없다",
     "evidence": [
-     "Weichai 46%·이사 4석",
-     "공급사 A 28%",
-     "관계사 매입채무 $18.8M"
+     "Weichai 46%·이사 지명권",
+     "협력 계약 3/20 만료 뒤 미갱신",
+     "증권 집단소송 계류"
     ],
-    "falsifier": "지배 구조 변경"
+    "falsifier": "협력 계약 갱신·소송 종결"
    },
    {
     "seat": "Strong Sell",
-    "name": "민세온",
-    "house": "가상 리서치 하우스 한결증권",
-    "thesis": "이익의 질이 낮다",
+    "thesis": "이익은 3Q가 정점이다",
     "evidence": [
-     "2Q 관세 환급 $22.7M",
-     "공매도 14%",
-     "11/4 −20%"
+     "3Q 관세 환급 $3.8M",
+     "데이터센터 제품은 이익률이 낮다",
+     "4Q 자재 수급 제약"
     ],
-    "falsifier": "일회성 없이 GM 30% 유지"
+    "falsifier": "환급 없이 매출총이익률 28% 유지"
    }
   ],
   "rounds": [
@@ -2024,23 +2494,23 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "EPS $1.30 분기에 10배다"
+      "text": "전망을 올린 분기에 10.6배다"
      },
      {
       "seat": "Buy",
-      "text": "동종보다 싸다"
+      "text": "동종보다 43% 싸고 2년 치 가스엔진을 확보했다"
      },
      {
       "seat": "Neutral",
-      "text": "분기 변동이 크다"
+      "text": "4Q 이익률과 CFO 자리가 비어 있다"
      },
      {
       "seat": "Sell",
-      "text": "Weichai 지배 할인은 사라지지 않는다"
+      "text": "세 자리가 1년에 바뀌었다"
      },
      {
       "seat": "Strong Sell",
-      "text": "관세 환급이 이익을 부풀렸다"
+      "text": "환급을 빼면 3Q 이익률은 27.8%다"
      }
     ]
    },
@@ -2050,17 +2520,17 @@
      {
       "seat": "Buy",
       "to": "Strong Sell",
-      "text": "3Q에는 관세 환급이 없는데 영업이익 $40.9M다"
+      "text": "환급 $3.8M을 빼도 3Q 영업이익은 $37M이고 1년 전보다 이익률이 3.9%p 높다"
      },
      {
       "seat": "Sell",
       "to": "Strong Buy",
-      "text": "고객 3곳이 47%다"
+      "text": "임시 CFO는 구조조정 자문 출신 계약직이다. 10.6배는 싼 게 아니라 이유가 있는 값이다"
      },
      {
       "seat": "Neutral",
       "to": "Buy",
-      "text": "커버리지 3명의 추정은 정보가 적다"
+      "text": "가스엔진 $121.9M은 구매 약정이다. 고객 주문은 공시되지 않았다"
      }
     ]
    },
@@ -2070,17 +2540,17 @@
      {
       "seat": "Strong Buy",
       "to": "Sell",
-      "text": "Weichai 조달이 원가 경쟁력이기도 하다"
+      "text": "회사는 세 건 모두 의견 충돌이 없었다고 공시했고 새 CEO는 8월에 왔다"
      },
      {
       "seat": "Strong Sell",
       "to": "Buy",
-      "text": "공매도 14%는 이유가 있다"
+      "text": "회사 스스로 4Q 이익률이 낮아진다고 했다. 컨센서스는 11/6 이후 움직이지 않았다"
      },
      {
       "seat": "Neutral",
       "to": "Sell",
-      "text": "가를 자료는 4Q 실적이다"
+      "text": "가를 자료는 4Q 실적과 FY26 감사 의견이다"
      }
     ]
    },
@@ -2089,7 +2559,7 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "Buy로 물러선다",
+      "text": "Buy로 물러선다. 경영진 공백은 인정한다",
       "moved": "Buy"
      },
      {
@@ -2098,17 +2568,16 @@
      },
      {
       "seat": "Neutral",
-      "text": "Buy로 옮긴다. DCF·몬테카를로가 모두 현재가 위다",
-      "moved": "Buy"
+      "text": "Neutral을 유지한다. 4Q 전에는 가를 수 없다"
      },
      {
       "seat": "Sell",
-      "text": "Neutral로 물러선다",
+      "text": "Neutral로 물러선다. 가스엔진 확보와 순현금은 인정한다",
       "moved": "Neutral"
      },
      {
       "seat": "Strong Sell",
-      "text": "Sell을 유지한다",
+      "text": "Sell로 물러선다",
       "moved": "Sell"
      }
     ]
@@ -2119,12 +2588,1156 @@
    "votes": {
     "Strong Buy": "Buy",
     "Buy": "Buy",
-    "Neutral": "Buy",
+    "Neutral": "Neutral",
     "Sell": "Neutral",
     "Strong Sell": "Sell"
    },
-   "reason": "규칙 등급 Strong Buy는 DCF(+24%)·몬테카를로 중앙값(+15%)이 모두 현재가 위라 숫자로 지지된다. 다만 Weichai 지배·고객 3곳 47%·커버리지 3명이라 컨센서스 표본이 얇아 한 단계 낮춘 Buy로 조율한다",
-   "dissent": "Neutral·Sell 두 자리 — 분기 변동과 지배 구조 할인은 4Q 전까지 가를 수 없다"
+   "reason": "규칙 등급 Buy를 유지한다. 목표주가 $52(+29%)는 동종 중앙 18.6배가 아니라 12.9배를 쓴 값이라 경영진 공백과 지배구조 할인을 이미 담았다. DCF 기본(+13%)과 몬테카를로 중앙값(+17%)도 현재가 위다",
+   "dissent": "Neutral 두 자리와 Sell 한 자리 — 4Q 이익률 하락 폭과 정식 CFO 선임은 2027년 3월 전까지 가를 수 없다"
+  }
+ },
+ "names": [
+  "ALNT",
+  "AlixPartners",
+  "Allient",
+  "Anchor Resource Management",
+  "BorgWarner",
+  "CAT",
+  "CMI",
+  "Craig-Hallum",
+  "Cummins",
+  "Delphi Technologies",
+  "EFXT",
+  "Eberspächer",
+  "Enerflex",
+  "Form 4",
+  "GE",
+  "GEV",
+  "GNRC",
+  "GRID",
+  "Generac",
+  "HD",
+  "HD건설기계",
+  "HSBC",
+  "MTL",
+  "Magna Steyr",
+  "Magneti Marelli",
+  "PLPC",
+  "POWL",
+  "Powell",
+  "Powell Industries",
+  "Preformed Line Products",
+  "Quantral",
+  "Standard Chartered",
+  "Weichai",
+  "Weichai America"
+ ],
+ "people_pack": {
+  "route": "sec",
+  "cik": "1137091",
+  "as_of": "2026-12-02",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-06-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526263149/d317702ddef14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-03-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1137091/000162828026013207/psix-20251231.htm"
+  },
+  "form4_12m": {
+   "filings": 9,
+   "read": 9,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 0,
+   "sell_usd": 0,
+   "sell_planned_n": 0
+  }
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) + FY2025 10-K 주석 4·5(유형자산·무형자산 항목) https://www.sec.gov/Archives/edgar/data/1137091/000162828026013207/psix-20251231.htm",
+  "note_periods": [
+   "2025-12-31",
+   "2024-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "임차 개량",
+    "kind": "leasehold",
+    "gross": [
+     11.268,
+     8.352
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "life": null
+   },
+   {
+    "name": "기계·장비",
+    "kind": "equipment",
+    "gross": [
+     53.306,
+     48.643
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "life": [
+     1,
+     10
+    ]
+   },
+   {
+    "name": "건설 중 자산",
+    "kind": "cip",
+    "gross": [
+     3.151,
+     2.454
+    ],
+    "accum": [
+     null,
+     null
+    ]
+   }
+  ],
+  "ppe_accum": [
+   44.711,
+   44.043
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     29.835,
+     29.835
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "고객 관계",
+    "kind": "finite",
+    "gross": [
+     34.94,
+     34.94
+    ],
+    "accum": [
+     33.751,
+     32.589
+    ],
+    "life": [
+     3,
+     15
+    ],
+    "acquired": true
+   },
+   {
+    "name": "개발 기술",
+    "kind": "finite",
+    "gross": [
+     0.7,
+     0.7
+    ],
+    "accum": [
+     0.7,
+     0.7
+    ],
+    "life": [
+     3,
+     15
+    ],
+    "acquired": true
+   },
+   {
+    "name": "상표",
+    "kind": "finite",
+    "gross": [
+     1.7,
+     1.7
+    ],
+    "accum": [
+     1.653,
+     1.597
+    ],
+    "life": [
+     3,
+     15
+    ],
+    "acquired": true
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 4.17,
+    "amort": 1.218
+   },
+   {
+    "year": 2024,
+    "dep": 3.74,
+    "amort": 1.459
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q12",
+    "end": "2012-09-30",
+    "da": 0.279,
+    "ppe_net": 6.413,
+    "ppe_gross": 11.559
+   },
+   {
+    "q": "4Q12",
+    "end": "2012-12-31",
+    "da": 0.357,
+    "ppe_net": 7.145,
+    "ppe_gross": 12.636
+   },
+   {
+    "q": "1Q13",
+    "end": "2013-03-31",
+    "da": 0.364,
+    "ppe_net": 7.828,
+    "ppe_gross": 13.537
+   },
+   {
+    "q": "2Q13",
+    "end": "2013-06-30",
+    "da": 0.385,
+    "ppe_net": 9.937,
+    "ppe_gross": 16.02
+   },
+   {
+    "q": "3Q13",
+    "end": "2013-09-30",
+    "da": 0.395,
+    "ppe_net": 11.338,
+    "ppe_gross": 17.702
+   },
+   {
+    "q": "4Q13",
+    "end": "2013-12-31",
+    "da": 0.424,
+    "ppe_net": 13.104,
+    "ppe_gross": 19.75
+   },
+   {
+    "q": "1Q14",
+    "end": "2014-03-31",
+    "da": 0.488,
+    "ppe_net": 14.264,
+    "ppe_gross": 21.181
+   },
+   {
+    "q": "2Q14",
+    "end": "2014-06-30",
+    "da": 1.197,
+    "ppe_net": 18.539,
+    "ppe_gross": 25.841
+   },
+   {
+    "q": "3Q14",
+    "end": "2014-09-30",
+    "da": 1.447,
+    "ppe_net": 19.508,
+    "ppe_gross": 27.318
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    674.433,
+    675.481
+   ],
+   "ebit": [
+    100.448,
+    110.66
+   ],
+   "acq_amort": [
+    1.218,
+    1.459
+   ],
+   "tax_rate": 0.21,
+   "lease_liab": [
+    60.287,
+    56.939,
+    26.218
+   ],
+   "lease_rate": 0.071,
+   "impairment_cum": 11.633,
+   "capital": {
+    "nwc": [
+     119.961,
+     149.125,
+     109.965
+    ],
+    "rou": [
+     58.212,
+     54.488,
+     24.319
+    ],
+    "goodwill": [
+     34.921,
+     29.835,
+     29.835
+    ],
+    "intangibles": [
+     1.062,
+     1.533,
+     2.819
+    ],
+    "other": [
+     -4.91,
+     5.79,
+     -9.395
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q16",
+    "end": "2016-12-31",
+    "rev": 98.28,
+    "ebit": -2.998,
+    "cogs": 86.376,
+    "capex": null,
+    "da": null,
+    "amort": 1.43,
+    "bal": {
+     "ar": 60.336,
+     "inv": 100.548,
+     "prepaid": null,
+     "ap": 53.588,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 20.127,
+     "rou": null,
+     "goodwill": 29.835,
+     "intangibles": 26.029,
+     "other": -8.777
+    },
+    "lease": null
+   },
+   {
+    "q": "1Q17",
+    "end": "2017-03-31",
+    "rev": 84.265,
+    "ebit": -5.6,
+    "cogs": 74.497,
+    "capex": null,
+    "da": null,
+    "amort": 1.209,
+    "bal": {
+     "ar": 64.305,
+     "inv": 97.286,
+     "prepaid": null,
+     "ap": 67.167,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 19.23,
+     "rou": null,
+     "goodwill": 29.835,
+     "intangibles": 24.819,
+     "other": -14.7
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q17",
+    "end": "2017-06-30",
+    "rev": 100.922,
+    "ebit": -3.266,
+    "cogs": 88.443,
+    "capex": null,
+    "da": null,
+    "amort": 1.209,
+    "bal": {
+     "ar": 56.673,
+     "inv": 103.335,
+     "prepaid": null,
+     "ap": 55.61,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 19.05,
+     "rou": null,
+     "goodwill": 29.835,
+     "intangibles": 23.61,
+     "other": -13.189
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q17",
+    "end": "2017-09-30",
+    "rev": 99.953,
+    "ebit": -5.708,
+    "cogs": 86.702,
+    "capex": null,
+    "da": null,
+    "amort": 1.21,
+    "bal": {
+     "ar": 60.811,
+     "inv": 113.074,
+     "prepaid": null,
+     "ap": 54.195,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 18.974,
+     "rou": null,
+     "goodwill": 29.835,
+     "intangibles": 22.401,
+     "other": -11.375
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q17",
+    "end": "2017-12-31",
+    "rev": 131.476,
+    "ebit": -3.472,
+    "cogs": 115.981,
+    "capex": null,
+    "da": null,
+    "amort": 1.21,
+    "bal": {
+     "ar": 68.66,
+     "inv": 86.724,
+     "prepaid": null,
+     "ap": 51.225,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 18.96,
+     "rou": null,
+     "goodwill": 29.835,
+     "intangibles": 21.491,
+     "other": -6.421
+    },
+    "lease": null
+   },
+   {
+    "q": "1Q18",
+    "end": "2018-03-31",
+    "rev": 94.413,
+    "ebit": -10.447,
+    "cogs": 84.54,
+    "capex": null,
+    "da": null,
+    "amort": 1.045,
+    "bal": {
+     "ar": 58.87,
+     "inv": 91.689,
+     "prepaid": null,
+     "ap": 55.221,
+     "accrued": null,
+     "deferred_rev": 1.299,
+     "ppe": 18.474,
+     "rou": null,
+     "goodwill": 29.835,
+     "intangibles": 23.175,
+     "other": -10.354
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q18",
+    "end": "2018-06-30",
+    "rev": 127.073,
+    "ebit": -3.492,
+    "cogs": 109.006,
+    "capex": null,
+    "da": null,
+    "amort": 1.321,
+    "bal": {
+     "ar": 70.324,
+     "inv": 95.957,
+     "prepaid": null,
+     "ap": 64.422,
+     "accrued": null,
+     "deferred_rev": 1.299,
+     "ppe": 24.931,
+     "rou": null,
+     "goodwill": 29.835,
+     "intangibles": 21.854,
+     "other": -12.201
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q18",
+    "end": "2018-09-30",
+    "rev": 136.318,
+    "ebit": -6.595,
+    "cogs": 117.51,
+    "capex": null,
+    "da": null,
+    "amort": 1.321,
+    "bal": {
+     "ar": 71.639,
+     "inv": 112.392,
+     "prepaid": null,
+     "ap": 88.798,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 24.536,
+     "rou": null,
+     "goodwill": 29.835,
+     "intangibles": 20.534,
+     "other": -12.794
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q18",
+    "end": "2018-12-31",
+    "rev": 138.234,
+    "ebit": -16.171,
+    "cogs": 126.213,
+    "capex": null,
+    "da": null,
+    "amort": 1.321,
+    "bal": {
+     "ar": 86.471,
+     "inv": 105.614,
+     "prepaid": null,
+     "ap": 85.218,
+     "accrued": null,
+     "deferred_rev": 4.897,
+     "ppe": 24.266,
+     "rou": null,
+     "goodwill": 29.835,
+     "intangibles": 17.01,
+     "other": -14.661
+    },
+    "lease": null
+   },
+   {
+    "q": "1Q19",
+    "end": "2019-03-31",
+    "rev": 115.787,
+    "ebit": -5.565,
+    "cogs": 98.083,
+    "capex": null,
+    "da": null,
+    "amort": 0.91,
+    "bal": {
+     "ar": 69.766,
+     "inv": 117.801,
+     "prepaid": null,
+     "ap": 85.24,
+     "accrued": null,
+     "deferred_rev": 7.862,
+     "ppe": 23.839,
+     "rou": 23.294,
+     "goodwill": 29.835,
+     "intangibles": 16.1,
+     "other": -5.134
+    },
+    "lease": 23.986
+   },
+   {
+    "q": "2Q19",
+    "end": "2019-06-30",
+    "rev": 138.684,
+    "ebit": 4.72,
+    "cogs": 113.07,
+    "capex": null,
+    "da": null,
+    "amort": 0.909,
+    "bal": {
+     "ar": 76.129,
+     "inv": 109.756,
+     "prepaid": null,
+     "ap": 83.915,
+     "accrued": null,
+     "deferred_rev": 4.689,
+     "ppe": 23.436,
+     "rou": 22.598,
+     "goodwill": 29.835,
+     "intangibles": 15.191,
+     "other": -7.506
+    },
+    "lease": 23.387
+   },
+   {
+    "q": "3Q19",
+    "end": "2019-09-30",
+    "rev": 138.512,
+    "ebit": 8.135,
+    "cogs": 111.64,
+    "capex": null,
+    "da": null,
+    "amort": 0.91,
+    "bal": {
+     "ar": 77.209,
+     "inv": 114.675,
+     "prepaid": null,
+     "ap": 86.305,
+     "accrued": null,
+     "deferred_rev": 15.959,
+     "ppe": 23.468,
+     "rou": 21.644,
+     "goodwill": 29.835,
+     "intangibles": 14.281,
+     "other": -7.858
+    },
+    "lease": 22.433
+   },
+   {
+    "q": "4Q19",
+    "end": "2019-12-31",
+    "rev": 153.093,
+    "ebit": 9.913,
+    "cogs": 123.395,
+    "capex": null,
+    "da": null,
+    "amort": 0.909,
+    "bal": {
+     "ar": 104.515,
+     "inv": 108.839,
+     "prepaid": null,
+     "ap": 75.835,
+     "accrued": null,
+     "deferred_rev": 26.898,
+     "ppe": 23.194,
+     "rou": 20.677,
+     "goodwill": 29.835,
+     "intangibles": 13.372,
+     "other": -4.079
+    },
+    "lease": 21.468
+   },
+   {
+    "q": "1Q20",
+    "end": "2020-03-31",
+    "rev": 105.097,
+    "ebit": -3.691,
+    "cogs": 87.383,
+    "capex": null,
+    "da": null,
+    "amort": 0.763,
+    "bal": {
+     "ar": 58.956,
+     "inv": 125.6,
+     "prepaid": null,
+     "ap": 67.313,
+     "accrued": null,
+     "deferred_rev": 36.67,
+     "ppe": 22.711,
+     "rou": 19.692,
+     "goodwill": 29.835,
+     "intangibles": 12.608,
+     "other": -5.421
+    },
+    "lease": 20.515
+   },
+   {
+    "q": "2Q20",
+    "end": "2020-06-30",
+    "rev": 93.056,
+    "ebit": -15.381,
+    "cogs": 89.279,
+    "capex": null,
+    "da": null,
+    "amort": 0.764,
+    "bal": {
+     "ar": 62.038,
+     "inv": 140.321,
+     "prepaid": null,
+     "ap": 67.367,
+     "accrued": null,
+     "deferred_rev": 52.412,
+     "ppe": 22.137,
+     "rou": 19.014,
+     "goodwill": 29.835,
+     "intangibles": 11.845,
+     "other": -11.41
+    },
+    "lease": 19.822
+   },
+   {
+    "q": "3Q20",
+    "end": "2020-09-30",
+    "rev": 114.45,
+    "ebit": -1.113,
+    "cogs": 96.281,
+    "capex": null,
+    "da": null,
+    "amort": 0.763,
+    "bal": {
+     "ar": 52.379,
+     "inv": 128.827,
+     "prepaid": null,
+     "ap": 45.237,
+     "accrued": null,
+     "deferred_rev": 52.502,
+     "ppe": 21.116,
+     "rou": 18.083,
+     "goodwill": 29.835,
+     "intangibles": 11.082,
+     "other": -12.799
+    },
+    "lease": 18.916
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2010,
+     3.0
+    ],
+    [
+     2011,
+     4.0
+    ],
+    [
+     2012,
+     6.8
+    ],
+    [
+     2013,
+     9.4
+    ],
+    [
+     2014,
+     19.305
+    ],
+    [
+     2015,
+     23.574
+    ],
+    [
+     2016,
+     18.961
+    ],
+    [
+     2017,
+     19.944
+    ],
+    [
+     2018,
+     28.601
+    ],
+    [
+     2019,
+     24.932
+    ],
+    [
+     2020,
+     25.375
+    ],
+    [
+     2021,
+     22.435
+    ],
+    [
+     2022,
+     18.896
+    ],
+    [
+     2023,
+     19.457
+    ],
+    [
+     2024,
+     20.056
+    ],
+    [
+     2025,
+     18.164
+    ]
+   ],
+   "sga": []
+  },
+  "missing": [
+   "유형자산 항목별 누적상각(합계만 공시)"
+  ]
+ },
+ "ops": {
+  "q": [
+   {
+    "period": "2022-12-31",
+    "rev": 137007000,
+    "cogs": 107589000,
+    "rd": 4965000,
+    "inventory": 120560000,
+    "ocf": 8862000,
+    "capex": -363000,
+    "fcf": null,
+    "acq": null,
+    "da": 1560000,
+    "sbc": 70000
+   },
+   {
+    "period": "2023-03-31",
+    "rev": 116469000,
+    "cogs": 93000000,
+    "rd": 4604000,
+    "inventory": 132269000,
+    "ocf": 5001000,
+    "capex": -612000,
+    "fcf": null,
+    "acq": null,
+    "da": 1446000,
+    "sbc": 69000
+   },
+   {
+    "period": "2023-06-30",
+    "rev": 121865000,
+    "cogs": 94911000,
+    "rd": 4662000,
+    "inventory": 113215000,
+    "ocf": 21573000,
+    "capex": -642000,
+    "fcf": null,
+    "acq": null,
+    "da": 1402000,
+    "sbc": 37000
+   },
+   {
+    "period": "2023-09-30",
+    "rev": 115884000,
+    "cogs": 87979000,
+    "rd": 4762000,
+    "inventory": 94388000,
+    "ocf": 35543000,
+    "capex": -1424000,
+    "fcf": null,
+    "acq": null,
+    "da": 1386000,
+    "sbc": 26000
+   },
+   {
+    "period": "2023-12-31",
+    "rev": 104755000,
+    "cogs": 77219000,
+    "rd": 5429000,
+    "inventory": 84947000,
+    "ocf": 8395000,
+    "capex": -2358000,
+    "fcf": null,
+    "acq": null,
+    "da": 1366000,
+    "sbc": 19000
+   },
+   {
+    "period": "2024-03-31",
+    "rev": 95240000,
+    "cogs": 69484000,
+    "rd": 5197000,
+    "inventory": 88800000,
+    "ocf": 15630000,
+    "capex": -815000,
+    "fcf": null,
+    "acq": null,
+    "da": 1317000,
+    "sbc": 26000
+   },
+   {
+    "period": "2024-06-30",
+    "rev": 110586000,
+    "cogs": 75398000,
+    "rd": 4959000,
+    "inventory": 93446000,
+    "ocf": 1534000,
+    "capex": -712000,
+    "fcf": null,
+    "acq": null,
+    "da": 1318000,
+    "sbc": 22000
+   },
+   {
+    "period": "2024-09-30",
+    "rev": 125842000,
+    "cogs": 89418000,
+    "rd": 4651000,
+    "inventory": 104889000,
+    "ocf": 12575000,
+    "capex": -430000,
+    "fcf": null,
+    "acq": null,
+    "da": 1296000,
+    "sbc": 4000
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 144299000,
+    "cogs": 101130000,
+    "rd": 5249000,
+    "inventory": 93872000,
+    "ocf": 32651000,
+    "capex": -2602000,
+    "fcf": null,
+    "acq": null,
+    "da": 1268000,
+    "sbc": 37000
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 135446000,
+    "cogs": 95152000,
+    "rd": 4244000,
+    "inventory": 116788000,
+    "ocf": 8811000,
+    "capex": -3403000,
+    "fcf": null,
+    "acq": null,
+    "da": 1282000,
+    "sbc": 153000
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 191907000,
+    "cogs": 137824000,
+    "rd": 4615000,
+    "inventory": 148980000,
+    "ocf": 16663000,
+    "capex": -2036000,
+    "fcf": null,
+    "acq": null,
+    "da": 1331000,
+    "sbc": 154000
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 203829000,
+    "cogs": 155118000,
+    "rd": 4790000,
+    "inventory": 152223000,
+    "ocf": 3256000,
+    "capex": -1529000,
+    "fcf": null,
+    "acq": null,
+    "da": 1395000,
+    "sbc": 19000
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 191223000,
+    "cogs": 149412000,
+    "rd": 4515000,
+    "inventory": 127363000,
+    "ocf": -4617000,
+    "capex": -3005000,
+    "fcf": null,
+    "acq": null,
+    "da": 1380000,
+    "sbc": 101000
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 128592000,
+    "cogs": 99168000,
+    "rd": 4805000,
+    "inventory": 129243000,
+    "ocf": 19130000,
+    "capex": -1890000,
+    "fcf": null,
+    "acq": -11911000,
+    "da": 1692000,
+    "sbc": 424000
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 152544000,
+    "cogs": 111176000,
+    "rd": 5051000,
+    "inventory": 127582000,
+    "ocf": 56594000,
+    "capex": -846000,
+    "fcf": null,
+    "acq": 0,
+    "da": 1681000,
+    "sbc": 430000
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 202074000,
+    "cogs": 142133000,
+    "rd": 5093000,
+    "inventory": 123375000,
+    "ocf": 40885000,
+    "capex": -2559000,
+    "fcf": null,
+    "acq": 0,
+    "da": 1665000,
+    "sbc": 51000
+   }
+  ],
+  "orders_label": null,
+  "backlog_label": null,
+  "source": "Fiscal.ai company_financials_standardized(재무상태표·현금흐름표)·company_segments_and_kpis"
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "컨센서스 매출 경로가 FY2026→FY2028 연 8.3%라 5년 2배(연 14.9%)에 못 미친다. 반대 근거는 가스엔진 2027~28 물량 확정과 데이터센터 주전원의 천연가스 전환이다",
+    "evidence": "3Q 콜·8-K 2026-11-10"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM ROIC 40%로 자본비용을 크게 넘는다. 다만 조립 중심이고 엔진을 외부에서 사 오는 구조라 지속성은 약하다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1137091/000162828026071065/psix-20260930.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "설비투자 $8.3M·인수 $11.9M·연구개발 $19.5M로 번 돈을 다시 넣을 곳이 작다. 영업현금흐름 TTM $112M의 대부분은 차입 상환에 썼다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1137091/000162828026071065/psix-20260930.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "2026년에 CEO 사임, CFO 사임, 이사회 의장 사임이 이어졌고 최근 12개월 Form 4 장내 매수가 0건이다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1137091/000119312526451805/d43947d8k.htm https://www.sec.gov/Archives/edgar/data/1137091/000119312526483015/d187263d8k.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "하반기 매출 전망이 '전년과 비슷'에서 '전년 초과'로 올랐고 2년 뒤 EPS가 다음 12개월보다 6.8% 높다. 반대 근거는 4Q 매출총이익률 하락 예고와 자재 제약이다",
+    "evidence": "3Q26 어닝콜(2026-11-05)"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "Fwd 1Y P/E 10.6배가 동종 중앙(18.6배)까지 올라도 1.8배다. 5배에는 EPS가 3배 가까이 늘어야 하는데 컨센서스 3년 EPS 성장은 연 8% 안팎이다",
+    "evidence": "컨센서스 FY2026~FY2028 EPS $3.57·$3.67·$4.13"
+   }
+  },
+  "dissent": {
+   "view": "people",
+   "why": "1년 사이 CEO·CFO·의장이 모두 바뀌었고 증권 집단소송이 계류 중이라 숫자가 좋아져도 배수가 오르기 어렵다"
+  },
+  "hold": {
+   "kpis": [
+    "전력 시스템 분기 매출",
+    "매출총이익률(관세 환급 제외)",
+    "영업현금흐름"
+   ],
+   "rule": "가격만 빠지고 전력 시스템 매출과 환급 제외 이익률이 유지되면 논리는 살아 있다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "하반기 매출 전망을 올렸다",
+    "claim": "데이터센터 발전 패키지 납품이 하반기에 몰리며 매출이 전년 하반기를 넘는다",
+    "evidence": "3Q 매출 $202.1M(+32.5% QoQ), 전력 시스템 $163.1M. 회사 전망 '2H26 > 2H25($395.1M)' — 4Q 내재 하한 약 $193M(계산)",
+    "variant": "주가는 3Q 실적 전(11/3 $49.43)보다 18% 낮다. 시장은 전망 상향보다 CFO 사임과 4Q 이익률 하락 예고에 무게를 둔다",
+    "proof": "4Q 매출 $193M 이상(2027-03)",
+    "source": "3Q26 어닝콜·10-Q"
+   },
+   {
+    "title": "가스엔진 2년 물량을 단가 고정으로 잡았다",
+    "claim": "데이터센터 증분 수요가 천연가스 주전원·브리지 전원으로 옮겨 가는 데 맞춰 22리터 가스엔진을 먼저 확보했다",
+    "evidence": "HD건설기계 GV22TI 롱블록 2027~28 약 $121.9M, 단가 고정, 연도별 선급 10%(8-K 2026-11-10)",
+    "variant": "컨센서스 매출 성장은 FY2027 +8.5%로 11/6 이후 그대로다. 구매 약정은 수요의 증거가 아니라 회사의 판단이다 — 고객 주문 공시는 없다",
+    "proof": "2027년 전망과 가스 발전기 매출 계획(2027-03), 2028년 물량 선급금 지급(2027-06)",
+    "source": "8-K 2026-11-10"
+   },
+   {
+    "title": "할인은 이익이 아니라 사람과 지배구조에 있다",
+    "claim": "ROIC 40%·순현금인 회사가 동종 중앙보다 43% 낮은 배수를 받는 이유는 경영진 공백과 Weichai 지배다",
+    "evidence": "Fwd 1Y P/E 10.6배 vs 동종 중앙 18.6배. 2026년 CEO·CFO·의장 교체, 협력 계약 3/20 만료 뒤 갱신 협상, 증권 집단소송 계류",
+    "variant": "커버리지 3곳은 모두 최상위 의견이고 목표가 평균이 $72.8~$82.6다. 저는 정식 CFO 선임과 FY26 감사 의견 전까지 할인이 유지된다고 본다",
+    "proof": "정식 CFO 선임 8-K, FY26 10-K 내부통제 의견(2027-03)",
+    "source": "8-K 2026-11-06·11-19·12-01, 3Q 10-Q"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-05-11",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "1Q26 매출 $128.6M 미달, 다음 날 CEO 사임",
+    "reaction": "다음 날 −39.2%"
+   },
+   {
+    "date": "2026-08-06",
+    "status": "완료",
+    "kind": "생성",
+    "event": "2Q26 실적 — 매출 +18.6% QoQ, 하반기 회복 전망",
+    "reaction": "다음 날 +23.6%"
+   },
+   {
+    "date": "2026-11-04",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "AI 전력주 동반 매도(직접 원인 1차 미확인)",
+    "reaction": "−19.7%"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q26 실적 — 매출 +32.5% QoQ, 하반기 전망 상향, 4Q 이익률 하락 예고",
+    "reaction": "다음 날 +9.2%"
+   },
+   {
+    "date": "2026-11-06",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "CFO 사임 공시(11/27 효력), 11/19 임시 CFO 선임 공시",
+    "reaction": "11/6 종가 $39.16 → 11/20 종가 $28.27, −27.8%"
+   },
+   {
+    "date": "2026-11-10",
+    "status": "완료",
+    "kind": "생성",
+    "event": "HD건설기계 가스엔진 2027~28 물량 약 $121.9M 계약 공시",
+    "reaction": "당일 −3.0%"
+   },
+   {
+    "date": "2026-12-01",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "이사회 의장(Weichai 지명) 사임 공시",
+    "reaction": "당일 +12.0%(원인 1차 미확인)"
+   },
+   {
+    "date": "2027-01(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "Weichai 후임 이사 지명·정식 CFO 선임",
+    "check": "정식 CFO 선임 8-K가 나오는지, 협력 계약 갱신이 함께 공시되는지",
+    "then": "나오면 지배구조 할인이 줄어 기본 시나리오, 공백이 길어지면 약세 쪽"
+   },
+   {
+    "date": "2027-03 초(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·FY26 10-K·2027년 전망",
+    "check": "4Q 매출 $193M 이상, 환급 제외 매출총이익률 27% 이상, 내부통제 적정 의견",
+    "then": "셋 다 충족이면 기본~강세, 매출 미달이나 이익률 25% 아래면 약세"
+   },
+   {
+    "date": "2027-06-30",
+    "status": "예정",
+    "kind": "확인",
+    "event": "2028년 가스엔진 물량 선급금 지급 기한",
+    "check": "선급 10% 지급과 2027년 상반기 구매가 계약 일정의 90% 이상인지",
+    "then": "일정대로면 가스 발전기 성장 경로 확인, 미달이면 재고·단가 부담"
+   }
+  ],
+  "trade": {
+   "watch": "11/20 종가 저점 $28.27과 7/29 종가 저점 $25.44 사이가 올해 두 번 지지된 구간이다",
+   "confirm": "4Q 매출 $193M 이상과 환급 제외 매출총이익률 27% 이상, 정식 CFO 선임 공시",
+   "invalid": "4Q 매출이 $193M에 못 미치거나 감사인 변경·재무제표 재작성·내부통제 중요한 취약점이 공시될 때",
+   "trim": "목표주가는 동종 배수의 일부만 인정한 값이다. 경영진 공백이 메워지기 전에 동종 중앙 배수에 닿으면 기대가 앞선 것이다",
+   "style": "유통 물량이 적고 공매도가 유통의 14%라 실적일 전후 하루 20~40% 움직인 적이 올해 세 번이다"
   }
  }
 }
