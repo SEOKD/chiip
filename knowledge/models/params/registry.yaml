@@ -8978,3 +8978,67 @@ params:
     data: knowledge/models/consumer/trade_share.csv
     last_fit: null
     oos_metric: null
+- id: prm-spot-threshold
+  model: discovery.spotlight
+  binding: config/spotlight.yaml#threshold
+  value: 1.5
+  unit: 점
+  status: prior
+  prior:
+    value: 1.5
+    basis: 주목 문턱 — 서로 다른 범주 둘(예 IB 상향 1.0 + 거래량 0.75)이 겹치면 닿는 값, 실적(2.0)은 혼자 통과(마스터 지시 2026-12-01 실시간 주목 감지)
+    source: 치입 운영 가정 — 문헌 값 미확인
+  fit:
+    method: 감지 뒤 알파 5.0 이상 비율·20거래일 초과수익(문턱 위 − 아래), 중첩 표본 외
+    target: spotlight_log.csv 행별 알파 결과·20거래일 AR
+    data: knowledge/models/discovery/spotlight_log.csv
+    last_fit: null
+    oos_metric: null
+- id: prm-spot-min-categories
+  model: discovery.spotlight
+  binding: config/spotlight.yaml#min_categories
+  value: 2
+  unit: 범주 수
+  status: prior
+  prior:
+    value: 2
+    basis: 독립 신호 수렴 — 한 범주만의 급등·관심은 잡음이 많다(CLAUDE.md 역방향 레이더 '독립된 약한 신호의 수렴')
+    source: 치입 운영 원칙 — 문헌 값 미확인
+  fit:
+    method: 범주 1개 vs 2개 이상 감지군의 알파 5.0 이상 비율 비교
+    target: spotlight_log.csv cats
+    data: knowledge/models/discovery/spotlight_log.csv
+    last_fit: null
+    oos_metric: null
+- id: prm-spot-volume-rvol-min
+  model: discovery.spotlight
+  binding: config/spotlight.yaml#volume.rvol_min
+  value: 2.5
+  unit: 배
+  status: prior
+  prior:
+    value: 2.5
+    basis: 20일 중앙값 대비 거래량 배수 — 이상 거래량 스크린 관행(상대 거래량 2배 이상)보다 조금 높게
+    source: Gervais, Kaniel & Mingelgrin(2001) 'The High-Volume Return Premium', Journal of Finance 56(3) — 이상 거래량 뒤 초과수익
+  fit:
+    method: 문턱 2·2.5·3배별 감지군 20거래일 초과수익, 중첩 표본 외
+    target: spotlight_log.csv volume 범주 행
+    data: knowledge/models/discovery/spotlight_log.csv
+    last_fit: null
+    oos_metric: null
+- id: prm-spot-daily-cap
+  model: discovery.spotlight
+  binding: config/spotlight.yaml#daily_cap
+  value: 80
+  unit: 종목/일
+  status: prior
+  prior:
+    value: 80
+    basis: 알파 산정 처리량(chiip-valuation-queue 하루 4회 × 25종목 = 100)에서 실적 시즌 여유 20을 남긴 값
+    source: 치입 운영 가정 — 처리 비용 상한
+  fit:
+    method: 상한에 걸린 날의 미처리 종목 수·대기 일수 점검(피팅 대상 아님 — 운영 상한)
+    target: v2_queue 대기 일수
+    data: radar/state/v2_queue.json
+    last_fit: null
+    oos_metric: null

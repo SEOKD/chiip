@@ -1,0 +1,51 @@
+# Chiip Spotlight — 실시간 주목 종목 감지 → 알파 산정 대기열 (마스터 지시 2026-12-01, 계산 radar/spotlight.py)
+# 마스터: "처음부터 전 종목 정량 사전 점수를 매기지 말고 특정 이벤트와 투자자 관심, 거래량, 어닝, IB 커버리지 등으로 실시간 주목받는 종목을 감지하고
+#          이를 알파 점수로 매겨 알파 점수가 5.0 이상이면 와치리스트로 팔로업하고 이 가운데 업사이드가 10%에다가 손익비 1.0 이상인 종목을
+#          Analysis 리포트로 작성하고 Strong Buy가 나오는 종목은 포트폴리오 매니지먼트로" · "주요 EU 국가(독일·프랑스·이탈리아·스페인 등)와 영국·홍콩도 포함"
+# 값은 둥근 사전값(미검증) — 등록부 prm-spot-*. 성적표: spotlight_log.csv → 감지 후 알파 5.0 이상 비율·20거래일 초과수익(Model Lab 월 1회).
+
+window_hours: 72          # 사건 신호를 모으는 창
+threshold: 1.5            # 범주 점수 합이 이 이상이면 '주목' → 알파 산정 대기열
+min_categories: 2         # 서로 다른 범주가 둘 이상 겹쳐야 한다(독립 신호 수렴) — 실적(2.0)만은 혼자서도 통과
+fresh_alpha_days: 21      # 이 안에 알파 판단이 있으면 다시 넣지 않는다 — 단, 그 판단 뒤에 실적이 나왔으면 다시 넣는다
+daily_cap: 80             # 하루 새로 넣는 상한(알파 산정 처리량: 하루 4회 × 25종목에 맞춤)
+
+caps:                     # 범주별 점수 상한
+  earnings: 2.0
+  ib: 1.5
+  volume: 1.5
+  disclosure: 0.75
+  news: 1.0
+  social: 1.0
+  leads: 1.0
+
+ib:
+  up: 1.0                 # 상향·신규 Buy 계열 첫 건
+  each_more: 0.5          # 같은 창 안 추가 건
+  down: 0.5               # 하향도 관심 사건(알파는 판단이 정한다)
+  initiate: 1.0
+volume:                   # 결정론 일별 시세(대만 TWSE·TPEx, 한국 공공데이터포털, 미국 Tiingo IEX 등락)와 모델이 넘긴 스크리너 행
+  rvol_min: 2.5           # 20일 중앙값 대비 거래량 배수
+  move_min: 5.0           # 일간 등락 |%| — 거래량 배수와 함께
+  move_only: 10.0         # 거래량 없이 등락만 볼 때(미국 Tiingo IEX) |%| 문턱
+  min_price_us: 3.0
+  min_value_tw: 5.0e+7    # 대만 거래대금 하한(대만달러)
+  min_value_kr: 3.0e+9    # 한국 거래대금 하한(원)
+news:
+  min_mentions: 3         # 24시간 언급 수 하한
+  base_days: 14
+social:
+  z_full: 3.0             # Quantral 급증 Z가 이 값이면 상한
+leads:
+  days: 7
+  kinds: [insider, activist, guru, special, enabler, kr_theme, neglected]
+
+screener_markets:         # 모델 하루 1회 스윕(docs/tasks/chiip-tenbagger.md '주목 스윕') — Easyconomics screener_scan(us·jp·eu·tw)와 TradingView(홍콩·영국, 예산 1~2건)
+  easyconomics: [us, jp, eu, tw]
+  tradingview: [hongkong, uk]
+# id 접미사 → 시장(기존 엔티티 code 표기 'CWR.GB'·'SAP.XETRA'와 맞춘다)
+suffix_market: {LSE: uk, GB: uk, L: uk, XETRA: de, XETR: de, DE: de, F: de, PA: fr, MI: it, MC: es, BME: es, HK: hk, HKEX: hk, AS: nl, ST: se, SW: ch, HE: fi, OL: no, CO: dk, TSE: jp, T: jp, TW: tw, TWO: tw, KS: kr, KQ: kr}
+# TradingView 거래소 접두 → 시장
+tv_market: {NASDAQ: us, NYSE: us, AMEX: us, "NYSE ARCA": us, CBOE: us, TSE: jp, TWSE: tw, TPEX: tw, KRX: kr, HKEX: hk, LSE: uk, XETR: de, FWB: de, EURONEXT: eu, MIL: it, BME: es, OMXSTO: se, SIX: ch}
+# 새 id 코드 표기(감시 목록 extra에 넣을 때 — chiip-valuation-queue '알파 산정')
+code_suffix: {uk: LSE, de: XETRA, fr: PA, it: MI, es: MC, hk: HK, nl: AS, se: ST, ch: SW}

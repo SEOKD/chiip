@@ -58,6 +58,7 @@ def metrics():
     for k, v in (jload(M / "portfolio" / "buy_call_latest.json", {}).get("calls") or {}).items():
         d = out.setdefault(k, {})
         d["buy"] = v.get("grade_now") in ("Strong Buy", "Buy")
+        d["strong"] = v.get("grade_now") == "Strong Buy"
         d.setdefault("ticker", v.get("ticker"))
         d["name"] = d.get("name") or v.get("company")
     return out
@@ -78,6 +79,8 @@ def qualifies(m, c, k):
     a = c["add"]
     if m.get("killed") or m.get("adv_ok") is False or m.get("alpha") is None or not m.get("ticker"):
         return False
+    if a.get("strong_buy_only"):   # 마스터 지시 2026-12-01 "Strong Buy가 나오는 종목은 포트폴리오 매니지먼트로"
+        return m["alpha"] >= a["alpha_min"] and bool(m.get("strong"))
     return m["alpha"] >= a["alpha_min"] and ((m.get("composite") or 0) >= (k["add_comp"] or 99) or bool(a["buy_call_counts"] and m.get("buy")))
 
 
@@ -88,6 +91,10 @@ def failing(m, c, k):
     a = c["add"]
     if c["remove"].get("use_add_criteria", True) and m.get("alpha") is not None and m["alpha"] < a["alpha_min"]:
         return f"알파 {m['alpha']:.1f} < {a['alpha_min']}"   # 알파 미달은 종합 점수 없이도 판정한다(2026-11-06 점검 — 종합 미산정 종목이 영영 안 빠지던 구멍)
+    if a.get("strong_buy_only") and c["remove"].get("use_add_criteria", True) and m.get("alpha") is not None:
+        if m.get("adv_ok") is False:
+            return "거래대금 미달"
+        return "" if m.get("strong") else "Strong Buy 아님(현재가 기준 리포트 규칙 등급)"
     if m.get("alpha") is None or m.get("composite") is None or k["add_comp"] is None:
         return None
     # 편입 기준과 같은 잣대로 판정한다(마스터 지시 2026-11-06 "와치리스트 후보 기준에 충족하지 못하면 디리스트하도록 해라")

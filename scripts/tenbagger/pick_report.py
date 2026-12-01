@@ -29,6 +29,7 @@ QUEUE = ROOT / "knowledge" / "models" / "tenbagger" / "report_queue.txt"
 FIELDS = ["date", "id", "ticker", "html", "view"]
 REPEAT_DAYS = 30
 MIN_UPSIDE = 0.10    # 업사이드 +10% 미만 종목은 Analysis로 다루지 않는다(마스터 지시 2026-11-29 "업사이드가 +10% 이상인 종목만 다뤄라") — 마스터 요청 대기열은 예외
+MIN_RR = 1.0        # 손익비 1.0 미만도 다루지 않는다(마스터 지시 2026-12-01 "업사이드가 10%에다가 손익비 1.0 이상인 종목을 Analysis 리포트로")
 UPSIDE_DAYS = 120    # 등급 원장의 지난 업사이드를 이 기간까지 믿는다(그 뒤 종가로 다시 환산)
 REPEAT_MIN_DAYS = 7    # 주중 매시간 회차에서 후보가 바닥났을 때만 — 이보다 짧으면 같은 내용 반복이다
 
@@ -72,8 +73,35 @@ def low_upside(today, uni):
                     up = px0 * (1 + up) / px - 1
         except (ValueError, IndexError):
             pass
-        if up < MIN_UPSIDE:
+        try:
+            rr = float(r.get("rr") or "nan")
+        except ValueError:
+            rr = float("nan")
+        if up < MIN_UPSIDE or rr < MIN_RR:
             out |= {tk} | ({eid} if eid else set())
+    seen = set(last) | {ids.get(tk) for tk in last}
+    out |= {k for k in v2_fail() if k not in seen}   # 리포트가 없는 종목은 v2 밸류에이션이 있으면 그것으로 미리 거른다(2026-12-01)
+    return out
+
+
+def v2_fail(d=None):
+    """v2 밸류에이션(knowledge/models/valuation/v2/<id>.json)의 시나리오로 미리 잰 업사이드·손익비가 관문 미달인 id
+    업사이드 = Σ 확률 × v0 − 1(v0 = 내재가치 ÷ 시가), 손익비 = (강세 v0 − 1) ÷ (1 − 약세 v0). 약세 v0 ≥ 1이면 하방 없음(통과)"""
+    d = d or ROOT / "knowledge" / "models" / "valuation" / "v2"
+    out = set()
+    for f in Path(d).glob("*.json"):
+        try:
+            v = json.loads(f.read_text(encoding="utf-8"))
+            if str(v.get("as_of") or "")[:10] < (date.today() - timedelta(days=45)).isoformat():
+                continue   # 45일 넘은 평가는 시가가 달라 쓰지 않는다
+            sc = v.get("scenarios") or {}
+            up = sum(float(v["prob"]) * float(v["v0"]) for v in sc.values()) - 1
+            bull, bear = float(sc["bull"]["v0"]), float(sc["bear"]["v0"])
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+        rr = (bull - 1) / (1 - bear) if bear < 1 else float("inf")
+        if up < MIN_UPSIDE or rr < MIN_RR:
+            out.add(f.stem)
     return out
 
 
@@ -196,7 +224,7 @@ def report_low(eid, why):
         nm, tk = u.get("name") or eid, u.get("ticker") or ""
         line = notify.company_line([eid]) if hasattr(notify, "company_line") else ""
         parts = ["Chiip Analysis — 업사이드 미달로 건너뜀", nm + (f"({tk})" if tk else ""), line or "",
-                 f"사유: {why}", f"기준: 목표주가 업사이드 +{MIN_UPSIDE:.0%} 이상만 리포트(14일 뒤 다시 후보)"]
+                 f"사유: {why}", f"기준: 목표주가 업사이드 +{MIN_UPSIDE:.0%} 이상·손익비 {MIN_RR} 이상만 리포트(14일 뒤 다시 후보)"]
         txt = "\n".join(x for x in parts if x)
         notify.send(txt, level="P2")
     except Exception as e:   # 보고 실패가 회차를 멈추지 않게

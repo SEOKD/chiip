@@ -15,8 +15,9 @@ ROOT = Path(__file__).resolve().parents[2]
 KST = timezone(timedelta(hours=9))
 CHANNELS = (("mcp__4056a804-908b-4b7a-b720-ace3a2bcabc9__", "fiscal"), ("mcp__easyconomics__", "easyconomics"))
 DOWN_H = {"fiscal": 1, "easyconomics": 6}
-BAD = re.compile(r"rate.?limit|too many requests|\b429\b|quota|limit exceeded|exceeded (?:your|the)|unauthori[sz]ed|\b401\b|\b403\b|forbidden|"
-                 r"\b50[0234]\b|service unavailable|bad gateway|internal server error|timed? ?out|connection (?:refused|reset)", re.I)
+# 상태 코드는 앞뒤가 글자·숫자·소수점이 아닐 때만 — 정상 응답의 소수(hit_rate 0.502 등), 필터 코드 o500k를 502·500으로 읽어 6시간 막던 오탐(2026-12-01)
+BAD = re.compile(r"rate.?limit|too many requests|(?<![\w.])429(?![\w.])|quota|limit exceeded|exceeded (?:your|the)|unauthori[sz]ed|(?<![\w.])40[13](?![\w.])|forbidden|"
+                 r"(?<![\w.])50[0234](?![\w.])|service unavailable|bad gateway|internal server error|timed? ?out|connection (?:refused|reset)", re.I)
 
 
 def fallback(ch):
@@ -39,6 +40,8 @@ def main(event):
         return
     resp = json.dumps(inp.get("tool_response") or inp.get("error") or "", ensure_ascii=False)[:4000]
     failed = event == "failure"
+    if failed and not BAD.search(resp) and re.search(r"(?<![\w.])(?:400|404|422)(?![\w.])|unsupported|invalid|validation", resp, re.I):
+        return   # 입력 오류(잘못된 필터·인자)는 장애가 아니다 — 6시간 막지 않는다(2026-12-01 screener_scan 422)
     if not (failed or BAD.search(resp)):
         return
     if not failed and '"error":null' in resp.replace(" ", "") and not re.search(r"rate.?limit|too many|quota|exceeded", resp, re.I):

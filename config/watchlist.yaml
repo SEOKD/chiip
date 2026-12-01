@@ -6,6 +6,7 @@ add:
   composite_pct: 0.75     # 종합 점수가 그날 평가 종목 중 상위 25%(분위 — 점수 눈금이 바뀌어도 같은 뜻, 2026-11-04 분포 최고 6.5라 고정 7.0은 닿지 않는다)
   buy_call_counts: true   # 리포트 규칙 등급이 현재가로 Buy 이상(buy_call_latest)이면 종합 점수 대신 인정
   confirm_days: 2         # 서로 다른 날 연속 충족해야 편입(하루 잡음 방지)
+  strong_buy_only: true   # 2026-12-01 마스터 지시 "Strong Buy가 나오는 종목은 포트폴리오 매니지먼트로" — 편입·유지 = 알파 ≥ alpha_min + 현재가 기준 리포트 규칙 등급 Strong Buy(종합 점수 경로는 쓰지 않는다)
 remove:
   use_add_criteria: true  # 편입 기준(alpha_min·composite_pct·Buy Call·거래대금)에 못 미치면 제외(마스터 지시 2026-11-06). false면 아래 중앙값 규칙
   alpha_pct: 0.5          # 알파와 종합 점수가 '둘 다' 그날 분포의 중앙값 아래일 때만 미달(하나만 낮으면 유지 — 보수적 제외)
@@ -21,7 +22,7 @@ tenbagger_gate:           # 2026-11-29 마스터 지시 "Ten-bagger 리스트 �
   alpha_min: 5.0
   upside_min: 0.20        # 현재가 기준 목표주가 업사이드
   rr_min: 1.0             # 현재가 기준 손익비(report_layout.reward_risk)
-  grades: [Strong Buy, Buy]
+  grades: [Strong Buy]    # 2026-12-01 마스터 지시 "Strong Buy가 나오는 종목은 포트폴리오 매니지먼트로"(이전 [Strong Buy, Buy] — 2026-11-29)
   report_days: 45         # buy_call.report_days와 같게
   remove_days: 2          # 관문이 넣은 종목이 서로 다른 날 연속 미달이면 종료(사후 보고)
   suggest_n: 5            # Daily '담을 후보' 개수

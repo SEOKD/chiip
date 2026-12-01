@@ -227,6 +227,7 @@ def priority(x, alpha, now, c=None):
         days = (now - datetime.fromisoformat(ev)).total_seconds() / 86400
         s += q.get("event_bonus", 2.0) * max(0.0, 1 - days / q.get("event_days", 5))
     s += q.get("age_per_day", 0.05) * (now - datetime.fromisoformat(x["added"])).total_seconds() / 86400
+    s += q.get("spot_weight", 1.0) * float(x.get("spot") or 0)   # 주목 점수(radar/spotlight.py, 2026-12-01) — 알파가 없는 새 종목도 사건이 겹치면 앞으로
     return round(s, 2)
 
 
