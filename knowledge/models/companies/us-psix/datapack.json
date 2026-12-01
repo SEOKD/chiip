@@ -2656,718 +2656,6 @@
    "sell_planned_n": 0
   }
  },
- "assets": {
-  "as_of": "3Q26",
-  "unit": "$M",
-  "source": "SEC 공시 데이터(10-K·10-Q) + FY2025 10-K 주석 4·5(유형자산·무형자산 항목) https://www.sec.gov/Archives/edgar/data/1137091/000162828026013207/psix-20251231.htm",
-  "note_periods": [
-   "2025-12-31",
-   "2024-12-31"
-  ],
-  "ppe": [
-   {
-    "name": "임차 개량",
-    "kind": "leasehold",
-    "gross": [
-     11.268,
-     8.352
-    ],
-    "accum": [
-     null,
-     null
-    ],
-    "life": null
-   },
-   {
-    "name": "기계·장비",
-    "kind": "equipment",
-    "gross": [
-     53.306,
-     48.643
-    ],
-    "accum": [
-     null,
-     null
-    ],
-    "life": [
-     1,
-     10
-    ]
-   },
-   {
-    "name": "건설 중 자산",
-    "kind": "cip",
-    "gross": [
-     3.151,
-     2.454
-    ],
-    "accum": [
-     null,
-     null
-    ]
-   }
-  ],
-  "ppe_accum": [
-   44.711,
-   44.043
-  ],
-  "intangibles": [
-   {
-    "name": "영업권",
-    "kind": "goodwill",
-    "gross": [
-     29.835,
-     29.835
-    ],
-    "accum": [
-     0,
-     0
-    ],
-    "acquired": true
-   },
-   {
-    "name": "고객 관계",
-    "kind": "finite",
-    "gross": [
-     34.94,
-     34.94
-    ],
-    "accum": [
-     33.751,
-     32.589
-    ],
-    "life": [
-     3,
-     15
-    ],
-    "acquired": true
-   },
-   {
-    "name": "개발 기술",
-    "kind": "finite",
-    "gross": [
-     0.7,
-     0.7
-    ],
-    "accum": [
-     0.7,
-     0.7
-    ],
-    "life": [
-     3,
-     15
-    ],
-    "acquired": true
-   },
-   {
-    "name": "상표",
-    "kind": "finite",
-    "gross": [
-     1.7,
-     1.7
-    ],
-    "accum": [
-     1.653,
-     1.597
-    ],
-    "life": [
-     3,
-     15
-    ],
-    "acquired": true
-   }
-  ],
-  "dep_annual": [
-   {
-    "year": 2025,
-    "dep": 4.17,
-    "amort": 1.218
-   },
-   {
-    "year": 2024,
-    "dep": 3.74,
-    "amort": 1.459
-   }
-  ],
-  "quarters": [
-   {
-    "q": "3Q12",
-    "end": "2012-09-30",
-    "da": 0.279,
-    "ppe_net": 6.413,
-    "ppe_gross": 11.559
-   },
-   {
-    "q": "4Q12",
-    "end": "2012-12-31",
-    "da": 0.357,
-    "ppe_net": 7.145,
-    "ppe_gross": 12.636
-   },
-   {
-    "q": "1Q13",
-    "end": "2013-03-31",
-    "da": 0.364,
-    "ppe_net": 7.828,
-    "ppe_gross": 13.537
-   },
-   {
-    "q": "2Q13",
-    "end": "2013-06-30",
-    "da": 0.385,
-    "ppe_net": 9.937,
-    "ppe_gross": 16.02
-   },
-   {
-    "q": "3Q13",
-    "end": "2013-09-30",
-    "da": 0.395,
-    "ppe_net": 11.338,
-    "ppe_gross": 17.702
-   },
-   {
-    "q": "4Q13",
-    "end": "2013-12-31",
-    "da": 0.424,
-    "ppe_net": 13.104,
-    "ppe_gross": 19.75
-   },
-   {
-    "q": "1Q14",
-    "end": "2014-03-31",
-    "da": 0.488,
-    "ppe_net": 14.264,
-    "ppe_gross": 21.181
-   },
-   {
-    "q": "2Q14",
-    "end": "2014-06-30",
-    "da": 1.197,
-    "ppe_net": 18.539,
-    "ppe_gross": 25.841
-   },
-   {
-    "q": "3Q14",
-    "end": "2014-09-30",
-    "da": 1.447,
-    "ppe_net": 19.508,
-    "ppe_gross": 27.318
-   }
-  ],
-  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
-  "roic": {
-   "periods": [
-    "TTM 3Q26",
-    "TTM 3Q25"
-   ],
-   "rev": [
-    674.433,
-    675.481
-   ],
-   "ebit": [
-    100.448,
-    110.66
-   ],
-   "acq_amort": [
-    1.218,
-    1.459
-   ],
-   "tax_rate": 0.21,
-   "lease_liab": [
-    60.287,
-    56.939,
-    26.218
-   ],
-   "lease_rate": 0.071,
-   "impairment_cum": 11.633,
-   "capital": {
-    "nwc": [
-     119.961,
-     149.125,
-     109.965
-    ],
-    "rou": [
-     58.212,
-     54.488,
-     24.319
-    ],
-    "goodwill": [
-     34.921,
-     29.835,
-     29.835
-    ],
-    "intangibles": [
-     1.062,
-     1.533,
-     2.819
-    ],
-    "other": [
-     -4.91,
-     5.79,
-     -9.395
-    ]
-   },
-   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
-  },
-  "hist": [
-   {
-    "q": "4Q16",
-    "end": "2016-12-31",
-    "rev": 98.28,
-    "ebit": -2.998,
-    "cogs": 86.376,
-    "capex": null,
-    "da": null,
-    "amort": 1.43,
-    "bal": {
-     "ar": 60.336,
-     "inv": 100.548,
-     "prepaid": null,
-     "ap": 53.588,
-     "accrued": null,
-     "deferred_rev": null,
-     "ppe": 20.127,
-     "rou": null,
-     "goodwill": 29.835,
-     "intangibles": 26.029,
-     "other": -8.777
-    },
-    "lease": null
-   },
-   {
-    "q": "1Q17",
-    "end": "2017-03-31",
-    "rev": 84.265,
-    "ebit": -5.6,
-    "cogs": 74.497,
-    "capex": null,
-    "da": null,
-    "amort": 1.209,
-    "bal": {
-     "ar": 64.305,
-     "inv": 97.286,
-     "prepaid": null,
-     "ap": 67.167,
-     "accrued": null,
-     "deferred_rev": null,
-     "ppe": 19.23,
-     "rou": null,
-     "goodwill": 29.835,
-     "intangibles": 24.819,
-     "other": -14.7
-    },
-    "lease": null
-   },
-   {
-    "q": "2Q17",
-    "end": "2017-06-30",
-    "rev": 100.922,
-    "ebit": -3.266,
-    "cogs": 88.443,
-    "capex": null,
-    "da": null,
-    "amort": 1.209,
-    "bal": {
-     "ar": 56.673,
-     "inv": 103.335,
-     "prepaid": null,
-     "ap": 55.61,
-     "accrued": null,
-     "deferred_rev": null,
-     "ppe": 19.05,
-     "rou": null,
-     "goodwill": 29.835,
-     "intangibles": 23.61,
-     "other": -13.189
-    },
-    "lease": null
-   },
-   {
-    "q": "3Q17",
-    "end": "2017-09-30",
-    "rev": 99.953,
-    "ebit": -5.708,
-    "cogs": 86.702,
-    "capex": null,
-    "da": null,
-    "amort": 1.21,
-    "bal": {
-     "ar": 60.811,
-     "inv": 113.074,
-     "prepaid": null,
-     "ap": 54.195,
-     "accrued": null,
-     "deferred_rev": null,
-     "ppe": 18.974,
-     "rou": null,
-     "goodwill": 29.835,
-     "intangibles": 22.401,
-     "other": -11.375
-    },
-    "lease": null
-   },
-   {
-    "q": "4Q17",
-    "end": "2017-12-31",
-    "rev": 131.476,
-    "ebit": -3.472,
-    "cogs": 115.981,
-    "capex": null,
-    "da": null,
-    "amort": 1.21,
-    "bal": {
-     "ar": 68.66,
-     "inv": 86.724,
-     "prepaid": null,
-     "ap": 51.225,
-     "accrued": null,
-     "deferred_rev": null,
-     "ppe": 18.96,
-     "rou": null,
-     "goodwill": 29.835,
-     "intangibles": 21.491,
-     "other": -6.421
-    },
-    "lease": null
-   },
-   {
-    "q": "1Q18",
-    "end": "2018-03-31",
-    "rev": 94.413,
-    "ebit": -10.447,
-    "cogs": 84.54,
-    "capex": null,
-    "da": null,
-    "amort": 1.045,
-    "bal": {
-     "ar": 58.87,
-     "inv": 91.689,
-     "prepaid": null,
-     "ap": 55.221,
-     "accrued": null,
-     "deferred_rev": 1.299,
-     "ppe": 18.474,
-     "rou": null,
-     "goodwill": 29.835,
-     "intangibles": 23.175,
-     "other": -10.354
-    },
-    "lease": null
-   },
-   {
-    "q": "2Q18",
-    "end": "2018-06-30",
-    "rev": 127.073,
-    "ebit": -3.492,
-    "cogs": 109.006,
-    "capex": null,
-    "da": null,
-    "amort": 1.321,
-    "bal": {
-     "ar": 70.324,
-     "inv": 95.957,
-     "prepaid": null,
-     "ap": 64.422,
-     "accrued": null,
-     "deferred_rev": 1.299,
-     "ppe": 24.931,
-     "rou": null,
-     "goodwill": 29.835,
-     "intangibles": 21.854,
-     "other": -12.201
-    },
-    "lease": null
-   },
-   {
-    "q": "3Q18",
-    "end": "2018-09-30",
-    "rev": 136.318,
-    "ebit": -6.595,
-    "cogs": 117.51,
-    "capex": null,
-    "da": null,
-    "amort": 1.321,
-    "bal": {
-     "ar": 71.639,
-     "inv": 112.392,
-     "prepaid": null,
-     "ap": 88.798,
-     "accrued": null,
-     "deferred_rev": null,
-     "ppe": 24.536,
-     "rou": null,
-     "goodwill": 29.835,
-     "intangibles": 20.534,
-     "other": -12.794
-    },
-    "lease": null
-   },
-   {
-    "q": "4Q18",
-    "end": "2018-12-31",
-    "rev": 138.234,
-    "ebit": -16.171,
-    "cogs": 126.213,
-    "capex": null,
-    "da": null,
-    "amort": 1.321,
-    "bal": {
-     "ar": 86.471,
-     "inv": 105.614,
-     "prepaid": null,
-     "ap": 85.218,
-     "accrued": null,
-     "deferred_rev": 4.897,
-     "ppe": 24.266,
-     "rou": null,
-     "goodwill": 29.835,
-     "intangibles": 17.01,
-     "other": -14.661
-    },
-    "lease": null
-   },
-   {
-    "q": "1Q19",
-    "end": "2019-03-31",
-    "rev": 115.787,
-    "ebit": -5.565,
-    "cogs": 98.083,
-    "capex": null,
-    "da": null,
-    "amort": 0.91,
-    "bal": {
-     "ar": 69.766,
-     "inv": 117.801,
-     "prepaid": null,
-     "ap": 85.24,
-     "accrued": null,
-     "deferred_rev": 7.862,
-     "ppe": 23.839,
-     "rou": 23.294,
-     "goodwill": 29.835,
-     "intangibles": 16.1,
-     "other": -5.134
-    },
-    "lease": 23.986
-   },
-   {
-    "q": "2Q19",
-    "end": "2019-06-30",
-    "rev": 138.684,
-    "ebit": 4.72,
-    "cogs": 113.07,
-    "capex": null,
-    "da": null,
-    "amort": 0.909,
-    "bal": {
-     "ar": 76.129,
-     "inv": 109.756,
-     "prepaid": null,
-     "ap": 83.915,
-     "accrued": null,
-     "deferred_rev": 4.689,
-     "ppe": 23.436,
-     "rou": 22.598,
-     "goodwill": 29.835,
-     "intangibles": 15.191,
-     "other": -7.506
-    },
-    "lease": 23.387
-   },
-   {
-    "q": "3Q19",
-    "end": "2019-09-30",
-    "rev": 138.512,
-    "ebit": 8.135,
-    "cogs": 111.64,
-    "capex": null,
-    "da": null,
-    "amort": 0.91,
-    "bal": {
-     "ar": 77.209,
-     "inv": 114.675,
-     "prepaid": null,
-     "ap": 86.305,
-     "accrued": null,
-     "deferred_rev": 15.959,
-     "ppe": 23.468,
-     "rou": 21.644,
-     "goodwill": 29.835,
-     "intangibles": 14.281,
-     "other": -7.858
-    },
-    "lease": 22.433
-   },
-   {
-    "q": "4Q19",
-    "end": "2019-12-31",
-    "rev": 153.093,
-    "ebit": 9.913,
-    "cogs": 123.395,
-    "capex": null,
-    "da": null,
-    "amort": 0.909,
-    "bal": {
-     "ar": 104.515,
-     "inv": 108.839,
-     "prepaid": null,
-     "ap": 75.835,
-     "accrued": null,
-     "deferred_rev": 26.898,
-     "ppe": 23.194,
-     "rou": 20.677,
-     "goodwill": 29.835,
-     "intangibles": 13.372,
-     "other": -4.079
-    },
-    "lease": 21.468
-   },
-   {
-    "q": "1Q20",
-    "end": "2020-03-31",
-    "rev": 105.097,
-    "ebit": -3.691,
-    "cogs": 87.383,
-    "capex": null,
-    "da": null,
-    "amort": 0.763,
-    "bal": {
-     "ar": 58.956,
-     "inv": 125.6,
-     "prepaid": null,
-     "ap": 67.313,
-     "accrued": null,
-     "deferred_rev": 36.67,
-     "ppe": 22.711,
-     "rou": 19.692,
-     "goodwill": 29.835,
-     "intangibles": 12.608,
-     "other": -5.421
-    },
-    "lease": 20.515
-   },
-   {
-    "q": "2Q20",
-    "end": "2020-06-30",
-    "rev": 93.056,
-    "ebit": -15.381,
-    "cogs": 89.279,
-    "capex": null,
-    "da": null,
-    "amort": 0.764,
-    "bal": {
-     "ar": 62.038,
-     "inv": 140.321,
-     "prepaid": null,
-     "ap": 67.367,
-     "accrued": null,
-     "deferred_rev": 52.412,
-     "ppe": 22.137,
-     "rou": 19.014,
-     "goodwill": 29.835,
-     "intangibles": 11.845,
-     "other": -11.41
-    },
-    "lease": 19.822
-   },
-   {
-    "q": "3Q20",
-    "end": "2020-09-30",
-    "rev": 114.45,
-    "ebit": -1.113,
-    "cogs": 96.281,
-    "capex": null,
-    "da": null,
-    "amort": 0.763,
-    "bal": {
-     "ar": 52.379,
-     "inv": 128.827,
-     "prepaid": null,
-     "ap": 45.237,
-     "accrued": null,
-     "deferred_rev": 52.502,
-     "ppe": 21.116,
-     "rou": 18.083,
-     "goodwill": 29.835,
-     "intangibles": 11.082,
-     "other": -12.799
-    },
-    "lease": 18.916
-   }
-  ],
-  "intangible_cap": {
-   "rd": [
-    [
-     2010,
-     3.0
-    ],
-    [
-     2011,
-     4.0
-    ],
-    [
-     2012,
-     6.8
-    ],
-    [
-     2013,
-     9.4
-    ],
-    [
-     2014,
-     19.305
-    ],
-    [
-     2015,
-     23.574
-    ],
-    [
-     2016,
-     18.961
-    ],
-    [
-     2017,
-     19.944
-    ],
-    [
-     2018,
-     28.601
-    ],
-    [
-     2019,
-     24.932
-    ],
-    [
-     2020,
-     25.375
-    ],
-    [
-     2021,
-     22.435
-    ],
-    [
-     2022,
-     18.896
-    ],
-    [
-     2023,
-     19.457
-    ],
-    [
-     2024,
-     20.056
-    ],
-    [
-     2025,
-     18.164
-    ]
-   ],
-   "sga": []
-  },
-  "missing": [
-   "유형자산 항목별 누적상각(합계만 공시)"
-  ]
- },
  "ops": {
   "q": [
    {
@@ -3739,5 +3027,722 @@
    "trim": "목표주가는 동종 배수의 일부만 인정한 값이다. 경영진 공백이 메워지기 전에 동종 중앙 배수에 닿으면 기대가 앞선 것이다",
    "style": "유통 물량이 적고 공매도가 유통의 14%라 실적일 전후 하루 20~40% 움직인 적이 올해 세 번이다"
   }
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) + FY2025 10-K 주석 4·5(유형자산·무형자산 항목) https://www.sec.gov/Archives/edgar/data/1137091/000162828026013207/psix-20251231.htm",
+  "note_periods": [
+   "2025-12-31",
+   "2024-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "임차 개량",
+    "kind": "leasehold",
+    "gross": [
+     11.268,
+     8.352
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "life": null
+   },
+   {
+    "name": "기계·장비",
+    "kind": "equipment",
+    "gross": [
+     53.306,
+     48.643
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "life": [
+     1,
+     10
+    ]
+   },
+   {
+    "name": "건설 중 자산",
+    "kind": "cip",
+    "gross": [
+     3.151,
+     2.454
+    ],
+    "accum": [
+     null,
+     null
+    ]
+   }
+  ],
+  "ppe_accum": [
+   44.711,
+   44.043
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     29.835,
+     29.835
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "고객 관계",
+    "kind": "finite",
+    "gross": [
+     34.94,
+     34.94
+    ],
+    "accum": [
+     33.751,
+     32.589
+    ],
+    "life": [
+     3,
+     15
+    ],
+    "acquired": true
+   },
+   {
+    "name": "개발 기술",
+    "kind": "finite",
+    "gross": [
+     0.7,
+     0.7
+    ],
+    "accum": [
+     0.7,
+     0.7
+    ],
+    "life": [
+     3,
+     15
+    ],
+    "acquired": true
+   },
+   {
+    "name": "상표",
+    "kind": "finite",
+    "gross": [
+     1.7,
+     1.7
+    ],
+    "accum": [
+     1.653,
+     1.597
+    ],
+    "life": [
+     3,
+     15
+    ],
+    "acquired": true
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 4.17,
+    "amort": 1.218
+   },
+   {
+    "year": 2024,
+    "dep": 3.74,
+    "amort": 1.459
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "da": 0.931,
+    "ppe_net": 14.1,
+    "ppe_gross": 57.335
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 0.904,
+    "ppe_net": 15.406,
+    "ppe_gross": 59.449
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 0.975,
+    "ppe_net": 19.68,
+    "ppe_gross": 64.698
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 1.025,
+    "ppe_net": 21.008,
+    "ppe_gross": 66.466
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 1.087,
+    "ppe_net": 21.102,
+    "ppe_gross": 67.617
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 1.083,
+    "ppe_net": 23.014,
+    "ppe_gross": 67.725
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 1.443,
+    "ppe_net": 32.281,
+    "ppe_gross": 80.535
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 1.401,
+    "ppe_net": 31.908,
+    "ppe_gross": 81.404
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 1.4,
+    "ppe_net": 33.485,
+    "ppe_gross": 84.144
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    674.433,
+    675.481
+   ],
+   "ebit": [
+    100.448,
+    110.66
+   ],
+   "acq_amort": [
+    1.218,
+    1.459
+   ],
+   "tax_rate": 0.21,
+   "lease_liab": [
+    60.287,
+    56.939,
+    26.218
+   ],
+   "lease_rate": 0.071,
+   "impairment_cum": 11.633,
+   "capital": {
+    "nwc": [
+     119.961,
+     149.125,
+     109.965
+    ],
+    "ppe": [
+     33.485,
+     21.102,
+     14.1
+    ],
+    "rou": [
+     58.212,
+     54.488,
+     24.319
+    ],
+    "goodwill": [
+     34.921,
+     29.835,
+     29.835
+    ],
+    "intangibles": [
+     1.062,
+     1.533,
+     2.819
+    ],
+    "other": [
+     -4.91,
+     5.79,
+     -9.395
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-12-31",
+    "rev": 137.007,
+    "ebit": 13.908,
+    "cogs": 107.589,
+    "capex": null,
+    "da": 1.034,
+    "amort": 0.526,
+    "bal": {
+     "ar": 89.894,
+     "inv": 120.56,
+     "prepaid": null,
+     "ap": 76.43,
+     "accrued": null,
+     "deferred_rev": 2.256,
+     "ppe": 13.844,
+     "rou": 13.282,
+     "goodwill": 29.835,
+     "intangibles": 5.66,
+     "other": -8.352
+    },
+    "lease": 13.865
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-03-31",
+    "rev": 116.469,
+    "ebit": 8.524,
+    "cogs": 93.0,
+    "capex": null,
+    "da": 1.01,
+    "amort": 0.436,
+    "bal": {
+     "ar": 83.078,
+     "inv": 132.269,
+     "prepaid": null,
+     "ap": 79.695,
+     "accrued": null,
+     "deferred_rev": 2.805,
+     "ppe": 13.269,
+     "rou": 12.321,
+     "goodwill": 29.835,
+     "intangibles": 5.223,
+     "other": -9.786
+    },
+    "lease": 13.031
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-06-30",
+    "rev": 121.865,
+    "ebit": 11.305,
+    "cogs": 94.911,
+    "capex": null,
+    "da": 0.965,
+    "amort": 0.437,
+    "bal": {
+     "ar": 78.196,
+     "inv": 113.215,
+     "prepaid": null,
+     "ap": 71.697,
+     "accrued": null,
+     "deferred_rev": 2.399,
+     "ppe": 13.816,
+     "rou": 25.005,
+     "goodwill": 29.835,
+     "intangibles": 4.787,
+     "other": -10.021
+    },
+    "lease": 26.069
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-30",
+    "rev": 115.884,
+    "ebit": 12.112,
+    "cogs": 87.979,
+    "capex": null,
+    "da": 0.95,
+    "amort": 0.436,
+    "bal": {
+     "ar": 71.42,
+     "inv": 94.388,
+     "prepaid": null,
+     "ap": 75.516,
+     "accrued": null,
+     "deferred_rev": 2.522,
+     "ppe": 13.935,
+     "rou": 27.836,
+     "goodwill": 29.835,
+     "intangibles": 4.35,
+     "other": -8.188
+    },
+    "lease": 29.573
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-31",
+    "rev": 104.755,
+    "ebit": 12.334,
+    "cogs": 77.219,
+    "capex": null,
+    "da": 0.929,
+    "amort": 0.437,
+    "bal": {
+     "ar": 66.979,
+     "inv": 84.947,
+     "prepaid": 8.518,
+     "ap": 67.355,
+     "accrued": null,
+     "deferred_rev": 2.741,
+     "ppe": 14.928,
+     "rou": 27.145,
+     "goodwill": 29.835,
+     "intangibles": 3.914,
+     "other": -7.687
+    },
+    "lease": 28.982
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-31",
+    "rev": 95.24,
+    "ebit": 10.662,
+    "cogs": 69.484,
+    "capex": null,
+    "da": 0.952,
+    "amort": 0.365,
+    "bal": {
+     "ar": 49.291,
+     "inv": 88.8,
+     "prepaid": 8.518,
+     "ap": 72.821,
+     "accrued": null,
+     "deferred_rev": 2.766,
+     "ppe": 14.911,
+     "rou": 26.35,
+     "goodwill": 29.835,
+     "intangibles": 3.549,
+     "other": -6.775
+    },
+    "lease": 28.218
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "rev": 110.586,
+    "ebit": 25.344,
+    "cogs": 75.398,
+    "capex": null,
+    "da": 0.953,
+    "amort": 0.365,
+    "bal": {
+     "ar": 64.26,
+     "inv": 93.446,
+     "prepaid": 8.518,
+     "ap": 66.945,
+     "accrued": null,
+     "deferred_rev": 9.542,
+     "ppe": 14.625,
+     "rou": 25.343,
+     "goodwill": 29.835,
+     "intangibles": 3.184,
+     "other": -9.232
+    },
+    "lease": 27.25
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "rev": 125.842,
+    "ebit": 20.451,
+    "cogs": 89.418,
+    "capex": null,
+    "da": 0.931,
+    "amort": 0.365,
+    "bal": {
+     "ar": 77.493,
+     "inv": 104.889,
+     "prepaid": 15.786,
+     "ap": 76.615,
+     "accrued": null,
+     "deferred_rev": 11.588,
+     "ppe": 14.1,
+     "rou": 24.319,
+     "goodwill": 29.835,
+     "intangibles": 2.819,
+     "other": -9.395
+    },
+    "lease": 26.218
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 144.299,
+    "ebit": 25.187,
+    "cogs": 101.13,
+    "capex": null,
+    "da": 0.904,
+    "amort": 0.364,
+    "bal": {
+     "ar": 68.958,
+     "inv": 93.872,
+     "prepaid": 6.396,
+     "ap": 58.208,
+     "accrued": null,
+     "deferred_rev": 10.184,
+     "ppe": 15.406,
+     "rou": 23.275,
+     "goodwill": 29.835,
+     "intangibles": 2.454,
+     "other": -10.829
+    },
+    "lease": 25.166
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "rev": 135.446,
+    "ebit": 24.634,
+    "cogs": 95.152,
+    "capex": null,
+    "da": 0.975,
+    "amort": 0.307,
+    "bal": {
+     "ar": 81.614,
+     "inv": 116.788,
+     "prepaid": 6.364,
+     "ap": 66.198,
+     "accrued": null,
+     "deferred_rev": 18.801,
+     "ppe": 19.68,
+     "rou": 39.946,
+     "goodwill": 29.835,
+     "intangibles": 2.147,
+     "other": -4.816
+    },
+    "lease": 42.031
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "rev": 191.907,
+    "ebit": 32.482,
+    "cogs": 137.824,
+    "capex": null,
+    "da": 1.025,
+    "amort": 0.306,
+    "bal": {
+     "ar": 82.098,
+     "inv": 148.98,
+     "prepaid": 4.218,
+     "ap": 89.605,
+     "accrued": null,
+     "deferred_rev": 21.481,
+     "ppe": 21.008,
+     "rou": 46.549,
+     "goodwill": 29.835,
+     "intangibles": 1.841,
+     "other": -5.989
+    },
+    "lease": 48.721
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "rev": 203.829,
+    "ebit": 28.357,
+    "cogs": 155.118,
+    "capex": null,
+    "da": 1.087,
+    "amort": 0.308,
+    "bal": {
+     "ar": 87.97,
+     "inv": 152.223,
+     "prepaid": 5.044,
+     "ap": 83.587,
+     "accrued": null,
+     "deferred_rev": 12.525,
+     "ppe": 21.102,
+     "rou": 54.488,
+     "goodwill": 29.835,
+     "intangibles": 1.533,
+     "other": 5.79
+    },
+    "lease": 56.939
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 191.223,
+    "ebit": 24.241,
+    "cogs": 149.412,
+    "capex": null,
+    "da": 1.083,
+    "amort": 0.297,
+    "bal": {
+     "ar": 90.446,
+     "inv": 127.363,
+     "prepaid": 4.5,
+     "ap": 48.196,
+     "accrued": null,
+     "deferred_rev": 3.486,
+     "ppe": 23.014,
+     "rou": 52.911,
+     "goodwill": 29.835,
+     "intangibles": 1.236,
+     "other": -5.914
+    },
+    "lease": 55.743
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "rev": 128.592,
+    "ebit": 11.393,
+    "cogs": 99.168,
+    "capex": null,
+    "da": 1.443,
+    "amort": 0.249,
+    "bal": {
+     "ar": 73.69,
+     "inv": 129.243,
+     "prepaid": 4.293,
+     "ap": 42.544,
+     "accrued": null,
+     "deferred_rev": 2.597,
+     "ppe": 32.281,
+     "rou": 61.164,
+     "goodwill": 34.921,
+     "intangibles": 1.607,
+     "other": -5.422
+    },
+    "lease": 62.979
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "rev": 152.544,
+    "ebit": 23.92,
+    "cogs": 111.176,
+    "capex": null,
+    "da": 1.401,
+    "amort": 0.28,
+    "bal": {
+     "ar": 80.18,
+     "inv": 127.582,
+     "prepaid": 3.859,
+     "ap": 49.508,
+     "accrued": null,
+     "deferred_rev": 14.337,
+     "ppe": 31.908,
+     "rou": 59.267,
+     "goodwill": 34.921,
+     "intangibles": 1.327,
+     "other": -5.853
+    },
+    "lease": 61.237
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "rev": 202.074,
+    "ebit": 40.894,
+    "cogs": 142.133,
+    "capex": null,
+    "da": 1.4,
+    "amort": 0.265,
+    "bal": {
+     "ar": 79.799,
+     "inv": 123.375,
+     "prepaid": 5.354,
+     "ap": 72.8,
+     "accrued": null,
+     "deferred_rev": 15.767,
+     "ppe": 33.485,
+     "rou": 58.212,
+     "goodwill": 34.921,
+     "intangibles": 1.062,
+     "other": -4.91
+    },
+    "lease": 60.287
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2010,
+     3.0
+    ],
+    [
+     2011,
+     4.0
+    ],
+    [
+     2012,
+     6.8
+    ],
+    [
+     2013,
+     9.4
+    ],
+    [
+     2014,
+     19.305
+    ],
+    [
+     2015,
+     23.574
+    ],
+    [
+     2016,
+     18.961
+    ],
+    [
+     2017,
+     19.944
+    ],
+    [
+     2018,
+     28.601
+    ],
+    [
+     2019,
+     24.932
+    ],
+    [
+     2020,
+     25.375
+    ],
+    [
+     2021,
+     22.435
+    ],
+    [
+     2022,
+     18.896
+    ],
+    [
+     2023,
+     19.457
+    ],
+    [
+     2024,
+     20.056
+    ],
+    [
+     2025,
+     18.164
+    ]
+   ],
+   "sga": []
+  },
+  "missing": [
+   "유형자산 항목별 누적상각(합계만 공시)"
+  ]
  }
 }
