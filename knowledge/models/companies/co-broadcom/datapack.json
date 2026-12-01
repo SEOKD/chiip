@@ -2,7 +2,7 @@
  "id": "co-broadcom",
  "name": "Broadcom",
  "ticker": "AVGO",
- "as_of": "2026-11-06",
+ "as_of": "2026-12-01",
  "unit": "B$",
  "industry": "semiconductor",
  "region_mix": {
@@ -10,12 +10,12 @@
  },
  "tax": 0.21,
  "profile": {
-  "price": 293.69,
+  "price": 324.3,
   "shares_basic": 4.77363,
   "shares_date": "2026-08-28",
   "cash": 23.975,
   "debt": 59.419,
-  "source": "가격 2026-11-06 종가 $293.69 · 주식 수 4,773,629,865(2026-08-28, FQ3 10-Q 표지) · 현금 $23,975M·차입 단기 $2,252M + 장기 $57,167M(10-Q 2026-08-02 재무상태표)"
+  "source": "가격 2026-11-30 종가 $324.30(TradingView) · 주식 수 4,773,629,865(2026-08-28, FQ3 10-Q 표지) · 현금 $23,975M·차입 단기 $2,252M + 장기 $57,167M(10-Q 2026-08-02 재무상태표)"
  },
  "dilution": {
   "potential_total": 0.121,
@@ -6095,12 +6095,13 @@
   "fiscal_key": "NASDAQ_AVGO",
   "shares_cover_implied": 4.77363,
   "fiscal_profile": {
-   "price": 293.69,
-   "market_cap": 1401.97,
+   "price": 324.3,
+   "market_cap": 1548.09,
    "total_cash": 23.975,
    "total_debt": 59.419,
    "balance_date": "2026-08-02",
-   "source": "Easyconomics(yfinance) company_profile 2026-11-07"
+   "source": "Easyconomics(yfinance) company_profile 2026-11-07",
+   "as_of": "2026-11-30"
   },
   "quarters_gaap": {
    "rev": {
@@ -6651,8 +6652,8 @@
    "debt": 7.079,
    "pb": 10.77,
    "goodwill": 25.47,
-   "pe_fwd": 34.61,
-   "ev_ebitda_fwd": 29.71,
+   "pe_fwd": 32.97,
+   "ev_ebitda_fwd": 28.29,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -6675,10 +6676,10 @@
      "ev_ebitda_fwd": 37.06
     }
    ],
-   "pe_fwd2": 21.39,
-   "ev_ebitda_fwd2": 18.65,
-   "pe_fwd3": 15.08,
-   "ev_ebitda_fwd3": 13.14,
+   "pe_fwd2": 20.37,
+   "ev_ebitda_fwd2": 17.76,
+   "pe_fwd3": 14.37,
+   "ev_ebitda_fwd3": 12.52,
    "ntm_ebit_margin": 0.3022,
    "ntm_growth": 0.8119
   },
@@ -6693,8 +6694,8 @@
    "debt": 4.963,
    "pb": 6.85,
    "goodwill": 13.874,
-   "pe_fwd": 24.18,
-   "ev_ebitda_fwd": 23.56,
+   "pe_fwd": 25.43,
+   "ev_ebitda_fwd": 25.44,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -6717,12 +6718,12 @@
      "ev_ebitda_fwd": 38.47
     }
    ],
-   "pe_fwd2": 15.72,
-   "ev_ebitda_fwd2": 15.46,
-   "pe_fwd3": 11.2,
-   "ev_ebitda_fwd3": 11.19,
-   "ntm_ebit_margin": 0.3935,
-   "ntm_growth": 0.6976
+   "pe_fwd2": 15.91,
+   "ev_ebitda_fwd2": 15.86,
+   "pe_fwd3": 10.72,
+   "ev_ebitda_fwd3": 10.69,
+   "ntm_ebit_margin": 0.3925,
+   "ntm_growth": 0.6659
   },
   {
    "name": "Nvidia",
@@ -6735,8 +6736,8 @@
    "debt": 33.366,
    "pb": 19.64,
    "goodwill": 21.125,
-   "pe_fwd": 14.98,
-   "ev_ebitda_fwd": 11.67,
+   "pe_fwd": 10.27,
+   "ev_ebitda_fwd": 8.08,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -6759,12 +6760,12 @@
      "ev_ebitda_fwd": 15.68
     }
    ],
-   "pe_fwd2": 9.44,
-   "ev_ebitda_fwd2": 7.84,
-   "pe_fwd3": 7.27,
-   "ev_ebitda_fwd3": 6.11,
-   "ntm_ebit_margin": 0.6353,
-   "ntm_growth": 0.8869
+   "pe_fwd2": 6.56,
+   "ev_ebitda_fwd2": 5.39,
+   "pe_fwd3": 4.9,
+   "ev_ebitda_fwd3": 4.14,
+   "ntm_ebit_margin": 0.6354,
+   "ntm_growth": 0.8548
   },
   {
    "name": "Qualcomm",
@@ -6777,34 +6778,34 @@
    "debt": 15.112,
    "pb": 5.82,
    "goodwill": 16.374,
-   "pe_fwd": 17.05,
-   "ev_ebitda_fwd": 20.62,
+   "pe_fwd": 17.6,
+   "ev_ebitda_fwd": 21.26,
    "hist_q": [
     {
      "date": "2025-12-31",
      "pe_fwd": 14.09,
-     "ev_ebitda_fwd": 11.53
+     "ev_ebitda_fwd": 11.49
     },
     {
      "date": "2026-03-31",
      "pe_fwd": 11.9,
-     "ev_ebitda_fwd": 9.46
+     "ev_ebitda_fwd": 9.43
     },
     {
      "date": "2026-06-30",
      "pe_fwd": 17.95,
-     "ev_ebitda_fwd": 14.4
+     "ev_ebitda_fwd": 14.35
     },
     {
      "date": "2026-09-30",
      "pe_fwd": 18.21,
-     "ev_ebitda_fwd": 14.85
+     "ev_ebitda_fwd": 14.8
     }
    ],
-   "pe_fwd2": 14.38,
-   "ev_ebitda_fwd2": 17.79,
-   "pe_fwd3": 11.9,
-   "ev_ebitda_fwd3": 15.15,
+   "pe_fwd2": 14.85,
+   "ev_ebitda_fwd2": 18.35,
+   "pe_fwd3": 12.28,
+   "ev_ebitda_fwd3": 15.62,
    "ntm_ebit_margin": 0.2618,
    "ntm_growth": 0.0807
   }
@@ -6812,15 +6813,15 @@
  "peers_basis": "ntm",
  "peers_source": "Fiscal.ai company_estimates(최근 4분기 매출·조정 EBIT, 다음 4분기 매출 추정)·calculated_market_cap·표준화 재무상태표 최근 분기, 2026-11-07 조회. 성장 = 다음 4분기 매출 추정 ÷ TTM − 1",
  "multiples_now": {
-  "pe_fwd": 16.88,
-  "ev_ebitda_fwd": 14.99,
-  "pe_fwd2": 10.62,
-  "ev_ebitda_fwd2": 9.49,
-  "pe_fwd3": 6.88,
-  "ev_ebitda_fwd3": 6.17
+  "pe_fwd": 18.64,
+  "ev_ebitda_fwd": 16.51,
+  "pe_fwd2": 11.73,
+  "ev_ebitda_fwd2": 10.45,
+  "pe_fwd3": 7.6,
+  "ev_ebitda_fwd3": 6.79
  },
  "forward": {
-  "as_of": "2026-11-06",
+  "as_of": "2026-11-30",
   "ntm": {
    "eps": 17.400000000000002,
    "ebitda": 105383421335,
@@ -6848,7 +6849,7 @@
    "pe_fwd": "fiscal",
    "ev_ebitda_fwd": "fiscal"
   },
-  "source": "Fiscal.ai Forward 배수 → Street Forward. Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
  },
  "history": {
   "pe_fwd": [
@@ -7191,48 +7192,21 @@
   "SerDes": "칩 사이 고속 직렬 신호 회로",
   "EML": "광통신용 전계흡수 변조 레이저",
   "VCSEL": "면발광 레이저",
-  "CW 레이저": "연속파 레이저(실리콘 포토닉스 광원)",
-  "InP": "인듐 인화물(레이저 소재)",
+  "CW 레이저": "연속파 레이저, 실리콘 포토닉스 광원",
+  "InP": "인듐 인화물, 레이저 소재",
   "DSP": "광 신호 처리 칩",
-  "XPV": "Broadcom AI 인프라 금융 플랫폼(AI XPV)",
-  "VMware": "Broadcom이 2023년 인수한 가상화 소프트웨어 회사",
+  "XPV": "Broadcom AI 인프라 금융 플랫폼",
   "VCF": "VMware Cloud Foundation",
   "HBM": "고대역폭 메모리",
   "CoWoS": "TSMC 2.5D 첨단 패키징",
-  "GW": "기가와트",
   "ARR": "연간 반복 매출",
   "LPS": "토지·전력·시스템",
   "NIC": "네트워크 카드 칩",
   "ASIC": "특정 용도 맞춤형 칩",
   "PCIe": "서버 내부 연결 규격",
-  "Anthropic": "미국 AI 연구소",
-  "OpenAI": "미국 AI 연구소",
-  "Apollo": "미국 운용사 Apollo Global",
-  "Blackstone": "미국 운용사",
-  "NVDA": "미국 Nvidia",
-  "AMD": "미국 AMD",
-  "MRVL": "미국 Marvell",
-  "QCOM": "미국 Qualcomm",
-  "FQ1": "회계 1분기(11~1월)",
-  "FQ2": "회계 2분기(2~4월)",
-  "FQ3": "회계 3분기(5~7월)",
-  "FQ4": "회계 4분기(8~10월)",
-  "GM": "매출총이익률",
-  "OPM": "영업이익률",
-  "PC": "개인용 컴퓨터",
-  "TD": "캐나다 TD Cowen 증권",
-  "BNP": "프랑스 은행 BNP Paribas",
-  "Powertech": "대만 반도체 후공정 회사(파워텍)",
-  "XCIP": "Broadcom·파워텍 싱가포르 합작사",
   "ABF": "반도체 패키지 기판용 절연 필름",
-  "CA": "미국 소프트웨어 회사 CA Technologies",
   "CW": "연속파",
-  "GP": "매출총이익",
   "HP": "추세 분리 필터",
-  "JPMorgan": "미국 은행 JP모건",
-  "MBA": "경영학 석사",
-  "MIT": "매사추세츠 공대",
-  "NVIDIA": "미국 GPU 회사",
   "NVLink": "Nvidia 칩 간 연결 기술",
   "SPV": "특수목적법인"
  },
@@ -7314,7 +7288,58 @@
   "none": "회사가 XPU 출하량·단가를 공시하지 않는다(출하 3.5배 이상만 언급) — 업종 PPI로 대신한다"
  },
  "sync": {
-  "none": "맞춤형 가속기는 수출입 품목 코드로 분리되지 않는다"
+  "why": "맞춤형 가속기·네트워크 칩은 프로세서(HS 854231)·네트워크 장비(HS 851762) 교역에 실린다 — 업황 대용",
+  "indicators": [
+   {
+    "label": "EU 프로세서 수입",
+    "source": "hs",
+    "reporter": "eu",
+    "flow": "import",
+    "hs": "854231",
+    "why": "XPU·네트워크 칩이 속한 품목"
+   },
+   {
+    "label": "EU 네트워크 장비 수입",
+    "source": "hs",
+    "reporter": "eu",
+    "flow": "import",
+    "hs": "851762",
+    "why": "Tomahawk 스위치가 들어가는 장비"
+   },
+   {
+    "label": "미국 로직 반도체 PPI",
+    "source": "ppi",
+    "input": "logic-ic",
+    "country": "us",
+    "why": "제품 가격 사이클"
+   }
+  ],
+  "products": [
+   {
+    "name": "맞춤형 가속기(XPU)·스위치·네트워크 칩",
+    "segment": "반도체 솔루션(XPU·네트워킹 포함)",
+    "hs": "854231",
+    "share": 0.58,
+    "inputs": [
+     "logic-ic"
+    ],
+    "basis": "프로세서·컨트롤러 IC"
+   },
+   {
+    "name": "광·네트워크 모듈",
+    "segment": "반도체 솔루션(XPU·네트워킹 포함)",
+    "hs": "851762",
+    "share": 0.04,
+    "basis": "데이터 송수신 기기"
+   },
+   {
+    "name": "인프라 소프트웨어(VMware)",
+    "segment": "인프라 소프트웨어(VMware)",
+    "hs": "",
+    "share": 0.38,
+    "basis": "소프트웨어 — 무역·PPI 연결 없음"
+   }
+  ]
  },
  "segments_hist": {
   "segments": {
@@ -7648,7 +7673,8 @@
       "basis": "추정",
       "source": "업계 일반 — 미공시",
       "pass_through": "미확인",
-      "why": "XPU 원가의 중심"
+      "why": "XPU 원가의 중심",
+      "input": "logic-ic"
      },
      {
       "item": "HBM",
@@ -7659,7 +7685,8 @@
       "basis": "추정",
       "source": "FQ3 콜(메모리 콘텐츠) — 몫 미공시",
       "pass_through": "미확인",
-      "why": "믹스가 GM을 낮춘다"
+      "why": "믹스가 GM을 낮춘다",
+      "input": "memory"
      },
      {
       "item": "패키징·기판(CoWoS·ABF 기판)",
@@ -7744,7 +7771,8 @@
     "secured": "장기계약",
     "why": "대체 공급사가 사실상 없다",
     "relief": "미확인",
-    "source": "FQ3 콜"
+    "source": "FQ3 콜",
+    "input": "logic-ic"
    },
    {
     "item": "패키징·기판(CoWoS·ABF 기판)",
@@ -7800,7 +7828,8 @@
     "secured": "미확인",
     "why": "배치 일정을 정한다",
     "relief": "미확인",
-    "source": "FQ3 콜"
+    "source": "FQ3 콜",
+    "input": "memory"
    },
    {
     "item": "광 레이저(EML·CW·VCSEL)",
@@ -7838,22 +7867,22 @@
   "summary": "유통사 1곳이 직접 매출의 50%(전년 32%)다. 회사는 모든 경로를 합친 상위 5개 최종 고객이 매출의 약 55%라고 추정했다. 이름을 밝힌 XPU 고객은 Google·Anthropic·OpenAI·Meta다",
   "items": [
    {
-    "name": "유통사 1곳(이름 미공시, 직접 매출 50%)",
-    "share": "미확인",
+    "name": "직접 매출처 1곳(이름 미공시, 경로 업체)",
+    "share": 0.5,
     "prior": 0.32,
     "basis": "공시",
     "buys": "반도체(최종 고객 전달)",
     "source": "FQ3 10-Q 고객 집중",
-    "why": "유통 경로라 최종 고객은 그 뒤에 있다 — 아래 상위 5개 최종 고객과 겹친다. 몫은 본문 요약에만 적는다"
+    "why": "회사 직접 매출의 50%. 경로 업체라 최종 고객은 그 뒤에 있다"
    },
    {
-    "name": "상위 5개 최종 고객 합계",
-    "share": 0.55,
+    "name": "상위 5개 최종 고객 합계(회사 추정 약 55%)",
+    "share": "미확인",
     "prior": "미확인",
     "basis": "공시",
     "buys": "XPU·네트워킹·소프트웨어",
     "source": "FQ3 10-Q(회사 추정)",
-    "why": "회사가 '약'으로 밝힌 값"
+    "why": "모든 경로를 합친 최종 고객 기준 약 55% — 위 직접 매출처와 겹쳐 몫 합계에서 뺐다"
    },
    {
     "name": "Google",
@@ -8086,11 +8115,11 @@
    }
   ],
   "lead": {
-   "summary": "**시장이 산 이야기는 '프런티어 AI 연구소가 GPU 대신 Broadcom과 함께 만든 칩을 쓴다'는 것이다.** 숫자도 컸다. FQ3 AI 반도체 $16.7B(+221%), FQ4 가이던스 $21.7B, FY27 약 $115B·FY28 약 $230B, FY28 EPS $30 초과 궤도다. 그런데 주가는 6월 고점 $495에서 $294로 −41%다. 쟁점은 수요가 아니라 ①고객 2곳(Anthropic·OpenAI)의 자금을 Broadcom 금융 구조가 받친다는 점 ②유통사 1곳 50%·상위 5개 고객 55%의 집중 ③XPU 믹스에 따른 GM 하락이다.",
+   "summary": "**시장이 산 이야기는 '프런티어 AI 연구소가 GPU 대신 Broadcom과 함께 만든 칩을 쓴다'는 것이다.** 숫자도 컸다. FQ3 AI 반도체 $16.7B(+221%), FQ4 가이던스 $21.7B, FY27 약 $115B·FY28 약 $230B, FY28 EPS $30 초과 궤도다. 그런데 주가는 6/2 종가 고점 $481.57에서 11/30 $324.30으로 −33%다. 쟁점은 수요가 아니라 ①고객 2곳(Anthropic·OpenAI)의 자금을 Broadcom 금융 구조가 받친다는 점 ②유통사 1곳 50%·상위 5개 고객 55%의 집중 ③XPU 믹스에 따른 GM 하락이다.",
    "value_story": "값은 고객별 GW × GW당 반도체 콘텐츠 $20~30B다. 2027년은 약 $115B, 2028년은 약 $230B다. 이익률은 GM이 내려가도 영업이익률 약 66%를 지킨다는 게 회사 논리다. 값을 가르는 것은 GW가 실제 배치되는 속도(부지·전력)와 그 자금이 어디서 오는지다.",
    "premium": {
-    "multiple": "Fwd 1Y P/E 16.9배로 Nvidia 15.0배보다 조금 높고 Qualcomm 17.1배·Marvell 24.2배·AMD 34.6배보다 낮다(11/6 종가). Fwd 2Y는 10.6배다. 6월 고점 뒤 배수만 줄었다.",
-    "eps": "FQ3 실적 직후(9/4) 대비 FQ4 FY26 EPS 추정은 $3.66 → $3.89(+6%), FQ3 FY27은 $4.89 → $4.94(+1%)다. 같은 기간 주가는 −20%다."
+    "multiple": "Fwd 1Y P/E 18.6배로 Qualcomm 17.6배와 비슷하고 NVIDIA 10.3배보다 높으며 Marvell 25.4배·AMD 33.0배보다 낮다(11/30 종가). Fwd 2Y는 11.7배다. 6월 고점 뒤 배수만 줄었다.",
+    "eps": "FQ3 실적 직후(9/4) 대비 FQ4 FY26 EPS 추정은 $3.66 → $3.89(+6%), FQ3 FY27은 $4.89 → $4.94(+1%)다(11/7 확인). 같은 기간 주가는 −20%였고 11/30에는 9/4 종가보다 약 −9%다."
    },
    "why_excited": "2024년 12월 AI 시장 규모 $60~90B 발언으로 처음 급등했고, 2026년 6월 FQ2 전 $495까지 올랐다. 식은 순서는 6/4 FQ2 뒤 −12.6%, 8/14 Marvell-Google 보도 −4.9%, 9/3 FQ4 가이던스 소폭 미달, 10/26~29 Anthropic 금융 구조·잔존가치 보증 공개, 10/30 William Blair 하향, 11/5 AI 인프라주 동반 매도(−10.4%)다.",
    "products": [
@@ -8199,32 +8228,26 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "name": "한서윤",
-    "house": "가상 리서치 하우스 아라증권",
-    "thesis": "FY28 EPS $30 궤도에 지금 Fwd 2Y P/E 10.6배다",
+    "thesis": "FY28 EPS $30 궤도에 지금 Fwd 2Y P/E 11.7배다",
     "evidence": [
-     "FY27 AI $115B·FY28 $230B",
-     "Fwd 1Y P/E 16.9배 vs Nvidia 15.0배",
+     "FY27 AI 약 $115B·FY28 약 $230B(회사)",
+     "Fwd 1Y P/E 18.6배 vs 동종 중앙값 21.5배(11/30)",
      "FQ3 FCF $13.7B"
     ],
     "falsifier": "FQ4 AI 매출이 $21.7B 아래"
    },
    {
     "seat": "Buy",
-    "name": "오지후",
-    "house": "가상 리서치 하우스 누리리서치",
-    "thesis": "이익 추정은 오르는데 배수만 내렸다",
+    "thesis": "회사 숫자는 그대로인데 주가만 업종 매도로 흔들렸다",
     "evidence": [
-     "FQ4 EPS 추정 +6%(9/4 대비)",
-     "주가 −20%(같은 기간)",
-     "공매도 1.1%"
+     "9월 이후 FQ4 가이던스·FY27 AI 전망 변화 없음",
+     "11/5 −10.4%·11/20 −12.2% 모두 업종 동반 하락일",
+     "6/2 종가 고점 대비 −33%"
     ],
     "falsifier": "FY27 EPS 추정 하향"
    },
    {
     "seat": "Neutral",
-    "name": "배다온",
-    "house": "가상 리서치 하우스 솔빛증권",
     "thesis": "매출 질을 가를 자료가 아직 없다",
     "evidence": [
      "유통사 1곳 50%",
@@ -8235,8 +8258,6 @@
    },
    {
     "seat": "Sell",
-    "name": "권태하",
-    "house": "가상 리서치 하우스 다솜리서치",
     "thesis": "고객의 칩 대금을 금융 구조가 받친다 — 수요의 질이 낮다",
     "evidence": [
      "XPV 첫 트랜치 $35B",
@@ -8247,13 +8268,11 @@
    },
    {
     "seat": "Strong Sell",
-    "name": "민세온",
-    "house": "가상 리서치 하우스 한결증권",
     "thesis": "부지·전력이 GW를 못 따라가면 2028 숫자는 공급 약정만 남는다",
     "evidence": [
      "회사도 부지·전력 반영을 강조",
      "구매 약정 2027 $52.7B·2028 $73.0B",
-     "11/5 −10.4%"
+     "11월 하루 −10% 이상 두 번"
     ],
     "falsifier": "FY27 가이던스 상향"
    }
@@ -8268,7 +8287,7 @@
      },
      {
       "seat": "Buy",
-      "text": "9월 이후 추정은 올랐고 주가는 20% 내렸다"
+      "text": "9월 이후 회사 숫자는 바뀌지 않았는데 주가는 한 달에 두 번 10% 넘게 빠졌다"
      },
      {
       "seat": "Neutral",
@@ -8300,7 +8319,7 @@
      {
       "seat": "Neutral",
       "to": "Buy",
-      "text": "추정 상향폭은 1~6%로 작다"
+      "text": "숫자가 그대로라는 것은 새 확인도 없다는 뜻이다 — FQ4 전까지는 가를 자료가 없다"
      }
     ]
    },
@@ -8362,8 +8381,785 @@
     "Sell": "Neutral",
     "Strong Sell": "Neutral"
    },
-   "reason": "규칙 등급 Strong Buy는 선정 멀티플 26.3배(동종 중앙 20.6배 + 펀더멘털·해자 프리미엄)에 기댄다. 몬테카를로 중앙값이 −38%로 DCF 기본(+89%)과 크게 갈리고 매출의 질(유통사 50%·백스톱 $29B)을 가를 자료가 12월 전에는 없어 한 단계 낮춘 Buy로 조율한다",
-   "dissent": "Neutral 세 자리 — 상승 여력이 배수 확장(16.9 → 26.3배)에 걸려 있다"
+   "reason": "규칙 등급 Buy를 유지한다. 선정 멀티플 26.1배는 지금 18.6배·동종 중앙값 21.5배보다 높아 상승 여력의 상당 부분이 배수 회복에 걸려 있고, 매출의 질(유통사 1곳 50%·보증 최대 $29B)을 가를 자료가 12월 FQ4 전에는 없다. 그래도 회사 가이던스가 그대로인 채 업종 매도로 내려간 가격이라 Neutral까지 낮출 근거는 살아남지 않았다",
+   "dissent": "Neutral 세 자리 — 상승 여력이 배수 회복(18.6배 → 26.1배)에 걸려 있다"
+  }
+ },
+ "names": [
+  "Anthropic",
+  "Apollo",
+  "BNP",
+  "Blackstone",
+  "CA",
+  "FQ1",
+  "FQ2",
+  "FQ3",
+  "FQ4",
+  "JPMorgan",
+  "MRVL",
+  "NVIDIA",
+  "OpenAI",
+  "Powertech",
+  "QCOM",
+  "TD",
+  "VMware",
+  "XCIP"
+ ],
+ "people_pack": {
+  "route": "sec",
+  "cik": "1730168",
+  "as_of": "2026-12-01",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-03-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2025-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+  },
+  "form4_12m": {
+   "filings": 48,
+   "read": 40,
+   "buy_n": 1,
+   "buy_usd": 373570,
+   "sell_n": 184,
+   "sell_usd": 978978623,
+   "sell_planned_n": 54
+  }
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-11-02",
+   "2024-11-03"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     7426.0,
+     7025.0
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   4896.0,
+   4504.0
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     97801.0,
+     97873.0
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     50370.0,
+     53539.0
+    ],
+    "accum": [
+     18917.0,
+     15296.0
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 574.0,
+    "amort": 8062.0
+   },
+   {
+    "year": 2024,
+    "dep": 593.0,
+    "amort": 9267.0
+   }
+  ],
+  "quarters": [],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기). 분기 유형자산 총액이 없어 순액 기준",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    89104.0,
+    59926.0
+   ],
+   "ebit": [
+    42814.0,
+    22603.0
+   ],
+   "acq_amort": [
+    8062.0,
+    9267.0
+   ],
+   "tax_rate": 0.21,
+   "lease_liab": [
+    null,
+    null,
+    null
+   ],
+   "lease_rate": 0.0478,
+   "impairment_cum": 0.0,
+   "capital": {
+    "nwc": [
+     6692.0,
+     -2270.0,
+     -3917.0
+    ],
+    "ppe": [
+     3144.0,
+     2451.0,
+     2602.0
+    ],
+    "goodwill": [
+     97801.0,
+     97801.0,
+     97873.0
+    ],
+    "intangibles": [
+     26325.0,
+     34344.0,
+     43034.0
+    ],
+    "other": [
+     -1748.0,
+     -6783.0,
+     -11786.0
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-10-30",
+    "rev": 8930.0,
+    "ebit": 3986.0,
+    "cogs": 3004.0,
+    "capex": 122.0,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 2958.0,
+     "inv": 1925.0,
+     "prepaid": 864.0,
+     "ap": 998.0,
+     "accrued": null,
+     "deferred_rev": 2931.0,
+     "ppe": 2223.0,
+     "rou": 517.0,
+     "goodwill": 43614.0,
+     "intangibles": 7111.0,
+     "other": -2616.0
+    },
+    "lease": 463.0
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-01-29",
+    "rev": 8915.0,
+    "ebit": 4103.0,
+    "cogs": 2911.0,
+    "capex": 103.0,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 3234.0,
+     "inv": 1899.0,
+     "prepaid": 609.0,
+     "ap": 923.0,
+     "accrued": null,
+     "deferred_rev": 3109.0,
+     "ppe": 2201.0,
+     "rou": 517.0,
+     "goodwill": 43614.0,
+     "intangibles": 6225.0,
+     "other": -1916.0
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-04-30",
+    "rev": 8733.0,
+    "ebit": 4008.0,
+    "cogs": 2618.0,
+    "capex": 122.0,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 3031.0,
+     "inv": 1886.0,
+     "prepaid": 676.0,
+     "ap": 831.0,
+     "accrued": null,
+     "deferred_rev": 3427.0,
+     "ppe": 2209.0,
+     "rou": 517.0,
+     "goodwill": 43614.0,
+     "intangibles": 5434.0,
+     "other": -1416.0
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-07-30",
+    "rev": 8876.0,
+    "ebit": 3856.0,
+    "cogs": 2712.0,
+    "capex": 122.0,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 2914.0,
+     "inv": 1842.0,
+     "prepaid": 433.0,
+     "ap": 992.0,
+     "accrued": null,
+     "deferred_rev": 2941.0,
+     "ppe": 2180.0,
+     "rou": null,
+     "goodwill": 43619.0,
+     "intangibles": 4654.0,
+     "other": -1140.0
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-10-29",
+    "rev": 9295.0,
+    "ebit": 4240.0,
+    "cogs": 2888.0,
+    "capex": 105.0,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 3154.0,
+     "inv": 1898.0,
+     "prepaid": 743.0,
+     "ap": 1210.0,
+     "accrued": null,
+     "deferred_rev": 2487.0,
+     "ppe": 2154.0,
+     "rou": 463.0,
+     "goodwill": 43653.0,
+     "intangibles": 3867.0,
+     "other": -1507.0
+    },
+    "lease": 419.0
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-02-04",
+    "rev": 11961.0,
+    "ebit": 2083.0,
+    "cogs": 4586.0,
+    "capex": 122.0,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 4969.0,
+     "inv": 1920.0,
+     "prepaid": 1420.0,
+     "ap": 1496.0,
+     "accrued": null,
+     "deferred_rev": 9593.0,
+     "ppe": 2662.0,
+     "rou": 463.0,
+     "goodwill": 97586.0,
+     "intangibles": 47185.0,
+     "other": -10504.0
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-05-05",
+    "rev": 12487.0,
+    "ebit": 2965.0,
+    "cogs": 4711.0,
+    "capex": 132.0,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 5500.0,
+     "inv": 1842.0,
+     "prepaid": 1742.0,
+     "ap": 1441.0,
+     "accrued": null,
+     "deferred_rev": 10519.0,
+     "ppe": 2668.0,
+     "rou": 463.0,
+     "goodwill": 97873.0,
+     "intangibles": 45407.0,
+     "other": -9528.0
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-08-04",
+    "rev": 13072.0,
+    "ebit": 3788.0,
+    "cogs": 4716.0,
+    "capex": 172.0,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 4665.0,
+     "inv": 1894.0,
+     "prepaid": 1070.0,
+     "ap": 1757.0,
+     "accrued": null,
+     "deferred_rev": 9789.0,
+     "ppe": 2602.0,
+     "rou": null,
+     "goodwill": 97873.0,
+     "intangibles": 43034.0,
+     "other": -11786.0
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-11-03",
+    "rev": 14054.0,
+    "ebit": 4627.0,
+    "cogs": 5052.0,
+    "capex": 122.0,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 4416.0,
+     "inv": 1760.0,
+     "prepaid": 1391.0,
+     "ap": 1662.0,
+     "accrued": null,
+     "deferred_rev": 9395.0,
+     "ppe": 2521.0,
+     "rou": 1325.0,
+     "goodwill": 97873.0,
+     "intangibles": 40583.0,
+     "other": -9902.0
+    },
+    "lease": 1350.0
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-02-02",
+    "rev": 14916.0,
+    "ebit": 6260.0,
+    "cogs": 4771.0,
+    "capex": 100.0,
+    "da": null,
+    "amort": 1995.0,
+    "bal": {
+     "ar": 4955.0,
+     "inv": 1908.0,
+     "prepaid": 1285.0,
+     "ap": 1905.0,
+     "accrued": null,
+     "deferred_rev": 9908.0,
+     "ppe": 2465.0,
+     "rou": 1325.0,
+     "goodwill": 97871.0,
+     "intangibles": 38583.0,
+     "other": -8284.0
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-05-04",
+    "rev": 15004.0,
+    "ebit": 5829.0,
+    "cogs": 4807.0,
+    "capex": 144.0,
+    "da": null,
+    "amort": 1989.0,
+    "bal": {
+     "ar": 5563.0,
+     "inv": 2017.0,
+     "prepaid": 936.0,
+     "ap": 1297.0,
+     "accrued": null,
+     "deferred_rev": 10303.0,
+     "ppe": 2462.0,
+     "rou": 1325.0,
+     "goodwill": 97801.0,
+     "intangibles": 36393.0,
+     "other": -6903.0
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-08-03",
+    "rev": 15952.0,
+    "ebit": 5887.0,
+    "cogs": 5249.0,
+    "capex": 142.0,
+    "da": null,
+    "amort": 2026.0,
+    "bal": {
+     "ar": 6494.0,
+     "inv": 2180.0,
+     "prepaid": 793.0,
+     "ap": 1432.0,
+     "accrued": null,
+     "deferred_rev": 10305.0,
+     "ppe": 2451.0,
+     "rou": null,
+     "goodwill": 97801.0,
+     "intangibles": 34344.0,
+     "other": -6783.0
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-11-02",
+    "rev": 18015.0,
+    "ebit": 7508.0,
+    "cogs": 5766.0,
+    "capex": 237.0,
+    "da": null,
+    "amort": 2052.0,
+    "bal": {
+     "ar": 7145.0,
+     "inv": 2270.0,
+     "prepaid": 518.0,
+     "ap": 1560.0,
+     "accrued": null,
+     "deferred_rev": 9469.0,
+     "ppe": 2530.0,
+     "rou": 1318.0,
+     "goodwill": 97801.0,
+     "intangibles": 32273.0,
+     "other": -2387.0
+    },
+    "lease": 1325.0
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-02-01",
+    "rev": 19311.0,
+    "ebit": 8563.0,
+    "cogs": 6154.0,
+    "capex": 250.0,
+    "da": null,
+    "amort": 1969.0,
+    "bal": {
+     "ar": 8460.0,
+     "inv": 2962.0,
+     "prepaid": 641.0,
+     "ap": 2112.0,
+     "accrued": null,
+     "deferred_rev": 9188.0,
+     "ppe": 2599.0,
+     "rou": 1318.0,
+     "goodwill": 97801.0,
+     "intangibles": 30302.0,
+     "other": -2228.0
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-05-03",
+    "rev": 22187.0,
+    "ebit": 10788.0,
+    "cogs": 6772.0,
+    "capex": 231.0,
+    "da": null,
+    "amort": 1967.0,
+    "bal": {
+     "ar": 10830.0,
+     "inv": 4328.0,
+     "prepaid": 1140.0,
+     "ap": 2337.0,
+     "accrued": null,
+     "deferred_rev": 10038.0,
+     "ppe": 2788.0,
+     "rou": 1318.0,
+     "goodwill": 97801.0,
+     "intangibles": 28333.0,
+     "other": -1927.0
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-08-02",
+    "rev": 29591.0,
+    "ebit": 15955.0,
+    "cogs": 9135.0,
+    "capex": 532.0,
+    "da": null,
+    "amort": 2006.0,
+    "bal": {
+     "ar": 13707.0,
+     "inv": 4523.0,
+     "prepaid": 1963.0,
+     "ap": 4000.0,
+     "accrued": null,
+     "deferred_rev": 9501.0,
+     "ppe": 3144.0,
+     "rou": null,
+     "goodwill": 97801.0,
+     "intangibles": 26325.0,
+     "other": -1748.0
+    },
+    "lease": null
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2016,
+     2674.0
+    ],
+    [
+     2017,
+     3302.0
+    ],
+    [
+     2018,
+     3768.0
+    ],
+    [
+     2019,
+     4696.0
+    ],
+    [
+     2020,
+     4968.0
+    ],
+    [
+     2021,
+     4854.0
+    ],
+    [
+     2022,
+     4919.0
+    ],
+    [
+     2023,
+     5253.0
+    ],
+    [
+     2024,
+     9310.0
+    ],
+    [
+     2025,
+     10977.0
+    ]
+   ],
+   "sga": [
+    [
+     2016,
+     806.0
+    ],
+    [
+     2017,
+     789.0
+    ],
+    [
+     2018,
+     1056.0
+    ],
+    [
+     2019,
+     1709.0
+    ],
+    [
+     2020,
+     1935.0
+    ],
+    [
+     2021,
+     1347.0
+    ],
+    [
+     2022,
+     1382.0
+    ],
+    [
+     2023,
+     1592.0
+    ],
+    [
+     2024,
+     4959.0
+    ],
+    [
+     2025,
+     4211.0
+    ]
+   ]
+  },
+  "missing": [
+   "분기 감가상각·유형자산(순액) 9분기",
+   "리스 사용권자산",
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "guru": {
+  "horizon_years": 5,
+  "target_multiple": 3,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "회사가 AI 매출을 FY26 $58B → FY27 약 $115B → FY28 약 $230B로 제시했고 컨센서스 매출 경로도 FY2026→FY2028 연 62%다. 반대 근거: FY28 숫자는 '확보한 공급 기준'이라는 조건부 발언이다",
+    "evidence": "FQ3 FY26 실적 발표(2026-09-02) · Broadcom FQ3 FY26 10-Q https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM ROIC 25%가 자본비용을 넘고 조정 영업이익률 약 66%다. 반대 근거: 영업권·무형자산이 큰 인수형 회사라 ROIC가 낮게 나오고, XPU 믹스로 매출총이익률이 75%→73%로 내려간다",
+    "evidence": "Broadcom FQ3 FY26 10-Q https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "설비 재투자율은 0%에 가깝고 이익의 대부분을 배당·자사주·인수로 돌려 왔다. 싱가포르 기판 공장·레이저 캐파 3배로 자체 투자를 시작했지만 재투자 복리형 회사는 아니다",
+    "evidence": "FQ3 FY26 콜(2026-09-02) · Broadcom FQ3 FY26 10-Q https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "CEO가 VMware 등 대형 인수를 이익률 목표대로 통합한 실적이 있다. 반대 근거: 장기 재임 CEO 승계 시점이 확정되지 않았다",
+    "evidence": "위임장(DEF 14A)·10-K 경영진 절"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "다음 12개월 대비 2년 뒤 EPS가 +59%이고, 9월에 FY26 AI 매출 가이던스를 $56B→$58B로 올렸다",
+    "evidence": "FQ3 FY26 실적 발표(2026-09-02)"
+   },
+   "mispricing": {
+    "verdict": "pass",
+    "why": "Fwd 1Y P/E 18.6배로 동종 4곳 중앙값 21.5배보다 낮은데 2년 뒤 EPS 증가율은 동종 상위권이다. 5년 3배(연 24.6%)는 회사 AI 매출 경로 안에 있다 — 시장은 고객 집중과 금융 구조를 할인한다",
+    "evidence": "knowledge/models/companies/co-broadcom/datapack.json (guidance·consensus·multiples_now, 2026-12-01)"
+   }
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "이익을 재투자로 불리는 회사가 아니라 인수·환원으로 굴리는 회사다. AI 매출 경로가 고객 2~3곳의 자금 조달(일부는 Broadcom 금융 구조가 받친다)에 걸려 있어, 고객 자금이 막히면 재투자 없이 성장도 멈춘다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 AI 반도체 매출과 다음 분기 가이던스",
+    "매출총이익률(XPU 믹스)",
+    "고객 집중도(직접 매출처 1곳 몫)·잔존가치 보증 잔액",
+    "FY27 AI 매출 약 $115B 재확인"
+   ],
+   "rule": "가격만 빠지고 AI 매출 가이던스가 유지되면 판단을 유지하고, FY27 AI 매출 전망이 낮아지면 다시 본다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "맞춤형 AI 칩이 GPU 옆 두 번째 표준",
+    "claim": "프런티어 AI 연구소가 자체 칩(XPU)을 Broadcom과 만들고 있다",
+    "evidence": "FQ3 AI 반도체 $16.7B(+221%), FQ4 가이던스 $21.7B, FY27 약 $115B·FY28 약 $230B(회사)",
+    "variant": "주가는 6월 고점 대비 −35%로 '고객 자금이 버티지 못한다'를 할인했다. 회사 제시 경로대로면 Fwd 2Y P/E는 11.7배다",
+    "proof": "12월 FQ4 실적의 FY27 AI 매출 재확인",
+    "source": "FQ3 FY26 실적 발표(2026-09-02)"
+   },
+   {
+    "title": "AI 네트워킹이 칩과 함께 큰다",
+    "claim": "스위치·광 연결 칩이 XPU 클러스터와 같이 팔린다",
+    "evidence": "AI 매출 안 네트워킹 비중(회사 설명) · 레이저 캐파 3배 투자",
+    "variant": "시장은 XPU만 보지만 네트워킹은 고객이 GPU를 써도 산다 — 고객 한 곳 의존이 덜하다",
+    "proof": "FQ4 AI 네트워킹 매출 비중",
+    "source": "FQ3 FY26 콜(2026-09-02)"
+   },
+   {
+    "title": "소프트웨어가 현금 바닥",
+    "claim": "VMware 소프트웨어 매출 약 $8.7B/분기가 반도체 사이클과 무관한 현금을 낸다",
+    "evidence": "FQ4 소프트웨어 가이던스 약 $8.7B",
+    "variant": "AI 기대가 꺾여도 소프트웨어 이익만으로 Fwd P/E의 하단이 받쳐진다",
+    "proof": "FQ4 소프트웨어 매출·VCF 갱신율",
+    "source": "FQ3 FY26 실적 발표(2026-09-02)"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-09-02",
+    "status": "완료",
+    "kind": "생성",
+    "event": "FQ3 실적 — AI 매출 경로 FY27 $115B·FY28 $230B 제시",
+    "reaction": "다음 날 상승"
+   },
+   {
+    "date": "2026-10-26",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "$63B 금융 구조(SPV) 보도 — 고객 자금 조달 우려",
+    "reaction": "하락 구간"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "AI 업종 동반 매도",
+    "reaction": "−10.4%"
+   },
+   {
+    "date": "2026-11-20",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "AI 업종 동반 매도(NVDA −14%)",
+    "reaction": "−12.2%"
+   },
+   {
+    "date": "2026-12-10(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FQ4 FY26 실적·FY27 전망",
+    "check": "FQ4 매출 $34.8B 가이던스 달성, AI 반도체 $21.7B, FY27 AI 매출 약 $115B 재확인, GM 73% 안팎",
+    "then": "FY27 AI 상향 → 강세, 하향 → 약세"
+   },
+   {
+    "date": "2027-03(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FQ1 FY27 실적",
+    "check": "AI 매출 순차 성장과 잔존가치 보증 잔액",
+    "then": "보증이 늘면 할인 확대"
+   }
+  ],
+  "trade": {
+   "watch": "지금 가격 아래 지지는 11/5 저점 $291.53 근처다",
+   "confirm": "FQ4 실적에서 FY27 AI 매출 약 $115B를 재확인하고 GM이 73% 안팎을 지킨다",
+   "invalid": "FY27 AI 매출 전망을 낮추거나 상위 고객 한 곳의 주문 지연을 밝힌다",
+   "trim": "목표주가 근처에서는 Fwd P/E가 동종 중앙값을 넘는지 본다",
+   "style": "11월 하루 ±10% 이상이 두 번 — 업종 뉴스에 따라 변동이 크다"
   }
  }
 }
