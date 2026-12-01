@@ -427,8 +427,11 @@ def daily_quotes(b, c, st):
     vc = c.get("volume") or {}
     done = st.setdefault("quotes", {})
     hits = st.setdefault("quote_hits", {})
+    on = set(c.get("markets") or ["us", "tw", "kr"])
     # 대만
     try:
+        if "tw" not in on:
+            raise StopIteration
         sys.path.insert(0, str(ROOT / "radar" / "markets"))
         import prices_free as pf
         snap = {}
@@ -439,11 +442,13 @@ def daily_quotes(b, c, st):
         if d and done.get("tw") != d:
             hits["tw"] = [list(x) for x in roll("tw", snap, vc, vc.get("min_value_tw", 5e7), "tw")]
             done["tw"] = d
+    except StopIteration:
+        pass
     except Exception as exc:
         print(f"[주목] 대만 시세 실패 {type(exc).__name__}"[:120])
     # 한국 — 공공데이터포털 금융위원회_주식시세정보(활용신청 승인 필요, 403이면 건너뜀)
     key = common.load_env().get("DATA_GO_KR_KEY")
-    if key and st.get("kr_off_until", "") < common.now_kst().date().isoformat():
+    if "kr" in on and key and st.get("kr_off_until", "") < common.now_kst().date().isoformat():
         try:
             day = (common.now_kst() - timedelta(days=1)).strftime("%Y%m%d")
             if done.get("kr") != day:
@@ -460,7 +465,7 @@ def daily_quotes(b, c, st):
             print(f"[주목] 한국 시세 실패 {type(exc).__name__}"[:120])
     # 미국 — Tiingo IEX 전 종목 1회(거래량은 IEX 몫뿐이라 등락만)
     tk = common.load_env().get("TIINGO_API_KEY")
-    if tk:
+    if "us" in on and tk:
         try:
             day = common.now_kst().date().isoformat()
             if done.get("us") != day and common.now_kst().hour >= 7:
@@ -533,8 +538,19 @@ def detect(now=None, st=None, quotes=True):
             r["name"] = hit[1] if hit else ""
         r["name"] = r["name"] or names.get(r["id"], "") or r["id"]
         if not r["market"]:
-            r["market"] = tail.group(1) if tail else (r["id"].split("-")[0] if r["id"].split("-")[0] in mkts else "")
+            r["market"] = id_market().get(r["id"]) or (tail.group(1) if tail else (r["id"].split("-")[0] if r["id"].split("-")[0] in mkts else ""))
+    on = set(c.get("markets") or [])
+    if on:   # 가동 시장만(2026-12-02 마스터 지시 "미국 종목으로만 일단 가동") — 시장을 모르는 id는 뺀다
+        rows = [r for r in rows if r["market"] in on]
     return rows, b
+
+
+def id_market():
+    """id → 시장(명부·기존 엔티티 코드에서) — co-… id의 시장을 안다"""
+    out = {}
+    for (m, _code), (eid, _n) in resolver().items():
+        out.setdefault(eid, m)
+    return out
 
 
 def reason(r):
