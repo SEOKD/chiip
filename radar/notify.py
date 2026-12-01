@@ -633,6 +633,33 @@ def lynch_line(entity_ids):
         return None
 
 
+TITLE_KO_SCHEMA = {"type": "object", "properties": {"title_ko": {"type": "string"}}, "required": ["title_ko"]}
+
+
+def title_ko(title):
+    """외국어 제목 → 한국어(마스터 지시 2026-12-01 "일본어도 번역해서 제공하라"). 판정 모델이 title_ko를 빠뜨린 건의 뒷받침 —
+    소형 모델 1회, 같은 제목은 캐시(radar/state/title_ko.json). 한글 제목·실패면 None(알림은 원제목으로 나간다)"""
+    t = (title or "").strip()
+    if not t or re.search("[가-힣]", t) or not re.search(r"[぀-ヿ一-鿿A-Za-z]", t):
+        return None
+    cache = common.load_state("title_ko", {})
+    if t in cache:
+        return cache[t]
+    try:
+        import run_triage
+        out = run_triage.run_claude(
+            "다음 기사·공시 제목을 자연스러운 한국어로 옮겨 title_ko에 쓴다. 끝의 ' - 매체'와 '：日経会社情報DIGITAL' 같은 출처 꼬리는 원문 그대로 둔다. "
+            "회사명은 한국 언론 통용 표기(없으면 영문 공식명), 티커·종목코드·숫자·날짜는 그대로, 適時開示는 '적시공시'. 도구를 쓰지 않는다. 제목: " + t,
+            "haiku", TITLE_KO_SCHEMA, timeout=90)
+        ko = ((out.get("structured_output") or {}).get("title_ko") or "").strip() or None
+    except Exception:
+        return None
+    if ko:
+        cache[t] = ko
+        common.save_state("title_ko", dict(list(cache.items())[-3000:]))
+    return ko
+
+
 def format_item(level, item, what=None, impact=None, card_id=None, biz=None, points=None, profile=None, synergy=None):
     """실시간 알림 — 마스터 지시 2026-10-29 양식:
         종목(종목코드)｜기사(원문 링크)｜시간
@@ -642,6 +669,8 @@ def format_item(level, item, what=None, impact=None, card_id=None, biz=None, poi
     등급 코드는 드러내지 않는다(html_mode=True로 보낼 것). points·profile은 판정 모델 출력, 없으면 저장된 설명·요약문으로 채운다.
     level·what·impact·card_id는 호출 호환용(표기 안 함)"""
     raw = item.get("title") or ""
+    if not item.get("title_ko"):
+        item["title_ko"] = title_ko(re.sub(r"^\[[^\]]*\]\s*", "", raw))
     if item.get("title_ko"):   # 외국어 제목은 한국어 번역 + ' - 매체'(마스터 지시 2026-11-29). 머리표([협업 흔적] 등)는 살린다
         tag = re.match(r"\[[^\]]*\]\s*", raw)
         raw = (tag.group(0) if tag else "") + item["title_ko"]
