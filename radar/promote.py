@@ -194,6 +194,8 @@ def match(item):
         amt = amount_billion(text)
         if sid.startswith("src-defense-") or (amt is not None and amt >= 1):   # 방위 원천은 수주·계약이면, 그 밖(보도자료 배포처·SEC)은 10억 달러 이상만
             return "규칙 상향: 방위 수주·계약", f"def:{','.join(dents)}:{dev.group(0).lower()}"
+    if sid == "src-sec-earnings-all" and item.get("outside_watch"):   # 감시 밖 대형사 실적 8-K(2026-12-01 RBRK 누락 뒤)
+        return f"규칙 상향: 감시 밖 실적 발표({item.get('segment')}, 유통 ${(item.get('float_usd') or 0) / 1e9:.0f}B)", f"earn-out:{item.get('ticker')}:{item.get('published_at')}"
     ns = ns_rule(title, text, sid, ents)
     if ns:
         return ns

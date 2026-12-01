@@ -26,6 +26,11 @@ SIC_AI = {"3674", "3672", "3679", "3678", "3677", "3559", "3825", "3826", "3827"
           "3661", "3663", "3669", "3357", "3229", "3670", "3690", "3699"}
 SIC_POWER = {"3511", "3612", "3613", "3621", "3629", "3640", "3643", "3644", "4911", "4931", "4991", "1623", "1731",
              "1600", "3585", "3443", "3533", "3690", "8711"}
+# AI 소프트웨어·데이터·클라우드·보안(2026-12-01 마스터 지적 "루브릭(RBRK)이 실적 나왔는데 왜 안 다뤘나" — SIC 7372라 빠졌다).
+# 업종이 넓어 잡음이 크므로 유통주식 가치 $3B 이상만
+SIC_SOFT = {"7370", "7371", "7372", "7373", "7374", "7379"}
+SOFT_MIN_FLOAT = 3e9
+ALERT_FLOAT = 2e9   # 감시 밖이어도 이 이상이면 실적 8-K를 바로 알림(빠른 길) — 알파 대기열만으로는 텔레그램이 안 나갔다
 NAME_RE = re.compile(r"^(.*?)\s+\(([A-Z0-9.\-, ]+)\)\s+\(CIK (\d+)\)")
 
 
@@ -106,12 +111,12 @@ def scan(days=2):
         name, ticker, cik = parse_name((s.get("display_names") or [""])[0])
         if not ticker or ticker.upper() in watch:
             continue           # 감시 목록은 sec_filings 담당
-        seg = relevant(sic) or ("감시 확장" if ticker.upper() in expanded_tickers() else "")   # 확장 감시 종목은 업종 코드와 무관(2026-11-28)
+        seg = relevant(sic) or ("감시 확장" if ticker.upper() in expanded_tickers() else "") or ("AI 소프트웨어·클라우드" if sic in SIC_SOFT else "")   # 확장 감시 종목은 업종 코드와 무관(2026-11-28)
         if not seg:
             continue
         fl = public_float(cik)
         time.sleep(0.15)
-        if fl is not None and fl < MIN_FLOAT:
+        if (fl is not None and fl < MIN_FLOAT) or (seg == "AI 소프트웨어·클라우드" and (fl or 0) < SOFT_MIN_FLOAT):
             skipped_small += 1
             continue
         cik_i = int(cik)
@@ -122,7 +127,30 @@ def scan(days=2):
         queued += enqueue(eid, f"{name} ({ticker})", f"실적 8-K {s.get('file_date')} · SIC {sic} {seg} · 유통주식 가치 {('%.1f억$' % (fl / 1e8)) if fl else '미상'} · {url}")
     st["done"] = sorted(done)[-5000:]
     common.save_state("sec_earnings_all", st)
+    alert([x for x in found if (x["float"] or 0) >= ALERT_FLOAT])
     return found, queued, skipped_small
+
+
+def alert(rows):
+    """감시 밖 대형사 실적 8-K → inbox 항목 + 빠른 길(본문 확인·중복·발송 관문 그대로). 규칙은 promote '감시 밖 실적 발표'"""
+    if not rows:
+        return 0
+    items = [common.make_item(SOURCE_ID, r["url"].rstrip("/").rsplit("/", 1)[-1], r["url"],
+                              f"{r['name']} ({r['ticker']}) 실적 발표 8-K (Item 2.02) — {r['file_date']}", r["file_date"], "실적", "en",
+                              f"{r['segment']} · 유통주식 가치 ${r['float'] / 1e9:.1f}B · 감시 밖 실적",
+                              extra={"sec_items": "2.02", "ticker": r["ticker"], "publisher": "SEC EDGAR", "outside_watch": True,
+                                     "segment": r["segment"], "float_usd": r["float"]}) for r in rows]
+    new = common._save_new(items)   # 감시 종목 수집 관문(gate.apply)은 건너뛴다 — 업종·규모 관문을 이미 거쳤다
+    if new:
+        try:
+            import sys
+            from pathlib import Path
+            sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+            import run_poll
+            run_poll.fast_lane(new)
+        except Exception as exc:
+            print(f"[전체 실적 스캐너] 빠른 길 실패 {type(exc).__name__}: {exc}"[:200])
+    return len(new)
 
 
 def enqueue(eid, name, reason):
