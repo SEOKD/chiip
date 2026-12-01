@@ -18,7 +18,7 @@ radar_themes:
              co-quanta-services, co-mastec, co-myr, co-primoris, co-emcor, co-comfort, co-sterling, co-ies, co-argan, co-dycom, co-bakerhughes, co-itron, co-mirion]
 # 감시 확장(마스터 지시 2026-11-28 "감시 목록의 범위를 지금보다 100% 이상 더 넓혀라") — radar/pollers/gate.py expanded_ids
 # discovery = 발굴 후보·커버리지·텐배거 시드, tradingview = config/tradingview_symbols.csv 대응 종목. 비우면 확장 끔
-watch_expand: [discovery, tradingview]
+watch_expand: [discovery, global]   # 2026-12-01 마스터 지시 — TradingView 원천을 빼고 글로벌 전 종목 명부(scripts/discovery/universe.py)로
 extra:
   # HPE 4Q FY26 실적(8-K 2026-11-23) 누락 수정 — 유니버스에 없고 SIC 3570이 전체 스캐너에서 빠져 있었다(마스터 지시 2026-11-28)
   - {id: us-hpe, name: Hewlett Packard Enterprise, code: HPE.US, region: US, sub: ai_server, aliases: ["Hewlett Packard Enterprise", "Hewlett-Packard Enterprise", "HPE"]}

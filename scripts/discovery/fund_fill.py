@@ -47,6 +47,8 @@ def candidates():
     """[{id, name, code, market, edge}] — 발굴 지도 + 섹터 순환 후보"""
     out = {}
     for t in _y("config/discovery.yaml").get("themes") or []:
+        if t.get("source") == "tradingview":   # 와치리스트 → 발굴 편입 없음(2026-12-01)
+            continue
         for c in t.get("candidates") or []:
             out.setdefault(c["id"], {"id": c["id"], "name": c.get("name"), "code": str(c.get("code") or ""), "market": c.get("market"), "edge": c.get("edge")})
     for v in (_j(DISC / "rotation_candidates.json").get("sectors") or {}).values():

@@ -78,12 +78,13 @@ def watch_tickers():
 
 
 def expanded_tickers():
-    """감시 확장 종목(gate.expanded_ids) 중 미국 티커 — sec_filings가 돌지 않는 종목이라 이 스캐너가 실적 8-K를 받는다"""
+    """글로벌 명부의 미국 상장 티커 전부(마스터 지시 2026-12-01 "글로벌 주식 종목 전체") — 업종 코드와 무관하게 받고 규모 관문만 둔다"""
     import csv
-    from . import gate
-    ids = gate.expanded_ids()
-    with (common.ROOT / "config" / "tradingview_symbols.csv").open(encoding="utf-8", newline="") as fh:
-        return {r["ticker"].upper() for r in csv.DictReader(fh) if r["entity_id"] in ids and r["tv_symbol"].split(":")[0] in ("NASDAQ", "NYSE", "AMEX", "NYSEARCA")}
+    g = common.ROOT / "knowledge" / "models" / "universe" / "global.csv"
+    if not g.exists():
+        return set()
+    with g.open(encoding="utf-8", newline="") as fh:
+        return {r["code"].upper() for r in csv.DictReader(fh) if r["market"] == "us"}
 
 
 def public_float(cik):
@@ -111,7 +112,7 @@ def scan(days=2):
         name, ticker, cik = parse_name((s.get("display_names") or [""])[0])
         if not ticker or ticker.upper() in watch:
             continue           # 감시 목록은 sec_filings 담당
-        seg = relevant(sic) or ("감시 확장" if ticker.upper() in expanded_tickers() else "") or ("AI 소프트웨어·클라우드" if sic in SIC_SOFT else "")   # 확장 감시 종목은 업종 코드와 무관(2026-11-28)
+        seg = relevant(sic) or ("AI 소프트웨어·클라우드" if sic in SIC_SOFT else "") or ("글로벌 명부" if ticker.upper() in expanded_tickers() else "")   # 업종 밖이어도 글로벌 명부면 받는다(2026-12-01)
         if not seg:
             continue
         fl = public_float(cik)
@@ -127,7 +128,7 @@ def scan(days=2):
         queued += enqueue(eid, f"{name} ({ticker})", f"실적 8-K {s.get('file_date')} · SIC {sic} {seg} · 유통주식 가치 {('%.1f억$' % (fl / 1e8)) if fl else '미상'} · {url}")
     st["done"] = sorted(done)[-5000:]
     common.save_state("sec_earnings_all", st)
-    alert([x for x in found if (x["float"] or 0) >= ALERT_FLOAT])
+    alert([x for x in found if (x["float"] or 0) >= ALERT_FLOAT and x["segment"] != "글로벌 명부"])   # 업종 밖 대형사(은행·유통 등)는 알파 대기열까지만 — 분기 수백 건 알림을 막는다
     return found, queued, skipped_small
 
 

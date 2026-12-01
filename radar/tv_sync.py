@@ -1,4 +1,7 @@
-"""TradingView 와치리스트 양방향 동기화 (마스터 지시 2026-10-31 "내 TradingView 와치리스트에 있는 종목들도 알파 종목 발굴 및 텐배거 발굴 레이더 망에
+"""TradingView 와치리스트 동기화 — 2026-12-01부터 단방향(Chiip → 와치리스트). 아래 ①(와치리스트 → 레이더)은 마스터 지시로 껐다:
+"TradingView에 있는 종목을 Chiip의 종목 발굴에 넣는 구조를 없애라. Chiip의 종목 발굴은 글로벌 주식 종목 전체를 보도록 하라. Chiip이 TradingView Watchlist에만 넣도록 하라".
+--put은 스냅숏·심볼 대응표만 갱신하고 discovery.yaml을 쓰지 않는다. 옛 생성 구역은 common.discovery_entities·watch_theme_ids가 읽지 않는다.
+(옛 설명) TradingView 와치리스트 양방향 동기화 (마스터 지시 2026-10-31 "내 TradingView 와치리스트에 있는 종목들도 알파 종목 발굴 및 텐배거 발굴 레이더 망에
 포함시켜주고 반대로 Chiip이 스스로 찾은 종목들이 와치리스트에 없다면 추가해줘. 폴더와 국가가 일치하게, 폴더 안 섹터별 Section에 맞게, 적절한 Section이 없으면 직접 만들어줘")
 
 결정론 스크립트는 TradingView MCP를 직접 부를 수 없다 — Fiscal.ai처럼 '모델이 도구를 부르고 → 결과를 파일로 넣는다'.
@@ -231,8 +234,9 @@ def put(snapshot):
     SNAP.parent.mkdir(parents=True, exist_ok=True)
     SNAP.write_text(json.dumps(snapshot, ensure_ascii=False, indent=0), encoding="utf-8")
     rows, unresolved = resolve(snapshot)
-    write_symbols(rows)
-    write_block(block(snapshot, rows))
+    write_symbols(rows)   # 심볼 대응표는 Chiip → 와치리스트 배치(--plan)에 쓴다
+    # 와치리스트 → 발굴 편입(discovery.yaml tradingview 구역 쓰기)은 하지 않는다 — 마스터 지시 2026-12-01
+    # "TradingView에 있는 종목을 Chiip의 종목 발굴에 넣는 구조를 없애라 … Chiip이 TradingView Watchlist에만 넣도록". 발굴은 글로벌 명부(scripts/discovery/universe.py)
     return {"symbols": len(rows), "unresolved": unresolved}
 
 
@@ -243,9 +247,7 @@ def put_names(names):
         if s in rows and n:
             rows[s]["name"] = n
     write_symbols(rows)
-    snap = json.loads(SNAP.read_text(encoding="utf-8"))
-    write_block(block(snap, rows))
-    return len(names)
+    return len(names)   # 발굴 편입 없음(2026-12-01)
 
 
 def added_ledger():

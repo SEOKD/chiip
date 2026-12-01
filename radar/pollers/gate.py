@@ -85,10 +85,12 @@ def expanded_ids():
         ids = set()
         if "discovery" in src:
             ids |= {c for c, _, _ in common.discovery_entities()}
-        if "tradingview" in src:
-            import csv
-            with (common.ROOT / "config" / "tradingview_symbols.csv").open(encoding="utf-8", newline="") as fh:
-                ids |= {r["entity_id"] for r in csv.DictReader(fh) if r.get("entity_id")}
+        if "global" in src:   # 글로벌 전 종목 명부(scripts/discovery/universe.py) — 마스터 지시 2026-12-01 "감시 목록에 제한을 두지 말라".
+            import csv          # TradingView 와치리스트를 감시·발굴에 넣는 원천('tradingview')은 같은 지시로 뺐다(Chiip → 와치리스트 단방향)
+            g = common.ROOT / "knowledge" / "models" / "universe" / "global.csv"
+            if g.exists():
+                with g.open(encoding="utf-8", newline="") as fh:
+                    ids |= {r["id"] for r in csv.DictReader(fh) if r.get("id")}
         _CACHE["expanded"] = ids
     return _CACHE["expanded"]
 

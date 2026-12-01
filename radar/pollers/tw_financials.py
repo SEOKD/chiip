@@ -53,6 +53,8 @@ def universe():
             if isinstance(r, dict) and r.get("region") == "TW" and r.get("code"):
                 add(str(r["code"]).split(".")[0], r.get("id"), r.get("name"))
     for t in (common.load_yaml("config/discovery.yaml") or {}).get("themes") or []:
+        if t.get("source") == "tradingview":   # 와치리스트 → 발굴 편입 없음(2026-12-01)
+            continue
         for c in t.get("candidates") or []:
             if c.get("market") == "tw":
                 add(c["code"], c.get("id"), c.get("name"))

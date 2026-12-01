@@ -24,6 +24,8 @@ APIS = {"twse": API, "tpex": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap0
 def tw_codes():
     out = {}
     for t in (common.load_yaml("config/discovery.yaml") or {}).get("themes") or []:
+        if t.get("source") == "tradingview":   # 와치리스트 → 발굴 편입 없음(2026-12-01)
+            continue
         for c in t.get("candidates") or []:
             if c.get("market") == "tw":
                 out[str(c["code"])] = c

@@ -191,6 +191,8 @@ def discovery_entities():
     중소형 종목도 반드시 관측": 발굴 대상이 레이더 종목 인식·SEC 공시 수집에서 빠지지 않게"""
     out = []
     for t in (load_yaml("config/discovery.yaml") or {}).get("themes") or []:
+        if t.get("source") == "tradingview":   # 와치리스트 → 발굴 편입 없음(마스터 지시 2026-12-01) — 옛 생성 구역은 읽지 않는다
+            continue
         for c in t.get("candidates") or []:
             names = list(c.get("aliases") or ([c["name"]] if _distinct(c.get("name")) else []))
             names += [c["local"]] if c.get("local") else []
@@ -208,7 +210,7 @@ def discovery_entities():
 
 def watch_theme_ids():
     """발굴 테마 중 watch: true인 후보 전체 — 원자력·위성 밸류체인(마스터 지시 2026-10-31)처럼 점수와 무관하게 공시·보도를 받는다"""
-    return {c["id"] for t in (load_yaml("config/discovery.yaml") or {}).get("themes") or [] if t.get("watch") for c in t.get("candidates") or []}
+    return {c["id"] for t in (load_yaml("config/discovery.yaml") or {}).get("themes") or [] if t.get("watch") and t.get("source") != "tradingview" for c in t.get("candidates") or []}
 
 
 def edge_watch_entries():

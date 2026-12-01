@@ -1,6 +1,6 @@
 ---
 name: tv-sync
-description: TradingView 와치리스트와 Chiip 레이더를 양방향으로 맞춘다. 와치리스트 종목을 알파·텐배거 발굴 레이더에 넣고, Chiip이 찾은 종목이 와치리스트에 없으면 폴더(국가)·섹션(섹터)에 맞게 추가한다. 예약 작업 chiip-tv-sync 또는 마스터 요청 시.
+description: Chiip이 찾은 종목을 TradingView 와치리스트에 넣는다(단방향 — 2026-12-01 마스터 지시로 와치리스트 → 발굴 편입은 없앴다, 발굴은 글로벌 전 종목 명부). 와치리스트에 없으면 폴더(국가)·섹션(섹터)에 맞게 추가한다. 예약 작업 chiip-tv-sync 또는 마스터 요청 시.
 ---
 
 운영 규칙: `docs/channels/discovery.md`를 먼저 읽는다.
