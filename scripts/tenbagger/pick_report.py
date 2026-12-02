@@ -125,6 +125,60 @@ def _universe():
     return out
 
 
+def ever_reported():
+    """한 번이라도 Analysis를 쓴 id·티커(log.csv 전체)"""
+    if not LOG.exists():
+        return set()
+    with LOG.open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    return {r["id"] for r in rows} | {(r.get("ticker") or "").upper() for r in rows if r.get("ticker")}
+
+
+PULSE_DAYS = 7
+
+
+def pulse_hits(today):
+    """최근 PULSE_DAYS일 Pulse P0·P1 알림에 나온 종목 → 건수(radar/state/alerts.json)"""
+    f = ROOT / "radar" / "state" / "alerts.json"
+    if not f.exists():
+        return {}
+    cut = (today - timedelta(days=PULSE_DAYS)).isoformat()
+    out = {}
+    for a in json.loads(f.read_text(encoding="utf-8")).values():
+        if a.get("level") in ("P0", "P1") and str(a.get("published_at") or "")[:10] >= cut:
+            for e in a.get("entities") or []:
+                out[e] = out.get(e, 0) + 1
+    return out
+
+
+def fresh_pick(today, uni, done, alpha_rows, th):
+    """신규 발굴 — 한 번도 Analysis로 다루지 않은 종목을 먼저(마스터 지시 2026-12-02 "Analysis가 계속 다뤘던 종목만 다룬다. Pulse, Ten-bagger와 연동해 새로운 종목을 발굴해라").
+    ① Ten-bagger 알파 5.0 이상인데 리포트가 없던 종목(Pulse 언급 많은 순, 같으면 알파 순)
+    ② Pulse P0·P1에 최근 7일 나왔는데 알파 점수가 없는 종목 → needs_alpha: 알파를 먼저 산정하고 5.0 이상일 때만 쓴다"""
+    ever = ever_reported()
+    hits = pulse_hits(today)
+
+    def new(k, tk):
+        return (k not in ever and str(tk or "").upper() not in ever and k not in done and str(tk or "") not in done
+                and not kr_no_script(k, uni))
+    a = [(k, v) for k, v in alpha_rows.items() if (v.get("total") or 0) >= th and new(k, (uni.get(k) or {}).get("ticker"))]
+    a.sort(key=lambda kv: (-hits.get(kv[0], 0), -(kv[1].get("total") or 0)))
+    if a:
+        k, v = a[0]
+        u = uni.get(k, {})
+        return {"id": k, "name": v.get("name") or u.get("name"), "ticker": u.get("ticker"),
+                "reason": f"신규 발굴 — 알파 {v.get('total')}, 첫 Analysis" + (f", Pulse 최근 {PULSE_DAYS}일 {hits[k]}건" if hits.get(k) else "")}
+    b = [(k, n) for k, n in hits.items() if k not in alpha_rows and new(k, (uni.get(k) or {}).get("ticker"))]
+    b.sort(key=lambda kn: -kn[1])
+    if b:
+        k, n = b[0]
+        u = uni.get(k, {})
+        tk = u.get("ticker") or (k.split("-")[-1] if k.startswith("asia-") else None)   # asia-tw-8299 → 8299(대만), 이름은 알림 원문으로 확인
+        return {"id": k, "name": u.get("name") or k, "ticker": tk, "needs_alpha": True,
+                "reason": f"신규 발굴 — Pulse 최근 {PULSE_DAYS}일 P0·P1 {n}건, 알파 미산정(먼저 산정 → 5.0 이상일 때만)"}
+    return None
+
+
 def notion_pick(today, uni):
     """마스터 노션 Stocks — 오늘 ±7일 안의 어닝콜 스크립트 + 컨센서스가 입력된 종목(scripts/tenbagger/notion_stocks.py 색인, 마스터 지시 2026-10-30).
     30일 재작성 금지 대신 '그 콜 날짜 이후에 이미 쓴 리포트가 없을 것' — 새 실적이 나왔으면 30일 안이라도 다시 쓴다"""
@@ -261,6 +315,9 @@ def pick(today=None):
         """알파 5.0 이상만 대기열 밖에서 고른다(마스터 지시 2026-11-30 "Chiip Ten-bagger 시스템에서 알파 점수 5.0 이상 받는 종목이어야 한다")"""
         row = (d.get("rows") or {}).get(k) or (d.get("rows") or {}).get(tk2id.get(str(tk or "").upper()), {})
         return (row.get("total") or 0) >= th
+    hit = fresh_pick(today, uni, done, d.get("rows") or {}, th)   # 신규 발굴 먼저(2026-12-02)
+    if hit:
+        return hit
     hit = notion_pick(today, uni)
     if hit and alpha_ok(hit["id"], hit.get("ticker")):
         return hit
