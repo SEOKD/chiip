@@ -1,0 +1,2349 @@
+{
+ "id": "it-fincantieri",
+ "name": "Fincantieri",
+ "ticker": "FCT",
+ "as_of": "2026-12-02",
+ "unit": "BEUR",
+ "unit_usd": 1086290000.0,
+ "currency_symbol": "€",
+ "usd_per_unit": 1.08629,
+ "industry": "aerospace_defense",
+ "industry_why": "크루즈선·군함·잠수함·해양 특수선을 짓는 조선사 — 엔진 업종 표에 조선이 없어 방산·중공업 장기 계약 사업에 가장 가까운 항공우주·방위를 쓴다(크루즈선이 매출의 큰 몫이라 순수 방산보다 이익률이 낮다)",
+ "region_mix": {
+  "EU": 0.6,
+  "US": 0.25,
+  "other": 0.15
+ },
+ "region_why": "지역별 매출을 이번 회차에 1차로 대조하지 못했다(추정). 조선소는 이탈리아·노르웨이·루마니아·미국·베트남·브라질에 있고, 크루즈선 발주처(Carnival·NCLH·Viking·Princess)는 미국 상장·미국 본사 선사가 많다. 미 해군 물량은 위스콘신 조선소에서 짓는다",
+ "tax": 0.28,
+ "profile": {
+  "price": 12.055,
+  "shares_basic": 0.378712,
+  "shares_date": "2026-12-02",
+  "cash": 0.5907,
+  "debt": 1.9696,
+  "customer_deposits": 0.0,
+  "div_yield": 0.0,
+  "source": "가격 = TradingView MIL:FCT 2026-12-01 종가 €12.055. 주식 수 378.7M주(공개 시세 개요 12/2) — 6/30 반기 재무의 357.3M주보다 21.4M주 많다. 2024년 유상증자 때 붙은 워런트 행사분으로 보이나 행사 공시를 이번 회차에 1차로 대조하지 못했다(추정) — 주당 가치가 낮게 나오는 쪽인 많은 주식 수를 썼다. 현금 €590.7M·총차입 €1,969.6M(유동 €666.1M + 비유동 €1,303.5M, 2026-06-30 반기 재무상태표). 회사 정의 조정 순차입은 9/30 €730M(비유동 금융채권 €555M을 빼는 정의, 9M26 보도자료)로 더 작다 — 여기서는 재무상태표 총차입 − 현금(€1,378.9M)을 쓴다. 선수금(계약부채 €2,502M)은 건조 진행에 쓰이는 운전자본이라 현금에서 따로 빼지 않았다"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "date": "2026-12-02",
+  "source": "1H26 희석 가중평균 366.0M주(기본 348.8M주, 반기 손익) — 지금 주식 수 378.7M주가 이미 그보다 많다. 남은 워런트·성과 주식 수량은 이번 회차 연차보고서 미대조(미확인)라 0으로 두고 위험 절에 적는다"
+ },
+ "financials": {
+  "rev_ttm": 9.2102,
+  "ebit_ttm": 0.4376,
+  "invested_capital": 2.975,
+  "capex_ttm": 0.3765,
+  "da_ttm": 0.2942,
+  "sbc_ttm": 0.0136,
+  "acq_ttm": 0.0,
+  "basis": "IFRS 연결(반기 보고)",
+  "note": "TTM = 2H25 + 1H26(반기 표준 재무). 매출 4,617.9 + 4,592.3 = €9,210.2M. 영업이익 245.4 + 192.2 = €437.6M(감가상각·기타 영업비용 차감 뒤, 석면 소송 충당금 등 일회성 포함 — 회사 조정 EBITDA TTM은 약 €720M: FY25 €681M − 1H25 약 €311M + 1H26 €350M, 계산). 투하자본 = 자기자본 €1,596.0M + 총차입 €1,969.6M − 현금 €590.7M = €2,974.9M. 설비투자 = 유형 + 무형 취득(2H25 131.6 + 74.0, 1H26 138.9 + 32.0). 감가상각 152.0 + 142.2, 주식보상 9.2 + 4.4(현금흐름표). 인수 지출: 2025년 1월 수중 무기 사업(WASS) 인수 대금 약 €448M은 1H25라 TTM 밖, 2026년 7월 발표한 수중 인수 4건(초기 지출 약 €600M)은 2027년 초 종결 예정이라 아직 0. 연구개발비는 손익에 따로 표시되지 않는다(미공시)"
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 9.35,
+   "FY2027": 9.9,
+   "FY2028": 10.6
+  },
+  "rev_low": {
+   "FY2026": 9.3,
+   "FY2027": 9.4,
+   "FY2028": 9.8
+  },
+  "rev_high": {
+   "FY2026": 9.4,
+   "FY2027": 10.6,
+   "FY2028": 11.5
+  },
+  "ebit_margin": {
+   "FY2026": 0.0446,
+   "FY2027": 0.0467,
+   "FY2028": 0.0508
+  },
+  "ebitda": {
+   "FY2026": 0.712,
+   "FY2027": 0.772,
+   "FY2028": 0.859
+  },
+  "ebitda_low": {
+   "FY2026": 0.69,
+   "FY2027": 0.7,
+   "FY2028": 0.74
+  },
+  "ebitda_high": {
+   "FY2026": 0.74,
+   "FY2027": 0.86,
+   "FY2028": 0.99
+  },
+  "eps": {
+   "FY2026": 0.51,
+   "FY2027": 0.648,
+   "FY2028": 0.808
+  },
+  "eps_low": {
+   "FY2026": 0.43,
+   "FY2027": 0.5,
+   "FY2028": 0.57
+  },
+  "eps_high": {
+   "FY2026": 0.57,
+   "FY2027": 0.78,
+   "FY2028": 1.02
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "n_analysts": null,
+  "ebit_margin_note": "조정 EBIT ÷ 매출(추정). 조정 EBITDA는 회사 정의(석면 소송 충당금·구조조정 등 일회성 제외). FY2026 조정 EBITDA 추정 €712M은 11/12 가이던스 상향(€715~725M) 전 11/7 값이다",
+  "quarters_est": {
+   "2026-12-31": 2.745,
+   "2027-03-31": 2.35,
+   "2027-06-30": 2.45,
+   "2027-09-30": 2.5772,
+   "2027-12-31": 2.5228
+  },
+  "quarters_act": {
+   "2025H2": 4.6179,
+   "2026H1": 4.5923
+  },
+  "eps_quarters_est": {
+   "2026-12-31": 0.116,
+   "2027-03-31": 0.15,
+   "2027-06-30": 0.16
+  },
+  "revisions_90d": {},
+  "ratings": {},
+  "ratings_note": "애널리스트 의견 분포·목표가 집계를 얻지 못했다 — 글로벌 재무 데이터 원천에 애널리스트 커버리지가 없고 공개 시세 개요도 0명으로 나온다. 추정은 회사 가이던스와 모델 합성 추정이라 애널리스트 수를 셀 수 없다(미확인)",
+  "source": "회사 가이던스와 합성 추정(2026-11-07·11-12 기준)",
+  "quarters_note": "1Q·2Q26 = 회사 1H 매출 €4,580M ÷ 2(분기 값 미확인), 3Q26 = 9M €6,605M − 1H(계산), 4Q26 = 가이던스 중간 €9,350M − 9M(계산 — 가이던스 하단이면 €2,695M)",
+  "note": "컨센서스 칸은 회사 가이던스(FY2026 매출 €9.3~9.4B·EBITDA €715~725M·순이익 €140~180M)와 합성 추정(FY2027~28)이다. 발표 전 분기 추정 이력·90일 수정·의견 분포는 없다 — EPS 리비전 그림은 빠진다",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EBITDA",
+    "unit": "€M",
+    "actual": 220.0,
+    "est": null,
+    "est_src": null,
+    "basis": "adjusted",
+    "earnings_date": "2026-03-25",
+    "note": "FY25 €681M − 9M25 €461M(계산)"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EBITDA",
+    "unit": "€M",
+    "actual": 159.0,
+    "est": null,
+    "est_src": null,
+    "basis": "adjusted",
+    "earnings_date": "2026-05-11"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EBITDA",
+    "unit": "€M",
+    "actual": 191.0,
+    "est": null,
+    "est_src": null,
+    "basis": "adjusted",
+    "earnings_date": "2026-07-29"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EBITDA",
+    "unit": "€M",
+    "actual": 161.0,
+    "est": 169.1,
+    "est_src": "발표 전 고정 추정(11/7)",
+    "basis": "adjusted",
+    "earnings_date": "2026-11-12",
+    "note": "9M €511M − 1H €350M(계산)"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 2468.0,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap",
+    "earnings_date": "2026-03-25",
+    "note": "FY25 €9,193.6M − 9M25 약 €6,726M(9M26 €6,605M이 −1.8%라는 공시로 역산, 계산)"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 2025.0,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap",
+    "earnings_date": "2026-11-12",
+    "note": "9M €6,605M − 1H €4,580M(계산)"
+   }
+  ],
+  "surprise_note": "회사는 1·3분기에 매출·EBITDA·순차입만 내고 순이익·EPS는 반기·연간에만 낸다. 1Q·2Q 매출 분기 값은 요약 자료에서 확인하지 못해 싣지 않았다(1H 합계 €4,580M). 발표 전 추정은 3Q EBITDA 한 칸뿐이다",
+  "price_window": {
+   "from": 12.1,
+   "to": 12.055,
+   "note": "9M 발표 전날 11/11 종가 €12.10 → 12/1 €12.055(TradingView 일봉)"
+  }
+ },
+ "halves_hist": [
+  {
+   "period": "2024H2",
+   "end": "2024-12-31",
+   "rev": 4447400000,
+   "eps": 0.183117
+  },
+  {
+   "period": "2025H1",
+   "end": "2025-06-30",
+   "rev": 4575600000,
+   "eps": 0.1138
+  },
+  {
+   "period": "2025H2",
+   "end": "2025-12-31",
+   "rev": 4617900000,
+   "eps": 0.244255
+  },
+  {
+   "period": "2026H1",
+   "end": "2026-06-30",
+   "rev": 4592300000,
+   "eps": 0.2899
+  }
+ ],
+ "halves_note": "반기 표준 재무(희석 EPS, IFRS). 핀칸티에리는 순이익·EPS를 반기로만 낸다 — 표준 재무의 분기 값은 반기 ÷ 2라 그림에 쓰지 않는다",
+ "guidance": {
+  "rev_fy0": [
+   9.3,
+   9.4
+  ],
+  "ebit_margin_fy0": 0.0446,
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+  "next": {
+   "period": "FY26(2026-12 결산)",
+   "rev": 9350,
+   "rev_range": [
+    9300,
+    9400
+   ],
+   "rev_cons": 9350,
+   "ebitda": 720,
+   "ebitda_range": [
+    715,
+    725
+   ],
+   "ebitda_cons": 712,
+   "unit": "€M",
+   "basis": "회사 가이던스(11/12): 매출 €9.3~9.4B(하단 쪽 예상 — 미 해군 프로그램 일정 조정), EBITDA €715~725M(종전 €700~710M), 순이익 €140~180M, 조정 순차입/EBITDA 약 1.0배(2월 증자 포함, 제외하면 1.7배). 중간값 매출 €9,350M·EBITDA €720M(계산)"
+  },
+  "trail": [
+   "2026-07-29 1H 콜: 매출 €9.3~9.4B, EBITDA €700~710M(마진 약 7.5%), 순이익 €140~180M, 순차입/EBITDA 2.0배(증자 포함 1.3배)",
+   "2026-11-12 9M: 매출 유지(하단 쪽), EBITDA €715~725M으로 상향, 순차입/EBITDA 1.7배(증자 포함 1.0배)로 개선"
+  ],
+  "long_term": "회사는 수중 인수 4건이 EPS를 2028년 약 +30%, 2030년 약 +20% 올리고 2030년 추정 순이익에 약 €130M을 더한다고 밝혔다(경영진 전망, 종결 2027년 초 가정). 2028·2030 순차입 목표는 인수 종결 뒤 더 좋아진다고 했다 — 숫자 목표는 이번 회차 사업계획 원문 미대조",
+  "capex_fy0": "미확인",
+  "ebit_margin_note": "가이던스는 EBITDA 기준 — 조정 EBIT 이익률 4.46%는 추정(조정 EBIT €417M ÷ 매출 €9,350M)"
+ },
+ "next_event": {
+  "date": "2027-03-25",
+  "tag": "FY2026 실적(예상 — 작년 3/25 발표, 회사 일정 미확인)"
+ },
+ "sbc_pct_rev": 0.0015,
+ "sbc_why": "주식보상 TTM €13.6M ÷ 매출 €9,210M = 0.15%(현금흐름표) — 조정 EBIT에서 뺀다",
+ "main_metric": "ebitda",
+ "main_metric_why": "회사가 1·3분기에는 매출·EBITDA·순차입만 발표하고(순이익·EPS는 반기), 가이던스도 EBITDA와 순차입/EBITDA로 준다. 순이익은 금융비용(1H26 이자비용 €150M)과 석면 소송 충당금에 눌려 영업 성과를 가린다",
+ "leases": {
+  "liab": null,
+  "rate": null,
+  "in_debt": true,
+  "source": "표준 재무의 총차입에 리스 부채가 든 것으로 본다(리스 주석 미대조, 미확인)"
+ },
+ "peers_basis": "ntm",
+ "peers_source": "해군 조선·방산 5곳 — HII(미국 항모·잠수함), General Dynamics(잠수함·구축함), Leonardo(이탈리아 방산·전자, 핀칸티에리와 수중 사업 거래 상대), TKMS(독일 잠수함·수상함), Babcock(영국 함정·정비). 선행 배수 = 다음 4개 분기 추정 기준. 매출 = 최근 4개 분기, 이익률 = 다음 4개 분기 조정 EBIT ÷ 매출, 성장 = 다음 4개 분기 매출 ÷ 최근 4개 분기 − 1, 현금·차입 = 최근 회계연도 말. 크루즈선만 짓는 상장 동종사는 없다(Meyer Werft·Chantiers de l'Atlantique 비상장) — 그래서 동종 중앙값은 방산 쪽으로 치우친다. 한화오션·HD현대중공업은 상선 비중이 커 넣지 않았다",
+ "peers": [
+  {
+   "ticker": "HII",
+   "key": "NYSE_HII",
+   "rev": 12.455,
+   "ebit_margin": 0.064,
+   "mcap": 10.977,
+   "pb": 2.17,
+   "debt": 2.8,
+   "cash": 0.713,
+   "ev_sales": 1.07,
+   "growth": 0.053,
+   "pe_fwd": 15.18,
+   "ev_ebitda_fwd": 12.37,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 20.06,
+     "ev_ebitda_fwd": 14.41
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 21.54,
+     "ev_ebitda_fwd": 16.69
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 14.96,
+     "ev_ebitda_fwd": 13.59
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 13.13,
+     "ev_ebitda_fwd": 11.27
+    }
+   ],
+   "pe_fwd2": 13.87,
+   "ev_ebitda_fwd2": 10.77,
+   "pe_fwd3": 12.39,
+   "ev_ebitda_fwd3": 10.09,
+   "ntm_ebit_margin": 0.064,
+   "ntm_growth": 0.0529
+  },
+  {
+   "ticker": "GD",
+   "key": "NYSE_GD",
+   "rev": 52.03,
+   "ebit_margin": 0.106,
+   "mcap": 91.605,
+   "pb": 3.65,
+   "debt": 7.376,
+   "cash": 2.148,
+   "ev_sales": 1.81,
+   "growth": 0.051,
+   "pe_fwd": 20.14,
+   "ev_ebitda_fwd": 14.05,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 19.7,
+     "ev_ebitda_fwd": 12.42
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 20.63,
+     "ev_ebitda_fwd": 14.54
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 21.11,
+     "ev_ebitda_fwd": 14.62
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 18.94,
+     "ev_ebitda_fwd": 13.37
+    }
+   ],
+   "pe_fwd2": 18.11,
+   "ev_ebitda_fwd2": 12.97,
+   "pe_fwd3": 16.57,
+   "ev_ebitda_fwd3": 12.0,
+   "ntm_ebit_margin": 0.106,
+   "ntm_growth": 0.0511
+  },
+  {
+   "ticker": "LDO",
+   "name": "Leonardo",
+   "key": "XMIL_LDO",
+   "rev": 22.418,
+   "ebit_margin": 0.106,
+   "mcap": 30.362,
+   "pb": 3.05,
+   "debt": 4.489,
+   "cash": 3.238,
+   "ev_sales": 1.41,
+   "growth": 0.059,
+   "pe_fwd": 21.56,
+   "ev_ebitda_fwd": 7.63,
+   "pe_fwd2": 20.36,
+   "ev_ebitda_fwd2": 7.35,
+   "pe_fwd3": 17.07,
+   "ev_ebitda_fwd3": 6.58,
+   "ntm_ebit_margin": 0.1064,
+   "ntm_growth": 0.0591
+  },
+  {
+   "ticker": "TKMS",
+   "key": "XETR_TKMS",
+   "rev": 2.475,
+   "ebit_margin": 0.066,
+   "mcap": 5.069,
+   "pb": 4.93,
+   "debt": 0.04,
+   "cash": 1.722,
+   "ev_sales": 1.58,
+   "growth": 0.017,
+   "pe_fwd": 41.01,
+   "ev_ebitda_fwd": 15.28,
+   "pe_fwd2": 29.96,
+   "ev_ebitda_fwd2": 12.5,
+   "pe_fwd3": 25.85,
+   "ev_ebitda_fwd3": 11.28,
+   "ntm_ebit_margin": 0.0656,
+   "ntm_growth": 0.0168
+  },
+  {
+   "ticker": "BAB",
+   "name": "Babcock",
+   "key": "LSE_BAB",
+   "rev": 6.516,
+   "ebit_margin": 0.086,
+   "mcap": 6.725,
+   "pb": 7.89,
+   "debt": 1.341,
+   "cash": 0.903,
+   "ev_sales": 1.09,
+   "growth": 0.048,
+   "pe_fwd": 16,
+   "ev_ebitda_fwd": 9.76,
+   "pe_fwd2": 12.5,
+   "ev_ebitda_fwd2": 8.5,
+   "pe_fwd3": 12.61,
+   "ev_ebitda_fwd3": 8.65,
+   "ntm_ebit_margin": 0.0859,
+   "ntm_growth": 0.0479
+  }
+ ],
+ "raw": {
+  "retrieved_at": "2026-12-02T19:20:00+09:00",
+  "source_note": "원자료 = 반기 표준 재무·자체 추정(글로벌 재무 데이터 원천, 애널리스트 커버리지 없음), 공개 시세 개요(yfinance via Easyconomics company_profile 12/2), TradingView 일봉·문서함(9M26 보도자료·콜, 1H26 반기 보고서·콜 요약)",
+  "fiscal_profile": {
+   "price": 12.055,
+   "market_cap": 4.565,
+   "total_cash": 0.5907,
+   "total_debt": 1.9696,
+   "shares_outstanding": 0.378712,
+   "as_of": "2026-12-01",
+   "balance_date": "2026-06-30",
+   "auditUrl": "https://fiscal.ai/company/MIL-FCT"
+  },
+  "shares_cover_implied": 0.378712,
+  "quarters_gaap": {
+   "rev": {
+    "2025-09-30": 2.30895,
+    "2025-12-31": 2.30895,
+    "2026-03-31": 2.29615,
+    "2026-06-30": 2.29615
+   },
+   "op_income": {
+    "2025-09-30": 0.1227,
+    "2025-12-31": 0.1227,
+    "2026-03-31": 0.0961,
+    "2026-06-30": 0.0961
+   },
+   "note": "반기 보고 — 분기 값은 반기 ÷ 2(2H25 €4,617.9M·€245.4M, 1H26 €4,592.3M·€192.2M)"
+  },
+  "half_years": {
+   "1H25": {
+    "rev": 4575.6,
+    "op": 138.3,
+    "ni": 35.5,
+    "eps_d": 0.1138,
+    "ebitda_adj": 311.0
+   },
+   "2H25": {
+    "rev": 4617.9,
+    "op": 245.4,
+    "ni": 81.8,
+    "eps_d": 0.244255
+   },
+   "1H26": {
+    "rev": 4592.3,
+    "op": 192.2,
+    "ni": 102.4,
+    "eps_d": 0.2899,
+    "ebitda_adj": 350.0,
+    "adj_profit": 113.0,
+    "capex": 169.0,
+    "order_intake": 6100.0
+   },
+   "FY25": {
+    "rev": 9193.6,
+    "op": 331.4,
+    "ebitda_adj": 681.0,
+    "ni": 117.3,
+    "eps_d": 0.36003,
+    "ocf": 596.3,
+    "capex_ppe": 200.3,
+    "capex_intangible": 192.3,
+    "tax": 45.2,
+    "pretax": 162.5
+   },
+   "9M26": {
+    "rev": 6605.0,
+    "ebitda_adj": 511.0,
+    "ebitda_margin": 0.077,
+    "net_debt_adj": 730.0,
+    "net_debt_adj_ex_capital_increase": 1208.0,
+    "order_intake": 9700.0,
+    "backlog": 44700.0,
+    "soft_backlog": 27900.0,
+    "total_backlog": 72600.0,
+    "nwc": -711.0
+   },
+   "unit": "€M"
+  },
+  "balance_2026_06_30": {
+   "equity": 1.596,
+   "debt_current": 0.6661,
+   "debt_lt": 1.3035,
+   "cash": 0.5907,
+   "st_investments": 0.0,
+   "receivables": 1.3015,
+   "inventories": 1.1257,
+   "ppe": 1.9441,
+   "total_assets": 10.7286,
+   "payables": 4.0462,
+   "contract_liabilities": 2.5021,
+   "source": "Fincantieri 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.fincantieri.com/en/investors/"
+  },
+  "prior_balance_2025_12_31": {
+   "equity": 0.987,
+   "debt_current": 0.8721,
+   "debt_lt": 1.5244,
+   "cash": 0.5132,
+   "intangibles": 1.0509,
+   "ppe": 1.8391,
+   "source": "Fincantieri 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.fincantieri.com/en/investors/"
+  },
+  "estimates_sales_m": {
+   "2026-03-31": 2290.0,
+   "2026-06-30": 2290.0,
+   "2026-09-30": 2025.0,
+   "2026-12-31": 2745.0,
+   "2027-03-31": 2350.0,
+   "2027-06-30": 2450.0,
+   "2027-09-30": 2577.2,
+   "2027-12-31": 2522.8,
+   "2028-03-31": 2671.1,
+   "2028-06-30": 2589.7,
+   "2028-09-30": 2695.3,
+   "2028-12-31": 2643.8
+  },
+  "yf_profile": {
+   "shares_outstanding": 378712341,
+   "market_cap_eur": 4572951552,
+   "high_52w": 20.44,
+   "low_52w": 9.618,
+   "institution_ownership": 0.10063,
+   "insider_ownership": 0.60567,
+   "forward_eps": 0.78138,
+   "employees": 24451
+  },
+  "segments_9m26": {
+   "조선(크루즈선·군함)": {
+    "rev": 4556,
+    "ebitda": 335,
+    "margin": 0.073,
+    "rev_9m25": 4883
+   },
+   "해양·특수선": {
+    "rev": 1124,
+    "ebitda": 61,
+    "margin": 0.054,
+    "rev_9m25": 1041
+   },
+   "수중": {
+    "rev": 531,
+    "ebitda": 93,
+    "margin": 0.176,
+    "rev_9m25": 386
+   },
+   "장비·시스템·인프라": {
+    "rev": 1037,
+    "ebitda": 70,
+    "margin": 0.067,
+    "rev_9m25": 927
+   }
+  },
+  "fx": {
+   "EURUSD": 1.08629,
+   "GBPEUR": 1.221,
+   "note": "EURUSD = TradingView FX_IDC 12/2. GBPEUR는 11/21 GBPUSD 1.326 ÷ EURUSD(근사)"
+  }
+ },
+ "sources": [
+  "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+  "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+  "1H26 반기 보고서 요약(TradingView 문서함, 2026-07-29) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+  "1H26 실적 콜 요약(TradingView 문서함, 2026-07-29) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+  "Fincantieri 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.fincantieri.com/en/investors/",
+  "회사 가이던스와 합성 추정(2026-11-07·11-12 기준)",
+  "Fincantieri 보도자료 — Carnival 이중연료 크루즈선 2척 계약(2026-11-20) https://www.fincantieri.com/en/media/press-releases/",
+  "Fincantieri 보도자료 — 이탈리아 해군 군수지원함(LSS) 3번함 계약(2026-11-26) https://www.fincantieri.com/en/media/press-releases/",
+  "Fincantieri 회사 소개(조선소·사업 구조, 이번 회차 연차보고서 원문 미대조) https://www.fincantieri.com/en/group/",
+  "TradingView MIL:FCT 일봉(2026-12-02 조회) https://www.tradingview.com/symbols/MIL-FCT/",
+  "공개 시세 개요(yfinance, 2026-12-02) https://www.fincantieri.com/en/investors/share-information/"
+ ],
+ "multiple_view": {
+  "adj": -0.2,
+  "why": "−20%: 동종 5곳은 방산 매출이 대부분인데 핀칸티에리는 크루즈선이 조선 부문의 큰 몫이다 — 9M26 조선 부문 EBITDA 마진 7.3%, 전사 7.7%로 동종 조정 EBIT 이익률(6~11%)의 아래쪽이고, 소프트 백로그 €27.9B 가운데 €12.3B는 선사 금융 조건이 붙어 아직 발효 전이다. 수중 부문(마진 17.6%)이 커지는 방향은 프리미엄 쪽이지만 인수 종결(2027년 초) 전이라 반영하지 않는다"
+ },
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "scenario_probs": {},
+ "scenario_probs_why": "조정 없음 — 계산된 확률을 그대로 쓴다",
+ "ronic_spread": 0.0,
+ "ronic_why": "선수금으로 도는 음(−)의 운전자본 덕에 투하자본이 작아 ROIC가 높게 보이지만, 고정가 장기 계약이라 원가 초과가 나면 이익이 바로 깎인다(2022년 영업손실 €248M) — 초과수익을 두지 않는다",
+ "weakest": "FY2027 조정 EBITDA €772M(+8%) — 크루즈선 자매선 건조가 계획 원가 안에 끝나고, 미 해군 프로그램 일정 조정이 추가 매출 공백을 만들지 않는다는 가정이 받친다. 수중 인수 4건의 기여는 종결(2027년 초) 뒤에야 들어온다",
+ "overrides": {
+  "s2c": 3.0,
+  "margin_base": {
+   "m0": 0.0446,
+   "target": 0.055,
+   "year_target": 3,
+   "lr": 0.05,
+   "lam": 0.4
+  },
+  "why": "증분 매출/투하자본 3.0: 선수금(계약부채 €2.5B)과 매입채무(€4.0B)로 운전자본이 음(−€711M)이라 매출 €9.2B를 투하자본 €3.0B로 돌린다 — 조선 업종 표의 기본값은 이 구조를 못 그린다(판단). 출발 이익률 4.46% = FY2026 조정 EBIT 추정 ÷ 매출. 3년차 5.5%는 FY2028 추정 5.1%와 수중 부문(EBITDA 마진 17.6%) 비중 확대 사이. 장기 수렴 5%는 2023~2025년 영업이익률(2.5~3.6%)보다 높지만 FY2028 추정 수준을 넘지 않게 둔다 — 지금 믹스 개선이 영구히 이어진다고 보지 않는다"
+ },
+ "customers": {
+  "none": "회사가 고객별 매출 몫을 공시하지 않는다(이번 회차 연차보고서 미대조) — 단일 고객 몫을 쓸 근거가 없어 고객 믹스를 그리지 않는다. 이름이 확인된 발주처는 크루즈 선사(Carnival Cruise Line·NCLH·Viking·Princess Cruises·Four Seasons Yachts·AIDA Cruises)와 해군(이탈리아·미국·포르투갈·인도네시아·사우디)이다. 사업별 매출 비중은 포트폴리오 절에 있다"
+ },
+ "pipeline": {
+  "as_of": "2026-09-30",
+  "reported_backlog": 44.7,
+  "backlog_label": "수주잔고(발효 계약)",
+  "summary": "발효 잔고 €44.7B(2025년 매출의 4.9배) + 소프트 백로그 €27.9B = 총 €72.6B, 인도는 2036년(조건부 Princess 발주 포함 2039년)까지. 9M 수주 €9.7B는 연 목표 €11B의 약 88%",
+  "items": [
+   {
+    "name": "수주잔고 전체(9/30)",
+    "short": "발효 잔고",
+    "kind": "backlog",
+    "status": "확정",
+    "total": 44.7,
+    "progress": "미확인",
+    "margin": 0.077,
+    "margin_kind": "EBITDA",
+    "margin_basis": "9M26 전사 EBITDA 마진 7.7%",
+    "start": "2026-10",
+    "end": "2036-12",
+    "speed": "9M 수주 €9.7B·book-to-bill 1.5배(9M25 2.4배)",
+    "blockers": [
+     "고정가 계약의 원가 초과",
+     "조선소 인력·협력사"
+    ],
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "name": "소프트 백로그(옵션·의향서·미발효 계약)",
+    "short": "소프트 백로그",
+    "status": "파이프라인",
+    "total": 27.9,
+    "no_sum": true,
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "회사: 과거 소프트 → 발효 전환율이 높다(수치 미공시)",
+    "blockers": [
+     "선사 금융 계약",
+     "정부 예산·발주 일정"
+    ],
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "name": "미발효 크루즈 계약(NCLH·Viking·Princess·Four Seasons Yachts 11척 등)",
+    "short": "미발효 크루즈",
+    "status": "파이프라인",
+    "total": 12.3,
+    "no_sum": true,
+    "included_in": "소프트 백로그 €27.9B",
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "서명은 끝났고 선사 금융 조건 충족 뒤 발효 — 수주액에 넣지 않았다",
+    "blockers": [
+     "선사 금융 계약 체결"
+    ],
+    "source": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "name": "이탈리아 해군 DDX 구축함 2척",
+    "short": "DDX 구축함",
+    "status": "확정",
+    "total": "미확인",
+    "no_sum": true,
+    "progress": "미확인",
+    "progress_basis": "매출 인식 2027년부터",
+    "margin": "미확인",
+    "start": "2027-01",
+    "end": "2035-12",
+    "note": "총 약 €1.8B 중 2번함 옵션 약 €0.8B를 빼면 확정분 약 €1.0B(계산) — 9/30 발효 잔고에 이미 들었는지 확인하지 못해 금액을 합계에 넣지 않았다. 인도 2033·2035년",
+    "blockers": [
+     "옵션 행사",
+     "정부 예산"
+    ],
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "name": "Carnival Cruise Line 이중연료 크루즈선 2척",
+    "short": "Carnival 2척",
+    "status": "파이프라인",
+    "total": "미확인",
+    "no_sum": true,
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "11/20 계약 서명 발표 — 금액·인도 시점·발효 여부(선사 금융 조건)는 보도자료 원문 미대조라 확정에 넣지 않았다",
+    "blockers": [
+     "선사 금융 조건(미확인)"
+    ],
+    "source": "Fincantieri 보도자료 — Carnival 이중연료 크루즈선 2척 계약(2026-11-20) https://www.fincantieri.com/en/media/press-releases/"
+   },
+   {
+    "name": "이탈리아 해군 군수지원함(LSS) 3번함",
+    "short": "LSS 3번함",
+    "status": "확정",
+    "total": "미확인",
+    "no_sum": true,
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "11/26 계약 발표 — 금액 원문 미대조",
+    "blockers": [
+     "미확인"
+    ],
+    "source": "Fincantieri 보도자료 — 이탈리아 해군 군수지원함(LSS) 3번함 계약(2026-11-26) https://www.fincantieri.com/en/media/press-releases/"
+   }
+  ]
+ },
+ "backlog": {
+  "conversion_months": 58,
+  "coverage_next_fy": null,
+  "book_to_bill": 1.5,
+  "revenue_growth": -0.018,
+  "rpo_12m_share": null,
+  "cancel_rate": null,
+  "top_customer_share": null,
+  "source": "발효 잔고 €44.7B ÷ 월평균 매출(TTM €9.21B ÷ 12) = 약 58개월(계산). book-to-bill 9M26 1.5배(9M25 2.4배). 다음 연도 인식분·취소율·최대 고객 몫은 미공시(미확인) · 9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+ },
+ "recurring": {
+  "none": "신조 인도가 매출 대부분이다 — 수리·개조·수명주기 지원 서비스 매출 비중을 회사가 따로 공시하지 않는다(미확인). 반복 매출 프리미엄을 두지 않는다"
+ },
+ "ma": {
+  "none": "종결된 인수의 시너지 금액이 공개되지 않았다 — 수중 인수 4건(Next Geosolutions·WSense·Graal Tech·Defcomm, 초기 지출 약 €600M, 재원은 2월 증자 약 €500M)은 유럽 경쟁 당국 승인 뒤 2027년 초 종결 예정이고, 대상 회사별 매출·이익과 시너지 금액을 회사가 밝히지 않았다. 회사 전망은 EPS 2028년 약 +30%·2030년 약 +20%, 2030년 추정 순이익 +약 €130M, 인수 반영 수중 부문 2026년 매출 약 €1.1B·EBITDA 약 €220M이다(경영진 전망). 숫자 없는 시너지를 지어내지 않는다"
+ },
+ "midterm": {
+  "exposure": {
+   "defense_budget": 0.2,
+   "tariff_codify": 0.05
+  },
+  "sub": "defense",
+  "etf": "ITA",
+  "why": "미국 정책은 위스콘신 조선소의 미 해군 물량으로 닿는다 — 미 해군 매출 몫은 미공시라 노출 0.2는 가정이다(추정). 크루즈선은 유럽에서 지어 유럽 선적으로 인도하므로 관세 노출이 작다"
+ },
+ "sync": {
+  "none": "분기 손익 이력이 없다(반기 보고, 표준 재무의 분기 값은 반기 ÷ 2) — 무역·물가 지표와 분기 시차를 맞출 수 없다. 선박은 수년에 걸친 진행률 매출이라 월·분기 무역 지표와의 동행도 약하다"
+ },
+ "pq": {
+  "none": "선박은 척마다 사양이 다른 주문 생산이고 회사가 인도 척수와 평균 선가를 묶어 공시하지 않는다 — 가격·물량 분해를 하지 않는다"
+ },
+ "sector_kpis": {
+  "none": "원천 장부 sector_data가 해당 없음 — 수주 사업 틀(수주·잔고·전환·마진)로 본다"
+ },
+ "pricing": [],
+ "photos": [],
+ "social": {
+  "none": "Quantral 미수록(이탈리아 상장) — 영어권 커뮤니티 집계 대상 밖"
+ },
+ "events": [
+  {
+   "date": "2026-01-12",
+   "tag": "1년 종가 고점 €20.24(장중 €20.44)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-02-19",
+   "tag": "하루 −11.8%(16.47 → 14.52) — 2월 약 €500M 증자 시기와 겹친다(발표일 대조 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-03-25",
+   "tag": "FY2025 실적",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-05-11",
+   "tag": "1Q26 실적",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-06-29",
+   "tag": "1년 종가 저점 €9.806(6/26 장중 €9.618)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-29",
+   "tag": "1H26 실적·수중 인수 4건",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-12",
+   "tag": "9M26 실적·EBITDA 가이던스 상향 — 당일 −1.5%, 다음 날 −4.3%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "Carnival 이중연료 크루즈선 2척 계약",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "이탈리아 해군 LSS 3번함 계약",
+   "kind": "8-K"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-03-25",
+   "kind": "실적",
+   "tag": "FY2025 실적",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-11",
+   "kind": "실적",
+   "tag": "1Q26 실적",
+   "q": "1Q26",
+   "session": "before"
+  },
+  {
+   "date": "2026-07-29",
+   "kind": "실적",
+   "tag": "1H26 실적·수중 인수",
+   "q": "2Q26",
+   "session": "before"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "실적",
+   "tag": "9M26·EBITDA 가이던스 상향",
+   "q": "3Q26",
+   "session": "before"
+  }
+ ],
+ "terms": {
+  "소프트 백로그": "옵션·의향서·아직 발효되지 않은 계약처럼 잔고로 바뀔 수 있는 물량",
+  "발효 잔고": "계약이 효력을 얻어 수주로 잡힌 잔고",
+  "DDX": "이탈리아 해군 차세대 구축함 사업",
+  "LSS": "군수지원함(Logistic Support Ship)",
+  "LSM": "미 해군 중형 상륙함 사업",
+  "FREMM EVO": "유럽형 다목적 호위함 개량형",
+  "FREMM": "프랑스·이탈리아가 함께 개발한 다목적 호위함",
+  "EVO": "개량형",
+  "JP": "일본",
+  "MY": "말레이시아",
+  "PPA": "이탈리아 다목적 연안 초계함",
+  "CSOV": "해상풍력 시운전 지원선",
+  "SOV": "해상풍력 유지보수 지원선",
+  "Vard": "핀칸티에리의 노르웨이 해양·특수선 자회사",
+  "WASS": "핀칸티에리가 2025년 인수한 수중 무기(어뢰·소나) 사업",
+  "Navis Sapiens": "핀칸티에리의 디지털·AI 기반 선박 구상",
+  "이중연료": "LNG와 기존 선박유를 함께 쓰는 추진 방식",
+  "자매선": "같은 설계로 이어 짓는 배 — 설계·조달을 되풀이해 원가가 내려간다",
+  "book-to-bill": "수주 ÷ 매출",
+  "BEUR": "10억 유로",
+  "IFRS": "국제회계기준",
+  "ROI": "투하자본 대비 영업이익률(회사 정의)",
+  "Physical AI": "로봇·자동화 설비에 넣는 산업용 인공지능",
+  "CDP": "이탈리아 국영 투자은행(Cassa Depositi e Prestiti)"
+ },
+ "names": [
+  "Fincantieri",
+  "핀칸티에리",
+  "FCT",
+  "Vard",
+  "Carnival",
+  "Carnival Cruise Line",
+  "NCLH",
+  "Viking",
+  "Viking Cruises",
+  "Princess Cruises",
+  "Four Seasons Yachts",
+  "AIDA",
+  "AIDA Cruises",
+  "HII",
+  "General Dynamics",
+  "GD",
+  "Leonardo",
+  "TKMS",
+  "Babcock",
+  "Meyer Werft",
+  "Chantiers de l'Atlantique",
+  "Naval Group",
+  "한화오션",
+  "HD현대중공업",
+  "Next Geosolutions",
+  "WSense",
+  "Graal Tech",
+  "Defcomm",
+  "Poste Italiane",
+  "TIM",
+  "Dong Fang Offshore",
+  "CSSC",
+  "TradingView",
+  "Quantral",
+  "ITA",
+  "EUR",
+  "FTSE MIB",
+  "FTSE",
+  "MIB"
+ ],
+ "margin": {
+  "as_of": "2026-06-30",
+  "basis": "IFRS(반기 표준 재무)",
+  "summary": "1H26 매출원가율 91.7%(1H25 93.0%), 감가상각·기타 영업비용 4.1%(4.0%) — 영업이익률이 3.0% → 4.2%로 올랐다. 회사 조정 EBITDA 마진은 6.8% → 7.6%(9M 7.7%)다. 개선은 크루즈선 가격·자매선 반복 건조와 수중 부문(마진 17.6%) 비중 확대에서 왔다(회사 설명). 원가를 자재·외주·인건비로 나눈 값은 이번 회차 연차보고서 미대조라 추정이다",
+  "periods": [
+   {
+    "period": "1H25",
+    "rev": 4.5756,
+    "cogs": 4.254,
+    "rd": 0.0,
+    "sga": 0.0,
+    "other": 0.1833
+   },
+   {
+    "period": "1H26",
+    "rev": 4.5923,
+    "cogs": 4.2134,
+    "rd": 0.0,
+    "sga": 0.0,
+    "other": 0.1867
+   }
+  ],
+  "periods_note": "매출원가에는 자재·외주·인건비가 모두 들어 있다(표준 재무 분류). other = 감가상각 + 기타 영업비용(1H26 142.7 + 44.0, 1H25 154.8 + 28.5, €M). 연구개발비·판관비는 따로 표시되지 않는다",
+  "costs": [
+   {
+    "name": "자재·외주·서비스(강재·추진 장비·객실 턴키·협력사)",
+    "stage": "매출원가",
+    "pct_rev": 0.75,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "강재·장비 가격, 협력사 인력 단가 — 회사는 헤지로 단기 원가 변동을 줄인다고 밝혔다",
+    "basis": "추정",
+    "source": "매출원가 91.7% 중 인건비를 뺀 나머지(연차보고서 원가 주석 미대조)",
+    "input": "hot_rolled_steel"
+   },
+   {
+    "name": "인건비(직영 약 2.4만 명)",
+    "stage": "매출원가",
+    "pct_rev": 0.167,
+    "prior_pct": "미확인",
+    "fixed": 0.7,
+    "driver": "임금 협약·인원 24,451명(6/30)",
+    "basis": "추정",
+    "source": "매출원가 91.7% − 자재·외주 추정 75%"
+   },
+   {
+    "name": "감가상각",
+    "stage": "판관비",
+    "pct_rev": 0.031,
+    "prior_pct": 0.034,
+    "fixed": 1.0,
+    "driver": "조선소 설비투자·인수 무형자산 상각",
+    "basis": "공시",
+    "source": "Fincantieri 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.fincantieri.com/en/investors/"
+   },
+   {
+    "name": "기타 영업비용(충당금 등)",
+    "stage": "판관비",
+    "pct_rev": 0.01,
+    "prior_pct": 0.006,
+    "fixed": 0.5,
+    "driver": "석면 소송 충당금·구조조정(회사가 EBITDA에서 빼는 일회성 포함)",
+    "basis": "공시",
+    "source": "Fincantieri 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.fincantieri.com/en/investors/"
+   }
+  ],
+  "products": [
+   {
+    "name": "조선(크루즈선·군함)",
+    "rev_share": 0.629,
+    "mix_basis": "9M26 부문 매출 €4,556M ÷ 4개 부문 합 €7,248M(내부거래 제거 전, 계산)",
+    "gpm": 0.073,
+    "gpm_basis": "부문 EBITDA 마진(9M26 7.3%, 1년 전 6.5%) — 제품별 매출총이익률 미공시라 부문 EBITDA 마진으로 대신한다",
+    "bom": [
+     {
+      "item": "선체 강재·블록",
+      "share": [
+       0.05,
+       0.12
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "크루즈선은 선체보다 내장·시스템 값이 크다",
+      "input": "hot_rolled_steel"
+     },
+     {
+      "item": "추진·발전 시스템(엔진·추진기)",
+      "share": [
+       0.1,
+       0.18
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "이중연료 엔진·포드 추진기는 소수 공급사",
+      "input": "diesel_engine"
+     },
+     {
+      "item": "객실·공용 구역 내장(턴키 협력사)",
+      "share": [
+       0.2,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "크루즈선 원가의 가장 큰 덩어리 — 협력사 인력에 달려 있다"
+     },
+     {
+      "item": "전투 체계·센서(군함)",
+      "share": [
+       0.05,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "군함은 체계 통합 몫이 크지만 조선 부문 매출에서 군함 몫이 미공시이고 일부 체계는 관급이다 — 부문 전체 기준으로 낮게 잡았다"
+     }
+    ]
+   },
+   {
+    "name": "해양·특수선",
+    "rev_share": 0.155,
+    "mix_basis": "9M26 €1,124M",
+    "gpm": 0.054,
+    "gpm_basis": "부문 EBITDA 마진(9M26 5.4%)",
+    "bom": [
+     {
+      "item": "선체 강재·블록",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "루마니아·베트남에서 선체를 짓고 노르웨이에서 의장한다(회사 소개)",
+      "input": "hot_rolled_steel"
+     },
+     {
+      "item": "추진·전력·위치 제어 장비",
+      "share": [
+       0.2,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "해상풍력 지원선·케이블 부설선의 핵심 장비"
+     },
+     {
+      "item": "의장·조립 인건비",
+      "share": [
+       0.2,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "노르웨이 조선소 의장"
+     }
+    ]
+   },
+   {
+    "name": "수중",
+    "rev_share": 0.073,
+    "mix_basis": "9M26 €531M",
+    "gpm": 0.176,
+    "gpm_basis": "부문 EBITDA 마진(9M26 17.6%)",
+    "bom": [
+     {
+      "item": "잠수함 선체·추진(공기불요추진 포함)",
+      "share": [
+       0.3,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "잠수함 건조"
+     },
+     {
+      "item": "어뢰·소나 전자부",
+      "share": [
+       0.2,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "2025년 인수한 수중 무기 사업"
+     },
+     {
+      "item": "체계 통합·시험 인건비",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "설계·통합 엔지니어"
+     }
+    ]
+   },
+   {
+    "name": "장비·시스템·인프라",
+    "rev_share": 0.143,
+    "mix_basis": "9M26 €1,037M",
+    "gpm": 0.067,
+    "gpm_basis": "부문 EBITDA 마진(9M26 6.7%, 1년 전 7.4%)",
+    "bom": [
+     {
+      "item": "전자·디지털 장비 부품",
+      "share": [
+       0.2,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "전자·디지털 제품 EBITDA +34.1%"
+     },
+     {
+      "item": "기계 시스템(터빈·추진·안정기) 소재·가공",
+      "share": [
+       0.2,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "기계 시스템 EBITDA −4.5%"
+     },
+     {
+      "item": "인프라 시공 자재·외주",
+      "share": [
+       0.2,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "미확인",
+      "pass_through": "미확인",
+      "why": "교량·항만 시공, EBITDA −6.4%"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-02",
+  "summary": "약한 고리는 부품이 아니라 조선소 처리량이다 — 회사는 크루즈 조선소가 높은 가동률로 돌고, 미국은 조선 캐파가 수요를 막는다고 말했다. 공급사 이름과 계약 조건은 이번 회차 연차보고서 미대조라 업계 구조로 적었다",
+  "links": [
+   {
+    "item": "객실·공용 구역 내장(턴키 협력사)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시 협력사 망(이탈리아 조선소 주변)",
+      "role": "객실 모듈·내장 시공",
+      "status": "추정",
+      "source": "업계 구조(미확인)"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "회사: 크루즈 수요가 조선소 가동률을 높게 유지한다(9M26 보도자료) — 협력사 인력 여유는 미공시",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "이탈리아",
+    "secured": "미확인",
+    "why": "크루즈선 원가의 가장 큰 몫이 협력사 인력이다",
+    "relief": "미확인",
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "item": "추진·발전 시스템(엔진·추진기)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(선박 엔진·추진기 제조사 — 업계 통설상 소수)",
+      "role": "이중연료 엔진·포드 추진기",
+      "status": "추정",
+      "source": "업계 구조(미확인)"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "엔진 납기 미공시",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "유럽",
+    "secured": "미확인",
+    "why": "선사가 연료 방식을 정하면 엔진 공급사를 바꾸기 어렵다",
+    "relief": "미확인",
+    "source": "업계 구조(미확인)",
+    "input": "diesel_engine"
+   },
+   {
+    "item": "선체 강재·블록",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "후판·형강",
+      "status": "추정",
+      "source": "업계 구조(미확인)"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "여유",
+    "capacity_basis": "강재는 범용재 — 회사는 원자재·환율을 헤지한다고 밝혔다",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "유럽",
+    "secured": "헤지",
+    "why": "가격 변동은 헤지로 단기 영향을 줄인다(9M26 보도자료)",
+    "relief": "해당 없음",
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+    "input": "hot_rolled_steel"
+   },
+   {
+    "item": "미국 조선소 숙련 인력",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "위스콘신 조선소 직영·협력 인력",
+      "role": "미 해군 함정 건조",
+      "status": "회사 발표",
+      "source": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "회사: 미국 수요는 조선 캐파가 막고 있다(9M 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 1.0,
+    "region_share": 1.0,
+    "region": "미국",
+    "secured": "내재화",
+    "why": "미 해군 프로그램 일정 조정이 FY26 매출을 가이던스 하단으로 밀었다",
+    "relief": "미확인 — 새 미 해군 발주가 몇 달 안에 나올 것으로 회사가 기대(확정 아님)",
+    "source": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-09-30",
+  "unit": "척",
+  "summary": "회사는 캐파를 척수·톤수로 공시하지 않는다. 1H26에 조선소 8곳에서 11척을 인도했고, 잔고의 크루즈선 36척 중 30척이 자매선이다. 인도 일정은 2036년(조건부 발주 포함 2039년)까지 차 있다 — 새 수주가 매출이 되는 속도는 도크 슬롯이 정한다. 1H26 설비투자 €169M(−10% YoY)은 생산능력·디지털·환경에 썼다(반기 보고서)",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "회사: 크루즈 수요가 높은 조선소 가동률을 받친다(수치 미공시)",
+   "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+  },
+  "plans": [
+   {
+    "name": "생산능력·디지털 전환 투자(1H26 €169M)",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "증설 규모·도크별 계획 미공시",
+    "source": "1H26 반기 보고서 요약(TradingView 문서함, 2026-07-29) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY24",
+    "capex": 0.264,
+    "rev": 8.1283,
+    "kind": "실적"
+   },
+   {
+    "period": "FY25",
+    "capex": 0.3926,
+    "rev": 9.1936,
+    "kind": "실적"
+   },
+   {
+    "period": "FY26",
+    "capex": 0.275,
+    "rev": 9.35,
+    "kind": "컨센서스"
+   },
+   {
+    "period": "FY27",
+    "capex": 0.29,
+    "rev": 9.9,
+    "kind": "컨센서스"
+   }
+  ],
+  "capex_note": "실적 = 유형 + 무형자산 취득(현금흐름표: FY24 160.0 + 104.0, FY25 200.3 + 192.3, €M). FY26·FY27은 추정(유형자산 기준일 수 있어 실적과 정의가 다를 수 있다). 회사 설비투자 가이던스는 요약 자료에 없다(미확인)",
+  "facilities": {
+   "count": 18,
+   "count_basis": "회사 소개의 '4개 대륙 조선소 18곳' — 이번 회차 연차보고서 설비 항목 미대조. 아래는 이름이 널리 알려진 곳만 적었고 나머지는 수에만 센다",
+   "source": "Fincantieri 회사 소개(조선소·사업 구조, 이번 회차 연차보고서 원문 미대조) https://www.fincantieri.com/en/group/",
+   "items": [
+    {
+     "name": "Monfalcone 조선소",
+     "location": "이탈리아 프리울리베네치아줄리아",
+     "owned": "미확인",
+     "use": "대형 크루즈선",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Marghera 조선소",
+     "location": "이탈리아 베네치아",
+     "owned": "미확인",
+     "use": "크루즈선",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Sestri Ponente 조선소",
+     "location": "이탈리아 제노바",
+     "owned": "미확인",
+     "use": "크루즈선",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Ancona 조선소",
+     "location": "이탈리아 마르케",
+     "owned": "미확인",
+     "use": "소형·고급 크루즈선",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Riva Trigoso·Muggiano 조선소",
+     "location": "이탈리아 리구리아",
+     "owned": "미확인",
+     "use": "군함·잠수함",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Castellammare di Stabia 조선소",
+     "location": "이탈리아 캄파니아",
+     "owned": "미확인",
+     "use": "군함·선체 블록",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Palermo 조선소",
+     "location": "이탈리아 시칠리아",
+     "owned": "미확인",
+     "use": "수리·개조·블록",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Marinette 조선소",
+     "location": "미국 위스콘신",
+     "owned": "미확인",
+     "use": "미 해군 함정",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Sturgeon Bay·Green Bay 조선소",
+     "location": "미국 위스콘신",
+     "owned": "미확인",
+     "use": "상선·블록·알루미늄 선체",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Vard 조선소(노르웨이·루마니아·베트남·브라질)",
+     "location": "노르웨이 외",
+     "owned": "미확인",
+     "use": "해양·특수선",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "시설 좌표를 1차 자료(연차보고서 설비 항목)로 확인하지 못해 위성 판독 등록을 하지 않았다"
+ },
+ "moat": {
+  "summary": "해자는 대형 크루즈선을 지을 수 있는 도크와 협력사 망(세계에 몇 곳뿐), 그리고 이탈리아·미국 해군의 자국 조선소 지위다. 다만 고정가 장기 계약이라 해자가 이익률로 잘 옮겨지지 않았다 — 2022년 영업손실, 2025년 영업이익률 3.6%",
+  "items": [
+   {
+    "kind": "대형 크루즈선 건조 슬롯",
+    "verdict": "보통",
+    "claim": "대형 크루즈선을 짓는 조선소가 세계에 몇 곳뿐이라 선사가 수년 뒤 슬롯을 미리 잡는다",
+    "evidence": "잔고 크루즈선 36척(자매선 30척), 인도 2036년·조건부 2039년까지, 총 잔고 €72.6B = 2025년 매출의 7.9배, 9M 크루즈 매출 +9.1%·가격과 대금 조건 개선(9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/)",
+    "quant": "총 잔고 ÷ 매출 7.9배",
+    "falsifier": "선사 금융 조건 미충족으로 미발효 €12.3B가 취소"
+   },
+   {
+    "kind": "자국 해군 조선소 지위",
+    "verdict": "보통",
+    "claim": "이탈리아 해군 수상함·잠수함의 주 건조사이고 미국 위스콘신 조선소로 미 해군 물량을 받는다",
+    "evidence": "DDX 구축함 2척 약 €1.8B(옵션 포함), 포르투갈 FREMM EVO 3척, 미 해군 LSM 프로그램(1H26 실적 콜 요약(TradingView 문서함, 2026-07-29) https://www.tradingview.com/symbols/MIL-FCT/documents/)",
+    "quant": "수중 부문 EBITDA 마진 17.6%",
+    "falsifier": "미 해군 프로그램 추가 축소·재입찰"
+   },
+   {
+    "kind": "자매선 반복 건조의 원가 학습",
+    "verdict": "약함",
+    "claim": "같은 설계를 이어 지으면 설계·조달 원가가 내려간다",
+    "evidence": "조선 부문 EBITDA 마진 6.5% → 7.3%(9M25 → 9M26) — 회사는 실행·원가 규율을 이유로 들었다. 척별 원가 자료는 미공시",
+    "quant": "미확인",
+    "falsifier": "조선 부문 마진이 2개 반기 연속 하락"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-02",
+  "summary": "최대 주주는 이탈리아 국영 투자은행 CDP 계열로 알려져 있다 — 공개 시세 개요의 내부자·관계 보유 60.6%가 이를 반영한다(지분율 1차 미대조). 경영진 이름·이력은 이번 회차 연차보고서·위임장 미대조라 직함만 적는다",
+  "people": [
+   {
+    "name": "CEO",
+    "role": "CEO",
+    "since": "미확인",
+    "profile": "수중 인수 4건·2월 증자·EBITDA 가이던스 상향을 이끈 경영진(9M 콜) — 이름·이력은 1차 미대조",
+    "business": "Poste Italiane·TIM과 Physical AI 제휴(9M26 보도자료)",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "name": "회장",
+    "role": "회장",
+    "since": "미확인",
+    "profile": "미확인 — 연차보고서 원문 미대조",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "미확인"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "이탈리아 정부(국영 투자은행 계열 최대 주주·이탈리아 해군 발주)",
+    "strength": 4,
+    "exposure": 0.1,
+    "basis": "이탈리아 해군 매출 몫 미공시 — 노출 10%는 가정(추정). 지배 주주가 정부 계열이라고 해서 발주가 보장되지는 않는다",
+    "evidence": "DDX·LSS 3번함 계약(9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/)"
+   }
+  ]
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "총 잔고 €72.6B가 2025년 매출의 7.9배이고 인도가 2036년까지 차 있어 일감은 길다 — 그러나 매출 성장은 도크 처리량이 정해 추정 성장률이 연 6~7%이고 5년 2배(연 15%)에 못 미친다",
+    "evidence": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM 영업이익 €438M ÷ 투하자본 €2.98B = 세전 14.7%(계산)로 자본비용을 넘지만, 선수금으로 투하자본이 작아진 효과가 크고 2022년에는 영업손실이었다",
+    "evidence": "Fincantieri 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.fincantieri.com/en/investors/"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "유기적 재투자 여지가 작다(설비투자가 매출의 3~4%) — 성장 재원은 2월 증자 약 €500M으로 댄 수중 인수이고, 주식 수가 2023년 말 169M → 지금 379M으로 늘었다",
+    "evidence": "Fincantieri 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.fincantieri.com/en/investors/"
+   },
+   "people": {
+    "verdict": "unknown",
+    "why": "경영진 지분·보상 구조와 지배 주주 지분율을 1차로 확인하지 못했다 — 판정할 재료가 없다",
+    "evidence": "미확인"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "EBITDA 가이던스를 €700~710M에서 €715~725M으로 올렸고 추정 EPS는 FY26 €0.51 → FY28 €0.81이다. 다만 3Q 한 분기 EBITDA(€161M)는 발표 전 추정 €169M에 못 미쳤다",
+    "evidence": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "선행 EV/EBITDA 약 7.9배가 해군 조선·방산 동종 중앙값 약 12배보다 낮아 배수 격차는 있지만, 5년 5배는 연 38% 성장이 필요하고 도크 처리량이 매출 성장을 연 6~7%로 묶는다 — 5배 경로의 공개 근거가 없다",
+    "evidence": "밸류에이션 계산"
+   }
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "자기 현금흐름이 아니라 증자와 인수로 크는 구조다 — 주당 가치가 희석을 이기는지는 수중 인수의 2028년 EPS 기여(경영진 전망 +30%)가 확인돼야 안다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 EBITDA 마진(7.5% 이상 유지)",
+    "소프트 백로그의 발효 전환(미발효 €12.3B)",
+    "조정 순차입/EBITDA(증자 제외 1.7배)"
+   ],
+   "rule": "가격만 빠지고 EBITDA 마진·잔고 전환·순차입이 살아 있으면 투자 논리는 유지된다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "가이던스는 올랐는데 주가는 내렸다",
+    "claim": "11/12 EBITDA 가이던스 상향·순차입 개선 발표 뒤 이틀 동안 주가는 €12.10 → €11.405(−5.7%)였다",
+    "evidence": "EBITDA €700~710M → €715~725M, 순차입/EBITDA 2.0배 → 1.7배(증자 제외)",
+    "variant": "시장은 매출 가이던스가 하단으로 간다는 말과 미 해군 일정 조정, 3Q 한 분기 EBITDA €161M(전 분기 €191M)을 먼저 봤다. 제 판단은 마진이 오르는 쪽이 가치를 더 크게 움직인다는 것이다",
+    "proof": "FY2026 실적에서 EBITDA €715M 이상, 4Q EBITDA 마진 8% 안팎",
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "title": "잔고는 7.9배, 그러나 3분의 1은 아직 발효 전",
+    "claim": "총 잔고 €72.6B 중 발효 잔고는 €44.7B이고 소프트 백로그 €27.9B 안에 선사 금융 조건이 붙은 미발효 계약 €12.3B가 있다",
+    "evidence": "9M 수주 €9.7B는 연 목표 €11B의 약 88% — 미발효분은 수주에 넣지 않았다",
+    "variant": "시장은 총 잔고 숫자를 본다. 가를 것은 미발효 €12.3B가 2027년 안에 발효되는지다",
+    "proof": "FY2026·1H27 수주에 미발효분 편입",
+    "source": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "title": "수중 부문이 믹스를 바꾼다",
+    "claim": "수중 부문 EBITDA 마진은 17.6%로 전사 7.7%의 두 배가 넘고 9M 매출이 +37.6%였다",
+    "evidence": "수중 매출 €531M·EBITDA €93M, 인수 반영 추정치 2026년 매출 약 €1.1B·EBITDA 약 €220M(경영진 전망)",
+    "variant": "지금 배수는 크루즈선 조선사의 것이다. 수중이 EBITDA의 4분의 1을 넘으면 방산 동종 배수와의 격차를 설명하기 어려워진다",
+    "proof": "2027년 초 인수 종결·1H27 수중 EBITDA",
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-07-29",
+    "status": "완료",
+    "kind": "생성",
+    "event": "1H26 실적·수중 인수 4건",
+    "reaction": "이틀 +5.7%(12.825 → 13.555)"
+   },
+   {
+    "date": "2026-11-12",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "9M26 실적·EBITDA 가이던스 상향",
+    "reaction": "이틀 −5.7%(12.10 → 11.405)"
+   },
+   {
+    "date": "2027-1Q(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "수중 인수 종결(유럽 경쟁 당국 승인)",
+    "check": "종결 발표",
+    "then": "종결이면 2028년 EPS +30% 전망의 출발점(기본~강세), 지연이면 증자 대금이 묶인다(약세)"
+   },
+   {
+    "date": "2027-03(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY2026 실적·2027 가이던스",
+    "check": "EBITDA €715M 이상, 2027 EBITDA 가이던스 €770M 이상",
+    "then": "이상이면 추정 경로 확인(기본), 매출 가이던스가 €9.6B 아래면 미 해군 공백 지속(약세)"
+   }
+  ],
+  "trade": {
+   "watch": "지금 가격 아래 일봉 지지 구간이다. 11월 중순 저점권 €10.8~11.0과 6월 종가 저점 €9.806이 지켜진 자리다",
+   "confirm": "FY2026 EBITDA €715M 이상과 미발효 크루즈 계약의 발효 공시",
+   "invalid": "EBITDA 마진이 7% 아래로 내려가거나 미 해군 프로그램이 추가로 줄어든다",
+   "trim": "목표주가 부근은 선행 EV/EBITDA가 동종 하단(Leonardo 7.6배·Babcock 9.8배)을 넘는 자리다 — 수중 믹스가 오르기 전에는 그 위의 근거가 약하다",
+   "style": "1년 사이 종가 고점 €20.24에서 저점 €9.806까지 움직였다 — 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "방산 동종보다 4배수 넘게 싼데 가이던스는 오르고 순차입은 준다",
+    "evidence": [
+     "선행 EV/EBITDA 약 7.9배 vs 동종 중앙 약 12배",
+     "EBITDA 가이던스 €715~725M으로 상향"
+    ],
+    "falsifier": "FY2026 EBITDA €715M 미달"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "수중 부문과 자매선 반복 건조가 마진을 한 단계 올린다",
+    "evidence": [
+     "수중 EBITDA 마진 17.6%·매출 +37.6%",
+     "조선 부문 마진 6.5% → 7.3%"
+    ],
+    "falsifier": "조선 부문 마진 7% 아래"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "할인에는 이유가 있다 — 크루즈 믹스, 영업이익률 4%대, 2023년 말 이후 주식 수 2.2배",
+    "evidence": [
+     "TTM 영업이익률 4.8%",
+     "주식 수 169M → 379M"
+    ],
+    "falsifier": "수중 EBITDA 비중이 25%를 넘는다"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "매출은 줄었고 3Q 한 분기 EBITDA는 추정에 못 미쳤다",
+    "evidence": [
+     "9M 매출 −1.8%",
+     "3Q EBITDA €161M vs 발표 전 추정 €169M"
+    ],
+    "falsifier": "4Q EBITDA €205M 이상"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "잔고의 큰 몫이 아직 계약이 아니고, 고정가 조선은 원가 초과 한 번에 이익이 사라진다",
+    "evidence": [
+     "미발효 계약 €12.3B",
+     "2022년 영업손실 €248M"
+    ],
+    "falsifier": "미발효분이 2027년 안에 전부 발효"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "EV €5.9B에 내년 EBITDA 추정 €772M이면 7.7배다. HII는 12.4배, General Dynamics는 14.1배다"
+     },
+     {
+      "seat": "Buy",
+      "text": "수중 부문 마진은 전사의 두 배가 넘는다. 9개월 매출이 38% 늘었고 인수 4건이 내년 초 붙는다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "Leonardo도 7.6배다. 이탈리아 방산은 원래 미국 동종보다 낮게 거래된다"
+     },
+     {
+      "seat": "Sell",
+      "text": "9개월 매출은 1.8% 줄었다. 3분기만 떼면 EBITDA €161M으로 2분기 €191M보다 낮다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "소프트 백로그 €27.9B 중 €12.3B는 선사가 돈을 구해야 발효된다. 그건 잔고가 아니다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "HII·General Dynamics는 크루즈선을 짓지 않는다. 조정 EBIT 이익률이 6~11%이고 여기는 4.5%다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "작년 9개월에는 인도네시아 초계함 일회성 매출이 있었다. 크루즈 +9.1%, 수중 +37.6%, 해양 +8%로 나머지는 다 컸다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "발효 잔고만 €44.7B로 매출의 4.9배다. 미발효분을 0으로 쳐도 5년치 일감이다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "수중 인수는 2월 증자 €500M으로 샀다. 주식 수가 늘어난 만큼 EPS 기여 30%가 주당으로 남는지 봐야 한다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "2022년 영업손실 €248M이 고정가 계약의 민낯이다. 잔고가 길수록 원가 위험도 길다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "Leonardo 7.6배에 맞춰도 지금 배수와 거의 같다. 하방 배수가 이미 그 근처다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "수중은 부문 합의 7%다. 인수 뒤 추정 EBITDA €220M이어도 전사의 4분의 1 남짓이다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "회사 정의 순차입 €730M은 금융채권 €555M을 뺀 값이다. 재무상태표 기준 순차입은 €1.38B다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "자매선이 36척 중 30척이다. 첫 배의 원가 위험은 이미 지나갔다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "미 해군은 회사 스스로 유동적이라고 했다. 매출 가이던스가 하단으로 간 이유다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "가이던스 상향과 순차입 감소가 이어지면 배수 격차가 가장 먼저 줄어든다"
+     },
+     {
+      "seat": "Buy",
+      "text": "마진이 7.5% 위에서 버티는 한 이익 경로는 살아 있다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "방산 중앙값을 그대로 줄 수는 없다. 할인을 두고도 남는 폭이 있는지가 답이다"
+     },
+     {
+      "seat": "Sell",
+      "text": "4분기 EBITDA가 €205M을 넘는지 보기 전에는 상향된 가이던스도 약속일 뿐이다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "미발효 계약과 미 해군 일정이 풀리기 전에는 잔고 숫자를 믿지 않는다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Strong Buy",
+    "Buy": "Buy",
+    "Neutral": "Buy",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "살아남은 논거는 둘이다 — 동종 배수에 크루즈 믹스·낮은 이익률 할인을 크게 두어도 지금 배수와 격차가 남는다는 점, 그러나 그 격차를 닫을 재료(미발효 계약 발효·수중 인수 종결·4분기 EBITDA)가 모두 아직 오지 않았다는 점이다",
+   "dissent": "Strong Sell 자리: 고정가 장기 계약의 원가 초과 위험은 잔고가 길수록 커진다"
+  }
+ },
+ "call": {
+  "date": "2026-11-12",
+  "prev_date": "2026-07-29",
+  "tone": "up",
+  "tone_delta": null,
+  "guidance_direction": "raise",
+  "script": {
+   "kind": "녹취 요약",
+   "source": "https://www.tradingview.com/symbols/MIL-FCT/documents/",
+   "date": "2026-11-12",
+   "via": "tradingview"
+  },
+  "kpis": {
+   "rev_9m_b": 6.605,
+   "ebitda_9m_b": 0.511,
+   "ebitda_margin_9m": 0.077,
+   "net_debt_adj_b": 0.73,
+   "order_intake_9m_b": 9.7,
+   "book_to_bill": 1.5,
+   "backlog_b": 44.7,
+   "soft_backlog_b": 27.9,
+   "total_backlog_b": 72.6,
+   "underwater_margin": 0.176
+  },
+  "guidance_changes": [
+   "FY2026 EBITDA €700~710M → €715~725M(상향)",
+   "조정 순차입/EBITDA 2.0배 → 1.7배(증자 포함 1.3배 → 1.0배)",
+   "매출 €9.3~9.4B 유지 — 하단 쪽 예상(미 해군 프로그램 일정 조정)",
+   "순이익 €140~180M 유지"
+  ],
+  "new_topics": [
+   "서명했지만 발효 전인 계약 €12.3B를 수주에서 뺐다고 밝힘",
+   "이탈리아 해군 DDX 구축함 2척 약 €1.8B(옵션 €0.8B 포함) — 매출 2027년부터",
+   "수중 인수의 EPS 효과: 2028년 약 +30%, 2030년 약 +20%",
+   "Poste Italiane·TIM과 Physical AI 제휴 — 2027년 1분기부터 단계 도입"
+  ],
+  "dropped_topics": [
+   "1H 콜의 '2분기 매출 가속' 강조가 9M에는 '매출 하단'으로 바뀌었다"
+  ],
+  "risks": [
+   "미 해군 프로그램 일정·계약 협상(회사: 조달 결정이 유동적)",
+   "미발효 계약 €12.3B의 발효 시점(선사 금융)",
+   "수중 인수 종결이 유럽 경쟁 당국 승인에 달림",
+   "방산 수주는 정부 예산·발주 일정에 달림"
+  ],
+  "qa_focus": [
+   "미 해군 프로그램 일정과 새 발주",
+   "미발효 크루즈 계약의 발효 조건",
+   "수중 인수 종결 시점과 순차입 가이던스",
+   "크루즈 가격·자매선 원가"
+  ],
+  "answer": "미 해군 질문에는 조달 결정이 유동적이고 몇 달 안에 새 발주를 기대한다고 답했다. 인수 종결은 2027년 초로 보고 2026년 순차입 가이던스는 바뀌지 않는다고 했다(콜 요약)",
+  "source": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/ · 9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+  "tone_note": "EBITDA·순차입 가이던스 상향, 기록적 총 잔고 = up. 매출은 하단 쪽",
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "FY2026 EBITDA 가이던스",
+    "label": "EBITDA 가이던스 상향",
+    "prior": "€700~710M(7/29)",
+    "latest": "€715~725M(11/12)",
+    "driver": "margin_m0",
+    "shift": 0.0016,
+    "confidence": 0.8,
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "조정 순차입/EBITDA 가이던스",
+    "label": "순차입 배수 개선",
+    "prior": "2.0배(증자 제외)",
+    "latest": "1.7배(증자 제외)",
+    "driver": "net_debt",
+    "shift": -0.2,
+    "confidence": 0.8,
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "id": "F3",
+    "kind": "부정",
+    "item": "FY2026 매출",
+    "label": "매출 가이던스 하단",
+    "prior": "€9.3~9.4B",
+    "latest": "€9.3~9.4B 하단 쪽",
+    "driver": "rev0",
+    "shift": -0.005,
+    "confidence": 0.8,
+    "source": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "DDX 구축함 계약",
+    "label": "DDX 구축함 €1.8B",
+    "prior": "없음",
+    "latest": "약 €1.8B(옵션 €0.8B 포함), 매출 2027년부터",
+    "driver": "growth_start",
+    "shift": 0.005,
+    "confidence": 1.0,
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "id": "F5",
+    "kind": "신규",
+    "item": "수중 인수 EPS 효과",
+    "label": "수중 인수 EPS +30%",
+    "prior": "인수 발표(7/29)",
+    "latest": "2028년 EPS 약 +30%, 2030년 약 +20%(경영진 전망)",
+    "driver": "margin_target",
+    "shift": 0.003,
+    "confidence": 0.5,
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "id": "F6",
+    "kind": "신규",
+    "item": "미발효 계약",
+    "label": "미발효 계약 €12.3B",
+    "prior": "언급 없음",
+    "latest": "서명 뒤 발효 전 €12.3B — 수주 제외",
+    "driver": "growth_end",
+    "shift": 0.002,
+    "confidence": 0.3,
+    "source": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   }
+  ]
+ },
+ "ladder": {
+  "exit": {
+   "ev_ebitda": 10,
+   "ebitda_margin": 0.09,
+   "opm": 0.06,
+   "net_margin": 0.035,
+   "basis": "출구 EV/EBITDA 10배는 동종 중앙(약 12배)과 Leonardo·Babcock(7.6·9.8배) 사이. EBITDA 마진 9%는 수중 부문이 EBITDA의 4분의 1을 넘는 믹스를 가정(9M26 7.7%, FY2028 추정 8.1%). 순이익률 3.5%는 FY2028 추정 순이익 €295M ÷ 매출 €10.6B = 2.8%보다 높다(계산)"
+  },
+  "base": {
+   "ebitda_margin": 0.077,
+   "eps": 0.534,
+   "basis": "9M26 EBITDA 마진 7.7%. EPS = 2H25 €0.244 + 1H26 €0.290(희석, 반기 손익)"
+  },
+  "refs": [
+   {
+    "label": "FY26 EBITDA 가이던스 중간(€M)",
+    "value": 720
+   },
+   {
+    "label": "FY27 EBITDA 추정(€M)",
+    "value": 772
+   },
+   {
+    "label": "FY28 EBITDA 추정(€M)",
+    "value": 859
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "FY2028 추정(매출 €10.6B·EBITDA €859M)이 맞고 배수가 동종 하단 10배로 오르면 닿는다",
+    "outlook": "수중 인수 종결·미발효 계약 발효·순차입 감소가 함께 확인될 때"
+   },
+   "3": {
+    "verdict": "경로 미확인",
+    "path": "EBITDA €1.3B 안팎 — 매출 €14B·마진 9% 이상이 필요하다",
+    "outlook": "도크 처리량을 넘는 성장이라 인수나 미 해군 대형 프로그램 없이는 공개 근거가 없다"
+   },
+   "5": {
+    "verdict": "닫힘",
+    "path": "EBITDA €2B 이상 — 지금의 세 배 가까운 이익",
+    "outlook": "경로 없음"
+   },
+   "10": {
+    "verdict": "닫힘",
+    "path": "시가총액 €46B — 조선사 이익 구조로는 경로 없음",
+    "outlook": "경로 없음"
+   }
+  },
+  "summary": "시가총액 약 $5.0B라 2·3·5·10배를 본다. 2배는 FY2028 추정과 동종 하단 배수가 함께 맞을 때 조건부로 열리고, 5·10배는 닫혀 있다"
+ },
+ "narrative": {
+  "as_of": "2026-12-02",
+  "stage": "확산",
+  "crowding": "낮음",
+  "summary": "유럽 재무장과 크루즈 발주 붐을 한 회사에서 사는 이야기다. 이 이야기로 주가는 2024년 초 €4대에서 2025년 10월 종가 €26.92까지 갔다가 지금 €12.055로 55% 내려왔다. 그 사이 회사 숫자는 좋아졌다 — EBITDA 가이던스 상향, 순차입 감소, 총 잔고 €72.6B. 식은 것은 방산 테마 배수와 증자(2023년 말 이후 주식 수 2.2배)다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "FY2027 EBITDA 추정",
+      "€772M",
+      "선행 EV/EBITDA 약 7.9배",
+      "11/7"
+     ],
+     [
+      "FY2027 EPS 추정",
+      "€0.648",
+      "범위 €0.50~0.78",
+      "11/7"
+     ],
+     [
+      "애널리스트 의견·목표가",
+      "미확인",
+      "집계 없음",
+      "12/2"
+     ]
+    ],
+    "read": "의견 분포와 목표가 집계를 얻지 못했다. 추정치는 회사 가이던스에 붙어 있고 FY2027 EBITDA +8%, FY2028 +11%를 본다. 9M 콜 질문은 미 해군 일정과 미발효 크루즈 계약에 몰렸다(콜 요약)"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "10.1%",
+      "공개 시세 개요",
+      "12/2"
+     ],
+     [
+      "내부자·관계 보유",
+      "60.6%",
+      "공개 시세 개요",
+      "12/2"
+     ],
+     [
+      "2월 증자",
+      "약 €500M",
+      "기관 대상",
+      "2026-02"
+     ]
+    ],
+    "read": "관계 보유가 60.6%로 크다(국영 투자은행 계열로 알려짐, 지분율 미대조). 2월 증자로 기관 주주 기반을 넓혔다고 회사가 밝혔고 FTSE MIB에 편입됐다(반기 보고서). 분기 보유 변화 자료는 얻지 못했다(미확인)"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "커뮤니티 언급",
+      "집계 없음",
+      "Quantral 미수록",
+      "12/2"
+     ],
+     [
+      "평균 거래량",
+      "약 220만 주",
+      "공개 시세 개요",
+      "12/2"
+     ]
+    ],
+    "read": "영어권 커뮤니티 집계 대상 밖이다. 공개 텔레그램 채널에서도 이 종목 글을 찾지 못했다 — 리테일 열기는 재지 못했다(미확인)"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "Carnival 이중연료 크루즈선 2척",
+      "회사 보도자료",
+      "11/20"
+     ],
+     [
+      "보도 초점",
+      "이탈리아 해군 LSS 3번함",
+      "회사 보도자료",
+      "11/26"
+     ],
+     [
+      "보도 초점",
+      "9M EBITDA 가이던스 상향",
+      "회사 보도자료",
+      "11/12"
+     ]
+    ],
+    "read": "11월 보도는 수주 발표가 이어졌다. 계약 금액은 보도자료 원문을 대조하지 못했다"
+   }
+  },
+  "factors": [
+   {
+    "name": "유럽·미국 해군 재무장",
+    "thesis": "해군 발주가 늘고 자국 조선소가 받는다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "both",
+    "quant": "DDX 약 €1.8B, 포르투갈 FREMM EVO 3척, 수중 매출 +37.6%",
+    "status": "유지",
+    "falsifier": "미 해군 프로그램 추가 축소",
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "name": "크루즈 발주 붐과 슬롯 부족",
+    "thesis": "선사가 2030년대 중반 인도분까지 슬롯을 잡아 가격과 대금 조건이 좋아진다",
+    "inputs": "EPS 리비전",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "revision",
+    "quant": "크루즈 매출 +9.1%, 잔고 36척(자매선 30척), 인도 2036~2039년",
+    "status": "강화",
+    "falsifier": "미발효 €12.3B 취소",
+    "source": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "name": "수중 플랫폼",
+    "thesis": "잠수함·수중 무기·해저 조사를 묶은 고마진 부문이 커진다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "both",
+    "quant": "수중 EBITDA 마진 17.6%, 인수 4건 초기 지출 약 €600M",
+    "status": "강화",
+    "falsifier": "인수 종결 지연·수중 마진 15% 아래",
+    "source": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+   },
+   {
+    "name": "반대: 고정가 계약·희석·미 해군 공백",
+    "thesis": "긴 잔고는 원가 위험도 길고, 성장을 증자로 사며, 미 해군 일정이 매출을 깎는다",
+    "inputs": "할인율",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "주식 수 169M → 379M, 9M 매출 −1.8%, 2022년 영업손실 €248M",
+    "status": "유지",
+    "falsifier": "EBITDA 마진 8% 이상이 두 반기 이어진다",
+    "source": "Fincantieri 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.fincantieri.com/en/investors/"
+   }
+  ],
+  "lead": {
+   "summary": "핀칸티에리는 크루즈선·군함·잠수함·해양 특수선을 짓는 이탈리아 조선사다. 9M26 매출 €6,605M(−1.8%), EBITDA €511M(+10.9%, 마진 7.7%), 총 잔고 €72.6B(2025년 매출의 7.9배)다. 주가는 12/1 €12.055, 시가총액 €4.57B",
+   "value_story": "선행 EV/EBITDA 약 7.9배로 해군 조선·방산 동종 5곳 중앙값 약 12배보다 낮다. 가치를 정하는 것은 ① EBITDA 마진이 7.7%에서 8%대로 오르는지 ② 소프트 백로그 €27.9B(미발효 €12.3B 포함)가 발효 잔고로 바뀌는지 ③ 수중 인수가 주당 이익을 희석보다 크게 올리는지다",
+   "premium": {
+    "multiple": "선행 EV/EBITDA 약 7.9배 vs 동종 중앙 약 12배(HII 12.4·General Dynamics 14.1·Leonardo 7.6·TKMS 15.3·Babcock 9.8)",
+    "eps": "희석 EPS TTM €0.534(2H25 + 1H26). FY2027 추정 €0.648·FY2028 €0.808 — 매출 +6~7%·조정 EBIT 이익률 4.7~5.1%를 가정한다"
+   },
+   "why_excited": "2024년 초 €4대였던 주가는 유럽 재무장과 크루즈 발주가 겹치며 2025년 10월 9일 종가 €26.92(10/8 장중 €27.38)까지 올랐다. 그 뒤 방산 테마가 식으며 내렸고, 2026년 1월 12일 종가 €20.24가 최근 1년 고점이다. 2월 증자 시기에 하루 −11.8%가 나왔고 6월 29일 종가 €9.806이 저점이다. 7월 1H 실적·수중 인수 발표 뒤 €13대로 올랐다가, 11월 9M 실적(가이던스 상향)에는 오히려 이틀 −5.7%였다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "조선(크루즈선·군함)",
+     "what": "대형 크루즈선과 구축함·호위함·군수지원함",
+     "use": "크루즈 선사, 이탈리아·미국·수출 해군",
+     "money": "척당 수년에 걸친 진행률 매출과 선수금",
+     "rev_share": 0.629,
+     "rev_share_prev": 0.675,
+     "mix_basis": "9M26·9M25 부문 매출 ÷ 4개 부문 합(내부거래 제거 전, 9M25는 증감률 역산)",
+     "name_en": "large cruise ship under construction in a shipyard dry dock",
+     "what_en": "A very large white cruise ship hull with many decks standing in a dry dock surrounded by tall gantry cranes"
+    },
+    {
+     "kind": "제품",
+     "name": "해양·특수선",
+     "what": "해상풍력 지원선·케이블 부설선·어선·연구선",
+     "use": "해상풍력·에너지·통신 회사",
+     "money": "노르웨이 자회사의 주문 생산",
+     "rev_share": 0.155,
+     "rev_share_prev": 0.144,
+     "mix_basis": "9M26·9M25 부문 매출 ÷ 4개 부문 합(내부거래 제거 전, 9M25는 증감률 역산)",
+     "name_en": "offshore wind service operation vessel",
+     "what_en": "A compact offshore support ship with a helideck and a motion compensated gangway"
+    },
+    {
+     "kind": "제품",
+     "name": "수중",
+     "what": "잠수함·어뢰·소나와 수중 무인 체계",
+     "use": "해군·해저 인프라 운영사",
+     "money": "잠수함 건조 계약과 수중 무기 납품",
+     "rev_share": 0.073,
+     "rev_share_prev": 0.053,
+     "mix_basis": "9M26·9M25 부문 매출 ÷ 4개 부문 합(내부거래 제거 전, 9M25는 증감률 역산)",
+     "name_en": "conventional attack submarine",
+     "what_en": "A dark grey conventional submarine with a sail and bow planes, shown beside a torpedo and a sonar array"
+    },
+    {
+     "kind": "제품",
+     "name": "장비·시스템·인프라",
+     "what": "선박 전자·기계 시스템과 교량·항만 시공",
+     "use": "조선 부문(내부)·해군·공공 발주처",
+     "money": "장비 판매와 시공 계약",
+     "rev_share": 0.143,
+     "rev_share_prev": 0.128,
+     "mix_basis": "9M26·9M25 부문 매출 ÷ 4개 부문 합(내부거래 제거 전, 9M25는 증감률 역산)",
+     "name_en": "ship propulsion and electronics systems",
+     "what_en": "Marine steam turbine, stabilizer fins and a ship bridge electronics console"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "차입 많은 저마진 조선사 → 순차입/EBITDA 1.7배(증자 제외)의 방산·수중 믹스 회사",
+     "evidence": "조정 순차입/EBITDA 1.9배(2025 말) → 1.0배(9/30, 증자 포함), EBITDA 마진 6.9% → 7.7%(9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/)",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "순차입/EBITDA가 다시 2배 위로"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "수중 부문(EBITDA 마진 17.6%) 비중이 부문 합의 5.3% → 7.3%로",
+     "evidence": "수중 매출 +37.6%·EBITDA +40.1%(9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/)",
+     "drives": "revision",
+     "status": "강화",
+     "falsifier": "수중 마진 15% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "수소 추진 크루즈선 인도, 디지털 선박 구상 첫 배 인도, 산업용 AI 제휴",
+     "evidence": "1H26 인도 11척에 세계 첫 수소 추진 크루즈선 포함(1H26 반기 보고서 요약(TradingView 문서함, 2026-07-29) https://www.tradingview.com/symbols/MIL-FCT/documents/)",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "후속 수주 없음"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(주문→인도 기간을 회사가 선종별로 공시하지 않는다) — 실행 속도는 인도 실적으로 본다. 1H26에 조선소 8곳에서 11척 인도",
+     "evidence": "1H26 실적 콜 요약(TradingView 문서함, 2026-07-29) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "인도 지연 공시",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "unit": "개월",
+      "basis": "주문→인도 — 선종별 건조 기간 미공시",
+      "peers": [
+       {
+        "name": "HII",
+        "value": "미확인"
+       },
+       {
+        "name": "TKMS",
+        "value": "미확인"
+       }
+      ]
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "수중 인수 4건(초기 지출 약 €600M) — 2027년 초 종결 예정, 회사 전망 2028년 EPS 약 +30%",
+     "evidence": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "경쟁 당국 불승인·종결 지연"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "크루즈선은 선사의 선대 투자(CAPEX), 군함은 정부 국방 조달 예산이다",
+     "evidence": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "선사 금융 경색·국방 예산 삭감",
+     "budgets": [
+      {
+       "business": "조선(크루즈선·군함)",
+       "budget": "CAPEX",
+       "line": "선사의 신조 발주(선박 금융) · 해군 함정 조달 예산",
+       "share": 0.629,
+       "driver": "크루즈 예약·선대 교체, 유럽·미국 해군 예산",
+       "evidence": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+      },
+      {
+       "business": "해양·특수선",
+       "budget": "CAPEX",
+       "line": "해상풍력·해저 케이블·에너지 회사의 선박 투자",
+       "share": 0.155,
+       "driver": "해상풍력 유지보수·해저 케이블 투자",
+       "evidence": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+      },
+      {
+       "business": "수중",
+       "budget": "CAPEX",
+       "line": "해군 잠수함·수중 무기 조달 예산",
+       "share": 0.073,
+       "driver": "해저 인프라 보안·잠수함 사업",
+       "evidence": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+      },
+      {
+       "business": "장비·시스템·인프라",
+       "budget": "혼합",
+       "line": "조선 부문 내부 조달 · 공공 인프라 발주",
+       "share": 0.143,
+       "driver": "신조 물량·공공 시공",
+       "evidence": "9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "유럽 각국 국방 조달 확대가 해군 발주로 이어진다 — 이탈리아 해군 DDX·LSS 계약이 그 예다. 미국 쪽은 미 해군 조선 예산이 위스콘신 조선소 물량을 정하는데 회사는 조달 결정이 유동적이라고 말했다. 예산 증액을 이 회사 수주로 바로 잇지 않는다(금지표)",
+     "evidence": "9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "미 해군 프로그램 추가 축소",
+     "house": {
+      "level": 1,
+      "why": "이 회사 프로그램을 특정한 세출 조항을 이번 회차에 확인하지 못했다(미확인)"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음 — 이 회사를 직접 겨냥한 미국 행정명령을 확인하지 못했다",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "관련 행정명령 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(회사를 특정한 법안 미확인)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    }
+   }
+  }
+ },
+ "multiples_now": {
+  "pe_fwd": 18.6,
+  "ev_ebitda_fwd": 7.92,
+  "pe_fwd2": null,
+  "ev_ebitda_fwd2": 7.01,
+  "pe_fwd3": null,
+  "ev_ebitda_fwd3": 6.4
+ },
+ "forward": {
+  "as_of": "2026-12-02",
+  "ntm": {
+   "eps": null,
+   "ebitda": 732000000,
+   "ebit": 431853477,
+   "revenue": 9557690000,
+   "rev_ttm": 8882282000
+  },
+  "horizons": {
+   "2": {
+    "eps": null,
+    "ebitda": 826706688,
+    "ext": 0
+   },
+   "3": {
+    "eps": null,
+    "ebitda": 906862023.1295336,
+    "ext": 2
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": true
+  },
+  "src": {
+   "pe_fwd": "fiscal",
+   "ev_ebitda_fwd": "fiscal"
+  },
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+  "target_note": "대상 배수는 12/2 주식 수 378.7M주 기준 기업가치 €5.944B로 다시 계산했다(원천 값 7.59배는 6/30 주식 수 357.3M주 기준 €5.695B). 분모는 같다 — 다음 4개 분기 EBITDA 추정 €0.750B. P/E는 12/1 종가 ÷ FY2027 조정 EPS 추정 €0.648"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": []
+ }
+}

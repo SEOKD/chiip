@@ -1,0 +1,114 @@
+auto: true
+id: it-fincantieri
+name: Fincantieri
+ticker: FCT
+unit: BEUR
+unit_usd: 1086290000.0
+industry: aerospace_defense
+region_mix:
+  EU: 0.6
+  US: 0.25
+  other: 0.15
+tax: 0.28
+horizon: 10
+as_of: '2026-12-02'
+market:
+  date: '2026-12-02'
+  price: 12.055
+  shares: 0.378712
+  net_debt: 1.3789
+  source: 가격 = TradingView MIL:FCT 2026-12-01 종가 €12.055. 주식 수 378.7M주(공개 시세 개요 12/2)
+    — 6/30 반기 재무의 357.3M주보다 21.4M주 많다. 2024년 유상증자 때 붙은 워런트 행사분으로 보이나 행사 공시를 이번 회차에
+    1차로 대조하지 못했다(추정) — 주당 가치가 낮게 나오는 쪽인 많은 주식 수를 썼다. 현금 €590.7M·총차입 €1,969.6M(유동 €666.1M
+    + 비유동 €1,303.5M, 2026-06-30 반기 재무상태표). 회사 정의 조정 순차입은 9/30 €730M(비유동 금융채권 €555M을
+    빼는 정의, 9M26 보도자료)로 더 작다 — 여기서는 재무상태표 총차입 − 현금(€1,378.9M)을 쓴다. 선수금(계약부채 €2,502M)은
+    건조 진행에 쓰이는 운전자본이라 현금에서 따로 빼지 않았다
+rev0: 9.35
+ic0: 2.975
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.0588
+      end: 0.03
+      decay: 0.9
+    margin:
+      m0: 0.0446
+      target: 0.055
+      year_target: 3
+      lr: 0.05
+      lam: 0.4
+      anchors:
+      - 0.0452
+      - 0.0493
+    s2c: 3.0
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.1337
+      end: 0.034999999999999996
+      decay: 0.9
+    margin:
+      m0: 0.0446
+      target: 0.075
+      year_target: 3
+      lr: 0.05
+      lam: 0.25
+      anchors:
+      - 0.0452
+      - 0.0493
+    s2c: 3.45
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.0053
+      end: 0.024999999999999998
+      decay: 0.8
+    margin:
+      m0: 0.0446
+      target: 0.035
+      year_target: 3
+      lr: 0.05
+      lam: 0.5
+      anchors:
+      - 0.0452
+      - 0.0493
+    s2c: 2.55
+mc:
+  sigma_growth: 0.0321
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [9.3, 9.4] (9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/)
+  growth: 컨센서스 1년차 5.9%, 2년차 7.1%
+  margin: 1~2년차 컨센서스 4.5%, 4.9% 고정 → 목표 6%(3년차, 덮어쓰기) → 장기 수렴 5%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 3.096 → 덮어쓰기 3.0
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 0.5%~13.4%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.3, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +3.2% 아래·강세 +9.6% 위 확률. 내부 관점(컨센서스 +5.9%, σ 6.5%: 추정 범위 없음 — 5% + 0.25 ×
+    |성장률|) 70% + 외부 관점(같은 규모 100~500억$ 실제 1년 성장, 중앙값 +3.4%) 30%'
+  overrides: '증분 매출/투하자본 3.0: 선수금(계약부채 €2.5B)과 매입채무(€4.0B)로 운전자본이 음(−€711M)이라 매출 €9.2B를
+    투하자본 €3.0B로 돌린다 — 조선 업종 표의 기본값은 이 구조를 못 그린다(판단). 출발 이익률 4.46% = FY2026 조정 EBIT
+    추정 ÷ 매출. 3년차 5.5%는 FY2028 추정 5.1%와 수중 부문(EBITDA 마진 17.6%) 비중 확대 사이. 장기 수렴 5%는
+    2023~2025년 영업이익률(2.5~3.6%)보다 높지만 FY2028 추정 수준을 넘지 않게 둔다 — 지금 믹스 개선이 영구히 이어진다고
+    보지 않는다'
+  shares: 완전 희석 = 기본 0.378712(2026-12-02) + 옵션·RSU·워런트·전환 0.0000 — 1H26 희석 가중평균 366.0M주(기본
+    348.8M주, 반기 손익) — 지금 주식 수 378.7M주가 이
+notes:
+- 자동 생성(build_drivers) 2026-12-02 — 데이터 묶음 2026-12-02
+- '어닝콜 위험: 미 해군 프로그램 일정·계약 협상(회사: 조달 결정이 유동적)'
+- '어닝콜 위험: 미발효 계약 €12.3B의 발효 시점(선사 금융)'
+- '어닝콜 위험: 수중 인수 종결이 유럽 경쟁 당국 승인에 달림'
+evidence:
+- 9M26 실적 보도자료 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/
+- 9M26 실적 콜 요약(TradingView 문서함, 2026-11-12) https://www.tradingview.com/symbols/MIL-FCT/documents/
+- 1H26 반기 보고서 요약(TradingView 문서함, 2026-07-29) https://www.tradingview.com/symbols/MIL-FCT/documents/
+- 1H26 실적 콜 요약(TradingView 문서함, 2026-07-29) https://www.tradingview.com/symbols/MIL-FCT/documents/
+- Fincantieri 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.fincantieri.com/en/investors/
+- 회사 가이던스와 합성 추정(2026-11-07·11-12 기준)
+- Fincantieri 보도자료 — Carnival 이중연료 크루즈선 2척 계약(2026-11-20) https://www.fincantieri.com/en/media/press-releases/
+- Fincantieri 보도자료 — 이탈리아 해군 군수지원함(LSS) 3번함 계약(2026-11-26) https://www.fincantieri.com/en/media/press-releases/
+- Fincantieri 회사 소개(조선소·사업 구조, 이번 회차 연차보고서 원문 미대조) https://www.fincantieri.com/en/group/
+- TradingView MIL:FCT 일봉(2026-12-02 조회) https://www.tradingview.com/symbols/MIL-FCT/
+- 공개 시세 개요(yfinance, 2026-12-02) https://www.fincantieri.com/en/investors/share-information/
