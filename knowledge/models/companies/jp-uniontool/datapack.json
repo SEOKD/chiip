@@ -1,0 +1,2452 @@
+{
+ "id": "jp-uniontool",
+ "name": "Union Tool",
+ "ticker": "6278",
+ "as_of": "2026-12-03",
+ "unit": "BJPY",
+ "currency_symbol": "¥",
+ "unit_usd": 6219911.0,
+ "industry": "electronics",
+ "industry_why": "매출의 약 70%가 PCB(인쇄회로기판) 가공용 드릴이라 수요가 전자 부품·기판 생산을 따라간다(유가증권보고서 위험 항목). 공구 회사지만 기계 업종보다 전자 부품 업종 베타가 맞다",
+ "region_mix": {
+  "JP": 0.23,
+  "ASIA": 0.68,
+  "US": 0.045,
+  "EU": 0.045
+ },
+ "region_why": "2026년 3Q 누적 판매처 기준: 해외 ¥33,452M(77.2%) = 아시아 ¥29,362M(67.8%)·북미 ¥1,983M(4.6%)·유럽 ¥2,026M(4.7%)·기타 ¥80M, 일본 ¥9,878M(22.8%, 계산) — 3Q 결산단신 보충 정보(2)",
+ "tax": 0.27,
+ "main_metric": "eps",
+ "main_metric_why": "흑자 회사이고 감가상각이 EBITDA의 약 20%(TTM 약 ¥4.0B ÷ ¥19.7B)다. 회사 가이던스도 순이익·EPS(¥743.17)로 낸다",
+ "profile": {
+  "price": 11700.0,
+  "shares_basic": 0.019483107,
+  "shares_date": "2026-09-30",
+  "cash": 41.919,
+  "debt": 0.0,
+  "customer_deposits": 0.0,
+  "source": "가격 = TradingView 12/3 종가 ¥11,700(실측 일봉). 주식 = 발행 19,780,000주 − 자기주식 296,893주 = 19,483,107주(9/30, 3Q 결산단신 1쪽 주석). 현금 = 현금및예금 ¥41,323M + 유가증권(유동) ¥596M(9/30 재무상태표), 투자유가증권 ¥12,751M은 넣지 않았다. 차입금 과목 없음 https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "options": 0.0,
+  "rsu": 0,
+  "warrants": 0,
+  "converts_shares": 0.0,
+  "date": "2026-09-30",
+  "source": "3Q 결산단신 1쪽 잠재주식 조정 후 EPS 칸이 비어 있다(희석 증권 없음). 2026년 4~5월 자기주식 207만 주 처분(공모 180만 + 제3자 배정 27만)은 이미 주식 수에 반영"
+ },
+ "financials": {
+  "rev_ttm": 55.48,
+  "ebit_ttm": 15.695,
+  "invested_capital": 80.265,
+  "capex_ttm": 9.81,
+  "da_ttm": 4.0,
+  "sbc_ttm": 0.0,
+  "rnd_ttm": 2.5,
+  "acq_ttm": 0.0,
+  "basis": "일본 기준(J-GAAP) 연결",
+  "note": "TTM = 4Q25 + 1~3Q26(누적 차감 계산). 매출 12,150+12,551+14,504+16,275 = ¥55,480M, 영업이익 2,114+3,544+4,051+5,986 = ¥15,695M, 순이익 ¥11,970M, EPS ¥648.84. 투하자본 = 순자산 ¥122,184M − 현금·유가증권 ¥41,919M(차입·리스 없음). 설비투자 TTM ¥9.81B = 2026년 3Q 누적 ¥8,384M(회사 집계) + 4Q25 추정 ¥1,430M(2025년 ¥5,720M의 1/4 — 분기 값 미공시). 감가상각 TTM 약 ¥4.0B = 3Q 누적 ¥3,119M + 4Q25 추정 약 ¥0.9B(2025년 ¥3,316M). 연구개발 TTM 약 ¥2.5B = 3Q 누적 ¥1,926M + 4Q25 추정. 인수 지출 없음"
+ },
+ "peers_basis": "ntm",
+ "peers_source": "절삭공구 2곳(OSG·아사히다이아몬드공업), PCB·패키지 기판 2곳(메이코·이비덴), 대만 PCB 드릴 1곳(토포인트). Fwd P/E·재무는 공개 시세 개요(yfinance, Easyconomics 경유 12/3) — 선행 EPS의 애널리스트 수는 확인하지 못했다. NS툴은 선행 EPS가 후행의 2.2배로 나와(선행 P/E 4.2배) 이상값으로 보고 뺐다. 중국 PCB 드릴 회사(딩타이·진저우)는 자료 채널 밖이라 넣지 못했다. 토포인트 금액은 대만달러 × 4.875(달러 환산 비율로 계산)",
+ "peers": [
+  {
+   "ticker": "OSG",
+   "key": "TSE:6136",
+   "rev": 187.87,
+   "ebit_margin": 0.182,
+   "mcap": 288.63,
+   "pb": 1.4,
+   "debt": 41.96,
+   "cash": 55.97,
+   "ev_sales": 1.454,
+   "growth": 0.325,
+   "pe_fwd": 17.7,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "아사히다이아몬드공업",
+   "key": "TSE:6140",
+   "rev": 44.53,
+   "ebit_margin": 0.104,
+   "mcap": 51.64,
+   "pb": 0.81,
+   "debt": 4.55,
+   "cash": 14.54,
+   "ev_sales": 0.939,
+   "growth": 0.139,
+   "pe_fwd": 20.2,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "메이코",
+   "key": "TSE:6787",
+   "rev": 294.83,
+   "ebit_margin": 0.104,
+   "mcap": 636.57,
+   "pb": 2.22,
+   "debt": 188.43,
+   "cash": 34.91,
+   "ev_sales": 2.497,
+   "growth": 0.584,
+   "pe_fwd": 19.7,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "이비덴",
+   "key": "TSE:4062",
+   "rev": 483.26,
+   "ebit_margin": 0.178,
+   "mcap": 3730.37,
+   "pb": 6.13,
+   "debt": 169.56,
+   "cash": 420.49,
+   "ev_sales": 6.684,
+   "growth": 0.421,
+   "pe_fwd": 21.2,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "토포인트",
+   "key": "TWSE:8021",
+   "rev": 33.34,
+   "ebit_margin": 0.253,
+   "mcap": 239.41,
+   "pb": 7.06,
+   "debt": 9.69,
+   "cash": 13.1,
+   "ev_sales": 6.346,
+   "growth": 0.994,
+   "pe_fwd": 17.4,
+   "ev_ebitda_fwd": null
+  }
+ ],
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "multiple_view": {
+  "adj": -0.1,
+  "why": "동종 중앙값 19.7배는 선행 EPS 표본을 확인하지 못한 공개 시세 값이고, 이 회사 12개월 선행 EPS ¥964.6도 애널리스트 1명 값이다. 또 2022년 4분기~2023년에 분기 매출이 ¥7.8B에서 ¥5.8B로 줄고 영업이익률이 25.6%에서 11.3%로 떨어진 전력이 있다 — 3Q 영업이익률 36.8%에는 엔저(누적 157.35엔)가 들어 있다. 추정 신뢰도와 사이클 폭을 반영해 10% 낮춘다. 이익률·규모는 펀더멘털 단계가 이미 센다"
+ },
+ "next_event": {
+  "date": "2027-02-12",
+  "tag": "2026년 12월기 본결산·2027년 첫 가이던스(예상 — 회사 IR 달력에 아직 없음, 전년은 2/12) — 4분기 영업이익이 회사 내재치 ¥5.4B를 넘는지와 2027년 매출 가이던스"
+ },
+ "guidance": {
+  "rev_fy0": [
+   60.2,
+   60.2
+  ],
+  "op_fy0": 19.0,
+  "ni_fy0": 14.0,
+  "eps_fy0": 743.17,
+  "ebit_margin_fy0": 0.3156,
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "long_term": "회사는 중기경영계획 수치를 공표하지 않는다(업계 변동이 크다는 이유 — 주총 소집통지). 공개된 것은 2026~2028년 투자 계획뿐이다: 나가오카 설비 ¥11.5B·¥11.9B·¥12.0B, 나가오카 제6공장 ¥6.2B(2027년 6월 준공)",
+  "history": "2026년 12월기 가이던스: 2/12 매출 ¥45.0B·영업이익 ¥10.0B·EPS ¥413.47 → 5/13 ¥49.6B·¥13.0B·¥504.29 → 8/6 ¥56.1B·¥16.8B·¥631.30 → 11/11 ¥60.2B·¥19.0B·¥743.17(세 차례 상향, 연간 배당 ¥130 → ¥150 → ¥180)",
+  "source": "3Q 결산단신(2026-11-11) https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf · 실적 예상·배당 예상 수정 공시 https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf",
+  "next": {
+   "period": "4Q26",
+   "rev": 16870,
+   "rev_cons": 17100,
+   "eps": 178.7,
+   "unit": "¥M",
+   "note": "회사는 통기만 밝힌다 — 4Q 값은 통기 예상 − 3Q 누적(계산): 매출 ¥16,870M·영업이익 ¥5,419M·순이익 ¥3,490M, EPS는 통기 ¥743.17 − 누적 ¥564.43(계산). 분기 매출 컨센서스 ¥17,100M은 TradingView 종목 칸(애널리스트 수 미확인). 분기 EPS 컨센서스 미확인"
+  }
+ },
+ "raw": {
+  "retrieved_at": "2026-12-03T22:50:00+09:00",
+  "fiscal_profile": {
+   "companyKey": "TSE:6278",
+   "price": 11700.0,
+   "market_cap": 227.95,
+   "total_cash": 41.919,
+   "total_debt": 0.0,
+   "shares_outstanding": 0.019483107,
+   "as_of": "2026-12-03",
+   "balance_date": "2026-09-30",
+   "note": "Fiscal.ai는 유니온툴을 다루지 않는다(TSE_6278·JPX_6278·TYO_6278 'Company not found', 12/3 확인). 원자료 개요는 yfinance(Easyconomics company_profile, market jp, 12/3): 가격 ¥11,700·시가총액 ¥227.95B·현금 ¥41.92B·차입 0·주식 19,483,267주·TTM 매출 ¥55.48B·TTM EPS ¥648.84 — 3Q 결산단신 숫자와 맞는다. yfinance 선행 EPS ¥384.95는 TTM ¥648.84보다 낮아 낡은 값으로 보고 쓰지 않는다",
+   "auditUrl": "https://www.tradingview.com/symbols/TSE-6278/"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025Q4": 12.15,
+    "2026Q1": 12.551,
+    "2026Q2": 14.504,
+    "2026Q3": 16.275
+   },
+   "op_income": {
+    "2025Q4": 2.114,
+    "2026Q1": 3.544,
+    "2026Q2": 4.051,
+    "2026Q3": 5.986
+   },
+   "note": "12월 결산, 달력 분기와 같다. 누적 결산단신을 차감한 계산값(4Q25 = 통기 − 3Q 누적)"
+  },
+  "balance_2026_09_30": {
+   "equity": 122.184,
+   "debt_lt": 0.0,
+   "debt_st": 0.0,
+   "lease": 0.0,
+   "cash": 41.323,
+   "st_investments": 0.596,
+   "investment_securities": 12.751,
+   "receivables": 19.591,
+   "inventory": 13.945,
+   "ppe": 42.94,
+   "construction_in_progress": 9.643,
+   "total_assets": 134.397,
+   "total_liabilities": 12.212,
+   "source": "3Q 결산단신 3~4쪽 연결 재무상태표 https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf: 현금및예금 ¥41,323M(2025년 말 ¥16,433M), 유형자산 ¥42,940M(¥30,773M), 건설가계정 ¥9,643M(¥2,852M), 순자산 ¥122,184M(¥79,998M), 자기자본비율 90.9%. 차입금 과목 없음"
+  },
+  "estimates_sales_m": {
+   "2026Q1(실적)": 12551,
+   "2026Q2(실적)": 14504,
+   "2026Q3(실적)": 16275,
+   "2026Q4": 17100
+  },
+  "consensus_sources": {
+   "NTM": "카부요호 12/3: 12개월 선행 EPS ¥964.6(애널리스트 1명), 선행 P/E 12.1배, 목표가 ¥16,600(1명, 강세), 회사 예상 EPS 기준 P/E 15.6배 https://kabuyoho.jp/reportTarget?bcode=6278",
+   "FY2026": "카부요호 12/3: 경상이익 컨센서스 ¥20,350M(회사 예상 ¥19,800M). 매출·영업이익·순이익 컨센서스는 그 페이지에 없다",
+   "분기": "TradingView 종목 칸(jp_consensus 수집분): 3Q 매출 ¥16.3B(추정 ¥15.8B, +3.0%), 다음 분기 매출 추정 ¥17.1B — 애널리스트 수 미확인",
+   "FY2027": "컨센서스 미확인(공개 페이지에 다음 해 행 없음)"
+  },
+  "sec_checks": {
+   "note": "일본 상장사라 SEC 서류가 없다. 대응 확인: ① 구매 약정 — 결산단신·유가증권보고서 설비 계획에 진행 중 설비 투자 약 ¥36.9B(나가오카 설비 ¥28.1B·제6공장 ¥6.2B·미쓰케 ¥2.1B 등, 기지급 약 ¥2.8B) ② 제한 현금 — 별도 표시 없음 ③ 10% 초과 고객 — Wus Printed Circuit (Kunshan) ¥5,705M(14.2%, FY2025 유가증권보고서 판매 실적) ④ 정부 지원 — 나가오카 세키하라 용지는 지역미래투자촉진법 사업계획 신청 준비 단계(10/16 공시, 지원 확정 아님)"
+  },
+  "source_coverage": {
+   "fiscal": "미지원(키 없음)",
+   "easyconomics": "company_profile(jp) 가능 · 재무 요약·실적 정리는 일본 미지원",
+   "yfinance": "Easyconomics 경유 개요(가격·시총·현금·마진)",
+   "zacks": "미지원",
+   "tradingview": "시세·실측 일봉 760거래일·결산 문서 요약(Quartr)·뉴스 제목 — 추정치 칸은 12/3 현재 제공 안 됨",
+   "kabuyoho": "12개월 선행 EPS·목표가·의견(1명) — 1쪽만 열람",
+   "company": "결산단신 23개 분기·설명자료·유가증권보고서·적시공시 원문"
+  },
+  "shares_cover_implied": 0.019483107,
+  "fx": {
+   "USDJPY_plan": 154.0,
+   "USDJPY_3Q_cum": 157.35,
+   "sensitivity_2025": "달러 1엔당 연결 매출 약 ¥90M·영업이익 약 ¥47M(2025년 2분기 설명자료 — 2026년 자료에는 표가 없다)",
+   "TWDJPY_used": 4.875
+  },
+  "units": {
+   "pcb_drill_sales_m_units": {
+    "FY2024 분기 평균": 78,
+    "2025Q1": 89,
+    "2025Q2": 98,
+    "2025Q3": 103,
+    "2025Q4": 112,
+    "2026Q1": 122,
+    "2026Q2": 130
+   },
+   "pcb_drill_production_m_units": {
+    "FY2024 분기 평균": 81,
+    "2025Q1": 90,
+    "2025Q2": 103,
+    "2025Q3": 108,
+    "2025Q4": 118,
+    "2026Q1": 116,
+    "2026Q2": 131
+   },
+   "ulf_unit_share": {
+    "FY2021": 0.184,
+    "FY2022": 0.237,
+    "FY2023": 0.194,
+    "FY2024": 0.317,
+    "FY2025": 0.35,
+    "2026-06": 0.369
+   },
+   "source": "https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+  },
+  "products_m": {
+   "FY2023": {
+    "PCB 드릴": 15532,
+    "엔드밀": 5276,
+    "DUC 드릴": 1593,
+    "기타": 2936
+   },
+   "FY2024": {
+    "PCB 드릴": 22173,
+    "엔드밀": 6056,
+    "DUC 드릴": 1729,
+    "기타": 2646
+   },
+   "FY2025": {
+    "PCB 드릴": 29026,
+    "엔드밀": 6507,
+    "DUC 드릴": 1867,
+    "기타": 2764
+   },
+   "1H2026": {
+    "PCB 드릴": 20183,
+    "엔드밀": 3805,
+    "DUC 드릴": 951,
+    "기타": 2115
+   },
+   "source": "https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+  },
+  "offering_2026": {
+   "shares": 2070000,
+   "price": 16349,
+   "net_per_share": 15645.8,
+   "proceeds_m": 32370.8,
+   "uses_m": {
+    "나가오카 제조설비 증설": 23866,
+    "나가오카 제6공장": 4197,
+    "미쓰케 설비 증설": 1953
+   },
+   "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2787243/00.pdf · https://ssl4.eir-parts.net/doc/6278/tdnet/2791064/00.pdf · https://ssl4.eir-parts.net/doc/6278/tdnet/2816795/00.pdf"
+  },
+  "holders": {
+   "as_of": "2026-06-30",
+   "top": [
+    [
+     "㈱晃永",
+     0.3151
+    ],
+    [
+     "일본마스터트러스트신탁은행(신탁계정)",
+     0.0559
+    ],
+    [
+     "유니온툴 육영장학회",
+     0.0513
+    ],
+    [
+     "가타야마 다카오",
+     0.0305
+    ],
+    [
+     "NOMURA INTERNATIONAL PLC A/C JAPAN FLOW",
+     0.0286
+    ]
+   ],
+   "source": "https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100YUEM/00.pdf"
+  },
+  "customer_regions_fy2025": [
+   {
+    "name": "그 밖의 아시아 PCB·패키지 기판 회사(중국·대만·동남아)",
+    "share": [
+     0.47,
+     0.52
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "PCB 드릴·라우터",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2756784/00.pdf",
+    "why": "FY2025 아시아 판매처 매출 ¥25,468M(63.4%)에서 Wus 14.2%를 뺀 몫 — 개별 고객 미공시, 묶음이지 단일 고객이 아니다"
+   },
+   {
+    "name": "일본 고객(패키지 기판·금형·부품 가공)",
+    "share": 0.254,
+    "prior": 0.272,
+    "basis": "공시",
+    "buys": "PCB 드릴·엔드밀·기타",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2756784/00.pdf",
+    "why": "FY2025 일본 ¥10,216M(계산) ÷ ¥40,165M, FY2024 ¥8,867M ÷ ¥32,606M"
+   },
+   {
+    "name": "북미·유럽 고객",
+    "share": 0.109,
+    "prior": 0.126,
+    "basis": "공시",
+    "buys": "PCB 드릴·엔드밀",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2756784/00.pdf",
+    "why": "FY2025 북미 ¥1,993M + 유럽 ¥2,380M, FY2024 ¥1,960M + ¥2,154M"
+   }
+  ]
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 60.43
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "ebit_margin": {
+   "FY2026": 0.3235
+  },
+  "n_analysts": 1,
+  "quarters_est": {
+   "2026Q4": 17.1
+  },
+  "quarters_act": {
+   "2025Q4": 12.15,
+   "2026Q1": 12.551,
+   "2026Q2": 14.504,
+   "2026Q3": 16.275
+  },
+  "eps_quarters_est": {},
+  "ratings": {
+   "strong_buy": 1,
+   "buy": 0,
+   "hold": 0,
+   "sell": 0,
+   "strong_sell": 0,
+   "as_of": "2026-12-03",
+   "source": "카부요호 1명: 강세 1, 목표가 ¥16,600(12/3 종가 ¥11,700 대비 +41.9%). 목표가는 5/27 ¥25,500 → 8/24 ¥20,800 → 11/20 ¥16,600으로 두 번 내려왔다(투자의견은 유지, 보도 제목 기준)"
+  },
+  "note": "Fiscal.ai·Zacks 미지원. FY2026 매출 컨센서스 ¥60.43B = 3Q 누적 ¥43.33B + 4Q 매출 추정 ¥17.1B(계산), 영업이익률은 경상이익 컨센서스 ¥20.35B에서 회사 예상의 경상−영업 차이 ¥0.8B를 뺀 ¥19.55B로 계산. 커버리지 1명이라 '컨센서스'는 사실상 한 증권사 추정이다",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "metric": "매출",
+    "unit": "억 엔",
+    "actual": 121.5,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2025Q4",
+    "metric": "EBIT",
+    "unit": "억 엔",
+    "actual": 21.14,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2025Q4",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 84.41,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "매출",
+    "unit": "억 엔",
+    "actual": 125.51,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "EBIT",
+    "unit": "억 엔",
+    "actual": 35.44,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 163.78,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "매출",
+    "unit": "억 엔",
+    "actual": 145.04,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "EBIT",
+    "unit": "억 엔",
+    "actual": 40.51,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 164.15,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "매출",
+    "unit": "억 엔",
+    "actual": 162.75,
+    "est": 158.0,
+    "est_src": "TradingView 종목 칸(애널리스트 수 미확인)",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EBIT",
+    "unit": "억 엔",
+    "actual": 59.86,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 236.5,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   }
+  ],
+  "price_window": {
+   "from": 11770.0,
+   "to": 11700.0,
+   "note": "3Q 발표일 11/11 종가 ¥11,770 → 12/3 종가 ¥11,700(TradingView 일봉)"
+  }
+ },
+ "call": {
+  "date": "2026-11-11",
+  "prev_date": "2026-08-06",
+  "tone": "up",
+  "tone_delta": null,
+  "guidance_direction": "raise",
+  "kpis": {
+   "rev_3q_b": 16.275,
+   "op_3q_b": 5.986,
+   "gpm_3q": 0.5,
+   "opm_3q": 0.368,
+   "rev_9m_b": 43.33,
+   "op_9m_b": 13.581,
+   "overseas_share_9m": 0.772,
+   "asia_sales_9m_b": 29.362,
+   "capex_plan_fy_b": 13.713,
+   "implied_4q_op_b": 5.419,
+   "usd_jpy_9m": 157.35
+  },
+  "guidance_changes": [
+   "2026년 12월기 매출 ¥56.1B → ¥60.2B, 영업이익 ¥16.8B → ¥19.0B, 순이익 ¥12.3B → ¥14.0B(EPS ¥631.30 → ¥743.17)",
+   "기말 배당 ¥75 → ¥105(연간 ¥150 → ¥180)",
+   "환율 계획 150엔 → 154엔(3Q 누적 실적 157.35엔)"
+  ],
+  "new_topics": [
+   "'가격 개정'이 수익 개선 요인으로 처음 등장(인상 폭·대상 미공시)",
+   "3Q 매출총이익률 50.0%·영업이익률 36.8%(계산) — 1Q 43.3%·28.2%, 2Q 44.1%·27.9%",
+   "미쓰케 제4공장(2028년 2월 준공 예정)·나가오카 세키하라 용지 약 15만㎡(2030년 준공 예정) — 10/16 공시, 투자액 미정",
+   "중국·대만에서 AI 서버용 패키지 기판·고다층 기판 수요 확대, 차량용은 지역별 편차"
+  ],
+  "dropped_topics": [
+   "8월 자료의 '환율 영향 금액'(상반기 매출 +¥2.2B·영업이익 +¥1.1B) 같은 분해는 3Q에 없다 — 3Q는 설명자료가 없고 결산단신뿐이다"
+  ],
+  "risks": [
+   "통기 상향 이유로 회사가 든 것은 엔저뿐이다 — 엔고로 돌면 반대로 작동",
+   "4분기 내재 영업이익 ¥5.4B는 3Q ¥6.0B보다 낮다(회사 계획 기준 감속)",
+   "PCB 드릴에 가격 인하 압력이 있다고 유가증권보고서가 적는다",
+   "텅스텐(초경합금 원료) 가격 급등이 점차 실적에 영향을 줄 수 있다(유가증권보고서)",
+   "레이저 가공 같은 대체 기술, 국내외 경쟁사의 기술·가격 경쟁(유가증권보고서 위험 항목)"
+  ],
+  "qa_focus": [
+   "질의응답 미공개 — 회사는 2분기·기말에만 설명회를 열고 질의응답·녹취를 올리지 않는다"
+  ],
+  "answer": "회사 답변 없음 — 3분기는 설명회가 없고, 결산단신은 수요가 AI 서버용으로 '계속 높은 수준'이라고만 적었다. 4분기 감속 계획의 이유(보수적 계획인지 수요·환율 가정인지)는 밝히지 않았다",
+  "source": "콜 원천 없음(① Fiscal.ai 키 없음 ② TradingView 문서에 전문 없음(결산단신·슬라이드 요약만) ③ 텔레그램 Fundeasyearnings 글 없음 — 확인). 3Q 결산단신(2026-11-11) https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf · 2Q 결산설명자료(2026-08-07) https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf · 수정 공시 https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf",
+  "tone_note": "통기 가이던스 세 번째 상향 + 배당 상향 = up. 다만 상향 이유는 엔저",
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "통기 매출 가이던스",
+    "label": "매출 가이던스 ¥60.2B",
+    "prior": "¥56.1B(8/6)",
+    "latest": "¥60.2B(11/11)",
+    "driver": "rev0",
+    "shift": 0.04,
+    "confidence": 0.8,
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "통기 영업이익률 가이던스",
+    "label": "통기 OPM 31.6%",
+    "prior": "29.9%(¥16.8B ÷ ¥56.1B)",
+    "latest": "31.6%(¥19.0B ÷ ¥60.2B)",
+    "driver": "margin_m0",
+    "shift": 0.015,
+    "confidence": 0.8,
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf"
+   },
+   {
+    "id": "F3",
+    "kind": "신규",
+    "item": "가격 개정(판가 인상)",
+    "label": "가격 개정 등장",
+    "prior": "언급 없음(유가증권보고서는 가격 인하 압력)",
+    "latest": "수익 개선 요인으로 명시, 3Q 매출총이익률 50.0%",
+    "driver": "margin_target",
+    "shift": 0.01,
+    "confidence": 0.5,
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "미쓰케 제4공장·세키하라 용지",
+    "label": "새 공장 2곳 발표",
+    "prior": "나가오카 제6공장(2027-06)까지",
+    "latest": "미쓰케 제4공장 2028-02, 세키하라 2030(투자액 미정, 계약 전)",
+    "driver": "growth_end",
+    "shift": 0.002,
+    "confidence": 0.3,
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2896184/00.pdf"
+   },
+   {
+    "id": "F5",
+    "kind": "부정",
+    "item": "4분기 내재 감속",
+    "label": "4Q 내재 OP ¥5.4B",
+    "prior": "3Q 영업이익 ¥5.99B(36.8%)",
+    "latest": "통기 − 누적 = ¥5.42B(32.1%)",
+    "driver": "margin_m0",
+    "shift": -0.005,
+    "confidence": 0.5,
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf"
+   }
+  ],
+  "script": {
+   "kind": "없음",
+   "source": "질의응답·녹취 미공개(회사 IR 라이브러리 확인)",
+   "date": "2026-11-11",
+   "via": "company"
+  }
+ },
+ "customers": {
+  "as_of": "2025-12-31",
+  "period": "FY2025",
+  "summary": "10%를 넘는 단일 고객은 중국 고다층 기판 회사 Wus Printed Circuit (Kunshan) 한 곳(14.2%)이다. 전년에는 10% 미만이었다 — AI 서버용 고다층 기판 회사가 최대 고객으로 올라왔다. 나머지 고객 이름은 공시되지 않는다. 판매처 지역으로는 FY2025 아시아 63.4%·일본 25.4%·북미와 유럽 10.9%다",
+  "items": [
+   {
+    "name": "Wus Printed Circuit (Kunshan)",
+    "share": 0.142,
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "PCB 드릴(고다층 기판 가공)",
+    "source": "https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf",
+    "why": "FY2025 ¥5,705M ÷ ¥40,165M. 전년은 10% 미만이라 공시되지 않았다"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "J-GAAP",
+  "summary": "3Q 누적 매출총이익률 46.1%(전년 41.4%), 판관비율 14.7%(전년 17.8%) — 매출이 55% 늘며 고정비가 깔렸고 엔저·고부가 드릴 믹스·가격 개정이 겹쳤다. 3Q만 보면 매출총이익률 50.0%·영업이익률 36.8%다. 비용 세부는 공시되지 않아 초경합금·인건비 몫은 추정이다",
+  "periods": [
+   {
+    "period": "3Q 누적 2025",
+    "rev": 28.015,
+    "cogs": 16.423,
+    "rd": 0.0,
+    "sga": 4.977,
+    "other": 0.0
+   },
+   {
+    "period": "3Q 누적 2026",
+    "rev": 43.33,
+    "cogs": 23.359,
+    "rd": 0.0,
+    "sga": 6.39,
+    "other": 0.0
+   }
+  ],
+  "costs": [
+   {
+    "name": "초경합금 봉재",
+    "stage": "매출원가",
+    "pct_rev": 0.15,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "텅스텐 가격(일괄 구매·재생재로 완화)",
+    "basis": "추정",
+    "source": "유가증권보고서 위험 항목 — 비중 미공시"
+   },
+   {
+    "name": "제조 인건비·경비",
+    "stage": "매출원가",
+    "pct_rev": 0.2,
+    "prior_pct": "미확인",
+    "fixed": 0.6,
+    "driver": "가동률",
+    "basis": "추정",
+    "source": "비중 미공시 — 일본 공장 종업원 약 785명(유가증권보고서)"
+   },
+   {
+    "name": "감가상각비",
+    "stage": "매출원가",
+    "pct_rev": 0.072,
+    "prior_pct": "미확인",
+    "fixed": 1.0,
+    "driver": "증설(2026년 계획 ¥4.69B, 2025년 ¥3.32B)",
+    "basis": "공시",
+    "source": "3Q 결산단신 보충 정보(4) — 3Q 누적 ¥3,119M ÷ ¥43,330M"
+   },
+   {
+    "name": "기타 매출원가(코팅·외주·전력)",
+    "stage": "매출원가",
+    "pct_rev": 0.117,
+    "prior_pct": "미확인",
+    "fixed": 0.3,
+    "driver": "전력·외주 단가",
+    "basis": "추정",
+    "source": "매출원가 53.9%에서 위 세 항목을 뺀 나머지"
+   },
+   {
+    "name": "판관비(연구개발 포함)",
+    "stage": "판관비",
+    "pct_rev": 0.147,
+    "prior_pct": 0.178,
+    "fixed": 0.7,
+    "driver": "인건비·연구개발(3Q 누적 ¥1,926M)",
+    "basis": "공시",
+    "source": "3Q 결산단신 손익계산서 — ¥6,390M ÷ ¥43,330M, 전년 ¥4,977M ÷ ¥28,015M"
+   }
+  ],
+  "products": [
+   {
+    "name": "PCB 드릴",
+    "rev_share": 0.746,
+    "mix_basis": "1H 2026 ¥20,183M ÷ ¥27,055M(2Q 설명자료), FY2025 72.3%",
+    "gpm": 0.48,
+    "gpm_basis": "추정 — 제품별 이익률 미공시. 전사 3Q 누적 매출총이익률 46.1%에서 주력 제품이 평균보다 조금 높다고 본 값",
+    "bom": [
+     {
+      "item": "초경합금 봉재",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "유가증권보고서(주원료 = 텅스텐 초경합금)",
+      "pass_through": "미확인",
+      "why": "드릴 몸체 소재. 3Q에 '가격 개정'이 처음 나왔지만 원가 연동 조항은 미확인"
+     },
+     {
+      "item": "가공·연삭(자사 제작 설비 감가·인건)",
+      "share": [
+       0.4,
+       0.55
+      ],
+      "basis": "추정",
+      "source": "유가증권보고서(생산 설비 대부분 자사 제작)",
+      "pass_through": "미확인",
+      "why": "미세 홈 연삭이 원가의 큰 몫 — 설비를 직접 만들어 감가 부담을 낮춘다"
+     },
+     {
+      "item": "ULF 코팅",
+      "share": [
+       0.05,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "2Q 설명자료(ULF 코팅 드릴 판매 수량 비중 36.9%)",
+      "pass_through": "미확인",
+      "why": "코팅 드릴은 수명·가공 품질이 높아 단가가 높다"
+     }
+    ]
+   },
+   {
+    "name": "엔드밀",
+    "rev_share": 0.141,
+    "mix_basis": "1H 2026 ¥3,805M ÷ ¥27,055M, FY2025 16.2%",
+    "gpm": 0.42,
+    "gpm_basis": "추정 — 미공시",
+    "bom": [
+     {
+      "item": "초경합금 봉재",
+      "share": [
+       0.3,
+       0.45
+      ],
+      "basis": "추정",
+      "source": "유가증권보고서",
+      "pass_through": "미확인",
+      "why": "드릴보다 지름이 커 소재 몫이 크다"
+     },
+     {
+      "item": "가공·연삭(자사 제작 설비 감가·인건)",
+      "share": [
+       0.35,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "유가증권보고서",
+      "pass_through": "미확인",
+      "why": "날 형상 연삭"
+     },
+     {
+      "item": "코팅",
+      "share": [
+       0.05,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "회사 제품 설명",
+      "pass_through": "미확인",
+      "why": "금형 가공용 경질 코팅"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-03",
+  "summary": "약한 고리는 초경합금 봉재다 — 원료 텅스텐 가격 급등을 회사가 위험으로 적었고 조달처 이름은 공시하지 않는다. 가공 설비와 코팅은 자사 제작이라 외부 병목이 작다",
+  "links": [
+   {
+    "item": "초경합금 봉재",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "초경합금 봉재",
+      "status": "추정",
+      "source": "유가증권보고서 — '오래 기술적으로 연결된 기업'이라고만 기재"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "유가증권보고서 — 텅스텐 가격 급등, 일괄 구매·재생재로 완화",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인(원료 텅스텐 광석 산지 미공시)",
+    "secured": "장기계약",
+    "why": "드릴 몸체 소재라 대체가 없다. 물량 확보 방식은 회사가 '일괄 구매'라고 적은 것을 장기계약에 가깝게 분류했다(계약 조건 미공시)",
+    "relief": "미확인",
+    "source": "https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf"
+   },
+   {
+    "item": "가공·연삭(자사 제작 설비 감가·인건)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "유니온툴 자사 제작",
+      "role": "드릴 연삭·검사 설비",
+      "status": "공시",
+      "source": "https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "부족",
+    "capacity_basis": "4/6 공시 — 고급 PCB 드릴 공급 부족, 나가오카 설비 증설 ¥28.1B(2028년 12월까지)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 1.0,
+    "region_share": 1.0,
+    "region": "일본(나가오카)",
+    "secured": "내재화",
+    "why": "설비를 직접 만들어 증설 속도가 자기 손에 달렸다 — 병목은 외부가 아니라 자기 설비 제작·설치 속도다",
+    "relief": "나가오카 제6공장 2027년 6월 준공 예정(장비 반입·가동 확인 전)",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2787243/00.pdf"
+   },
+   {
+    "item": "ULF 코팅",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "유니온툴 자사",
+      "role": "드릴 코팅",
+      "status": "회사 발표",
+      "source": "https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "미확인",
+    "capacity_basis": "2Q 설명자료 — ULF 코팅 제품군 확대·증산",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 1.0,
+    "region_share": "미확인",
+    "region": "일본·아시아 거점",
+    "secured": "내재화",
+    "why": "자사 코팅 기술",
+    "relief": "해당 없음",
+    "source": "https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-09-30",
+  "unit": "백만 개/분기(PCB 드릴)",
+  "summary": "회사는 명목 캐파를 밝히지 않는다. 그룹 PCB 드릴 생산 실적은 2026년 2분기 1억 3,100만 개로 1년 전 1억 300만 개에서 27% 늘었다. 4월 공시는 고급 PCB 드릴이 공급 부족이라고 적었고, 2028년까지 나가오카 설비 ¥28.1B·제6공장 ¥6.2B를 넣는다",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "명목 캐파·가동률 미공시 — 생산 실적 분기 131백만 개(2026 Q2), 판매 130백만 개",
+   "source": "https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+  },
+  "plans": [
+   {
+    "name": "나가오카 제조설비 증설",
+    "add": "미확인",
+    "stage": "장비 반입",
+    "online": "2028-12",
+    "capex": 28.122,
+    "blocker": "자사 설비 제작·설치 속도, 인력",
+    "source": "유가증권보고서 설비 신설 계획·4/6 공시(2025-10 ~ 2028-12, 기지급 ¥2.6B) https://ssl4.eir-parts.net/doc/6278/tdnet/2787243/00.pdf"
+   },
+   {
+    "name": "나가오카 제6공장",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "2027-06",
+    "capex": 6.2,
+    "blocker": "건설 일정",
+    "source": "유가증권보고서(착수 2025-09, 증가 면적 10,697㎡, 고급 PCB 드릴 생산 거점) https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf"
+   },
+   {
+    "name": "미쓰케 설비 증설·갱신",
+    "add": "미확인",
+    "stage": "장비 반입",
+    "online": "2028-12",
+    "capex": 2.148,
+    "blocker": "미확인",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2787243/00.pdf"
+   },
+   {
+    "name": "미쓰케 제4공장",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2028-02",
+    "capex": "미확인",
+    "blocker": "정식 계약 전, 투자액 미정",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2896184/00.pdf"
+   },
+   {
+    "name": "나가오카 세키하라 새 거점(용지 약 15만㎡)",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2030",
+    "capex": "미확인",
+    "blocker": "용지 취득 계약 전, 지역미래투자촉진법 신청 준비 단계",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2896184/00.pdf"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2024",
+    "capex": 5.623,
+    "rev": 32.606,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2025",
+    "capex": 5.72,
+    "rev": 40.165,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 13.713,
+    "rev": 60.2,
+    "kind": "가이던스"
+   }
+  ],
+  "facilities": {
+   "count": 7,
+   "count_basis": "유가증권보고서 '주요 설비'의 제조 거점 6곳(나가오카·미쓰케·미시마·대만·상하이·둥관) + 회사 거점 페이지의 나가오카 나카노시마 사이트 1곳",
+   "source": "https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf · https://www.uniontool.co.jp/corporate/global.html",
+   "items": [
+    {
+     "name": "나가오카 공장(제1~5공장·열처리동)",
+     "location": "일본 니가타현 나가오카시 셋타야마치",
+     "owned": "소유·임차",
+     "use": "절삭공구(PCB 드릴) 제조·연구개발·자사 설비 제작",
+     "area": {
+      "value": 58387,
+      "unit": "㎡(토지)"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시 — 그룹 생산 실적만 공개",
+     "status": "증설 중"
+    },
+    {
+     "name": "나가오카 공장 나카노시마 사이트",
+     "location": "일본 니가타현 나가오카시 나카노시마",
+     "owned": "미확인",
+     "use": "미공시",
+     "capacity": "미확인",
+     "capacity_basis": "용도·캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "미쓰케 공장(제1~3공장)",
+     "location": "일본 니가타현 미쓰케시 신코초",
+     "owned": "소유",
+     "use": "절삭공구(엔드밀 등) 제조·연구개발",
+     "area": {
+      "value": 47447,
+      "unit": "㎡(토지)"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "증설 중"
+    },
+    {
+     "name": "미시마 연구소",
+     "location": "일본 시즈오카현 나가이즈미초",
+     "owned": "소유·임차",
+     "use": "기타 제품(직선운동 제품·측정기) 제조·연구개발",
+     "area": {
+      "value": 4008,
+      "unit": "㎡(토지)"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "대만 법인 공장",
+     "location": "대만 타오위안시 루주구",
+     "owned": "소유",
+     "use": "절삭공구·기타 제조",
+     "area": {
+      "value": 10882,
+      "unit": "㎡(토지)"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "상하이 법인 공장",
+     "location": "중국 상하이시 쑹장구",
+     "owned": "임차",
+     "use": "절삭공구 제조",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시 — 토지 소유 없음",
+     "status": "가동"
+    },
+    {
+     "name": "둥관 법인 공장",
+     "location": "중국 광둥성 둥관시 훙메이진",
+     "owned": "임차",
+     "use": "절삭공구·기타 제조",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시 — 토지 소유 없음",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "유가증권보고서 주소가 동(町) 단위라 시설 좌표·건물 윤곽을 1차 자료로 확인하지 못했다 — 좌표 확인 뒤 위성 판독 등록"
+ },
+ "pipeline": {
+  "none": "드릴·엔드밀은 수주 뒤 짧게 납품하는 소모 공구라 건별 수주·수주잔고를 공시하지 않는다"
+ },
+ "moat": {
+  "summary": "해자는 세 가지다 — 고급 PCB 드릴에서의 품질 지위(세계 약 30%, 자사 추계), 설비와 코팅을 직접 만드는 제조 기술, 그리고 드릴이 닳아 계속 다시 사는 소모품이라는 점. 다만 수량 기준으로는 중국 회사들이 더 크다는 조사 요약이 있어 점유율은 기준에 따라 다르다",
+  "items": [
+   {
+    "kind": "고급 PCB 드릴 지위",
+    "verdict": "보통",
+    "claim": "회사는 PCB 드릴 세계 약 30%(자사 추계)의 선두이고 일본 유일의 PCB 드릴 제조사라고 적는다",
+    "evidence": "회사 IR FAQ https://www.uniontool.co.jp/ir/faq.html · 4/6 공시(고급 PCB 드릴 공급 부족)",
+    "quant": "세계 약 30%(자사 추계, 기준 연도·금액/수량 기준 미표시)",
+    "falsifier": "AI 서버 고다층 기판 고객이 중국·대만 드릴 회사 제품을 인증해 ULF 코팅 드릴 판매 수량이 줄어든다"
+   },
+   {
+    "kind": "설비·코팅 내재 제조 기술",
+    "verdict": "강함",
+    "claim": "생산 설비 대부분을 직접 만들고 ULF 코팅을 자사 기술로 입힌다 — 물량이 늘면 이익률이 크게 오른다",
+    "evidence": "3Q 결산단신 — 3Q 매출총이익률 50.0%·영업이익률 36.8%(계산) https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf · 2Q 설명자료 ULF 판매 수량 비중 FY2023 19.4% → 2026년 6월 36.9% https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf",
+    "quant": "TTM 영업이익률 28.3%, ULF 수량 비중 36.9%",
+    "falsifier": "매출이 늘어도 매출총이익률이 2분기 연속 45% 아래"
+   },
+   {
+    "kind": "소모품 반복 구매·고객 인증",
+    "verdict": "보통",
+    "claim": "드릴은 구멍을 뚫을수록 닳는 소모품이고 고다층·저손실 기판일수록 마모가 빠르다",
+    "evidence": "2Q 설명자료 — PCB 드릴 판매 수량 분기 98 → 130백만 개(+33%) https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf",
+    "quant": "절삭공구 매출 비중 약 92.6%(3Q 누적 ¥40,109M ÷ ¥43,330M)",
+    "falsifier": "판매 수량이 2분기 연속 전 분기 대비 감소"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-03",
+  "summary": "대표이사 회장 가타야마 다카오(1996~2014년 사장)는 창업자 가타야마 이치로 집안으로 보이나 가족 관계는 공시에 없다. 사장 와타나베 유지는 1992년 입사한 기술 출신이다. 최대주주 ㈱晃永(31.5%)는 주소가 본사와 같지만 창업가 자산관리회사인지는 미확인이다",
+  "people": [
+   {
+    "name": "가타야마 다카오(片山 貴雄)",
+    "role": "대표이사 회장",
+    "since": "2014-02",
+    "profile": "1953년생, 1979년 입사, 1989년 대만 법인 사장, 1996년 대표이사 사장, 2014년 회장. 보유 593천 주(3.05%)",
+    "business": "보호예수 대상 주주에 아사히다이아몬드공업이 있다(거래 관계 미확인)",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "유니온툴 육영장학회(지분 5.13%) — 회사 이름의 장학 재단",
+    "source": "https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf"
+   },
+   {
+    "name": "와타나베 유지(渡邉 裕二)",
+    "role": "대표이사 사장 겸 기술본부장",
+    "since": "2025-03",
+    "profile": "1968년생, 1992년 입사, 기술개발부장·공구기술부장, 2020년 집행임원 기술본부장, 2021년 이사",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "미확인 — 경영진 연결이 닿는 매출을 가리키는 공개 기록 없음",
+    "strength": 0,
+    "exposure": 0.0,
+    "basis": "공개 자료에 없음",
+    "evidence": "미확인"
+   }
+  ]
+ },
+ "sync": {
+  "why": "유니온툴 드릴은 PCB·패키지 기판을 만들 때 닳는 소모품이다 — 기판 생산·무역과 같은 방향으로 움직이는지 본다. 상관은 인과가 아니다",
+  "indicators": [
+   {
+    "label": "대만 PCB 수출(HS 8534)",
+    "source": "hs",
+    "reporter": "tw",
+    "flow": "export",
+    "hs": "8534",
+    "why": "대만은 AI 서버 기판 생산지이자 유니온툴의 생산·판매 거점"
+   },
+   {
+    "label": "미국 PCB 수입(HS 8534)",
+    "source": "hs",
+    "reporter": "us",
+    "flow": "import",
+    "hs": "8534",
+    "why": "AI 서버용 기판의 최종 수요 쪽"
+   },
+   {
+    "label": "미국 PCB PPI",
+    "source": "ppi",
+    "input": "pcb",
+    "country": "us",
+    "why": "기판 가격 — 고객의 수익성과 가격 전가 여력"
+   }
+  ]
+ },
+ "pq": {
+  "none": "회사가 판매 수량을 분기로 공개한 것은 2025년 1분기~2026년 2분기 6개뿐이고(그 전은 연 평균) PCB 드릴만이다. 평균 단가는 공시하지 않는다 — 계산 참고치는 FY2025 약 ¥72/개 → 2026년 상반기 약 ¥80/개"
+ },
+ "ma": {
+  "none": "최근 3년 안 인수·합병이 없다(결산단신·유가증권보고서)"
+ },
+ "social": {
+  "none": "Quantral 미수록"
+ },
+ "midterm": {
+  "exposure": {
+   "tariff_codify": 0.03
+  },
+  "sub": "electronics",
+  "etf": "SMH",
+  "why": "북미 매출 4.6%로 미국 직접 노출은 작다. 영향은 고객(중국·대만 기판 회사)의 대미 수출 관세를 거쳐 간접으로 온다"
+ },
+ "events": [
+  {
+   "date": "2026-02-12",
+   "tag": "2025년 12월기 결산·2026년 첫 가이던스(다음 날 −3.8%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-04-06",
+   "tag": "자기주식 처분 공모 결의(다음 날 −5.6%)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-05-13",
+   "tag": "1Q 결산·통기 상향(다음 날 상한가 +21.8%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-05-27",
+   "tag": "도카이도쿄 목표가 ¥18,200 → ¥25,500",
+   "kind": "의견"
+  },
+  {
+   "date": "2026-06-15",
+   "tag": "종가 고점 ¥26,430(장중 고점 6/16 ¥27,150)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-08-06",
+   "tag": "2Q 결산·통기 상향(다음 날 −9.5%, 보도는 재료 소진)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-24",
+   "tag": "도카이도쿄 목표가 ¥25,500 → ¥20,800",
+   "kind": "의견"
+  },
+  {
+   "date": "2026-10-16",
+   "tag": "미쓰케 제4공장·세키하라 용지 발표(다음 거래일 +2.6%)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-11",
+   "tag": "3Q 결산·통기 상향·증배(다음 날 +1.3%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "도카이도쿄 목표가 ¥20,800 → ¥16,600",
+   "kind": "의견"
+  },
+  {
+   "date": "2026-11-25",
+   "tag": "종가 저점 ¥9,220(원인 미확인)",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-12",
+   "kind": "실적",
+   "tag": "4Q25 결산·첫 가이던스(EPS ¥413)",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-13",
+   "kind": "실적",
+   "tag": "1Q26 결산·통기 상향(EPS ¥504)",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-08-06",
+   "kind": "실적",
+   "tag": "2Q26 결산·통기 상향(EPS ¥631)",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "실적",
+   "tag": "3Q26 결산·통기 상향(EPS ¥743)",
+   "q": "3Q26",
+   "session": "after"
+  }
+ ],
+ "sources": [
+  "3Q 결산단신(2026-11-11): https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf",
+  "실적 예상·배당 예상 수정(2026-11-11): https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf",
+  "2Q 결산단신(2026-08-06): https://ssl4.eir-parts.net/doc/6278/tdnet/2864884/00.pdf",
+  "2Q 결산설명자료(2026-08-07): https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf",
+  "1Q 결산단신(2026-05-13): https://ssl4.eir-parts.net/doc/6278/tdnet/2806788/00.pdf",
+  "2025년 12월기 결산단신(2026-02-12): https://ssl4.eir-parts.net/doc/6278/tdnet/2756784/00.pdf",
+  "유가증권보고서 2025년 12월기(2026-03-24): https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf",
+  "반기보고서 2026: https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100YUEM/00.pdf",
+  "새 공장 건설·용지 취득 공시(2026-10-16): https://ssl4.eir-parts.net/doc/6278/tdnet/2896184/00.pdf",
+  "자기주식 처분 결의·가격 결정·제3자 배정 확정(2026-04-06·04-14·05-15): https://ssl4.eir-parts.net/doc/6278/tdnet/2787243/00.pdf · https://ssl4.eir-parts.net/doc/6278/tdnet/2791064/00.pdf · https://ssl4.eir-parts.net/doc/6278/tdnet/2816795/00.pdf",
+  "회사 IR FAQ(점유율 자사 추계): https://www.uniontool.co.jp/ir/faq.html",
+  "애널리스트 목표가·12개월 선행 EPS(2026-12-03, 1명): https://kabuyoho.jp/reportTarget?bcode=6278",
+  "TradingView 실측 일봉 760거래일·종목 뉴스 제목(TSE:6278)",
+  "Easyconomics company_profile(yfinance 출처, 12/3) — 대상·동종 5곳 개요",
+  "대체 원천: Fiscal.ai 미지원 종목이라 재무는 회사 결산단신, 추정은 카부요호·TradingView 종목 칸"
+ ],
+ "overrides": {
+  "growth_base": {
+   "start": 0.16,
+   "end": 0.02,
+   "decay": 0.45
+  },
+  "margin_base": {
+   "target": 0.31,
+   "year_target": 2,
+   "lr": 0.22,
+   "lam": 0.4
+  },
+  "s2c": 0.9,
+  "why": "매출은 2026년 +50%(가이던스 ¥60.2B) 뒤 2027년 +16%로 본다 — PCB 드릴 판매 수량이 분기마다 약 7% 늘어 왔고(2025 Q2 98 → 2026 Q2 130백만 개) 나가오카 설비가 2028년까지 들어오지만, 환율 계획이 157엔에서 154엔으로 내려가고 2022~2023년 같은 조정이 올 수 있어 감속시킨다. 일본 회사라 장기 성장은 2%. 이익률은 3Q 36.8%와 TTM 28.3% 사이 31%를 2년 뒤 목표로, 장기는 2021~2025년 평균 영업이익률 약 20%에 고부가 믹스 몫을 더한 22%로 둔다. 매출/투하자본은 TTM 0.69(¥55.5B ÷ ¥80.3B)인데 2028년까지 설비 약 ¥37B가 더 들어가 증분 매출 대비 자본이 무겁다 — 0.9를 쓴다"
+ },
+ "multiples_now": {
+  "pe_fwd": 12.1,
+  "pe_fwd2": 11.0,
+  "pe_fwd3": 10.2
+ },
+ "forward": {
+  "as_of": "2026-12-03",
+  "ntm": {
+   "eps": 964.6,
+   "ebitda": 28.9,
+   "ebit": 23.7,
+   "revenue": 69.8,
+   "rev_ttm": 55.48
+  },
+  "horizons": {
+   "2": {
+    "eps": 1060,
+    "ext": 1
+   },
+   "3": {
+    "eps": 1145,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "street_news"
+  },
+  "source": "NTM EPS ¥964.6 = 카부요호 12개월 선행 애널리스트 추정(12/3, 1명). 대조: 3Q 순이익 ¥4,548M × 4 ÷ 19.48M주 = ¥934(연환산, 계산). NTM 매출 ¥69.8B·영업이익 ¥23.7B(34%)·EBITDA ¥28.9B는 모델 추정. Fwd 2Y ¥1,060(+10%)·3Y ¥1,145(+8%)는 외삽 — 다음 해 컨센서스는 공개되지 않았다"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-31",
+    "value": 24.1
+   },
+   {
+    "date": "2026-03-31",
+    "value": 30.3
+   },
+   {
+    "date": "2026-06-30",
+    "value": 43.6
+   },
+   {
+    "date": "2026-09-30",
+    "value": 23.2
+   }
+  ]
+ },
+ "quarters_hist": {
+  "source": "회사 결산단신 23개 분기(2021년 1분기~2026년 3분기) 누적 차감 계산 — 매출·매출총이익·판관비·영업이익·순이익·EPS",
+  "key": "TSE:6278",
+  "currency": "JPY",
+  "q": [
+   {
+    "period": "2021-03-31",
+    "rev": 6348000000.0,
+    "cogs": 4127000000.0,
+    "gp": 2221000000.0,
+    "sga": 1130000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1090000000.0,
+    "ni": 877000000.0,
+    "eps": 50.82
+   },
+   {
+    "period": "2021-06-30",
+    "rev": 6933000000.0,
+    "cogs": 4417000000.0,
+    "gp": 2516000000.0,
+    "sga": 1322000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1195000000.0,
+    "ni": 884000000.0,
+    "eps": 51.16
+   },
+   {
+    "period": "2021-09-30",
+    "rev": 7223000000.0,
+    "cogs": 4362000000.0,
+    "gp": 2861000000.0,
+    "sga": 1253000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1607000000.0,
+    "ni": 1152000000.0,
+    "eps": 66.64
+   },
+   {
+    "period": "2021-12-31",
+    "rev": 7670000000.0,
+    "cogs": 4694000000.0,
+    "gp": 2976000000.0,
+    "sga": 1439000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1538000000.0,
+    "ni": 890000000.0,
+    "eps": 51.56
+   },
+   {
+    "period": "2022-03-31",
+    "rev": 7475000000.0,
+    "cogs": 4648000000.0,
+    "gp": 2827000000.0,
+    "sga": 1261000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1566000000.0,
+    "ni": 1223000000.0,
+    "eps": 70.81
+   },
+   {
+    "period": "2022-06-30",
+    "rev": 7851000000.0,
+    "cogs": 4521000000.0,
+    "gp": 3330000000.0,
+    "sga": 1375000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1955000000.0,
+    "ni": 1383000000.0,
+    "eps": 80.06
+   },
+   {
+    "period": "2022-09-30",
+    "rev": 7774000000.0,
+    "cogs": 4390000000.0,
+    "gp": 3384000000.0,
+    "sga": 1389000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1994000000.0,
+    "ni": 1603000000.0,
+    "eps": 92.79
+   },
+   {
+    "period": "2022-12-31",
+    "rev": 5991000000.0,
+    "cogs": 3972000000.0,
+    "gp": 2019000000.0,
+    "sga": 1345000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 675000000.0,
+    "ni": 787000000.0,
+    "eps": 45.56
+   },
+   {
+    "period": "2023-03-31",
+    "rev": 5792000000.0,
+    "cogs": 3572000000.0,
+    "gp": 2220000000.0,
+    "sga": 1267000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 953000000.0,
+    "ni": 763000000.0,
+    "eps": 44.21
+   },
+   {
+    "period": "2023-06-30",
+    "rev": 6526000000.0,
+    "cogs": 4148000000.0,
+    "gp": 2378000000.0,
+    "sga": 1282000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1095000000.0,
+    "ni": 857000000.0,
+    "eps": 49.58
+   },
+   {
+    "period": "2023-09-30",
+    "rev": 6661000000.0,
+    "cogs": 4353000000.0,
+    "gp": 2308000000.0,
+    "sga": 1321000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 987000000.0,
+    "ni": 735000000.0,
+    "eps": 42.53
+   },
+   {
+    "period": "2023-12-31",
+    "rev": 6359000000.0,
+    "cogs": 4278000000.0,
+    "gp": 2081000000.0,
+    "sga": 1339000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 743000000.0,
+    "ni": 722000000.0,
+    "eps": 41.85
+   },
+   {
+    "period": "2024-03-31",
+    "rev": 7423000000.0,
+    "cogs": 4619000000.0,
+    "gp": 2804000000.0,
+    "sga": 1381000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1422000000.0,
+    "ni": 1198000000.0,
+    "eps": 69.35
+   },
+   {
+    "period": "2024-06-30",
+    "rev": 8371000000.0,
+    "cogs": 4995000000.0,
+    "gp": 3376000000.0,
+    "sga": 1691000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1686000000.0,
+    "ni": 1329000000.0,
+    "eps": 76.95
+   },
+   {
+    "period": "2024-09-30",
+    "rev": 7031000000.0,
+    "cogs": 4497000000.0,
+    "gp": 2534000000.0,
+    "sga": 1384000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1150000000.0,
+    "ni": 1035000000.0,
+    "eps": 59.92
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 9781000000.0,
+    "cogs": 5361000000.0,
+    "gp": 4420000000.0,
+    "sga": 1800000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 2620000000.0,
+    "ni": 1721000000.0,
+    "eps": 99.64
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 8802000000.0,
+    "cogs": 5011000000.0,
+    "gp": 3791000000.0,
+    "sga": 1580000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 2210000000.0,
+    "ni": 1591000000.0,
+    "eps": 92.15
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 9445000000.0,
+    "cogs": 5725000000.0,
+    "gp": 3720000000.0,
+    "sga": 1743000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1977000000.0,
+    "ni": 1265000000.0,
+    "eps": 73.22
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 9768000000.0,
+    "cogs": 5687000000.0,
+    "gp": 4081000000.0,
+    "sga": 1654000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 2427000000.0,
+    "ni": 1798000000.0,
+    "eps": 104.08
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 12150000000.0,
+    "cogs": 7658000000.0,
+    "gp": 4492000000.0,
+    "sga": 2379000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 2114000000.0,
+    "ni": 1460000000.0,
+    "eps": 84.41
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 12551000000.0,
+    "cogs": 7117000000.0,
+    "gp": 5434000000.0,
+    "sga": 1890000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 3544000000.0,
+    "ni": 2852000000.0,
+    "eps": 163.78
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 14504000000.0,
+    "cogs": 8110000000.0,
+    "gp": 6394000000.0,
+    "sga": 2343000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 4051000000.0,
+    "ni": 3110000000.0,
+    "eps": 164.15
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 16275000000.0,
+    "cogs": 8132000000.0,
+    "gp": 8143000000.0,
+    "sga": 2157000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 5986000000.0,
+    "ni": 4548000000.0,
+    "eps": 236.5
+   }
+  ]
+ },
+ "terms": {
+  "PCB": "인쇄회로기판 — 전자 부품을 얹고 잇는 판",
+  "PCB 드릴": "기판 층 사이를 잇는 구멍을 뚫는 머리카락 굵기의 초경합금 드릴",
+  "ULF 코팅": "유니온툴이 드릴 표면에 입히는 자사 윤활 코팅 — 구멍 품질과 드릴 수명을 높인다",
+  "롱 플루트 드릴": "홈 길이가 긴 드릴 — 두꺼운 고다층 기판을 한 번에 뚫는다",
+  "엔드밀": "금형·부품을 옆날로 깎는 회전 절삭공구",
+  "DUC 드릴": "회사 설명자료의 제품 구분 이름(정의 미확인)",
+  "초경합금": "텅스텐 카바이드 가루를 굳힌 매우 단단한 공구 소재",
+  "고다층 기판": "회로 층을 20층 넘게 쌓은 기판 — AI 서버 메인보드에 쓴다",
+  "패키지 기판": "반도체 칩과 메인보드 사이를 잇는 미세 회로 기판",
+  "FC-BGA": "칩을 뒤집어 붙이는 고성능 반도체용 패키지 기판",
+  "라우터": "기판 외곽을 잘라 내는 공구",
+  "DOE": "주주자본배당률 — 배당 ÷ 주주자본",
+  "제3자 배정": "특정 상대에게만 주식을 넘기는 방식",
+  "BJPY": "십억 엔 단위",
+  "JP": "일본",
+  "ASIA": "일본 밖 아시아",
+  "PPI": "생산자물가지수",
+  "HS": "국제 품목 분류 코드",
+  "CAR": "누적 초과수익률(시장 대비)",
+  "AR": "자기회귀(AR) 통계 모형",
+  "HP": "호드릭-프레스콧 추세 필터",
+  "GP": "매출총이익",
+  "IR": "투자자 관계",
+  "AP": "미국 AP 통신",
+  "PDF": "문서 파일 형식",
+  "J-GAAP": "일본 회계기준",
+  "결산단신": "일본 상장사의 분기 실적 속보 공시(決算短信)",
+  "유가증권보고서": "일본 상장사의 연차 사업보고서",
+  "EDINET": "일본 금융청 전자 공시 시스템",
+  "TDnet": "도쿄증권거래소 적시 공시 시스템",
+  "SMH": "반도체 업종 ETF",
+  "FAQ": "자주 묻는 질문",
+  "ULF": "유니온툴의 드릴용 자사 윤활 코팅 이름",
+  "BGA": "칩 바닥에 납 볼을 격자로 붙이는 패키지 방식",
+  "DUC": "회사 설명자료의 드릴 제품 구분 이름(정의 미확인)"
+ },
+ "names": [
+  "OSG",
+  "NS툴",
+  "Wus Printed Circuit",
+  "Wus",
+  "TradingView",
+  "Quartr",
+  "Easyconomics",
+  "노무라증권",
+  "도카이도쿄증권",
+  "도카이도쿄",
+  "카부요호",
+  "피스코",
+  "토포인트",
+  "메이코",
+  "이비덴",
+  "아사히다이아몬드공업",
+  "딩타이",
+  "진저우",
+  "교세라",
+  "晃永",
+  "DZH"
+ ],
+ "narrative": {
+  "as_of": "2026-12-03",
+  "stage": "컨센서스",
+  "crowding": "낮음",
+  "summary": "AI 서버 기판은 층이 많고 소재가 단단해 드릴이 빨리 닳고 구멍도 많다 — 그래서 고급 PCB 드릴이 모자란다는 이야기다. 실적은 이를 따라왔다: 2026년 가이던스를 세 번 올려 영업이익이 전년의 2.2배(¥19.0B)가 된다. 그런데 주가는 6월 15일 종가 고점 ¥26,430에서 12월 3일 ¥11,700으로 56% 내려왔다. 이야기는 이미 알려졌고, 지금 시장이 묻는 것은 '이 이익률이 엔저와 AI 투자 정점이 만든 꼭대기인가'다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "의견 분포",
+      "강세 1",
+      "1명",
+      "12/3"
+     ],
+     [
+      "목표가",
+      "¥16,600",
+      "현재가 +41.9%",
+      "12/3"
+     ],
+     [
+      "12개월 선행 EPS",
+      "¥964.6",
+      "회사 2026년 예상 ¥743.17의 1.3배",
+      "12/3"
+     ],
+     [
+      "FY2026 경상이익 추정",
+      "¥20.35B",
+      "회사 예상 ¥19.8B 위",
+      "12/3"
+     ]
+    ],
+    "read": "커버하는 증권사가 한 곳뿐이다. 그 증권사는 강세를 유지하면서 목표가를 5월 ¥25,500 → 8월 ¥20,800 → 11월 ¥16,600으로 두 번 내렸다 — 이익 추정은 올리고 배수는 내린 셈이다. 11/20 보도 제목은 '미국 데이터센터 투자의 영향은 작다'였다(리포트 원문 미열람, 이유 미확인)"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "최대주주",
+      "㈱晃永 31.5%",
+      "2025년 말 35.3%",
+      "6/30"
+     ],
+     [
+      "기관 보유",
+      "19.9%",
+      "공개 시세 개요",
+      "12/3"
+     ],
+     [
+      "공모",
+      "207만 주 · ¥16,349",
+      "현재가는 공모가 −28%",
+      "4/14"
+     ]
+    ],
+    "read": "4월 공모(¥16,349)에 들어온 투자자는 지금 28% 손실 구간이다 — 반등 때 매물이 될 수 있다. 일본에는 분기 보유 공시가 없어 기관의 최근 매매는 미확인. 노무라증권 5% 초과 보고(5/21)는 공모 인수 관련으로 보이며 매수 의도로 읽지 않는다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "텔레그램 공개 채널",
+      "직접 언급 0건",
+      "17개 채널",
+      "12/3"
+     ],
+     [
+      "일 거래량",
+      "760일 평균 16만 주",
+      "12/3 24만 주",
+      "12/3"
+     ],
+     [
+      "커뮤니티 집계",
+      "수록 안 됨",
+      "-",
+      "12/3"
+     ]
+    ],
+    "read": "한국·영어권 커뮤니티에서는 거의 다루지 않는다. 일본 시황 매체가 5~6월 'PCB 관련주'로 묶어 다뤘고 11월에는 AI 관련주 조정 기사와 시기가 겹친다(종목 원인으로 적은 기사는 아님)"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "통기 세 번 상향·증배, 6월 뒤 하락 원인은 기사 없음",
+      "피스코·DZH",
+      "11월"
+     ]
+    ],
+    "read": "일본 매체는 실적 상향을 호재로 전했지만 8월에는 '재료 소진', 11월에는 +1%로 반응이 줄었다. 6월 고점 뒤 하락을 설명하는 종목 기사는 찾지 못했다(원인 미확인)"
+   }
+  },
+  "factors": [
+   {
+    "name": "AI 서버 고다층·패키지 기판",
+    "thesis": "층수가 늘고 저손실 소재가 단단해질수록 구멍 수와 드릴 마모가 늘어 고급 드릴 수요가 판 생산보다 빨리 는다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "PCB 드릴 판매 수량 2025 Q2 98 → 2026 Q2 130백만 개(+33%), 일본 국내 용도 중 반도체 패키지 54% → 59%",
+    "status": "강화",
+    "falsifier": "판매 수량이 전 분기 대비 감소(2027년 2월 기말 설명자료)",
+    "source": "https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+   },
+   {
+    "name": "고부가 믹스(ULF 코팅·롱 플루트)",
+    "thesis": "코팅 드릴 비중이 오르면 개당 단가와 이익률이 같이 오른다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "ULF 판매 수량 비중 FY2023 19.4% → 2026년 6월 36.9%, 매출총이익률 1Q 43.3% → 3Q 50.0%",
+    "status": "강화",
+    "falsifier": "ULF 비중 35% 미만 또는 매출총이익률 45% 미만",
+    "source": "https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+   },
+   {
+    "name": "증설이 곧 매출",
+    "thesis": "공급 부족이라 설비가 들어오는 만큼 팔린다 — 2028년까지 ¥37B를 넣는다",
+    "inputs": "매출 성장·자본 효율",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "2026년 설비투자 계획 ¥13.7B(전년 ¥5.7B), 건설가계정 ¥2.9B → ¥9.6B",
+    "status": "유지",
+    "falsifier": "재고(제품)가 2분기 연속 늘며 생산 > 판매",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf"
+   },
+   {
+    "name": "가격 개정",
+    "thesis": "인하 압력을 받던 품목에서 처음으로 값을 올렸다 — 공급 부족의 물증",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "3Q 결산단신에 '가격 개정' 첫 등장(폭 미공시)",
+    "status": "강화",
+    "falsifier": "기말 자료에서 가격 개정 언급이 사라지거나 인하로 바뀐다",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf"
+   },
+   {
+    "name": "반대: 이익률 정점·엔저 의존",
+    "thesis": "통기 상향 이유로 회사가 든 것은 엔저다. 3Q 영업이익률 36.8%는 157엔 환율과 풀가동이 겹친 값이고, 2022년 4분기에는 한 분기 만에 25.6% → 11.3%로 떨어졌다",
+    "inputs": "이익률·할인율",
+    "who": {
+     "sell": "약",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "주가 6/15 종가 고점 대비 −56%, 그사이 EPS 가이던스는 ¥504 → ¥743(+47%)",
+    "status": "유지",
+    "falsifier": "엔화가 150엔 아래로 가도 분기 영업이익률 30% 이상",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf"
+   },
+   {
+    "name": "반대: 중국 드릴 회사의 추격",
+    "thesis": "수량 기준으로는 중국 회사들이 더 크다는 조사 요약이 있고, AI 서버 기판 고객 다수가 중국·대만에 있다",
+    "inputs": "점유율·가격",
+    "who": {
+     "sell": "약",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "회사 추계 세계 약 30% vs 수량 기준 조사 요약(일본 기업 약 10%) — 기준이 달라 비교 불가",
+    "status": "유지",
+    "falsifier": "최대 고객(Wus) 매출 비중이 14.2%에서 유지·상승",
+    "source": "https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf"
+   }
+  ],
+  "lead": {
+   "summary": "유니온툴(6278)은 PCB에 구멍을 뚫는 초소경 드릴을 만드는 일본 회사다. PCB 드릴이 매출의 약 75%, 엔드밀이 14%다. 2026년 3Q 누적 매출 ¥43.3B(+55%)·영업이익 ¥13.6B(+105%)이고, 11/11 통기 가이던스를 매출 ¥60.2B·영업이익 ¥19.0B·EPS ¥743.17로 올렸다(올해 세 번째 상향). 순현금 ¥41.9B, 차입 없음",
+   "value_story": "Fwd 1Y P/E 12.1배(12개월 선행 EPS ¥964.6, 애널리스트 1명)로 동종 5곳 중앙값 19.7배보다 낮다. 시장은 3Q 영업이익률 36.8%를 엔저와 AI 투자 정점이 만든 꼭대기로 값 매긴다. 가치를 정하는 것은 ① 2027년 가이던스에서 영업이익률 30%대를 지키는지 ② 판매 수량이 분기마다 계속 느는지 ③ 2028년까지 넣는 설비 ¥37B가 매출로 돌아오는지다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 12.1배, 동종 5곳 중앙값 19.7배(OSG 17.7 · 아사히다이아몬드공업 20.2 · 메이코 19.7 · 이비덴 21.2 · 토포인트 17.4 — 공개 시세의 선행 EPS 기준)",
+    "eps": "TTM EPS ¥648.84 → 2026년 가이던스 ¥743.17 → 12개월 선행 ¥964.6. 3Q 순이익 연환산 EPS는 약 ¥934(계산)"
+   },
+   "why_excited": "2026년 2월 ¥12,000대에서 5월 1Q 결산 다음 날 상한가(+21.8%)를 거쳐 6월 15일 종가 ¥26,430까지 올랐다 — 'AI 서버 기판 드릴이 모자란다'는 이야기와 통기 상향이 겹쳤다. 그 뒤 8월 2Q 결산은 또 상향이었는데 다음 날 −9.5%(보도는 재료 소진), 11월 3Q 상향·증배에도 +1.3%에 그쳤고 11월 25일 종가 ¥9,220까지 빠졌다. 실적이 아니라 배수가 식었다 — 하락의 종목 고유 원인을 적은 보도는 찾지 못했다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "PCB 드릴",
+     "what": "기판에 구멍을 뚫는 초소경 초경 드릴·라우터",
+     "use": "AI 서버 고다층 기판·반도체 패키지 기판·차량 기판",
+     "money": "소모품 판매(개당 약 ¥80, 계산 참고치)",
+     "rev_share": 0.746,
+     "rev_share_prev": 0.723,
+     "mix_basis": "1H 2026 ¥20,183M ÷ ¥27,055M, FY2025 ¥29,026M ÷ ¥40,165M(2Q 설명자료 — 직전 값은 연간)",
+     "name_en": "PCB micro drill bit",
+     "what_en": "Ultra-fine tungsten carbide micro drill bit for printed circuit boards, with a spiral flute tip, a thin coated cutting section and a thicker cylindrical shank with a colored plastic ring",
+     "use_en": "a row of tiny carbide drill bits with colored rings standing in a tray next to a multilayer circuit board",
+     "bom": {
+      "as_of": "2026-12-03",
+      "items": [
+       {
+        "no": 1,
+        "part": "초경합금 봉재(드릴 몸체)",
+        "part_en": "tungsten carbide rod body",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "미공시",
+        "source": "유가증권보고서 사업 등의 위험 — 주원료는 텅스텐 초경합금 https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf"
+       },
+       {
+        "no": 2,
+        "part": "ULF 코팅층",
+        "part_en": "lubricant coating layer on the cutting tip",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "유니온툴 자사",
+        "source": "2Q 결산설명자료 — ULF 코팅 드릴 https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+       },
+       {
+        "no": 3,
+        "part": "섕크(자루)",
+        "part_en": "cylindrical shank",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "미공시",
+        "source": "제품 일반 구조(회사 공시에 세부 없음)"
+       },
+       {
+        "no": 4,
+        "part": "깊이 조절 링",
+        "part_en": "colored depth-setting ring",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "미공시",
+        "source": "제품 일반 구조(회사 공시에 세부 없음)"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "엔드밀",
+     "what": "금형·정밀 부품을 깎는 초경 엔드밀",
+     "use": "금형·전자 부품·자동차 부품 가공",
+     "money": "소모품 판매",
+     "rev_share": 0.141,
+     "rev_share_prev": 0.162,
+     "mix_basis": "1H 2026 ¥3,805M ÷ ¥27,055M, FY2025 ¥6,507M ÷ ¥40,165M",
+     "name_en": "carbide end mill",
+     "what_en": "Solid tungsten carbide end mill cutting tool with helical cutting edges and a coated tip",
+     "use_en": "a coated carbide end mill held in a machine spindle above a steel mold block"
+    },
+    {
+     "kind": "제품",
+     "name": "DUC 드릴",
+     "what": "회사 설명자료가 따로 묶는 드릴 제품군(정의 미확인)",
+     "use": "미확인",
+     "money": "소모품 판매",
+     "rev_share": 0.035,
+     "rev_share_prev": 0.046,
+     "mix_basis": "1H 2026 ¥951M ÷ ¥27,055M, FY2025 ¥1,867M ÷ ¥40,165M",
+     "name_en": "carbide drill",
+     "what_en": "Small solid carbide drill bit",
+     "use_en": "a small carbide drill bit"
+    },
+    {
+     "kind": "제품",
+     "name": "기타(전조 다이스·직선운동 제품·측정기)",
+     "what": "나사 전조 다이스, 크로스 롤러 가이드, 측정기 등",
+     "use": "나사 제조·정밀 기계",
+     "money": "제품 판매",
+     "rev_share": 0.078,
+     "rev_share_prev": 0.069,
+     "mix_basis": "1H 2026 ¥2,115M ÷ ¥27,055M, FY2025 ¥2,764M ÷ ¥40,165M",
+     "name_en": "thread rolling dies and linear guides",
+     "what_en": "Steel thread rolling dies and precision crossed roller linear guides",
+     "use_en": "steel rolling dies and a crossed roller guide rail on a workbench"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "최대 고객이 AI 서버 고다층 기판 회사(Wus, 14.2%)로 바뀌고 해외 매출 비중이 72.8% → 77.2%가 됐다. 분기 매출이 2023년 ¥6B대에서 ¥16B대로 올라섰다",
+     "evidence": "유가증권보고서 판매 실적·3Q 결산단신",
+     "drives": "both",
+     "status": "강화",
+     "falsifier": "분기 매출이 ¥14B 아래로 되돌아간다"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "ULF 코팅 드릴 판매 수량 비중 19.4%(FY2023) → 36.9%(2026년 6월), 8월부터 롱 플루트 드릴 증산 추가",
+     "evidence": "2Q 결산설명자료",
+     "drives": "revision",
+     "status": "강화",
+     "falsifier": "ULF 비중 35% 미만"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "AI 서버용 FC-BGA·고다층 메인보드용 코팅 드릴, 고종횡비 가공, 석영 유리 직물 기판 대비(연구개발 방향). 상용 매출 기여는 미공시",
+     "evidence": "유가증권보고서 연구개발 활동",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "신소재 기판에서 레이저 가공이 드릴을 대체"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(주문→출하 납기를 회사가 공시하지 않는다). 대신 증설 속도는 빨라졌다 — 5월에 '설비 가동이 순조로워 증설 계획을 앞당겼다'고 밝혔고 분기 생산 수량이 1년에 27% 늘었다",
+     "evidence": "5/13 수정 공시·2Q 설명자료",
+     "drives": "revision",
+     "status": "강화",
+     "falsifier": "분기 생산 수량이 2분기 연속 정체",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": [
+       {
+        "name": "PCB 드릴 동종(토포인트 등)",
+        "value": "미확인"
+       }
+      ],
+      "unit": "주",
+      "basis": "주문→출하 납기 미공시"
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "해당 없음 — 최근 3년 인수 없음",
+     "evidence": "결산단신·유가증권보고서",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    },
+    {
+     "lens": "재정정책",
+     "change": "해당 없음 — 아래 정책 칸 참조",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "드릴은 고객의 설비투자가 아니라 생산할 때마다 쓰는 운영비다 — 기판 생산량과 층수·구멍 수를 따라간다. AI 설비투자가 줄어도 이미 깔린 라인이 돌면 드릴은 팔리지만, 기판 생산이 줄면 바로 준다",
+     "evidence": "유가증권보고서(매출의 약 70%가 PCB 드릴)",
+     "drives": "both",
+     "status": "강화",
+     "falsifier": "기판 고객 가동률 하락(대만 PCB 수출 감소)",
+     "budgets": [
+      {
+       "business": "PCB 드릴",
+       "budget": "OPEX",
+       "line": "기판 회사의 제조 소모품비(드릴·라우터)",
+       "share": 0.746,
+       "driver": "기판 생산량 × 층수 × 구멍 수, 소재 경도",
+       "evidence": "2Q 설명자료 제품별 매출"
+      },
+      {
+       "business": "엔드밀",
+       "budget": "OPEX",
+       "line": "금형·부품 가공 회사의 공구비",
+       "share": 0.141,
+       "driver": "금형·부품 가공 물량",
+       "evidence": "2Q 설명자료"
+      },
+      {
+       "business": "기타(직선운동 제품·측정기)",
+       "budget": "CAPEX",
+       "line": "기계 회사의 설비 부품 구매",
+       "share": 0.078,
+       "driver": "기계 설비 투자",
+       "evidence": "2Q 설명자료"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(유니온툴을 겨냥한 미국 재정정책 미확인). 일본 지역미래투자촉진법 신청은 준비 단계로 지원 확정이 아니다",
+     "evidence": "10/16 공시",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "관련 논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "미국의 대중 관세·AI 서버 공급망 규제가 고객(중국·대만 기판 회사)의 생산지를 옮길 수 있다 — 유니온툴은 대만·중국·일본에 공장이 있어 따라갈 수는 있다(가설)",
+     "evidence": "미확인(정책 0단계 가설)",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "중국산 서버 기판 대미 수출 금지 수준의 규칙",
+     "house": {
+      "level": 1,
+      "why": "PCB 드릴을 겨냥한 행정명령·법안 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(회사를 겨냥한 미국·일본 법안 미확인)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "PCB 공급망 원산지 규제 법안 발의"
+    }
+   }
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "이익을 세 번 올린 회사가 56% 빠졌다 — 12개월 선행 P/E 12.1배에 순현금이 시가총액의 18%다",
+    "evidence": [
+     "영업이익 가이던스 ¥10.0B → ¥19.0B",
+     "순현금 ¥41.9B ÷ 시가총액 ¥228B"
+    ],
+    "falsifier": "2027년 영업이익 가이던스가 ¥19B 아래"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "판매 수량이 분기마다 늘고 가격 개정까지 나왔다 — 공급 부족은 2028년 증설 완료 전까지 이어진다",
+    "evidence": [
+     "판매 수량 98 → 130백만 개(+33%)",
+     "3Q 매출총이익률 50.0%"
+    ],
+    "falsifier": "판매 수량 전 분기 대비 감소"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "싸 보이는 근거가 애널리스트 1명의 EPS다. 회사 자신은 4분기 감속을 계획한다",
+    "evidence": [
+     "커버리지 1명",
+     "4Q 내재 영업이익 ¥5.4B < 3Q ¥6.0B"
+    ],
+    "falsifier": "4Q 영업이익 ¥6.0B 이상"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "3Q 이익률은 엔저 157엔과 풀가동의 산물이다 — 회사도 상향 이유로 환율만 들었다",
+    "evidence": [
+     "통기 상향 이유 = 엔저",
+     "2022년 4분기 영업이익률 25.6% → 11.3%"
+    ],
+    "falsifier": "엔화 150엔 아래에서도 영업이익률 30% 이상"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "수요가 뜨거운 꼭대기에서 ¥37B를 증설한다. 2028년에 설비가 다 들어올 때 수요가 식으면 감가상각만 남는다",
+    "evidence": [
+     "2026년 설비투자 ¥13.7B(전년의 2.4배)",
+     "감가상각 계획 ¥4.69B(2025년 ¥3.32B)"
+    ],
+    "falsifier": "2027년에도 판매 수량 증가율이 생산 증가율 이상"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "3Q 영업이익 ¥6.0B를 연환산하면 ¥24B다. 시가총액에서 순현금을 뺀 ¥186B는 그 7.8배다"
+     },
+     {
+      "seat": "Buy",
+      "text": "ULF 코팅 비중이 19%에서 37%로 올랐다. 수량과 믹스가 같이 오르는 구간이다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "12개월 선행 EPS ¥964.6은 한 증권사 값이고 그 증권사도 목표가를 두 번 내렸다"
+     },
+     {
+      "seat": "Sell",
+      "text": "11월 상향 공시가 든 이유는 환율이다. 계획 환율 154엔은 실적 157엔보다 낮다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "건설가계정이 ¥2.9B에서 ¥9.6B로 늘었다. 이 설비는 2027~2028년에 감가상각으로 돌아온다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "연환산 ¥24B는 3Q 이익률 36.8%가 이어진다는 가정이다. 회사 계획의 4분기는 32.1%다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "환율만으로 매출총이익률이 44%에서 50%로 가지 않는다. 가격 개정이 처음 나왔고 수량도 늘었다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "2025년 기준 달러 1엔에 영업이익 ¥47M이다. 매출이 1.5배가 된 지금은 더 크고, 150엔이면 연 ¥0.5B 안팎이 빠진다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "증설 자금 ¥32.4B는 4월 공모로 이미 받았고 차입이 없다. 수요가 식어도 재무가 흔들리지 않는다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "재무는 안 흔들려도 이익률은 흔들린다. 2023년 영업이익률은 14.9%였다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "회사 계획은 올해 세 번 다 낮았다. 2월 영업이익 ¥10.0B가 ¥19.0B가 됐다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "가격 개정의 폭과 대상은 공시되지 않았다. 유가증권보고서는 여전히 가격 인하 압력을 위험으로 적는다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "드릴은 고객의 설비투자가 아니라 생산 소모품이다. AI 투자가 줄어도 깔린 라인이 돌면 팔린다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "주가가 실적 상향에 반응하지 않기 시작했다. 8월 −9.5%, 11월 +1.3%다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "최대 고객 한 곳이 14.2%다. 그 고객이 중국 드릴 회사를 인증하면 물량과 가격이 같이 빠진다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "2027년 가이던스가 영업이익 ¥22B 이상이면 할인의 근거가 사라진다"
+     },
+     {
+      "seat": "Buy",
+      "text": "판매 수량과 매출총이익률 45% 이상이 유지되면 논리는 그대로다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "추정의 근거가 얇다는 점과 4분기 감속 계획은 2월 결산 전까지 풀리지 않는다"
+     },
+     {
+      "seat": "Sell",
+      "text": "엔화 방향이 이 회사 이익률의 절반을 정한다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "증설 완료 시점과 수요 정점이 겹칠 위험은 2028년까지 남는다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Buy",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "판매 수량 +33%·가격 개정·순현금 ¥41.9B 반박이 살아남았다. 반대로 선행 EPS가 애널리스트 1명 값이라는 점, 회사가 상향 이유로 엔저만 든 점, DCF 기준 업사이드 −2%도 살아남았다. 목표주가 업사이드 +16%에 손익비 2.7이라 규칙 등급을 위아래로 옮길 근거가 부족해 그대로 둔다",
+   "dissent": "Strong Sell 자리: 2028년까지 ¥37B 증설이 끝날 때 수요가 식으면 감가상각만 남는다 — 2022년 4분기에 한 분기 만에 이익률이 반 토막 났다"
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "PCB 드릴 판매 수량이 1년에 33% 늘었고 2028년까지 설비 ¥37B를 넣는다 — 매출은 2년 만에 ¥32.6B에서 ¥60.2B가 됐다. 반대 근거: 회사는 중기 매출 목표를 공표하지 않고 2023년에는 매출이 13% 줄었다",
+    "evidence": "https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM 영업이익률 28.3%, 세후 영업이익 ÷ 투하자본 약 14%로 자본비용을 넘는다. 설비·코팅을 직접 만든다 — 반대 근거: 2023년 ROE는 4%대였고 점유율 30%는 자사 추계다",
+    "evidence": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "2026년 설비투자 계획 ¥13.7B는 영업현금흐름 계획 ¥15.0B의 대부분이고 공모 자금 ¥32.4B도 전액 증설·연구개발에 쓴다 — 반대 근거: 증분 설비의 수익률은 아직 확인되지 않았다",
+    "evidence": "https://ssl4.eir-parts.net/doc/6278/tdnet/2787243/00.pdf"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "회장은 1979년 입사해 1996년부터 대표이고 가이던스를 매번 낮게 잡은 뒤 올렸다(올해 세 번). 배당 기준에 DOE 3%를 더했다 — 반대 근거: 고점 근처(¥16,349)에서 자기주식 207만 주를 처분했고 질의응답을 공개하지 않는다",
+    "evidence": "https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "가이던스 세 번 상향·가격 개정 첫 등장·새 공장 두 곳 발표로 변화의 방향은 위다 — 반대 근거: 회사 계획의 4분기 영업이익은 3분기보다 낮고 상향 이유는 엔저다",
+    "evidence": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배는 시가총액 약 ¥1.14T다. 매출 ¥120B·순이익률 25%(순이익 ¥30B)에 P/E 38배가 있어야 해 5년 안 경로로는 닫혀 있다",
+    "evidence": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf"
+   }
+  },
+  "dissent": {
+   "view": "change",
+   "why": "이익이 느는 방향은 맞지만 그 속도가 환율과 AI 투자 사이클에 묶여 있다 — 2022년 4분기처럼 한 분기 만에 꺾인 전력이 있다"
+  },
+  "hold": {
+   "kpis": [
+    "PCB 드릴 분기 판매 수량(전 분기 대비)",
+    "매출총이익률(45% 이상)",
+    "ULF 코팅 판매 수량 비중"
+   ],
+   "rule": "가격만 빠지고 판매 수량·매출총이익률이 살아 있으면 논리 유지, 수량이 2분기 연속 줄면 논리 훼손"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익은 올랐는데 가격은 반 토막",
+    "claim": "6월 고점 뒤 EPS 가이던스는 47% 올랐고 주가는 56% 내렸다 — 내려간 것은 전부 배수다",
+    "evidence": "EPS 가이던스 5월 ¥504.29 → 11월 ¥743.17, 주가 6/15 종가 ¥26,430 → 12/3 ¥11,700. 회사 예상 EPS 기준 P/E 52배 → 15.7배",
+    "variant": "시장은 3Q 이익률을 꼭대기로 본다. 저는 수량 증가(+33%)와 가격 개정이 환율과 별개로 남는 몫이라고 본다 — 다만 그 몫의 크기는 공시되지 않았다",
+    "proof": "2027년 2월 기말 설명자료의 환율 영향 분해와 2027년 영업이익 가이던스",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf"
+   },
+   {
+    "title": "드릴은 소모품이다",
+    "claim": "고객의 설비투자가 아니라 기판 생산량과 층수가 수요를 정한다 — AI 투자 증가율이 꺾여도 깔린 라인이 돌면 팔린다",
+    "evidence": "PCB 드릴 판매 수량 6개 분기 연속 증가(89 → 130백만 개), 일본 국내 용도 중 반도체 패키지 59%",
+    "variant": "가격은 AI 설비투자 정점 걱정을 장비주처럼 반영했다(11월 AI 관련주 조정과 시기가 겹친다). 소모품은 설비보다 늦게, 덜 꺾인다는 점이 반영되지 않았다고 본다 — 반대로 2022년 4분기에는 한 분기 만에 매출이 23% 줄었다",
+    "proof": "4분기·2027년 1분기 판매 수량(전 분기 대비)",
+    "source": "https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf"
+   },
+   {
+    "title": "증설은 자기 돈으로, 그러나 꼭대기에서",
+    "claim": "2028년까지 ¥37B 증설을 차입 없이 한다 — 공급 부족이 풀리는 시점이 곧 이익률 시험대다",
+    "evidence": "4월 공모 ¥32.4B, 순현금 ¥41.9B, 설비투자 2025년 ¥5.7B → 2026년 계획 ¥13.7B, 감가상각 ¥3.3B → ¥4.7B",
+    "variant": "컨센서스(1명)는 증설이 그대로 이익이 된다고 본다. 저는 2027년 6월 제6공장 준공 뒤 감가상각이 먼저 오고 매출이 뒤따르는 구간의 이익률 눌림을 기본 시나리오에 넣었다",
+    "proof": "2027년 가이던스의 감가상각 계획과 영업이익률",
+    "source": "https://ssl4.eir-parts.net/doc/6278/tdnet/2787243/00.pdf"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-04-06",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "자기주식 207만 주 처분 공모 결의(희석 우려)",
+    "reaction": "-5.6%"
+   },
+   {
+    "date": "2026-05-13",
+    "status": "완료",
+    "kind": "생성",
+    "event": "1Q 결산 — 통기 영업이익 ¥10.0B → ¥13.0B 상향",
+    "reaction": "+21.8%"
+   },
+   {
+    "date": "2026-06-15",
+    "status": "완료",
+    "kind": "생성",
+    "event": "종가 고점 ¥26,430 — PCB 관련주 강세",
+    "reaction": "고점"
+   },
+   {
+    "date": "2026-08-06",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "2Q 결산 — 통기 ¥16.8B로 또 상향했지만 재료 소진 반응",
+    "reaction": "-9.5%"
+   },
+   {
+    "date": "2026-11-11",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q 결산 — 통기 ¥19.0B·배당 ¥180으로 상향",
+    "reaction": "+1.3%"
+   },
+   {
+    "date": "2027-02-12(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "기말 결산·2027년 첫 가이던스·설명회",
+    "check": "4Q 영업이익 ¥5.4B 이상, 2027년 영업이익 가이던스 ¥20B 이상, 판매 수량 전 분기 대비 증가",
+    "then": "셋 다 맞으면 기본 이상, 가이던스가 ¥19B 아래면 약세 쪽(회사는 연초 가이던스를 낮게 잡아 온 점을 감안)"
+   },
+   {
+    "date": "2027-05(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "1Q 결산",
+    "check": "분기 매출총이익률 45% 이상",
+    "then": "45% 아래면 3Q 50%가 환율·일회성이었다는 뜻"
+   },
+   {
+    "date": "2027-06",
+    "status": "예정",
+    "kind": "생성",
+    "event": "나가오카 제6공장 준공 예정",
+    "check": "준공·가동 공시와 생산 수량",
+    "then": "가동 뒤 판매 수량이 따라 늘면 강세 쪽, 재고만 늘면 약세 쪽"
+   },
+   {
+    "date": "수시",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "엔/달러 환율·AI 서버 기판 고객의 생산 계획",
+    "check": "엔화 150엔 아래 정착, 대만 PCB 수출 감소",
+    "then": "둘 중 하나면 이익률 가정을 낮춘다"
+   }
+  ],
+  "trade": {
+   "watch": "11월 저점(종가 ¥9,220) 뒤 반등 구간은 실적이 아니라 배수만 빠진 자리다 — 다만 4월 공모가 ¥16,349 아래에 물린 물량이 위에 있다",
+   "confirm": "2027년 2월 가이던스에서 영업이익 ¥20B 이상과 판매 수량 증가",
+   "invalid": "판매 수량이 2분기 연속 줄거나 분기 영업이익률이 25% 아래",
+   "trim": "목표주가 근처는 Fwd 1Y P/E가 동종 중앙값에 가까워지는 자리다 — 그 위는 2027년 EPS가 ¥964.6을 넘는다는 물증이 필요하다",
+   "style": "결산 다음 날 +21.8%·−9.5%로 움직였고 11월에는 하루 ±7~10%가 여러 번 나왔다 — 변동이 크다. 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ }
+}

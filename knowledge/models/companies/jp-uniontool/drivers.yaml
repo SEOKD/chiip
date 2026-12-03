@@ -1,0 +1,109 @@
+auto: true
+id: jp-uniontool
+name: Union Tool
+ticker: '6278'
+unit: BJPY
+unit_usd: 6219911.0
+industry: electronics
+region_mix:
+  JP: 0.23
+  ASIA: 0.68
+  US: 0.045
+  EU: 0.045
+tax: 0.27
+horizon: 10
+as_of: '2026-12-03'
+market:
+  date: '2026-12-03'
+  price: 11700.0
+  shares: 0.019483
+  net_debt: -41.919
+  source: 가격 = TradingView 12/3 종가 ¥11,700(실측 일봉). 주식 = 발행 19,780,000주 − 자기주식 296,893주
+    = 19,483,107주(9/30, 3Q 결산단신 1쪽 주석). 현금 = 현금및예금 ¥41,323M + 유가증권(유동) ¥596M(9/30
+    재무상태표), 투자유가증권 ¥12,751M은 넣지 않았다. 차입금 과목 없음 https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf
+rev0: 60.2
+ic0: 80.265
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.16
+      end: 0.02
+      decay: 0.45
+    margin:
+      m0: 0.3156
+      target: 0.31
+      year_target: 2
+      lr: 0.22
+      lam: 0.4
+    s2c: 0.9
+  bull:
+    prob: 0.35
+    growth:
+      start: 0.224
+      end: 0.034999999999999996
+      decay: 0.5
+    margin:
+      m0: 0.3156
+      target: 0.3788
+      year_target: 2
+      lr: 0.22
+      lam: 0.25
+    s2c: 1.035
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.096
+      end: 0.024999999999999998
+      decay: 0.35
+    margin:
+      m0: 0.3156
+      target: 0.2412
+      year_target: 2
+      lr: 0.22
+      lam: 0.5
+    s2c: 0.765
+mc:
+  sigma_growth: 0.032
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [60.2, 60.2] (3Q 결산단신(2026-11-11) https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf
+    · 실적 예상·배당 예상 수정 공시 https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf)
+  growth: 컨센서스 없음 — 기본 10% 가정(약함) → 덮어쓰기 1년차 16.0%
+  margin: 출발 32% → 목표 31%(2년차, 덮어쓰기) → 장기 수렴 22%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.691 → 덮어쓰기 0.9
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.25, ''bull'': 0.35} — 다음 해 매출 성장 분포로 계산
+    — 약세 +12.8% 아래·강세 +19.2% 위 확률. 내부 관점(컨센서스 +16.0%, σ 9.0%: 추정 범위 없음 — 5% + 0.25
+    × |성장률|) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  overrides: 매출은 2026년 +50%(가이던스 ¥60.2B) 뒤 2027년 +16%로 본다 — PCB 드릴 판매 수량이 분기마다 약 7%
+    늘어 왔고(2025 Q2 98 → 2026 Q2 130백만 개) 나가오카 설비가 2028년까지 들어오지만, 환율 계획이 157엔에서 154엔으로
+    내려가고 2022~2023년 같은 조정이 올 수 있어 감속시킨다. 일본 회사라 장기 성장은 2%. 이익률은 3Q 36.8%와 TTM 28.3%
+    사이 31%를 2년 뒤 목표로, 장기는 2021~2025년 평균 영업이익률 약 20%에 고부가 믹스 몫을 더한 22%로 둔다. 매출/투하자본은
+    TTM 0.69(¥55.5B ÷ ¥80.3B)인데 2028년까지 설비 약 ¥37B가 더 들어가 증분 매출 대비 자본이 무겁다 — 0.9를 쓴다
+  shares: 완전 희석 = 기본 0.019483107(2026-09-30) + 옵션·RSU·워런트·전환 0.0000 — 3Q 결산단신 1쪽 잠재주식
+    조정 후 EPS 칸이 비어 있다(희석 증권 없음). 2026년 4~5월 자기주식
+notes:
+- 자동 생성(build_drivers) 2026-12-03 — 데이터 묶음 2026-12-03
+- '어닝콜 위험: 통기 상향 이유로 회사가 든 것은 엔저뿐이다 — 엔고로 돌면 반대로 작동'
+- '어닝콜 위험: 4분기 내재 영업이익 ¥5.4B는 3Q ¥6.0B보다 낮다(회사 계획 기준 감속)'
+- '어닝콜 위험: PCB 드릴에 가격 인하 압력이 있다고 유가증권보고서가 적는다'
+evidence:
+- '3Q 결산단신(2026-11-11): https://ssl4.eir-parts.net/doc/6278/tdnet/2911128/00.pdf'
+- '실적 예상·배당 예상 수정(2026-11-11): https://ssl4.eir-parts.net/doc/6278/tdnet/2911130/00.pdf'
+- '2Q 결산단신(2026-08-06): https://ssl4.eir-parts.net/doc/6278/tdnet/2864884/00.pdf'
+- '2Q 결산설명자료(2026-08-07): https://ssl4.eir-parts.net/doc/6278/ir_material_for_fiscal_ym/209923/00.pdf'
+- '1Q 결산단신(2026-05-13): https://ssl4.eir-parts.net/doc/6278/tdnet/2806788/00.pdf'
+- '2025년 12월기 결산단신(2026-02-12): https://ssl4.eir-parts.net/doc/6278/tdnet/2756784/00.pdf'
+- '유가증권보고서 2025년 12월기(2026-03-24): https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100XSU7/00.pdf'
+- '반기보고서 2026: https://ssl4.eir-parts.net/doc/6278/yuho_pdf/S100YUEM/00.pdf'
+- '새 공장 건설·용지 취득 공시(2026-10-16): https://ssl4.eir-parts.net/doc/6278/tdnet/2896184/00.pdf'
+- '자기주식 처분 결의·가격 결정·제3자 배정 확정(2026-04-06·04-14·05-15): https://ssl4.eir-parts.net/doc/6278/tdnet/2787243/00.pdf
+  · https://ssl4.eir-parts.net/doc/6278/tdnet/2791064/00.pdf · https://ssl4.eir-parts.net/doc/6278/tdnet/2816795/00.pdf'
+- '회사 IR FAQ(점유율 자사 추계): https://www.uniontool.co.jp/ir/faq.html'
+- '애널리스트 목표가·12개월 선행 EPS(2026-12-03, 1명): https://kabuyoho.jp/reportTarget?bcode=6278'
+- TradingView 실측 일봉 760거래일·종목 뉴스 제목(TSE:6278)
+- Easyconomics company_profile(yfinance 출처, 12/3) — 대상·동종 5곳 개요
+- '대체 원천: Fiscal.ai 미지원 종목이라 재무는 회사 결산단신, 추정은 카부요호·TradingView 종목 칸'
