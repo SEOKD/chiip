@@ -4137,56 +4137,9 @@
  "assets": {
   "unit": "$M",
   "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
-  "note_periods": [
-   "2021-12-31",
-   "2020-12-31"
-  ],
-  "ppe": [
-   {
-    "name": "유형자산 합계(항목 미분해)",
-    "kind": "other",
-    "gross": [
-     38.684,
-     1060.916
-    ],
-    "accum": [
-     null,
-     null
-    ],
-    "split": false
-   }
-  ],
-  "ppe_accum": [
-   0.421,
-   96.553
-  ],
-  "intangibles": [
-   {
-    "name": "영업권",
-    "kind": "goodwill",
-    "gross": [
-     257.137,
-     122.735
-    ],
-    "accum": [
-     0,
-     0
-    ],
-    "acquired": true
-   }
-  ],
-  "dep_annual": [
-   {
-    "year": 2021,
-    "dep": 47.915,
-    "amort": 0.0
-   },
-   {
-    "year": 2020,
-    "dep": 26.581,
-    "amort": 0.0
-   }
-  ],
+  "ppe": [],
+  "intangibles": [],
+  "dep_annual": [],
   "quarters": [
    {
     "q": "3Q24",
@@ -4256,7 +4209,8 @@
   "missing": [
    "분기 매출·영업이익 8분기",
    "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
-   "무형자산 항목(10-K 주석에서 모델이 채움)"
+   "무형자산 항목(10-K 주석에서 모델이 채움)",
+   "유형·무형자산 연말 항목표 — SEC 공시 데이터가 2020~2021년 값만 돌려줘 싣지 않았다(FY2025 10-K 주석 미대조)"
   ]
  },
  "people_pack": {
