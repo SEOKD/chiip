@@ -2,10 +2,10 @@
  "id": "jp-towa",
  "name": "TOWA",
  "ticker": "6315",
- "as_of": "2026-11-12",
+ "as_of": "2026-12-03",
  "unit": "BJPY",
  "currency_symbol": "¥",
- "unit_usd": 6261662.0,
+ "unit_usd": 6219911.0,
  "industry": "semicap",
  "industry_why": "반도체 후공정 장비(몰딩·싱귤레이션)가 매출의 76%(1H FY3/27 반도체 사업 ¥25.76B ÷ ¥33.71B)라 등록부 semicap(베타 1.40)을 쓴다. TradingView 1년 베타 2.14는 2026년 6~11월 −50% 급락 구간이 섞인 값이라 쓰지 않는다",
  "region_mix": {
@@ -18,13 +18,13 @@
  "main_metric": "eps",
  "main_metric_why": "흑자 회사이고 감가상각이 EBITDA의 약 26%(TTM ¥3.57B ÷ ¥13.68B)라 EPS가 주요 지표다. 회사 가이던스도 순이익·EPS(¥119.95)로 낸다",
  "profile": {
-  "price": 2317,
+  "price": 2614,
   "shares_basic": 0.075042248,
   "shares_date": "2026-09-30",
   "cash": 32.148,
   "debt": 19.06,
   "customer_deposits": 0.0,
-  "source": "가격 = TradingView 11/12 일봉 ¥2,317(장중 진행 봉). 주식 = 발행 75,167,951주 − 자기주식 125,703주 = 75,042,248주(9/30, 2Q 결산단신 — 자기주식에는 J-ESOP 신탁 보유분 포함). 현금·예금 ¥32,148M, 차입 = 단기 ¥14,000M + 1년 내 장기 ¥1,780M + 장기 ¥3,280M = ¥19,060M(9/30 중간 연결 재무상태표). 회사 정의 순현금(현금+정기예금−유이자부채) ¥13.08B"
+  "source": "가격 = TradingView 12/3 일봉 ¥2,614(오전장 진행 봉, 12:08 KST 조회 — 전일 종가 ¥2,461). 주식 = 발행 75,167,951주 − 자기주식 125,703주 = 75,042,248주(9/30, 2Q 결산단신 — 자기주식에는 J-ESOP 신탁 보유분 포함). 현금·예금 ¥32,148M, 차입 = 단기 ¥14,000M + 1년 내 장기 ¥1,780M + 장기 ¥3,280M = ¥19,060M(9/30 중간 연결 재무상태표). 회사 정의 순현금 ¥13.08B"
  },
  "dilution": {
   "potential_total": 0.0,
@@ -46,20 +46,20 @@
   "note": "TTM = 3Q·4Q FY3/26 + 1Q·2Q FY3/27. 매출 13.48+17.43+16.18+17.53 = ¥64.63B(TradingView ¥64.633B, 회사 분기 자료와 일치). 영업이익 1.19+3.23+2.21+3.47 = ¥10.10B(TradingView ¥10.111B). 투하자본 = 순자산 76.786 + 차입 19.060 − 현금 32.148(9/30). CAPEX = FY3/26 연간 ¥4.65B(TradingView, 분기 설비투자 ¥0.7~2.0B와 같은 수준). 감가상각 = EBITDA TTM 13.679 − 영업이익 10.111"
  },
  "peers_basis": "ntm",
- "peers_source": "TradingView 11/12. 후공정·패키징 장비 6곳. Fwd P/E = 종가 ÷ 다음 회계연도 EPS 컨센서스(TradingView earnings_per_share_forecast_next_fy — 일본 3월 결산사는 FY3/27). 성장 = 다음 FY 매출 컨센서스 ÷ TTM − 1. 외화는 11/12 환율(EUR ¥176.87·HKD ¥20.35·KRW ¥0.1200)로 엔 환산. TOWA 자신은 12개월 선행 EPS ¥143.5(카부요호 애널리스트 평균) 기준 — FY3/27 컨센서스 ¥116.84로 재면 19.8배",
+ "peers_source": "후공정·패키징 장비 6곳. Fwd P/E = 11/12 리포트의 다음 회계연도 EPS 컨센서스(TradingView 11/12)를 그대로 두고 주가만 12/3 오전(유럽 12/2 종가)으로 다시 잰 값 — TradingView가 12/3 현재 추정치 열을 주지 않아 EPS 컨센서스는 11/12 값이다(11/12 종가 대비 주가 변화율로 환산, 오차 ±2%). yfinance 선행 EPS는 기간 표기가 없고 시바우라 값이 비정상(선행 P/E 3.8배)이라 쓰지 않았다. TOWA 자신은 12개월 선행 EPS ¥151.2(카부요호 12/2) 기준",
  "peers": [
   {
    "ticker": "디스코",
    "key": "TSE:6146",
    "rev": 499.41,
    "ebit_margin": 0.444,
-   "mcap": 4917.6,
+   "mcap": 5067.1,
    "pb": 9.01,
    "debt": 0.0,
    "cash": 342.41,
    "ev_sales": 9.16,
    "growth": 0.142,
-   "pe_fwd": 27.7,
+   "pe_fwd": 28.5,
    "ev_ebitda_fwd": null
   },
   {
@@ -67,13 +67,13 @@
    "key": "TSE:7729",
    "rev": 182.17,
    "ebit_margin": 0.216,
-   "mcap": 530.5,
+   "mcap": 534.9,
    "pb": 2.85,
    "debt": 11.8,
    "cash": 69.22,
    "ev_sales": 2.6,
    "growth": 0.061,
-   "pe_fwd": 16.8,
+   "pe_fwd": 16.9,
    "ev_ebitda_fwd": null
   },
   {
@@ -81,13 +81,13 @@
    "key": "TSE:6590",
    "rev": 88.98,
    "ebit_margin": 0.155,
-   "mcap": 192.7,
+   "mcap": 184.0,
    "pb": 3.55,
    "debt": 8.565,
    "cash": 46.74,
    "ev_sales": 1.74,
    "growth": 0.236,
-   "pe_fwd": 13.1,
+   "pe_fwd": 12.5,
    "ev_ebitda_fwd": null
   },
   {
@@ -95,13 +95,13 @@
    "key": "EURONEXT:BESI",
    "rev": 177.2,
    "ebit_margin": 0.405,
-   "mcap": 2387.2,
+   "mcap": 2187.1,
    "pb": 30.4,
    "debt": 71.2,
    "cash": 118.6,
    "ev_sales": 13.21,
    "growth": 0.177,
-   "pe_fwd": 30.6,
+   "pe_fwd": 28.0,
    "ev_ebitda_fwd": null
   },
   {
@@ -109,13 +109,13 @@
    "key": "HKEX:522",
    "rev": 327.9,
    "ebit_margin": 0.091,
-   "mcap": 821.1,
+   "mcap": 787.0,
    "pb": 2.54,
    "debt": 80.5,
    "cash": 119.6,
    "ev_sales": 2.39,
    "growth": 0.218,
-   "pe_fwd": 22.5,
+   "pe_fwd": 21.6,
    "ev_ebitda_fwd": null
   },
   {
@@ -123,32 +123,27 @@
    "key": "KRX:042700",
    "rev": 66.17,
    "ebit_margin": 0.425,
-   "mcap": 1974.0,
+   "mcap": 1961.0,
    "pb": 25.0,
    "debt": 0.27,
    "cash": 10.63,
    "ev_sales": 29.7,
    "growth": 0.263,
-   "pe_fwd": 60.3,
+   "pe_fwd": 59.9,
    "ev_ebitda_fwd": null
   }
  ],
- "scenario_probs": {
-  "bear": 0.3,
-  "base": 0.5,
-  "bull": 0.2
- },
  "target_view": {
   "adj": 0,
   "why": "조정 없음"
  },
  "multiple_view": {
   "adj": -0.25,
-  "why": "동종 중앙값 25.1배는 하이브리드 본딩·HBM 본더 기대가 붙은 한미반도체(60배)·BESI(31배)·디스코(28배)가 끌어올린 값이다 — 이들은 영업이익률 40%대이고 TOWA는 16~20%다. 또 2023년 7~9월 한국 수주가 튄 뒤 꺾였고, 2026년 6월 종가 고점 ¥3,540에서 11월 6일 ¥1,785까지 −50% 빠진 이력이 있다. HBM 고객 다변화가 고객 발표로 확인되기 전에는 펀더멘털·해자·수주 가산분을 대부분 상쇄해 25% 낮춘다"
+  "why": "동종 중앙값 24.8배는 하이브리드 본딩·HBM 본더 기대가 붙은 한미반도체·BESI·디스코가 끌어올린 값이다 — 이들은 영업이익률 40%대이고 TOWA는 16~20%다. 또 2023년 7~9월 한국 수주가 튄 뒤 꺾였고, 2026년 6월 종가 고점 ¥3,540에서 11월 6일 ¥1,785까지 −50% 빠진 이력이 있다. HBM 고객 다변화가 고객 발표로 확인되기 전에는 펀더멘털·해자·수주 가산을 그대로 얹지 않고 4분의 1을 깎는다"
  },
  "next_event": {
-  "date": "2027-02-06",
-  "tag": "3Q FY3/27 결산 발표(예정, 전년 일정 기준 2월 초) — 10~12월 수주가 ¥25B를 지키는지"
+  "date": "2027-02-05",
+  "tag": "3Q FY3/27 결산 발표(예상 — 회사 IR 달력에 아직 없음, 전년은 2/6) — 10~12월 수주가 ¥25B를 지키는지"
  },
  "guidance": {
   "rev_fy0": [
@@ -166,24 +161,24 @@
   "next": {
    "period": "3Q27",
    "rev": 18640,
-   "rev_cons": 17460,
+   "rev_cons": 18471,
    "eps": 34.4,
    "unit": "¥M",
-   "note": "회사는 하반기 합계(매출 ¥37,280M·영업이익 ¥7,460M)만 밝혔다 — 3Q 값은 하반기 ÷ 2 근사. 분기 매출 컨센서스 ¥17,460M = FY3/27 컨센서스 ¥68,630M − 상반기 실적을 반으로 나눈 값. 분기 EPS 컨센서스 미확인"
+   "note": "회사는 하반기 합계(매출 ¥37,280M·영업이익 ¥7,460M)만 밝혔다 — 3Q 값은 하반기 ÷ 2 근사. 분기 매출 컨센서스 ¥18,471M = FY3/27 컨센서스 ¥70,652M − 상반기 실적을 반으로 나눈 값. 분기 EPS 컨센서스 미확인"
   }
  },
  "raw": {
-  "retrieved_at": "2026-11-12T13:20:00+09:00",
+  "retrieved_at": "2026-12-03T12:10:00+09:00",
   "fiscal_profile": {
    "companyKey": "TSE:6315",
-   "price": 2317,
-   "market_cap": 173.87,
+   "price": 2614,
+   "market_cap": 196.16,
    "total_cash": 32.148,
    "total_debt": 19.06,
    "shares_outstanding": 0.075042248,
-   "as_of": "2026-11-12",
+   "as_of": "2026-12-03",
    "balance_date": "2026-09-30",
-   "note": "Fiscal.ai는 TOWA를 다루지 않는다(TSE_6315·TYO_6315 'Company not found'). 원자료 개요는 yfinance(Easyconomics company_profile, market jp): 가격 ¥2,313·시가총액 ¥173.57B·현금 ¥32.15B·차입 ¥19.06B. TradingView 시가총액 ¥169.9B는 기준 주식 수가 다르다(자기주식·신탁 처리)",
+   "note": "Fiscal.ai는 TOWA를 다루지 않는다(TSE_6315 'Company not found', 12/3 재확인). 원자료 개요는 yfinance(Easyconomics company_profile, market jp, 12/3): 가격 ¥2,614·시가총액 ¥196.16B·현금 ¥32.15B·차입 ¥19.06B·발행주식 75,042,248주",
    "auditUrl": "https://www.tradingview.com/symbols/TSE-6315/"
   },
   "quarters_gaap": {
@@ -214,13 +209,13 @@
   "estimates_sales_m": {
    "2027Q1(실적)": 16180,
    "2027Q2(실적)": 17530,
-   "2027Q3": 17460,
-   "2027Q4": 17460
+   "2027Q3": 18471,
+   "2027Q4": 18471
   },
   "consensus_sources": {
-   "FY3/27": "카부요호 11/11: 매출 ¥68,630M·영업이익 ¥12,700M·경상 ¥12,675M·순이익 ¥9,097M(5명), 경상이익 컨센서스 4주 전 ¥12,177M → ¥12,675M(+4.1%) https://kabuyoho.jp/reportAnalyst?bcode=6315",
-   "NTM": "카부요호 12개월 선행 EPS ¥143.5(애널리스트 평균), 목표가 평균 ¥3,230, 강세 3·중립 2 https://kabuyoho.jp/reportTarget?bcode=6315",
-   "FY3/28": "컨센서스 미확인(공개 페이지에 없음). yfinance forward EPS ¥193.18은 기간 표기가 없어 쓰지 않는다"
+   "FY3/27": "카부요호 12/2: 매출 ¥70,652M·영업이익 ¥13,300M·경상 ¥13,116M·순이익 ¥9,317M. 경상이익 컨센서스 4주 전 ¥12,240M → 1주 전 ¥13,208M → ¥13,116M https://kabuyoho.jp/reportAnalyst?bcode=6315",
+   "NTM": "카부요호 12/2: 12개월 선행 EPS ¥151.2(11/11 ¥143.5), 목표가 평균 ¥3,188(11/11 ¥3,230), 강세 2·중립 2(4명 — 11/11 5명: 강세 3·중립 2) https://kabuyoho.jp/reportTarget?bcode=6315",
+   "FY3/28": "컨센서스 미확인(공개 페이지에 다음 해 행 없음, 12/3 재확인). yfinance forward EPS ¥193.18은 기간 표기가 없어 쓰지 않는다"
   },
   "sec_checks": {
    "note": "일본 상장사라 SEC 10-K·10-Q가 없다. R-20261031-01의 네 곳 대응: ① 구매 약정 — 결산단신에 없음, 콜에서 '모터·센서 장납기 부품 선행 발주'만 확인 ② 제한 현금 — 결산단신에 별도 표시 없음 ③ 10% 초과 고객 — 결산단신·설명자료에 없음(유가증권보고서 미열람, 미확인) ④ 정부 지원 — 확인된 것 없음"
@@ -236,27 +231,105 @@
   "rf_local": {
    "JP10Y": 0.02773,
    "as_of": "2026-11-12",
-   "source": "TradingView TVC:JP10Y"
+   "source": "TradingView TVC:JP10Y",
+   "note": "11/12 조회값 유지(12/3 재조회 안 함)"
   },
   "shares_cover_implied": 0.075042248,
-  "estimates_note": "단위 ¥백만. FY3/27 매출 컨센서스 ¥68,630M(카부요호 5명)에서 1·2Q 실적을 뺀 하반기 잔여 ¥34,920M을 3Q·4Q에 반씩 — 분기 컨센서스는 공개 자료에 없다"
+  "estimates_note": "단위 ¥백만. FY3/27 매출 컨센서스 ¥70,652M(카부요호 12/2)에서 1·2Q 실적을 뺀 하반기 잔여 ¥36,942M을 3Q·4Q에 반씩 — 분기 컨센서스는 공개 자료에 없다",
+  "peer_prices": {
+   "as_of": "2026-12-03 오전장(유럽은 12/2 종가)",
+   "now": {
+    "TSE:6146": 48810,
+    "TSE:7729": 13400,
+    "TSE:6590": 2794,
+    "EURONEXT:BESI": 144.8,
+    "HKEX:522": 97,
+    "KRX:042700": 180700
+   },
+   "at_1112_close": {
+    "TSE:6146": 47370,
+    "TSE:7729": 13290,
+    "TSE:6590": 2926,
+    "EURONEXT:BESI": 158.05,
+    "HKEX:522": 101.2,
+    "KRX:042700": 181900
+   },
+   "fx": {
+    "EURJPY": 174.071,
+    "HKDJPY": 20.5,
+    "KRWJPY": 0.121823,
+    "USDJPY": 160.774
+   },
+   "source": "TradingView 일봉·일괄 시세"
+  },
+  "shipment_regions_2q": {
+   "note": "출하지별 매출·수주(고객이 아니라 지역 묶음, 2Q 결산설명자료)",
+   "items": [
+    {
+     "name": "중국 OSAT·반도체 회사",
+     "alias": "출하지 중국",
+     "share": 0.47,
+     "prior": 0.35,
+     "basis": "회사 발표",
+     "buys": "몰딩·싱귤레이션 장비(파워·아날로그·범용 패키지)",
+     "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf",
+     "why": "2Q 출하지별 매출 ¥8.28B ÷ ¥17.53B. 1Q 34.6%(¥5.6B)에서 올랐다 — 개별 고객은 미공시"
+    },
+    {
+     "name": "한국 메모리 회사(HBM)",
+     "alias": "출하지 한국 · 'MUF 고객'",
+     "share": [
+      0.06,
+      0.12
+     ],
+     "prior": "미확인",
+     "basis": "추정",
+     "buys": "HBM용 컴프레션 몰딩(MR-MUF 공정)",
+     "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf",
+     "why": "2Q 한국 수주 ¥4.51B(1Q ¥1.38B). MR-MUF를 쓰는 HBM 회사를 SK하이닉스로 보는 것은 가설 — 회사는 고객 이름을 대지 않는다"
+    },
+    {
+     "name": "대만·그 밖의 아시아 OSAT",
+     "alias": "출하지 대만·마레이시아 외",
+     "share": [
+      0.25,
+      0.35
+     ],
+     "prior": "미확인",
+     "basis": "회사 발표",
+     "buys": "몰딩 장비·금형·서비스",
+     "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf",
+     "why": "2Q 그 밖의 아시아 수주 ¥10.12B — 매출 비중은 그림에서 읽은 범위"
+    },
+    {
+     "name": "일본 반도체 회사",
+     "alias": "출하지 일본",
+     "share": 0.11,
+     "prior": 0.12,
+     "basis": "회사 발표",
+     "buys": "몰딩 장비·의료 조립품",
+     "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf",
+     "why": "2Q 출하지 일본 약 11%(그림 판독)"
+    }
+   ]
+  }
  },
  "consensus": {
   "rev": {
-   "FY2027": 68.63
+   "FY2027": 70.652
   },
   "rev_basis": "gaap",
   "margin_basis": "gaap",
   "ebit_margin": {
-   "FY2027": 0.185
+   "FY2027": 0.1882
   },
-  "n_analysts": 5,
+  "n_analysts": 4,
   "revisions_90d": {
-   "ordinary_income_4w": 0.041
+   "ordinary_income_4w": 0.072
   },
   "quarters_est": {
-   "2027Q3": 17.46,
-   "2027Q4": 17.46
+   "2027Q3": 18.471,
+   "2027Q4": 18.471
   },
   "quarters_act": {
    "2026Q3": 13.48,
@@ -266,20 +339,20 @@
   },
   "eps_quarters_est": {},
   "ratings": {
-   "strong_buy": 3,
+   "strong_buy": 2,
    "buy": 0,
    "hold": 2,
    "sell": 0,
    "strong_sell": 0,
-   "as_of": "2026-11-11",
-   "source": "카부요호 5명: 강세 3·중립 2, 목표가 평균 ¥3,230(현재가 +39%). TradingView는 6명(강세 4·중립 2)"
+   "as_of": "2026-12-02",
+   "source": "카부요호 4명: 강세 2·중립 2, 목표가 평균 ¥3,188(12/3 오전 ¥2,614 대비 +22%). 11/11에는 5명(강세 3·중립 2)·¥3,230"
   },
-  "note": "Fiscal.ai·Zacks 미지원. 컨센서스는 카부요호(5명)·TradingView. FY3/27 컨센서스(매출 ¥68.6B·영업이익 ¥12.7B)는 11/6 회사 가이던스(¥71.0B·¥13.15B)보다 낮다 — 가이던스 상향을 아직 다 반영하지 않았다. 분기 발표 직전 컨센서스는 공개 자료로 얻지 못해 분기 서프라이즈 표는 비운다(기사 인용 1Q: 매출 ¥16.2B vs 컨센서스 ¥15.6B)",
+  "note": "Fiscal.ai·Zacks 미지원. 컨센서스는 카부요호(12/2). FY3/27 컨센서스(매출 ¥70.65B·영업이익 ¥13.30B·순이익 ¥9.32B)가 11/6 회사 가이던스(¥71.0B·¥13.15B·¥9.0B)의 이익을 넘어섰다 — 11/11에는 매출 ¥68.6B·영업이익 ¥12.7B로 가이던스 아래였다. 분기 발표 직전 컨센서스는 공개 자료로 얻지 못해 분기 서프라이즈 표는 비운다. 다음 해(FY3/28) 컨센서스는 공개 페이지에 없다",
   "surprise": [],
   "price_window": {
    "from": 1785,
-   "to": 2317,
-   "note": "2Q 발표일 11/6 종가 ¥1,785(TradingView 일봉) → 11/12 ¥2,317"
+   "to": 2614,
+   "note": "2Q 발표일 11/6 종가 ¥1,785(TradingView 일봉) → 12/3 오전 ¥2,614"
   }
  },
  "call": {
@@ -392,60 +465,16 @@
     "confidence": 0.3,
     "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf"
    }
-  ]
+  ],
+  "script": {
+   "kind": "전문",
+   "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf",
+   "date": "2026-11-06",
+   "via": "company"
+  }
  },
  "customers": {
-  "as_of": "2026-11-12",
-  "period": "1H FY3/27",
-  "summary": "회사는 고객 이름과 10% 초과 고객을 결산단신·설명자료에서 밝히지 않는다(유가증권보고서 미열람). 출하지는 중국이 매출의 47%(2Q)로 가장 크고, HBM용 MR-MUF 몰딩은 한국 메모리 고객이 쓰는 것으로 보이나 고객 이름 매핑은 가설이다",
-  "items": [
-   {
-    "name": "중국 OSAT·반도체 회사",
-    "alias": "출하지 중국",
-    "share": 0.47,
-    "prior": 0.35,
-    "basis": "회사 발표",
-    "buys": "몰딩·싱귤레이션 장비(파워·아날로그·범용 패키지)",
-    "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf",
-    "why": "2Q 출하지별 매출 ¥8.28B ÷ ¥17.53B. 1Q 34.6%(¥5.6B)에서 올랐다 — 개별 고객은 미공시"
-   },
-   {
-    "name": "한국 메모리 회사(HBM)",
-    "alias": "출하지 한국 · 'MUF 고객'",
-    "share": [
-     0.06,
-     0.12
-    ],
-    "prior": "미확인",
-    "basis": "추정",
-    "buys": "HBM용 컴프레션 몰딩(MR-MUF 공정)",
-    "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf",
-    "why": "2Q 한국 수주 ¥4.51B(1Q ¥1.38B). MR-MUF를 쓰는 HBM 회사를 SK하이닉스로 보는 것은 가설 — 회사는 고객 이름을 대지 않는다"
-   },
-   {
-    "name": "대만·그 밖의 아시아 OSAT",
-    "alias": "출하지 대만·마레이시아 외",
-    "share": [
-     0.25,
-     0.35
-    ],
-    "prior": "미확인",
-    "basis": "회사 발표",
-    "buys": "몰딩 장비·금형·서비스",
-    "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf",
-    "why": "2Q 그 밖의 아시아 수주 ¥10.12B — 매출 비중은 그림에서 읽은 범위"
-   },
-   {
-    "name": "일본 반도체 회사",
-    "alias": "출하지 일본",
-    "share": 0.11,
-    "prior": 0.12,
-    "basis": "회사 발표",
-    "buys": "몰딩 장비·의료 조립품",
-    "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf",
-    "why": "2Q 출하지 일본 약 11%(그림 판독)"
-   }
-  ]
+  "none": "회사는 고객 이름과 10% 초과 고객을 결산단신·설명자료에서 밝히지 않는다(유가증권보고서 미열람). 공개된 것은 출하지별 매출뿐이다 — 2Q 중국 47%·일본 약 11%, 나머지는 대만·한국·그 밖의 아시아. 출하지 묶음을 단일 고객으로 세지 않는다"
  },
  "margin": {
   "as_of": "2026-09-30",
@@ -622,7 +651,7 @@
   ]
  },
  "supply": {
-  "as_of": "2026-11-12",
+  "as_of": "2026-12-03",
   "summary": "내제 가공품·금형은 캐파가 있다고 회사가 말했다. 약한 고리는 모터·센서 같은 구매 부품 — 반도체 장비 업계 전체가 납기 지연을 겪는다(2Q 콜). 공급사 이름은 공시되지 않았다",
   "links": [
    {
@@ -723,31 +752,85 @@
    }
   ],
   "facilities": {
-   "count": 2,
-   "count_basis": "회사가 이름을 밝힌 생산 거점만 센다 — 본사(교토)와 중국 공장. 유가증권보고서 '설비의 상황'(국내·해외 공장 목록)은 이번 회차에 열지 못해 전체 수는 미확인",
-   "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_annual.pdf",
+   "count": 8,
+   "count_basis": "회사 거점 페이지에서 '생산 거점' 표시가 붙은 곳: 일본 5곳(이름 공개) + 해외 3개 지역(중국·한국·동남아시아 — 지역 단위 표시라 지역마다 1곳으로 센 최소치). 유가증권보고서 '설비의 상황'은 열지 못했다",
+   "source": "https://www.towajapan.co.jp/jp/network/ · https://www.towajapan.co.jp/jp/network/global/",
    "items": [
     {
      "name": "본사·공장",
-     "location": "일본 교토시 미나미구",
+     "location": "일본 교토",
      "owned": "미확인",
-     "use": "몰딩 장비·금형 설계·제조",
+     "use": "반도체 장비·공구 생산, 판매·교육·실험실 겸용",
      "capacity": "미확인",
      "capacity_basis": "시설별 캐파 미공시",
      "status": "가동"
     },
     {
-     "name": "중국 공장(蘇州)",
-     "location": "중국 장쑤성 쑤저우",
+     "name": "교토히가시 사업소",
+     "location": "일본 교토",
      "owned": "미확인",
-     "use": "몰딩 장비·싱귤레이션 블레이드 제조",
+     "use": "생산 거점(품목 표시 없음)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "규슈 사업소",
+     "location": "일본 사가",
+     "owned": "미확인",
+     "use": "생산 거점(품목 표시 없음)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "반딕(자회사)",
+     "location": "일본 야마나시",
+     "owned": "미확인",
+     "use": "의료기기 생산",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "TOWA 레이저프런트 본사·공장(자회사)",
+     "location": "일본 가나가와",
+     "owned": "미확인",
+     "use": "레이저 가공 장비 생산",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "중국 생산 거점",
+     "location": "중국(도시는 거점 페이지에 없음 — 2Q 콜은 중국 공장 부지 안 증설을 언급)",
+     "owned": "미확인",
+     "use": "생산·판매·서비스·교육·실험실",
      "capacity": "미확인",
      "capacity_basis": "시설별 캐파 미공시 — 부지 여유가 있어 증설 예정(2Q 콜)",
+     "status": "가동"
+    },
+    {
+     "name": "한국 생산 거점",
+     "location": "한국(도시는 거점 페이지에 없음)",
+     "owned": "미확인",
+     "use": "생산·판매·서비스·교육·실험실",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "동남아시아 생산 거점",
+     "location": "동남아시아(국가별 페이지 미열람 — 관련 회사로 말레이시아 법인이 올라 있다)",
+     "owned": "미확인",
+     "use": "생산·판매·서비스",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시",
      "status": "가동"
     }
    ]
   },
-  "sites_none": "이번 회차에 시설 좌표를 1차 자료로 확인하지 못해 위성 판독 등록을 하지 않았다 — 유가증권보고서 설비 항목 확인 뒤 등록"
+  "sites_none": "거점 페이지는 지역·도시 수준만 밝혀 시설 좌표를 1차 자료로 확인하지 못했다 — 유가증권보고서 설비 항목 확인 뒤 위성 판독 등록"
  },
  "pipeline": {
   "as_of": "2026-09-30",
@@ -831,19 +914,30 @@
   ]
  },
  "leaders": {
-  "as_of": "2026-11-12",
-  "summary": "대표이사 사장 미우라(三浦) 씨가 설명회 질의응답에 직접 답했다(전문 공개, 이름 전체·경력은 이번 회차 미대조). 경영진 정치·동문 연결은 공개 기록으로 확인하지 못했다",
+  "as_of": "2026-12-03",
+  "summary": "대표이사 회장 겸 최고경영책임자는 오카다 히로카즈, 사장 집행임원은 미우라 무네오다(회사 개요 이사 표). 취임 연도·경력은 회사 개요에 없다. 경영진의 정치·동문 연결은 공개 기록으로 확인하지 못했다",
   "people": [
    {
-    "name": "미우라(三浦) 대표이사 사장 — 이름 전체는 이번 회차 1차 미대조",
-    "role": "대표이사 사장",
+    "name": "오카다 히로카즈(岡田 博和)",
+    "role": "대표이사 회장(최고경영책임자)",
     "since": "미확인",
-    "profile": "2Q 결산설명회에서 수요·캐파·리드타임 질문에 답변",
+    "profile": "회사 개요 이사 표에 대표이사 회장·최고경영책임자로 기재",
     "business": "미확인",
     "political": "미확인",
     "alumni": "미확인",
     "social": "미확인",
-    "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf"
+    "source": "https://www.towajapan.co.jp/jp/company/about/"
+   },
+   {
+    "name": "미우라 무네오(三浦 宗男)",
+    "role": "이사 사장 집행임원(영업본부장 겸임 표기)",
+    "since": "미확인",
+    "profile": "2Q 결산설명회에서 수요·캐파·리드타임 질문에 직접 답변",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.towajapan.co.jp/jp/company/about/ · https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf"
    }
   ],
   "value": [
@@ -858,7 +952,40 @@
   ]
  },
  "sync": {
-  "none": "TOWA 매출은 고객 후공정 설비투자가 정한다. 이번 회차에 일본 반도체 제조장비 수출(HS 8486)과 SEMI 후공정 장비 지표를 config/trade_ppi.yaml로 연결하지 못했다 — 다음 회차"
+  "why": "TOWA 매출은 고객의 후공정 설비투자가 정한다 — 반도체 조립·패키징 장비 무역과 반도체 제조장비 물가가 같은 방향으로 움직이는지 본다. 상관은 인과가 아니다",
+  "indicators": [
+   {
+    "label": "미국 반도체 조립·패키징 장비 수입(HS 848640)",
+    "source": "hs",
+    "reporter": "us",
+    "flow": "import",
+    "hs": "848640",
+    "why": "몰딩·싱귤레이션은 HS 8486.40(조립·패키징 장비)에 든다 — 미국 후공정 투자의 대용"
+   },
+   {
+    "label": "EU 반도체 조립·패키징 장비 수입(HS 848640)",
+    "source": "hs",
+    "reporter": "eu",
+    "flow": "import",
+    "hs": "848640",
+    "why": "유럽 파워 반도체 후공정 투자의 대용"
+   },
+   {
+    "label": "일본 반도체 제조장비 PPI",
+    "source": "ppi",
+    "input": "semicap",
+    "country": "jp",
+    "why": "장비 판가 방향 — 회사는 부품값 상승을 판가로 흡수한다고 했다"
+   },
+   {
+    "label": "미국 반도체 제조장비 수입(HS 848620)",
+    "source": "hs",
+    "reporter": "us",
+    "flow": "import",
+    "hs": "848620",
+    "why": "전공정 포함 장비 투자 사이클의 대용(업종)"
+   }
+  ]
  },
  "pq": {
   "none": "회사가 장비 판매 대수·평균 단가를 공시하지 않는다. 가격 인상 언급(콜)은 있으나 수치가 없어 가격·물량 분해를 하지 않는다"
@@ -910,6 +1037,21 @@
    "date": "2026-11-09",
    "tag": "노무라증권 보유 5% 초과 대량보유 보고",
    "kind": "업종"
+  },
+  {
+   "date": "2026-11-17",
+   "tag": "2Q 반등 뒤 종가 저점 ¥2,047(11/11 ¥2,362에서 −13%, 원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-19",
+   "tag": "하루 +8.9%·거래량 756만 주(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "오전장 +6.2% — 일본 후공정 장비주 동반 상승(디스코 +5.3%·도쿄정밀 +6.5%)",
+   "kind": "업종"
   }
  ],
  "revision_events": [
@@ -941,7 +1083,10 @@
   "2Q 결산설명회 스피치·질의응답 전문: https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf",
   "FY3/26 결산 질의응답(2026-05-15): https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/05/2025FY_qa.pdf",
   "컨센서스(카부요호): https://kabuyoho.jp/reportAnalyst?bcode=6315",
-  "시세·동종(TradingView): https://www.tradingview.com/symbols/TSE-6315/"
+  "시세·동종(TradingView): https://www.tradingview.com/symbols/TSE-6315/",
+  "컨센서스·목표가(카부요호, 2026-12-02): https://kabuyoho.jp/reportTarget?bcode=6315 · https://kabuyoho.jp/reportAnalyst?bcode=6315",
+  "회사 거점(생산 거점 표시): https://www.towajapan.co.jp/jp/network/ · https://www.towajapan.co.jp/jp/network/global/",
+  "회사 개요(이사 표): https://www.towajapan.co.jp/jp/company/about/"
  ],
  "overrides": {
   "growth_base": {
@@ -959,14 +1104,14 @@
   "why": "매출은 FY3/27 +30.6%(가이던스)에서 FY3/28 +13%(사장 감 ¥80B)로 둔화한다고 보고 출발 성장 22%를 쓴다. 장비 회사라 장기 성장은 4%로 낮춘다. 이익률은 하반기 계획 20%와 TTM 15.6% 사이 19%를 2년 뒤 목표로. 매출/투하자본 TTM 1.0이지만 증분은 협력사 활용으로 가벼워 2.2"
  },
  "multiples_now": {
-  "pe_fwd": 16.1,
-  "pe_fwd2": 14.0,
-  "pe_fwd3": 12.5
+  "pe_fwd": 17.3,
+  "pe_fwd2": 15.0,
+  "pe_fwd3": 13.4
  },
  "forward": {
-  "as_of": "2026-11-11",
+  "as_of": "2026-12-02",
   "ntm": {
-   "eps": 143.5,
+   "eps": 151.2,
    "ebitda": 18.4,
    "ebit": 14.9,
    "revenue": 75.8,
@@ -974,11 +1119,11 @@
   },
   "horizons": {
    "2": {
-    "eps": 165.0,
+    "eps": 173.9,
     "ext": 1
    },
    "3": {
-    "eps": 185.0,
+    "eps": 194.9,
     "ext": 1
    }
   },
@@ -989,7 +1134,7 @@
   "src": {
    "pe_fwd": "street_news"
   },
-  "source": "NTM EPS ¥143.5 = 카부요호 12개월 선행 애널리스트 평균(11/11). NTM 매출 ¥75.8B = 하반기 가이던스 ¥37.3B + FY3/28 상반기 모델 추정 ¥38.5B, 영업이익 ¥14.9B(19.7%)·EBITDA ¥18.4B는 모델 추정. Fwd 2Y·3Y EPS는 FY3/28·29 컨센서스가 없어 사장 감(¥80B)과 이익률 20%로 모델 외삽(ext) — 근거가 약하다"
+  "source": "NTM EPS ¥151.2 = 카부요호 12개월 선행 애널리스트 평균(12/2, 11/11 ¥143.5). NTM 매출 ¥75.8B = 하반기 가이던스 ¥37.3B + FY3/28 상반기 모델 추정 ¥38.5B, 영업이익 ¥14.9B(19.7%)·EBITDA ¥18.4B는 모델 추정. Fwd 2Y·3Y EPS(¥173.9·¥194.9)는 FY3/28·29 컨센서스가 없어 11/12 리포트의 외삽 비율(+15%·+12%)을 그대로 적용(ext) — 근거가 약하다"
  },
  "history": {
   "pe_fwd": [],
@@ -1029,55 +1174,62 @@
   "SMH": "반도체 업종 ETF"
  },
  "names": [
-  "TOWA",
-  "디스코",
-  "도쿄정밀",
-  "시바우라메카트로닉스",
-  "BESI",
   "ASMPT",
-  "한미반도체",
+  "BESI",
+  "LMR",
   "SK하이닉스",
-  "삼성전자",
-  "마이크론",
-  "노무라증권",
-  "모건스탠리",
-  "SMBC닛코",
-  "카부요호",
   "SMBC",
   "SMBC닛코",
-  "LMR"
+  "TOWA",
+  "TOWA 레이저프런트",
+  "노무라증권",
+  "도쿄정밀",
+  "디스코",
+  "마이크론",
+  "모건스탠리",
+  "반딕",
+  "삼성전자",
+  "시바우라메카트로닉스",
+  "카부요호",
+  "한미반도체"
  ],
  "social": {
   "none": "Quantral 미수록"
  },
  "narrative": {
-  "as_of": "2026-11-12",
+  "as_of": "2026-12-03",
   "stage": "확산",
   "crowding": "낮음",
-  "summary": "AI 데이터센터가 HBM과 전원용 파워 반도체를 늘리고, 둘 다 컴프레션 몰딩을 써야 하니 TOWA 수주가 사상 최대로 간다는 이야기다. 2Q 수주 ¥33.0B(+126%)·잔고 ¥51.8B·통기 상향이 이를 숫자로 보여 줬다. 그런데 주가는 6월 종가 고점 ¥3,540에서 11월 6일 ¥1,785까지 반 토막이 났다 — 'HBM 발주가 한 번 튀고 끝난다'는 2023년의 기억이 할인을 만든다",
+  "summary": "AI 데이터센터가 HBM과 전원용 파워 반도체를 늘리고, 둘 다 컴프레션 몰딩을 써야 하니 TOWA 수주가 사상 최대로 간다는 이야기다. 2Q 수주 ¥33.0B(+126%)·잔고 ¥51.8B·통기 상향이 이를 숫자로 보여 줬고, 주가는 11월 6일 종가 ¥1,785에서 12월 3일 ¥2,614로 +46% 돌아왔다. 그래도 6월 종가 고점 ¥3,540보다 26% 아래다 — 'HBM 발주가 한 번 튀고 끝난다'는 2023년의 기억과 메모리 설비투자 축소 걱정이 할인을 만든다",
   "layers": {
    "sell_side": {
     "metrics": [
      [
       "의견 분포",
-      "강세 3·중립 2",
-      "5명",
-      "11/11"
+      "강세 2·중립 2",
+      "4명(11/11 5명)",
+      "12/2"
      ],
      [
       "목표가 평균",
-      "¥3,230",
-      "현재가 +39%",
-      "카부요호"
+      "¥3,188",
+      "현재가 +22%",
+      "12/2"
      ],
      [
       "FY3/27 영업이익 컨센서스",
-      "¥12.7B",
-      "가이던스 ¥13.15B 아래",
-      "11/11"
+      "¥13.30B",
+      "가이던스 ¥13.15B 위",
+      "12/2"
+     ],
+     [
+      "12개월 선행 EPS",
+      "¥151.2",
+      "11/11 ¥143.5",
+      "12/2"
      ]
     ],
-    "read": "컨센서스가 아직 11/6 가이던스를 다 따라오지 않았다 — 경상이익 컨센서스가 4주 동안 +4.1% 올랐다. 질의응답에는 모건스탠리·SMBC닛코 등이 하반기 이익률·HBM 대수·캐파를 물었다"
+    "read": "컨센서스가 11/6 가이던스를 따라잡고 이익은 넘어섰다 — 경상이익 컨센서스가 4주 동안 +7.2% 올랐다. 커버리지는 4명으로 얇다. 메모리 업종 전체로는 11월 말 투자자 심리가 매우 약세이고 설비투자 축소 시점을 묻는 분위기라는 IB 투자자 피드백이 있다(시장 기대의 증거)"
    },
    "buy_side": {
     "metrics": [
@@ -1106,9 +1258,9 @@
     "metrics": [
      [
       "텔레그램 공개 채널",
-      "언급 0건",
+      "TOWA 직접 언급 0건",
       "",
-      "11/12 조회"
+      "12/3 조회"
      ],
      [
       "일 거래량",
@@ -1224,19 +1376,34 @@
     },
     "drives": "multiple",
     "quant": "회사: 고객에게서 수요 감소 신호 없음, 높이 제한 완화로 MR-MUF 유지 움직임",
-    "status": "정황",
+    "status": "유지",
     "falsifier": "HBM 회사가 16단 이상에서 하이브리드 본딩 양산 채택 발표",
     "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf"
+   },
+   {
+    "name": "반대: 메모리 설비투자 축소 걱정",
+    "thesis": "메모리 현물 가격이 꺾이며 투자자들이 메모리 회사의 투자 축소 시점을 묻는다 — HBM 후공정 장비 발주가 다음 차례라는 걱정",
+    "inputs": "할인율",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "메모리 업종 투자자 심리 '매우 약세'(11월 말 IB 투자자 피드백) — TOWA 수주에는 아직 흔적 없음(2Q 한국 수주 ¥4.51B)",
+    "status": "유지",
+    "falsifier": "3Q 한국·그 밖의 아시아 수주가 2Q 수준 유지",
+    "source": "마스터 노션 자료(IB 리포트 2026-11-30 요지, 라이선스 — 외부 공유 금지)"
    }
   ],
   "lead": {
-   "summary": "TOWA(6315)는 교토의 반도체 후공정 장비 회사다. 칩을 수지로 감싸는 몰딩 장비가 매출의 72%, 금형·부품·서비스(TSS)가 17%다. 1H FY3/27 매출 ¥33.7B(+44%)·영업이익 ¥5.7B(+128%)이고, 11/6 통기 가이던스를 매출 ¥71.0B·영업이익 ¥13.15B·EPS ¥119.95로 올렸다. 2Q 수주 ¥33.0B는 분기 사상 최대, 9월 말 잔고는 ¥51.8B다. 주가는 11/12 ¥2,317, 시가총액 ¥173.9B(기본 주식 기준)",
-   "value_story": "Fwd 1Y P/E 16.1배(12개월 선행 EPS ¥143.5 컨센서스)로 후공정 장비 동종 6곳 중앙값 25.1배보다 크게 낮다. 시장은 HBM 발주가 덩어리로 왔다가 사라지는 사업으로 값을 매긴다. 가치를 정하는 것은 ① 3Q·4Q 수주가 ¥25B 이상을 이어 가는지 ② 하반기 영업이익률 20%가 실제로 나오는지 ③ FY3/28 매출이 사장 감 ¥80B에 닿는지다",
+   "summary": "TOWA(6315)는 교토의 반도체 후공정 장비 회사다. 칩을 수지로 감싸는 몰딩 장비가 매출의 72%, 금형·부품·서비스(TSS)가 17%다. 1H FY3/27 매출 ¥33.7B(+44%)·영업이익 ¥5.7B(+128%)이고, 11/6 통기 가이던스를 매출 ¥71.0B·영업이익 ¥13.15B·EPS ¥119.95로 올렸다. 2Q 수주 ¥33.0B는 분기 사상 최대, 9월 말 잔고는 ¥51.8B다. 주가는 12/3 오전 ¥2,614, 시가총액 ¥196.2B(기본 주식 기준)",
+   "value_story": "Fwd 1Y P/E 17.3배(12개월 선행 EPS ¥151.2 컨센서스)로 후공정 장비 동종 6곳 중앙값 24.8배보다 낮다. 시장은 HBM 발주가 덩어리로 왔다가 사라지는 사업으로 값을 매긴다. 가치를 정하는 것은 ① 3Q·4Q 수주가 ¥25B 이상을 이어 가는지 ② 하반기 영업이익률 20%가 실제로 나오는지 ③ FY3/28 매출이 사장 감 ¥80B에 닿는지다",
    "premium": {
-    "multiple": "Fwd 1Y P/E 16.1배, 동종 6곳 중앙값 25.1배(디스코 27.7·도쿄정밀 16.8·시바우라 13.1·BESI 30.6·ASMPT 22.5·한미반도체 60.3 — 동종은 다음 회계연도 컨센서스 기준)",
-    "eps": "TTM EPS ¥87.6 → FY3/27 가이던스 ¥119.95(+37%) → 12개월 선행 ¥143.5. 하반기만 보면 EPS 약 ¥69(가이던스 순이익 ¥9.0B − 상반기 ¥3.83B)"
+    "multiple": "Fwd 1Y P/E 17.3배, 동종 6곳 중앙값 24.8배(디스코 28.5 · 도쿄정밀 16.9 · 시바우라메카트로닉스 12.5 · BESI 28.0 · ASMPT 21.6 · 한미반도체 59.9 — 동종은 다음 회계연도 컨센서스 기준)",
+    "eps": "TTM EPS ¥87.6 → FY3/27 가이던스 ¥119.95(+37%) → 12개월 선행 ¥151.2. 하반기만 보면 EPS 약 ¥69(가이던스 순이익 ¥9.0B − 상반기 ¥3.83B)"
    },
-   "why_excited": "2026년 4~6월 HBM·AI 기대로 ¥2,100대에서 6월 22일 종가 ¥3,540까지 올랐다. 그 뒤 5월 결산 다음 날 −21%, 8월 1Q 결산 다음 날 −12%로 '수주가 이어지지 않는다'는 걱정이 커져 11월 6일 ¥1,785까지 빠졌다. 2Q 결산(수주 +126%·통기 상향) 다음 날 +17.7%로 반등했다 — 기대가 다시 붙는 초입이지만 고점 대비로는 아직 −35%다",
+   "why_excited": "2026년 4~6월 HBM·AI 기대로 ¥2,100대에서 6월 22일 종가 ¥3,540까지 올랐다. 그 뒤 5월 결산 다음 날 −21%, 8월 1Q 결산 다음 날 −12%로 '수주가 이어지지 않는다'는 걱정이 커져 11월 6일 ¥1,785까지 빠졌다. 2Q 결산(수주 +126%·통기 상향) 다음 날 +17.7%로 반등했고, 11월 17일 ¥2,047까지 눌린 뒤 12월 3일 ¥2,614로 다시 올랐다 — 기대가 다시 붙는 중이지만 고점 대비로는 아직 −26%다",
    "products": [
     {
      "kind": "제품",
@@ -1468,19 +1635,19 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "thesis": "사상 최대 수주·잔고에 Fwd 1Y P/E 16배 — 동종 중앙값 25배와의 차이가 너무 크다",
+    "thesis": "사상 최대 수주·잔고에 Fwd 1Y P/E 17.3배 — 동종 중앙값 24.8배와의 차이가 너무 크다",
     "evidence": [
      "2Q 수주 ¥33.0B(+126%)",
-     "Fwd 1Y P/E 16.1배 vs 동종 25.1배"
+     "Fwd 1Y P/E 17.3배 vs 동종 24.8배"
     ],
     "falsifier": "3Q 수주 ¥20B 미만"
    },
    {
     "seat": "Buy",
-    "thesis": "하반기 영업이익률 20% 계획은 잔고가 받친다 — 컨센서스가 아직 가이던스 아래다",
+    "thesis": "하반기 영업이익률 20% 계획은 잔고가 받친다 — 컨센서스 이익이 가이던스를 넘어섰다",
     "evidence": [
      "잔고 ¥51.8B = 9.6개월치",
-     "컨센서스 영업이익 ¥12.7B vs 가이던스 ¥13.15B"
+     "컨센서스 영업이익 ¥13.30B vs 가이던스 ¥13.15B"
     ],
     "falsifier": "3Q 영업이익률 17% 미만"
    },
@@ -1506,7 +1673,7 @@
     "seat": "Strong Sell",
     "thesis": "HBM 장비는 소수 고객·소수 대수다. 주가가 6개월 만에 반 토막 난 건 시장이 그 덩어리를 안다는 뜻이다",
     "evidence": [
-     "종가 고점 대비 −50%(11/6)",
+     "11/6 종가 고점 대비 −50%, 12/3에도 −26%",
      "HBM 장비 연 십수 대 → 20대 수준"
     ],
     "falsifier": "FY3/28 매출 가이던스 ¥80B 이상"
@@ -1544,7 +1711,7 @@
      {
       "seat": "Neutral",
       "to": "Strong Buy",
-      "text": "동종 중앙값 25배에는 한미반도체 60배·BESI 31배 같은 하이브리드 본딩 기대가 섞였다. 몰딩 회사에 그대로 적용하기 어렵다"
+      "text": "동종 중앙값 24.8배에는 한미반도체 60배·BESI 28배 같은 하이브리드 본딩 기대가 섞였다. 몰딩 회사에 그대로 적용하기 어렵다"
      },
      {
       "seat": "Buy",
@@ -1584,7 +1751,7 @@
      {
       "seat": "Sell",
       "to": "Strong Buy",
-      "text": "Fwd 1Y P/E 16배는 12개월 선행 EPS ¥143.5를 믿을 때다. FY3/28 컨센서스는 공개되지 않았다"
+      "text": "Fwd 1Y P/E 17.3배는 12개월 선행 EPS ¥151.2를 믿을 때다. FY3/28 컨센서스는 공개되지 않았다"
      },
      {
       "seat": "Buy",
@@ -1607,11 +1774,11 @@
      },
      {
       "seat": "Buy",
-      "text": "잔고와 컨센서스 갭이 리비전을 위로 이끈다"
+      "text": "잔고가 받치는 한 컨센서스 상향이 이어지지만, 남은 폭이 줄었다는 점은 인정한다"
      },
      {
       "seat": "Neutral",
-      "text": "지속성 확인 전에는 규칙 등급을 크게 옮길 근거가 약하다"
+      "text": "주가가 한 달 만에 +46% 올랐고 지속성 확인은 2월이다. 그래도 강세 폭이 약세 폭의 3배라 규칙 등급을 내릴 근거는 없다"
      },
      {
       "seat": "Sell",
@@ -1627,13 +1794,13 @@
   "final": {
    "rating": "Buy",
    "votes": {
-    "Strong Buy": "Strong Buy",
+    "Strong Buy": "Buy",
     "Buy": "Buy",
     "Neutral": "Buy",
     "Sell": "Neutral",
-    "Strong Sell": "Neutral"
+    "Strong Sell": "Sell"
    },
-   "reason": "잔고 ¥51.8B·2Q 영업이익률 19.8%·순현금 반박이 살아남았고, 고객 다변화가 회사 말뿐이라는 반박도 살아남았다. 규칙 등급을 출발점으로 둔다",
+   "reason": "잔고 ¥51.8B·2Q 영업이익률 19.8%·순현금 반박이 살아남았다. 주가가 11/6 종가에서 +46% 올라 목표주가까지 남은 폭은 줄었고, 고객 다변화가 회사 말뿐이라는 반박과 메모리 설비투자 축소 걱정도 살아남았다. 규칙 등급을 옮길 근거가 어느 쪽으로도 부족해 그대로 둔다",
    "dissent": "Strong Sell 자리: HBM 장비는 덩어리 발주라 수주 정점이 곧 주가 정점이다"
   }
  },
@@ -1819,5 +1986,149 @@
     "op": 3470000000.0
    }
   ]
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "회사 중기 계획은 FY3/33 매출 ¥100B로 FY3/27 가이던스 ¥71B에서 연 6% 안팎이라 5년 2배 경로가 아니다 — 반대 근거: 사장은 FY3/28 ¥80B 감과 수요가 더 늘면 ¥100B 조기 시나리오를 말했다",
+    "evidence": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "컴프레션 몰딩은 방열 수지 파워 반도체·HBM 몰디드 언더필에서 대체가 어렵고, TTM ROIC 11.5%는 저조한 두 분기가 섞인 값으로 2Q 영업이익률 19.8% 기준이면 더 높다 — 반대 근거: 점유율 수치 미공시, 사이클 저점 ROIC는 한 자릿수",
+    "evidence": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "설비 재투자율 14.7%·지속 가능 성장 1.7%로 이익을 높은 수익률로 다시 굴리는 구조가 아니다 — 캐파는 협력사 활용으로 늘린다고 했다(자산 가벼운 확장이라는 반대 근거)",
+    "evidence": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_annual.pdf"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "5월 가이던스(매출 ¥64B)를 11월에 ¥71B로 올리고 배당을 ¥20 → ¥30으로 높였으며, 설명회 질의응답 전문을 공개한다 — 반대 근거: 경영진 지분·보상 구조는 유가증권보고서를 열지 못해 대조하지 못했다",
+    "evidence": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_annual.pdf"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "2Q 수주 ¥33.0B(+126%)·잔고 ¥51.8B·통기 상향에 이어 경상이익 컨센서스가 4주 동안 +7.2% 올랐다 — 반대 근거: 2023년에도 한국 수주가 튄 뒤 꺾였다",
+    "evidence": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf · https://kabuyoho.jp/reportAnalyst?bcode=6315"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배는 시가총액 약 ¥980B로, 매출 ¥100B·순이익률 15%에 P/E 65배가 있어야 한다 — 회사 계획 안에서는 닫힌 경로다",
+    "evidence": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf"
+   }
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "장비 사이클 회사라 좋은 해의 이익을 높은 수익률로 재투자할 곳이 적다 — 복리보다 사이클 위치가 수익을 정한다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 수주(¥25B 이상)",
+    "수주잔고 전 분기 대비",
+    "분기 영업이익률(하반기 계획 20%)"
+   ],
+   "rule": "가격만 빠지고 수주·잔고가 살아 있으면 논리 유지, 수주가 ¥20B 아래로 꺾이면 논리 훼손"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "수주가 매출을 1년 앞서 깔았다",
+    "claim": "9월 말 잔고가 하반기 매출 계획을 넘어 FY3/28 상반기까지 덮는다",
+    "evidence": "2Q 수주 ¥33.0B(+126%), 잔고 ¥51.8B = 최근 12개월 매출의 9.6개월치, 하반기 매출 계획 ¥37.3B, 리드타임 6개월 → 1년 초과",
+    "variant": "컨센서스 FY3/27 매출 ¥70.65B는 가이던스 ¥71.0B 아래에 머문다 — 시장은 잔고의 매출 전환(부품 납기)을 아직 다 믿지 않는다",
+    "proof": "3Q 매출 ¥18B 이상·잔고 ¥50B 유지(2027년 2월)",
+    "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf"
+   },
+   {
+    "title": "이익률은 물량이 정한다",
+    "claim": "매출이 분기 ¥17B를 넘으면 고정비가 깔려 영업이익률이 20%에 닿는다",
+    "evidence": "영업이익률 1Q 13.7% → 2Q 19.8%, 하반기 계획 20%, 1H 판관비율 23.3% → 18.7%",
+    "variant": "Fwd 1Y P/E 17.3배는 동종 중앙값 24.8배보다 낮다 — 가격은 20%가 한 분기짜리라고 본다. 컨센서스 영업이익 ¥13.30B는 이제 가이던스 ¥13.15B를 넘었다",
+    "proof": "3Q 영업이익률 19% 이상",
+    "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation.pdf"
+   },
+   {
+    "title": "할인은 지속성에 붙어 있다",
+    "claim": "HBM 몰딩 발주가 한 고객의 덩어리인지, 여러 고객의 공장 증설인지가 배수를 가른다",
+    "evidence": "한국 수주 2Q ¥4.51B(1Q의 3.3배), 회사는 다른 HBM 고객 인증·미국계 포함 2027년 공장을 언급 — 고객 이름·계약은 미공시",
+    "variant": "메모리 투자자 심리는 11월 말 매우 약세이고 설비투자 축소 시점을 묻는 분위기다 — 시장은 HBM 후공정 발주가 꺾일 쪽에 무게를 둔다. 제 판단은 3Q 수주가 ¥25B를 넘으면 그 가정이 틀린다는 것이다",
+    "proof": "3Q 한국·그 밖의 아시아 수주, 메모리 회사 후공정 공장 장비 반입",
+    "source": "https://www.towajapan.co.jp/jp/wp-content/uploads/sites/2/2026/11/2026FY_secondquarter_presentation_speech_and_QA.pdf"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-05-11",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "FY3/26 결산·FY3/27 첫 가이던스(매출 ¥64.0B) — 기대 미달",
+    "reaction": "-21%"
+   },
+   {
+    "date": "2026-08-06",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "1Q 결산 — 영업이익률 13.7%, 'HBM 큰 발주는 당분간 없다'는 설명",
+    "reaction": "-12%"
+   },
+   {
+    "date": "2026-11-06",
+    "status": "완료",
+    "kind": "생성",
+    "event": "2Q 결산 — 수주 ¥33.0B(+126%)·통기 상향·배당 ¥30",
+    "reaction": "+18%"
+   },
+   {
+    "date": "2026-12-02",
+    "status": "완료",
+    "kind": "확인",
+    "event": "컨센서스 영업이익 ¥13.30B가 회사 가이던스 ¥13.15B를 넘어섬(4주 전 경상이익 대비 +7.2%)",
+    "reaction": "11/6 종가 대비 +46%"
+   },
+   {
+    "date": "2027-02 초(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "3Q FY3/27 결산",
+    "check": "10~12월 수주 ¥25B 이상·영업이익률 19% 이상·잔고 ¥50B 유지",
+    "then": "넘으면 기본 시나리오, 수주 ¥20B 아래면 약세 시나리오"
+   },
+   {
+    "date": "2027-04(목표)",
+    "status": "예정",
+    "kind": "생성",
+    "event": "신형 장비의 다른 메모리 고객 판매 시작",
+    "check": "회사가 판매 개시·고객 수를 밝히는지",
+    "then": "개시면 HBM 고객 다변화의 첫 물증 — 강세 쪽"
+   },
+   {
+    "date": "2027-05(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY3/27 결산·FY3/28 첫 가이던스",
+    "check": "FY3/28 매출 가이던스 ¥80B 이상",
+    "then": "¥80B 이상이면 강세 쪽, ¥75B 아래면 기본 아래"
+   },
+   {
+    "date": "수시",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "메모리 회사 설비투자 계획·대중 장비 수출통제",
+    "check": "HBM 후공정 투자 축소 발표 또는 몰딩 장비의 통제 품목 편입 여부",
+    "then": "어느 쪽이든 나오면 약세 시나리오"
+   }
+  ],
+  "trade": {
+   "watch": "2Q 반등 뒤 눌림 구간은 수주가 꺾이지 않았는데 가격만 빠진 자리다",
+   "confirm": "3Q 수주 ¥25B 이상과 영업이익률 19% 이상(2027년 2월)",
+   "invalid": "3Q 수주 ¥20B 미만 또는 잔고 2분기 연속 감소",
+   "trim": "목표주가 근처에서는 Fwd 1Y P/E가 동종 중앙값에 닿는다 — 그 위는 HBM 고객 다변화의 물증이 필요하다",
+   "style": "결산 다음 날 −21%·−12%·+18%로 움직인 종목이다 — 결산 전후 변동이 크다. 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
  }
 }
