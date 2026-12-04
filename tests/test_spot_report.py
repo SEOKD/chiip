@@ -24,15 +24,15 @@ class TestSpotReport(unittest.TestCase):
         self.assertFalse(st["dram"]["due"])                       # 두 지표 모두 지난 보고와 같다
         self.assertEqual(st["nand"]["updated"], ["DRAMeXchange"])  # 한쪽만 새로 와도 보고
 
-    def test_caption_names_both_sources(self):
+    def test_nand_caption_compact(self):   # 2026-12-04 마스터 지시 "NAND도 DRAM과 텔레그램 양식을 같게"
         summ = {"kind": "nand", "as_of": "2026-11-23", "dx_unit": "USD", "tf_name": "512Gb TLC 웨이퍼 현물 (달러)", "dx_name": "MLC 64Gb 칩 현물",
                 "trendforce": {"last": ["2026-11-16", 1865.0], "chg_1w": -4.36, "chg_1m": None},
                 "dramexchange": {"last": ["2026-11-23", 61.61], "chg_1w": 0.8, "chg_1m": -0.5}}
         c = S.caption(summ)
-        self.assertIn("TrendForce", c)
-        self.assertIn("DRAMeXchange", c)
+        self.assertIn("➡️512Gb TLC 웨이퍼 현물\n1주 -4.4%\n1개월 미확인", c)
+        self.assertIn("➡️MLC 64Gb 칩 현물\n1주 +0.8%\n1개월 -0.5%", c)
         self.assertNotIn("Badonions", c)
-        self.assertIn("1개월 미확인", c)
+        self.assertNotIn("$", c)
 
     def test_dram_caption_compact_from_dramexchange(self):   # 2026-12-04 마스터 지시 — DRAMeXchange 모듈 표, 이름·1주·1개월만
         summ = {"kind": "dram", "as_of": "2026-11-25", "dx_unit": "USD", "tf_name": S.SPEC["dram"]["tf_name"], "dx_name": S.SPEC["dram"]["dx_name"],

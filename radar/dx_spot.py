@@ -210,14 +210,14 @@ def _one(key, title, S, since, path=None):
 
 
 def caption(key, S):
-    title = next(v[2] for v in TABLES.values() if v[0] == key)
-    L = [f"■{title}", ""]
+    """간결 양식(2026-12-04 마스터 지시 "NAND Spot Price도 DRAM Spot Price와 텔레그램 양식을 같게") — 제목 줄, 품목마다 ➡️이름·1주·1개월"""
+    from spot_report import _chg, _pct
+    name = {"wafer": "NAND 웨이퍼 현물가 추이", "module": "DRAM 모듈 현물가 추이", "dram": "DRAM 칩 현물가 추이"}.get(key, key)
+    L = [f"[Chiip Spot] {name} — {max(p[-1][0] for _, p in S if p).isoformat()}"]
     for it, p in S:
-        d, v = p[-1]
-        prev = [q for q in p if q[0] < d]
-        chg = f" · 직전 대비 {v / prev[-1][1] - 1:+.1%}" if prev else ""
-        L.append(f"{it.replace('Wafer ', '')}  ${v:,.2f}{chg}")
-    L += ["", f"※ 자료: DRAMeXchange · Session Average · {S[0][1][-1][0].strftime('%m/%d')}"]
+        if p:
+            lab = f"{it.replace('Wafer ', '')} 웨이퍼 현물" if it.startswith("Wafer ") else f"{it} 현물"
+            L += ["", f"➡️{lab}", f"1주 {_pct(_chg(p, 7))}", f"1개월 {_pct(_chg(p, 30))}"]
     return "\n".join(L)
 
 

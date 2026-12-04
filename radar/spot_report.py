@@ -190,7 +190,7 @@ def _pct(v):
 def caption(summ, read=""):
     t, d = summ.get("trendforce"), summ.get("dramexchange")
     lines = [f"[Chiip Spot] {SPEC[summ['kind']]['title']} — {summ['as_of']}"]
-    if summ["kind"] == "dram":   # 간결 양식(2026-12-04 마스터 지시) — 품목마다 이름·1주·1개월만, 풀이 문단 없음
+    if summ["kind"] in ("dram", "nand"):   # 간결 양식(2026-12-04 마스터 지시, NAND도 같게) — 품목마다 이름·1주·1개월만, 풀이 문단 없음
         for x, name in ((t, summ["tf_name"].split(" (")[0]), (d, summ["dx_name"])):
             if x:
                 lines += ["", f"➡️{name}", f"1주 {_pct(x['chg_1w'])}", f"1개월 {_pct(x['chg_1m'])}"]
