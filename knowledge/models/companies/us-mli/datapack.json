@@ -1,0 +1,4060 @@
+{
+ "id": "us-mli",
+ "name": "Mueller Industries",
+ "ticker": "MLI",
+ "as_of": "2026-12-05",
+ "unit": "B$",
+ "industry": "electrical_equipment",
+ "industry_why": "구리관·피팅·황동봉·냉매 부품 제조 — 엔진 업종 분류에 금속 가공·건축 자재가 없어 산업재 제조(electrical_equipment)를 쓴다",
+ "region_mix": {
+  "US": 0.89,
+  "EU": 0.07,
+  "KR": 0.04
+ },
+ "region_why": "FY2025 10-K 지역별 매출(출하지 기준): 미국 78.6%·캐나다 8.3%·멕시코 1.8%를 북미로 묶어 US 89%, 영국 6.8%는 EU, 아시아·중동 4.5%는 KR로 근사",
+ "tax": 0.256,
+ "price_source": "Easyconomics 실측 일봉(yfinance 출처) 2026-12-04 종가",
+ "profile": {
+  "price": 53.22,
+  "shares_basic": 0.217974381,
+  "shares_date": "2026-09-26",
+  "cash": 1.480899,
+  "debt": 0.026521,
+  "source": "가격 = 2026-12-04 종가 $53.22(Easyconomics 실측 일봉·Fiscal.ai 종가 일치). 주식 수 217,974,381주(3Q 10-Q 표지, 2026-10-16 — 6/30 2대1 주식 분할 반영). 현금 $1,447.8M + 단기투자 $33.1M = $1,480.9M(9/26). 차입 = 장기차입 $5.2M + 운영 리스 부채 $21.3M(유동 $8.2M + 비유동 $13.1M) = $26.5M(9/26 10-Q)"
+ },
+ "dilution": {
+  "potential_total": 0.003129,
+  "date": "2026-09-26",
+  "source": "3Q26 희석 가중 주식 220,117천 주 − 기본 216,988천 주 = 주식 보상 3,129천 주(3Q 실적 보도자료 손익계산서). 전환사채·워런트 없음"
+ },
+ "financials": {
+  "rev_ttm": 5.001911,
+  "ebit_ttm": 1.075772,
+  "invested_capital": 2.08794,
+  "capex_ttm": 0.080587,
+  "da_ttm": 0.072086,
+  "sbc_ttm": 0.029743,
+  "rev_growth_ttm": 0.208,
+  "basis": "GAAP",
+  "acq_ttm": 0.135752,
+  "rnd_ttm": 0.0,
+  "note": "TTM = 4Q25 $962.4M + 1Q26 $1,193.0M + 2Q26 $1,427.9M + 3Q26 $1,418.6M = $5,001.9M, 영업이익 $172.0M + $312.2M + $310.0M + $281.6M = $1,075.8M(표준화 손익 = 10-Q, 1Q26 사업 매각 이익 $41.4M 포함). 투하자본 = 자기자본(비지배 포함) $3,542.3M + 장기차입 $5.2M + 리스 $21.3M − 현금·단기투자 $1,480.9M = $2,087.9M(9/26). CAPEX = FY25 $68.8M − 9개월25 $49.0M + 9개월26 $60.8M = $80.6M, 감가상각·상각 4개 분기 합 $72.1M, 주식 보상 FY25 $26.8M − 9개월25 $20.3M + 9개월26 $23.3M = $29.7M(현금흐름표). 인수 지출 TTM $135.8M(9개월26, 4Q25 없음). 연구개발비 항목 없음"
+ },
+ "leases": {
+  "liab": 0.021278,
+  "in_debt": true,
+  "source": "9/26 10-Q 운영 리스 부채 유동 $8.2M + 비유동 $13.1M"
+ },
+ "sbc_pct_rev": 0.006,
+ "sbc_why": "이익률 기준이 GAAP이라 주식 보상은 이미 비용에 들어 있다(매출의 0.6%)",
+ "main_metric": "eps",
+ "main_metric_why": "회사는 조정 지표나 EBITDA를 내지 않고 GAAP 순이익·희석 EPS로 실적을 말한다. 감가상각·상각은 선행 EBITDA의 7%에 그친다",
+ "guidance": {
+  "rev_fy0": null,
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "next": {
+   "period": "4Q26",
+   "rev": null,
+   "rev_cons": 1270.5,
+   "eps": null,
+   "eps_cons": 0.8,
+   "unit": "$M",
+   "basis": "회사는 숫자 가이던스를 내지 않는다. 컨센서스 4Q26 매출 $1,270.5M·EPS $0.80(2명, 10/21 기준)",
+   "note": "회사 숫자 가이던스 없음(8-K·10-Q) — 어닝콜도 열지 않는다"
+  },
+  "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000038/exhibit991q32026earningsre.htm"
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 5.31,
+   "FY2027": 5.4,
+   "FY2028": 5.55
+  },
+  "ebit_margin": {
+   "FY2026": 0.1992,
+   "FY2027": 0.2102,
+   "FY2028": 0.2171
+  },
+  "rev_low": {
+   "FY2026": 5.22,
+   "FY2027": 5.0,
+   "FY2028": 4.95
+  },
+  "rev_high": {
+   "FY2026": 5.4,
+   "FY2027": 5.8,
+   "FY2028": 6.15
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "eps": {
+   "FY2026": 4.01,
+   "FY2027": 4.031,
+   "FY2028": 4.302
+  },
+  "eps_low": {
+   "FY2026": 3.87,
+   "FY2027": 3.477,
+   "FY2028": 3.502
+  },
+  "eps_high": {
+   "FY2026": 4.164,
+   "FY2027": 4.59,
+   "FY2028": 5.094
+  },
+  "n_analysts": 2,
+  "quarters_est": {
+   "2026Q4": 1.270474,
+   "2027Q1": 1.33,
+   "2027Q2": 1.45,
+   "2027Q3": 1.408874,
+   "2027Q4": 1.211126,
+   "2028Q1": 1.340983,
+   "2028Q2": 1.525731,
+   "2028Q3": 1.447337,
+   "2028Q4": 1.235949
+  },
+  "quarters_act": {
+   "2025Q4": 0.962385,
+   "2026Q1": 1.193005,
+   "2026Q2": 1.427923,
+   "2026Q3": 1.418598
+  },
+  "eps_quarters_est": {
+   "2026Q4": 0.8,
+   "2027Q1": 1.004,
+   "2027Q2": 1.113,
+   "2027Q3": 1.031,
+   "2027Q4": 0.882,
+   "2028Q1": 1.038,
+   "2028Q2": 1.186,
+   "2028Q3": 1.124,
+   "2028Q4": 0.955
+  },
+  "source": "Fiscal.ai 자체 추정(Agentic Consensus, 2026-10-21 기준). 회사 가이던스 없음. manual_consensus.csv 미입력",
+  "note": "1순위 Fiscal.ai 자체 추정. EBIT 이익률 = Fiscal EBIT FY26 $1,057.7M ÷ 매출 $5,310M = 19.9%, FY27 $1,135M ÷ $5,400M = 21.0%, FY28 $1,205M ÷ $5,550M = 21.7%. Zacks 추정·리비전 이력 없음(커버리지 2명, 추정 이력 미수록). 목표가 평균 $78(76~80, 2명, 10/26). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-27",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 962.385,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-02-03"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-27",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.69,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-02-03"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-28",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 1193.005,
+    "est": 1100.0,
+    "est_src": "easyconomics",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-04-21"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-28",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 1.08,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-04-21"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-27",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 1427.923,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-07-21"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-27",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 1.13,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-07-21"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-26",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 1418.598,
+    "est": 1389.515,
+    "est_src": "fiscal:agentic_consensus",
+    "est_asof": "2026-09-30",
+    "basis": "gaap",
+    "earnings_date": "2026-10-20"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-26",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 1,
+    "est": 1.077,
+    "est_src": "fiscal:agentic_consensus",
+    "est_asof": "2026-09-30",
+    "basis": "gaap",
+    "earnings_date": "2026-10-20"
+   }
+  ],
+  "ratings": {
+   "strong_buy": 2,
+   "buy": 0,
+   "hold": 0,
+   "sell": 0,
+   "strong_sell": 0,
+   "as_of": "2026-10-26",
+   "source": "zacks",
+   "target_mean": 78,
+   "target_high": 80,
+   "target_low": 76
+  },
+  "revisions": {
+   "none": "분기 추정 이력 없음 — 커버리지 2명, 추정 변경 이력 미수록"
+  },
+  "price_window": {
+   "from": 60.82,
+   "to": 53.22,
+   "note": "3Q 실적 발표(10/20 개장 전) 전날 10/19 종가 → 12/4 종가"
+  }
+ },
+ "peers_basis": "ntm",
+ "peers_source": "ntm 동종 = 미국 상장 배관·유체 제어·건축용 금속 제품 6곳: Mueller Water Products(수도 밸브·소화전), Worthington Enterprises(건축·소비재 금속 제품), nVent Electric(전기 연결·냉각), A. O. Smith(온수기·보일러), Zurn Elkay Water Solutions(상업용 배관 제품), Watts Water Technologies(유체 제어·배관). 표준화 LTM 손익(9월 말 분기)·최근 분기 재무상태표·calculated_market_cap(2026-12-04)·forward 배수(company_ratios latest). 구리관 직접 경쟁사(Wieland·Cerro·Cambridge-Lee)는 비상장",
+ "peers": [
+  {
+   "ticker": "MWA",
+   "name": "Mueller Water Products",
+   "rev": 1.475,
+   "ebit_margin": 0.1972,
+   "mcap": 3.713,
+   "pb": 3.22,
+   "debt": 0.4538,
+   "cash": 0.566,
+   "ev_sales": 2.44,
+   "growth": 0.0317,
+   "goodwill": 0.0921,
+   "intangibles": 0.2997,
+   "pe_fwd": 15.02,
+   "ev_ebitda_fwd": 10.51,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 16.26,
+     "ev_ebitda_fwd": 10.3,
+     "pe_ttm": 18.9
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 18.09,
+     "ev_ebitda_fwd": 11.48,
+     "pe_ttm": 20.98
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 16.45,
+     "ev_ebitda_fwd": 10.54,
+     "pe_ttm": 18.32
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 12.91,
+     "ev_ebitda_fwd": 8.29,
+     "pe_ttm": 15.06
+    }
+   ],
+   "pe_fwd2": 13.97,
+   "ev_ebitda_fwd2": 9.84,
+   "pe_fwd3": 13.12,
+   "ev_ebitda_fwd3": 9.34,
+   "ntm_ebit_margin": 0.2302,
+   "ntm_growth": -0.0136,
+   "key": "NYSE_MWA"
+  },
+  {
+   "ticker": "WOR",
+   "name": "Worthington Enterprises",
+   "rev": 1.4215,
+   "ebit_margin": 0.0563,
+   "mcap": 2.892,
+   "pb": 2.76,
+   "debt": 0.3476,
+   "cash": 0.0551,
+   "ev_sales": 2.24,
+   "growth": 0.1844,
+   "goodwill": 0.4991,
+   "intangibles": 0.3172,
+   "pe_fwd": 16.22,
+   "ev_ebitda_fwd": 21.98,
+   "hist_q": [
+    {
+     "date": "2025-11-30",
+     "pe_ttm": 25.88
+    },
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 13.96,
+     "ev_ebitda_fwd": 8.61
+    },
+    {
+     "date": "2026-02-28",
+     "pe_ttm": 24.89
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 13.56,
+     "ev_ebitda_fwd": 8.48
+    },
+    {
+     "date": "2026-05-31",
+     "pe_ttm": 18.08
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 13.98,
+     "ev_ebitda_fwd": 9.03
+    },
+    {
+     "date": "2026-08-31",
+     "pe_ttm": 17.35
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 15.49,
+     "ev_ebitda_fwd": 9.74
+    }
+   ],
+   "pe_fwd2": 15.48,
+   "ev_ebitda_fwd2": 21.19,
+   "pe_fwd3": 13.6,
+   "ev_ebitda_fwd3": 18.5,
+   "ntm_ebit_margin": 0.1972,
+   "ntm_growth": 0.0638,
+   "key": "NYSE_WOR"
+  },
+  {
+   "ticker": "NVT",
+   "name": "nVent Electric",
+   "rev": 5.2949,
+   "ebit_margin": 0.178,
+   "mcap": 18.109,
+   "pb": 4.4,
+   "debt": 2.1814,
+   "cash": 1.1218,
+   "ev_sales": 3.62,
+   "growth": 0.4796,
+   "goodwill": 2.6761,
+   "intangibles": 1.7571,
+   "pe_fwd": 17.5,
+   "ev_ebitda_fwd": 12.03,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 25.19,
+     "ev_ebitda_fwd": 16.52,
+     "pe_ttm": 23.66
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 27.19,
+     "ev_ebitda_fwd": 17.61,
+     "pe_ttm": 39.3
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 32.14,
+     "ev_ebitda_fwd": 20.73,
+     "pe_ttm": 46.34
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 25.17,
+     "ev_ebitda_fwd": 16.59,
+     "pe_ttm": 38.64
+    }
+   ],
+   "pe_fwd2": 13.74,
+   "ev_ebitda_fwd2": 9.95,
+   "pe_fwd3": 11.85,
+   "ev_ebitda_fwd3": 8.79,
+   "ntm_ebit_margin": 0.2155,
+   "ntm_growth": 0.3225,
+   "key": "NYSE_NVT"
+  },
+  {
+   "ticker": "AOS",
+   "name": "A. O. Smith",
+   "rev": 3.8029,
+   "ebit_margin": 0.1757,
+   "mcap": 8.991,
+   "pb": 4.93,
+   "debt": 0.7148,
+   "cash": 0.2345,
+   "ev_sales": 2.49,
+   "growth": -0.0071,
+   "goodwill": 0.9139,
+   "intangibles": 0.5823,
+   "pe_fwd": 18.24,
+   "ev_ebitda_fwd": 14.44,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 16.27,
+     "ev_ebitda_fwd": 10.92,
+     "pe_ttm": 17.37
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 16.11,
+     "ev_ebitda_fwd": 10.41,
+     "pe_ttm": 17.54
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 15.83,
+     "ev_ebitda_fwd": 10.6,
+     "pe_ttm": 17.42
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 14.24,
+     "ev_ebitda_fwd": 9.39,
+     "pe_ttm": 15.7
+    }
+   ],
+   "pe_fwd2": 16.7,
+   "ev_ebitda_fwd2": 11.72,
+   "pe_fwd3": 15.5,
+   "ev_ebitda_fwd3": 11.18,
+   "ntm_ebit_margin": 0.1934,
+   "ntm_growth": -0.1073,
+   "key": "NYSE_AOS"
+  },
+  {
+   "ticker": "ZWS",
+   "name": "Zurn Elkay Water Solutions",
+   "rev": 1.8263,
+   "ebit_margin": 0.2207,
+   "mcap": 7.752,
+   "pb": 4.58,
+   "debt": 0.5325,
+   "cash": 0.3071,
+   "ev_sales": 4.37,
+   "growth": 0.1006,
+   "goodwill": 0.8486,
+   "intangibles": 0.835,
+   "pe_fwd": 23.25,
+   "ev_ebitda_fwd": 16.06,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 28.21,
+     "ev_ebitda_fwd": 17.06,
+     "pe_ttm": 40.43
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 26.22,
+     "ev_ebitda_fwd": 15.83,
+     "pe_ttm": 36.16
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 27.29,
+     "ev_ebitda_fwd": 16.8,
+     "pe_ttm": 31.19
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 24.39,
+     "ev_ebitda_fwd": 14.98,
+     "pe_ttm": 27.18
+    }
+   ],
+   "pe_fwd2": 21.19,
+   "ev_ebitda_fwd2": 14.92,
+   "pe_fwd3": 19.49,
+   "ev_ebitda_fwd3": 14.16,
+   "ntm_ebit_margin": 0.2394,
+   "ntm_growth": 0.0505,
+   "key": "NYSE_ZWS"
+  },
+  {
+   "ticker": "WTS",
+   "name": "Watts Water Technologies",
+   "rev": 2.7936,
+   "ebit_margin": 0.2117,
+   "mcap": 12.47,
+   "pb": 5.38,
+   "debt": 0.0982,
+   "cash": 0.4448,
+   "ev_sales": 4.34,
+   "growth": 0.1868,
+   "goodwill": 0.8591,
+   "intangibles": 0.2787,
+   "pe_fwd": 26.94,
+   "ev_ebitda_fwd": 18.69,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 24.45,
+     "ev_ebitda_fwd": 16.08,
+     "pe_ttm": 27.14
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 24.09,
+     "ev_ebitda_fwd": 15.56,
+     "pe_ttm": 26.26
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 31.11,
+     "ev_ebitda_fwd": 20.15,
+     "pe_ttm": 31.38
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 25.02,
+     "ev_ebitda_fwd": 16.49,
+     "pe_ttm": 26.82
+    }
+   ],
+   "pe_fwd2": 24.71,
+   "ev_ebitda_fwd2": 17.3,
+   "pe_fwd3": 23.71,
+   "ev_ebitda_fwd3": 16.62,
+   "ntm_ebit_margin": 0.2059,
+   "ntm_growth": 0.0681,
+   "key": "NYSE_WTS"
+  }
+ ],
+ "raw": {
+  "retrieved_at": "2026-12-05T06:40+09:00",
+  "fiscal_profile": {
+   "companyKey": "NYSE_MLI",
+   "terminalUrl": "https://fiscal.ai/company/NYSE-MLI",
+   "price": 53.22,
+   "market_cap": 11.6006,
+   "total_cash": 1.480899,
+   "total_debt": 0.026521,
+   "shares_outstanding": 0.217974381,
+   "as_of": "2026-12-04",
+   "balance_date": "2026-09-26",
+   "note": "시총 = 217,974,381주 × $53.22 = $11,600.6M(12/4 종가) = Fiscal.ai calculated_market_cap $11,600.6M. 차입에는 운영 리스 $21.3M 포함"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "4Q25": 0.962385,
+    "2026Q1": 1.193005,
+    "2026Q2": 1.427923,
+    "2026Q3": 1.418598
+   },
+   "op_income": {
+    "4Q25": 0.171997,
+    "2026Q1": 0.312228,
+    "2026Q2": 0.309974,
+    "2026Q3": 0.281573
+   },
+   "note": "Fiscal.ai 표준화 손익 = 3Q 실적 보도자료(3Q 매출 $1,418.6M·영업이익 $281.6M·희석 EPS $1.00)"
+  },
+  "balance_20260926": {
+   "cash": 1.447799,
+   "short_term_investments": 0.0331,
+   "receivables": 0.723993,
+   "inventories": 0.62139,
+   "equity": 3.542318,
+   "equity_parent": 3.511451,
+   "goodwill": 0.308325,
+   "intangibles": 0.342674,
+   "debt_lt": 0.005243,
+   "lease_current": 0.008181,
+   "lease_lt": 0.013097,
+   "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000038/exhibit991q32026earningsre.htm"
+  },
+  "estimates_sales_m": {
+   "2025Q4": 962.4,
+   "2026Q1": 1193.0,
+   "2026Q2": 1427.9,
+   "2026Q3": 1418.6,
+   "2026Q4": 1270.5,
+   "2027Q1": 1330.0,
+   "2027Q2": 1450.0,
+   "2027Q3": 1408.9,
+   "2027Q4": 1211.1
+  },
+  "estimates_sales_m_note": "Fiscal.ai 자체 추정(Agentic Consensus, 10/21)",
+  "sec": {
+   "cover_shares": 217974381,
+   "cover_date": "2026-10-16"
+  },
+  "shares_cover_implied": 0.217974381
+ },
+ "multiple_view": {
+  "adj": -0.1,
+  "why": "동종 중앙값에서 10% 낮춘다. ① 이익이 금속 가공 스프레드에 달려 있다 — 영업이익률이 2016~2019년 7% 안팎에서 2022년 이후 20~23%로 올랐고, 이 수준이 정상인지는 구리값이 내리는 구간을 한 번 거쳐야 확인된다(동종 6곳은 완제품 가격표로 파는 회사들이다). ② 어닝콜과 숫자 가이던스가 없고 커버리지가 2명이라 추정이 틀릴 때 고쳐 줄 정보가 적다. 순현금이 시가총액의 13%라는 점은 P/E에 잡히지 않는 반대 요인이라 할인 폭을 10%로 묶었다. 지금 이익률·성장 수준 자체는 펀더멘털 항목이 이미 세므로 여기에 넣지 않았다"
+ },
+ "moat": {
+  "summary": "해자는 기술이 아니라 '미국 안의 구리관 생산 규모와 도매 유통망'이다. 미국 구리관 국내 경쟁사는 두 곳이고 회사는 2024~2026년에 피팅(Elkhart)과 구리관(Bison) 업체를 더 샀다. 다만 플라스틱 배관과 알루미늄 열교환기가 대체재로 몫을 넓히고 있고, 점유율 숫자는 회사가 밝히지 않는다.",
+  "items": [
+   {
+    "kind": "미국 구리관 생산 규모와 과점 구조",
+    "verdict": "보통",
+    "claim": "미국 배관·냉동공조용 구리관은 국내 생산자가 대부분을 공급하고, 국내 경쟁사는 Cerro Flow Products와 Cambridge-Lee 두 곳이다. 회사는 이 시장의 선두라고 밝힌다.",
+    "evidence": "FY2025 10-K Item 1(국내 경쟁사 2곳·시장 선두 표현)·경영진 분석 절(미국 구리관·황동봉 소비는 여전히 미국 생산자가 주로 공급). Piping Systems 영업이익률 FY2025 28.5%($772.3M ÷ $2.71B), 3Q26 25.3%",
+    "quant": "Piping Systems 영업이익률 25.3%(3Q26) — 2019년 전사 7.9%의 3배",
+    "falsifier": "Piping Systems 영업이익률이 2개 분기 연속 20% 아래로 내려간다"
+   },
+   {
+    "kind": "도매 유통망과 넓은 제품군",
+    "verdict": "보통",
+    "claim": "구리관·피팅·라인세트·밸브·수도 부품을 한 번에 대는 자체 판매·물류망으로 배관·냉동 도매상을 묶는다. 단일 고객 의존이 없다.",
+    "evidence": "FY2025 10-K: 2023~2025년 매출 10% 초과 고객 없음, 미국·캐나다·멕시코·영국·한국·중동에 판매 사무소·물류 센터. Item 2에 유통 전용 시설 11곳",
+    "quant": "매출 10% 초과 고객 0곳(3년 연속)",
+    "falsifier": "10-K에 10% 초과 고객이 생기거나 유통 시설을 줄인다"
+   },
+   {
+    "kind": "무차입 재무와 현금 창출",
+    "verdict": "강함",
+    "claim": "차입 없이 구리값 급등기의 운전자본을 감당하고, 불황기에 경쟁사를 현금으로 살 수 있다.",
+    "evidence": "3Q26 10-Q: 현금·단기투자 $1.48B, 차입 $5.2M, 유동비율 4.4, 2023~2025년 이자 지급 0. 2024~2026년 인수 3건($747M)을 모두 보유 현금으로",
+    "quant": "TTM 영업현금 $770.2M, 순현금 $1.45B(시가총액의 13%)",
+    "falsifier": "순현금이 $0.5B 아래로 줄거나 차입 인수를 한다"
+   },
+   {
+    "kind": "대체재 위협",
+    "verdict": "약함",
+    "claim": "배관은 플라스틱, 공조·냉동은 알루미늄이 구리를 대체하고 있어 물량 기반이 줄 수 있다.",
+    "evidence": "FY2025 10-K 경영진 분석 절: 플라스틱이 소비에서 차지하는 몫이 늘고 있고 알루미늄 계열이 일부 공조·냉동 용도의 주된 대체 위협. FY2025 핵심 제품 물량 −$212.0M",
+    "quant": "FY2025 핵심 제품 물량 효과 −$212.0M(매출의 5.1%)",
+    "falsifier": "핵심 제품 물량이 연간 기준 증가로 돌아선다"
+   }
+  ]
+ },
+ "narrative": {
+  "as_of": "2026-12-05",
+  "stage": "태동",
+  "crowding": "낮음",
+  "summary": "주택 배관용 구리관 회사라는 오래된 인식 위에 '데이터센터 냉각·전력 인프라용 금속 가공사'라는 새 이야기가 막 붙기 시작했다. 커버리지 2명, 어닝콜 없음, 커뮤니티 언급 없음 — 이야기는 회사 보도자료 한 문단이 전부다.",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "애널리스트 의견",
+      "강력 매수 2",
+      "2명",
+      "2026-10-26"
+     ],
+     [
+      "목표가 평균",
+      "$78(76~80)",
+      "2명",
+      "2026-10-26"
+     ],
+     [
+      "FY2027 EPS 추정",
+      "$4.03(3.48~4.59)",
+      "2명",
+      "2026-10-21"
+     ]
+    ],
+    "read": "커버리지가 2명뿐이고 어닝콜이 없어 질문 초점을 알 수 없다. 목표가 평균은 현재가보다 47% 높지만 표본이 2명이다. IB 원자재 전망(2026-11-22)은 2027년 구리 평균을 $14,625/t로 종전보다 4.1% 낮추고 1분기 $13,000/t의 상반기 약세를 그린다 — 시장 기대의 증거일 뿐이다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "742곳, 유통 주식의 약 89%",
+      "3Q26 13F"
+     ],
+     [
+      "내부자 장내 거래(12개월)",
+      "매수 0건·매도 13건 $44.8M",
+      "Form 4"
+     ],
+     [
+      "자사주(9개월)",
+      "$278.3M·450만 주",
+      "3Q26 10-Q"
+     ]
+    ],
+    "read": "13F 증감은 6/30 주식 분할로 주식 수가 두 배가 돼 전 분기와 비교할 수 없다. CEO는 8/10~11에 34만 주($23.4M)를 평균 $68.78에 팔았고, 회사는 3분기에 $201.9M어치를 되샀다 — 내부자는 팔고 회사는 산 분기다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "최근 24시간·7일 언급 없음",
+      "2026-12-05"
+     ],
+     [
+      "레딧·텔레그램",
+      "언급 없음",
+      "2026-12-05"
+     ]
+    ],
+    "read": "리테일 화제가 없다. 집계에 잡힌 것은 내부자 매도 공시뿐이다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "주요 보도",
+      "3Q 실적 요약, 4분기 배당 결의",
+      "2026-10-20·11-06"
+     ],
+     [
+      "12/2 기사 제목",
+      "커버리지가 얇은 대형 산업재라는 소개",
+      "2026-12-02"
+     ]
+    ],
+    "read": "보도는 실적 숫자 전재가 대부분이다. 데이터센터 수요를 따로 다룬 기사는 확인하지 못했다"
+   }
+  },
+  "factors": [
+   {
+    "name": "데이터센터·상업용 공조 수요",
+    "thesis": "데이터센터 냉각 배관과 상업용 냉동공조가 주택 부진을 메우고 잔고를 늘린다",
+    "inputs": "성장",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "-"
+    },
+    "drives": "both",
+    "quant": "3Q 핵심 제품 물량 +$83.5M, Climate 매출 +12.8%, 세 부문 잔고 증가(금액 미공시)",
+    "status": "강화",
+    "falsifier": "핵심 제품 물량 증가가 2개 분기 연속 음수",
+    "source": "3Q26 8-K EX-99.1·10-Q"
+   },
+   {
+    "name": "넓어진 가공 스프레드의 지속",
+    "thesis": "2022년 이후 20%대 영업이익률은 일시가 아니라 미국 구리관 공급 구조가 바뀐 결과다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "-"
+    },
+    "drives": "multiple",
+    "quant": "영업이익률 FY2023 22.1%·FY2024 20.4%·FY2025 22.9%·TTM 21.5%",
+    "status": "약화",
+    "falsifier": "Piping Systems 영업이익률이 20% 아래로(3Q 25.3%)",
+    "source": "FY2025 10-K·3Q26 10-Q"
+   },
+   {
+    "name": "순현금과 자사주",
+    "thesis": "차입 없이 연 $700M 안팎의 잉여현금을 만들고 자사주로 주식 수를 줄인다",
+    "inputs": "현금흐름",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "-"
+    },
+    "drives": "revision",
+    "quant": "현금·단기투자 $1.48B, TTM 영업현금 $770.2M − 설비투자 $80.6M, 매입 승인 잔여 약 3,750만 주(2028-07까지)",
+    "status": "강화",
+    "falsifier": "분기 자사주 매입이 $50M 아래로 2개 분기 연속",
+    "source": "3Q26 10-Q"
+   },
+   {
+    "name": "전력 인프라용 전선(Nehring)",
+    "thesis": "유틸리티 송배전 투자로 전선·케이블 물량이 늘어난다",
+    "inputs": "성장",
+    "who": {
+     "sell": "약",
+     "buy": "약",
+     "retail": "-"
+    },
+    "drives": "revision",
+    "quant": "Industrial Metals 3Q 물량 +$90.0M, Nehring FY2025 매출 $428.8M·영업이익률 6.0%",
+    "status": "유지",
+    "falsifier": "Nehring 영업권 손상 또는 부문 매출총이익률 10% 아래",
+    "source": "FY2025 10-K 주석 2·3Q26 10-Q"
+   },
+   {
+    "name": "반대 — 구리값 정점과 이익률 되돌림",
+    "thesis": "매출 증가는 구리값 전가이고 이익은 늘지 않았다. 구리값이 내리면 매출·재고 평가·스프레드가 함께 줄고, 이익률은 2019년 이전 한 자릿수 쪽으로 돌아갈 수 있다",
+    "inputs": "위험",
+    "who": {
+     "sell": "약",
+     "buy": "강",
+     "retail": "-"
+    },
+    "drives": "both",
+    "quant": "9개월 매출 증가 $823.4M 중 가격 $627.3M, 3Q 매출총이익률 25.5%(전년 31.5%), 2016~2019년 영업이익률 6.7~7.9%",
+    "status": "강화",
+    "falsifier": "구리값이 10% 넘게 내린 분기에 매출총이익 금액이 전년보다 늘어난다",
+    "source": "3Q26 10-Q·분기 손익 44개"
+   }
+  ],
+  "lead": {
+   "summary": "**Mueller Industries는 미국 배관·냉동공조용 구리관 시장의 선두 업체인데 Fwd 1Y P/E 13.5배로 배관·유체 제어 동종 6곳 중앙값 17.9배보다 25% 낮다.** 3Q26 매출은 $1.42B(+32%)였지만 영업이익은 $281.6M(+2%)에 그쳤다 — 매출 증가의 대부분이 구리값(+34%)을 판매가에 넘긴 몫이라 이익률은 25.6%에서 19.8%로 내려갔다. 현금·단기투자가 $1.48B로 시가총액의 13%이고 차입은 사실상 없다.",
+   "value_story": "이 회사의 값은 ① 구리값이 오르내려도 톤당 가공 스프레드가 지켜지는지 ② 데이터센터·상업용 공조 수요가 주택 부진을 메우는 폭 ③ 연 $700M 안팎의 잉여현금을 자사주와 인수에 어떻게 쓰는지로 정해진다. 2022년 이후 영업이익률 20%대가 새 정상인지, 2016~2019년의 7% 안팎로 돌아갈 정점인지가 배수를 가른다.",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 13.5배 — 동종 중앙 17.9배보다 25% 낮다. 추정 이력이 없어 자기 과거 선행 배수 레인지는 계산하지 못했다. 현금을 뺀 주가 기준으로는 약 11.8배다(계산).",
+    "eps": "컨센서스 EPS는 FY2026 $4.01 → FY2027 $4.03 → FY2028 $4.30으로 사실상 평탄하다(2명). 3Q EPS $1.00은 발표 전 추정 $1.08을 밑돌았다."
+   },
+   "why_excited": "2021~2022년 구리값 급등과 주택 호황 때 영업이익률이 7% 안팎에서 22%로 뛰었고, 그 뒤 주택이 식었는데도 이익률이 20%대를 지키자 '스프레드가 구조적으로 넓어졌다'는 해석이 붙었다. 2026년 5월 종가 고점 $70.42까지 올랐다가, 3Q에 이익률이 19.8%로 내려오고 구리·비철주가 11월에 급락하면서 고점 대비 24% 낮은 $53.22가 됐다. 최근 1년 내부자는 장내에서 사지 않고 $44.8M을 팔았다.",
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "주택 배관용 구리관 회사에서 전선·케이블(Nehring, 2024년)과 산업용 구리관(Bison, 2026년)을 더해 전력 인프라·데이터센터·상업용 공조 쪽 매출을 키우고 있다. Industrial Metals 매출 비중은 3Q25 22.8%에서 3Q26 28.4%가 됐다(부문 매출 합 기준).",
+     "evidence": "3Q26 10-Q 부문 매출 — Industrial Metals $409.4M(전년 $248.9M)",
+     "drives": "multiple",
+     "status": "진행 중",
+     "falsifier": "Industrial Metals 물량 증가가 2개 분기 연속 음수로 돌아선다"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "해당 없음(반대 방향이다) — 이익률이 낮은 Industrial Metals(3Q 영업이익률 8.2%)가 가장 빨리 커져 전사 이익률을 끌어내린다. Climate(32.4%)는 이익률이 높지만 매출의 10%다.",
+     "evidence": "3Q26 10-Q 부문 영업이익",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "Industrial Metals 매출총이익률이 15%를 다시 넘는다(3Q 11.8%)"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "해당 없음(특허·연구개발 의존이 낮다 — 10-K는 특허에 실질적으로 의존하지 않고 연구개발비도 중요하지 않다고 밝힌다)",
+     "evidence": "FY2025 10-K Item 1",
+     "drives": "",
+     "status": "",
+     "falsifier": ""
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(납품 리드타임 수치 미공시 — 도매상에 재고로 파는 단납기 사업이고 10-K는 Piping·Climate 수주잔고가 유의하지 않다고 적는다)",
+     "evidence": "FY2025 10-K Item 1",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "잔고 금액을 공시하기 시작하고 그 값이 줄어든다",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": {}
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "2024년 Nehring($569.2M)·Elkhart($38.2M), 2026년 3월 Bison($139.6M)을 모두 보유 현금으로 샀고, 2026년 1월 Sherwood Valve를 $57.0M에 팔았다. Nehring은 FY2025 매출 $428.8M에 영업이익 $25.9M(이익률 6.0%)으로 아직 전사 평균을 크게 밑돈다.",
+     "evidence": "FY2025 10-K 주석 2·3Q26 10-Q 주석 3",
+     "drives": "both",
+     "status": "진행 중",
+     "falsifier": "Nehring 영업권($146.1M) 손상 — 회사는 2025년 4분기에 이 단위만 정량 손상 검사를 했다"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "세 부문 모두 고객의 건설·설비 투자(CAPEX)에서 돈이 나오지만 수리·교체 수요(OPEX 성격)가 섞여 있다. 비중은 공시가 없다.",
+     "evidence": "FY2025 10-K — 신규 주택·상업용 건축과 수리·리모델링이 수요를 정한다",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "미국 민간 비주거 건설 지출이 2개 분기 연속 줄어든다",
+     "budgets": [
+      {
+       "business": "Piping Systems",
+       "budget": "혼합",
+       "line": "주택·상업용 건축의 배관·공조 설치와 수리·교체",
+       "share": 0.617,
+       "driver": "주택 착공·상업용 건축·데이터센터 냉각 배관",
+       "evidence": "3Q26 10-Q — 수리·교체 몫 미확인"
+      },
+      {
+       "business": "Industrial Metals",
+       "budget": "CAPEX",
+       "line": "전력망·통신 설비 투자와 제조업 부품 조달",
+       "share": 0.284,
+       "driver": "유틸리티 송배전 투자·데이터센터 전력·제조업 가동",
+       "evidence": "3Q26 10-Q"
+      },
+      {
+       "business": "Climate",
+       "budget": "혼합",
+       "line": "상업용 공조·냉동 장비 생산과 교체",
+       "share": 0.099,
+       "driver": "상업용 냉동공조 장비 수요",
+       "evidence": "3Q26 10-Q — 상업용 냉동공조 수요 증가"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(정부 계약·보조금과 직접 연결되는 매출 없음 — 10-K는 정부 계약 비중이 중요하지 않다고 밝힌다)",
+     "evidence": "FY2025 10-K Item 1",
+     "drives": "",
+     "status": "",
+     "falsifier": "",
+     "house": {
+      "level": 1,
+      "why": "논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "논의 없음"
+     }
+    },
+    "orders": {
+     "change": "관세 — 10-K는 관세가 원재료·부품 원가와 고객 수요에 영향을 줄 수 있다고 위험 요인으로 적고, 2026-02-20 연방대법원이 국제비상경제권한법에 근거한 일부 관세를 무효로 했다고 밝힌다. 구리 제품 관세가 이 회사 이익에 준 효과는 회사가 숫자로 밝히지 않았다(미확인).",
+     "evidence": "FY2025 10-K Item 1A",
+     "drives": "revision",
+     "status": "미확인",
+     "falsifier": "구리 반제품 수입 관세가 철회되고 수입 구리관이 늘어난다",
+     "house": {
+      "level": 1,
+      "why": "관세를 법으로 고정하는 의결 기록 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "의결 기록 미확인"
+     }
+    },
+    "laws": {
+     "change": "해당 없음 — 직접 연결되는 법안 미확인",
+     "evidence": "FY2025 10-K",
+     "drives": "",
+     "status": "",
+     "falsifier": ""
+    }
+   },
+   "products": [
+    {
+     "kind": "제품",
+     "name": "Piping Systems",
+     "what": "구리관·구리 피팅·라인세트와 배관 밸브·수도 부품",
+     "use": "주택·상업용 건물의 급수·냉난방·냉동 배관, 데이터센터 냉각 배관",
+     "money": "3Q26 부문 매출의 62%, 부문 영업이익률 25.3%",
+     "rev_share": 0.617,
+     "name_en": "copper plumbing and refrigeration tube with fittings and insulated line set",
+     "what_en": "Coils and straight lengths of seamless copper tube, wrought copper elbow and tee fittings, and an insulated refrigerant line set, arranged on a clean neutral background",
+     "bom": {
+      "as_of": "2026-12-05",
+      "items": [
+       {
+        "no": 1,
+        "part": "구리관(직관·코일)",
+        "part_en": "seamless copper tube in straight lengths and coils",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "자체 생산(Fulton·Wynne 등)",
+        "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+       },
+       {
+        "no": 2,
+        "part": "구리 피팅(엘보·티)",
+        "part_en": "wrought copper elbow and tee fittings",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "자체 생산",
+        "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+       },
+       {
+        "no": 3,
+        "part": "단열 라인세트",
+        "part_en": "insulated copper refrigerant line set",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "자체 생산",
+        "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+       },
+       {
+        "no": 4,
+        "part": "구리 캐소드·스크랩(원료)",
+        "part_en": "copper cathode feedstock",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "미공시(정련 구리 생산자·스크랩 딜러)",
+        "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "Industrial Metals",
+     "what": "황동봉·단조품, 알루미늄 냉간 성형품, 특수 구리관, 전선·케이블(Nehring)",
+     "use": "유틸리티 송배전·통신, 공조·배관 장비 제조사, 자동차·산업 부품",
+     "money": "3Q26 부문 매출의 28%, 부문 영업이익률 8.2%",
+     "rev_share": 0.284,
+     "name_en": "brass rod and copper wire and cable",
+     "what_en": "Bundles of extruded brass rod and reels of bare and insulated copper utility cable"
+    },
+    {
+     "kind": "제품",
+     "name": "Climate",
+     "what": "냉동공조 밸브·보호 장치, 고압 부품, 동축 열교환기, 단열 플렉스 덕트",
+     "use": "상업용 공조·냉동 장비 제조사와 공조 도매상",
+     "money": "3Q26 부문 매출의 10%, 부문 영업이익률 32.4%",
+     "rev_share": 0.099,
+     "name_en": "refrigeration valves and insulated flexible duct",
+     "what_en": "Brass refrigeration service valves, a coaxial coil heat exchanger and a length of insulated flexible air duct"
+    }
+   ]
+  }
+ },
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/89439/000008943926000038/exhibit991q32026earningsre.htm",
+  "https://www.sec.gov/Archives/edgar/data/89439/000008943926000041/mli-20260926.htm",
+  "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+ ],
+ "multiples_now": {
+  "pe_fwd": 13.48,
+  "ev_ebitda_fwd": 9,
+  "pe_fwd2": 12.58,
+  "ev_ebitda_fwd2": 7.98,
+  "pe_fwd3": 11.76,
+  "ev_ebitda_fwd3": 7.53
+ },
+ "forward": {
+  "as_of": "2026-12-04",
+  "ntm": {
+   "eps": 3.9490619999999996,
+   "ebitda": 1130685110,
+   "ebit": 1047041905,
+   "revenue": 5459348452,
+   "rev_ttm": 5001911000
+  },
+  "horizons": {
+   "2": {
+    "eps": 4.230002,
+    "ebitda": 1274722606,
+    "ext": 0
+   },
+   "3": {
+    "eps": 4.527572958934897,
+    "ebitda": 1350823625.4444444,
+    "ext": 3
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "fiscal",
+   "ev_ebitda_fwd": "fiscal"
+  },
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-27",
+    "value": 17.22
+   },
+   {
+    "date": "2026-03-28",
+    "value": 14.2
+   },
+   {
+    "date": "2026-06-27",
+    "value": 16.69
+   },
+   {
+    "date": "2026-09-26",
+    "value": 15.52
+   }
+  ],
+  "pe_ttm_source": "Fiscal.ai company_ratios LTM ratio_price_to_earnings(분기말 가격 ÷ 최근 4개 분기 GAAP EPS)"
+ },
+ "quarters_hist": {
+  "source": "Fiscal.ai company_financials_standardized",
+  "key": "NYSE_MLI",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2015-12-26",
+    "rev": 471983000,
+    "cogs": 411336000,
+    "gp": 60647000,
+    "sga": 32436000,
+    "rd": null,
+    "da": 9818000,
+    "other": -570000,
+    "op": 18963000
+   },
+   {
+    "period": "2016-04-02",
+    "rev": 532809000,
+    "cogs": 446642000,
+    "gp": 86167000,
+    "sga": 35780000,
+    "rd": null,
+    "da": 8920000,
+    "other": null,
+    "op": 41467000
+   },
+   {
+    "period": "2016-07-02",
+    "rev": 544071000,
+    "cogs": 456060000,
+    "gp": 88011000,
+    "sga": 34514000,
+    "rd": null,
+    "da": 9061000,
+    "other": null,
+    "op": 44436000
+   },
+   {
+    "period": "2016-10-01",
+    "rev": 506584000,
+    "cogs": 424668000,
+    "gp": 81916000,
+    "sga": 32413000,
+    "rd": null,
+    "da": 9016000,
+    "other": 3000000,
+    "op": 37487000
+   },
+   {
+    "period": "2016-12-31",
+    "rev": 472158000,
+    "cogs": 396129000,
+    "gp": 76029000,
+    "sga": 33104000,
+    "rd": null,
+    "da": 8136000,
+    "other": 3778000,
+    "op": 31011000
+   },
+   {
+    "period": "2017-04-01",
+    "rev": 577920000,
+    "cogs": 488427000,
+    "gp": 89493000,
+    "sga": 35574000,
+    "rd": null,
+    "da": 8355000,
+    "other": null,
+    "op": 45564000
+   },
+   {
+    "period": "2017-07-01",
+    "rev": 614266000,
+    "cogs": 524311000,
+    "gp": 89955000,
+    "sga": 36299000,
+    "rd": null,
+    "da": 8595000,
+    "other": -1631000,
+    "op": 46692000
+   },
+   {
+    "period": "2017-09-30",
+    "rev": 550363000,
+    "cogs": 471262000,
+    "gp": 79101000,
+    "sga": 33214000,
+    "rd": null,
+    "da": 8266000,
+    "other": 140000,
+    "op": 37481000
+   },
+   {
+    "period": "2017-12-30",
+    "rev": 523524000,
+    "cogs": 456617000,
+    "gp": 66907000,
+    "sga": 36054000,
+    "rd": null,
+    "da": 8728000,
+    "other": 1055000,
+    "op": 21070000
+   },
+   {
+    "period": "2018-03-31",
+    "rev": 640060000,
+    "cogs": 545670000,
+    "gp": 94390000,
+    "sga": 34057000,
+    "rd": null,
+    "da": 9456000,
+    "other": 3469000,
+    "op": 47408000
+   },
+   {
+    "period": "2018-06-30",
+    "rev": 662773000,
+    "cogs": 563820000,
+    "gp": 98953000,
+    "sga": 38428000,
+    "rd": null,
+    "da": 9006000,
+    "other": -409000,
+    "op": 51928000
+   },
+   {
+    "period": "2018-09-29",
+    "rev": 645958000,
+    "cogs": 566956000,
+    "gp": 79002000,
+    "sga": 38889000,
+    "rd": null,
+    "da": 10619000,
+    "other": -4177000,
+    "op": 33671000
+   },
+   {
+    "period": "2018-12-29",
+    "rev": 559087000,
+    "cogs": 473954000,
+    "gp": 85133000,
+    "sga": 36811000,
+    "rd": null,
+    "da": 10474000,
+    "other": -2114000,
+    "op": 39962000
+   },
+   {
+    "period": "2019-03-30",
+    "rev": 611781000,
+    "cogs": 511393000,
+    "gp": 100388000,
+    "sga": 40653000,
+    "rd": null,
+    "da": 10555000,
+    "other": null,
+    "op": 49180000
+   },
+   {
+    "period": "2019-06-29",
+    "rev": 666394000,
+    "cogs": 563948000,
+    "gp": 102446000,
+    "sga": 40446000,
+    "rd": null,
+    "da": 10478000,
+    "other": null,
+    "op": 51522000
+   },
+   {
+    "period": "2019-09-28",
+    "rev": 608602000,
+    "cogs": 510788000,
+    "gp": 97814000,
+    "sga": 40739000,
+    "rd": null,
+    "da": 10823000,
+    "other": null,
+    "op": 46252000
+   },
+   {
+    "period": "2019-12-28",
+    "rev": 543839000,
+    "cogs": 449481000,
+    "gp": 94358000,
+    "sga": 40520000,
+    "rd": null,
+    "da": 10837000,
+    "other": -485000,
+    "op": 44449000
+   },
+   {
+    "period": "2020-03-28",
+    "rev": 602919000,
+    "cogs": 508715000,
+    "gp": 94204000,
+    "sga": 42752000,
+    "rd": null,
+    "da": 11039000,
+    "other": -18898000,
+    "op": 59311000
+   },
+   {
+    "period": "2020-06-27",
+    "rev": 500168000,
+    "cogs": 403159000,
+    "gp": 97009000,
+    "sga": 33616000,
+    "rd": null,
+    "da": 11097000,
+    "other": 0,
+    "op": 52296000
+   },
+   {
+    "period": "2020-09-26",
+    "rev": 619105000,
+    "cogs": 500780000,
+    "gp": 118325000,
+    "sga": 38346000,
+    "rd": null,
+    "da": 10752000,
+    "other": -3035000,
+    "op": 69227000
+   },
+   {
+    "period": "2020-12-26",
+    "rev": 675851000,
+    "cogs": 553507000,
+    "gp": 122344000,
+    "sga": 41734000,
+    "rd": null,
+    "da": 11955000,
+    "other": 3651000,
+    "op": 65004000
+   },
+   {
+    "period": "2021-03-27",
+    "rev": 818148000,
+    "cogs": 668418000,
+    "gp": 149730000,
+    "sga": 45435000,
+    "rd": null,
+    "da": 11755000,
+    "other": null,
+    "op": 92540000
+   },
+   {
+    "period": "2021-06-26",
+    "rev": 1012592000,
+    "cogs": 799712000,
+    "gp": 212880000,
+    "sga": 43932000,
+    "rd": null,
+    "da": 11134000,
+    "other": null,
+    "op": 157814000
+   },
+   {
+    "period": "2021-09-25",
+    "rev": 982248000,
+    "cogs": 744265000,
+    "gp": 237983000,
+    "sga": 48524000,
+    "rd": null,
+    "da": 10868000,
+    "other": -54759000,
+    "op": 233350000
+   },
+   {
+    "period": "2021-12-25",
+    "rev": 956357000,
+    "cogs": 726594000,
+    "gp": 229763000,
+    "sga": 46161000,
+    "rd": null,
+    "da": 11633000,
+    "other": -172000,
+    "op": 172141000
+   },
+   {
+    "period": "2022-03-26",
+    "rev": 1010002000,
+    "cogs": 744511000,
+    "gp": 265491000,
+    "sga": 47456000,
+    "rd": null,
+    "da": 10841000,
+    "other": -5507000,
+    "op": 212701000
+   },
+   {
+    "period": "2022-06-25",
+    "rev": 1150042000,
+    "cogs": 820914000,
+    "gp": 329128000,
+    "sga": 48956000,
+    "rd": null,
+    "da": 11302000,
+    "other": 0,
+    "op": 268870000
+   },
+   {
+    "period": "2022-09-24",
+    "rev": 944830000,
+    "cogs": 678637000,
+    "gp": 266193000,
+    "sga": 50178000,
+    "rd": null,
+    "da": 10850000,
+    "other": 0,
+    "op": 205165000
+   },
+   {
+    "period": "2022-12-31",
+    "rev": 877581000,
+    "cogs": 620800000,
+    "gp": 256781000,
+    "sga": 56496000,
+    "rd": null,
+    "da": 10738000,
+    "other": -866000,
+    "op": 190413000
+   },
+   {
+    "period": "2023-04-01",
+    "rev": 971192000,
+    "cogs": 678798000,
+    "gp": 292394000,
+    "sga": 52631000,
+    "rd": null,
+    "da": 10657000,
+    "other": null,
+    "op": 229106000
+   },
+   {
+    "period": "2023-07-01",
+    "rev": 896984000,
+    "cogs": 639272000,
+    "gp": 257712000,
+    "sga": 56062000,
+    "rd": null,
+    "da": 10416000,
+    "other": -19466000,
+    "op": 210700000
+   },
+   {
+    "period": "2023-09-30",
+    "rev": 819792000,
+    "cogs": 579058000,
+    "gp": 240734000,
+    "sga": 48295000,
+    "rd": null,
+    "da": 9631000,
+    "other": 1797000,
+    "op": 181011000
+   },
+   {
+    "period": "2023-12-30",
+    "rev": 732377000,
+    "cogs": 536383000,
+    "gp": 195994000,
+    "sga": 51184000,
+    "rd": null,
+    "da": 9250000,
+    "other": 4461000,
+    "op": 135236000
+   },
+   {
+    "period": "2024-03-30",
+    "rev": 849654000,
+    "cogs": 608703000,
+    "gp": 240951000,
+    "sga": 48357000,
+    "rd": null,
+    "da": 9169000,
+    "other": null,
+    "op": 183425000
+   },
+   {
+    "period": "2024-06-29",
+    "rev": 997745000,
+    "cogs": 724990000,
+    "gp": 272755000,
+    "sga": 52731000,
+    "rd": null,
+    "da": 10018000,
+    "other": null,
+    "op": 210006000
+   },
+   {
+    "period": "2024-09-28",
+    "rev": 997831000,
+    "cogs": 722469000,
+    "gp": 275362000,
+    "sga": 59619000,
+    "rd": null,
+    "da": 11710000,
+    "other": -2667000,
+    "op": 206700000
+   },
+   {
+    "period": "2024-12-28",
+    "rev": 923536000,
+    "cogs": 668166000,
+    "gp": 255370000,
+    "sga": 65989000,
+    "rd": null,
+    "da": 22236000,
+    "other": -3113000,
+    "op": 170258000
+   },
+   {
+    "period": "2025-03-29",
+    "rev": 1000165000,
+    "cogs": 728185000,
+    "gp": 271980000,
+    "sga": 63060000,
+    "rd": null,
+    "da": 17123000,
+    "other": -14465000,
+    "op": 206262000
+   },
+   {
+    "period": "2025-06-28",
+    "rev": 1138173000,
+    "cogs": 785194000,
+    "gp": 352979000,
+    "sga": 67521000,
+    "rd": null,
+    "da": 17905000,
+    "other": -36615000,
+    "op": 304168000
+   },
+   {
+    "period": "2025-09-27",
+    "rev": 1077824000,
+    "cogs": 738148000,
+    "gp": 339676000,
+    "sga": 61657000,
+    "rd": null,
+    "da": 16607000,
+    "other": -14703000,
+    "op": 276115000
+   },
+   {
+    "period": "2025-12-27",
+    "rev": 962385000,
+    "cogs": 714556000,
+    "gp": 247829000,
+    "sga": 56413000,
+    "rd": null,
+    "da": 16926000,
+    "other": 2493000,
+    "op": 171997000
+   },
+   {
+    "period": "2026-03-28",
+    "rev": 1193005000,
+    "cogs": 834561000,
+    "gp": 358444000,
+    "sga": 66785000,
+    "rd": null,
+    "da": 16652000,
+    "other": -37221000,
+    "op": 312228000
+   },
+   {
+    "period": "2026-06-27",
+    "rev": 1427923000,
+    "cogs": 1032577000,
+    "gp": 395346000,
+    "sga": 67850000,
+    "rd": null,
+    "da": 17335000,
+    "other": 187000,
+    "op": 309974000
+   },
+   {
+    "period": "2026-09-26",
+    "rev": 1418598000,
+    "cogs": 1057156000,
+    "gp": 361442000,
+    "sga": 63048000,
+    "rd": null,
+    "da": 21173000,
+    "other": -4352000,
+    "op": 281573000
+   }
+  ]
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) + FY2025 10-K 주석 9(유형자산)·주석 10(영업권·무형자산)·주석 1(내용연수: 건물 20~40년, 기계·장비 5~20년, 무형 3~20년)",
+  "note_periods": [
+   "2025-12-27",
+   "2024-12-28"
+  ],
+  "ppe": [
+   {
+    "name": "토지·토지 개량",
+    "kind": "land",
+    "gross": [
+     41.43,
+     36.853
+    ]
+   },
+   {
+    "name": "건물",
+    "kind": "building",
+    "gross": [
+     306.586,
+     258.355
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "life": [
+     20,
+     40
+    ]
+   },
+   {
+    "name": "기계·장비",
+    "kind": "equipment",
+    "gross": [
+     759.129,
+     759.202
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "life": [
+     5,
+     20
+    ]
+   },
+   {
+    "name": "건설중인자산",
+    "kind": "cip",
+    "gross": [
+     67.921,
+     79.216
+    ]
+   }
+  ],
+  "ppe_accum": [
+   638.6,
+   618.495
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     298.188,
+     311.165
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "고객 관계",
+    "kind": "finite",
+    "gross": [
+     261.316,
+     259.831
+    ],
+    "accum": [
+     39.414,
+     25.403
+    ],
+    "life": [
+     3,
+     20
+    ],
+    "acquired": true
+   },
+   {
+    "name": "상표·라이선스",
+    "kind": "finite",
+    "gross": [
+     75.48,
+     74.816
+    ],
+    "accum": [
+     17.483,
+     10.975
+    ],
+    "life": [
+     3,
+     20
+    ],
+    "acquired": true
+   },
+   {
+    "name": "특허·기술",
+    "kind": "finite",
+    "gross": [
+     16.464,
+     16.385
+    ],
+    "accum": [
+     9.925,
+     8.915
+    ],
+    "life": [
+     3,
+     20
+    ],
+    "acquired": true
+   },
+   {
+    "name": "경업 금지 약정·기타",
+    "kind": "finite",
+    "gross": [
+     4.666,
+     4.562
+    ],
+    "accum": [
+     4.024,
+     3.944
+    ],
+    "life": [
+     3,
+     20
+    ],
+    "acquired": true
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 47.791,
+    "amort": 20.77
+   },
+   {
+    "year": 2024,
+    "dep": 39.2,
+    "amort": 13.933
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-28",
+    "da": 11.71,
+    "ppe_net": 506.234,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-28",
+    "da": 22.236,
+    "ppe_net": 515.131,
+    "ppe_gross": 1133.626
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-29",
+    "da": 17.123,
+    "ppe_net": 515.208,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-28",
+    "da": 17.905,
+    "ppe_net": 532.97,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-27",
+    "da": 16.607,
+    "ppe_net": 530.702,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-27",
+    "da": 16.926,
+    "ppe_net": 536.466,
+    "ppe_gross": 1175.066
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-28",
+    "da": 16.652,
+    "ppe_net": 530.3,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-27",
+    "da": 17.335,
+    "ppe_net": 557.196,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-26",
+    "da": 21.173,
+    "ppe_net": 602.787,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    5001.911,
+    4139.698
+   ],
+   "ebit": [
+    1075.772,
+    956.803
+   ],
+   "acq_amort": [
+    20.77,
+    13.933
+   ],
+   "tax_rate": 0.256,
+   "lease_liab": [
+    21.278,
+    28.942,
+    32.185
+   ],
+   "lease_rate": 0.0414,
+   "impairment_cum": 30.687,
+   "capital": {
+    "nwc": [
+     1100.675,
+     925.021,
+     762.502
+    ],
+    "ppe": [
+     602.787,
+     530.702,
+     506.234
+    ],
+    "rou": [
+     21.066,
+     28.616,
+     32.202
+    ],
+    "goodwill": [
+     308.325,
+     297.812,
+     599.559
+    ],
+    "intangibles": [
+     342.674,
+     292.074,
+     46.112
+    ],
+    "other": [
+     23.441,
+     17.627,
+     -1.266
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-12-31",
+    "rev": 877.581,
+    "ebit": 190.413,
+    "cogs": null,
+    "capex": 8.084,
+    "da": 10.738,
+    "amort": null,
+    "bal": {
+     "ar": 380.352,
+     "inv": 448.919,
+     "prepaid": 26.501,
+     "ap": 128.0,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 379.95,
+     "rou": 22.892,
+     "goodwill": 157.588,
+     "intangibles": 54.785,
+     "other": 3.818
+    },
+    "lease": 21.822
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-04-01",
+    "rev": 971.192,
+    "ebit": 229.106,
+    "cogs": null,
+    "capex": 7.556,
+    "da": 10.657,
+    "amort": null,
+    "bal": {
+     "ar": 503.369,
+     "inv": 452.826,
+     "prepaid": 28.42,
+     "ap": 179.244,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 377.324,
+     "rou": 29.897,
+     "goodwill": 158.172,
+     "intangibles": 53.859,
+     "other": 4.461
+    },
+    "lease": 29.022
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-07-01",
+    "rev": 896.984,
+    "ebit": 210.7,
+    "cogs": null,
+    "capex": 21.665,
+    "da": 10.416,
+    "amort": null,
+    "bal": {
+     "ar": 459.467,
+     "inv": 465.729,
+     "prepaid": 28.172,
+     "ap": 155.096,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 386.928,
+     "rou": 31.164,
+     "goodwill": 158.769,
+     "intangibles": 52.926,
+     "other": 4.13
+    },
+    "lease": 30.547
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-30",
+    "rev": 819.792,
+    "ebit": 181.011,
+    "cogs": null,
+    "capex": 10.248,
+    "da": 9.631,
+    "amort": null,
+    "bal": {
+     "ar": 409.187,
+     "inv": 391.74,
+     "prepaid": 31.373,
+     "ap": 141.93,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 376.678,
+     "rou": 33.898,
+     "goodwill": 150.921,
+     "intangibles": 46.798,
+     "other": 5.588
+    },
+    "lease": 33.224
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-30",
+    "rev": 732.377,
+    "ebit": 135.236,
+    "cogs": null,
+    "capex": 14.556,
+    "da": 9.25,
+    "amort": null,
+    "bal": {
+     "ar": 351.561,
+     "inv": 380.248,
+     "prepaid": 39.173,
+     "ap": 120.485,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 385.165,
+     "rou": 35.17,
+     "goodwill": 151.82,
+     "intangibles": 46.208,
+     "other": 7.128
+    },
+    "lease": 34.576
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-30",
+    "rev": 849.654,
+    "ebit": 183.425,
+    "cogs": null,
+    "capex": 16.406,
+    "da": 9.169,
+    "amort": null,
+    "bal": {
+     "ar": 424.406,
+     "inv": 356.869,
+     "prepaid": 45.379,
+     "ap": 160.133,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 390.517,
+     "rou": 33.819,
+     "goodwill": 151.246,
+     "intangibles": 44.721,
+     "other": 7.642
+    },
+    "lease": 33.523
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-29",
+    "rev": 997.745,
+    "ebit": 210.006,
+    "cogs": null,
+    "capex": 9.197,
+    "da": 10.018,
+    "amort": null,
+    "bal": {
+     "ar": 522.572,
+     "inv": 406.217,
+     "prepaid": 50.347,
+     "ap": 198.537,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 471.443,
+     "rou": 34.534,
+     "goodwill": 608.919,
+     "intangibles": 43.466,
+     "other": -7.586
+    },
+    "lease": 34.33
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-28",
+    "rev": 997.831,
+    "ebit": 206.7,
+    "cogs": null,
+    "capex": 25.685,
+    "da": 11.71,
+    "amort": null,
+    "bal": {
+     "ar": 500.617,
+     "inv": 400.252,
+     "prepaid": 45.144,
+     "ap": 183.511,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 506.234,
+     "rou": 32.202,
+     "goodwill": 599.559,
+     "intangibles": 46.112,
+     "other": -1.266
+    },
+    "lease": 32.185
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-28",
+    "rev": 923.536,
+    "ebit": 170.258,
+    "cogs": null,
+    "capex": 28.915,
+    "da": 22.236,
+    "amort": null,
+    "bal": {
+     "ar": 450.113,
+     "inv": 462.279,
+     "prepaid": 40.734,
+     "ap": 173.743,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 515.131,
+     "rou": 32.702,
+     "goodwill": 311.165,
+     "intangibles": 306.357,
+     "other": 13.685
+    },
+    "lease": 32.664
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-29",
+    "rev": 1000.165,
+    "ebit": 206.262,
+    "cogs": null,
+    "capex": 16.592,
+    "da": 17.123,
+    "amort": null,
+    "bal": {
+     "ar": 553.106,
+     "inv": 482.155,
+     "prepaid": 51.202,
+     "ap": 223.609,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 515.208,
+     "rou": 32.677,
+     "goodwill": 311.38,
+     "intangibles": 301.297,
+     "other": 18.034
+    },
+    "lease": 32.788
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-28",
+    "rev": 1138.173,
+    "ebit": 304.168,
+    "cogs": null,
+    "capex": 14.099,
+    "da": 17.905,
+    "amort": null,
+    "bal": {
+     "ar": 592.564,
+     "inv": 511.725,
+     "prepaid": 51.367,
+     "ap": 212.476,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 532.97,
+     "rou": 30.522,
+     "goodwill": 298.366,
+     "intangibles": 297.536,
+     "other": 17.533
+    },
+    "lease": 30.854
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-27",
+    "rev": 1077.824,
+    "ebit": 276.115,
+    "cogs": null,
+    "capex": 18.291,
+    "da": 16.607,
+    "amort": null,
+    "bal": {
+     "ar": 556.632,
+     "inv": 510.012,
+     "prepaid": 45.938,
+     "ap": 187.561,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 530.702,
+     "rou": 28.616,
+     "goodwill": 297.812,
+     "intangibles": 292.074,
+     "other": 17.627
+    },
+    "lease": 28.942
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-27",
+    "rev": 962.385,
+    "ebit": 171.997,
+    "cogs": null,
+    "capex": 19.823,
+    "da": 16.926,
+    "amort": null,
+    "bal": {
+     "ar": 475.566,
+     "inv": 510.463,
+     "prepaid": 69.98,
+     "ap": 180.577,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 536.466,
+     "rou": 27.211,
+     "goodwill": 298.188,
+     "intangibles": 287.08,
+     "other": 20.406
+    },
+    "lease": 27.49
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-28",
+    "rev": 1193.005,
+    "ebit": 312.228,
+    "cogs": null,
+    "capex": 17.236,
+    "da": 16.652,
+    "amort": null,
+    "bal": {
+     "ar": 670.511,
+     "inv": 545.451,
+     "prepaid": 53.037,
+     "ap": 243.539,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 530.3,
+     "rou": 22.868,
+     "goodwill": 297.739,
+     "intangibles": 281.654,
+     "other": 20.112
+    },
+    "lease": 22.824
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-27",
+    "rev": 1427.923,
+    "ebit": 309.974,
+    "cogs": null,
+    "capex": 21.56,
+    "da": 17.335,
+    "amort": null,
+    "bal": {
+     "ar": 761.869,
+     "inv": 607.654,
+     "prepaid": 59.759,
+     "ap": 295.767,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 557.196,
+     "rou": 19.239,
+     "goodwill": 413.16,
+     "intangibles": 276.3,
+     "other": 24.631
+    },
+    "lease": 19.441
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-26",
+    "rev": 1418.598,
+    "ebit": 281.573,
+    "cogs": null,
+    "capex": 21.968,
+    "da": 21.173,
+    "amort": null,
+    "bal": {
+     "ar": 723.993,
+     "inv": 621.39,
+     "prepaid": 53.215,
+     "ap": 297.923,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 602.787,
+     "rou": 21.066,
+     "goodwill": 308.325,
+     "intangibles": 342.674,
+     "other": 23.441
+    },
+    "lease": 21.278
+   }
+  ],
+  "intangible_cap": {
+   "rd": [],
+   "sga": [
+    [
+     2008,
+     136.884
+    ],
+    [
+     2009,
+     116.66
+    ],
+    [
+     2010,
+     131.211
+    ],
+    [
+     2011,
+     135.953
+    ],
+    [
+     2012,
+     129.456
+    ],
+    [
+     2013,
+     134.914
+    ],
+    [
+     2014,
+     131.74
+    ],
+    [
+     2015,
+     130.358
+    ],
+    [
+     2016,
+     135.811
+    ],
+    [
+     2017,
+     140.73
+    ],
+    [
+     2018,
+     148.888
+    ],
+    [
+     2019,
+     162.358
+    ],
+    [
+     2020,
+     159.483
+    ],
+    [
+     2021,
+     184.052
+    ],
+    [
+     2022,
+     203.086
+    ],
+    [
+     2023,
+     208.172
+    ],
+    [
+     2024,
+     226.696
+    ],
+    [
+     2025,
+     248.651
+    ]
+   ]
+  },
+  "missing": [
+   "유형자산 항목별 누적상각(합계만 공시)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "89439",
+  "as_of": "2026-12-05",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-03-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/89439/000130817926000149/lmli2026_def14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-02-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+  },
+  "form4_12m": {
+   "filings": 30,
+   "read": 30,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 13,
+   "sell_usd": 44815734,
+   "sell_planned_n": 3
+  }
+ },
+ "ops": {
+  "q": [
+   {
+    "period": "2022-12-31",
+    "rev": 877581000,
+    "cogs": 620800000,
+    "inventory": 448919000,
+    "ocf": 207031000,
+    "capex": -8084000,
+    "fcf": null
+   },
+   {
+    "period": "2023-04-01",
+    "rev": 971192000,
+    "cogs": 678798000,
+    "inventory": 452826000,
+    "ocf": 111618000,
+    "capex": -7556000,
+    "fcf": null
+   },
+   {
+    "period": "2023-07-01",
+    "rev": 896984000,
+    "cogs": 639272000,
+    "inventory": 465729000,
+    "ocf": 139212000,
+    "capex": -21665000,
+    "fcf": null
+   },
+   {
+    "period": "2023-09-30",
+    "rev": 819792000,
+    "cogs": 579058000,
+    "inventory": 391740000,
+    "ocf": 247660000,
+    "capex": -10248000,
+    "fcf": null
+   },
+   {
+    "period": "2023-12-30",
+    "rev": 732377000,
+    "cogs": 536383000,
+    "inventory": 380248000,
+    "ocf": 174276000,
+    "capex": -14556000,
+    "fcf": null
+   },
+   {
+    "period": "2024-03-30",
+    "rev": 849654000,
+    "cogs": 608703000,
+    "inventory": 356869000,
+    "ocf": 173625000,
+    "capex": -16406000,
+    "fcf": null
+   },
+   {
+    "period": "2024-06-29",
+    "rev": 997745000,
+    "cogs": 724990000,
+    "inventory": 406217000,
+    "ocf": 100750000,
+    "capex": -9197000,
+    "fcf": null
+   },
+   {
+    "period": "2024-09-28",
+    "rev": 997831000,
+    "cogs": 722469000,
+    "inventory": 400252000,
+    "ocf": 231412000,
+    "capex": -25685000,
+    "fcf": null
+   },
+   {
+    "period": "2024-12-28",
+    "rev": 923536000,
+    "cogs": 668166000,
+    "inventory": 462279000,
+    "ocf": 140121000,
+    "capex": -28915000,
+    "fcf": null
+   },
+   {
+    "period": "2025-03-29",
+    "rev": 1000165000,
+    "cogs": 728185000,
+    "inventory": 482155000,
+    "ocf": 113559000,
+    "capex": -16592000,
+    "fcf": null
+   },
+   {
+    "period": "2025-06-28",
+    "rev": 1138173000,
+    "cogs": 785194000,
+    "inventory": 511725000,
+    "ocf": 190602000,
+    "capex": -14099000,
+    "fcf": null
+   },
+   {
+    "period": "2025-09-27",
+    "rev": 1077824000,
+    "cogs": 738148000,
+    "inventory": 510012000,
+    "ocf": 310072000,
+    "capex": -18291000,
+    "fcf": null
+   },
+   {
+    "period": "2025-12-27",
+    "rev": 962385000,
+    "cogs": 714556000,
+    "inventory": 510463000,
+    "ocf": 141211000,
+    "capex": -19823000,
+    "fcf": null
+   },
+   {
+    "period": "2026-03-28",
+    "rev": 1193005000,
+    "cogs": 834561000,
+    "inventory": 545451000,
+    "ocf": 79741000,
+    "capex": -17236000,
+    "fcf": null
+   },
+   {
+    "period": "2026-06-27",
+    "rev": 1427923000,
+    "cogs": 1032577000,
+    "inventory": 607654000,
+    "ocf": 212260000,
+    "capex": -21560000,
+    "fcf": null
+   },
+   {
+    "period": "2026-09-26",
+    "rev": 1418598000,
+    "cogs": 1057156000,
+    "inventory": 621390000,
+    "ocf": 336964000,
+    "capex": -21968000,
+    "fcf": null
+   }
+  ],
+  "orders_label": null,
+  "backlog_label": null,
+  "source": "Fiscal.ai company_financials_standardized(재무상태표·현금흐름표)·company_segments_and_kpis"
+ },
+ "next_event": {
+  "date": "2027-02-02",
+  "tag": "4Q26·FY2026 실적(추정 — 전년 2/3 발표 기준, 회사 미발표)"
+ },
+ "target_view": {
+  "adj": 0.0,
+  "why": "요인에 안 잡히는 판단 없음"
+ },
+ "weakest": "9개월 매출 증가 $823M 중 $627M이 구리값 전가분이다. 구리값이 내릴 때 가공 스프레드가 지켜지는지, 데이터센터·상업용 수요가 주택 부진을 계속 메우는지는 회사가 숫자로 밝히지 않는다.",
+ "segments_hist": {
+  "segments": {
+   "Piping Systems": [
+    {
+     "period": "2022-12-31",
+     "rev": 567039000
+    },
+    {
+     "period": "2023-04-01",
+     "rev": 662479000
+    },
+    {
+     "period": "2023-07-01",
+     "rev": 638005000
+    },
+    {
+     "period": "2023-09-30",
+     "rev": 568151000
+    },
+    {
+     "period": "2023-12-30",
+     "rev": 513938000
+    },
+    {
+     "period": "2024-03-30",
+     "rev": 590168000
+    },
+    {
+     "period": "2024-06-29",
+     "rev": 688469000
+    },
+    {
+     "period": "2024-09-28",
+     "rev": 653884000
+    },
+    {
+     "period": "2024-12-28",
+     "rev": 592834000
+    },
+    {
+     "period": "2025-03-29",
+     "rev": 639683000
+    },
+    {
+     "period": "2025-06-28",
+     "rev": 743475000
+    },
+    {
+     "period": "2025-09-27",
+     "rev": 718404000
+    },
+    {
+     "period": "2025-12-27",
+     "rev": 607165000
+    },
+    {
+     "period": "2026-03-28",
+     "rev": 760528000
+    },
+    {
+     "period": "2026-06-27",
+     "rev": 946575000
+    },
+    {
+     "period": "2026-09-26",
+     "rev": 890610000
+    }
+   ],
+   "Industrial Metals": [
+    {
+     "period": "2022-12-31",
+     "rev": 146322000
+    },
+    {
+     "period": "2023-04-01",
+     "rev": 165234000
+    },
+    {
+     "period": "2023-07-01",
+     "rev": 146266000
+    },
+    {
+     "period": "2023-09-30",
+     "rev": 141012000
+    },
+    {
+     "period": "2023-12-30",
+     "rev": 125363000
+    },
+    {
+     "period": "2024-03-30",
+     "rev": 156067000
+    },
+    {
+     "period": "2024-06-29",
+     "rev": 195341000
+    },
+    {
+     "period": "2024-09-28",
+     "rev": 238014000
+    },
+    {
+     "period": "2024-12-28",
+     "rev": 229017000
+    },
+    {
+     "period": "2025-03-29",
+     "rev": 251913000
+    },
+    {
+     "period": "2025-06-28",
+     "rev": 270598000
+    },
+    {
+     "period": "2025-09-27",
+     "rev": 248939000
+    },
+    {
+     "period": "2025-12-27",
+     "rev": 252179000
+    },
+    {
+     "period": "2026-03-28",
+     "rev": 321277000
+    },
+    {
+     "period": "2026-06-27",
+     "rev": 354998000
+    },
+    {
+     "period": "2026-09-26",
+     "rev": 409377000
+    }
+   ],
+   "Climate": [
+    {
+     "period": "2022-12-31",
+     "rev": 170551000
+    },
+    {
+     "period": "2023-04-01",
+     "rev": 152954000
+    },
+    {
+     "period": "2023-07-01",
+     "rev": 123954000
+    },
+    {
+     "period": "2023-09-30",
+     "rev": 119949000
+    },
+    {
+     "period": "2023-12-30",
+     "rev": 103933000
+    },
+    {
+     "period": "2024-03-30",
+     "rev": 116810000
+    },
+    {
+     "period": "2024-06-29",
+     "rev": 130532000
+    },
+    {
+     "period": "2024-09-28",
+     "rev": 128482000
+    },
+    {
+     "period": "2024-12-28",
+     "rev": 112622000
+    },
+    {
+     "period": "2025-03-29",
+     "rev": 123107000
+    },
+    {
+     "period": "2025-06-28",
+     "rev": 137515000
+    },
+    {
+     "period": "2025-09-27",
+     "rev": 126665000
+    },
+    {
+     "period": "2025-12-27",
+     "rev": 110642000
+    },
+    {
+     "period": "2026-03-28",
+     "rev": 123765000
+    },
+    {
+     "period": "2026-06-27",
+     "rev": 144952000
+    },
+    {
+     "period": "2026-09-26",
+     "rev": 142827000
+    }
+   ]
+  },
+  "source": "Fiscal.ai company_segments_and_kpis(분기, 부문 매출 — 내부 매출 포함) = 10-Q 부문 표"
+ },
+ "call": {
+  "date": "2026-10-20",
+  "prev_date": "2026-07-21",
+  "tone": "flat",
+  "guidance_direction": "maintain",
+  "source": "콜 원천 없음(①②③ 확인) — 회사는 어닝콜을 열지 않는다. 3Q26 실적 보도자료(8-K EX-99.1, 2026-10-20)·3Q26 10-Q(2026-10-21)·2Q26 10-Q로 썼다",
+  "kpis": [
+   "3Q 매출 $1,418.6M(+31.6%) — 가격 전가 $198.6M·물량 $83.5M·Bison $52.2M",
+   "영업이익 $281.6M(+2.0%), 영업이익률 19.8%(전년 25.6%)",
+   "희석 EPS $1.00(전년 $0.94, 인수 회계 비용 $9.4M 포함)",
+   "COMEX 구리 평균 $6.48/lb(+34.2%)",
+   "영업현금흐름 3Q $337.0M, 현금·단기투자 $1.48B",
+   "자사주 3Q 320만 주 $201.9M"
+  ],
+  "guidance_change": "회사 가이던스 없음. CEO 발언은 2Q와 같은 방향(수요 견조·북미 생산 투자)이고, 3Q에는 '세 부문 모두 잔고 증가'와 '미국 데이터센터 확장'이 새로 들어갔다",
+  "new": [
+   "세 부문 모두 잔고가 늘었고 미국 데이터센터 확장과 상업용 건축이 이끌었다는 CEO 발언",
+   "북미 생산시설 투자로 원가를 낮추고 생산을 미국으로 되돌린다는 계획(금액 미공시)",
+   "제품군 확대와 유통망 확장을 여러 부문에서 추진",
+   "Bison 인수 회계 재배분 — 영업권 $104.9M 감소, 무형자산 $73.5M·유형자산 $50.1M 인식"
+  ],
+  "gone": [
+   "없음(직전 분기 보도자료와 비교)"
+  ],
+  "analyst_focus": [
+   "어닝콜이 없어 질의응답 없음"
+  ],
+  "risks": [
+   "구리값 하락 시 재고 평가와 스프레드 축소(재고 일부는 선입선출)",
+   "주택 착공 부진 장기화",
+   "플라스틱 배관·알루미늄 열교환기로의 대체",
+   "매출채권 9개월 $253.6M 증가·재고 $95.9M 증가",
+   "Tecumseh 지분법 손실(3Q −$3.1M)"
+  ],
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "신규",
+    "item": "데이터센터·상업용 수요로 세 부문 잔고 증가",
+    "label": "데이터센터 잔고",
+    "prior": "2Q 보도자료에 잔고 언급 없음",
+    "latest": "세 부문 모두 잔고 증가(금액 미공시)",
+    "driver": "growth_start",
+    "shift": 0.01,
+    "confidence": 0.5,
+    "source": "3Q26 8-K EX-99.1(2026-10-20)"
+   },
+   {
+    "id": "F2",
+    "kind": "부정",
+    "item": "영업이익률 하락",
+    "label": "영업이익률 19.8%",
+    "prior": "2Q26 21.7%·3Q25 25.6%",
+    "latest": "3Q26 19.8%(매출총이익률 25.5%, 전년 31.5%)",
+    "driver": "margin_m0",
+    "shift": -0.01,
+    "confidence": 1.0,
+    "source": "3Q26 10-Q"
+   },
+   {
+    "id": "F3",
+    "kind": "업데이트",
+    "item": "물량 증가 전환",
+    "label": "핵심 제품 물량 +$83.5M",
+    "prior": "상반기 핵심 제품 물량 −$14.1M(9개월 +$69.4M − 3Q +$83.5M, 계산)",
+    "latest": "3Q 물량 +$83.5M(황동봉·전선 주도, 배관은 −$6.5M)",
+    "driver": "growth_start",
+    "shift": 0.005,
+    "confidence": 1.0,
+    "source": "3Q26 10-Q"
+   },
+   {
+    "id": "F4",
+    "kind": "업데이트",
+    "item": "자사주 매입 가속",
+    "label": "3Q 자사주 $201.9M",
+    "prior": "상반기 $76.4M(9개월 $278.3M − 3Q $201.9M, 계산)",
+    "latest": "3Q $201.9M·320만 주",
+    "driver": "net_debt",
+    "shift": 0.2,
+    "confidence": 1.0,
+    "source": "3Q26 8-K EX-99.1"
+   },
+   {
+    "id": "F5",
+    "kind": "반복",
+    "item": "북미 생산 투자·생산 회귀",
+    "label": "북미 생산 투자",
+    "prior": "2Q: 같은 방향",
+    "latest": "원가 절감·생산 회귀 투자 계속(금액 미공시)",
+    "driver": "s2c",
+    "shift": 0.0,
+    "confidence": 0.5,
+    "source": "3Q26 8-K EX-99.1"
+   }
+  ],
+  "script": {
+   "kind": "콜 없음 — 실적 보도자료",
+   "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000038/exhibit991q32026earningsre.htm",
+   "date": "2026-10-20"
+  }
+ },
+ "events": [
+  {
+   "date": "2026-07-01",
+   "tag": "−6.6%·거래량 305만 주, 원인 미확인(6/30 2대1 주식 분할 효력 다음 날)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-21",
+   "tag": "2Q26 실적(개장 전) +5.6%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-10",
+   "tag": "CEO 장내 매도 34만 주 $23.4M(8/10~11, Form 4)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-09-18",
+   "tag": "거래량 924만 주(평소의 6.6배)·−0.4%, 원인 미확인(분기 지수 정기 변경일)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-20",
+   "tag": "3Q26 실적(개장 전) −6.6%·거래량 424만 주",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-22",
+   "tag": "−5.2%·원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "−5.0%·중간선거 다음 다음 날, 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "−7.1%, 52주 종가 저점 $49.85·원인 미확인(구리·비철주 동반 급락 주간)",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-03",
+   "kind": "실적",
+   "tag": "4Q25 실적, 당일 −11.2%",
+   "q": "4Q25",
+   "session": "during",
+   "note": "보도자료는 개장 전 배포, 8-K 접수는 장중 — 반응일은 같은 날"
+  },
+  {
+   "date": "2026-04-21",
+   "kind": "실적",
+   "tag": "1Q26 실적, 당일 +11.4%",
+   "q": "1Q26",
+   "session": "during",
+   "note": "보도자료는 개장 전 배포, 8-K 접수는 장중 — 반응일은 같은 날"
+  },
+  {
+   "date": "2026-07-21",
+   "kind": "실적",
+   "tag": "2Q26 실적, 당일 +5.6%",
+   "q": "2Q26",
+   "session": "during",
+   "note": "보도자료는 개장 전 배포, 8-K 접수는 장중 — 반응일은 같은 날"
+  },
+  {
+   "date": "2026-10-20",
+   "kind": "실적",
+   "tag": "3Q26 실적, 당일 −6.6%",
+   "q": "3Q26",
+   "session": "during",
+   "note": "보도자료는 개장 전 배포, 8-K 접수는 장중 — 반응일은 같은 날"
+  }
+ ],
+ "leaders": {
+  "as_of": "2026-12-05",
+  "summary": "Gregory L. Christopher가 2008년부터 CEO, 2016년부터 이사회 의장을 겸한다. 회사 안에서 올라온 경영자이고 공개 기록에서 정계 연결은 확인하지 못했다. 최근 12개월 내부자는 장내에서 사지 않고 팔기만 했다.",
+  "people": [
+   {
+    "name": "Gregory L. Christopher",
+    "role": "이사회 의장 겸 CEO",
+    "since": "2008-10(CEO), 2016-01(의장)",
+    "profile": "64세(2026 위임장). CEO 전에는 이 회사 최고운영책임자와 Standard Products 부문 사장을 지냈다",
+    "business": "사내 승진 — 다른 상장사 이사회 겸직은 위임장에서 확인하지 못했다",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/89439/000130817926000149/lmli2026_def14a.htm"
+   },
+   {
+    "name": "Jeffrey A. Martin",
+    "role": "수석부사장 겸 CFO·재무 담당",
+    "since": "미확인",
+    "profile": "실적 보도자료의 투자자 연락 담당. 2026-08-13 장내 매도 86,209주 $5.8M(Form 4)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000038/exhibit991q32026earningsre.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "CEO의 18년 재임과 금속 가공 업계 인수 이력(2024년 Nehring·Elkhart, 2026년 Bison)",
+    "strength": 2,
+    "exposure": "미확인",
+    "basis": "인수 3건 합계 $747M — 연결이 매출을 만들었다고 볼 근거는 없다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+   }
+  ]
+ },
+ "customers": {
+  "none": "2023~2025년 매출의 10%를 넘는 단일 고객이 없다(FY2025 10-K). 고객은 배관·냉동 도매상, 건축자재 소매점, 공조·냉동 장비 제조사, 유틸리티·통신 사업자로 흩어져 있고 유형별 몫은 공시가 없다 — 전선 사업(Nehring) 매출이 전사의 10.3%라는 것까지만 확인된다"
+ },
+ "pipeline": {
+  "none": "개별 수주 사업이 아니다 — 도매상·장비 제조사에 재고와 단납기로 판다. 10-K는 Piping Systems·Climate 수주잔고가 유의하지 않다고 적고, 3Q 보도자료의 '잔고 증가'는 금액이 없다"
+ },
+ "recurring": {
+  "share": null,
+  "kind": "수리·교체 수요(배관·공조 정비)",
+  "base": "미공시",
+  "base_growth": null,
+  "retention": null,
+  "years_to_recurring": null,
+  "source": "FY2025 10-K — 수리·리모델링이 수요의 한 축이라고만 밝히고 비중은 공시하지 않는다"
+ },
+ "margin": {
+  "as_of": "2026-09-26",
+  "basis": "GAAP — 10-Q 3개월 손익",
+  "summary": "3Q26 매출총이익률 25.5%(전년 31.5%), 영업이익률 19.8%(전년 25.6%). 매출총이익 금액은 $361.4M으로 전년 $339.7M보다 6% 늘었다 — 구리값 전가로 매출 분모가 커져 이익률만 내려간 구조다. 판관비는 매출의 4.4%로 낮다.",
+  "periods": [
+   {
+    "period": "3Q25",
+    "rev": 1077.824,
+    "cogs": 738.148,
+    "rd": 0.0,
+    "sga": 61.657,
+    "other": 1.904
+   },
+   {
+    "period": "3Q26",
+    "rev": 1418.598,
+    "cogs": 1057.156,
+    "rd": 0.0,
+    "sga": 63.048,
+    "other": 16.821
+   }
+  ],
+  "periods_note": "단위 $M. other = 감가상각·상각 + 자산 처분 손익·손상·보험금 이익(3Q25 $16.6M − $14.7M, 3Q26 $21.2M − $4.4M)",
+  "costs": [
+   {
+    "name": "구리·황동·알루미늄 원료",
+    "stage": "매출원가",
+    "pct_rev": 0.56,
+    "prior_pct": 0.49,
+    "fixed": 0.0,
+    "driver": "COMEX·LME 구리값(3Q 평균 $6.48/lb, +34.2%)과 스크랩 할인 폭",
+    "basis": "추정",
+    "source": "FY2025 10-K — 원재료(주로 구리·황동)가 변동 제조원가의 최대 항목, 금속 구매 약정 $1.31B(FY2025 매출원가 $2.97B의 44%). 몫은 미공시라 약정 비중과 매출원가율 변화로 추정",
+    "input": "copper"
+   },
+   {
+    "name": "가공비(인건비·에너지·기타 제조)",
+    "stage": "매출원가",
+    "pct_rev": 0.185,
+    "prior_pct": 0.195,
+    "fixed": 0.5,
+    "driver": "공장 가동률, 임금(종업원 약 4,832명 중 1,820명 노조), 천연가스·전력 요금",
+    "basis": "추정",
+    "source": "매출원가 74.5% − 금속 원료 추정 56%",
+    "input": "natural_gas"
+   },
+   {
+    "name": "판매·일반관리비",
+    "stage": "판관비",
+    "pct_rev": 0.044,
+    "prior_pct": 0.057,
+    "fixed": 0.7,
+    "driver": "인건비·성과급, 법률·전문가 수수료",
+    "basis": "공시",
+    "source": "3Q26 10-Q"
+   },
+   {
+    "name": "감가상각·상각과 기타 영업손익",
+    "stage": "기타",
+    "pct_rev": 0.012,
+    "prior_pct": 0.002,
+    "fixed": 1.0,
+    "driver": "인수 무형자산 상각(Bison), 보험금·자산 처분 이익",
+    "basis": "공시",
+    "source": "3Q26 10-Q — 감가상각·상각 1.5% − 보험금 이익 0.3%"
+   }
+  ],
+  "products": [
+   {
+    "name": "Piping Systems",
+    "rev_share": 0.617,
+    "rev_share_prev": 0.657,
+    "mix_basis": "부문 매출 합(내부 매출 포함) 기준 — 3Q26 $890.6M·$409.4M·$142.8M ÷ $1,442.8M, 3Q25 $718.4M·$248.9M·$126.7M ÷ $1,094.0M(10-Q)",
+    "gpm": 0.293,
+    "gpm_basis": "3Q26 10-Q 부문 매출총이익률 29.3%(전년 34.6%)",
+    "bom": [
+     {
+      "item": "구리 캐소드·스크랩",
+      "share": [
+       0.7,
+       0.8
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K 원재료 설명 — 몫 미공시",
+      "pass_through": 0.9,
+      "why": "COMEX 구리값. 회사는 원재료비 변동을 판매가 조정으로 대체로 넘긴다고 밝힌다(전가율 수치는 추정)",
+      "input": "copper"
+     },
+     {
+      "item": "에너지(천연가스·전력)",
+      "share": [
+       0.03,
+       0.06
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K — 천연가스·연료유·전력 사용, 데이터센터 개발로 전력 수요 증가를 위험으로 언급",
+      "pass_through": "미확인",
+      "why": "용해·압출·소둔 공정의 연료",
+      "input": "natural_gas"
+     },
+     {
+      "item": "직접 인건비·제조 간접비",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "매출원가에서 금속·에너지 추정 몫을 뺀 나머지",
+      "pass_through": "미확인",
+      "why": "임금 협약·가동률"
+     }
+    ]
+   },
+   {
+    "name": "Industrial Metals",
+    "rev_share": 0.284,
+    "rev_share_prev": 0.228,
+    "mix_basis": "부문 매출 합(내부 매출 포함) 기준 — 3Q26 $890.6M·$409.4M·$142.8M ÷ $1,442.8M, 3Q25 $718.4M·$248.9M·$126.7M ÷ $1,094.0M(10-Q)",
+    "gpm": 0.118,
+    "gpm_basis": "3Q26 10-Q 부문 매출총이익률 11.8%(전년 18.0%)",
+    "bom": [
+     {
+      "item": "황동 스크랩·구리·알루미늄",
+      "share": [
+       0.75,
+       0.85
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K 원재료 설명 — 몫 미공시",
+      "pass_through": 0.9,
+      "why": "구리·아연 시세와 스크랩 수급",
+      "input": "copper"
+     },
+     {
+      "item": "아연·주석·납",
+      "share": [
+       0.03,
+       0.08
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K — 황동 원료",
+      "pass_through": "미확인",
+      "why": "아연 시세",
+      "input": "zinc"
+     },
+     {
+      "item": "직접 인건비·제조 간접비",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "나머지",
+      "pass_through": "미확인",
+      "why": "가동률"
+     }
+    ]
+   },
+   {
+    "name": "Climate",
+    "rev_share": 0.099,
+    "rev_share_prev": 0.116,
+    "mix_basis": "부문 매출 합(내부 매출 포함) 기준 — 3Q26 $890.6M·$409.4M·$142.8M ÷ $1,442.8M, 3Q25 $718.4M·$248.9M·$126.7M ÷ $1,094.0M(10-Q)",
+    "gpm": 0.39,
+    "gpm_basis": "3Q26 10-Q 부문 매출총이익률 39.0%(전년 37.6%)",
+    "bom": [
+     {
+      "item": "황동·구리 부품 소재",
+      "share": [
+       0.35,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K 제품 설명 — 몫 미공시",
+      "pass_through": "미확인",
+      "why": "구리·황동 시세",
+      "input": "copper"
+     },
+     {
+      "item": "알루미늄 박·단열재(플렉스 덕트)",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K 제품 설명",
+      "pass_through": "미확인",
+      "why": "알루미늄·유리섬유 가격",
+      "input": "aluminum"
+     },
+     {
+      "item": "직접 인건비·제조 간접비",
+      "share": [
+       0.35,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "나머지",
+      "pass_through": "미확인",
+      "why": "조립 인력"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-05",
+  "summary": "핵심 투입물은 구리(캐소드·스크랩)다. 회사는 2026년 필요량의 일부를 정련 구리 생산자와 약정으로 묶었고(연말 금속 구매 약정 $1.31B, 시세 연동), 지금까지 원료 부족으로 조업이 크게 막힌 적은 없다고 밝힌다. 공급사 이름은 공시하지 않는다.",
+  "links": [
+   {
+    "item": "구리 캐소드·스크랩",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(정련 구리 생산자·금속 중개상·스크랩 딜러)",
+      "role": "캐소드·스크랩",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+     }
+    ],
+    "qualified": 4,
+    "capacity": "빠듯",
+    "capacity_basis": "회사는 '지금은 충분하다'고 밝힌다(10-K). IB 전망은 2027년 구리 공급 부족과 미국 창고 재고 쏠림을 말한다 — 시장 기대의 증거",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 1,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "장기계약",
+    "why": "원료 조달 자체보다 값 변동이 문제다 — 관은 캐소드와 일부 스크랩 등급을 모두 쓸 수 있다",
+    "relief": "해당 없음(부족 공시 없음)",
+    "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm",
+    "input": "copper"
+   },
+   {
+    "item": "황동 스크랩·구리·알루미늄",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(공개 시장 딜러·황동 공정 스크랩을 내는 고객)",
+      "role": "황동 스크랩",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+     }
+    ],
+    "qualified": 4,
+    "capacity": "균형",
+    "capacity_basis": "부족 공시 없음",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 1,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "현물",
+    "why": "고객이 스크랩을 되돌려 주는 순환 구조",
+    "relief": "해당 없음",
+    "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm",
+    "input": "copper"
+   },
+   {
+    "item": "아연·주석·납",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공시(아연·납 생산자)",
+      "role": "황동 합금 원료",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+     }
+    ],
+    "qualified": 3,
+    "capacity": "빠듯",
+    "capacity_basis": "IB 전망: 2027년 아연 공급 부족 전환·가격 전망 상향 — 시장 기대의 증거",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 1,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "현물",
+    "why": "황동 원가의 작은 몫",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm",
+    "input": "zinc"
+   },
+   {
+    "item": "에너지(천연가스·전력)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(지역 가스·전력 사업자)",
+      "role": "공장 연료·전력",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "균형",
+    "capacity_basis": "회사: 생산시설을 돌릴 에너지는 충분하다(10-K). 데이터센터 개발로 지역 전력 수요가 늘어 요금이 오를 수 있다고 위험 요인에 적는다",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미국 남부·중서부",
+    "secured": "현물",
+    "why": "용해·압출 공정이 연료 집약적",
+    "relief": "해당 없음",
+    "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm",
+    "input": "natural_gas"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-09-26",
+  "unit": "시설 수",
+  "summary": "생산능력(톤)과 가동률을 공시하지 않는다. 10-K는 주요 시설 49곳(Piping Systems 20·Industrial Metals 8·Climate 21)의 위치와 건물 면적만 밝히고, 2026년 3월 Bison(오클라호마 쇼니 구리관 공장)이 더해졌다. 설비투자는 매출의 1.6~2.1%로 낮다.",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "생산능력·가동률 미공시",
+   "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+  },
+  "plans": [
+   {
+    "name": "북미 생산시설 투자(원가 절감·생산 회귀)",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "금액·대상 공장·일정 미공시 — 건설중인자산 FY2025 말 $67.9M",
+    "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000038/exhibit991q32026earningsre.htm"
+   },
+   {
+    "name": "Bison Metals Technologies 편입(쇼니 구리관 공장)",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "2026-03",
+    "capex": 0.1396,
+    "blocker": "3분기에 기상 피해 보험금 $4.4M 인식 — 피해 규모·가동 영향 미공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000041/mli-20260926.htm"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2023",
+    "capex": 0.054,
+    "rev": 3.4203,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2024",
+    "capex": 0.0802,
+    "rev": 3.7688,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2025",
+    "capex": 0.0688,
+    "rev": 4.1785,
+    "kind": "실적"
+   },
+   {
+    "period": "TTM 3Q26",
+    "capex": 0.0806,
+    "rev": 5.0019,
+    "kind": "실적"
+   }
+  ],
+  "capex_source": "FY2023~2025 = 10-K 현금흐름표 설비투자, TTM = FY2025 − 9개월25 + 9개월26(10-Q). 회사 설비투자 가이던스 없음",
+  "sites_none": "이번 회차에는 위성 판독 등록을 하지 못했다 — 10-K Item 2는 도시와 건물 면적만 적고 번지·호기별 생산능력이 없어 윤곽 측정부터 해야 한다. 다음 갱신 때 Fulton(미시시피) 구리관 공장부터 등록한다",
+  "facilities": {
+   "count": 50,
+   "count_basis": "FY2025 10-K Item 2 Properties 주요 시설 49곳(소유 30·임차 19, 계산) + 2026년 3월 인수한 Bison 쇼니 공장 1곳(3Q26 10-Q). 아래는 건물 면적 20만 제곱피트 이상 제조 시설과 Bison",
+   "source": "https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm",
+   "items": [
+    {
+     "name": "Fulton 공장",
+     "location": "미국 미시시피 Fulton",
+     "owned": "소유",
+     "use": "제조·포장·물류(Piping Systems)",
+     "area": {
+      "value": 778065,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "디캘브 공장",
+     "location": "미국 일리노이 디캘브",
+     "owned": "소유",
+     "use": "제조·물류(Industrial Metals)",
+     "area": {
+      "value": 593000,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Port Huron 공장",
+     "location": "미국 미시간 Port Huron",
+     "owned": "소유",
+     "use": "제조(Industrial Metals)",
+     "area": {
+      "value": 450000,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "New Market 공장",
+     "location": "미국 버지니아 New Market",
+     "owned": "소유",
+     "use": "제조·물류(Industrial Metals)",
+     "area": {
+      "value": 413120,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Bilston 구리관 공장",
+     "location": "영국 잉글랜드 Bilston",
+     "owned": "소유",
+     "use": "구리관 제조(Piping Systems)",
+     "area": {
+      "value": 402500,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Wynne 공장",
+     "location": "미국 아칸소 Wynne",
+     "owned": "소유",
+     "use": "제조·물류(Piping Systems)",
+     "area": {
+      "value": 400000,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "양주 공장(Jungwoo-Mueller)",
+     "location": "한국 경기도 양주",
+     "owned": "소유",
+     "use": "구리 접합 제품 제조(Piping Systems, 합작)",
+     "area": {
+      "value": 343909,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Plainville 공장",
+     "location": "미국 조지아 Plainville",
+     "owned": "소유",
+     "use": "제조·물류(Climate)",
+     "area": {
+      "value": 313835,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Belding 공장",
+     "location": "미국 미시간 Belding",
+     "owned": "소유",
+     "use": "제조(Industrial Metals)",
+     "area": {
+      "value": 293068,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Fort Worth 공장",
+     "location": "미국 텍사스 Fort Worth",
+     "owned": "소유",
+     "use": "제조(Climate)",
+     "area": {
+      "value": 266485,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Phoenix 공장",
+     "location": "미국 애리조나 Phoenix",
+     "owned": "소유",
+     "use": "제조·물류(Climate)",
+     "area": {
+      "value": 250250,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Olive Branch 공장",
+     "location": "미국 미시시피 Olive Branch",
+     "owned": "소유",
+     "use": "제조·물류(Climate)",
+     "area": {
+      "value": 205264,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Tampa 공장",
+     "location": "미국 플로리다 Tampa",
+     "owned": "소유",
+     "use": "제조·물류(Climate)",
+     "area": {
+      "value": 202614,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "London 구리관 공장(Great Lakes Copper)",
+     "location": "캐나다 온타리오 London",
+     "owned": "소유",
+     "use": "구리관 제조(Piping Systems)",
+     "area": {
+      "value": 200400,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Shawnee 구리관 공장(Bison)",
+     "location": "미국 오클라호마 Shawnee",
+     "owned": "미확인",
+     "use": "구리관 제조(Piping Systems)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시(2026-03-30 인수)",
+     "status": "가동"
+    }
+   ]
+  }
+ },
+ "sync": {
+  "why": "매출의 대부분이 구리값을 판매가에 넘기는 구조라 구리 가격 지수와 같이 움직이고, 물량은 공조·냉동 장비 생산을 따라간다",
+  "indicators": [
+   {
+    "label": "미국 구리 PPI",
+    "source": "ppi",
+    "input": "copper",
+    "country": "us",
+    "segment": "Piping Systems",
+    "why": "구리관 판매가는 원료 구리값에 연동(가격 전가)"
+   },
+   {
+    "label": "미국 공조·냉동 장비 PPI",
+    "source": "ppi",
+    "input": "hvac_equipment",
+    "country": "us",
+    "segment": "Climate",
+    "why": "Climate 부문 고객인 공조·냉동 장비 제조사의 가격·수요(업종 대용)"
+   },
+   {
+    "label": "미국 아연 PPI",
+    "source": "ppi",
+    "input": "zinc",
+    "country": "us",
+    "segment": "Industrial Metals",
+    "why": "황동봉 원료 가격"
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "business": "Piping Systems",
+   "segment": "Piping Systems",
+   "index": "ppi:copper",
+   "company": {
+    "yoy": null,
+    "basis": "회사 판매가 변화율 미공시 — 3Q 부문 가격 효과 +$122.2M(전년 부문 매출 $718.4M의 17.0%, 계산)만 공시. 비교 지수 = 미국 구리 PPI"
+   }
+  },
+  {
+   "business": "Climate",
+   "segment": "Climate",
+   "index": "ppi:hvac_equipment",
+   "company": {
+    "yoy": null,
+    "basis": "가격 인상률 미공시"
+   }
+  }
+ ],
+ "pq": {
+  "why": "구리관·황동봉 판매가는 구리값에 연동된다 — 회사 ASP·출하량 공시가 없어 미국 구리 PPI를 가격 대용으로 쓴다(회사 판매가 아님)",
+  "price": {
+   "source": "ppi",
+   "input": "copper",
+   "country": "us"
+  }
+ },
+ "ma": {
+  "deals": [
+   {
+    "target": "Nehring Electrical Works",
+    "closed": "2024-05-28",
+    "price": 0.5692,
+    "target_rev": 0.4288,
+    "financing": {
+     "cash": 0.5645,
+     "debt": 0.0,
+     "rate": 0.0,
+     "new_shares": 0
+    },
+    "integration_cost": 0.0027,
+    "synergies": [
+     {
+      "type": "매출",
+      "name": "전력 인프라·유틸리티 고객 확장",
+      "run_rate": 0.05,
+      "full_year": 2028,
+      "prob": 0.3,
+      "margin": 0.06,
+      "mechanism": "회사 유통망과 구리 조달력을 전선·케이블에 얹어 물량을 늘린다 — 회사가 시너지 금액을 밝히지 않아 추정",
+      "source": "추정 — FY2025 10-K 주석 2(에너지 인프라 확장 발판이라는 설명만)"
+     }
+    ]
+   },
+   {
+    "target": "Bison Metals Technologies",
+    "closed": "2026-03-30",
+    "price": 0.1396,
+    "target_rev": 0.2,
+    "financing": {
+     "cash": 0.1358,
+     "debt": 0.0052,
+     "rate": 0.0,
+     "new_shares": 0
+    },
+    "integration_cost": 0.0094,
+    "synergies": [
+     {
+      "type": "원가",
+      "name": "구리 조달·생산 통합",
+      "run_rate": 0.005,
+      "full_year": 2028,
+      "prob": 0.3,
+      "mechanism": "국내 구리관 공장 간 원료 조달과 생산 배분 통합 — 회사가 금액을 밝히지 않아 추정",
+      "source": "추정 — 3Q26 10-Q 주석 3(영업권은 매출 성장·운영 효율 기대라는 설명만)"
+     }
+    ]
+   }
+  ],
+  "acquirer": {
+   "eps": 4.03,
+   "shares": 0.2211,
+   "tax": 0.256,
+   "year0": 2026
+  },
+  "note": "Nehring 대가 $569.2M(현금 $564.5M + 조건부 대가 최대 $19.0M), FY2025 매출 $428.8M·영업이익 $25.9M(10-K 주석 2). Bison 대가 $139.6M — 인수 뒤 6개월 매출 $114.7M이라 연 매출 약 $0.2B로 추정, 3Q 인수 회계 비용 $9.4M. Elkhart($38.2M, 2024-08)는 규모가 작아 넣지 않았다. 세 건 모두 회사가 시너지 금액을 밝히지 않았다"
+ },
+ "midterm": {
+  "sub": "household_durables",
+  "etf": "AMEX:XHB",
+  "exposure": {
+   "tariff_codify": 0.5,
+   "infra_grid": 0.3
+  },
+  "why": "매출의 79%가 미국이고 수요는 주택·상업용 건축을 따른다 — 전력 인프라 종목 기본값 대신 주택 건설 ETF 반응으로 잰다. 관세의 입법 고착화 가능성이 낮아지면 국내 구리관 생산자에게는 불리한 쪽이라 관세 채널 노출을 절반으로 넣었고, 전선·케이블(Nehring)은 전력망 투자에 일부 노출된다"
+ },
+ "photos": [],
+ "sector_kpis": {
+  "none": "섹터 판단 틀 미분류(sector_data 해당 없음) — 금속 가공·건축 자재 틀이 없어 마진 구조·공급망 절로 본다"
+ },
+ "social": {
+  "none": "Quantral 최근 24시간·7일 언급 없음, 월간 요약 없음(2026-12-05 조회) — 집계된 것은 내부자 매도 공시뿐이라 리테일 화제는 없다"
+ },
+ "scenario_probs_why": "계산값(약세 40%·기본 15%·강세 45%)에서 강세 10%p를 기본으로 옮겼다. 계산은 추정 2명의 매출 범위로 만든 성장 표준편차 20%를 쓰는데, 연 2% 안팎으로 평탄한 컨센서스와 최근 10년 매출 변동에 견주면 양 끝이 지나치게 두껍다. 3Q 이익률 하락과 내부자 매도를 감안해 약세 쪽은 줄이지 않았다 — 이 조정은 목표주가를 낮추는 방향이다",
+ "terms": {
+  "라인세트": "에어컨 실내기와 실외기를 잇는 단열 구리 냉매 배관 묶음",
+  "피팅": "관과 관을 잇는 엘보·티 같은 이음 부품",
+  "황동봉": "구리와 아연 합금을 압출한 막대 — 밸브·이음쇠를 깎아 만드는 소재",
+  "캐소드": "전기 정련을 마친 순도 99.99% 구리판 — 구리관의 원료",
+  "스프레드": "제품 판매가와 원료 금속값의 차이 — 가공 업체의 실제 벌이",
+  "COMEX": "뉴욕상품거래소의 금속 선물 시장",
+  "LME": "런던금속거래소",
+  "플렉스 덕트": "공조 바람길로 쓰는 단열 주름관",
+  "동축 열교환기": "관 안에 관을 넣어 두 유체가 열을 주고받게 한 장치",
+  "니플": "양 끝에 나사산을 낸 짧은 연결관",
+  "선입선출": "먼저 산 재고를 먼저 판 것으로 원가를 잡는 방식 — 원료값이 오르면 이익이 부풀고 내리면 줄어든다",
+  "Piping Systems": "구리관·피팅·배관 부품 부문",
+  "Industrial Metals": "황동봉·단조품·전선과 케이블 부문",
+  "Climate": "냉동공조 밸브·부품과 플렉스 덕트 부문",
+  "HP": "호드릭-프레스콧 필터 — 시계열에서 추세를 떼어 내는 통계 기법",
+  "JP": "일본(지표 표의 국가 코드)"
+ },
+ "names": [
+  "Mueller Industries",
+  "MLI",
+  "Bison Metals Technologies",
+  "Bison",
+  "Nehring Electrical Works",
+  "Nehring",
+  "Elkhart Products",
+  "Elkhart",
+  "Sherwood Valve",
+  "Sherwood",
+  "Tecumseh",
+  "Cerro Flow Products",
+  "Cambridge-Lee",
+  "NIBCO",
+  "Wieland Chase",
+  "Prysmian",
+  "Southwire",
+  "Mueller Water Products",
+  "Worthington Enterprises",
+  "nVent Electric",
+  "A. O. Smith",
+  "Zurn Elkay Water Solutions",
+  "Watts Water Technologies",
+  "Jungwoo-Mueller",
+  "Great Lakes Copper",
+  "BlackRock",
+  "Vanguard",
+  "First Trust",
+  "BofA",
+  "Quantral",
+  "MWA",
+  "WOR",
+  "NVT",
+  "AOS",
+  "ZWS",
+  "WTS"
+ ],
+ "ladder": {
+  "exit": {
+   "pe": 15,
+   "net_margin": 0.15,
+   "opm": 0.19,
+   "basis": "출구 P/E 15배는 동종 중앙(17.9배)보다 낮고 지금 13.5배보다 조금 높다. 순이익률 15%·영업이익률 19%는 TTM(17.3%·21.5%)에서 스프레드가 일부 되돌아간다고 본 값이다"
+  },
+  "refs": [
+   {
+    "label": "FY2027 매출 컨센서스($B)",
+    "value": 5.4
+   },
+   {
+    "label": "FY2028 매출 컨센서스($B)",
+    "value": 5.55
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "시가총액 약 $23B — 출구 15배면 순이익 약 $1.55B, 매출 약 $10.3B가 필요하다. 지금 매출의 두 배다.",
+    "outlook": "컨센서스 매출 성장은 연 2%대다. 구리값 상승만으로는 이익이 따라오지 않으므로(3Q가 그 예다) 물량 증가와 인수가 함께 있어야 한다. 배수가 동종 수준(17.9배)으로 오르면 필요한 순이익은 약 $1.3B로 줄어든다."
+   },
+   "3": {
+    "verdict": "경로 미확인",
+    "path": "시가총액 약 $35B — 순이익 약 $2.3B, 매출 약 $15.5B",
+    "outlook": "미국 구리관·황동봉 시장 안에서는 닿기 어렵다 — 전선·케이블과 인접 분야의 대형 인수가 이어져야 한다"
+   },
+   "5": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 $58B — 순이익 약 $3.9B",
+    "outlook": "근거 없음"
+   },
+   "10": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 $116B — 순이익 약 $7.7B",
+    "outlook": "근거 없음"
+   }
+  },
+  "summary": "2배는 물량 증가·인수와 배수 정상화가 겹쳐야 하는 조건부이고, 3배 이상은 경로가 확인되지 않는다 — 성숙한 현금 창출 회사이지 텐배거 후보는 아니다"
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "컨센서스 매출은 FY2026 $5.31B에서 FY2028 $5.55B로 연 2%대 성장이라 5년 2배 경로가 아니다 — 데이터센터 잔고는 금액이 공시되지 않았다",
+    "evidence": "3Q26 8-K EX-99.1 https://www.sec.gov/Archives/edgar/data/89439/000008943926000038/exhibit991q32026earningsre.htm"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "차입 없이 TTM 영업이익률 21.5%, 투하자본 대비 수익률이 자본비용의 몇 배다. 다만 2019년 이전 영업이익률은 7% 안팎이었다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/89439/000008943926000041/mli-20260926.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "설비투자는 매출의 1.6%뿐이고 번 돈의 대부분이 자사주·배당·현금 축적으로 간다 — 인수(3년 $747M)가 유일한 재투자처인데 Nehring 영업이익률은 6.0%로 본업보다 낮다",
+    "evidence": "FY2025 10-K 주석 2 https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "CEO가 18년 재임하며 무차입으로 회사를 키웠지만, 최근 12개월 내부자 장내 매수 0건·매도 $44.8M이고 어닝콜과 가이던스가 없어 주주가 경영진 판단을 확인할 길이 좁다",
+    "evidence": "Form 4 30건(people_pack)·2026 위임장"
+   },
+   "change": {
+    "verdict": "fail",
+    "why": "3Q 물량은 늘었지만 영업이익률이 25.6%에서 19.8%로 내려갔고 EPS는 추정을 밑돌았다 — 2년 뒤 EPS 추정은 다음 12개월보다 7% 높은 데 그친다",
+    "evidence": "3Q26 10-Q"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배는 순이익 약 $3.9B가 필요해 경로가 없다 — 2배만 조건부다",
+    "evidence": "이 리포트의 2·3·5·10배 경로 계산"
+   }
+  },
+  "dissent": {
+   "view": "runway",
+   "why": "성숙한 미국 건축 자재 시장에서 물량 성장이 낮고, 매출 증가의 대부분이 구리값 전가다"
+  },
+  "hold": {
+   "kpis": [
+    "핵심 제품 물량 효과(10-Q 분기 공시)",
+    "Piping Systems 영업이익률",
+    "분기 자사주 매입액",
+    "COMEX 구리 분기 평균"
+   ],
+   "rule": "주가만 빠지고 물량 효과가 양수이고 Piping Systems 영업이익률이 20%를 넘으면 유지, 물량과 이익률이 함께 꺾이면 논리가 깨진다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "동종보다 25% 싼데 이익률은 더 높다",
+    "claim": "Fwd 1Y P/E 13.5배는 동종 6곳 중앙 17.9배보다 25% 낮지만 TTM 영업이익률 21.5%는 동종 중앙 18.8%보다 높다",
+    "evidence": "TTM 매출 $5.00B·영업이익 $1.08B, 순현금 $1.45B(시가총액의 13%)",
+    "variant": "시장은 지금 이익률을 정점으로 본다 — 컨센서스 EPS가 3년 동안 $4.0~4.3으로 평탄한데도 배수를 동종만큼 주지 않는다",
+    "proof": "구리값이 내리는 분기에 매출총이익 금액이 유지되는지(4Q26·1Q27 10-Q)",
+    "source": "3Q26 10-Q"
+   },
+   {
+    "title": "물량이 돌아섰다",
+    "claim": "상반기 −$14.1M이던 핵심 제품 물량 효과가 3Q에 +$83.5M으로 바뀌었다",
+    "evidence": "Industrial Metals 물량 +$90.0M(황동봉·전선), 배관 −$6.5M, Climate 매출 +12.8%",
+    "variant": "주택 부진만 보는 시각과 달리 전선·황동봉·상업용 공조가 물량을 끌고 있다 — 다만 이익률이 가장 낮은 부문이다",
+    "proof": "4Q 핵심 제품 물량 효과가 양수인지, Industrial Metals 매출총이익률이 12%를 넘는지",
+    "source": "3Q26 10-Q"
+   },
+   {
+    "title": "현금이 주식을 줄인다",
+    "claim": "3Q에만 $201.9M어치를 되샀고 승인 잔여가 약 3,750만 주(발행 주식의 17%)다",
+    "evidence": "TTM 영업현금 $770.2M, 설비투자 $80.6M, 배당 연 $152M 안팎",
+    "variant": "내부자는 $68 근처에서 팔았고 회사는 그 뒤 더 낮은 값에 샀다 — 4Q 평균 매입가가 3Q보다 낮다면 주당 가치에 유리하다",
+    "proof": "4Q 자사주 매입액과 평균 단가(10-K, 2027-02)",
+    "source": "3Q26 8-K EX-99.1"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-04-21",
+    "status": "완료",
+    "kind": "생성",
+    "event": "1Q26 실적 — 영업이익 $312.2M(사업 매각 이익 $41.4M 포함)",
+    "reaction": "+11.4%"
+   },
+   {
+    "date": "2026-08-10",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "CEO 장내 매도 34만 주 $23.4M(8/10~11) — 8/6 장중 고점 $71.12 직후",
+    "reaction": "8/11 → 10/19 −11.1%"
+   },
+   {
+    "date": "2026-10-20",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "3Q26 실적 — 매출 +32%인데 영업이익률 19.8%·EPS $1.00(추정 $1.08)",
+    "reaction": "−6.6%"
+   },
+   {
+    "date": "2026-11-20",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "구리·비철주 동반 급락 주간, 52주 종가 저점 $49.85(원인 미확인)",
+    "reaction": "−7.1%"
+   },
+   {
+    "date": "2027-02 초(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26·FY2026 실적과 10-K",
+    "check": "4Q EPS $0.80 이상, 핵심 제품 물량 효과 양수, Piping Systems 영업이익률 22% 이상, 4Q 자사주 $100M 이상",
+    "then": "충족이면 기본~강세, 영업이익률 18% 아래면 약세"
+   },
+   {
+    "date": "2027-04 하순(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "1Q27 실적",
+    "check": "매출총이익 금액이 1Q26 $358.4M 이상인지 — IB 전망대로 1분기 구리값이 약할 때의 스프레드 시험",
+    "then": "금액이 유지되면 '스프레드는 구조적' 쪽, 줄면 약세 경로"
+   },
+   {
+    "date": "2027-01~03",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "COMEX 구리값과 미국 주택 착공·민간 비주거 건설 지출",
+    "check": "구리 분기 평균이 3Q26 $6.48/lb 대비 10% 넘게 내리는지, 주택 착공이 연 136만 호(2025년)를 넘는지",
+    "then": "구리 급락 + 착공 부진이면 약세, 구리 안정 + 착공 회복이면 강세"
+   }
+  ],
+  "trade": {
+   "watch": "11월 20일 종가 저점($49.85) 부근은 구리·비철주 급락과 3Q 이익률 실망이 함께 반영된 자리다",
+   "confirm": "4Q 실적에서 핵심 제품 물량 효과 양수와 Piping Systems 영업이익률 22% 이상",
+   "invalid": "매출총이익 금액이 전년보다 줄거나 Piping Systems 영업이익률이 20% 아래, 또는 종가 $49.85 아래",
+   "trim": "목표주가 근처는 배수가 동종 하단까지 돌아온 자리라 추가 상승은 이익률이 20%대를 지킨다는 확인이 필요하다",
+   "style": "최근 네 번 실적일 변동이 −11.2%·+11.4%·+5.6%·−6.6%였다 — 콜이 없어 발표 당일 숫자만으로 크게 움직인다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "순현금이 시가총액의 13%인 무차입 회사가 동종보다 25% 싸다 — 현금을 빼면 선행 11.8배다",
+    "evidence": [
+     "Fwd 1Y P/E 13.5배 vs 동종 중앙 17.9배",
+     "현금·단기투자 $1.48B·차입 $26.5M",
+     "TTM 영업현금 $770.2M"
+    ],
+    "falsifier": "순현금이 $0.5B 아래로 줄거나 영업이익률이 15% 아래"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "물량이 3Q에 증가로 돌아섰고 자사주가 주당 이익을 받친다",
+    "evidence": [
+     "3Q 핵심 제품 물량 +$83.5M",
+     "3Q 자사주 $201.9M",
+     "9개 분기 연속 전년 대비 증익"
+    ],
+    "falsifier": "4Q 물량 효과 음수"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "매출은 구리값이 올린 것이고 이익은 제자리다 — 컨센서스 EPS도 3년 평탄하다",
+    "evidence": [
+     "3Q 매출 +31.6%·영업이익 +2.0%",
+     "FY2026~2028 EPS 추정 $4.01·$4.03·$4.30",
+     "커버리지 2명"
+    ],
+    "falsifier": "FY2027 EPS 추정이 $4.50 위로 오른다"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "이익률이 정점에서 내려오는 중이고 내부자는 팔았다",
+    "evidence": [
+     "영업이익률 3Q25 25.6% → 3Q26 19.8%",
+     "12개월 내부자 매도 $44.8M·매수 0건",
+     "2016~2019년 영업이익률 6.7~7.9%"
+    ],
+    "falsifier": "Piping Systems 영업이익률이 25% 위에서 2개 분기 유지"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "구리값이 꺾이면 매출·재고 평가·스프레드가 한꺼번에 줄어든다",
+    "evidence": [
+     "9개월 매출 증가 $823M 중 가격 $627M",
+     "재고 $621.4M(연초 대비 +22%)·매출채권 $724.0M(+52%)",
+     "IB 전망: 2027년 1분기 구리 $13,000/t 약세"
+    ],
+    "falsifier": "구리값이 10% 넘게 내린 분기에 매출총이익 금액이 늘어난다"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "현금을 빼면 11.8배다. 동종은 17.9배다."
+     },
+     {
+      "seat": "Buy",
+      "text": "물량이 3Q에 플러스로 돌았고 회사는 한 분기에 $202M어치를 샀다."
+     },
+     {
+      "seat": "Neutral",
+      "text": "매출 +32%에 영업이익 +2%다. 추정 EPS는 3년 동안 $4 근처에 머문다."
+     },
+     {
+      "seat": "Sell",
+      "text": "영업이익률이 1년 새 5.8%p 내렸고 CEO는 $68.78에 34만 주를 팔았다."
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "늘어난 매출의 76%가 구리값이다. 구리가 내리면 반대로 돈다."
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "13.5배가 싼지는 분모가 정상 이익인지에 달렸다. 2019년 영업이익률은 7.9%였다."
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "이익률은 내렸지만 매출총이익 금액은 $339.7M에서 $361.4M으로 늘었다. 분모가 커진 효과다."
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "2023년에 매출이 14% 줄었을 때도 영업이익률은 22.1%였다."
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "물량을 끈 것은 매출총이익률 11.8%인 Industrial Metals다. 배관 물량은 −$6.5M이었다."
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "2023년은 구리값이 버틴 해다. 구리값 급락기의 스프레드는 2022년 이후 시험된 적이 없다."
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "잔고가 늘었다는 말에는 금액이 없다. 콜이 없어 물어볼 수도 없다."
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "스프레드 시험이 남았다는 점은 받아들인다. 그래도 순현금과 자사주가 하방을 받친다.",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "유지한다. 4Q 물량과 Piping 이익률이 확인 지점이다."
+     },
+     {
+      "seat": "Neutral",
+      "text": "유지한다. 추정이 오르기 전에는 배수 정상화를 먼저 주기 어렵다."
+     },
+     {
+      "seat": "Sell",
+      "text": "매출총이익 금액이 늘었다는 반박은 맞다. 한 단계 올린다.",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "구리값 하락기 실적을 보기 전까지 낮은 쪽을 유지한다.",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "살아남은 반박은 '이익률은 내렸어도 매출총이익 금액은 늘었다'와 '순현금·자사주가 하방을 받친다'다. 반대로 '구리값 급락기의 스프레드는 시험되지 않았다'도 반박되지 않았다 — 그래서 가장 높은 등급은 채택하지 않았다",
+   "dissent": "Strong Sell 쪽 — 구리값 하락 시 매출·재고·스프레드 동시 축소"
+  }
+ },
+ "scenario_probs": {
+  "bear": 0.4,
+  "base": 0.25,
+  "bull": 0.35
+ }
+}

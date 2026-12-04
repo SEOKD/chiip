@@ -1,0 +1,101 @@
+auto: true
+id: us-mli
+name: Mueller Industries
+ticker: MLI
+unit: B$
+unit_usd: 1000000000.0
+industry: electrical_equipment
+region_mix:
+  US: 0.89
+  EU: 0.07
+  KR: 0.04
+tax: 0.256
+horizon: 10
+as_of: '2026-12-05'
+market:
+  date: '2026-12-05'
+  price: 53.22
+  shares: 0.221103
+  net_debt: -1.454378
+  source: 가격 = 2026-12-04 종가 $53.22(Easyconomics 실측 일봉·Fiscal.ai 종가 일치). 주식 수 217,974,381주(3Q
+    10-Q 표지, 2026-10-16 — 6/30 2대1 주식 분할 반영). 현금 $1,447.8M + 단기투자 $33.1M = $1,480.9M(9/26).
+    차입 = 장기차입 $5.2M + 운영 리스 부채 $21.3M(유동 $8.2M + 비유동 $13.1M) = $26.5M(9/26 10-Q)
+rev0: 5.31
+ic0: 2.08794
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.0169
+      end: 0.035
+      decay: 0.7
+    margin:
+      m0: 0.1992
+      target: 0.2171
+      year_target: 3
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.2102
+      - 0.2171
+    s2c: 2.396
+  bull:
+    prob: 0.35
+    growth:
+      start: 0.0923
+      end: 0.04
+      decay: 0.75
+    margin:
+      m0: 0.1992
+      target: 0.2371
+      year_target: 3
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.2102
+      - 0.2171
+    s2c: 2.755
+  bear:
+    prob: 0.4
+    growth:
+      start: -0.0584
+      end: 0.030000000000000002
+      decay: 0.6
+    margin:
+      m0: 0.1992
+      target: 0.1971
+      year_target: 3
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.2102
+      - 0.2171
+    s2c: 2.037
+mc:
+  sigma_growth: 0.0377
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 5.31
+  growth: 컨센서스 1년차 1.7%, 2년차 2.8%
+  margin: 1~2년차 컨센서스 21.0%, 21.7% 고정 → 목표 22%(3년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 2.396
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -5.8%~9.2%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.15, ''bull'': 0.45} → 모델 조정 {''bear'':
+    0.4, ''base'': 0.25, ''bull'': 0.35}(계산값(약세 40%·기본 15%·강세 45%)에서 강세 10%p를 기본으로
+    옮겼다. 계산은 추정 2명의 매출 범위로 만든 성장 표준편차 20%를 쓰는데, 연 2% 안팎으로 평탄한 컨센서스와 최근 10년 매출 변동에
+    견주면 양 끝이 지나치게 두껍다. 3Q 이익률 하락과 내부자 매도를 감안해 약세 쪽은 줄이지 않았다 — 이 조정은 목표주가를 낮추는 방향이다)
+    — 다음 해 매출 성장 분포로 계산 — 약세 -2.1% 아래·강세 +5.5% 위 확률. 내부 관점(컨센서스 +1.7%, σ 20.0%: 범위
+    15.1% ÷ d2(2) × 1.5) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  shares: 완전 희석 = 기본 0.217974381(2026-09-26) + 옵션·RSU·워런트·전환 0.0031 — 3Q26 희석 가중 주식
+    220,117천 주 − 기본 216,988천 주 = 주식 보상 3,129천 주(3Q
+notes:
+- 자동 생성(build_drivers) 2026-12-05 — 데이터 묶음 2026-12-05
+- '어닝콜 위험: 구리값 하락 시 재고 평가와 스프레드 축소(재고 일부는 선입선출)'
+- '어닝콜 위험: 주택 착공 부진 장기화'
+- '어닝콜 위험: 플라스틱 배관·알루미늄 열교환기로의 대체'
+evidence:
+- https://www.sec.gov/Archives/edgar/data/89439/000008943926000038/exhibit991q32026earningsre.htm
+- https://www.sec.gov/Archives/edgar/data/89439/000008943926000041/mli-20260926.htm
+- https://www.sec.gov/Archives/edgar/data/89439/000008943926000008/mli-20251227.htm
