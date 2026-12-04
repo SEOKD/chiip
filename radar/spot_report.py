@@ -28,9 +28,9 @@ from pollers import common  # noqa: E402
 OUT = common.ROOT / "radar" / "inbox" / "spot_report"
 STATE = "spot_report"
 SPEC = {
-    # DRAM은 두 칸 모두 qpx.kr 모듈 현물(원 출처 TrendForce) — 2026-11-25 마스터 지시, radar/qpx_spot.py
+    # DRAM 두 칸 = DRAMeXchange 첫 화면 'Module Spot Price' 표 Session Average(radar/dx_spot.py) — 2026-12-04 마스터 지시 "qpx.kr 말고 dramexchange.com을 파이프라인으로"
     "dram": {"title": "DRAM 모듈 현물가 추이", "tf_name": "DDR5 RDIMM 32GB 4800/5600 모듈 현물 (달러/모듈)", "dx_name": "DDR5 UDIMM 16GB 4800/5600 모듈 현물",
-             "src_up": "TrendForce (qpx.kr)", "src_dn": "TrendForce (qpx.kr)"},
+             "tf_item": "DDR5 RDIMM 32GB 4800/5600", "dx_item": "DDR5 UDIMM 16GB 4800/5600", "src_up": "DRAMeXchange", "src_dn": "DRAMeXchange"},
     "nand": {"title": "NAND 현물가 추이", "tf_name": "512Gb TLC 웨이퍼 현물 (달러)", "tf_item": "Wafer 512Gb TLC", "dx_product": "MLC 64Gb", "dx_name": "MLC 64Gb 칩 현물",
              "src_up": "TrendForce", "src_dn": "DRAMeXchange"},
 }
@@ -44,11 +44,9 @@ def since_day(today=None):
 
 def tf_points(kind, since):
     if kind == "dram":
-        import qpx_spot
-        import rdimm_spot
-        q = qpx_spot.points("rdimm32")
-        first = q[0][0] if q else date.max   # qpx 표(약 3개월) 앞은 TrendForce 직접 수집 주간 이력으로 잇는다 — 같은 원 출처·같은 품목
-        pts = q + [(date.fromisoformat(r["date"]), float(r["avg"])) for r in rdimm_spot.tf_read() if date.fromisoformat(r["date"]) < first]
+        import dx_spot
+        import trendforce_spot
+        pts = dx_spot._series(SPEC[kind]["tf_item"], since, trendforce_spot.read_rows())
     else:
         import trendforce_spot
         pts = trendforce_spot.wafer_series(SPEC[kind]["tf_item"])   # 주간 인사이트 글 정본 + 빈 주만 공개표·아카이브(2026-11-26). 채널(Badonions) 값은 쓰지 않는다
@@ -66,8 +64,9 @@ def continuous_tail(pts, gap=21):
 
 def dx_series(kind, since):
     if kind == "dram":
-        import qpx_spot
-        return qpx_spot.points("udimm16", since), "USD"
+        import dx_spot
+        import trendforce_spot
+        return dx_spot._series(SPEC[kind]["dx_item"], since, trendforce_spot.read_rows()), "USD"
     import memory_spot
     s = memory_spot.series(memory_spot.read_rows(), SPEC[kind]["dx_product"], since.isoformat(), memory_spot.config().get("anchors"))
     return ([(d, v) for d, v in s["points"]], s["unit"]) if s else ([], "")
@@ -78,7 +77,7 @@ def _chg(pts, days):
         return None
     ref = pts[-1][0] - timedelta(days=days)
     old = [p for p in pts if p[0] <= ref]
-    return (pts[-1][1] / old[-1][1] - 1) * 100 if old and (ref - old[-1][0]).days <= 10 else None
+    return (pts[-1][1] / old[-1][1] - 1) * 100 if old and (ref - old[-1][0]).days <= 14 else None   # 주간 표는 한 주가 빠질 수 있어 14일까지(2026-12-04)
 
 
 def _nice(v):
@@ -191,6 +190,11 @@ def _pct(v):
 def caption(summ, read=""):
     t, d = summ.get("trendforce"), summ.get("dramexchange")
     lines = [f"[Chiip Spot] {SPEC[summ['kind']]['title']} — {summ['as_of']}"]
+    if summ["kind"] == "dram":   # 간결 양식(2026-12-04 마스터 지시) — 품목마다 이름·1주·1개월만, 풀이 문단 없음
+        for x, name in ((t, summ["tf_name"].split(" (")[0]), (d, summ["dx_name"])):
+            if x:
+                lines += ["", f"➡️{name}", f"1주 {_pct(x['chg_1w'])}", f"1개월 {_pct(x['chg_1m'])}"]
+        return "\n".join(lines)
     if t:
         lines.append(f"{summ['tf_name'].split(' (')[0]}: ${t['last'][1]:,.2f}({t['last'][0][5:]}) · 1주 {_pct(t['chg_1w'])} · 1개월 {_pct(t['chg_1m'])} — {SPEC[summ['kind']]['src_up']}")
     if d:
@@ -217,8 +221,9 @@ def status():
     except Exception:
         pass
     try:
-        import qpx_spot
-        qpx_spot.update()   # 6시간에 한 번만 실제로 읽는다
+        import dx_spot
+        import trendforce_spot
+        trendforce_spot.merge(dx_spot.parse(common.http_get(dx_spot.URL, timeout=40).decode("utf-8", "ignore"))[1])   # DRAMeXchange 첫 화면 표 저장만(dx_spot 발송 상태는 건드리지 않는다)
     except Exception:
         pass
     try:

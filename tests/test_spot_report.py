@@ -34,14 +34,16 @@ class TestSpotReport(unittest.TestCase):
         self.assertNotIn("Badonions", c)
         self.assertIn("1개월 미확인", c)
 
-    def test_dram_caption_is_two_modules_from_qpx(self):
+    def test_dram_caption_compact_from_dramexchange(self):   # 2026-12-04 마스터 지시 — DRAMeXchange 모듈 표, 이름·1주·1개월만
         summ = {"kind": "dram", "as_of": "2026-11-25", "dx_unit": "USD", "tf_name": S.SPEC["dram"]["tf_name"], "dx_name": S.SPEC["dram"]["dx_name"],
                 "trendforce": {"last": ["2026-11-24", 1865.0], "chg_1w": -4.4, "chg_1m": -10.0},
                 "dramexchange": {"last": ["2026-11-24", 244.33], "chg_1w": -0.3, "chg_1m": 1.0}}
         c = S.caption(summ)
-        self.assertIn("UDIMM 16GB", c)
-        self.assertIn("qpx.kr", c)
-        self.assertNotIn("DRAMeXchange", c)
+        self.assertIn("➡️DDR5 UDIMM 16GB 4800/5600 모듈 현물\n1주 -0.3%\n1개월 +1.0%", c)
+        self.assertIn("➡️DDR5 RDIMM 32GB 4800/5600 모듈 현물\n1주 -4.4%\n1개월 -10.0%", c)
+        self.assertNotIn("qpx", c)
+        self.assertNotIn("$", c)
+        self.assertEqual(S.SPEC["dram"]["src_up"], "DRAMeXchange")
 
 
 class TestQpxParse(unittest.TestCase):

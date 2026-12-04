@@ -38,7 +38,7 @@ WAFERS = ["Wafer 512Gb TLC", "Wafer 256Gb TLC", "Wafer 128Gb TLC"]
 LINE = [(0.165, 0.471, 0.839), (0.80, 0.33, 0.10), (0.20, 0.60, 0.35)]
 # 2026-12-01 마스터 지시 "DRAM Spot Price에 아래 항목만 그려라" — 모듈표의 두 품목만 'DRAM Spot Price'로 그린다. 칩 현물표(dram)는 저장만, 그림·발송 없음
 KEEP = {"module": ["DDR5 RDIMM 32GB 4800/5600", "DDR5 UDIMM 16GB 4800/5600"], "wafer": WAFERS}
-SEND = ("module", "wafer")
+SEND = ("wafer",)   # 모듈 표는 Chiip Spot "DRAM 모듈 현물가 추이"(radar/spot_report.py)가 보낸다 — 같은 값 두 통 방지(2026-12-04)
 
 
 def _item(key, name):
