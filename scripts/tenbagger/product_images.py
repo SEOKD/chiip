@@ -61,8 +61,24 @@ def product_dir(slug):
     return ROOT / "knowledge" / "models" / "products" / slug
 
 
+CONFIRMED_STATUS = ("확인", "회사 발표", "회사 공시", "공시")   # 목록형 BOM의 status 중 1차 출처 — '보도'·'추정'은 이름표에 올리지 않는다(ADR-017)
+
+
+def as_bom(b):
+    """BOM 정규형 {"items": [{no, part, confidence, …}]}. 모델이 datapack 제품 bom을 부품 목록(list, status 칸)으로 쓴 경우를 바꾼다
+    (2026-12-04 NVDA·ORCL: 목록형 bom에서 .get("items")가 터져 이미 만든 제품 그림까지 리포트에서 '이미지 없음(AttributeError)'이 됐다)"""
+    if isinstance(b, list):
+        items = []
+        for i, x in enumerate(y for y in b if isinstance(y, dict)):
+            st = x.get("status")
+            conf = x.get("confidence") or ("확인" if st in CONFIRMED_STATUS else (st or "추정"))
+            items.append({**x, "no": x.get("no") or i + 1, "part": x.get("part") or x.get("name") or "미확인", "confidence": conf})
+        return {"items": items, "converted_from": "list"} if items else None
+    return b if isinstance(b, dict) else None
+
+
 def confirmed(bom):
-    return [x for x in (bom or {}).get("items") or [] if x.get("confidence") == "확인" and x.get("kind") not in ("장비", "소재")]
+    return [x for x in (as_bom(bom) or {}).get("items") or [] if x.get("confidence") == "확인" and x.get("kind") not in ("장비", "소재")]
 
 
 def ordered(bom):
@@ -111,7 +127,7 @@ def is_holding(p):
 
 def others_only(bom):
     """웹 검색 부품이 모두 다른 회사 것(this_company false)이면 이 회사 제품 그림이 아니다"""
-    items = (bom or {}).get("items") or []
+    items = (as_bom(bom) or {}).get("items") or []
     return bool(items) and all(x.get("this_company") is False for x in items)
 
 
@@ -130,7 +146,8 @@ def targets_company(cid, c=None, discover=False):
     for p in [x for x in prods if x.get("kind") != "서비스"]:   # 분해도는 물리 제품만
         if n >= mx["exploded"]:
             break
-        bom = ({**p["bom"], "this_company_product": p["bom"].get("this_company_product", True)} if p.get("bom") else None) or auto_bom(cid, p, c, discover)   # datapack 제품의 BOM = 이 회사 제품(2026-11-15 — 표시가 없어 분해도 12곳이 검수에서 떨어졌다)
+        pb = as_bom(p.get("bom"))   # 목록형 bom도 받는다(2026-12-04)
+        bom = ({**pb, "this_company_product": pb.get("this_company_product", True)} if pb else None) or auto_bom(cid, p, c, discover)   # datapack 제품의 BOM = 이 회사 제품(2026-11-15 — 표시가 없어 분해도 12곳이 검수에서 떨어졌다)
         if bom and len(confirmed(bom)) >= c["min_confirmed_parts"] and not others_only(bom):
             n += 1
             out.append({"scope": "company", "id": cid, "kind": "exploded", "n": n, "name": p["name"], "name_en": p.get("name_en") or bom.get("name_en"),
@@ -524,7 +541,7 @@ def gaps(cid=None, slug=None, c=None):
             out.append(f"{p['name']}: name_en 없음(영어 설명문)")
         if p.get("kind") != "서비스" and not p.get("what_en"):
             out.append(f"{p['name']}: what_en 없음")
-        b = p.get("bom")
+        b = as_bom(p.get("bom"))
         if not b:
             out.append(f"{p['name']}: bom 없음 — 분해도 불가(공시·IR·어닝콜로 부품·공급사·출처를 채운다)")
         elif len(confirmed(b)) < c["min_confirmed_parts"]:

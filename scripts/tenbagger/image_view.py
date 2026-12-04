@@ -36,7 +36,7 @@ def _parts(t):
         import json
         dp = json.loads((P.company_dir(t["id"]) / "datapack.json").read_text(encoding="utf-8"))
         p = next((x for x in ((dp.get("narrative") or {}).get("lead") or {}).get("products") or [] if x.get("name") == t["name"]), None)
-        bom = (p or {}).get("bom") or (P.auto_bom(t["id"], p, discover=False) if p else None)   # datapack BOM이 없으면 웹 검색으로 찾아 둔 부품(새로 찾지는 않는다)
+        bom = P.as_bom((p or {}).get("bom")) or (P.auto_bom(t["id"], p, discover=False) if p else None)   # datapack BOM이 없으면 웹 검색으로 찾아 둔 부품(새로 찾지는 않는다)
         return P.ordered(bom) if bom else []
     except (OSError, ValueError, KeyError, TypeError):
         return []
@@ -123,9 +123,9 @@ def company_blocks(cid, c=None):
     # 확인 부품이 6개 미만이라 분해도를 그리지 않는 제품도 BOM 표는 넣는다
     dp = __import__("json").loads((P.company_dir(cid) / "datapack.json").read_text(encoding="utf-8"))
     for p in ((dp.get("narrative") or {}).get("lead") or {}).get("products") or []:
-        if p.get("bom") and 0 < len(P.confirmed(p["bom"])) < c["min_confirmed_parts"]:
+        if P.as_bom(p.get("bom")) and 0 < len(P.confirmed(p["bom"])) < c["min_confirmed_parts"]:
             out["supply"].append({"type": "p", "text": f"{p['name']}: 출처 있는 부품이 {len(P.confirmed(p['bom']))}개라 분해도 대신 BOM 표만 싣는다."})
-            out["supply"].append(bom_block(p["bom"], "company"))
+            out["supply"].append(bom_block(P.as_bom(p["bom"]), "company"))
     return out
 
 
