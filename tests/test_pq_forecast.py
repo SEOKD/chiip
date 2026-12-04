@@ -86,7 +86,18 @@ class TestLongCycle(unittest.TestCase):
         d = dp(44)
         titles = [b["chart"]["title"] for b in pv.section(d)["blocks"] if b["type"] == "chart"]
         self.assertFalse(any("P·Q 프리미엄" in t for t in titles))
-        self.assertTrue(any("10년 P·Q 사이클" in t for t in titles))
+        self.assertTrue(any("10년 P·Q 절대 수준" in t for t in titles))   # 절대 수준(지수·추세) 그림이 먼저(2026-12-04)
+        self.assertTrue(any("P·Q 사이클 괴리" in t for t in titles))
+
+    def test_level_chart_index_and_trend(self):
+        d = dp(44)
+        lc = pv.long_cycle(d, d["pq"])
+        ch = pv.level_chart(lc["pts"], lc["proj"])
+        self.assertTrue(ch["log"])
+        self.assertEqual(ch["series"][0]["points"][0][1], 100.0)   # 첫 분기 = 100
+        self.assertTrue(ch["series"][1]["dash"])
+        if lc["proj"]:
+            self.assertEqual(ch["est_from"], lc["proj"][0]["q"])
 
 
 if __name__ == "__main__":

@@ -386,7 +386,8 @@ def long_cycle(dp, pq, history=None, db=sv.HS_DB, fred_cache=None, c=None):
         for i, (lpf, lqf, sp, sq, w) in enumerate(zip(fcast["lp"], fcast["lq"], fcast["se_p"], fcast["se_q"], fcast["w"])):
             a, b = lpf - tp[n + i], lqf - tv[n + i]
             pa, qa = premiums(a, b, gpm_mid, m_q, c)
-            proj.append({"q": sv.shift_q(now["q"], i + 1), "g_p": a, "g_q": b, "prem_p": pa, "prem_q": qa, "se_p": sp, "se_q": sq, "w_cons": w})
+            proj.append({"q": sv.shift_q(now["q"], i + 1), "g_p": a, "g_q": b, "prem_p": pa, "prem_q": qa, "se_p": sp, "se_q": sq, "w_cons": w,
+                         "p": math.exp(lpf), "vol": math.exp(lqf), "trend_p": math.exp(tp[n + i]), "trend_q": math.exp(tv[n + i])})   # 절대 수준 그림용(2026-12-04)
         out["proj"] = proj
         for k, g0, ser in (("P", now["g_p"], [x["g_p"] for x in proj]), ("Q", now["g_q"], [x["g_q"] for x in proj])):
             if abs(g0) > 1e-3:
@@ -466,14 +467,21 @@ def long_blocks(lc, label):
     B = [{"type": "hl", "text": head}]
     xs = [x["q"] for x in pts]
     proj = lc["proj"] or []
-    B.append({"type": "chart", "chart": {"kind": "line", "title": "10년 P·Q 사이클 — 추세(HP 필터) 대비 갭과 8분기 전망", "unit": "%", "now": now["q"], "series": [
-        {"name": "가격(P) 갭", "color": "b", "points": [[x["q"], round((math.exp(x["g_p"]) - 1) * 100, 1)] for x in pts]},
-        {"name": "물량(Q) 갭", "color": "c", "points": [[x["q"], round((math.exp(x["g_q"]) - 1) * 100, 1)] for x in pts]},
+    lv = level_chart(pts, proj)
+    if lv:
+        B.append({"type": "chart", "chart": lv})
+    B.append({"type": "chart", "chart": {"kind": "line", "title": "P·Q 사이클 괴리 — 실제 ÷ 추세 − 1(%) · 0 = 정상(mid-cycle) 수준, +면 추세보다 위, 8분기 전망", "unit": "%", "now": now["q"], "series": [
+        {"name": "가격(P) 추세 대비", "color": "b", "points": [[x["q"], round((math.exp(x["g_p"]) - 1) * 100, 1)] for x in pts]},
+        {"name": "물량(Q) 추세 대비", "color": "c", "points": [[x["q"], round((math.exp(x["g_q"]) - 1) * 100, 1)] for x in pts]},
         {"name": "P 전망", "color": "e", "points": [[now["q"], round((math.exp(now["g_p"]) - 1) * 100, 1)]] + [[p["q"], round((math.exp(p["g_p"]) - 1) * 100, 1)] for p in proj]},
         {"name": "Q 전망", "color": "d", "points": [[now["q"], round((math.exp(now["g_q"]) - 1) * 100, 1)]] + [[p["q"], round((math.exp(p["g_q"]) - 1) * 100, 1)] for p in proj]}]}})
     hv = lambda k: UNKNOWN if not lc["half"][k] else f"{lc['half'][k]}분기"
     f = lambda p, k: UNKNOWN if not p else f"{p[k] * 100:+.0f}%"
-    rows = [["추세 대비 갭(현재)", _pct(math.exp(now["g_p"]) - 1), _pct(math.exp(now["g_q"]) - 1)],
+    b0 = pts[0]
+    ix = lambda v, base: f"{v / base * 100:,.0f}"
+    rows = [[f"수준 지수(현재, {b0['q']} = 100)", ix(now["p"], b0["p"]), ix(now["vol"], b0["vol"])],
+            ["추세 수준 지수(현재)", ix(now["trend_p"], b0["p"]), ix(now["trend_q"], b0["vol"])],
+            ["추세 대비 갭(현재)", _pct(math.exp(now["g_p"]) - 1), _pct(math.exp(now["g_q"]) - 1)],
             ["사이클 시계", lc["clock_p"], lc["clock_q"]], ["10년 분위", f"{lc['pct_p'] * 100:.0f}%", f"{lc['pct_q'] * 100:.0f}%"],
             ["프리미엄(현재)", f"{pp * 100:+.0f}%", f"{pq_ * 100:+.0f}%"],
             ["프리미엄 4분기 뒤", f(proj[3] if len(proj) > 3 else None, "prem_p"), f(proj[3] if len(proj) > 3 else None, "prem_q")],
@@ -493,6 +501,28 @@ def long_blocks(lc, label):
                "끝점 편향을 줄이려고 전망 경로를 이어 붙인 뒤 HP 필터를 다시 건다(Kaiser·Maravall 1999). 80% 범위는 예측 오차(TTM이 4분기씩 겹쳐 생기는 자기상관을 뉴이·웨스트 장기 분산으로 반영)와 애널리스트 범위에서 낸다. 모형 산출이며 가이던스가 아니다.")
     B.append({"type": "p", "text": note})
     return B
+
+
+def level_chart(pts, proj):
+    """P·Q 절대 수준 — 가격 지수·물량 지수(첫 분기 = 100, 로그 축)와 HP 추세(점선), 8분기 전망(음영)
+    (마스터 지시 2026-12-04 "P·Q 갭이 무엇인지? 갭 말고 절대값으로 표기하는 게 낫다고 판단하면 그렇게 바꿔라").
+    갭만 그리면 '정상 수준이 어디인지·지금 얼마나 커졌는지'가 안 보인다 — 수준과 추세를 함께 그려 갭을 두 선 사이 거리로 보이게 한다.
+    물량은 TTM 매출 ÷ 가격 지수(불변 가격 매출)라 원 단위가 없다 — 지수로 쓴다. 로그 축이라 같은 세로 거리 = 같은 % 괴리"""
+    if len(pts) < 2:
+        return None
+    b0 = pts[0]
+    ix = lambda v, base: round(v / base * 100, 1) if v and base else None
+    rows = pts + (proj or [])
+    ser = [{"name": "가격(P) 지수", "color": "b", "points": [[x["q"], ix(x.get("p"), b0["p"])] for x in rows]},
+           {"name": "가격 추세(HP)", "color": "b", "dash": True, "points": [[x["q"], ix(x.get("trend_p"), b0["p"])] for x in rows]},
+           {"name": "물량(Q) 지수", "color": "c", "points": [[x["q"], ix(x.get("vol"), b0["vol"])] for x in rows]},
+           {"name": "물량 추세(HP)", "color": "c", "dash": True, "points": [[x["q"], ix(x.get("trend_q"), b0["vol"])] for x in rows]}]
+    out = {"kind": "line", "log": True, "now": pts[-1]["q"], "unit": "",
+           "title": f"10년 P·Q 절대 수준 — 가격·물량 지수({b0['q']} = 100, 로그 축)와 정상 수준 추세(점선)" + (f" · 다음 {len(proj)}개 분기 전망" if proj else ""),
+           "series": ser}
+    if proj:
+        out["est_from"] = proj[0]["q"]
+    return out
 
 
 def band4(p, k):
