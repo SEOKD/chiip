@@ -9,91 +9,101 @@ region_mix:
   US: 1.0
 tax: 0.15
 horizon: 10
-as_of: '2026-11-06'
+as_of: '2026-12-04'
 market:
-  date: '2026-11-06'
-  price: 186.64
-  shares: 24.242
-  net_debt: -66.003
-  source: 가격 2026-11-06 종가 $186.64 · 주식 수 24,147M(FQ2 FY27 10-Q 표지 기준 근사, yfinance
-    shares_outstanding) · 현금+단기투자 $99,369M·차입 단기 $1,000M + 장기 $32,366M(10-Q 2026-07-26)
-rev0: 413.15
-ic0: 162.981
+  date: '2026-12-04'
+  price: 150.57
+  shares: 24.186
+  net_debt: -65.36
+  source: 가격 2026-12-03 종가 $150.57 · 주식 수 24,106M(FQ3 FY27 기본 가중평균 — 10-Q 미제출로 표지
+    주식 수 미확인) · 현금 $29,089M + 시장성 채무증권 $24,423M + 시장성 지분증권 $44,219M(이 중 단기 매각 제한 포함)
+    · 차입 장기 $32,371M(8-K 재무상태표 2026-10-25)
+rev0: 423.68
+ic0: 207.083
 scenarios:
   base:
-    prob: 0.5
+    prob: 0.35
     growth:
-      start: 0.7291
+      start: 0.7736
       end: 0.035
-      decay: 0.425
+      decay: 0.455
     margin:
-      m0: 0.6318
-      target: 0.6242
+      m0: 0.6273
+      target: 0.6329
       year_target: 3
       lr: 0.4
       lam: 0.35
       anchors:
-      - 0.6188
-      - 0.6242
+      - 0.6314
+      - 0.6329
     s2c: 3.0
   bull:
-    prob: 0.3
+    prob: 0.1
     growth:
-      start: 0.0408
+      start: 1.747
       end: 0.04
-      decay: 0.475
+      decay: 0.505
     margin:
-      m0: 0.6318
-      target: 0.6442
+      m0: 0.6273
+      target: 0.6529
       year_target: 3
       lr: 0.4
       lam: 0.25
       anchors:
-      - 0.6188
-      - 0.6242
+      - 0.6314
+      - 0.6329
     s2c: 3.45
   bear:
-    prob: 0.2
+    prob: 0.55
     growth:
-      start: -0.0221
+      start: 0.401
       end: 0.030000000000000002
-      decay: 0.32499999999999996
+      decay: 0.355
     margin:
-      m0: 0.6318
-      target: 0.6042
+      m0: 0.6273
+      target: 0.6129
       year_target: 3
       lr: 0.4
       lam: 0.5
       anchors:
-      - 0.6188
-      - 0.6242
+      - 0.6314
+      - 0.6329
     s2c: 2.55
 mc:
-  sigma_growth: 0.03
+  sigma_growth: 0.12
   sigma_margin: 0.02
   sigma_s2c: 0.2
   sigma_wacc: 0.005
 provenance:
-  rev0: '회사 가이던스 중간값 [411.0, 415.3] (FQ2 FY27 실적·콜 2026-08-26: FQ3 매출 $108B ± 2%,
-    GM 74% ± 0.5%p, 비GAAP 영업비용 약 $9.0B. GM은 FQ4 71~72% 저점 뒤 FY28 72~73%. FY28 매출 약
-    +70%(공급 기준 예비 전망), CPU 매출 2배 이상. 중국 데이터센터 컴퓨팅은 전망에서 제외)'
-  growth: 컨센서스 1년차 72.9%, 2년차 33.0%
-  margin: 1~2년차 컨센서스 61.9%, 62.4% 고정 → 목표 62%(3년차, 덮어쓰기) → 장기 수렴 40%
-  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.859 → 덮어쓰기 3.0
-  range: 컨센서스 최저·최고 추정 → 1년차 성장 -2.2%~4.1%
-  probs: '어닝콜 톤 ''up'' 규칙 {''bear'': 0.2, ''base'': 0.5, ''bull'': 0.3}'
-  overrides: '장기 이익률 40%(lr): 비GAAP 영업이익률 65%는 공급 부족기 정점 — 경쟁·고객 자체 칩이 들어오는 장기에는 40%로
-    수렴(근거 약함) / 매출÷투하자본 3.0: TTM 1.86은 현금성 투자 일부·지분 투자 $51B 포함 — 팹리스 증분 기준(근거 약함)'
-  shares: 완전 희석 = 기본 24.147(2026-08-21) + 옵션·RSU·워런트·전환 0.0950 — FQ2 FY27 10-Q 희석
-    가중 주식 24,285M − 기본 24,190M = 95M주(RSU 등, 자기
+  rev0: '회사 가이던스 중간값 [419.78, 427.58] (FQ3 FY27 8-K CFO 코멘터리·콜 2026-11-17: FQ4(14주)
+    매출 $130.0B ± 3%, GM 71.0~72.0%, 비GAAP 영업비용 약 $10.7B. FY28 매출 약 +75%(직전 +70%, 더
+    높아진 FY27 기준). 2027년 GM 72~73%(콜 질의응답, 직전과 같다). 중국 데이터센터 컴퓨팅은 전망에서 제외)'
+  growth: 컨센서스 1년차 77.4%, 2년차 37.1%
+  margin: 1~2년차 컨센서스 63.1%, 63.3% 고정 → 목표 63%(3년차, 덮어쓰기) → 장기 수렴 40%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.747 → 덮어쓰기 3.0
+  range: 컨센서스 최저·최고 추정(FY2028) → 1년차 성장 40.1%~174.7%
+  probs: '근거 계산 {''bear'': 0.55, ''base'': 0.35, ''bull'': 0.1} — 다음 해 매출 성장 분포로 계산
+    — 약세 +58.7% 아래·강세 +126.0% 위 확률. 내부 관점(컨센서스 +77.4%, σ 51.4%: 범위 134.6% ÷ d2(54)
+    × 1.5) 70% + 외부 관점(같은 규모 >500억$ 실제 1년 성장, 중앙값 +3.6%) 30%'
+  overrides: '장기 이익률 40%(lr): 비GAAP 영업이익률 66%는 공급 부족기 정점 — 경쟁·고객 자체 칩·수출통제가 들어오는 장기에는
+    40%로 수렴(근거 약함) / 매출÷투하자본 3.0: TTM 1.75는 비상장 지분 $65.5B를 투하자본에 포함한 값 — 팹리스 증분 기준(근거
+    약함)'
+  shares: '완전 희석 = 기본 24.106(2026-10-25) + 옵션·RSU·워런트·전환 0.0800 — FQ3 FY27 희석 가중 주식
+    24,186M − 기본 24,106M = 80M주(RSU 등, 자기주식법) '
 notes:
-- 자동 생성(build_drivers) 2026-11-07 — 데이터 묶음 2026-11-06
-- '어닝콜 위험: 공급 제약(웨이퍼·HBM·LPS)'
-- '어닝콜 위험: 메모리 원가로 GM 하락'
-- '어닝콜 위험: 고객 자체 칩(XPU)'
+- 자동 생성(build_drivers) 2026-12-04 — 데이터 묶음 2026-12-04
+- '어닝콜 위험: CEO 관련 독립위원회 조사·정부 조사 진행(11/23 회사 발표)'
+- '어닝콜 위험: 수출통제 강화 — 중국 Hopper 출하 중단'
+- '어닝콜 위험: 공급 약정 $390B·보증 최대 $118B·네오클라우드 약정 $32B'
 evidence:
+- NVIDIA FQ3 FY27 실적 8-K(2026-11-17) 실적 보도자료 https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm
+- CFO 코멘터리(EX-99.2) https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm
+- 보충 재무 자료(EX-99.3) https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm
+- CEO 사임 8-K(2026-11-12, Item 5.02) https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm
+- CEO 복귀 8-K(2026-11-23, Item 5.02) https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm
 - NVIDIA FQ2 FY27 10-Q https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm
-- FQ2 FY27 어닝콜 요지(라이선스, 자기 말 요약)
-- Fiscal.ai 추정·재무·세그먼트 2026-11-07
+- FQ3 FY27 어닝콜(2026-11-17)
+- Fiscal.ai 추정·재무·배수 2026-12-04
 - Data provided by Zacks Investment Research, Inc., www.zacksdata.com
-- Quantral 커뮤니티 점수·월간 요약 2026-11-07
+- Easyconomics(yfinance) 프로필·일봉 2026-12-04
+- Quantral 커뮤니티 점수·월간 요약 2026-12-04
