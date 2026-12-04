@@ -2,7 +2,7 @@
  "id": "us-klic",
  "name": "Kulicke and Soffa Industries",
  "ticker": "KLIC",
- "as_of": "2026-11-19",
+ "as_of": "2026-12-04",
  "unit": "B$",
  "industry": "semicap",
  "region_mix": {
@@ -10,22 +10,22 @@
   "Asia_ex_China": 0.39,
   "US": 0.05
  },
- "tax": 0.15,
+ "tax": 0.21,
  "profile": {
-  "price": 66.99,
-  "price_date": "2026-11-18",
-  "shares_basic": 0.052322,
-  "shares_date": "2026-10-03",
+  "price": 64.81,
+  "price_date": "2026-12-03",
+  "shares_basic": 0.052882698,
+  "shares_date": "2026-11-13",
   "cash": 0.517026,
   "debt": 0.0,
   "leases": 0.038536,
-  "source": "가격 = 2026-11-18 종가 $66.99(TradingView, 실적 발표는 그날 장 마감 뒤 — 반응 미반영) · 기본 주식 수 52,322천 주(4Q 기본 가중평균, 2026-10-03 — 10-Q 표지 2026-07-31 52,329,115주와 0.01% 차이) · 현금 $329.0M + 단기투자 $188.0M = $517.0M(2026-10-03, 4Q 보도자료 재무상태표) · 차입 없음 · 운영 리스 부채 $38.5M(6.6 + 32.0)"
+  "source": "가격 = 2026-12-03 종가 $64.81(Easyconomics 실측 일봉·Fiscal.ai 종가 일치, 12/4 조회) · 기본 주식 수 52,882,698주(FY26 10-K 표지, 2026-11-13 — 10월 RSU·PSU 귀속 반영) · 현금 $329.0M + 단기투자 $188.0M = $517.0M(2026-10-03, 10-K) · 차입 없음 · 운영 리스 부채 $38.5M(6.6 + 32.0)"
  },
  "dilution": {
-  "potential_total": 0.0013,
-  "rsu": 0.0013,
-  "date": "2026-10-03",
-  "source": "4Q 희석 가중평균 53,624천 주 − 기본 52,322천 주 ≈ 130만 주(RSU·PSU, 4Q 보도자료)"
+  "potential_total": 0.000741,
+  "rsu": 0.000741,
+  "date": "2026-11-13",
+  "source": "4Q 희석 가중평균 53,624천 주 − 10-K 표지 52,883천 주(11/13) = 남은 RSU·PSU 약 74만 주(계산). 4Q 기본 가중평균 52,322천 주와 표지의 차이 56만 주는 10월 귀속분(Form 4 10/11~10/14)"
  },
  "financials": {
   "rev_ttm": 1.182936,
@@ -33,37 +33,41 @@
   "ebit_adj_ttm": 0.243742,
   "invested_capital": 0.503557,
   "capex_ttm": 0.021819,
-  "da_ttm": 0.016,
+  "da_ttm": 0.015819,
   "sbc_ttm": 0.02686,
   "rev_growth_ttm": 0.8085,
   "basis": "GAAP",
-  "note": "TTM = FY26(2025-10-05~2026-10-03, 1Q~4Q 합). GAAP 영업이익 $211.8M, 비GAAP 영업이익 $243.7M(25.2+46.3+75.8+96.5, 보도자료 조정표). CAPEX $21.8M·SBC $26.9M은 FY 보도자료, 감가상각은 4Q 현금흐름 세부 미공개로 4Q25~3Q26 Fiscal.ai 근사 $16M. 투하자본 = 자기자본 $982.0M + 리스 $38.5M − 현금·단기투자 $517.0M = $503.6M"
+  "note": "TTM = FY26(2025-10-05~2026-10-03, 1Q~4Q 합) 매출 $1,182.9M. GAAP 영업이익 $211.8M(10-K), 비GAAP 영업이익 $243.7M(25.2+46.3+75.8+96.5, 보도자료 조정표). CAPEX $21.8M(현금흐름표 유형자산 매입 — 10-K 부문 표의 발생 기준은 $27.1M)·감가상각·상각 $15.8M·SBC $26.9M(분기 현금흐름 합). 투하자본 = 자기자본 $982.0M + 리스 $38.5M − 현금·단기투자 $517.0M = $503.6M",
+  "tax_note": "CFO: 실효세율은 당분간 20%를 넘는다(4Q 콜) — 4Q 세금 $20.5M ÷ 세전이익 $93.7M = 21.9%",
+  "acq_ttm": 0.0,
+  "rnd_ttm": 0.172502,
+  "rnd_note": "연구개발비 = FY26 네 분기 합(표준화 손익, 4Q $49.8M·3Q $43.9M 포함)"
  },
  "consensus": {
   "rev": {
-   "FY2027": 1.48,
-   "FY2028": 1.35,
-   "FY2029": 1.42
+   "FY2027": 1.655,
+   "FY2028": 1.6,
+   "FY2029": 1.65
   },
   "rev_basis": "gaap",
   "ebit_margin": {
-   "FY2027": 0.252,
-   "FY2028": 0.211,
-   "FY2029": 0.226
+   "FY2027": 0.2767,
+   "FY2028": 0.2525,
+   "FY2029": 0.2503
   },
   "margin_basis": "non_gaap",
   "n_analysts": 4,
   "quarters_est": {
    "2026-12-31": 0.41,
-   "2027-03-31": 0.39,
-   "2027-06-30": 0.372,
-   "2027-09-30": 0.308,
-   "2027-12-31": 0.303,
-   "2028-03-31": 0.319,
-   "2028-06-30": 0.36,
-   "2028-09-30": 0.367
+   "2027-03-31": 0.4267,
+   "2027-06-30": 0.4167,
+   "2027-09-30": 0.4016,
+   "2027-12-31": 0.359,
+   "2028-03-31": 0.3785,
+   "2028-06-30": 0.4272,
+   "2028-09-30": 0.4353
   },
-  "note": "분기 날짜 키는 회계 분기 말 근사(1Q FY27 = 2027-01-02 종료 → 2026-12-31). FY28 컨센서스 매출 −9%·EPS −22%(사이클 하강 가정)",
+  "note": "분기 날짜 키는 회계 분기 말 근사(1Q FY27 = 2027-01-02 종료 → 2026-12-31). 11/19 콜 뒤 추정이 크게 올랐다 — FY27 EPS $5.75 → $6.80, FY28 $4.50 → $6.10(11/20). FY28 범위는 $3.5~8.6으로 넓다. Zacks는 FY27 $7.07(2명)·FY28 $7.50(1명). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
   "surprise": [
    {
     "period": "2025Q4",
@@ -218,7 +222,7 @@
   ],
   "eps_history": {
    "basis": "adjusted",
-   "updated_at": "2026-10-22T09:04:18.000Z",
+   "updated_at": "2026-12-03T09:08:51.000Z",
    "source": "Fiscal.ai company_analyst_estimates history(Zacks). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
    "rows": [
     [
@@ -1056,6 +1060,13 @@
     ],
     [
      "Q",
+     "2026-12-31",
+     "2026-11-25",
+     1.65,
+     1
+    ],
+    [
+     "Q",
      "2027-03-31",
      "2026-02-09",
      0.83,
@@ -1073,6 +1084,13 @@
      "2027-03-31",
      "2026-08-14",
      1.32,
+     1
+    ],
+    [
+     "Q",
+     "2027-03-31",
+     "2026-11-25",
+     1.73,
      1
     ],
     [
@@ -1098,6 +1116,13 @@
     ],
     [
      "Q",
+     "2027-06-30",
+     "2026-11-25",
+     1.93,
+     1
+    ],
+    [
+     "Q",
      "2027-09-30",
      "2026-02-09",
      1.19,
@@ -1115,6 +1140,13 @@
      "2027-09-30",
      "2026-08-14",
      0.97,
+     1
+    ],
+    [
+     "Q",
+     "2027-09-30",
+     "2026-11-25",
+     2.02,
      1
     ],
     [
@@ -1167,10 +1199,31 @@
      2
     ],
     [
+     "A",
+     "2027-09-30",
+     "2026-11-23",
+     5.805,
+     2
+    ],
+    [
+     "A",
+     "2027-09-30",
+     "2026-11-25",
+     7.07,
+     2
+    ],
+    [
      "Q",
      "2027-12-31",
      null,
      0.85,
+     1
+    ],
+    [
+     "Q",
+     "2027-12-31",
+     "2026-11-25",
+     1.78,
      1
     ],
     [
@@ -1182,6 +1235,13 @@
     ],
     [
      "Q",
+     "2028-03-31",
+     "2026-11-25",
+     1.83,
+     1
+    ],
+    [
+     "Q",
      "2028-06-30",
      null,
      1.01,
@@ -1189,9 +1249,23 @@
     ],
     [
      "Q",
+     "2028-06-30",
+     "2026-11-25",
+     1.88,
+     1
+    ],
+    [
+     "Q",
      "2028-09-30",
      null,
      1.11,
+     1
+    ],
+    [
+     "Q",
+     "2028-09-30",
+     "2026-11-25",
+     2,
      1
     ],
     [
@@ -1207,11 +1281,18 @@
      "2026-10-21",
      5.46,
      1
+    ],
+    [
+     "A",
+     "2028-09-30",
+     "2026-11-25",
+     7.5,
+     1
     ]
    ]
   },
   "revision_breadth": {
-   "as_of": "2026-11-19",
+   "as_of": "2026-12-04",
    "source": "Fiscal.ai company_analyst_estimates history(Zacks). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
    "rows": [
     [
@@ -1226,40 +1307,40 @@
      "analyst_eps",
      "Q",
      "2026-12-31",
-     "2026-05-14",
-     0.99,
+     "2026-08-14",
+     1.34,
      1
     ],
     [
      "analyst_eps",
      "Q",
      "2027-03-31",
-     "2026-05-14",
-     1.05,
+     "2026-08-14",
+     1.32,
      1
     ],
     [
      "analyst_eps",
      "Q",
      "2027-06-30",
-     "2026-05-13",
-     1.19,
+     "2026-08-13",
+     1.17,
      1
     ],
     [
      "analyst_eps",
      "Q",
      "2027-09-30",
-     "2026-05-13",
-     1.35,
+     "2026-08-14",
+     0.97,
      1
     ],
     [
      "analyst_eps",
      "A",
      "2027-09-30",
-     "2026-05-14",
-     4.215,
+     "2026-08-13",
+     5.48,
      2
     ],
     [
@@ -1386,8 +1467,48 @@
      "analyst_revenue",
      "A",
      "2028-09-30",
-     null,
+     "2026-08-13",
      1240800000,
+     1
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2026-12-31",
+     "2026-11-20",
+     110000000,
+     1
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-03-31",
+     "2026-11-20",
+     115900000,
+     1
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-06-30",
+     "2026-11-20",
+     129600000,
+     1
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-09-30",
+     "2026-11-20",
+     136000000,
+     1
+    ],
+    [
+     "analyst_ebit",
+     "A",
+     "2027-09-30",
+     "2026-11-20",
+     491500000,
      1
     ],
     [
@@ -1399,52 +1520,92 @@
      1
     ],
     [
+     "analyst_ebit",
+     "A",
+     "2028-09-30",
+     "2026-11-20",
+     512000000,
+     1
+    ],
+    [
      "analyst_eps",
      "Q",
      "2026-12-31",
-     "2026-08-14",
-     1.34,
+     "2026-11-25",
+     1.65,
      1
     ],
     [
      "analyst_eps",
      "Q",
      "2027-03-31",
-     "2026-08-14",
-     1.32,
+     "2026-11-25",
+     1.73,
      1
     ],
     [
      "analyst_eps",
      "Q",
      "2027-06-30",
-     "2026-08-13",
-     1.17,
+     "2026-11-25",
+     1.93,
      1
     ],
     [
      "analyst_eps",
      "Q",
      "2027-09-30",
-     "2026-08-14",
-     0.97,
+     "2026-11-25",
+     2.02,
      1
     ],
     [
      "analyst_eps",
      "A",
      "2027-09-30",
-     "2026-08-11",
-     5.37,
+     "2026-11-23",
+     5.805,
      2
     ],
     [
      "analyst_eps",
      "A",
      "2027-09-30",
-     "2026-08-13",
-     5.48,
+     "2026-11-25",
+     7.07,
      2
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2027-12-31",
+     "2026-11-25",
+     1.78,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2028-03-31",
+     "2026-11-25",
+     1.83,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2028-06-30",
+     "2026-11-25",
+     1.88,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2028-09-30",
+     "2026-11-25",
+     2,
+     1
     ],
     [
      "analyst_eps",
@@ -1455,11 +1616,51 @@
      1
     ],
     [
-     "analyst_revenue",
+     "analyst_eps",
      "A",
      "2028-09-30",
-     "2026-08-13",
-     1240800000,
+     "2026-11-25",
+     7.5,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2026-12-31",
+     "2026-11-23",
+     410300000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-03-31",
+     "2026-11-23",
+     422500000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-06-30",
+     "2026-11-23",
+     450600000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-09-30",
+     "2026-11-23",
+     464100000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2027-09-30",
+     "2026-11-23",
+     1747400000,
      1
     ],
     [
@@ -1469,66 +1670,74 @@
      "2026-10-21",
      1507000000,
      1
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2028-09-30",
+     "2026-11-23",
+     1809600000,
+     1
     ]
    ]
   },
   "rev_low": {
-   "FY2027": 1.15,
-   "FY2028": 0.9,
-   "FY2029": 0.9
+   "FY2027": 1.38,
+   "FY2028": 1.15,
+   "FY2029": 1.05
   },
   "rev_high": {
-   "FY2027": 1.8,
-   "FY2028": 1.8,
-   "FY2029": 1.95
+   "FY2027": 1.92,
+   "FY2028": 2.05,
+   "FY2029": 2.3
   },
   "eps": {
-   "FY2027": 5.75,
-   "FY2028": 4.5,
-   "FY2029": 5.1
+   "FY2027": 6.8,
+   "FY2028": 6.1,
+   "FY2029": 6.3
   },
   "eps_low": {
-   "FY2027": 3.7,
-   "FY2028": 2.1,
-   "FY2029": 2.0
+   "FY2027": 5.0,
+   "FY2028": 3.5,
+   "FY2029": 2.8
   },
   "eps_high": {
-   "FY2027": 7.7,
-   "FY2028": 7.2,
-   "FY2029": 8.3
+   "FY2027": 8.4,
+   "FY2028": 8.6,
+   "FY2029": 9.8
   },
   "eps_quarters_est": {
    "2026-12-31": 1.65,
-   "2027-03-31": 1.6,
-   "2027-06-30": 1.46,
-   "2027-09-30": 1.04
+   "2027-03-31": 1.818,
+   "2027-06-30": 1.737,
+   "2027-09-30": 1.595
   },
   "ratings": {
-   "strong_buy": 0,
+   "strong_buy": 1,
    "buy": 1,
-   "hold": 3,
+   "hold": 2,
    "sell": 0,
    "strong_sell": 0,
-   "as_of": "2026-10-07",
-   "source": "Fiscal.ai company_analyst_ratings(Zacks) 4명, 목표가 3명(2026-11-10)",
-   "target_mean": 95,
-   "target_median": 100,
-   "target_high": 115,
-   "target_low": 70,
+   "as_of": "2026-11-24",
+   "source": "Fiscal.ai company_analyst_ratings(Zacks) 4명, 목표가 3명(2026-11-23). yfinance(Easyconomics 12/4)도 매수 2·보유 2·목표 $77",
+   "target_mean": 77,
+   "target_median": 80,
+   "target_high": 80,
+   "target_low": 71,
    "n_targets": 3
   },
-  "source": "Fiscal.ai 자체 추정(company_estimates, 2026-11-11 agentic_consensus — 1Q FY27은 2026-11-18 회사 가이던스 반영). 회계연도 9월 말. 매출·조정 EBIT·조정 EPS. Zacks 분기 추정은 2026-08 이후 갱신 없음(1명) — 대조용. Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+  "source": "Fiscal.ai 자체 추정(company_estimates, 2026-11-20 agentic_consensus — 1Q FY27은 2026-11-19 회사 가이던스). 회계연도 9월 말. 매출·조정 EBIT·조정 EPS. Zacks 분기 추정은 1명(11/25). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
   "price_window": {
    "from": 93.84,
-   "to": 66.99,
+   "to": 64.81,
    "from_date": "2026-08-05",
-   "to_date": "2026-11-18",
-   "note": "3Q 실적 발표일 종가 → 4Q 발표일 종가(TradingView)"
+   "to_date": "2026-12-03",
+   "note": "3Q 실적 발표일(장 마감 뒤) 8/5 종가 → 12/3 종가"
   },
   "revisions": {
-   "as_of": "2026-11-19",
+   "as_of": "2026-12-04",
    "prev_date": "2026-08-14",
-   "basis": "직전 = 3Q 콜(2026-08-05) 뒤 분기 컨센서스(1명), 지금 = Fiscal.ai 추정(1Q는 회사 가이던스 중간값). 같은 분기끼리",
+   "basis": "직전 = 3Q 콜(2026-08-05) 뒤 컨센서스(1~2명), 지금 = Fiscal.ai 추정(11/20, 1Q는 회사 가이던스 중간값). 같은 분기끼리",
    "rows": [
     {
      "period": "1Q FY27",
@@ -1540,19 +1749,25 @@
      "period": "2Q FY27",
      "metric": "EPS",
      "from": 1.32,
-     "to": 1.6
+     "to": 1.818
     },
     {
      "period": "3Q FY27",
      "metric": "EPS",
      "from": 1.17,
-     "to": 1.46
+     "to": 1.737
     },
     {
      "period": "4Q FY27",
      "metric": "EPS",
      "from": 0.97,
-     "to": 1.04
+     "to": 1.595
+    },
+    {
+     "period": "FY27",
+     "metric": "EPS",
+     "from": 5.48,
+     "to": 6.8
     },
     {
      "period": "1Q FY27",
@@ -1564,19 +1779,19 @@
      "period": "2Q FY27",
      "metric": "매출",
      "from": 360.0,
-     "to": 390.0
+     "to": 426.7
     },
     {
      "period": "3Q FY27",
      "metric": "매출",
      "from": 342.0,
-     "to": 372.0
+     "to": 416.7
     },
     {
      "period": "4Q FY27",
      "metric": "매출",
      "from": 307.8,
-     "to": 308.0
+     "to": 401.6
     }
    ]
   }
@@ -1584,7 +1799,7 @@
  "guidance": {
   "rev_basis": "gaap",
   "margin_basis": "non_gaap",
-  "source": "4Q FY26 보도자료(2026-11-18) https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm: 1Q FY27 매출 약 $410M ± $20M, GAAP 희석 EPS 약 $1.48 ± 10%, 비GAAP 희석 EPS 약 $1.65 ± 10%. 총이익률·영업비용 가이던스는 보도자료에 없다(콜 전)",
+  "source": "4Q FY26 보도자료(2026-11-18) https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm · 4Q FY26 어닝콜(2026-11-19): 1Q FY27 매출 약 $410M ± $20M, 총이익률 48.5% ± 1%p, 비GAAP 영업비용 약 $89M(FY27 내내 이 수준), GAAP 희석 EPS 약 $1.48 ± 10%, 비GAAP 희석 EPS 약 $1.65 ± 10%",
   "next": {
    "period": "1Q FY27(2027-01-02 종료)",
    "rev": 410.0,
@@ -1592,67 +1807,108 @@
     390.0,
     430.0
    ],
-   "rev_cons": 360.0,
+   "rev_cons": 410.3,
    "eps": 1.65,
    "eps_range": [
     1.485,
     1.815
    ],
-   "eps_cons": 1.34,
+   "eps_cons": 1.65,
    "unit": "$M",
-   "basis": "회사 가이던스 — 컨센서스는 발표 전 마지막 값(2026-08, 1명)이라 낡았다"
+   "basis": "회사 가이던스 중간값 — 컨센서스(11/23~25, 1명)는 가이던스를 그대로 따랐다"
   },
   "fy": {
-   "note": "연간 숫자 가이던스 없음 — 3Q 콜(2026-08-05)에서 'FY27 상반기까지 전통 사업 강세', FY27 TCB 매출 $150~200M 기대"
+   "note": "연간 숫자 가이던스 없음 — 4Q 콜: FY27 내내 평균 이상 수요, 상반기는 자신·하반기 가시성은 낮다. FY27 TCB 매출 $150~200M(장비 대수 FY26의 2배 이상). 장기 재무 목표는 앞으로 몇 분기 안에 제시"
   },
   "q1_rev": [
    0.39,
    0.43
   ],
   "q1_eps_gaap": 1.48,
-  "q1_eps_nongaap": 1.65
+  "q1_eps_nongaap": 1.65,
+  "q1_gm": 0.485,
+  "q1_opex_nongaap_m": 89
  },
  "call": {
-  "date": "2026-11-18",
+  "date": "2026-11-19",
   "prev_date": "2026-08-05",
-  "tone": "flat",
-  "guidance_direction": "maintain",
+  "tone": "up",
+  "guidance_direction": "raise",
+  "script": {
+   "kind": "전문",
+   "source": "https://fiscal.ai/company/NasdaqGS-KLIC",
+   "date": "2026-11-19",
+   "via": "fiscal"
+  },
   "kpis": {
    "rev_4q_m": 410.3,
    "rev_qoq": 0.242,
    "rev_yoy": 1.311,
+   "rev_fy26_b": 1.183,
+   "gm_fy26": 0.484,
    "gm_gaap_4q": 0.478,
    "opm_nongaap_4q": 0.235,
    "eps_adj_4q": 1.52,
+   "eps_adj_fy26": 3.95,
+   "opex_nongaap_4q_m": 99.8,
+   "opex_nongaap_1q_guide_m": 89,
    "ocf_4q_m": 25.4,
    "adj_fcf_4q_m": 14.6,
    "receivables_m": 425.2,
    "inventory_m": 237.5,
-   "cash_m": 517.0
+   "cash_m": 517.0,
+   "utilization": 0.9,
+   "utilization_china": 0.93,
+   "utilization_auto_industrial": 0.8,
+   "ball_fy26_m": 768.0,
+   "as_fy26_m": 112.7,
+   "as_ex_project_w_fy25_m": 57.6,
+   "tcb_fy27_m": [
+    150,
+    200
+   ],
+   "sam_fy27_b": 2.7,
+   "sam_fy30_b": 4.5,
+   "bookings_fy26_m": 1664.7,
+   "backlog_m": 720.3,
+   "backlog_prior_m": 245.3,
+   "purchase_obligations_m": 608.7
   },
   "guidance_changes": [
-   "1Q FY27 매출 $410M ± $20M — 4Q $410.3M과 같은 수준(통상 12월 분기 계절 약세 없음)",
-   "1Q 비GAAP EPS $1.65 ± 10%(4Q $1.52)"
+   "1Q FY27 매출 $410M ± $20M — 통상 12월 분기는 5~15% 줄지만 4Q와 같은 수준(회사: 종전 기대보다 높다)",
+   "1Q 총이익률 48.5% ± 1%p, 비GAAP 영업비용 $89M(4Q $99.8M) — FY27 내내 이 수준",
+   "1Q 비GAAP EPS $1.65 ± 10%(4Q $1.52)",
+   "FY27 TCB 매출 $150~200M 재확인 — 장비 대수는 FY26의 2배 이상, 설치 기반 +50% 이상"
   ],
   "new_topics": [
-   "새 CEO 첫 실적 — '더 큰 집중(greater focus)'",
-   "싱가포르 신규 생산층에서 Advanced Solutions 장비 제조 시작(1Q FY27)",
-   "패널 레벨용 APTURA WSX — 대만 주요 고객 2곳에 첫 출하(같은 날 보도자료)"
+   "평균 이상 수요가 FY27 내내 이어진다는 전망(상반기는 주문·가동률 근거, 하반기는 가시성 낮음)",
+   "수주 FY26 $1.66B·백로그 $720.3M(1년 전 $245.3M, 10-K)",
+   "서비스 가능 시장 FY27 약 $2.7B → FY30 $4.5B 이상(증가분의 큰 몫이 Advanced Solutions)",
+   "싱가포르 증설이 연 Advanced Solutions 매출 약 $500M까지 지원(종전 약 $400M)",
+   "Advanced Solutions 매출(Project W 제외) FY25 $57.6M → FY26 $112.7M",
+   "하이브리드 본더 첫 평가용 출하를 FY27에 예정",
+   "선두 메모리 고객이 LPDDR 패키지를 플립칩에서 와이어 본딩(수직 와이어)으로 되돌린다",
+   "데이터센터 패키지 단위의 약 75%가 와이어 본딩을 쓴다는 회사 추정",
+   "새 CEO: 성과 보상 체계 개편, 인접 분야 인수에 열려 있다, 장기 재무 목표 예고"
   ],
   "dropped_topics": [
-   "FY27 TCB 매출 $150~200M 목표 — 보도자료에서 재확인 없음(콜 11/19에서 확인)"
+   "3Q 콜의 '와이어 본딩 캐파 4배' 표현 — 이번에는 가동률 90%와 공급망 제약으로 설명",
+   "메모리 매출은 3Q 대비 줄었다(금액 미공시)"
   ],
   "analyst_focus": [
-   "Needham — 분기별 최종시장 성장 폭·계절성(3Q 콜)",
-   "Mizuho — 데이터센터 와이어 본딩 비중·주문 가시성(3Q 콜)",
-   "Dave Duley — 와이어 본더 캐파·$400M 분기 지원 여부(3Q 콜)"
+   "TD Cowen — 12월 분기 뒤 매출 방향, 2021년 정점 대비 총이익률, 인수 철학",
+   "Needham — 사이클 사업 위에서의 성장 전략, 지역·최종시장별 가동률",
+   "Steelhead — 핵심 사업 성장률, 패널 장비 램프 시점, 시장 규모 $4.5B의 구성"
   ],
   "risks": [
-   "현금 전환 약함 — 4Q 영업현금 $25.4M vs 순이익 $73.2M, 매출채권 $425M(1년 전 $184M)",
-   "중국 OSAT 3곳이 9개월 매출 39%, 매출채권의 50%(10-Q)",
-   "중국 업체 가격 경쟁으로 중국 ASP 하락(10-K)",
-   "FY28 컨센서스 EPS −22% — 사이클 정점 가정"
+   "FY27 하반기 가시성이 낮다(CFO) — 2021~22 정점 뒤 FY23 EPS는 86% 줄었다",
+   "현금 전환 약함 — FY26 영업현금 $71.9M vs 순이익 $182.6M, 매출채권 $425.2M(1년 전 $183.5M)",
+   "중국 본사 고객 56.3%, Haoseng 16.1%·Huatian 13.5%, 매출채권은 두 곳이 54.8%(10-K)",
+   "재고 구매 약정 $608.7M(1년 안 $607.2M) — 수요가 꺾이면 재고 위험",
+   "실효세율 20% 초과(종전 모델 15%)",
+   "Advanced Solutions 부문 FY26 영업손실 −$38.4M(10-K)"
   ],
+  "source": "4Q FY26 어닝콜(2026-11-19) 전문(요지만)·실적 보도자료(8-K EX-99.1, 2026-11-18) https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm · FY26 10-K(2026-11-19) https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm · 직전 = 3Q FY26 어닝콜(2026-08-05)",
   "deltas": [
    {
     "id": "D1",
@@ -1660,7 +1916,7 @@
     "item": "4Q 매출 가이던스 상회",
     "label": "4Q $410M(+9%)",
     "prior": "4Q 가이던스 $375M(3Q 콜)",
-    "latest": "4Q 매출 $410.3M(QoQ +24%, YoY +131%)",
+    "latest": "4Q 매출 $410.3M(전 분기 +24%, 전년 +131%)",
     "driver": "growth_start",
     "shift": 0.02,
     "confidence": 1.0,
@@ -1669,103 +1925,127 @@
    {
     "id": "D2",
     "kind": "업데이트",
-    "item": "1Q 계절성 없음",
-    "label": "1Q $410M 유지",
-    "prior": "12월 분기는 늘 계절 약세(3Q 콜)",
-    "latest": "1Q FY27 가이던스 $410M ± $20M — 4Q와 같은 수준",
+    "item": "수요 지속 기간",
+    "label": "FY27 내내 평균 이상",
+    "prior": "FY27 상반기까지 강세(3Q 콜)",
+    "latest": "FY27 내내 평균 이상 수요, 1Q 가이던스에 계절 약세 없음(4Q 콜)",
     "driver": "growth_start",
-    "shift": 0.01,
+    "shift": 0.03,
     "confidence": 0.8,
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm"
+    "source": "4Q FY26 어닝콜(2026-11-19)"
    },
    {
     "id": "D3",
-    "kind": "부정",
-    "item": "현금 전환 약화",
-    "label": "매출채권 $425M",
-    "prior": "3Q 영업현금 $45.2M",
-    "latest": "4Q 영업현금 $25.4M, 매출채권 $425.2M(전년 $183.5M)",
-    "driver": "s2c",
-    "shift": -0.05,
+    "kind": "신규",
+    "item": "백로그·수주",
+    "label": "백로그 $720M",
+    "prior": "FY25 말 백로그 $245.3M",
+    "latest": "FY26 말 $720.3M, 연간 수주 $1.66B(수주 ÷ 매출 1.41)",
+    "driver": "growth_start",
+    "shift": 0.02,
     "confidence": 1.0,
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    },
    {
     "id": "D4",
-    "kind": "부정",
-    "item": "총이익률 가이던스 하회",
-    "label": "GM 47.8%(가이던스 48%)",
-    "prior": "4Q 총이익률 가이던스 48%(3Q 콜)",
-    "latest": "4Q GAAP 총이익률 47.8%",
+    "kind": "업데이트",
+    "item": "영업비용",
+    "label": "영업비용 $89M",
+    "prior": "4Q 비GAAP 영업비용 $99.8M(성과 보상 포함)",
+    "latest": "1Q $89M, FY27 내내 유지",
     "driver": "margin_m0",
-    "shift": -0.002,
-    "confidence": 1.0,
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm"
+    "shift": 0.02,
+    "confidence": 0.8,
+    "source": "4Q FY26 어닝콜(2026-11-19)"
    },
    {
     "id": "D5",
-    "kind": "신규",
-    "item": "싱가포르 AS 생산 시작",
-    "label": "AS 신규 생산층",
-    "prior": "싱가포르 확장 FY27 상반기 완료 목표(3Q 콜)",
-    "latest": "1Q FY27에 신규 생산층에서 Advanced Solutions 제조 시작",
+    "kind": "업데이트",
+    "item": "FY27 TCB 목표",
+    "label": "TCB 대수 2배",
+    "prior": "FY27 TCB $150~200M(3Q 콜)",
+    "latest": "같은 금액 재확인 + 장비 대수 FY26의 2배 이상, 설치 기반 +50%",
     "driver": "growth_end",
     "shift": 0.003,
     "confidence": 0.8,
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm"
+    "source": "4Q FY26 어닝콜(2026-11-19)"
    },
    {
     "id": "D6",
-    "kind": "신규",
-    "item": "패널 TCB 첫 출하",
-    "label": "APTURA WSX 첫 출하",
-    "prior": "패널 프로젝트 여러 고객과 논의(3Q 콜)",
-    "latest": "대만 주요 고객 2곳에 패널 레벨 APTURA WSX 첫 출하(회사 보도자료)",
+    "kind": "업데이트",
+    "item": "Advanced Solutions 캐파",
+    "label": "AS 캐파 $500M",
+    "prior": "싱가포르 증설이 연 약 $400M 지원",
+    "latest": "연 약 $500M 지원, 1Q에 새 공간 생산 시작",
     "driver": "growth_end",
-    "shift": 0.003,
-    "confidence": 0.5,
-    "source": "https://www.prnewswire.com/news-releases/kulicke--soffa-accelerates-industry-shift-to-panel-level-capability-for-ai-applications-302943622.html"
+    "shift": 0.002,
+    "confidence": 0.8,
+    "source": "4Q FY26 어닝콜(2026-11-19)"
    },
    {
     "id": "D7",
-    "kind": "반복",
-    "item": "FY27 TCB 목표",
-    "label": "TCB $150~200M",
-    "prior": "FY27 TCB $150~200M(3Q 콜)",
-    "latest": "보도자료 재확인 없음 — 11/19 콜 대기",
+    "kind": "신규",
+    "item": "서비스 가능 시장",
+    "label": "시장 $2.7B→$4.5B",
+    "prior": "장기 시장 규모 미제시",
+    "latest": "FY27 약 $2.7B → FY30 $4.5B 이상(회사 추정)",
     "driver": "growth_end",
-    "shift": 0.0,
+    "shift": 0.003,
     "confidence": 0.5,
-    "source": "3Q FY26 어닝콜(2026-08-05)"
+    "source": "4Q FY26 어닝콜(2026-11-19)"
+   },
+   {
+    "id": "D8",
+    "kind": "부정",
+    "item": "현금 전환·구매 약정",
+    "label": "약정 $609M",
+    "prior": "3Q 영업현금 $45.2M, 구매 약정 $477.9M",
+    "latest": "4Q 영업현금 $25.4M, 매출채권 $425.2M, 구매 약정 $608.7M",
+    "driver": "s2c",
+    "shift": -0.05,
+    "confidence": 1.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
+   },
+   {
+    "id": "D9",
+    "kind": "부정",
+    "item": "하반기 가시성",
+    "label": "하반기 가시성 낮음",
+    "prior": "주문이 FY27 2분기 출하분까지(3Q 콜)",
+    "latest": "CFO: 하반기는 가시성이 좋지 않아 말하기 이르다",
+    "driver": "growth_decay",
+    "shift": -0.02,
+    "confidence": 0.5,
+    "source": "4Q FY26 어닝콜(2026-11-19)"
    }
   ],
-  "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-18) https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm · 3Q FY26 어닝콜(2026-08-05) · 4Q 콜은 2026-11-19 08:00 ET(한국 22:00) 예정이라 전문 미반영",
-  "guidance_note": "1Q 가이던스가 사상 최대 4Q와 같은 수준 — 상향도 하향도 아니어서 flat. 콜 전문이 나오면 재발행 대상"
+  "guidance_note": "1Q 가이던스가 종전 컨센서스($360M)보다 14% 높고 회사가 '종전 기대를 넘는다'고 했다 — 상향으로 본다"
  },
  "sources": [
   "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-18) https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm",
+  "FY26 10-K(2026-11-19) https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
   "3Q FY26 10-Q(2026-08-06) https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm",
-  "FY25 10-K(2025-11-20) https://www.sec.gov/Archives/edgar/data/56978/000005697825000081/klic-20251004.htm",
   "CEO 선임 8-K(2026-08-13) https://www.sec.gov/Archives/edgar/data/56978/000005697826000034/klic-20260813.htm",
   "패널 레벨 APTURA WSX 보도자료(2026-11-18) https://www.prnewswire.com/news-releases/kulicke--soffa-accelerates-industry-shift-to-panel-level-capability-for-ai-applications-302943622.html",
-  "3Q FY26 어닝콜(2026-08-05) — Easyconomics 실적 정리",
-  "Fiscal.ai(재무·추정·세그먼트·13F·펀드 레터) · Zacks(의견·목표가) Data provided by Zacks Investment Research, Inc., www.zacksdata.com · TradingView 일봉·월봉"
+  "4Q FY26 어닝콜(2026-11-19)·3Q FY26 어닝콜(2026-08-05) — Fiscal.ai 전문(요지만)",
+  "Fiscal.ai(재무·추정·세그먼트·13F) · Zacks(의견·목표가) Data provided by Zacks Investment Research, Inc., www.zacksdata.com · Easyconomics(yfinance 일봉·개요) 2026-12-04"
  ],
  "raw": {
-  "retrieved_at": "2026-11-19T09:40:00+09:00",
+  "retrieved_at": "2026-12-04T22:52+09:00",
   "fiscal_profile": {
    "companyKey": "NASDAQ_KLIC",
    "terminalUrl": "https://fiscal.ai/company/NasdaqGS-KLIC",
-   "price": 66.99,
-   "market_cap": 3.505527,
+   "price": 64.81,
+   "market_cap": 3.427328,
    "total_cash": 0.517026,
    "total_debt": 0.0,
-   "as_of": "2026-11-18",
+   "as_of": "2026-12-03",
    "balance_date": "2026-10-03",
-   "high_52w": 133.81,
-   "low_52w": 35.29,
-   "ma200": 87.35,
-   "note": "시총 = calculated_market_cap 2026-11-18. 현금 = 현금 $329.0M + 단기투자 $188.0M(4Q 보도자료)"
+   "high_52w": 135.8,
+   "low_52w": 44.9,
+   "ma200": 86.67,
+   "note": "시총 = calculated_market_cap 2026-12-03 $3,427.3M = 52,882,698주 × $64.81. 현금 = 현금 $329.0M + 단기투자 $188.0M(10-K). 52주 고저 = 장중 기준(yfinance, 12/4 조회), 종가 고점은 7/1 $133.81",
+   "shares_outstanding": 0.052882698
   },
   "zacks": {
    "pt_mean": 95,
@@ -1835,12 +2115,16 @@
   },
   "estimates_sales_m": {
    "2027Q1": 410.0,
-   "2027Q2": 390.0,
-   "2027Q3": 372.0,
-   "2027Q4": 308.0
+   "2027Q2": 426.7,
+   "2027Q3": 416.7,
+   "2027Q4": 401.6,
+   "2028Q1": 359.0,
+   "2028Q2": 378.5,
+   "2028Q3": 427.2,
+   "2028Q4": 435.3
   },
-  "estimates_sales_m_note": "회계연도 분기(9월 말 종료): 1Q = 회사 가이던스 중간값, 2~4Q = Fiscal.ai 추정 — 합 $1.48B = FY27 컨센서스",
-  "shares_cover_implied": 0.052322,
+  "estimates_sales_m_note": "회계연도 분기(9월 말 종료): 1Q FY27 = 회사 가이던스 중간값, 이후 = Fiscal.ai 추정(11/20) — 합 FY27 1,655·FY28 1,600 = 컨센서스",
+  "shares_cover_implied": 0.052882698,
   "sec": {
    "10q_20260704": {
     "url": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm",
@@ -1855,36 +2139,50 @@
     "backlog": "$245.3M(FY25 말) vs $148.6M",
     "obligations_prior": "10-K 구매 약정 표 — 값 미대조"
    },
-   "restricted_cash": "미확인(유동성 절 별도 표기 없음)",
-   "gov": "해당 없음"
+   "restricted_cash": "10-K 주석은 현금·제한 현금·단기투자 합계 $517.0M만 표기 — 제한 현금 금액 미확인",
+   "gov": "해당 없음",
+   "cover_shares": 52882698,
+   "cover_date": "2026-11-13",
+   "10k_2026": {
+    "url": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
+    "customers": "FY26 Haoseng Industrial 16.1%·Tianshui Huatian 13.5%(FY25 12.0%), 상위 10곳 64.5%(FY25 54.8%). 매출채권 Haoseng 32.6%·Huatian 22.2%",
+    "obligations": "재고 구매 약정 $608.7M(FY27 $607.2M·FY28 $1.4M) — 3Q 말 $477.9M",
+    "china": "중국 본사 고객 FY26 56.3%(FY25 53.5%), 미국 밖 출하 94.0%",
+    "backlog": "$720.3M(FY26 말) vs $245.3M, 수주 $1.66B vs $750.8M",
+    "segments": "FY26 Ball $768.0M(64.9%)·Wedge $102.3M·Advanced Solutions $112.7M(9.5%)·APS $151.0M(12.8%)·기타 $48.9M, 부문 영업이익 Ball $303.6M·AS −$38.4M·APS $50.2M",
+    "liquidity": "현금·제한 현금·단기투자 합계 $517.0M(주석) — 제한 현금 금액은 별도 표기 없음",
+    "buyback": "FY26 21.1만 주 $10.4M 매입($300M 프로그램)",
+    "gov": "해당 없음"
+   }
   }
  },
  "multiples_now": {
-  "pe_fwd": 11.65,
-  "ev_ebitda_fwd": 7.76,
+  "pe_fwd": 9.53,
+  "ev_ebitda_fwd": 6.47,
   "pe_fwd2": null,
-  "ev_ebitda_fwd2": 11.52,
+  "ev_ebitda_fwd2": 8.17,
   "pe_fwd3": null,
-  "ev_ebitda_fwd3": 10.18
+  "ev_ebitda_fwd3": 7.99,
+  "pe_fwd_note": "12/3 종가 64.81 ÷ 다음 4개 분기 조정 EPS 추정 6.80 = 9.53(계산). Fiscal.ai 값 9.04는 12/4 장전 가격 61.47 기준이라 쓰지 않았다"
  },
  "forward": {
-  "as_of": "2026-11-18",
+  "as_of": "2026-12-04",
   "ntm": {
-   "eps": 5.75,
-   "ebitda": 400254617,
-   "ebit": 373000000,
-   "revenue": 1480000000,
+   "eps": 6.8,
+   "ebitda": 471106924,
+   "ebit": 457999999,
+   "revenue": 1655000000,
    "rev_ttm": 1182936000
   },
   "horizons": {
    "2": {
     "eps": null,
-    "ebitda": 269675694,
+    "ebitda": 373223242,
     "ext": 0
    },
    "3": {
     "eps": null,
-    "ebitda": 305007476,
+    "ebitda": 381477293,
     "ext": 0
    }
   },
@@ -1900,10 +2198,6 @@
  },
  "history": {
   "pe_fwd": [
-   {
-    "date": "2023-11-30",
-    "value": 25.85
-   },
    {
     "date": "2023-12-29",
     "value": 27.45
@@ -2043,6 +2337,10 @@
    {
     "date": "2026-10-30",
     "value": 15.46
+   },
+   {
+    "date": "2026-11-30",
+    "value": 8.56
    }
   ],
   "ev_ebitda_fwd": []
@@ -2773,6 +3071,10 @@
     {
      "period": "2026-07-04",
      "rev": 226068000
+    },
+    {
+     "period": "2026-10-03",
+     "rev": 271436000
     }
    ],
    "Wedge bonding 장비": [
@@ -2827,6 +3129,10 @@
     {
      "period": "2026-07-04",
      "rev": 25777000
+    },
+    {
+     "period": "2026-10-03",
+     "rev": 42287000
     }
    ],
    "Advanced Solutions(TCB·첨단 패키징)": [
@@ -2881,6 +3187,10 @@
     {
      "period": "2026-07-04",
      "rev": 29415000
+    },
+    {
+     "period": "2026-10-03",
+     "rev": 41627000
     }
    ],
    "APS(소모품·서비스)": [
@@ -2935,6 +3245,10 @@
     {
      "period": "2026-07-04",
      "rev": 35772000
+    },
+    {
+     "period": "2026-10-03",
+     "rev": 40918000
     }
    ],
    "기타(EA 등)": [
@@ -2989,26 +3303,30 @@
     {
      "period": "2026-07-04",
      "rev": 13377000
+    },
+    {
+     "period": "2026-10-03",
+     "rev": 14013000
     }
    ]
   },
-  "source": "Fiscal.ai company_segments_and_kpis(분기, 10-Q 세그먼트 주석) — 4Q FY26(2026-10-03) 세그먼트는 10-K 제출 전이라 미수록"
+  "source": "Fiscal.ai company_segments_and_kpis(분기) + 4Q FY26 = FY26 10-K 부문 매출 − 9개월 합(계산)"
  },
  "assets": {
-  "as_of": "3Q26",
+  "as_of": "4Q26",
   "unit": "$M",
   "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
   "note_periods": [
-   "2025-10-04",
-   "2024-09-28"
+   "2026-10-03",
+   "2025-10-04"
   ],
   "ppe": [
    {
     "name": "유형자산 합계(항목 미분해)",
     "kind": "other",
     "gross": [
-     213.672,
-     224.34
+     236.699,
+     213.672
     ],
     "accum": [
      null,
@@ -3018,8 +3336,8 @@
    }
   ],
   "ppe_accum": [
-   154.679,
-   159.517
+   165.014,
+   154.679
   ],
   "intangibles": [
    {
@@ -3027,7 +3345,7 @@
     "kind": "goodwill",
     "gross": [
      69.522,
-     89.748
+     69.522
     ],
     "accum": [
      0,
@@ -3040,11 +3358,11 @@
     "kind": "finite",
     "gross": [
      69.568,
-     134.374
+     69.568
     ],
     "accum": [
-     63.968,
-     109.135
+     65.199,
+     63.968
     ],
     "acquired": true,
     "split": false
@@ -3052,24 +3370,17 @@
   ],
   "dep_annual": [
    {
+    "year": 2026,
+    "dep": 14.588,
+    "amort": 1.231
+   },
+   {
     "year": 2025,
     "dep": 14.941,
     "amort": 3.033
-   },
-   {
-    "year": 2024,
-    "dep": 19.547,
-    "amort": 5.188
    }
   ],
   "quarters": [
-   {
-    "q": "2Q24",
-    "end": "2024-06-29",
-    "da": 4.944,
-    "ppe_net": 64.536,
-    "ppe_gross": 263.364
-   },
    {
     "q": "3Q24",
     "end": "2024-09-28",
@@ -3125,93 +3436,76 @@
     "da": 4.003,
     "ppe_net": 66.274,
     "ppe_gross": 230.021
+   },
+   {
+    "q": "4Q26",
+    "end": "2026-10-03",
+    "da": 3.879,
+    "ppe_net": 71.685,
+    "ppe_gross": 236.699
    }
   ],
   "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
   "roic": {
    "periods": [
-    "TTM 3Q26",
-    "TTM 2Q25"
+    "TTM 4Q26",
+    "TTM 4Q25"
    ],
    "rev": [
-    950.213,
-    657.842
+    1182.936,
+    654.081
    ],
    "ebit": [
-    125.54,
-    -1.423
+    211.803,
+    -3.224
    ],
    "acq_amort": [
-    3.033,
-    5.188
+    1.231,
+    3.033
    ],
    "tax_rate": 0.15,
    "lease_liab": [
-    38.118,
-    36.349,
-    39.652
+    38.536,
+    38.55,
+    40.963
    ],
-   "lease_rate": 0.068,
+   "lease_rate": 0.07,
    "impairment_cum": 66.908,
    "capital": {
     "nwc": [
-     68.432,
-     118.434,
-     158.706
+     453.242,
+     276.299,
+     134.036
     ],
     "ppe": [
-     66.274,
-     59.534,
-     64.536
+     71.685,
+     58.993,
+     64.823
     ],
     "rou": [
-     32.567,
-     29.266,
-     35.875
+     31.818,
+     32.193,
+     35.923
     ],
     "goodwill": [
      69.522,
      69.522,
-     88.933
+     89.748
     ],
     "intangibles": [
-     4.676,
-     5.908,
-     25.744
+     4.369,
+     5.6,
+     25.239
     ],
     "other": [
-     -5.086,
-     -6.738,
-     -4.676
+     -14.689,
+     -6.783,
+     -4.735
     ]
    },
    "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
   },
   "hist": [
-   {
-    "q": "4Q22",
-    "end": "2022-10-01",
-    "rev": 286.313,
-    "ebit": 67.544,
-    "cogs": 153.626,
-    "capex": 12.605,
-    "da": 5.52,
-    "amort": null,
-    "bal": {
-     "ar": null,
-     "inv": 184.986,
-     "prepaid": 62.2,
-     "ap": 67.311,
-     "accrued": 58.916,
-     "deferred_rev": null,
-     "ppe": 80.908,
-     "rou": 41.767,
-     "goodwill": 68.096,
-     "intangibles": 31.939,
-     "other": -8.796
-    },
-    "lease": 41.693
-   },
    {
     "q": "4Q22",
     "end": "2022-12-31",
@@ -3486,12 +3780,12 @@
     "da": 4.033,
     "amort": 0.308,
     "bal": {
-     "ar": null,
+     "ar": 183.538,
      "inv": 160.225,
      "prepaid": 47.064,
      "ap": 57.178,
      "accrued": 33.414,
-     "deferred_rev": null,
+     "deferred_rev": 23.936,
      "ppe": 58.993,
      "rou": 32.193,
      "goodwill": 69.522,
@@ -3510,12 +3804,12 @@
     "da": 3.959,
     "amort": 0.308,
     "bal": {
-     "ar": null,
+     "ar": 183.538,
      "inv": 176.507,
      "prepaid": 40.8,
      "ap": 68.892,
      "accrued": 35.253,
-     "deferred_rev": null,
+     "deferred_rev": 23.936,
      "ppe": 57.468,
      "rou": 30.827,
      "goodwill": 69.522,
@@ -3534,12 +3828,12 @@
     "da": 3.978,
     "amort": 0.307,
     "bal": {
-     "ar": null,
+     "ar": 183.538,
      "inv": 206.294,
      "prepaid": 32.549,
      "ap": 85.445,
      "accrued": 50.749,
-     "deferred_rev": null,
+     "deferred_rev": 23.936,
      "ppe": 57.924,
      "rou": 33.921,
      "goodwill": 69.522,
@@ -3571,6 +3865,30 @@
      "other": -5.086
     },
     "lease": 38.118
+   },
+   {
+    "q": "4Q26",
+    "end": "2026-10-03",
+    "rev": 410.281,
+    "ebit": 87.151,
+    "cogs": 214.322,
+    "capex": 10.789,
+    "da": 3.879,
+    "amort": 0.308,
+    "bal": {
+     "ar": 425.164,
+     "inv": 237.511,
+     "prepaid": 44.77,
+     "ap": 129.232,
+     "accrued": 71.657,
+     "deferred_rev": 53.314,
+     "ppe": 71.685,
+     "rou": 31.818,
+     "goodwill": 69.522,
+     "intangibles": 4.369,
+     "other": -14.689
+    },
+    "lease": 38.536
    }
   ],
   "intangible_cap": {
@@ -3642,6 +3960,10 @@
     [
      2025,
      149.616
+    ],
+    [
+     2026,
+     172.502
     ]
    ],
    "sga": [
@@ -3712,6 +4034,10 @@
     [
      2025,
      167.699
+    ],
+    [
+     2026,
+     187.316
     ]
    ]
   },
@@ -3723,8 +4049,8 @@
  "sbc_pct_rev": 0.0227,
  "sbc_note": "FY26 주식 보상 $26.86M ÷ 매출 $1,182.9M — 비GAAP 이익률 기준이라 SBC를 비용으로 되돌린다",
  "next_event": {
-  "date": "2026-11-19",
-  "tag": "4Q FY26 어닝콜(08:00 ET) — FY27 2분기 이후 가시성·TCB 목표 재확인·현금 회수"
+  "date": "2027-02-03",
+  "tag": "1Q FY27 실적(추정 일정 2월 초, 회사 미공지 — 지난해 2/4) — 2Q 가이던스·매출채권 회수·TCB 출하"
  },
  "main_metric": "eps",
  "main_metric_why": "회사가 비GAAP EPS로 가이던스를 내고 감가상각이 EBITDA의 약 5%",
@@ -3743,8 +4069,8 @@
    "goodwill": 0.664,
    "intangibles": 0.097,
    "pb": 9.83,
-   "pe_fwd": 24.37,
-   "ev_ebitda_fwd": 18.78,
+   "pe_fwd": 25.17,
+   "ev_ebitda_fwd": 19.41,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -3767,10 +4093,10 @@
      "ev_ebitda_fwd": 29.41
     }
    ],
-   "pe_fwd2": 19.27,
-   "ev_ebitda_fwd2": 15.1,
-   "pe_fwd3": 17.32,
-   "ev_ebitda_fwd3": 13.92,
+   "pe_fwd2": 19.9,
+   "ev_ebitda_fwd2": 15.61,
+   "pe_fwd3": 17.89,
+   "ev_ebitda_fwd3": 14.39,
    "ntm_ebit_margin": 0.2992,
    "ntm_growth": 0.1714
   },
@@ -3788,8 +4114,8 @@
    "goodwill": 0.626,
    "intangibles": 0.239,
    "pb": 4.98,
-   "pe_fwd": 16.11,
-   "ev_ebitda_fwd": 15.72,
+   "pe_fwd": 15.46,
+   "ev_ebitda_fwd": 15.11,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -3812,10 +4138,10 @@
      "ev_ebitda_fwd": 22.34
     }
    ],
-   "pe_fwd2": 13.67,
-   "ev_ebitda_fwd2": 13.29,
-   "pe_fwd3": 11.53,
-   "ev_ebitda_fwd3": 11.55,
+   "pe_fwd2": 13.12,
+   "ev_ebitda_fwd2": 12.78,
+   "pe_fwd3": 11.06,
+   "ev_ebitda_fwd3": 11.1,
    "ntm_ebit_margin": 0.3537,
    "ntm_growth": 0.5172
   },
@@ -3833,8 +4159,8 @@
    "goodwill": 0.113,
    "intangibles": 0.016,
    "pb": 6.1,
-   "pe_fwd": 20.63,
-   "ev_ebitda_fwd": 19.93,
+   "pe_fwd": 20.96,
+   "ev_ebitda_fwd": 20.26,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -3857,10 +4183,10 @@
      "ev_ebitda_fwd": 27.81
     }
    ],
-   "pe_fwd2": 16.47,
-   "ev_ebitda_fwd2": 15.7,
-   "pe_fwd3": 13.55,
-   "ev_ebitda_fwd3": 12.84,
+   "pe_fwd2": 16.74,
+   "ev_ebitda_fwd2": 15.96,
+   "pe_fwd3": 13.77,
+   "ev_ebitda_fwd3": 13.06,
    "ntm_ebit_margin": 0.3113,
    "ntm_growth": 0.4427
   },
@@ -3878,8 +4204,8 @@
    "goodwill": 0.213,
    "intangibles": 0.017,
    "pb": 5.5,
-   "pe_fwd": 19.9,
-   "ev_ebitda_fwd": 15.94,
+   "pe_fwd": 19.6,
+   "ev_ebitda_fwd": 15.69,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -3902,10 +4228,10 @@
      "ev_ebitda_fwd": 34.78
     }
    ],
-   "pe_fwd2": 15.67,
-   "ev_ebitda_fwd2": 12.55,
-   "pe_fwd3": 13.33,
-   "ev_ebitda_fwd3": 10.75,
+   "pe_fwd2": 15.44,
+   "ev_ebitda_fwd2": 12.35,
+   "pe_fwd3": 13.13,
+   "ev_ebitda_fwd3": 10.58,
    "ntm_ebit_margin": 0.309,
    "ntm_growth": 0.2863
   }
@@ -3913,146 +4239,151 @@
  "peers_basis": "ntm",
  "peers_source": "Fiscal.ai 2026-11-19 — 최근 4개 분기 매출·GAAP EBIT, calculated_market_cap, ev/sales, Fwd 1Y P/E·EV/EBITDA(Fiscal Forward). 성장 = 다음 회계연도 매출 추정 ÷ 이번 회계연도 추정 − 1. 현금은 단기투자 합계 근사, 차입은 표준화 재무상태표 미검출(0) — 동종 4곳 모두 순현금으로 본다. 직접 경쟁사(ASMPT·BESI·Hanmi)는 미국 상장이 아니라 Fiscal 키 없음",
  "multiple_view": {
-  "adj": -0.1,
-  "why": "Fwd 1Y P/E 11.7배는 동종 4곳(Teradyne·Onto Innovation·Camtek·FormFactor) 중앙값 20.3배보다 42% 낮다. 낮은 배수의 이유가 숫자로 있다 — FY28 컨센서스 EPS −22%(사이클 정점), 중국 OSAT 3곳이 9개월 매출 39%·매출채권 50%(10-Q), 중국 업체 가격 경쟁(10-K). 동종은 검사·테스트로 사이클 상단 위치가 다르다. 그래서 판단 조정 −10%"
+  "adj": -0.3,
+  "why": "동종 중앙값에서 30%(상한) 할인한다. 근거는 자기 이력이다 — 직전 정점인 2021년에 주가는 그 뒤 4개 분기 실제 EPS의 5~9배에 거래됐고(월말 종가 기준 계산), 정점 뒤 FY23 EPS는 FY22보다 86% 줄었다. 지금 Fwd 1Y P/E 9.5배는 그때와 같은 자리다. 동종 4곳(Teradyne·Onto Innovation·Camtek·FormFactor)은 검사·테스트라 이익 변동 폭이 다르다. 중국 본사 고객 56.3%·상위 2곳 매출채권 54.8%도 같은 방향이다. 성장·이익률은 펀더멘털 항목이 세므로 여기에 넣지 않았다"
  },
  "moat": {
-  "summary": "해자는 '와이어 본더 설치 기반과 소모품(캐필러리)·서비스'다. 성장 이야기의 중심인 첨단 패키징(TCB)은 아직 적자이고 경쟁사가 많다.",
+  "summary": "해자는 '와이어 본더 설치 기반과 소모품(캐필러리)·서비스'다. 성장 이야기의 중심인 첨단 패키징은 FY26 매출이 두 배가 됐지만 부문은 아직 적자이고 경쟁사가 많다.",
   "items": [
    {
     "kind": "볼 본더 설치 기반·생산 유연성",
     "verdict": "보통",
     "claim": "OSAT·IDM 라인에 깔린 볼 본더가 교체·증설 수요를 받고, 두 분기 만에 캐파를 4배로 늘려 점유율을 지켰다",
-    "evidence": "3Q 볼 본딩 매출 $226.1M·부문 영업이익 $93.2M(41%, 10-Q 세그먼트) · 캐파 4배(3Q 콜)",
-    "quant": "부문 영업이익률 41%(3Q)",
+    "evidence": "FY26 볼 본딩 매출 $768.0M(+162%)·부문 영업이익 $303.6M(39.5%, 10-K 부문 표) · 고객 설치 장비 가동률 약 90%(4Q 콜)",
+    "quant": "부문 영업이익률 39.5%(FY26)",
     "falsifier": "중국 고객 매출 비중 하락과 함께 볼 본딩 부문 이익률 30% 아래",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    },
    {
     "kind": "소모품·서비스(APS)",
     "verdict": "보통",
     "claim": "캐필러리·웨지·블레이드는 장비 가동량에 따라 반복 판매된다(다른 회사 장비용도 판다)",
-    "evidence": "APS 매출 3Q $35.8M·영업이익 $11.7M(33%), 2023~2026 분기 $31~43M(10-Q·Fiscal.ai)",
-    "quant": "분기 변동 폭이 장비보다 작다(10-Q '덜 변동적')",
+    "evidence": "FY26 APS 매출 $151.0M(+17%)·영업이익 $50.2M(33%), FY25 $128.9M(10-K 부문 표)",
+    "quant": "장비 매출이 2.6배 될 때 APS는 +17% — 변동이 작다",
     "falsifier": "APS 매출 분기 $30M 아래 2분기 연속",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    },
    {
     "kind": "첨단 패키징(TCB·하이브리드)",
     "verdict": "약함",
     "claim": "플럭스리스 TCB·패널 레벨로 칩렛 패키징에 들어가려 한다",
-    "evidence": "Advanced Solutions 3Q 매출 $29.4M·영업손실 −$12.6M(10-Q 세그먼트) · 경쟁사 BESI·ASMPT·Hanwha 등(10-K)",
-    "quant": "FY27 TCB $150~200M은 경영진 목표(3Q 콜)",
-    "falsifier": "해당 없음",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm"
+    "evidence": "FY26 Advanced Solutions 매출 $112.7M·영업손실 −$38.4M(10-K 부문 표) · 플럭스리스 TCB가 여러 고객에서 양산 단계, 패널 레벨 첫 출하(4Q 콜) · 경쟁사 BESI·ASMPT·Hanwha 등(10-K)",
+    "quant": "FY27 TCB $150~200M·장비 대수 2배는 경영진 목표(4Q 콜)",
+    "falsifier": "FY27 Advanced Solutions 매출 $150M 미만이거나 부문 적자 지속",
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    },
    {
     "kind": "중국 가격 경쟁",
     "verdict": "약함",
     "claim": "중국 정부 지원을 받는 현지 업체가 가격을 낮춰 중국 ASP가 내려갔다",
-    "evidence": "10-K 위험 요인(중국 ASP 하락) · 중국 본사 고객 9개월 매출 56.4%(10-Q)",
+    "evidence": "10-K 위험 요인(중국 ASP 하락) · 중국 본사 고객 FY26 매출의 56.3%(10-K)",
     "quant": "미확인(ASP 미공시)",
     "falsifier": "해당 없음",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697825000081/klic-20251004.htm"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    }
   ]
  },
  "ronic_spread": 0.02,
  "ronic_why": "ronic_spread 0.02 — 와이어 본더 설치 기반·소모품은 있지만 GAAP 영업이익률이 FY23~25 사이 −0.5~10%로 사이클에 크게 흔들렸다. 값은 3단계 백테스트로 보정할 파라미터",
  "recurring": {
-  "share": 0.11,
+  "share": 0.128,
   "kind": "소모품(캐필러리·웨지·블레이드)·서비스",
   "base": "설치 대수 미공시",
   "years_to_recurring": 0,
-  "source": "3Q APS 매출 $35.8M ÷ 전사 $330.4M = 10.8%(10-Q 세그먼트). 장비 하강기 FY25엔 약 21%(APS $138M ÷ $654M, Fiscal.ai 분기 합 근사) — 장비가 늘면 비중이 줄어드는 구조"
+  "source": "FY26 APS 매출 $151.0M ÷ 전사 $1,182.9M = 12.8%(10-K 부문 표). FY25에는 19.7%($128.9M ÷ $654.1M) — 장비가 늘면 비중이 줄어드는 구조"
  },
  "backlog": {
-  "conversion_months": 4.5,
+  "conversion_months": 7.3,
+  "coverage_next_fy": 0.435,
+  "book_to_bill": 1.41,
   "revenue_growth": 0.808,
-  "top_customer_share": 0.148,
-  "source": "FY25 말 백로그 $245.3M(10-K, 12개월 안 출하분, 대부분 취소·연기 가능) ÷ FY25 월평균 매출 $54.5M ≈ 4.5개월(계산). FY26 말 백로그는 10-K 제출 전 미확인. 최대 고객 14.8%(9개월, 10-Q)"
+  "top_customer_share": 0.161,
+  "source": "FY26 말 백로그 $720.3M ÷ FY26 월평균 매출 $98.6M ≈ 7.3개월. 백로그 ÷ FY27 매출 컨센서스 $1,655M = 44%. 수주 $1.66B ÷ 매출 $1,182.9M = 1.41(10-K). 대부분 취소·연기 가능. 최대 고객 16.1%"
  },
  "customers": {
-  "as_of": "2026-07-04",
-  "period": "FY26 9개월(10-Q)",
-  "summary": "9개월 매출 중 중국 OSAT 3곳이 39%다 — Haoseng Industrial 14.8%, Tianshui Huatian 13.8%, Changjin Technology(Shanghai) 10.4%. 매출채권은 Haoseng 26.1%·Huatian 23.7%로 두 곳이 절반이다. 중국 본사 고객 출하가 9개월 매출의 56.4%(1년 전 51.3%), 미국 밖 출하가 94.4%다.",
+  "as_of": "2026-10-03",
+  "period": "FY26",
+  "summary": "FY26 매출의 16.1%가 Haoseng Industrial, 13.5%가 Tianshui Huatian이다(10-K). 상위 10곳이 64.5%로 1년 전 54.8%보다 집중됐다. 매출채권은 Haoseng 32.6%·Huatian 22.2%로 두 곳이 절반을 넘는다. 중국 본사 고객 출하가 56.3%(FY25 53.5%), 미국 밖 출하가 94.0%다.",
   "items": [
    {
     "name": "Haoseng Industrial",
     "alias": "Haoseng Industrial Co., Ltd",
-    "share": 0.148,
+    "share": 0.161,
     "prior": "미확인",
     "basis": "공시",
     "buys": "볼 본더(추정)",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm",
-    "why": "10-Q 고객 집중 — 1년 전 10% 미만 — 전년 같은 기간 10% 미만(정확한 값 미공시)"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
+    "why": "FY26 10-K 고객 집중 — FY25에는 10% 미만(정확한 값 미공시). 매출채권의 32.6%"
    },
    {
     "name": "Tianshui Huatian Technology",
     "alias": "Tianshui Huatian Technology Co., Ltd",
-    "share": 0.138,
-    "prior": 0.101,
+    "share": 0.135,
+    "prior": 0.12,
     "basis": "공시",
     "buys": "볼·웨지 본더",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm",
-    "why": "10-Q 고객 집중(FY25 연간 12.0%, 10-K)"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
+    "why": "FY26 10-K 고객 집중(FY25 12.0%). 매출채권의 22.2%"
    },
    {
     "name": "Changjin Technology(Shanghai)",
     "alias": "Changjin Technology (Shanghai) Co., Ltd",
-    "share": 0.104,
+    "share": [
+     0.07,
+     0.1
+    ],
     "prior": "미확인",
-    "basis": "공시",
+    "basis": "추정",
     "buys": "볼 본더(추정)",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm",
-    "why": "10-Q 고객 집중 — 1년 전 10% 미만. 어느 그룹 소속인지는 미확인 — 전년 같은 기간 10% 미만(정확한 값 미공시)"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
+    "why": "9개월 10.4%(10-Q)였으나 FY26 연간으로는 10% 미만이라 10-K 표에서 빠졌다 — 범위는 그 사실로 잡은 추정"
    },
    {
     "name": "기타 중국 본사 고객(집계)",
     "alias": "China HQ others",
-    "share": 0.174,
+    "share": 0.167,
     "prior": "미확인",
     "basis": "추정",
     "buys": "와이어 본더·소모품",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm",
-    "why": "중국 본사 고객 56.4% − 위 3곳 39.0%(계산, 3곳이 모두 중국 본사라는 가정)"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
+    "why": "중국 본사 고객 56.3% − Haoseng 16.1% − Huatian 13.5% − Changjin 10%(범위 상단) = 16.7%(계산, 세 곳이 모두 중국 본사라는 가정)"
    },
    {
     "name": "중국 밖 IDM·OSAT·파운드리(집계)",
     "alias": "Non-China",
-    "share": 0.436,
+    "share": 0.437,
     "prior": 0.487,
     "basis": "공시",
     "buys": "와이어 본더·TCB·소모품",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm",
-    "why": "100% − 중국 본사 56.4%(1년 전 51.3%)"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
+    "why": "100% − 중국 본사 고객 56.3%(10-K)"
    }
   ]
  },
  "pipeline": {
-  "as_of": "2026-11-18",
-  "reported_backlog": 0.245,
-  "backlog_label": "백로그(12개월 안 출하분, FY25 말)",
-  "summary": "개별 수주 공시는 없다. 회사 전체 백로그는 FY25 말 $245.3M(1년 전 $148.6M)이고 대부분 취소·연기 가능하다(10-K). FY26 말 값은 10-K 제출 뒤 확인한다. 3Q 콜에서 '주문이 FY27 2분기까지 들어온다'고 했다.",
+  "as_of": "2026-10-03",
+  "reported_backlog": 0.7203,
+  "backlog_label": "백로그(12개월 안 출하분, FY26 말)",
+  "summary": "개별 수주 공시는 없다. 회사 전체 백로그는 FY26 말 $720.3M으로 1년 전 $245.3M의 2.9배이고 FY26 수주는 $1.66B이다(10-K). 대부분 위약금 없이 취소·연기할 수 있다. 4Q 콜에서 상반기는 주문과 가동률 90%를 근거로 자신했고 하반기는 가시성이 낮다고 했다.",
   "items": [
    {
-    "name": "회사 전체 백로그(FY25 말)",
+    "name": "회사 전체 백로그(FY26 말)",
     "kind": "backlog",
     "status": "확정",
-    "total": 0.245,
+    "total": 0.7203,
     "progress": "미확인",
     "margin": "미확인",
     "margin_kind": "매출총이익률",
     "margin_basis": "-",
-    "speed": "12개월 안 출하분(10-K 정의)",
+    "speed": "12개월 안 출하분(10-K 정의) — FY27 매출 컨센서스 $1.66B의 44%",
     "blockers": [
      "대부분 취소·연기 가능(10-K)",
      "중국 고객 수요 변동"
     ],
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697825000081/klic-20251004.htm",
-    "start": "2025-10",
-    "end": "2026-09",
-    "note": "FY26 말 백로그 미확인"
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
+    "start": "2026-10",
+    "end": "2027-09",
+    "note": "FY25 말 $245.3M. 대부분 취소·연기 가능"
    },
    {
     "name": "FY27 TCB 매출 목표",
@@ -4065,14 +4396,14 @@
     "margin_basis": "-",
     "speed": "FY27(2026-10~2027-09)",
     "blockers": [
-     "Advanced Solutions 적자(3Q −$12.6M)",
+     "Advanced Solutions FY26 영업손실 −$38.4M",
      "BESI·ASMPT 경쟁"
     ],
-    "source": "3Q FY26 어닝콜(2026-08-05)",
+    "source": "4Q FY26 어닝콜(2026-11-19)",
     "start": "2026-10",
     "end": "2027-09",
     "no_sum": true,
-    "note": "경영진 목표 $150~200M 중간값 — 수주가 아니다"
+    "note": "경영진 목표 $150~200M 중간값 — 수주가 아니다. 장비 대수는 FY26의 2배 이상(4Q 콜)"
    },
    {
     "name": "패널 레벨 APTURA WSX(대만 2곳)",
@@ -4114,7 +4445,7 @@
  "margin": {
   "as_of": "2026-10-03",
   "basis": "GAAP",
-  "summary": "4Q GAAP 매출원가는 매출의 52.2%로 1년 전 54.3%보다 낮다 — 물량이 2.3배로 늘며 고정비를 흡수했다. 원가 항목별 몫은 공시되지 않아 추정이다. 3Q 콜은 성과 보상이 4Q 영업비용을 올린다고 했고, 4Q 판관비는 $58.0M(3Q $45.8M)이었다.",
+  "summary": "4Q GAAP 매출원가는 매출의 52.2%로 1년 전 54.3%보다 낮다 — 물량이 2.3배로 늘며 고정비를 흡수했다. FY26 총이익률은 48.4%로 2021년 정점(약 46%)보다 높다(4Q 콜 — 원가 절감과 제품 구성). 4Q 비GAAP 영업비용 $99.8M에는 성과 보상이 들어 있고 회사는 1Q부터 $89M 수준을 FY27 내내 유지한다고 했다. 원가 항목별 몫은 공시되지 않아 추정이다.",
   "periods": [
    {
     "period": "4Q FY25",
@@ -4227,9 +4558,9 @@
   "products": [
    {
     "name": "Ball bonding 장비",
-    "rev_share": 0.684,
+    "rev_share": 0.649,
     "gpm": 0.478,
-    "gpm_basis": "추정 — 부문 총이익 미공시라 4Q 전사 GAAP 총이익률 47.8%로 대용. 부문 총이익 미공시 — 부문 영업이익률 41%(3Q $93.2M ÷ $226.1M, 10-Q)",
+    "gpm_basis": "추정 — 부문 총이익 미공시라 4Q 전사 GAAP 총이익률 47.8%로 대용. 부문 영업이익률은 FY26 39.5%(10-K 부문 표)",
     "bom": [
      {
       "item": "모션·본드헤드·초음파 트랜스듀서",
@@ -4268,9 +4599,9 @@
    },
    {
     "name": "Advanced Solutions(TCB·첨단 패키징)",
-    "rev_share": 0.089,
+    "rev_share": 0.095,
     "gpm": 0.478,
-    "gpm_basis": "추정 — 부문 총이익 미공시라 4Q 전사 GAAP 총이익률 47.8%로 대용. 부문 영업손실 −$12.6M(3Q, 10-Q)",
+    "gpm_basis": "추정 — 부문 총이익 미공시라 4Q 전사 GAAP 총이익률 47.8%로 대용. 부문 영업손실은 FY26 연간 기준(10-K 부문 표)",
     "bom": [
      {
       "item": "고정밀 본드헤드·열압착 모듈",
@@ -4311,7 +4642,7 @@
  },
  "supply": {
   "as_of": "2026-07-04",
-  "summary": "핵심 기술 부품 일부는 단일 공급원이고 서브어셈블리는 외주다(10-K). 3Q 말 재고 구매 약정은 $477.9M(FY26 $316.3M·FY27 $161.5M)으로 분기 매출의 1.4배다 — 부품을 미리 확보했다는 뜻이자, 수요가 꺾이면 재고 위험이다.",
+  "summary": "핵심 기술 부품 일부는 단일 공급원이고 서브어셈블리는 외주다(10-K). FY26 말 재고 구매 약정은 $608.7M(3Q 말 $477.9M)으로 분기 매출의 1.5배다 — 부품을 미리 확보했다는 뜻이자, 수요가 꺾이면 재고 위험이다. 회사는 4Q 콜에서 공급망 제약이 이어진다고 했다.",
   "links": [
    {
     "item": "모션·본드헤드·초음파 트랜스듀서",
@@ -4393,26 +4724,26 @@
   ]
  },
  "capacity": {
-  "as_of": "2026-11-18",
+  "as_of": "2026-10-03",
   "unit": "미확인(장비 대수·캐파 수치 미공시)",
-  "summary": "볼·웨지·APTURA 등 본더는 싱가포르(Serangoon, 251,000 sq ft, 임차)에서 만든다(10-K). 3Q 콜에서 와이어 본딩 캐파를 두 분기 전의 4배로 늘렸고 과거 $400M 분기를 지원한 적이 있다고 했다. 4Q 매출은 $410.3M이었다. 싱가포르 신규 생산층에서 1Q FY27부터 Advanced Solutions 장비를 만든다(보도자료).",
+  "summary": "볼·웨지·APTURA 등 본더는 싱가포르(Serangoon, 292,000 sq ft, 임차)에서 만든다(FY26 10-K — 1년 전 251,000 sq ft). 4Q 매출 $410.3M을 냈고 1Q 가이던스도 $410M이다. 싱가포르 증설은 Advanced Solutions 캐파를 3배 넘게 늘려 연 매출 약 $500M까지 지원하며 1Q FY27에 새 공간에서 생산을 시작했다(4Q 콜). 고객 쪽 볼 본더 가동률은 약 90%(중국 93%)다.",
   "current": {
    "nameplate": "미확인",
    "utilization": "미확인",
-   "basis": "회사 발언: 와이어 본딩 캐파 2개 분기 전 대비 4배(3Q 콜), 분기 $450M 런레이트는 보지 않는다(3Q 콜)",
-   "source": "3Q FY26 어닝콜(2026-08-05)"
+   "basis": "회사 장비 캐파는 미공시 — 분기 매출 $410M을 두 분기 연속 지원. 가동률 90%는 고객 설치 장비 기준(4Q 콜)이라 회사 공장 가동률이 아니다",
+   "source": "4Q FY26 어닝콜(2026-11-19)"
   },
   "plans": [
    {
-    "name": "싱가포르 신규 생산층(Advanced Solutions)",
+    "name": "싱가포르 Advanced Solutions 증설",
     "add": "미확인",
     "stage": "가동",
     "online": "1Q FY27",
-    "capex": "미확인",
-    "blocker": "TCB 수요·고객 인증",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm",
-    "add_note": "미확인",
-    "capex_note": "FY26 CAPEX $21.8M 안(4Q $10.8M)"
+    "capex": 0.0171,
+    "blocker": "TCB 수요·고객 인증, 부품 공급 제약",
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
+    "add_note": "연 Advanced Solutions 매출 약 $500M 지원(종전 약 $400M, 4Q 콜) — 장비 대수 기준 캐파는 미공시",
+    "capex_note": "FY26 Advanced Solutions 부문 설비투자 $17.1M(10-K 부문 표, 발생 기준)"
    }
   ],
   "capex": [
@@ -4430,18 +4761,24 @@
    },
    {
     "period": "FY2027",
+    "capex": 0.032,
+    "rev": 1.655,
+    "kind": "가이던스"
+   },
+   {
+    "period": "FY2028",
     "capex": 0.035,
-    "rev": 1.48,
+    "rev": 1.6,
     "kind": "컨센서스"
    }
   ],
-  "capex_source": "FY25 = Fiscal.ai 분기 현금흐름 합(4Q24~3Q25), FY26 = 4Q 보도자료 조정 FCF 표(설비 구매 $21.8M), FY27 = 컨센서스 CAPEX $35M·매출 $1.48B",
+  "capex_source": "FY25·26 = 현금흐름표 유형자산 매입. FY27 = 회사 가이던스 기반 추정 $30~34M 중간(Fiscal.ai guidance 표기, 11/19). FY28 = 컨센서스",
   "sites": [],
   "sites_none": "위성 판독 등록은 다음 회차 — 이번 회차는 10-K 시설 목록만(싱가포르 본더 공장은 임차)",
   "facilities": {
    "count": 7,
-   "count_basis": "10-K FY25 Item 2 주요 시설 표 7곳(그 밖 영업·지원 임차 사무소 10개국은 제외)",
-   "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697825000081/klic-20251004.htm",
+   "count_basis": "FY26 10-K Item 2 주요 시설 표 7곳(그 밖 영업·지원 임차 사무소는 제외)",
+   "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm",
    "items": [
     {
      "name": "Serangoon",
@@ -4450,11 +4787,11 @@
      "use": "본사·제조(볼·웨지·APTURA·APAMA 본더)·기술·영업",
      "status": "가동",
      "capacity": "미확인",
-     "capacity_basis": "장비 캐파 미공시 — 와이어 본딩 캐파 4배(3Q 콜)",
+     "capacity_basis": "장비 캐파 미공시 — 분기 매출 $410M 지원, Advanced Solutions는 연 약 $500M 지원(4Q 콜)",
      "area": {
-      "value": 251000,
+      "value": 292000,
       "unit": "sq ft",
-      "source": "10-K FY25 Item 2"
+      "source": "10-K FY26 Item 2"
      }
     },
     {
@@ -4468,7 +4805,7 @@
      "area": {
       "value": 155000,
       "unit": "sq ft",
-      "source": "10-K FY25 Item 2"
+      "source": "10-K FY26 Item 2"
      }
     },
     {
@@ -4480,9 +4817,9 @@
      "capacity": "미확인",
      "capacity_basis": "미공시",
      "area": {
-      "value": 116000,
+      "value": 118000,
       "unit": "sq ft",
-      "source": "10-K FY25 Item 2"
+      "source": "10-K FY26 Item 2"
      }
     },
     {
@@ -4496,7 +4833,7 @@
      "area": {
       "value": 88000,
       "unit": "sq ft",
-      "source": "10-K FY25 Item 2"
+      "source": "10-K FY26 Item 2"
      }
     },
     {
@@ -4510,7 +4847,7 @@
      "area": {
       "value": 65000,
       "unit": "sq ft",
-      "source": "10-K FY25 Item 2"
+      "source": "10-K FY26 Item 2"
      }
     },
     {
@@ -4545,8 +4882,8 @@
   }
  },
  "leaders": {
-  "as_of": "2026-11-18",
-  "summary": "새 CEO Raj Talluri가 2026-09-01 취임했다(8-K). 직전 Enovix CEO(2023~), Micron 모바일 사업부장(2018~2022), Qualcomm·TI 경력이다. Lester Wong은 임시 CEO(2025-12~2026-08)를 거쳐 CFO로 돌아갔다. 정계 연결은 공개 기록상 미확인이다.",
+  "as_of": "2026-12-04",
+  "summary": "새 CEO Raj Talluri가 2026-09-01 취임해 11/19 첫 콜을 했다 — 성과 보상을 수익성 있는 성장에 맞춰 고쳤고, 장기 재무 목표를 몇 분기 안에 내겠다고 했으며, 첨단 패키징 인접 분야 인수에 열려 있다고 했다(Qualcomm에서 CSR 인수 경험). Lester Wong은 임시 CEO를 거쳐 CFO다. 최근 12개월 내부자 장내 매수는 0건, 매도는 10건 $16.4M이다(Form 4).",
   "people": [
    {
     "name": "Raj Talluri",
@@ -4663,9 +5000,15 @@
   {
    "date": "2026-11-18",
    "kind": "실적",
-   "tag": "4Q FY26 실적 — 1Q $410M 유지",
+   "tag": "4Q FY26 실적 — 1Q $410M, 계절 약세 없음",
    "q": "4Q FY26",
    "session": "after"
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "내러티브",
+   "tag": "4Q 콜 — FY27 내내 평균 이상 수요·TCB 대수 2배·시장 $4.5B",
+   "source": "4Q FY26 어닝콜"
   }
  ],
  "events": [
@@ -4721,8 +5064,23 @@
   },
   {
    "date": "2026-11-18",
-   "tag": "4Q FY26 실적(장 마감 뒤)",
+   "tag": "4Q FY26 실적(장 마감 뒤) — 1Q 가이던스 $410M",
    "kind": "earnings"
+  },
+  {
+   "date": "2026-11-19",
+   "tag": "4Q FY26 콜 당일 −8.1%(실적 다음 날, 원인 연결 미확인)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "하루 −11.2%, 종가 저점 $54.71(AI 하드웨어 동반 약세, 원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-23",
+   "tag": "하루 +12.5%(원인 미확인)",
+   "kind": "업종"
   }
  ],
  "pricing": [
@@ -4787,17 +5145,71 @@
   "none": "AI 밸류체인(병목) 틀로 본다 — 섹터 렌즈 해당 없음"
  },
  "social": {
-  "few": true,
-  "as_of": "2026-11-19",
-  "summary": "언급 적음 — Quantral 24시간·7일 언급 0건, 월간 요약 없음. 최근 신호 설명은 X 글 하나(OSAT가 전통 패키징 캐파 부족을 고객에게 경고했다는 내용, 사실관계 미확인)뿐이다.",
-  "narratives": [],
-  "views": [],
-  "turn": "미확인"
+  "few": false,
+  "as_of": "2026-12-04",
+  "summary": "Quantral 7일 점수 65(보통). 추적 글은 6월 사상 최고가 구간에 몰렸고 11/19 콜 뒤에는 2건뿐이다 — 둘 다 강세 쪽(중국 패키징 증설, 패널 TCB 첫 납품)이다.",
+  "narratives": [
+   {
+    "channel": "X",
+    "theme": "중국 패키징 증설과 와이어 본더 부족",
+    "expectation": "상향",
+    "vs_fact": "부분 확인 — 10-K는 중국 본사 고객 56.3%, 백로그 2.9배를 밝힌다. '2027년 전통 패키징 20% 부족'은 언론 인용으로 미확인",
+    "share": 0.5
+   },
+   {
+    "channel": "X",
+    "theme": "TCB·패널·하이브리드 본딩 전환 수혜",
+    "expectation": "상향",
+    "vs_fact": "확인 — 패널 레벨 첫 출하와 FY27 TCB 목표는 회사 발표. 다만 부문은 FY26 적자(−$38.4M)",
+    "share": 0.3
+   },
+   {
+    "channel": "X",
+    "theme": "내부자 매도 신고",
+    "expectation": "하향",
+    "vs_fact": "확인 — Form 4, 12개월 매도 10건 $16.4M·매수 0건",
+    "share": 0.2
+   }
+  ],
+  "views": [
+   {
+    "side": "강세",
+    "claim": "매출의 3분의 2가 중국으로 직접 가고, 중국의 반도체 자립 투자가 패키징 장비 수요를 계속 만든다",
+    "basis": "회사 지역별 출하 구성",
+    "source": "X",
+    "date": "2026-12-04",
+    "check": "사실관계 미확인",
+    "check_note": "10-K는 중국 본사 고객 56.3%라고 밝힌다 — '3분의 2'는 출하지 기준일 수 있으나 확인하지 못했다"
+   },
+   {
+    "side": "새 쟁점",
+    "claim": "대만 고객에 첫 플럭스리스 TCB(패널) 장비를 납품했다는 현지 보도",
+    "basis": "대만 언론 인용",
+    "source": "X",
+    "date": "2026-11-25",
+    "check": "확인"
+   },
+   {
+    "side": "강세",
+    "claim": "AI 서버가 늘며 전통 패키징까지 캐파가 모자라고 와이어 본더가 병목이 된다",
+    "basis": "8월 말 업계 보도 인용(OSAT가 2027년 20% 넘는 부족을 경고)",
+    "source": "X",
+    "date": "2026-08-29",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "약세",
+    "claim": "임원·이사들이 5~6월 $100~122 구간에 주식을 팔았다(임시 CEO 겸 CFO $7.3M 포함)",
+    "basis": "내부자 지분 변동 신고",
+    "source": "X",
+    "date": "2026-06-22",
+    "check": "확인"
+   }
+  ],
+  "turn": "6월 15~29일 사상 최고가 구간에 강세 글이 몰렸고, 8월 말에는 '와이어 본더 병목' 논지로 옮겨 갔다. 11/19 콜 뒤 추적 글은 2건이다."
  },
  "photos": [],
- "scenario_probs": {},
- "scenario_probs_why": "엔진 계산값 그대로 — 조정 이유 없음",
- "weakest": "FY28 컨센서스 매출 $1.35B(−9%)·EPS $4.50(−22%) — 중국 OSAT 증설이 FY27 하반기에 꺾이는지와 TCB가 그 빈자리를 얼마나 메우는지. 확인: 4Q 콜(2026-11-19)·1Q FY27 실적(2027-02 초 추정)",
+ "weakest": "FY28 EPS — 컨센서스 $6.10(범위 $3.5~8.6)은 11/19 콜 한 번에 $4.50에서 올라온 값이고 회사는 하반기 가시성이 낮다고 했다. 2021~22 정점 뒤에는 EPS가 86% 줄었다. 확인: 1Q FY27 실적의 2Q 가이던스(2027-02 초 추정)",
  "terms": {
   "와이어 본딩": "칩 패드와 기판을 가는 금·구리선으로 잇는 전통 패키징 공정",
   "볼 본더": "선 끝을 공 모양으로 녹여 붙이는 와이어 본딩 장비",
@@ -4837,7 +5249,17 @@
   "HP": "추세를 뽑는 통계 필터(Hodrick-Prescott)",
   "JP": "일본",
   "HQ": "본사",
-  "XY": "가로·세로 두 축으로 움직이는 정밀 스테이지"
+  "XY": "가로·세로 두 축으로 움직이는 정밀 스테이지",
+  "SAM": "회사가 실제로 팔 수 있는 범위의 시장 규모",
+  "LPDDR": "모바일·저전력 D램",
+  "수직 와이어": "적층 메모리에서 선을 세로로 세워 잇는 와이어 본딩 방식",
+  "Project W": "KLIC가 고객 요청으로 하다 취소된 첨단 디스플레이 개발 과제",
+  "10b5-1": "미리 정한 계획에 따라 내부자가 주식을 거래하는 규칙",
+  "Form 4": "미국 내부자 지분 변동 신고",
+  "13F": "미국 기관 투자자의 분기 보유 공시",
+  "TTM": "최근 4개 분기 합",
+  "CSR": "Qualcomm이 2015년 인수한 영국 반도체 회사",
+  "LED": "발광 다이오드"
  },
  "names": [
   "Kulicke & Soffa",
@@ -4888,160 +5310,215 @@
   "bonding",
   "UT Austin",
   "UT",
-  "WSX"
+  "WSX",
+  "TD Cowen",
+  "Steelhead",
+  "Steelhead Securities",
+  "Intel",
+  "TSMC",
+  "CSR",
+  "Yole",
+  "Yole Group",
+  "SEMI",
+  "SEMICON West",
+  "Seeking Alpha",
+  "Reuters",
+  "Easyconomics"
  ],
  "narrative": {
-  "as_of": "2026-11-19",
-  "stage": "소멸",
-  "crowding": "낮음 — 셀사이드 4명(매수 1·보유 3), 13F 383곳(3Q 순증 5만 주), Quantral 7일 언급 0건",
-  "summary": "AI 첨단 패키징(TCB·패널·하이브리드) 장비주라는 이야기로 7월에 $134까지 올랐지만, 실제 매출을 끌어올린 것은 중국 OSAT의 전통 와이어 본더 증설이었다. 주가는 고점보다 50% 낮다.",
+  "as_of": "2026-12-04",
+  "stage": "컨센서스",
+  "crowding": "낮음 — 셀사이드 4명(강력 매수 1·매수 1·보유 2), 13F 430곳(3Q 순증 80만 주), 공매도 유통 주식의 5.2%, Quantral 7일 점수 65(보통)",
+  "summary": "11/19 콜에서 회사는 수요가 FY27 내내 이어진다고 했고 추정치는 크게 올랐지만 주가는 콜 당일 8% 내렸다. 시장은 좋아진 숫자를 '정점'으로 읽고, 회사는 데이터센터와 첨단 패키징이 사이클을 길게 만든다고 말한다 — 지금 배수는 2021년 정점 때와 같다.",
   "layers": {
    "sell_side": {
     "metrics": [
      [
       "의견 분포",
-      "매수 1·보유 3(4명)"
+      "강력 매수 1·매수 1·보유 2(4명, 11/24)",
+      "10월에는 매수 1·보유 3"
      ],
      [
       "목표가 평균",
-      "$95(범위 $70~115, 3명)"
+      "$77(범위 $71~80, 3명, 11/23)",
+      "11/10 $95에서 하향, 현재가 대비 +19%"
      ],
      [
       "FY27 EPS 컨센서스",
-      "$5.75(범위 $3.70~7.70)"
+      "$6.80~7.07(범위 $5.0~8.4)",
+      "8월 $5.48에서 +24~29%"
      ],
      [
       "FY28 EPS 컨센서스",
-      "$4.50(−22%)"
+      "$6.10~7.50(범위 $3.5~8.6)",
+      "11/11 $4.50에서 상향"
+     ],
+     [
+      "4Q 콜 질문 증권사",
+      "3곳",
+      "12월 분기 뒤 방향·2021년 정점 비교·패널 램프 시점"
      ]
     ],
-    "read": "커버리지가 4명뿐이고 대부분 보유다. 컨센서스는 FY27을 정점, FY28을 하강으로 그린다. 11/9 B. Riley가 목표가를 $86 → $70으로 내렸다."
+    "read": "이익 추정은 올리고 목표가는 내렸다 — 셀사이드도 배수를 낮춰 잡았다는 뜻이다. 콜 질문은 '이번 사이클이 2021년과 무엇이 다른가'에 모였다. 커버리지가 4명뿐이라 추정 범위가 넓다(FY28 EPS $3.5~8.6)."
    },
    "buy_side": {
     "metrics": [
      [
       "13F 보유 기관",
-      "383곳(3Q26)"
+      "430곳(3Q26)",
+      "2Q 383곳"
      ],
      [
       "증가·감소",
-      "149곳 증가 · 115곳 감소"
+      "178곳 증가 · 135곳 감소",
+      "순변화 +80만 주(발행 주식의 1.5%)"
      ],
      [
-      "순변화",
-      "+5만 주"
+      "내부자 장내(12개월)",
+      "매수 0 · 매도 10건 $16.4M",
+      "사전 계획 매도 1건"
      ],
      [
-      "내부자 장내",
-      "매수 1 · 매도 23(최근 1년)"
+      "자사주",
+      "FY26 21만 주 $10.4M",
+      "$300M 프로그램 중 소액"
      ]
     ],
-    "read": "기관 보유는 거의 그대로다. 소형 가치·성장 펀드 4곳이 2Q 레터에서 AI 장비 수요를 수익 기여 이유로 들었다. JPMorgan·T. Rowe Price는 3분기에 줄였다."
+    "read": "3분기(9월 말)에는 기관이 순매수였다 — 다만 11월 급락 전 시점이다. 내부자는 1년 동안 사지 않고 팔기만 했고, 큰 매도는 5~6월 $100~122 구간에 몰렸다. 회사는 순현금 $517M을 두고도 자사주를 거의 사지 않았다."
    },
    "retail": {
     "metrics": [
      [
       "Quantral 7일",
-      "언급 0건"
+      "점수 65(보통)",
+      "11/19 리포트 때 언급 0건"
+     ],
+     [
+      "최근 글",
+      "X 2건(11/25·12/4)",
+      "중국 수요·패널 TCB 첫 납품"
      ],
      [
       "ApeWisdom",
-      "목록 밖"
+      "목록 밖",
+      "-"
      ]
     ],
-    "read": "리테일 관심은 거의 없다."
+    "read": "리테일 관심은 6월 사상 최고가 구간에 가장 많았고 지금은 드물다. 최근 글은 '중국 패키징 증설이 이어진다'는 강세 쪽이다."
    },
    "media": {
     "metrics": [
      [
       "업종 사건",
-      "11/5 AI 하드웨어 급락 −12.6%"
+      "11/5 −12.6%·11/20 −11.2%",
+      "AI 하드웨어 동반 약세"
      ],
      [
-      "동종",
-      "10/22 KLA와 같은 날 −9.9%"
+      "IB 의견 변경",
+      "11/9 B. Riley 목표가 $86 → $70(중립)",
+      "콜 전"
+     ],
+     [
+      "콜 뒤 보도",
+      "전문·발표 자료 게재 2건",
+      "새 해석 기사 없음"
      ]
     ],
-    "read": "주가는 회사 실적보다 장비 업종 흐름과 새 CEO 발표(8/18 −9.5%)에 더 크게 움직였다."
+    "read": "주가는 회사 실적보다 업종 흐름에 더 크게 움직였다. 콜 다음 날(11/20) 저점 $54.71은 회사 뉴스 없이 나왔다."
    }
   },
   "factors": [
    {
-    "name": "중국 OSAT 와이어 본더 증설",
-    "thesis": "중국 OSAT가 공장을 계속 지어 볼 본더 수요가 FY27 상반기까지 이어진다",
+    "name": "데이터센터가 와이어 본더까지 끌어올린다",
+    "thesis": "데이터센터 패키지의 약 75%가 와이어 본딩이라 AI 투자가 전통 조립 장비 수요로 번진다. 그래서 이번 사이클은 더 길다.",
     "inputs": "성장",
     "who": {
      "sell": "중",
      "buy": "중",
-     "retail": "약"
+     "retail": "중"
     },
-    "drives": "revision",
-    "quant": "볼 본딩 3Q $226.1M(YoY +198%), 중국 본사 고객 56.4%·3곳 39%",
+    "drives": "both",
+    "quant": "FY26 볼 본딩 $768.0M(+162%), 백로그 $720.3M(2.9배), 고객 가동률 90%, 1Q 가이던스에 계절 약세 없음",
     "status": "강화",
-    "falsifier": "1Q FY27 매출 가이던스 하단 $390M 미만",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm"
+    "falsifier": "2Q FY27 가이던스가 1Q보다 10% 이상 낮다",
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    },
    {
-    "name": "AI 첨단 패키징(TCB·패널)",
-    "thesis": "플럭스리스 TCB·패널 레벨로 칩렛·HBM 패키징 시장에 들어간다",
+    "name": "첨단 패키징(TCB·패널·하이브리드)",
+    "thesis": "플럭스리스 TCB가 양산 단계로 넘어가고 패널·하이브리드가 뒤를 잇는다 — 사이클 밖 성장이 생긴다.",
     "inputs": "배수",
     "who": {
      "sell": "중",
      "buy": "중",
-     "retail": "약"
+     "retail": "강"
     },
     "drives": "multiple",
-    "quant": "Advanced Solutions 3Q $29.4M·영업손실 −$12.6M, FY27 TCB 목표 $150~200M",
-    "status": "약화",
-    "falsifier": "1Q·2Q FY27 Advanced Solutions 분기 매출 $35M 미만",
-    "source": "3Q FY26 어닝콜(2026-08-05)"
+    "quant": "Advanced Solutions FY26 $112.7M(Project W 제외 +96%), FY27 TCB $150~200M·대수 2배, 싱가포르 캐파 연 $500M, 부문 영업손실 −$38.4M",
+    "status": "강화",
+    "falsifier": "FY27 상반기 Advanced Solutions 매출이 $70M에 못 미친다",
+    "source": "4Q FY26 어닝콜(2026-11-19)"
    },
    {
-    "name": "데이터센터 = 와이어 본딩",
-    "thesis": "데이터센터 칩 과반이 전통 와이어 본딩으로 포장돼 AI 투자가 레거시 장비에도 흐른다",
-    "inputs": "성장",
+    "name": "새 CEO와 비용 규율",
+    "thesis": "새 CEO가 보상 체계를 고치고 영업비용을 $89M에 묶었다. 장기 목표와 인수가 다음 재료다.",
+    "inputs": "이익률",
     "who": {
      "sell": "중",
      "buy": "약",
      "retail": "약"
     },
     "drives": "revision",
-    "quant": "일반 반도체 3Q $227.2M(YoY +186%), 메모리 $34.0M",
-    "status": "유지",
-    "falsifier": "일반 반도체 매출 분기 감소 전환",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm"
+    "quant": "비GAAP 영업비용 4Q $99.8M → 1Q $89M(FY27 유지), FY27 EBIT 이익률 컨센서스 27.7%",
+    "status": "강화",
+    "falsifier": "2Q 비GAAP 영업비용이 $95M을 넘는다",
+    "source": "4Q FY26 어닝콜(2026-11-19)"
    },
    {
-    "name": "반대 내러티브 — 정점 이익·중국 집중",
-    "thesis": "중국 OSAT 증설 사이클이 FY27 하반기에 꺾이고 가격 경쟁·매출채권이 이익 질을 낮춘다",
+    "name": "반대 내러티브 — 2021년과 같은 정점",
+    "thesis": "분기 매출·총이익률이 2021년 정점과 같은 자리이고, 그때도 주가는 선행 5~9배였다. 중국 OSAT 증설이 멈추면 이익이 급감한다.",
     "inputs": "배수",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "FY22 EPS $7.06 → FY23 $0.99(−86%), 지금 Fwd 1Y P/E 9.5배, 목표가 평균 $95 → $77, CFO '하반기 가시성 낮음'",
+    "status": "강화",
+    "falsifier": "FY27 하반기 분기 매출이 $400M 이상을 지킨다",
+    "source": "4Q FY26 어닝콜(2026-11-19)"
+   },
+   {
+    "name": "반대 내러티브 — 중국 집중과 현금",
+    "thesis": "매출 절반이 중국 본사 고객이고 매출채권이 두 곳에 몰렸다. 이익이 현금으로 바뀌지 않는다.",
+    "inputs": "위험",
     "who": {
      "sell": "중",
      "buy": "중",
      "retail": "약"
     },
     "drives": "multiple",
-    "quant": "FY28 EPS 컨센서스 −22%, 매출채권 $425M(매출 103일분), 고점 대비 −50%",
-    "status": "강화",
-    "falsifier": "2Q FY27 가이던스가 1Q 수준 유지·영업현금 순이익의 80% 이상",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm"
+    "quant": "중국 본사 고객 56.3%, 매출채권 Haoseng 32.6%·Huatian 22.2%, FY26 영업현금 $71.9M vs 순이익 $182.6M, 구매 약정 $608.7M",
+    "status": "유지",
+    "falsifier": "1Q FY27 영업현금이 순이익의 80% 이상이고 매출채권이 줄어든다",
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    }
   ],
   "lead": {
-   "summary": "Kulicke & Soffa의 기업가치는 **중국 OSAT 와이어 본더 증설이 끝난 뒤 FY28 이익 하강(−22%)을 첨단 패키징(TCB·패널)이 얼마나 메우느냐**에 달려 있다. FY26 매출은 $1.18B(+81%)로 늘었지만 성장의 대부분은 중국 고객의 전통 볼 본더였고, 주가는 7월 고점보다 50% 낮다.",
-   "value_story": "3Q 기준 매출의 68%가 볼 본더, 11%가 소모품·서비스(APS), 9%가 첨단 패키징(Advanced Solutions), 8%가 웨지 본더다. 볼 본더는 OSAT 증설 때 한꺼번에 팔리고 증설이 끝나면 급감하는 사이클 사업이다. 장기 가치는 깔린 장비가 소모품을 반복 구매하는 APS와, 아직 적자인 TCB·하이브리드가 사이클 밖 성장을 만드느냐에 달렸다.",
+   "summary": "Kulicke & Soffa의 기업가치는 **지금의 와이어 본더 호황이 2021년처럼 끝나느냐, 데이터센터 수요와 첨단 패키징이 그 뒤를 받치느냐**에 달려 있다. 11/19 콜 뒤 FY27 EPS 추정은 $6.80으로 올랐지만 주가는 선행 9.5배로, 2021년 정점 때와 같은 배수다.",
+   "value_story": "FY26 매출의 65%가 볼 본더, 13%가 소모품·서비스(APS), 10%가 첨단 패키징(Advanced Solutions), 9%가 웨지 본더다. 볼 본더는 OSAT 증설 때 한꺼번에 팔리고 증설이 끝나면 급감한다 — FY22 EPS $7.06이 FY23 $0.99가 됐다. 장기 가치는 깔린 장비가 소모품을 반복 구매하는 APS와, 매출은 두 배가 됐지만 아직 적자인 TCB·패널·하이브리드가 사이클 밖 성장을 만드느냐에 달렸다.",
    "premium": {
-    "multiple": "Fwd 1Y P/E 11.7배로 동종 4곳(Teradyne·Onto Innovation·Camtek·FormFactor) 중앙값 20.3배보다 42% 낮다. 7월에는 30배대였다.",
-    "eps": "FY27 조정 EPS 컨센서스 $5.75(+46%), FY28 $4.50(−22%) — 시장은 FY27을 정점으로 본다."
+    "multiple": "Fwd 1Y P/E 9.5배로 동종 4곳(Teradyne·Onto Innovation·Camtek·FormFactor) 중앙값 20.3배보다 53% 낮다. 7월에는 30배대였고, 2021년 정점 때는 그 뒤 실제 EPS의 5~9배였다.",
+    "eps": "FY27 조정 EPS 컨센서스 $6.80(FY26 $3.95의 1.7배), FY28 $6.10(−10%) — 11/11에는 $5.75·$4.50이었다. 범위가 넓다(FY28 $3.5~8.6)."
    },
-   "why_excited": "2026년 상반기 투자자들은 KLIC를 'AI 첨단 패키징 장비주'로 봤다 — 플럭스리스 TCB, 패널 레벨, 하이브리드 본더, CPO 패키징. 7/1 종가 $133.81까지 올랐다. 식은 이유는 네 가지다: 7월 장비주 급락(7/2 −9.3%·7/7 −11.5%), 새 CEO 발표 다음 날 −9.5%, 10/22 장비주 급락(−9.9%), 11/5 중간선거 뒤 AI 하드웨어 급락(−12.6%). 그 사이 매출 성장의 실체가 중국 와이어 본더라는 점이 10-Q로 드러났다.",
+   "why_excited": "2026년 상반기 투자자들은 이 회사를 'AI 첨단 패키징 장비주'로 봤고 7/1 종가 $133.81까지 올랐다. 식은 이유는 업종 급락(7/2·7/7·10/22), 새 CEO 발표 다음 날 −9.5%, 11/5 중간선거 뒤 AI 하드웨어 급락(−12.6%)이다. 그 사이 성장의 실체가 중국 와이어 본더라는 점이 공시로 드러났다. 11/19 콜은 수요가 FY27 내내 간다고 했지만 주가는 그날 −8.1%, 다음 날 −11.2%로 종가 저점 $54.71을 찍었다 — 시장은 좋은 숫자를 정점 신호로 받아들였다.",
    "products": [
     {
      "kind": "제품",
      "name": "Ball bonding 장비",
      "what": "금·구리선을 칩 패드와 기판에 잇는 볼 본더",
-     "use": "중국·동남아 OSAT의 일반 반도체·메모리·전력 칩 조립 라인",
-     "money": "3Q 매출 $226.1M(68%), 부문 영업이익률 41%",
+     "use": "중국·동남아 OSAT의 일반 반도체·메모리·전력 칩 조립 라인 — 회사 추정으로 데이터센터 패키지의 약 75%가 와이어 본딩",
+     "money": "FY26 매출 $768.0M(65%), 부문 영업이익률 39.5%",
      "name_en": "Wire ball bonder",
      "what_en": "a semiconductor wire ball bonding machine with bond head, capillary, ultrasonic transducer and vision camera over a lead frame",
      "bom": {
@@ -5111,7 +5588,7 @@
      "name": "Advanced Solutions(TCB·첨단 패키징)",
      "what": "플럭스리스 열압착(TCB)·칩 투 기판·패널 레벨 본더와 다이 어태치",
      "use": "칩렛·AI 가속기 패키징을 시험하는 파운드리·OSAT·IDM",
-     "money": "3Q 매출 $29.4M(9%), 영업손실 −$12.6M",
+     "money": "FY26 매출 $112.7M(10%), 부문 영업손실 −$38.4M. FY27 TCB 목표 $150~200M",
      "name_en": "Thermo-compression bonder",
      "what_en": "an advanced packaging thermo-compression bonding system placing chiplets on a substrate"
     },
@@ -5120,7 +5597,7 @@
      "name": "APS(소모품·서비스)",
      "what": "캐필러리·웨지·블레이드 소모품, 부품, 수리·업그레이드",
      "use": "KLIC와 다른 회사 장비를 쓰는 조립 라인",
-     "money": "3Q 매출 $35.8M(11%), 부문 영업이익률 33%",
+     "money": "FY26 매출 $151.0M(13%), 부문 영업이익률 33%",
      "name_en": "Capillary bonding tools and spares",
      "what_en": "ceramic capillary tools and spare parts for wire bonders arranged on a tray"
     },
@@ -5129,7 +5606,7 @@
      "name": "Wedge bonding 장비",
      "what": "굵은 선을 눌러 붙이는 웨지 본더",
      "use": "자동차·산업용 전력 반도체",
-     "money": "3Q 매출 $25.8M(8%), 9개월 −$30.6M(전기차 수요 약세)",
+     "money": "FY26 매출 $102.3M(9%), 4Q는 전 분기 대비 약 +65%(전력 반도체 회복 초기)",
      "name_en": "Wire wedge bonder",
      "what_en": "a heavy wire wedge bonding machine bonding thick aluminum wire onto a power module"
     }
@@ -5146,31 +5623,31 @@
     {
      "lens": "고부가 믹스 확장",
      "change": "TCB·하이브리드·패널로 첨단 패키징 비중 확대 시도",
-     "evidence": "Advanced Solutions 3Q $29.4M(9%), FY27 TCB 목표 $150~200M(3Q 콜)",
+     "evidence": "Advanced Solutions FY26 $112.7M(Project W 제외 FY25 $57.6M), FY27 TCB 목표 $150~200M·대수 2배(4Q 콜)",
      "drives": "배수",
-     "status": "초기",
-     "falsifier": "FY27 Advanced Solutions 매출 $100M 미만"
+     "status": "확인 시작",
+     "falsifier": "FY27 Advanced Solutions 매출 $150M 미만"
     },
     {
      "lens": "기술 혁신",
-     "change": "플럭스리스 구리 직접 열압착, 180mm 본드헤드 패널 TCB",
-     "evidence": "10-K 제품 절·11/18 보도자료",
+     "change": "플럭스리스 TCB(포름산·플라스마), 패널 레벨 APTURA WSX 첫 출하, 하이브리드 본더 FY27 첫 평가 출하 예정, 적층 D램용 수직 와이어",
+     "evidence": "4Q 콜·11/18 보도자료",
      "drives": "점유율",
      "status": "첫 출하",
      "falsifier": "대만 고객 반복 주문 없음"
     },
     {
      "lens": "실행 속도",
-     "change": "해당 없음(주문→출하 리드타임 미공시라 피어 비교 불가) — 와이어 본딩 캐파를 두 분기 만에 4배로 늘렸고 주문이 FY27 2분기 출하분까지 들어온다(3Q 콜)",
-     "evidence": "3Q 콜",
+     "change": "해당 없음(주문→출하 리드타임 미공시라 피어 비교 불가) — 4Q 매출이 가이던스 $375M을 9% 넘었고 백로그는 7.3개월치다(10-K)",
+     "evidence": "10-K·4Q 콜",
      "drives": "성장",
      "status": "확인",
      "falsifier": "출하 지연·재고 증가"
     },
     {
      "lens": "M&A",
-     "change": "해당 없음(최근 3년 큰 인수 없음)",
-     "evidence": "10-K",
+     "change": "해당 없음(최근 3년 큰 인수 없음) — 새 CEO는 첨단 패키징 인접 분야 인수에 열려 있다고 했다(4Q 콜)",
+     "evidence": "10-K·4Q 콜",
      "drives": "해당 없음",
      "status": "해당 없음",
      "falsifier": "해당 없음"
@@ -5187,25 +5664,25 @@
        "business": "Ball·Wedge bonding 장비",
        "budget": "CAPEX",
        "line": "OSAT·IDM 조립 라인 증설",
-       "share": 0.76,
-       "driver": "중국 OSAT 증설·가동률",
-       "evidence": "3Q 볼 $226.1M + 웨지 $25.8M ÷ $330.4M(계산)"
+       "share": 0.74,
+       "driver": "중국 OSAT 증설·고객 가동률 90%",
+       "evidence": "FY26 볼 $768.0M + 웨지 $102.3M ÷ $1,182.9M(계산)"
       },
       {
        "business": "Advanced Solutions",
        "budget": "CAPEX",
        "line": "첨단 패키징 라인(칩렛·패널)",
-       "share": 0.09,
+       "share": 0.1,
        "driver": "AI 가속기 패키징 캐파",
-       "evidence": "3Q $29.4M"
+       "evidence": "FY26 $112.7M"
       },
       {
        "business": "APS",
        "budget": "OPEX",
        "line": "조립 라인 소모품·유지보수",
-       "share": 0.11,
-       "driver": "가동률(중국 95% 초과, 3Q 콜)",
-       "evidence": "3Q $35.8M"
+       "share": 0.13,
+       "driver": "가동률(고객 설치 장비 약 90%, 4Q 콜)",
+       "evidence": "FY26 $151.0M"
       }
      ]
     }
@@ -5213,7 +5690,7 @@
    "policy": {
     "fiscal": {
      "change": "CHIPS 보조금 — 미국 출하 약 5%라 노출 작음",
-     "evidence": "10-Q(미국 밖 94.4%)",
+     "evidence": "10-K(미국 밖 94.0%)",
      "drives": "해당 없음",
      "status": "시행",
      "falsifier": "해당 없음",
@@ -5227,8 +5704,8 @@
      }
     },
     "orders": {
-     "change": "미국 대중국 관세·수출 통제 — 중국 본사 고객 56.4%",
-     "evidence": "10-Q 사업 환경 절",
+     "change": "미국 대중국 관세·수출 통제 — 중국 본사 고객 56.3%",
+     "evidence": "FY26 10-K 사업 환경·위험 요인",
      "drives": "중국 매출 위험",
      "status": "시행",
      "falsifier": "후공정 조립 장비가 수출 통제 대상에 추가",
@@ -5255,49 +5732,57 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "thesis": "FY27 EPS $5.75에 11.7배 — 동종 절반 배수로 사상 최대 이익과 TCB 옵션을 산다",
+    "thesis": "백로그가 2.9배이고 회사가 FY27 내내 평균 이상 수요를 말했다. 이익 추정은 오르는데 배수는 9.5배, 순현금이 시가총액의 15%다.",
     "evidence": [
-     "Fwd 1Y P/E 11.7배 vs 동종 20.3배",
-     "1Q 가이던스 $410M(계절 약세 없음)",
-     "순현금 $517M(시총 15%)"
+     "백로그 $720.3M(FY25 말 $245.3M)",
+     "FY27 EPS 컨센서스 $5.48 → $6.80",
+     "순현금·단기투자 $517.0M(주당 약 $9.6)",
+     "Fwd 1Y P/E 9.5배 vs 동종 20.3배"
     ],
-    "falsifier": "1Q 매출 $390M 미만"
+    "falsifier": "2Q FY27 가이던스가 $350M 아래"
    },
    {
     "seat": "Buy",
-    "thesis": "패널 TCB 첫 출하와 싱가포르 신규 생산층이 FY28 하강을 줄인다",
+    "thesis": "데이터센터 수요가 와이어 본더까지 번지고 첨단 패키징 매출이 두 배가 됐다. 2021년과 달리 사이클 밖 성장 축이 생기고 있다.",
     "evidence": [
-     "대만 주요 고객 2곳 APTURA WSX 출하",
-     "FY27 TCB 목표 $150~200M"
+     "Advanced Solutions FY26 $112.7M(Project W 제외 +96%)",
+     "FY27 TCB $150~200M·대수 2배",
+     "고객 가동률 90%",
+     "비GAAP 영업비용 $89M로 고정"
     ],
-    "falsifier": "2Q FY27 Advanced Solutions 매출 $35M 미만"
+    "falsifier": "FY27 상반기 Advanced Solutions 매출 $70M 미만"
    },
    {
     "seat": "Neutral",
-    "thesis": "싸 보이는 배수는 정점 이익 때문이다 — FY28 EPS $4.50로 보면 14.9배로 동종과의 차이가 줄어든다",
+    "thesis": "목표주가 $84는 배수 15.5배 위에 서 있는데, 이 회사는 지난 정점에서 5~9배에 거래됐다. 방향은 좋지만 정점인지 아닌지는 2Q 가이던스 전에는 모른다.",
     "evidence": [
-     "FY28 EPS −22%",
-     "FY28 매출 −9%"
+     "2021년 월말 종가 ÷ 이후 4개 분기 EPS = 5~9배",
+     "선정 배수는 동종 최저(15.5배)에 걸려 −30% 조정이 다 반영되지 않았다",
+     "CFO: 하반기 가시성 낮음"
     ],
-    "falsifier": "2Q 가이던스가 1Q 수준 유지"
+    "falsifier": "2Q 가이던스 $400M 이상과 하반기 유지 발언"
    },
    {
     "seat": "Sell",
-    "thesis": "중국 OSAT 3곳이 매출 39%·매출채권 50% — 증설이 멈추면 매출과 현금이 같이 꺾인다",
+    "thesis": "이익이 현금으로 바뀌지 않는다. 매출채권과 구매 약정이 중국 고객 두 곳의 증설 속도에 묶여 있다.",
     "evidence": [
-     "매출채권 $425M(전년 $184M)",
-     "4Q 영업현금 $25M vs 순이익 $73M"
+     "FY26 영업현금 $71.9M vs 순이익 $182.6M",
+     "매출채권 $425.2M 중 두 곳이 54.8%",
+     "재고 구매 약정 $608.7M",
+     "내부자 12개월 매도 $16.4M·매수 0"
     ],
-    "falsifier": "1Q FY27 영업현금 $60M 이상"
+    "falsifier": "1Q 영업현금이 순이익의 80% 이상"
    },
    {
     "seat": "Strong Sell",
-    "thesis": "2021~22 사이클처럼 정점 뒤 매출이 반 토막 난다",
+    "thesis": "2021~22년과 같은 그림이다. 분기 매출 $410M·총이익률 48%는 그때 정점과 같고, 그 뒤 EPS는 86% 줄었다.",
     "evidence": [
-     "FY22 4Q $286M → FY23 1Q $176M(−38%)",
-     "재고 구매 약정 $478M"
+     "FY22 EPS $7.06 → FY23 $0.99",
+     "FY28 EPS 추정 범위 $3.5~8.6",
+     "중국 본사 고객 56.3%",
+     "목표가 평균 $95 → $77"
     ],
-    "falsifier": "FY27 하반기 분기 매출 $350M 이상 유지"
+    "falsifier": "FY27 하반기 분기 매출 $400M 이상 유지"
    }
   ],
   "rounds": [
@@ -5306,23 +5791,23 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "동종 절반 배수에 사상 최대 이익이다."
+      "text": "수주가 매출의 1.41배이고 백로그가 7개월치다. 통상 5~15% 줄던 12월 분기에 계절 약세가 없다. 이 숫자에 9.5배는 싸다."
      },
      {
       "seat": "Buy",
-      "text": "패널 TCB가 사이클 밖 성장을 만든다."
+      "text": "FY26 볼 본더가 +162%였지만 더 중요한 건 첨단 패키징이 $57.6M에서 $112.7M이 된 것이다. FY27에 대수를 또 두 배로 낸다. 비용은 $89M에 묶였다."
      },
      {
       "seat": "Neutral",
-      "text": "배수는 정점 이익에 붙은 것이다."
+      "text": "이익 추정이 오른 것은 맞다. 그런데 목표주가의 배수 15.5배는 이 회사가 정점에서 받아 본 적 없는 값이다. 2021년엔 5~9배였다. 판단 조정을 상한까지 넣었는데 동종 최저에 걸려 덜 깎였다."
      },
      {
       "seat": "Sell",
-      "text": "고객 세 곳과 매출채권이 위험이다."
+      "text": "순이익 $182.6M에 영업현금 $71.9M이다. 매출채권이 $241.7M 늘었고 그 절반 이상이 중국 고객 두 곳이다. 구매 약정 $608.7M은 분기 매출의 1.5배다."
      },
      {
       "seat": "Strong Sell",
-      "text": "과거 사이클은 정점 뒤 −38%였다."
+      "text": "애널리스트가 콜에서 물었다 — 지금 매출과 마진이 2021년 정점과 같다고. 그때 다음 해 EPS는 $7.06에서 $0.99가 됐다. CFO도 하반기는 모른다고 했다."
      }
     ]
    },
@@ -5330,29 +5815,29 @@
     "round": "반박1",
     "remarks": [
      {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "백로그 $720.3M은 대부분 위약금 없이 취소할 수 있다고 10-K가 적고 있다. 수요가 꺾이면 백로그는 매출이 되지 않는다."
+     },
+     {
       "seat": "Strong Buy",
-      "text": "1Q 가이던스가 계절 약세를 지웠다 — 하강 시점이 늦다.",
-      "to": "Strong Sell"
-     },
-     {
-      "seat": "Buy",
-      "text": "FY27 TCB $150~200M이면 FY28 매출 하락의 상당 부분을 메운다.",
-      "to": "Neutral"
-     },
-     {
-      "seat": "Neutral",
-      "text": "TCB는 아직 분기 $29M·적자다. 목표는 수주가 아니다.",
-      "to": "Buy"
+      "to": "Strong Sell",
+      "text": "2021년에는 LED와 전자조립이 섞여 있었고 지금은 없다. 고객 가동률이 중국 93%, 일반 반도체 90% 이상이다 — 과잉 증설이면 가동률이 먼저 내려간다."
      },
      {
       "seat": "Sell",
-      "text": "순현금이 있어도 매출채권 회수가 늦으면 배당·자사주 여력이 준다.",
-      "to": "Strong Buy"
+      "to": "Buy",
+      "text": "첨단 패키징은 매출이 두 배가 되고도 부문 손실이 −$38.4M이다. 경쟁사가 여럿이고 패널 램프 시점은 CEO도 '예측하기 어렵다'고 했다."
      },
      {
-      "seat": "Strong Sell",
-      "text": "구매 약정 $478M은 수요가 꺾이면 재고 손실이 된다.",
-      "to": "Strong Buy"
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "매출이 81% 늘면 매출채권이 느는 것은 당연하다. 매출채권 회전일수는 4Q 매출 기준 약 94일이다 — 1Q에 회수가 따라오는지 보면 된다."
+     },
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "순현금을 빼도 선행 8.1배다. 싸다는 근거가 동종 비교뿐이면 약하다 — 동종 넷은 검사·테스트 장비라 정점 뒤 이익이 86%씩 줄지 않는다."
      }
     ]
    },
@@ -5361,28 +5846,28 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "과거 정점 때 배수는 20배 넘었다. 지금 11.7배는 하강을 이미 넣었다.",
-      "to": "Strong Sell"
-     },
-     {
-      "seat": "Buy",
-      "text": "대만 고객 출하는 중국 집중을 줄이는 첫걸음이다.",
-      "to": "Sell"
+      "to": "Neutral",
+      "text": "그래서 기본 EPS를 컨센서스 $6.10이 아니라 $5.50으로 잡았고 약세는 $2.80이다. 약세 가격 $32가 이미 2021년식 하강을 담고 있다."
      },
      {
       "seat": "Neutral",
-      "text": "그건 반복 주문이 나와야 확인된다.",
-      "to": "Buy"
-     },
-     {
-      "seat": "Sell",
-      "text": "매출채권 두 곳 50%는 10-Q 숫자다.",
-      "to": "Buy"
+      "to": "Buy",
+      "text": "기본 시나리오에 2021년 배수(8배)를 곱하면 $44다. 지금 주가보다 낮다. 목표주가 $84와 $44 사이 어디가 맞는지는 2Q 가이던스가 정한다."
      },
      {
       "seat": "Strong Sell",
-      "text": "컨센서스 FY28 −22%도 낙관일 수 있다.",
-      "to": "Neutral"
+      "to": "Buy",
+      "text": "내부자는 1년 동안 한 주도 사지 않았다. 5~6월 $100~122에서 판 사람들이 $65에서도 사지 않는다."
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "새 CEO는 9월에 왔고 10월 보상 주식을 받았다. 큰 매도는 취임 전인 5~6월에 몰렸다. 보상 체계가 수익성 있는 성장에 묶였고 장기 목표가 나온다."
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "실효세율이 20%를 넘는다고 했다. FY27 EPS $6.80에는 이것이 들어갔겠지만 FY28 범위 $3.5~8.6은 아무도 모른다는 뜻이다."
      }
     ]
    },
@@ -5391,23 +5876,23 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "배수 할인이 과하다는 판단 유지."
+      "text": "가동률과 백로그가 살아 있는 한 하강 시점을 앞당겨 살 이유가 없다. 다만 배수 반박은 인정한다 — Buy."
      },
      {
       "seat": "Buy",
-      "text": "패널 TCB가 관건."
+      "text": "첨단 패키징이 숫자로 커지고 있고 비용이 묶였다. 정점 논쟁은 2월에 한 번 걸러진다 — Buy."
      },
      {
       "seat": "Neutral",
-      "text": "11/19 콜과 1Q 실적까지 중립."
+      "text": "방향은 위다. 하지만 목표주가가 기대는 배수를 회사 이력이 받쳐 주지 않는다 — Neutral."
      },
      {
       "seat": "Sell",
-      "text": "중국 집중·현금 전환 위험."
+      "text": "현금 회수와 구매 약정이 확인되기 전에는 이익의 질을 믿기 어렵다. 가동률 반박은 받아들인다 — Neutral."
      },
      {
       "seat": "Strong Sell",
-      "text": "사이클 정점 위험."
+      "text": "2021년과 다르다는 증거는 아직 발언뿐이다 — Sell."
      }
     ]
    }
@@ -5416,40 +5901,40 @@
    "rating": "Neutral",
    "votes": {
     "Strong Buy": "Buy",
-    "Buy": "Neutral",
+    "Buy": "Buy",
     "Neutral": "Neutral",
     "Sell": "Neutral",
     "Strong Sell": "Sell"
    },
-   "reason": "배수가 동종보다 42% 낮다는 사실과 FY28 이익 −22%·중국 집중이라는 할인 이유가 서로 상쇄된다. 첨단 패키징이 하강을 메운다는 근거는 아직 목표와 첫 출하뿐이다. 4Q 콜(11/19)과 1Q FY27 실적(2027-02 초)이 FY27 하반기 가시성을 가른다",
-   "dissent": "강세 측은 1Q 가이던스가 계절 약세를 지운 것을 하강이 늦어진다는 신호로 본다"
+   "reason": "살아남은 반박은 셋이다 — 목표주가의 배수 15.5배가 동종 최저에 걸린 값이고 지난 정점 배수(5~9배)로는 기본 시나리오가 $44라는 것, 고객 가동률 90%와 백로그 2.9배가 과잉 증설 신호가 아직 없음을 보여 준다는 것, 이익이 현금으로 바뀌는지는 1Q에 확인된다는 것. 방향은 인정하되 2Q 가이던스 전까지 규칙 등급에서 한 단계 낮춘다",
+   "dissent": "강세 측은 약세 시나리오($32)가 이미 2021년식 하강을 담았으므로 배수 할인을 두 번 세는 것이라고 본다"
   }
  },
  "playbook": {
   "points": [
    {
-    "title": "성장의 실체는 중국 와이어 본더",
-    "claim": "3Q 볼 본더 매출 $226.1M(YoY +198%), 중국 OSAT 3곳이 9개월 매출 39%",
-    "evidence": "3Q 10-Q 세그먼트·고객 집중",
-    "variant": "시장은 AI 첨단 패키징 장비주로 샀지만 숫자는 중국 OSAT 증설 사이클이다",
-    "proof": "1Q FY27 실적의 세그먼트·지역 구성",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000032/klic-20260704.htm"
+    "title": "수요는 길어졌고 숫자가 따라 올랐다",
+    "claim": "백로그 $720.3M(1년 전의 2.9배), 1Q 가이던스에 계절 약세 없음, 회사는 FY27 내내 평균 이상 수요를 말했다",
+    "evidence": "FY26 10-K 수주·백로그, 4Q 콜, FY27 EPS 컨센서스 $5.48 → $6.80",
+    "variant": "주가는 콜 뒤 더 내렸다 — 시장은 이것을 정점 신호로 읽는다. 저는 백로그가 FY27 상반기를 덮는 데까지만 확인됐다고 본다(백로그 ÷ FY27 매출 컨센서스 44%)",
+    "proof": "2Q FY27 가이던스 $400M 이상(2027-02)",
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    },
    {
-    "title": "배수 할인 42%는 정점 이익 때문",
-    "claim": "Fwd 1Y P/E 11.7배 vs 동종 20.3배, FY28 EPS −22%",
-    "evidence": "Fiscal.ai Forward 배수·컨센서스",
-    "variant": "FY28 EPS 기준 14.9배 — 할인의 대부분은 사이클 위치로 설명된다(계산)",
-    "proof": "2Q FY27 가이던스가 1Q 수준을 지키는지",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm"
+    "title": "9.5배는 지난 정점과 같은 배수다",
+    "claim": "2021년 정점 때 주가는 그 뒤 4개 분기 실제 EPS의 5~9배였고, FY23 EPS는 FY22보다 86% 줄었다",
+    "evidence": "월말 종가 ÷ 이후 4개 분기 희석 EPS(계산), FY22 $7.06 → FY23 $0.99",
+    "variant": "동종 대비 53% 할인을 저평가로만 읽으면 안 된다. 이번이 다르려면 첨단 패키징이 하강을 메워야 하는데 부문은 아직 적자다(FY26 −$38.4M)",
+    "proof": "FY27 Advanced Solutions 매출 $150M 이상과 부문 손실 축소",
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    },
    {
     "title": "이익은 늘었지만 현금은 안 들어왔다",
-    "claim": "FY26 순이익 $182.6M vs 영업현금 $71.9M, 매출채권 $425M(+$242M)",
-    "evidence": "4Q 보도자료 재무상태표·현금흐름표",
-    "variant": "중국 고객 두 곳이 매출채권 절반 — 회수가 이익 질을 가른다",
-    "proof": "1Q FY27 영업현금·매출채권",
-    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm"
+    "claim": "FY26 순이익 $182.6M vs 영업현금 $71.9M, 매출채권 $425.2M(+$241.7M), 재고 구매 약정 $608.7M",
+    "evidence": "FY26 10-K 현금흐름표·재무상태표·약정 표",
+    "variant": "중국 고객 두 곳이 매출채권의 54.8%다 — 회수가 이익의 질을 가르고, 구매 약정은 수요가 꺾일 때 재고 위험이 된다",
+    "proof": "1Q FY27 영업현금이 순이익의 80% 이상, 매출채권 감소",
+    "source": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
    }
   ],
   "momentum": [
@@ -5458,14 +5943,7 @@
     "status": "완료",
     "kind": "생성",
     "event": "AI 첨단 패키징 기대 — 종가 고점 $133.81",
-    "reaction": "이후 −50%"
-   },
-   {
-    "date": "2026-08-18",
-    "status": "완료",
-    "kind": "소멸",
-    "event": "새 CEO 선임 발표 다음 거래일",
-    "reaction": "하루 −9.5%(원인 연결 미확인)"
+    "reaction": "이후 12/3까지 −51.6%"
    },
    {
     "date": "2026-11-05",
@@ -5476,27 +5954,123 @@
    },
    {
     "date": "2026-11-19",
-    "status": "예정",
-    "kind": "확인",
-    "event": "4Q FY26 어닝콜(08:00 ET)",
-    "check": "FY27 2분기 이후 가시성, TCB $150~200M 재확인, 매출채권 회수",
-    "then": "가시성이 하반기까지 늘면 FY28 추정 상향, TCB 목표 철회면 배수 정체"
+    "status": "완료",
+    "kind": "소멸",
+    "event": "4Q 콜 — 수요 전망 상향에도 하락",
+    "reaction": "콜 당일 −8.1%, 다음 날 −11.2%(종가 저점 $54.71)"
    },
    {
-    "date": "2027-02(추정)",
+    "date": "2026-11-20",
+    "status": "완료",
+    "kind": "확인",
+    "event": "컨센서스 상향(FY27 EPS $5.75 → $6.80)",
+    "reaction": "11/20 저점 뒤 12/3까지 +18.5%"
+   },
+   {
+    "date": "2027-02 초(추정)",
     "status": "예정",
     "kind": "확인",
     "event": "1Q FY27 실적·2Q 가이던스",
-    "check": "매출 $390M 이상, 2Q 가이던스 $380M 이상, 영업현금 개선",
-    "then": "셋이 맞으면 FY28 하강 폭 축소"
+    "check": "1Q 매출 $410M 이상, 2Q 가이던스 $400M 이상, 영업현금이 순이익의 80% 이상",
+    "then": "셋이 맞으면 기본~강세, 2Q 가이던스가 $350M 아래면 약세"
+   },
+   {
+    "date": "2027-05 초(추정)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "2Q FY27 실적 — 하반기 가시성",
+    "check": "하반기 분기 매출 방향, Advanced Solutions 상반기 누적 $70M 이상",
+    "then": "하반기 유지 발언이면 FY28 추정 상단, 급감 가이던스면 2021년 경로"
+   },
+   {
+    "date": "2027년 중(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "새 CEO의 장기 재무 목표 발표",
+    "check": "첨단 패키징 매출·이익률 목표 숫자",
+    "then": "숫자가 나오면 사이클 밖 성장 논리를 잴 수 있다"
    }
   ],
   "trade": {
-   "watch": "지지 구간이 약세 시나리오 가격과 겹치는 곳 — 11/5 종가 저점 $59.83 근처",
-   "confirm": "1Q 가이던스 달성·2Q 가이던스 유지·매출채권 감소",
-   "invalid": "11/5 종가 저점 $59.83 이탈과 함께 2Q 가이던스가 1Q보다 15% 이상 낮다",
-   "trim": "목표주가 근처에서는 FY28 EPS 기준 배수가 동종에 얼마나 다가섰는지 본다",
-   "style": "업종 사건 날 −9~13% 움직임이 반복됐다(7/2, 7/7, 10/22, 11/5)"
+   "watch": "11/20 종가 저점 $54.71 부근 — 그 아래는 2021년식 하강을 가격에 넣는 구간이다",
+   "confirm": "2Q 가이던스 $400M 이상과 영업현금 개선(2027-02)",
+   "invalid": "종가 $54.71 이탈과 함께 2Q 가이던스가 1Q보다 15% 이상 낮다",
+   "trim": "목표주가 근처에서는 선행 P/E가 지난 정점 범위(5~9배)에서 얼마나 벗어났는지 본다 — $84는 FY27 EPS 추정의 12.4배다",
+   "style": "업종 사건 날 −9~13% 움직임이 반복됐다(7/2·7/7·10/22·11/5·11/20). 실적이 좋아도 내린 날이 있었다(11/19)"
+  }
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "56978",
+  "as_of": "2026-12-04",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-01-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000006/klic-20260122.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-11-19",
+   "url": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
+  },
+  "form4_12m": {
+   "filings": 50,
+   "read": 40,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 10,
+   "sell_usd": 16405914,
+   "sell_planned_n": 1
+  }
+ },
+ "price_source": "Easyconomics company_price_history(yfinance 실측 일봉) + 이전 TradingView 실측 봉 — TradingView 일일 한도(12/4)로 대체",
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "컨센서스 매출 경로가 FY27 $1.66B → FY29 $1.65B로 평평하다(연 −2%). 반대 근거: 회사는 서비스 가능 시장이 FY27 $2.7B에서 FY30 $4.5B 이상으로 커진다고 했다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM 투하자본수익률 35.8%, 볼 본딩 부문 영업이익률 39.5%로 자본비용을 크게 넘는다. 반대 근거: FY25에는 GAAP 영업손실(−$3.2M)이었다 — 정점의 수익률이다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "설비 재투자율이 3.2%이고 지속 가능 성장은 1.2%(근사)다. 연구개발비 $172.5M(매출의 14.6%)이 실제 재투자인데 그 대상인 Advanced Solutions는 FY26 −$38.4M 적자다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "CEO가 취임 3개월이라 성과 이력이 없고 최근 12개월 내부자 장내 매수가 0건, 매도가 10건 $16.4M이다. 반대 근거: 보상 체계를 수익성 있는 성장에 맞춰 고쳤다(4Q 콜)",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000034/klic-20260813.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "백로그가 1년 새 2.9배, Advanced Solutions 매출이 두 배가 됐고 FY27 EPS 추정이 석 달 새 24% 올랐다. 반대 근거: FY28 추정 EPS는 FY27보다 낮고 2년 뒤 EPS는 계산할 재료가 없다(미확인)",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000038/ex991liveq42026.htm"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배 경로에는 EPS 약 $22가 필요한데 와이어 본더 시장 규모로는 경로가 없다. 지금 배수 9.5배는 2021년 정점 때(5~9배)와 같다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/56978/000005697826000040/klic-20261003.htm"
+   }
+  },
+  "dissent": {
+   "view": "runway",
+   "why": "성장 여지가 사이클에 묶여 있다 — 첨단 패키징이 연 $300M을 넘겨야 5년 2배 경로가 열리는데 지금은 $112.7M이다"
+  },
+  "hold": {
+   "kpis": [
+    "백로그",
+    "고객 볼 본더 가동률",
+    "Advanced Solutions 분기 매출",
+    "영업현금 ÷ 순이익",
+    "분기 매출 가이던스"
+   ],
+   "rule": "가격만 빠지고 백로그·가동률이 살아 있으면 판단을 유지하고, 분기 가이던스가 15% 넘게 꺾이면 2021년 경로로 보고 다시 판단한다"
   }
  }
 }
