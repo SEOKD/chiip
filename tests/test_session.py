@@ -69,5 +69,27 @@ class TestPriceLine(unittest.TestCase):
         self.assertEqual(session.tv_symbol("KRX:000660"), "KRX:000660")
 
 
+class TestEventReaction(unittest.TestCase):   # 2026-12-04 마스터 지시 — 늦게 파악해도 실적 사건 기준 반응
+    BARS = [{"date": "2026-12-02", "close": 100.0}, {"date": "2026-12-03", "close": 102.0},
+            {"date": "2026-12-04", "close": 91.8}, {"date": "2026-12-07", "close": 95.0}]
+
+    def test_reaction_day(self):
+        self.assertEqual(str(session.reaction_day("us-gwre", "2026-12-03 16:05")[0]), "2026-12-04")
+        self.assertEqual(session.reaction_day("NYSE_X", "2026-12-03 07:00"), (session.date(2026, 12, 3), "pre"))
+        self.assertEqual(str(session.reaction_day("us-x", "2026-12-04 17:00")[0]), "2026-12-07")   # 금요일 장후 → 월요일
+
+    def test_windows(self):
+        d = {"change": -10.0, "premarket_change": -8.0, "postmarket_change": -7.5}
+        self.assertEqual(session.event_reaction("us-gwre", "2026-12-03 16:05", d, now=at(2026, 12, 4, 7, 0)), "장후 -7.5%")   # 17:00 ET
+        self.assertEqual(session.event_reaction("us-gwre", "2026-12-03 16:05", d, now=at(2026, 12, 4, 22, 0)), "장전 -8.0%")  # 08:00 ET
+        self.assertEqual(session.event_reaction("us-gwre", "2026-12-03 16:05", d, now=at(2026, 12, 5, 1, 0)), "장중 -10.0%")
+
+    def test_late_uses_daily_bars(self):
+        r = session.event_reaction("us-gwre", "2026-12-03 16:05", None, self.BARS, now=at(2026, 12, 8, 12, 0))
+        self.assertEqual(r, "종가 -10.0%(12-04 실적 반응일) · 이후 +3.5%")
+        r = session.event_reaction("us-gwre", "2026-12-03 16:05", {"change": -10.0, "postmarket_change": 0.4}, self.BARS[:3], now=at(2026, 12, 5, 7, 0))
+        self.assertEqual(r, "종가 -10.0% · 장후 +0.4%")
+
+
 if __name__ == "__main__":
     unittest.main()
