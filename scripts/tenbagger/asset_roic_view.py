@@ -78,7 +78,8 @@ def _y(v):
 
 
 # ---------- ① 항목별 가치 ----------
-ROIC_CAP = 1.0   # ±100% 넘는 ROIC는 투하자본이 0 근처라는 뜻 — 비운다
+ROIC_CAP = 1.0   # ±100% 넘는 ROIC는 투하자본이 0 근처일 때만 비운다
+ROIC_IC_MIN = 0.10   # 투하자본 ÷ TTM 매출이 이보다 크면 ±100%를 넘어도 진짜 숫자다(2026-12-04 NVDA: 투하자본이 매출의 12~40%인데 ROIC 100~320%라 12개 분기 전부 비었다)
 
 
 def _roic(nopat, ic, rev):
@@ -88,7 +89,8 @@ def _roic(nopat, ic, rev):
     if ic is None or nopat is None or ic == 0:
         return None
     r = nopat / ic
-    if abs(r) > ROIC_CAP or (rev and abs(ic) < 0.01 * abs(rev)):
+    small = rev and abs(ic) < ROIC_IC_MIN * abs(rev)
+    if (rev and abs(ic) < 0.01 * abs(rev)) or (abs(r) > ROIC_CAP and (small or not rev)):
         return None
     return r
 
@@ -524,7 +526,7 @@ def roic_chart(path, n_hist, wacc):
     if any(x["ic_incl"] is not None and x["ic_incl"] < 0 for x in rows):
         notes.append("투하자본이 음수인 분기는 ROIC도 음수(고객 선수금 등 음의 운전자본이 자본을 대신 댄다)")
     if any((x["roic_incl"] is None and x.get("ic_incl") is not None) or (x["roic_excl"] is None and x.get("ic_excl") is not None) for x in rows):
-        notes.append("투하자본이 0 근처라 ROIC가 ±100%를 넘는 분기는 비움")
+        notes.append("투하자본이 매출의 10% 미만으로 0 근처라 ROIC가 ±100%를 넘는 분기는 비움")
     out = {"kind": "line", "title": f"ROIC 추이 — TTM, 최근 {len(act)}개 분기" + (f" + 다음 {len(est)}개 분기 추정(컨센서스 NOPAT)" if est else "") + (" · " + " · ".join(notes) if notes else ""), "unit": "%", "series": series}
     if est:
         out["est_from"] = est[0]["q"]
