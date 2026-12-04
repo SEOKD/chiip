@@ -42,6 +42,8 @@ def main(event):
     failed = event == "failure"
     if failed and not BAD.search(resp) and re.search(r"(?<![\w.])(?:400|404|422)(?![\w.])|unsupported|invalid|validation", resp, re.I):
         return   # 입력 오류(잘못된 필터·인자)는 장애가 아니다 — 6시간 막지 않는다(2026-12-01 screener_scan 422)
+    if failed and not BAD.search(resp) and re.search(r"is not a function|is not defined|is not iterable|Cannot read propert|SyntaxError|Unexpected token|ReferenceError|TypeError", resp):
+        return   # 내가 쓴 execute_code 본문의 자바스크립트 오류 — 원천 장애가 아니다(2026-12-04 Fiscal '(r.data || r).map is not a function'을 막힘으로 기록)
     if not (failed or BAD.search(resp)):
         return
     if not failed and '"error":null' in resp.replace(" ", "") and not re.search(r"rate.?limit|too many|quota|exceeded", resp, re.I):

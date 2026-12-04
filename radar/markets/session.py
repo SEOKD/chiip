@@ -131,7 +131,7 @@ def _pct(a, b):
     return (a / b - 1) * 100 if a and b else None
 
 
-def event_reaction(ref, announced, data=None, bars=None, now=None):
+def event_reaction(ref, announced, data=None, bars=None, now=None, tag="실적 반응일"):
     """실적 사건 기준 주가 줄. data = TradingView get-symbol-data(COLUMNS), bars = 일봉 [{date, close}] 오름차순. 값이 없으면 빈 문자열"""
     mkt = market_of(ref)
     day, _ = reaction_day(ref, announced)
@@ -168,7 +168,7 @@ def event_reaction(ref, announced, data=None, bars=None, now=None):
         v = data["change"]
     if v is None:
         return ""
-    out = f"종가 {v:+.1f}%" + ("" if n.date() == day else f"({day.month:02d}-{day.day:02d} 실적 반응일)")
+    out = f"종가 {v:+.1f}%" + ("" if n.date() == day else f"({day.month:02d}-{day.day:02d} {tag})")
     if since is not None:
         out += f" · 이후 {since:+.1f}%"
     post = data.get("postmarket_change")
@@ -202,7 +202,7 @@ if __name__ == "__main__":
                 bars = fetch_bars(argv[0])
             except Exception as e:      # 일봉 원천이 없으면 시세만으로
                 print(f"[일봉 없음] {type(e).__name__}", file=sys.stderr)
-        print(event_reaction(argv[0], g("--event"), rd("--line"), bars))
+        print(event_reaction(argv[0], g("--event"), rd("--line"), bars, tag=g("--tag") or "실적 반응일"))   # IB 콘퍼런스는 --tag 행사일
     elif "--line" in argv:
         i = argv.index("--line")
         print(reaction(argv[0], json.loads(open(argv[i + 1], encoding="utf-8").read()), "--after-close" in argv))

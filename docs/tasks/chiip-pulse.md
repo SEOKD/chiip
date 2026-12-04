@@ -62,6 +62,15 @@
    i. **수집 채널 복구**(마스터 지시 2026-11-02, `radar/self_heal.py`): 펄스 파일의 `repair.items`가 있으면 원인을 찾아 고친다. 오류 내용을 읽고 원천 공식 문서나 실제 호출로 무엇이 바뀌었는지 확인한다. 주소·필드·요청 형식이 바뀌었으면 해당 수집기나 설정을 고치고 그 수집기의 시험을 돌린 뒤 `py radar/self_heal.py --resolved <채널> "고친 것 한 줄"`. 원천 폐지·유료화처럼 코드로 못 고치면 `--failed <채널> "이유"`(이때만 텔레그램이 간다). 약관·robots.txt를 어기는 우회, 유료벽·로그인 우회, 제3자 유료 API 사용, 코드 삭제, 시험 잠금 파일 수정은 복구 수단이 아니다. 커밋은 하지 않는다. 고친 내용을 지어내지 않는다.
    f. 실적 발표 건을 보도자료로 먼저 보내고 콜 전문을 기다리는 경우(1-0의 '콜 반영 갱신 대기')는 `py radar/transcript_watch.py --await <회사 키> <q분기-연도>`로 표시해 둔다.
 
+1-1c. 🏦 **IB 콘퍼런스 콜**(마스터 지시 2026-12-04 "IB Conference 콜도 어닝콜처럼 텔레그램 피드로 정리해 제공하고 텐배거 알파 점수를 매기고 텐배거 리포트를 작성할 때도 쓰도록 하라. 모든 IB Conference를 팔로업하라") — 펄스 파일의 `ib_conf`(radar/ib_conf.py)가 `due`일 때. 어닝콜 전문(1-1)과 같은 '코드 → MCP → 넣기' 구조다.
+   a. `calendar`가 true면 일정부터: `py radar/ib_conf.py --cal-code` 출력을 Fiscal.ai execute_code로 돌리고(events_calendar 콘퍼런스, IB 주최만 — 한 달치 약 1,200건, 결과가 길면 도구 결과 파일 그대로) `py radar/ib_conf.py --cal-put <파일>`. 레이더 수집함의 참가 예고 보도자료·'Presents at' 제목도 함께 합친다 → `knowledge/models/conferences/ib_calendar.json`.
+   b. `check`(티커 목록)가 있으면: 티커마다 Easyconomics `company_ir_events`(ticker, event_type="conferences")를 부르고(한 회차 8종목, 미국 종목) 최근 30일 행만 `{티커: [[event_id, report_date, label, has_transcript], …]}`로 파일에 담아 `py radar/ib_conf.py --put <파일>` → 정리 대상. 일정에 없던 IB 콘퍼런스 전사도 감시 종목이면 올라온다. `route` tradingview(미국 밖, tier 0·1)는 `mcp-tv-get-documents`(category transcripts, 한 메시지에 한 호출)로 같은 일을 한다.
+   c. `fiscal_recheck`가 true면(주 1회) `py radar/ib_conf.py --fiscal-code`를 execute_code → `--fiscal-put <파일>` — Fiscal.ai company_ir_events에 실적 외 행사 전사가 생겼는지 본다(2026-12-04 기준 실적만). 생기면 Fiscal.ai를 1순위로 바꾸라고 기록에 적는다.
+   d. 정리(한 회차 **2건**, 보유·관심 → 레이더 테마·알파 5+ → 나머지): Easyconomics `company_ir_transcript`(ticker, event_id — 길면 next_offset으로 끝까지)로 읽고, 직전 어닝콜(Fiscal `transcript_qa.js`·`company_earnings_summary`)과 대조해 `knowledge/methods/earnings_format.md` ⑥ 양식으로 **노트**(`knowledge/models/conferences/notes/<회사 id>/<YYYY-MM-DD>_<주최>.md`)를 쓰고 **피드 한 통**을 `notify.send(본문, 'PULSE')`(서식 없음, 파일 outputs/article/earnings/<YYYYMMDD>_<티커>_conf.txt). 전사는 라이선스 자료 — 자기 말 요지, 인용 15단어 이하.
+   e. 새 사실이 알파 동인(수요·가격·마진·캐파·고객·제품 시기·가이던스)을 바꾸면 `py radar/ib_conf.py --alpha <id> "<한 줄>"`로 '알파 산정' 대기열에 넣는다(바꾸지 않으면 넣지 않는다). Analysis 리포트가 있는 종목이고 가이던스·수치가 바뀌었으면 e-2(report_refresh)로 넘긴다.
+   f. 끝나면 `py radar/ib_conf.py --done <티커> <event_id> <노트 경로>`(노트가 없으면 거부). 피드를 안 보낸 건(새 사실 없음 — 노트는 남긴다)은 `--no-feed "<이유>"`.
+   g. 월요일 07시 뒤 주간 일정 글은 run_hourly가 보낸다(`--brief`) — 펄스가 따로 보내지 않는다.
+
 1. ① 미보도 원문 — 회차 상한(1-00) 안에서, 어디에도 보도되지 않은 것만.
    - 최선을 다해 찾는다: sources를 점수 상위만 보지 말고 유형별(공시·보도자료·논문·정부)로 끝까지 훑는다. 8-K는 본문뿐 아니라 첨부(EX-99.1 보도자료, EX-10 계약서 요약·물량·기간·고객명)를 연다. 보도자료는 본문 속 고객·파트너·수치를 본다. 논문은 저자 소속(기업 연구소)과 수치 결과를 본다. 3자 보도자료 = 고객·파트너·정부가 낸 발표에서 다른 기업(특히 한국 기업·미국 중소형주)이 드러나는 것 — 이런 '숨은 이름'이 미보도일 가능성이 가장 높다.
    - robots.txt가 막은 곳(Nature 계열·Seeking Alpha·Motley Fool·Reuters 등 기사 사이트)은 열지 않는다.

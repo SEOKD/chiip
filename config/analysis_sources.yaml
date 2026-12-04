@@ -13,6 +13,7 @@ sources:
   - {id: narrative_sources, region: all, kind: script, cmd: "radar/narrative_sources.py {id}", use: "IB 의견 변경·커뮤니티 제목"}
   - {id: options_implied, region: us, kind: script, cmd: "radar/options_implied.py --auto {id} {ticker}", use: "실적일 30일 안이면 옵션 ATM 스트래들 → datapack options_implied → '실적 발표 예상 변동폭'(Cboe 지연 시세, 2026-11-14 마스터 승인, ADR-033)"}
   - {id: queue_context, region: all, kind: script, cmd: "scripts/valuation/v2/queue_context.py --company {id}", use: "Quantral 관심(급증 Z·알파 관심 요소·과밀)·Quantral 주간 리테일 순위·IB 커버리지 장부 — 알파 판단·내러티브·동인 notes·커뮤니티 반응 절(2026-11-14, ADR-032)"}
+  - {id: ib_conf, region: all, kind: script, cmd: "radar/ib_conf.py --about {id} {ticker}", use: "IB 콘퍼런스 콜 노트(직전 어닝콜 대비 새 발언·톤·Q&A 초점)와 예정 참가 — 알파 판단·Analysis call 반영(2026-12-04 마스터 지시)"}
   - {id: midterm, region: all, kind: script, cmd: "scripts/policy/midterm_impact.py {id}", use: "2026 중간선거 영향 점수 → datapack midterm"}
   - {id: trade_ppi, region: all, kind: script, cmd: "radar/trade_ppi.py --need {id}", fail_if: "연결된 input 없음", use: "무역·PPI 연결 → margin·supply input, sync"}
   - {id: trade_hs, region: all, kind: script, cmd: "radar/trade_hs.py --company {id}", fail_if: "연결 HS: 없음", use: "BOM 품목과 겹치는 HS 급등(단서)"}

@@ -936,6 +936,11 @@ def run(now=None, peek=False):
         tw = transcript_watch.due()
     except Exception as exc:
         tw = {"due": False, "error": type(exc).__name__}
+    try:   # IB 콘퍼런스 일정·전사(마스터 지시 2026-12-04 "IB Conference 콜도 어닝콜처럼 텔레그램 피드로") — 일정 갱신·확인 차례·정리할 전사가 있으면 회차를 연다
+        import ib_conf
+        ibc = ib_conf.due()
+    except Exception as exc:
+        ibc = {"due": False, "error": type(exc).__name__}
     try:   # 일본 어닝콜 전사(TradingView 문서, 2026-11-02 마스터 지시)
         import jp_tv_docs
         jp = jp_tv_docs.status(now)
@@ -1032,7 +1037,7 @@ def run(now=None, peek=False):
     except Exception as exc:
         body_hold = []
         errors.append(f"본문 보류: {type(exc).__name__}")
-    if not sources and not body_hold and (not q or busy) and not tw.get("due") and not jp.get("due") and not ex.get("due") and not heal.get("due") and not soc.get("due") and not i13.get("due") and not fdocs.get("due") and not iq.get("due") and not iev.get("due") and not ibd.get("due") and not gpu.get("due") and not tki.get("due") and not mspot.get("due") and not gday.get("due") and not rreq.get("due"):
+    if not sources and not body_hold and (not q or busy) and not tw.get("due") and not ibc.get("due") and not jp.get("due") and not ex.get("due") and not heal.get("due") and not soc.get("due") and not i13.get("due") and not fdocs.get("due") and not iq.get("due") and not iev.get("due") and not ibd.get("due") and not gpu.get("due") and not tki.get("due") and not mspot.get("due") and not gday.get("due") and not rreq.get("due"):
         if not peek:
             common.save_state(STATE, st)
         return None, (f"[펄스] 새 원본 없음 · 알파 산정 대기 {len(q)}{'(valuation-queue 실행 창)' if busy and q else ''}"
@@ -1065,7 +1070,7 @@ def run(now=None, peek=False):
             "sent_recent": _sent_recent(now),   # 지난 24시간 보낸 사건 — 같은 사건은 새 사실이 있을 때만 "update"로(pulse_feed 중복 관문)
             "candidates": candidates(sources, watch)[:20],
             "queue": {"alpha": [{"id": x["id"], "name": x.get("name"), "reason": x.get("reason")} for x in q], "busy": busy},
-            "transcripts": tw, "jp_transcripts": jp, "exclusive": ex, "repair": heal, "social": soc, "inst13f": i13, "fiscal_ir_docs": fdocs, "industry_quarter": iq, "industry_event": iev, "ib_digest": ibd, "channel_check": mcc, "gpu_weekly": gpu, "token_index": tki, "memory_spot": mspot, "spot_report": rdm, "breadth": brd, "gpu_daily": gday, "report_requests": rreq, "body_hold": body_hold, "tg_other": st.pop("tg_other", []), "deliver_max": DELIVER_MAX, "earnings_max": EARNINGS_MAX}
+            "transcripts": tw, "ib_conf": ibc, "jp_transcripts": jp, "exclusive": ex, "repair": heal, "social": soc, "inst13f": i13, "fiscal_ir_docs": fdocs, "industry_quarter": iq, "industry_event": iev, "ib_digest": ibd, "channel_check": mcc, "gpu_weekly": gpu, "token_index": tki, "memory_spot": mspot, "spot_report": rdm, "breadth": brd, "gpu_daily": gday, "report_requests": rreq, "body_hold": body_hold, "tg_other": st.pop("tg_other", []), "deliver_max": DELIVER_MAX, "earnings_max": EARNINGS_MAX}
     ir_ledger.offered([s["url"] for s in data["sources"] if s.get("source_class") == ir_ledger.CLASS], now)
     if body_hold:
         fulltext.offered([h["item"]["item_id"] for h in body_hold], now)

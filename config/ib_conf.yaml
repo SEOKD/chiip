@@ -1,0 +1,71 @@
+# Chiip IB Conference — IB 주최 투자자 콘퍼런스 일정·전사 팔로업(마스터 지시 2026-12-04, 계산 radar/ib_conf.py)
+# 마스터: "Goldman Sachs Industrials and Materials Conference 2026, 30th Annual UBS Global Technology and AI Conference 등 IB Conference 콜도
+#          어닝콜처럼 텔레그램 피드로 정리해 제공하고 텐배거 알파 점수를 매기고 텐배거 리포트를 작성할 때도 쓰도록 하라. 모든 IB Conference를 팔로업하라.
+#          Fiscal.ai에 스크립트가 올라오는지 보고, 다양한 채널을 통해 어떤 IB Conference가 이뤄지고 있는지 해당 Conference의 스케줄이 어떻게 되는지 보고
+#          상장 기업들의 스크립트를 분석하는 방향으로 시스템을 설계하라"
+# 경로(2026-12-04 확인):
+#   일정 ① Fiscal.ai events_calendar(eventType=conference — 제목·날짜·시각, 전 세계) ② 레이더 수집함 제목('to Participate in …Conference'·'Presents at …') ③ Easyconomics company_ir_events 목록
+#   전사 ① Easyconomics company_ir_events(event_type=conferences) → company_ir_transcript(미국 종목, has_transcript) — AMAT UBS 12-02가 이틀 안에 올라와 있었다
+#        ② Fiscal.ai company_ir_events는 지금 '실적'만(문서 "Currently only 'earnings'") — 콘퍼런스 전사가 생기는지 주 1회 다시 본다(fiscal_recheck_days)
+#        ③ 미국 밖 종목은 TradingView 문서(category transcripts, Quartr) — 한도가 작아 tier 0·1만
+calendar_back_days: 3
+calendar_ahead_days: 28
+calendar_every_h: 20        # 일정 갱신 간격(모델 회차가 --cal-code를 돈다)
+wait_days: 14               # 콘퍼런스 뒤 전사를 기다리는 기간
+check_steps: [[48, 180], [120, 480], [null, 1440]]   # 행사 뒤 경과 시간(시간) 이하이면 확인 간격(분)
+check_per_round: 8          # 한 회차 Easyconomics 조회 종목 수(종목당 1회 호출)
+summarize_per_round: 2      # 한 회차 정리(피드) 건수 — 어닝콜 전사와 같은 상한
+fiscal_recheck_days: 7
+# 주최 IB(제목에 이 이름이 있어야 'IB 콘퍼런스'). 회사 자체 행사(Investor Day·AGM)·업계 전시(re:Invent·CES)는 뺀다.
+hosts:
+  Goldman Sachs: "Goldman Sachs"
+  Morgan Stanley: "Morgan Stanley"
+  J.P. Morgan: "J\\.?\\s?P\\.?\\s?Morgan|JPMorgan"
+  Bank of America: "Bank of America|BofA"
+  Citi: "\\bCiti(group|'s|’s)?\\b"
+  UBS: "\\bUBS\\b"
+  Barclays: "Barclays"
+  Deutsche Bank: "Deutsche Bank|dbAccess"
+  Wells Fargo: "Wells Fargo"
+  Jefferies: "Jefferies"
+  Bernstein: "Bernstein"
+  Evercore: "Evercore"
+  Raymond James: "Raymond James"
+  RBC: "\\bRBC\\b"
+  BMO: "\\bBMO\\b"
+  Mizuho: "Mizuho"
+  Nomura: "Nomura"
+  Macquarie: "Macquarie"
+  KeyBanc: "KeyBanc"
+  TD Cowen: "Cowen"
+  Piper Sandler: "Piper Sandler"
+  Needham: "Needham"
+  Stifel: "Stifel"
+  Oppenheimer: "Oppenheimer"
+  Baird: "Baird"
+  William Blair: "William Blair"
+  Truist: "Truist"
+  Wolfe: "Wolfe"
+  Cantor: "Cantor"
+  Susquehanna: "Susquehanna"
+  Rosenblatt: "Rosenblatt"
+  Northland: "Northland"
+  Craig-Hallum: "Craig[- ]Hallum"
+  Roth: "\\bRoth\\b"
+  B. Riley: "B\\.? Riley"
+  Benchmark: "Benchmark"
+  Lake Street: "Lake Street"
+  Loop Capital: "Loop Capital"
+  Guggenheim: "Guggenheim"
+  HSBC: "\\bHSBC\\b"
+  CLSA: "\\bCLSA\\b"
+  Daiwa: "Daiwa"
+  SMBC Nikko: "SMBC|Nikko"
+  Canaccord: "Canaccord"
+  Lazard: "Lazard"
+  Cleveland Research: "Cleveland Research"
+  Melius: "Melius"
+  Seaport: "Seaport"
+  Nasdaq: "Nasdaq .*Investor Conference"
+# 미국 상장 거래소(Fiscal 키 머리) — Easyconomics 전사 경로
+us_exchanges: [NASDAQ, NYSE, AMEX, NYSEAMERICAN, BATS, ARCA, OTC]
