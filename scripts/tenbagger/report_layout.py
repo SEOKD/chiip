@@ -731,7 +731,11 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
     import social_view   # 커뮤니티 내러티브(Quantral, 2026-11-07 마스터 지시) — 그래프는 아래에서 한눈에 보기로 옮긴다
     out += [x for x in [social_view.section(dp, entity)] if x]
     import ops_view   # 수주·출하·재고 사이클(마스터 지시 2026-11-14, ADR-033) — 재고가 있는 회사만, 그림은 한눈에 보기로
-    out += [x for x in [ops_view.cycle_section(dp or {})] if x]
+    import wc_view   # 운전자본(현금전환주기·성장 효율) — 수주 자료가 없으면 재고 일수 그림을 대신한다(마스터 지시 2026-12-04)
+    cyc, wc = ops_view.cycle_section(dp or {}), wc_view.section(dp or {})
+    if wc and cyc and not any(str((b.get("chart") or {}).get("title", "")).startswith("수주/출하 비율") for b in cyc["blocks"]):
+        cyc = None
+    out += [x for x in [cyc, wc] if x]
     import sector_view   # 섹터 핵심 지표 — AI 밖 종목, datapack sector_kpis가 있을 때만(마스터 지시 2026-11-13 종목 범위 확대 4단계, ADR-029)
     sk_sec = sector_view.section(dp, entity)
     if sk_sec:
@@ -776,7 +780,7 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
         lad = next(i for i, c in enumerate(d["gallery"]) if c.get("kind") == "pipeline")
         d["gallery"][lad + 1:lad + 1] = bb
     # 재고 일수 그림은 'BOM 항목 가격 +10% 시 OPM 변화'와 '자산 구성' 사이(마스터 지시 2026-11-27) — 둘 중 하나만 있으면 그 옆, 둘 다 없으면 그대로
-    inv = [c for c in d["gallery"] if str(c.get("title", "")).startswith("재고 일수")]
+    inv = [c for c in d["gallery"] if str(c.get("title", "")).startswith(("재고 일수", "운전자본"))]   # 운전자본 그림도 같은 자리(2026-12-04)
     if inv:
         rest = [c for c in d["gallery"] if c not in inv]
         opm = next((i for i, c in enumerate(rest) if str(c.get("title", "")).startswith("BOM 항목 가격")), None)
