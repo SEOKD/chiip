@@ -448,6 +448,13 @@ def _trend(now, later):
     return ("확대" if abs(later) > abs(now) else "축소") if now * later > 0 else ("+로 반전" if later > 0 else "−로 반전")
 
 
+GAP_NOTE = ("P·Q 갭이 설명하는 것: 매출 = 가격(P) × 물량(Q)으로 나눈 뒤, 각각이 10년 추세(정상, mid-cycle 수준)보다 지금 몇 % 위·아래에 있는지다. "
+            "가격 갭이 +면 제품값이 정상보다 비싸게 팔리는 중(공급 부족·가격 사이클 고점 쪽), −면 정상보다 싸게 팔리는 중(공급 과잉·가격 조정)이다. "
+            "물량 갭이 +면 출하가 추세보다 많은 수요 호황 구간, −면 수요가 추세 아래로 꺼진 구간이다. 0에 가까우면 정상 수준이다. "
+            "갭은 시간이 지나면 0으로 돌아가려는 성질이 있어(평균 회귀) 지금 이익 중 사이클 덕에 부푼 몫(P·Q 프리미엄)과 앞으로 그 몫이 줄어들 위험을 잰다 — "
+            "갭이 큰 +일 때 지금 이익에 높은 멀티플을 주면 사이클을 두 번 세는 셈이다. 추세는 장기 성장을 이미 담고 있어 고성장 회사도 갭은 ±수십 % 안에서 움직인다.")
+
+
 def long_blocks(lc, label):
     pts = lc["pts"]
     now = pts[-1]
@@ -467,9 +474,8 @@ def long_blocks(lc, label):
     B = [{"type": "hl", "text": head}]
     xs = [x["q"] for x in pts]
     proj = lc["proj"] or []
-    lv = level_chart(pts, proj)
-    if lv:
-        B.append({"type": "chart", "chart": lv})
+    # 절대 수준(로그 축) 그림은 싣지 않는다 — 직관적으로 구분이 안 된다(마스터 지시 2026-12-04 "P·Q 갭만 넣고 이 갭이 무엇을 설명하는지 문구로"). level_chart는 남겨 둔다
+    B.append({"type": "p", "text": GAP_NOTE})
     B.append({"type": "chart", "chart": {"kind": "line", "title": "P·Q 사이클 괴리 — 실제 ÷ 추세 − 1(%) · 0 = 정상(mid-cycle) 수준, +면 추세보다 위, 8분기 전망", "unit": "%", "now": now["q"], "series": [
         {"name": "가격(P) 추세 대비", "color": "b", "points": [[x["q"], round((math.exp(x["g_p"]) - 1) * 100, 1)] for x in pts]},
         {"name": "물량(Q) 추세 대비", "color": "c", "points": [[x["q"], round((math.exp(x["g_q"]) - 1) * 100, 1)] for x in pts]},
@@ -477,11 +483,7 @@ def long_blocks(lc, label):
         {"name": "Q 전망", "color": "d", "points": [[now["q"], round((math.exp(now["g_q"]) - 1) * 100, 1)]] + [[p["q"], round((math.exp(p["g_q"]) - 1) * 100, 1)] for p in proj]}]}})
     hv = lambda k: UNKNOWN if not lc["half"][k] else f"{lc['half'][k]}분기"
     f = lambda p, k: UNKNOWN if not p else f"{p[k] * 100:+.0f}%"
-    b0 = pts[0]
-    ix = lambda v, base: f"{v / base * 100:,.0f}"
-    rows = [[f"수준 지수(현재, {b0['q']} = 100)", ix(now["p"], b0["p"]), ix(now["vol"], b0["vol"])],
-            ["추세 수준 지수(현재)", ix(now["trend_p"], b0["p"]), ix(now["trend_q"], b0["vol"])],
-            ["추세 대비 갭(현재)", _pct(math.exp(now["g_p"]) - 1), _pct(math.exp(now["g_q"]) - 1)],
+    rows = [["추세 대비 갭(현재)", _pct(math.exp(now["g_p"]) - 1), _pct(math.exp(now["g_q"]) - 1)],
             ["사이클 시계", lc["clock_p"], lc["clock_q"]], ["10년 분위", f"{lc['pct_p'] * 100:.0f}%", f"{lc['pct_q'] * 100:.0f}%"],
             ["프리미엄(현재)", f"{pp * 100:+.0f}%", f"{pq_ * 100:+.0f}%"],
             ["프리미엄 4분기 뒤", f(proj[3] if len(proj) > 3 else None, "prem_p"), f(proj[3] if len(proj) > 3 else None, "prem_q")],

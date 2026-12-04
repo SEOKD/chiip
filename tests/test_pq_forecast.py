@@ -86,8 +86,9 @@ class TestLongCycle(unittest.TestCase):
         d = dp(44)
         titles = [b["chart"]["title"] for b in pv.section(d)["blocks"] if b["type"] == "chart"]
         self.assertFalse(any("P·Q 프리미엄" in t for t in titles))
-        self.assertTrue(any("10년 P·Q 절대 수준" in t for t in titles))   # 절대 수준(지수·추세) 그림이 먼저(2026-12-04)
+        self.assertFalse(any("절대 수준" in t for t in titles))   # 로그 축 절대 수준 그림은 뺐다(2026-12-04)
         self.assertTrue(any("P·Q 사이클 괴리" in t for t in titles))
+        self.assertTrue(any(b["type"] == "p" and "P·Q 갭이 설명하는 것" in b["text"] for b in pv.section(d)["blocks"]))
 
     def test_level_chart_index_and_trend(self):
         d = dp(44)
