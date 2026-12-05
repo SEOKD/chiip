@@ -268,14 +268,24 @@ def charts(dp, rows):
 
 
 def register(dp, made_on, tag="IND", origin="industry_event", basis="Industry Report 사건 심층"):
-    """⑧ 체크포인트를 예측 장부에 올린다(이미 있으면 건너뛴다). 사후 수정 금지 — 정정은 새 행"""
+    """⑧ 체크포인트를 예측 장부에 올린다. id에 리포트 id를 넣어 같은 날 다른 리포트와 겹치지 않게 하고(2026-12-05 — 같은 날 두 번째
+    리포트의 예측이 id가 겹쳐 빠졌다), 같은 리포트를 다시 내면 아직 판정 안 된 이전 행을 새 행으로 덮는다(마스터 지시 2026-12-05
+    "리포트를 업데이트하면 이전 것은 덮어버려라"). 판정이 끝난 행은 그대로 둔다."""
     with PRED.open(encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
         rows, fields = list(reader), reader.fieldnames
+    if any(r["thesis_id"] == dp["id"] and not r.get("outcome") for r in rows):   # 원래 줄을 그대로 다시 쓴다(열 수가 다른 옛 행 보존)
+        with PRED.open(encoding="utf-8", newline="") as f:
+            raw = list(csv.reader(f))
+        ti, oi = raw[0].index("thesis_id"), raw[0].index("outcome")
+        raw = [raw[0]] + [x for x in raw[1:] if not (len(x) > oi and x[ti] == dp["id"] and not x[oi])]
+        with PRED.open("w", encoding="utf-8", newline="") as f:
+            csv.writer(f, lineterminator=chr(10)).writerows(raw)
+        rows = [r for r in rows if not (r["thesis_id"] == dp["id"] and not r.get("outcome"))]
     have = {r["pred_id"] for r in rows}
     add = []
     for i, x in enumerate(dp["checkpoints"], 1):
-        pid = f"P-{made_on.replace('-', '')}-{tag}{i}"
+        pid = f"P-{made_on.replace('-', '')}-{tag}{i}-{dp['id']}"
         if pid in have:
             continue
         add.append({**{k: "" for k in fields}, "pred_id": pid, "made_on": made_on, "thesis_id": dp["id"], "statement": x["what"], "metric": x.get("metric", ""),
