@@ -79,6 +79,9 @@ keys:
   no-kongsberg:
     checked: '2026-10-30'
     key: OB_KOG
+  us-imax:
+    checked: '2026-12-05'
+    key: NYSE_IMAX
   us-imsr:
     checked: '2026-11-24'
     key: NASDAQ_IMSR

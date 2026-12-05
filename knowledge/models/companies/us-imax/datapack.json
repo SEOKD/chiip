@@ -1,0 +1,2726 @@
+{
+ "id": "us-imax",
+ "name": "IMAX",
+ "ticker": "IMAX",
+ "as_of": "2026-12-05",
+ "unit": "B$",
+ "industry": "media_entertainment",
+ "industry_why": "프리미엄 대형 상영 시스템·영화 리마스터링·박스오피스 연동 수익 — 엔진 업종 media_entertainment",
+ "region_mix": {
+  "US": 0.4,
+  "CN": 0.25,
+  "EU": 0.15,
+  "JP": 0.1,
+  "KR": 0.1
+ },
+ "region_why": "추정 — 10-K 지역별 매출(미국·캐나다, 중화권, 서유럽, 아시아 기타)을 이번 회차에 원문으로 확인하지 못해 콜 발언(중화권 IMAX 스크린 약 800개, 미국 인덱싱 9.3%)으로 어림했다. 정확한 비중은 미확인",
+ "tax": 0.27,
+ "price_source": "TradingView 실측 일봉 2026-12-04 종가 $50.16(Easyconomics 개요 $50.16 일치)",
+ "profile": {
+  "price": 50.16,
+  "shares_basic": 0.055202901,
+  "shares_date": "2026-09-30",
+  "cash": 0.207918,
+  "debt": 0.244053,
+  "source": "가격 = 2026-12-04 종가 $50.16. 주식 수 55,202,901주(3Q26 10-Q 표지, SEC XBRL dei). 현금 $207.9M(9/30). 차입 = 전환사채 장부가 $244.1M(9/30, 원금 $250M·0.75%). 운영 리스 $11.1M(FY2025 말)은 차입에 넣지 않고 leases로 따로 적었다. IMAX China 소수지분 $97.8M은 minority로 뺀다"
+ },
+ "dilution": {
+  "potential_total": 0.002984,
+  "date": "2026-09-30",
+  "source": "3Q26 희석 가중 주식 58,007천 − 기본 55,023천 = 주식 보상 증분 2,984천 주(SEC XBRL IncrementalCommonShares…). 전환사채($250M)는 3Q 희석 주식 수에 들어가지 않았다 — 전환가 미확인",
+  "share_class_note": ""
+ },
+ "financials": {
+  "rev_ttm": 0.48398,
+  "ebit_ttm": 0.129705,
+  "invested_capital": 0.636572,
+  "capex_ttm": 0.0296,
+  "da_ttm": 0.073766,
+  "sbc_ttm": 0.0305,
+  "rev_growth_ttm": 0.374,
+  "basis": "GAAP",
+  "note": "TTM 매출 = 4Q25 $125.2M + 1Q26 $81.4M + 2Q26 $102.8M + 3Q26 $174.6M = $484.0M. 영업이익 = $24.1M(FY2025 $84.2M − 9개월 $60.1M) + $10.0M + $20.8M + $74.9M = $129.7M(SEC XBRL). 투하자본 = 자기자본(소수지분 포함) $589.4M + 전환사채 $244.1M + 운영 리스 $11.1M − 현금 $207.9M = $636.6M. 감가상각·상각 = FY2025 $62.4M − 9개월25 $46.4M + 9개월26 $57.7M = $73.8M(필름 자산 상각 포함). 주식 보상 = $26.6M − $18.9M + $22.8M = $30.5M. 설비투자 TTM $29.6M은 추정 — 9개월26 유형자산 $4.1M + 무형 $3.7M + 공동수익배분(JRSA) 장비 $14M(콜) + 4Q25 유형·무형 $2.8M + 4Q25 JRSA 장비 미확인분을 9개월 평균 $4.7M으로 채움"
+ },
+ "leases": {
+  "liab": 0.011065,
+  "in_debt": false,
+  "source": "FY2025 10-K 운영 리스 부채 $11.1M(9/30 값 미확인)"
+ },
+ "sbc_pct_rev": 0.063,
+ "sbc_why": "컨센서스 EPS·EBITDA가 조정(비GAAP) 기준이라 주식 보상(TTM $30.5M, 매출의 6.3%)을 이익률에서 뺀다",
+ "main_metric": "eps",
+ "main_metric_why": "회사는 조정 EPS와 조정 EBITDA를 함께 낸다. 선행 EPS가 흑자이고 감가상각이 선행 EBITDA의 절반에 못 미쳐 EPS가 기준이다",
+ "guidance": {
+  "rev_fy0": null,
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "ebitda_margin_fy0": 0.5,
+  "items": [
+   "2026 글로벌 박스오피스: 기존 $1.4B를 크게 웃돌 것",
+   "2026 조정 EBITDA 마진: 중반 40%대 가이던스 상향 — 약 50% 진행(9개월 55.6%)",
+   "2026 시스템 설치 160~175건 유지(3Q 말 125건)",
+   "향후 유효세율 약 27%"
+  ],
+  "next": {
+   "period": "4Q26",
+   "rev": null,
+   "rev_cons": 130.5,
+   "eps": null,
+   "eps_cons": 0.57,
+   "unit": "$M",
+   "basis": "회사는 매출 가이던스를 내지 않는다. 컨센서스 4Q26 매출 $130.5M(11명)·조정 EPS $0.57(8명)"
+  },
+  "source": "3Q26 실적 발표·어닝콜(2026-11-05) — 박스오피스·EBITDA 마진·설치 가이던스"
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 0.489,
+   "FY2027": 0.5014,
+   "FY2028": 0.538
+  },
+  "ebit_margin": {
+   "FY2026": 0.3,
+   "FY2027": 0.31,
+   "FY2028": 0.32
+  },
+  "rev_low": {
+   "FY2026": 0.478,
+   "FY2027": 0.477,
+   "FY2028": 0.49
+  },
+  "rev_high": {
+   "FY2026": 0.498,
+   "FY2027": 0.5731,
+   "FY2028": 0.62
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "eps": {
+   "FY2026": 3.405,
+   "FY2027": 2.273,
+   "FY2028": 2.44
+  },
+  "eps_low": {
+   "FY2026": 3.265,
+   "FY2027": 1.889,
+   "FY2028": 2.0
+  },
+  "eps_high": {
+   "FY2026": 3.76,
+   "FY2027": 2.68,
+   "FY2028": 2.9
+  },
+  "n_analysts": 12,
+  "quarters_est": {
+   "2026Q4": 0.1302,
+   "2027Q1": 0.1021,
+   "2027Q2": 0.1076,
+   "2027Q3": 0.1413,
+   "2027Q4": 0.1504
+  },
+  "quarters_act": {
+   "2025Q4": 0.125207,
+   "2026Q1": 0.081379,
+   "2026Q2": 0.102842,
+   "2026Q3": 0.174552
+  },
+  "eps_quarters_est": {
+   "2026Q4": 0.574,
+   "2027Q1": 0.302
+  },
+  "source": "Alpha Vantage EARNINGS_ESTIMATES(2026-12-05 조회: FY2026 EPS $3.41 7명·FY2027 $2.27 9명, 매출 12명)·Easyconomics 분기 추정(2026-11-18 갱신)·yfinance 목표가. Fiscal.ai 주간 한도 소진으로 대체 원천",
+  "note": "FY2028은 컨센서스 미수록 — FY2027 매출에 Easyconomics 분기 추정의 FY2028/FY2027 비율(1.073)을 곱한 추정, EPS도 같은 비율. FY2026 EPS $3.41에는 3Q 이연법인세 평가충당금 환입 $0.63이 들어 있다(제외 시 약 $2.78). EBIT 이익률은 컨센서스 미수록 — 조정 EPS × 희석 주식 ÷ (1 − 세율 27%)에서 주식 보상을 뺀 GAAP 추정(추정). FY2027 분기는 Easyconomics 분기 모양을 Alpha Vantage 연간 평균에 맞춰 축소",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 125.2,
+    "est": 120.746,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-02-26"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.58,
+    "est": 0.4549,
+    "est_src": "yfinance",
+    "basis": "non_gaap",
+    "earnings_date": "2026-02-26"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 81.379,
+    "est": 79.8238,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-04-30"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.17,
+    "est": 0.1496,
+    "est_src": "yfinance",
+    "basis": "non_gaap",
+    "earnings_date": "2026-04-30"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 102.8,
+    "est": 94.6899,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-07-23"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.43,
+    "est": 0.2798,
+    "est_src": "yfinance",
+    "basis": "non_gaap",
+    "earnings_date": "2026-07-23"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 174.6,
+    "est": 168.534,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-11-05"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 2.21,
+    "est": 1.0169,
+    "est_src": "yfinance",
+    "basis": "non_gaap",
+    "earnings_date": "2026-11-05"
+   }
+  ],
+  "ratings": {
+   "strong_buy": 0,
+   "buy": 12,
+   "hold": 2,
+   "sell": 0,
+   "strong_sell": 0,
+   "as_of": "2026-12-05",
+   "source": "yfinance(Easyconomics 개요)",
+   "target_mean": 60.69,
+   "target_high": 69,
+   "target_low": 49
+  },
+  "revisions": {
+   "FY2026_eps": {
+    "now": 3.405,
+    "d90": 1.857
+   },
+   "FY2027_eps": {
+    "now": 2.273,
+    "d90": 2.072
+   },
+   "2026Q4_eps": {
+    "now": 0.574,
+    "d90": 0.712
+   },
+   "note": "Alpha Vantage 90일 전 평균 대비 — FY2026 +83%(3Q 서프라이즈·세금 환입), FY2027 +10%, 4Q26 −19%(30일 하향 7건)"
+  },
+  "price_window": {
+   "from": 39.3,
+   "to": 50.16,
+   "note": "3Q 실적 발표(11/5 개장 전) 전날 11/4 종가 → 12/4 종가"
+  }
+ },
+ "peers_basis": "ntm",
+ "peers_source": "ntm 동종 = 미국 상장 영화·프리미엄 상영·엔터테인먼트 기술 4곳: Cinemark(극장 체인·IMAX 상영관 운영 고객), Marcus(극장·호텔), Dolby Laboratories(Dolby Cinema 프리미엄 상영·음향 영상 기술 라이선스), Netflix(콘텐츠 — IMAX 상영 계약 상대). 가격·시총·TTM 이익률 = Easyconomics 개요(yfinance, 2026-12-04 종가), Fwd 1Y = 다음 회계연도 EPS 평균(Alpha Vantage), 2Y·3Y는 컨센서스가 없으면 1Y→2Y 증가율 연장(추정). AMC는 적자, Live Nation은 GAAP EPS 기준이 달라(선행 P/E 100배) 뺐다",
+ "peers": [
+  {
+   "ticker": "CNK",
+   "name": "Cinemark",
+   "rev": 3.565,
+   "ebit_margin": 0.151,
+   "mcap": 4.493,
+   "pb": 7.25,
+   "debt": 2.966,
+   "cash": 0.571,
+   "ev_sales": 1.92,
+   "growth": 0.012,
+   "pe_fwd": 13.72,
+   "pe_fwd2": 13.4,
+   "pe_fwd3": 13.08,
+   "ev_ebitda_fwd": 9.17,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 26.7
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 25.2
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 18.8
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 16.0
+    }
+   ]
+  },
+  {
+   "ticker": "MCS",
+   "name": "Marcus",
+   "rev": 0.774,
+   "ebit_margin": 0.057,
+   "mcap": 0.823,
+   "pb": 1.71,
+   "debt": 0.3205,
+   "cash": 0.0602,
+   "ev_sales": 1.4,
+   "growth": 0.013,
+   "pe_fwd": 30.79,
+   "pe_fwd2": 30.4,
+   "pe_fwd3": 30.0,
+   "ev_ebitda_fwd": 9.46,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 38.8
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 39.9
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 33.0
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 35.3
+    }
+   ]
+  },
+  {
+   "ticker": "DLB",
+   "name": "Dolby Laboratories",
+   "rev": 1.421,
+   "ebit_margin": 0.225,
+   "mcap": 5.178,
+   "pb": 1.97,
+   "debt": 0.0458,
+   "cash": 0.6234,
+   "ev_sales": 3.21,
+   "growth": 0.026,
+   "pe_fwd": 12.72,
+   "pe_fwd2": 12.19,
+   "pe_fwd3": 11.68,
+   "ev_ebitda_fwd": 10.98,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 15.4
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 14.3
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 12.8
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 13.4
+    }
+   ]
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "rev": 49.735,
+   "ebit_margin": 0.313,
+   "mcap": 238.08,
+   "pb": 8.13,
+   "debt": 17.53,
+   "cash": 8.223,
+   "ev_sales": 4.97,
+   "growth": 0.107,
+   "pe_fwd": 15.4,
+   "pe_fwd2": 14.61,
+   "pe_fwd3": 13.87,
+   "ev_ebitda_fwd": 15.5,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 37.1
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 31.1
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 22.5
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 20.1
+    }
+   ]
+  }
+ ],
+ "raw": {
+  "retrieved_at": "2026-12-05T13:30+09:00",
+  "easyconomics_profile": {
+   "source": "Easyconomics company_profile(yfinance)",
+   "price": 50.16,
+   "market_cap": 2.768977,
+   "total_cash": 0.207918,
+   "total_debt": 0.244053,
+   "shares_outstanding": 0.055202901,
+   "as_of": "2026-12-04",
+   "balance_date": "2026-09-30",
+   "forward_pe": 22.07,
+   "eps_forward": 2.273,
+   "target_price": 60.69
+  },
+  "shares_cover_implied": 0.055203,
+  "quarters_gaap": {
+   "rev": {
+    "4Q25": 0.125207,
+    "2026Q1": 0.081379,
+    "2026Q2": 0.102842,
+    "2026Q3": 0.174552
+   },
+   "op_income": {
+    "4Q25": 0.024104,
+    "2026Q1": 0.009951,
+    "2026Q2": 0.020774,
+    "2026Q3": 0.074876
+   },
+   "note": "SEC XBRL 10-Q·10-K(4Q25 = FY2025 − 9개월)"
+  },
+  "balance_2026_09_30": {
+   "equity": 0.589372,
+   "debt_current": 0.0,
+   "debt_lt": 0.244053,
+   "lease_current": 0.0,
+   "lease_lt": 0.011065,
+   "cash": 0.207918,
+   "st_investments": 0.0,
+   "minority": 0.097823,
+   "note": "자기자본은 소수지분 포함(XBRL StockholdersEquityIncluding…). 리스는 FY2025 말 값"
+  },
+  "estimates_sales_m": {
+   "2026Q1": 81.379,
+   "2026Q2": 102.842,
+   "2026Q3": 174.552,
+   "2026Q4": 130.227,
+   "2027Q1": 102.1,
+   "2027Q2": 107.6,
+   "2027Q3": 141.3,
+   "2027Q4": 150.4
+  },
+  "adj_q3": {
+   "adj_ebitda_m": 121,
+   "adj_ebitda_margin": 0.69,
+   "adj_eps": 2.21,
+   "adj_eps_ex_tax": 1.58,
+   "tax_benefit_m": 36.7,
+   "box_office_m": 712
+  }
+ },
+ "minority_note": "IMAX China 소수지분 장부가 $97.8M(9/30) — 홍콩 상장 자회사 지분 약 30%가 외부 몫",
+ "multiple_view": {
+  "adj": 0.0,
+  "why": "판단 조정 없음 — 동종(극장 체인·Dolby·Netflix)과 사업 모델이 달라 해자·반복 매출 항목이 이미 차이를 센다"
+ },
+ "multiples_now": {
+  "pe_fwd": 22.07,
+  "ev_ebitda_fwd": 13.0,
+  "pe_fwd2": 20.56,
+  "ev_ebitda_fwd2": 12.1,
+  "pe_fwd3": 19.15,
+  "ev_ebitda_fwd3": 11.3
+ },
+ "forward": {
+  "as_of": "2026-12-04",
+  "ntm": {
+   "eps": 2.273,
+   "ebitda": 223000000,
+   "revenue": 501400000,
+   "rev_ttm": 483980000
+  },
+  "horizons": {
+   "2": {
+    "eps": 2.44,
+    "ebitda": 239000000,
+    "ext": 0
+   },
+   "3": {
+    "eps": 2.62,
+    "ebitda": 257000000,
+    "ext": 3
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "alphavantage",
+   "ev_ebitda_fwd": "easyconomics"
+  },
+  "source": "Fwd 1Y = FY2027 조정 EPS 평균 $2.27(Alpha Vantage, 9명). 2Y = 추정(FY2028 비율 환산), 3Y = 같은 증가율 연장(추정). EV = 시총 $2.77B + 전환사채 $0.24B − 현금 $0.21B + 소수지분 $0.10B = $2.90B, EBITDA = Easyconomics 분기 추정 합(조정)"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-31",
+    "value": 25.67
+   },
+   {
+    "date": "2026-03-31",
+    "value": 25.68
+   },
+   {
+    "date": "2026-06-30",
+    "value": 24.16
+   },
+   {
+    "date": "2026-09-30",
+    "value": 16.17
+   }
+  ],
+  "pe_ttm_source": "TradingView 분기말 종가 ÷ 최근 4개 분기 조정 EPS 합(Easyconomics 실적 이력)"
+ },
+ "quarters_hist": {
+  "source": "Easyconomics 분기 매출 + SEC XBRL 영업이익(4분기 = 연간 − 9개월)",
+  "key": "NYSE_IMAX",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2015-03-31",
+    "rev": 62211000,
+    "op": 2652000
+   },
+   {
+    "period": "2015-06-30",
+    "rev": 107160000,
+    "op": 36529000
+   },
+   {
+    "period": "2015-09-30",
+    "rev": 85101000,
+    "op": 13659000
+   },
+   {
+    "period": "2015-12-31",
+    "rev": 119333000,
+    "op": 34931000
+   },
+   {
+    "period": "2016-03-31",
+    "rev": 92128000,
+    "op": 18932000
+   },
+   {
+    "period": "2016-06-30",
+    "rev": 91743000,
+    "op": 12802000
+   },
+   {
+    "period": "2016-09-30",
+    "rev": 86550000,
+    "op": 7724000
+   },
+   {
+    "period": "2016-12-31",
+    "rev": 106913000,
+    "op": 18710000
+   },
+   {
+    "period": "2017-03-31",
+    "rev": 68657000,
+    "op": -291000
+   },
+   {
+    "period": "2017-06-30",
+    "rev": 87758000,
+    "op": 1990000
+   },
+   {
+    "period": "2017-09-30",
+    "rev": 98800000,
+    "op": 4500000
+   },
+   {
+    "period": "2017-12-31",
+    "rev": 125553000,
+    "op": 24727000
+   },
+   {
+    "period": "2018-03-31",
+    "rev": 84984000,
+    "op": 17096000
+   },
+   {
+    "period": "2018-06-30",
+    "rev": 98345000,
+    "op": 14722000
+   },
+   {
+    "period": "2018-09-30",
+    "rev": 82108000,
+    "op": 9609000
+   },
+   {
+    "period": "2018-12-31",
+    "rev": 108964000,
+    "op": 4123000
+   },
+   {
+    "period": "2019-03-31",
+    "rev": 80198000,
+    "op": 13999000
+   },
+   {
+    "period": "2019-06-30",
+    "rev": 104797000,
+    "op": 24050000
+   },
+   {
+    "period": "2019-09-30",
+    "rev": 86390000,
+    "op": 14409000
+   },
+   {
+    "period": "2019-12-31",
+    "rev": 124279000,
+    "op": 24820000
+   },
+   {
+    "period": "2020-03-31",
+    "rev": 34902000,
+    "op": -38439000
+   },
+   {
+    "period": "2020-06-30",
+    "rev": 8855000,
+    "op": -41500000
+   },
+   {
+    "period": "2020-09-30",
+    "rev": 37256000,
+    "op": -27390000
+   },
+   {
+    "period": "2020-12-31",
+    "rev": 55990000,
+    "op": -14492000
+   },
+   {
+    "period": "2021-03-31",
+    "rev": 38754000,
+    "op": -10845000
+   },
+   {
+    "period": "2021-06-30",
+    "rev": 50955000,
+    "op": -2952000
+   },
+   {
+    "period": "2021-09-30",
+    "rev": 56602000,
+    "op": -853000
+   },
+   {
+    "period": "2021-12-31",
+    "rev": 108572000,
+    "op": 25634000
+   },
+   {
+    "period": "2022-03-31",
+    "rev": 60036000,
+    "op": -8032000
+   },
+   {
+    "period": "2022-06-30",
+    "rev": 73968000,
+    "op": -101000
+   },
+   {
+    "period": "2022-09-30",
+    "rev": 68755000,
+    "op": -4238000
+   },
+   {
+    "period": "2022-12-31",
+    "rev": 98046000,
+    "op": 7537000
+   },
+   {
+    "period": "2023-03-31",
+    "rev": 86946000,
+    "op": 11401000
+   },
+   {
+    "period": "2023-06-30",
+    "rev": 97979000,
+    "op": 14226000
+   },
+   {
+    "period": "2023-09-30",
+    "rev": 103896000,
+    "op": 22032000
+   },
+   {
+    "period": "2023-12-31",
+    "rev": 86018000,
+    "op": 2739000
+   },
+   {
+    "period": "2024-03-31",
+    "rev": 79123000,
+    "op": 12067000
+   },
+   {
+    "period": "2024-06-30",
+    "rev": 88961000,
+    "op": 2872000
+   },
+   {
+    "period": "2024-09-30",
+    "rev": 91452000,
+    "op": 19411000
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 92672000,
+    "op": 9512000
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 86667000,
+    "op": 16734000
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 91684000,
+    "op": 14346000
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 106654000,
+    "op": 29045000
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 125207000,
+    "op": 24104000
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 81379000,
+    "op": 9951000
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 102842000,
+    "op": 20774000
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 174552000,
+    "op": 74876000
+   }
+  ]
+ },
+ "next_event": {
+  "date": "2027-02-26",
+  "tag": "4Q26·FY2026 실적과 2027 박스오피스 가이던스(추정 — 전년 2월 말 발표 기준, 회사 미발표)"
+ },
+ "target_view": {
+  "adj": 0.0,
+  "why": "요인에 안 잡히는 판단 없음"
+ },
+ "weakest": "3Q 이익의 큰 몫이 영화 한 편(The Odyssey, IMAX 박스오피스 $550M+)과 세금 환입($36.7M)이다. 컨센서스는 FY2027 EPS를 $2.27로 FY2026($3.41)보다 낮게 본다 — 2027 라인업이 2026을 대신할지는 2월 가이던스 전까지 미확인이다.",
+ "call": {
+  "date": "2026-11-05",
+  "prev_date": "2026-07-23",
+  "tone": "up",
+  "tone_score": 9.2,
+  "tone_delta": 0.5,
+  "guidance_direction": "maintain",
+  "source": "Easyconomics 실적 정리(3Q26 어닝콜 Q&A 포함, 2026-11-05) — 자기 말 요약",
+  "kpis": [
+   "3Q 매출 $174.6M(+64%), 조정 EPS $2.21(세금 환입 제외 $1.58)",
+   "조정 EBITDA $121M, 마진 69%(전년 48.6%)",
+   "글로벌 박스오피스 $712M(분기 최대), 70mm 41개관이 13%",
+   "시스템 설치 32건(전년 38), 신규 계약 20건, 2026 누적 계약 100건+",
+   "9개월 잉여현금 $100M, 유동성 $640M"
+  ],
+  "guidance_change": "2026 박스오피스 $1.4B 가이던스를 '크게 상회'로, 조정 EBITDA 마진을 중반 40%대에서 약 50%로 올렸다. 설치 160~175건은 유지. 2027 가이던스는 내년 초",
+  "new": [
+   "Meta VR 기기를 첫 IMAX Enhanced VR로 인증하는 계약",
+   "중국 자동차 회사의 차량용 콘텐츠 요청·자율주행차 엔터테인먼트 프로젝트(금액 미공시)",
+   "3D 필름 영사기를 나눠 70mm 상영관 10~15곳 추가 검토",
+   "소형 초프리미엄 상영관 형식 시험",
+   "Avengers: Doomsday 중국 독점 상영(연휴 IMAX 박스오피스 $50~65M 업계 추정)"
+  ],
+  "gone": [
+   "2026 박스오피스 $1.4B 숫자 가이던스(상회로 대체)"
+  ],
+  "analyst_focus": [
+   "Roth",
+   "Texas Capital",
+   "B. Riley",
+   "StoneX",
+   "Seaport",
+   "JPMorgan",
+   "Goldman Sachs",
+   "Rosenblatt",
+   "Wells Fargo"
+  ],
+  "risks": [
+   "대작 한 편 의존과 개봉 일정 변경",
+   "설치 일정이 극장 공사·개장 일정에 좌우",
+   "극장 사업자와의 수익배분 협상",
+   "Netflix 작품 상영기간을 둘러싼 극장 반발",
+   "중국 상반기 부진·변동성",
+   "IMAX China 소수지분 인수 재검토(자금 사용)"
+  ],
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "조정 EBITDA 마진 가이던스 상향",
+    "label": "EBITDA 마진 약 50%",
+    "prior": "중반 40%대",
+    "latest": "약 50%(9개월 55.6%)",
+    "driver": "margin_m0",
+    "shift": 0.03,
+    "confidence": 0.8,
+    "source": "3Q26 콜(2026-11-05)"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "2026 박스오피스 가이던스 상회",
+    "label": "박스오피스 $1.4B+",
+    "prior": "$1.4B",
+    "latest": "크게 상회",
+    "driver": "rev0",
+    "shift": 0.02,
+    "confidence": 0.8,
+    "source": "3Q26 콜"
+   },
+   {
+    "id": "F3",
+    "kind": "신규",
+    "item": "계약→설치 기간 단축 가능성",
+    "label": "설치 주기 단축",
+    "prior": "언급 없음",
+    "latest": "향후 설치 주기가 짧아질 수 있다(2026·2027은 영향 적음)",
+    "driver": "growth_start",
+    "shift": 0.005,
+    "confidence": 0.5,
+    "source": "3Q26 콜 Q&A"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "세금 환입 후 정상 세율 27%",
+    "label": "세율 27%",
+    "prior": "분기마다 들쭉날쭉(2Q 18%)",
+    "latest": "향후 약 27%",
+    "driver": "margin_m0",
+    "shift": -0.005,
+    "confidence": 0.8,
+    "source": "3Q26 콜"
+   },
+   {
+    "id": "F5",
+    "kind": "부정",
+    "item": "3Q 설치 감소",
+    "label": "3Q 설치 32건",
+    "prior": "3Q25 38건",
+    "latest": "32건 — 극장이 대작 상영 중 공사를 미룸",
+    "driver": "growth_start",
+    "shift": -0.003,
+    "confidence": 1.0,
+    "source": "3Q26 콜"
+   }
+  ],
+  "script": {
+   "kind": "Q&A 정리",
+   "source": "Easyconomics earnings_summary 2026-11-05",
+   "date": "2026-11-05"
+  }
+ },
+ "events": [
+  {
+   "date": "2026-07-24",
+   "tag": "2Q26 실적·The Odyssey 개봉 주간",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "3Q26 실적 — 조정 EPS $2.21·EBITDA 마진 69%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-23",
+   "tag": "Disney·NFL과 Super Bowl LXI 극장 생중계 발표",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "CEO 방송 인터뷰 — Dune: Part Three·2027 라인업",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-25",
+   "kind": "실적",
+   "tag": "4Q25 실적",
+   "q": "4Q25",
+   "session": "after",
+   "note": "8-K 장 마감 뒤 접수"
+  },
+  {
+   "date": "2026-04-30",
+   "kind": "실적",
+   "tag": "1Q26 실적",
+   "q": "1Q26",
+   "session": "after",
+   "note": "8-K 장 마감 뒤 접수"
+  },
+  {
+   "date": "2026-07-23",
+   "kind": "실적",
+   "tag": "2Q26 실적",
+   "q": "2Q26",
+   "session": "before"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "실적",
+   "tag": "3Q26 실적",
+   "q": "3Q26",
+   "session": "before"
+  }
+ ],
+ "customers": {
+  "none": "고객은 세계 극장 사업자(AMC·Cinemark·Regal·Wanda 등)와 영화 스튜디오로 나뉜다. 10% 넘는 단일 고객 여부는 이번 회차에 10-K로 확인하지 못했다(미확인)"
+ },
+ "recurring": {
+  "share": 0.75,
+  "kind": "박스오피스 연동 수익(DMR 배급 수수료·JRSA 임대 수익)·유지보수",
+  "base": "IMAX 상영관 약 1,800개(추정 — 회사 공시 네트워크 수, 이번 회차 원문 미확인)",
+  "base_growth": 0.05,
+  "years_to_recurring": 0,
+  "source": "추정 — FY2025 매출 $410.2M 중 영상 처리·유지보수 $217.9M + 기술 임대 $82.2M = 73%, TTM 75%(Easyconomics 표준화 손익). 시스템 판매 $98.3M만 일회성"
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "GAAP — SEC XBRL 분기",
+  "summary": "TTM 영업이익률 26.8%(FY2025 20.5%). 3Q26은 박스오피스 $712M에 영업이익률 42.9%가 났다 — 공동수익배분 상영관은 비용이 고정돼 박스오피스 $250M를 넘는 분기의 추가 매출 85% 안팎이 이익으로 남는다고 회사가 밝혔다.",
+  "periods": [
+   {
+    "period": "3Q25",
+    "rev": 106.654,
+    "cogs": 39.7,
+    "rd": 0.0,
+    "sga": 38.0,
+    "other": 0.0
+   },
+   {
+    "period": "3Q26",
+    "rev": 174.552,
+    "cogs": 48.6,
+    "rd": 0.0,
+    "sga": 51.1,
+    "other": 0.0
+   }
+  ],
+  "periods_note": "단위 $M. 매출원가 = 매출 × (1 − 콜이 밝힌 매출총이익률 63%·72%), 판관비 칸 = 매출총이익 − 영업이익(SEC XBRL)으로 연구개발·기타 영업비용을 합친 값(세부 미확인, 계산)",
+  "costs": [
+   {
+    "name": "필름 리마스터링·배급 원가(DMR·마케팅)",
+    "stage": "매출원가",
+    "pct_rev": 0.13,
+    "prior_pct": 0.17,
+    "fixed": 0.3,
+    "driver": "개봉작 수·마케팅 결정",
+    "basis": "추정",
+    "source": "3Q26 콜 — 콘텐츠 매출총이익률 76%"
+   },
+   {
+    "name": "시스템 원가·JRSA 장비 감가·유지보수",
+    "stage": "매출원가",
+    "pct_rev": 0.15,
+    "prior_pct": 0.2,
+    "fixed": 0.8,
+    "driver": "설치 수·네트워크 규모",
+    "basis": "추정",
+    "source": "3Q26 콜 — 기술 매출총이익률 69%"
+   },
+   {
+    "name": "판관비·연구개발",
+    "stage": "판관비",
+    "pct_rev": 0.29,
+    "prior_pct": 0.36,
+    "fixed": 0.8,
+    "driver": "인건비·주식 보상($9.8M/분기)",
+    "basis": "공시",
+    "source": "SEC XBRL 영업이익과 콜 매출총이익률"
+   }
+  ],
+  "products": [
+   {
+    "name": "콘텐츠 솔루션",
+    "rev_share": 0.54,
+    "rev_share_prev": 0.42,
+    "mix_basis": "3Q26 콘텐츠 $94M·기술 $77M(콜), 3Q25는 성장률(+110%·+28%)로 역산",
+    "gpm": 0.76,
+    "gpm_basis": "3Q26 콜 매출총이익률 76%",
+    "bom": [
+     {
+      "item": "DMR 리마스터링 작업",
+      "share": [
+       0.3,
+       0.45
+      ],
+      "basis": "추정",
+      "source": "3Q26 콜 — 세부 미공시",
+      "pass_through": "미확인",
+      "why": "영화별 배급 결정"
+     },
+     {
+      "item": "배급·마케팅 지출",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "3Q26 콜 — 분기마다 결정에 따라 변동",
+      "pass_through": "미확인",
+      "why": "개봉작 마케팅"
+     },
+     {
+      "item": "인력·후반작업 시설",
+      "share": [
+       0.2,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "나머지",
+      "pass_through": "미확인",
+      "why": "고정비"
+     }
+    ]
+   },
+   {
+    "name": "기술 제품·서비스",
+    "rev_share": 0.44,
+    "rev_share_prev": 0.56,
+    "mix_basis": "3Q26 vs 3Q25(콜)",
+    "gpm": 0.69,
+    "gpm_basis": "3Q26 콜 매출총이익률 69%(전년 58%)",
+    "bom": [
+     {
+      "item": "영사·음향 시스템 부품(레이저 광원 등)",
+      "share": [
+       0.3,
+       0.45
+      ],
+      "basis": "추정",
+      "source": "공급사·원가 몫 미공시",
+      "pass_through": "미확인",
+      "why": "부품 가격"
+     },
+     {
+      "item": "JRSA 장비 감가상각",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "콜 — 공동수익배분 비용은 고정",
+      "pass_through": "미확인",
+      "why": "설치 기반"
+     },
+     {
+      "item": "설치·유지보수 인력",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "나머지",
+      "pass_through": "미확인",
+      "why": "고정비"
+     }
+    ]
+   }
+  ]
+ },
+ "pipeline": {
+  "as_of": "2026-09-30",
+  "summary": "2026 누적 계약 100건 이상(신규 상영관 약 65%), 협상 파이프라인 약 150개관. 회사 전체 계약 잔고 대수·금액은 이번 회차에 10-Q로 확인하지 못했다(미확인).",
+  "items": [
+   {
+    "name": "2026 시스템 설치 가이던스 잔여",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": 0.74,
+    "progress_basis": "설치·설치 중 125건 / 가이던스 하단 160건(추정 진척)",
+    "margin": "미확인",
+    "start": "2026-01",
+    "end": "2026-12",
+    "blockers": [
+     "극장 공사·개장 일정",
+     "대작 상영 중 공사 연기"
+    ],
+    "source": "3Q26 콜"
+   },
+   {
+    "name": "2026 누적 신규 계약 100건+",
+    "status": "확정",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "blockers": [
+     "설치까지 통상 1~3년"
+    ],
+    "note": "19개 국가·지역, 미국 외 71건",
+    "source": "3Q26 콜"
+   },
+   {
+    "name": "협상 파이프라인 약 150개관",
+    "status": "협상",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "blockers": [
+     "수익배분율·건설비 지원 조건"
+    ],
+    "source": "3Q26 콜"
+   },
+   {
+    "name": "Avengers: Doomsday 중국 독점 상영",
+    "status": "확정",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-12",
+    "end": "2027-01",
+    "blockers": [
+     "흥행 불확실"
+    ],
+    "note": "업계 데이터 추정 연휴 IMAX 박스오피스 $50~65M(박스오피스, 회사 매출 아님)",
+    "source": "3Q26 콜"
+   },
+   {
+    "name": "Super Bowl LXI 극장 생중계",
+    "status": "조건부",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2027-02",
+    "end": "2027-02",
+    "blockers": [
+     "일회성 이벤트"
+    ],
+    "source": "2026-11-23 보도"
+   }
+  ]
+ },
+ "capacity": {
+  "none": "상영 시스템 조립·카메라·후반작업 시설은 있으나 생산능력이 실적을 정하지 않는다 — 공급은 '극장 설치 대수'로 수주·파이프라인 절에서 본다. 시설 목록은 10-K Item 2를 이번 회차에 확인하지 못했다(미확인)",
+  "facilities": {
+   "count": 1,
+   "count_basis": "확인된 것만 — 캐나다 미시소가 본사(시스템 개발·조립). 다른 시설 수는 미확인",
+   "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921582&type=10-K",
+   "items": [
+    {
+     "name": "미시소가 본사",
+     "location": "캐나다 온타리오 미시소가",
+     "owned": "미확인",
+     "use": "본사·영사 시스템 개발과 조립",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "설치 대수가 공급을 정하는 사업 — 위성 판독 대상 아님"
+ },
+ "supply": {
+  "none": "핵심 투입물(레이저 광원·영사 부품)의 공급사·병목 공시를 이번 회차에 확인하지 못했다 — 실적 병목은 부품이 아니라 콘텐츠 일정과 극장 설치 일정이다"
+ },
+ "sync": {
+  "none": "수출입·PPI 지표와 연결되는 물리 품목이 작다 — 매출은 글로벌 박스오피스와 시스템 설치 수가 정한다"
+ },
+ "pricing": [
+  {
+   "business": "콘텐츠 솔루션",
+   "segment": "콘텐츠 솔루션",
+   "index": "cpi:admission",
+   "company": {
+    "yoy": null,
+    "basis": "티켓 가격은 극장이 정한다 — 회사 가격 변화율 미공시. 비교 지수 = 미국 CPI 입장료"
+   }
+  }
+ ],
+ "pq": {
+  "why": "회사 ASP(평균 티켓 가격)·관객 수 공시가 없어 업종 대용으로 잰다"
+ },
+ "ma": {
+  "none": "최근 3년 대형 인수 없음 — IMAX China 소수지분 인수(2023년 제안 철회)를 다시 검토할 수 있다고 콜에서 밝혔다(미확정)"
+ },
+ "midterm": {
+  "sub": "media",
+  "etf": "AMEX:PEJ",
+  "exposure": {
+   "tariff_codify": 0.1
+  },
+  "why": "매출의 상당 몫이 미국 밖(중화권 포함)이고 정부 계약이 없다 — 관세·무역 채널 노출이 작다"
+ },
+ "photos": [],
+ "sector_kpis": {
+  "lens": "consumer",
+  "as_of": "3Q26",
+  "kpis": [
+   {
+    "q": 1,
+    "name": "글로벌 박스오피스(분기)",
+    "value": 712,
+    "unit": "$M",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://investors.imax.com/"
+   },
+   {
+    "q": 2,
+    "name": "매출총이익률",
+    "value": 72,
+    "unit": "%",
+    "peer": 49.7,
+    "period": "3Q26",
+    "source": "https://investors.imax.com/"
+   },
+   {
+    "q": 4,
+    "name": "2026 누적 신규 계약",
+    "value": 100,
+    "unit": "건 이상",
+    "peer": null,
+    "period": "9M26",
+    "source": "https://investors.imax.com/"
+   },
+   {
+    "q": 4,
+    "name": "협상 파이프라인",
+    "value": 150,
+    "unit": "개관",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://investors.imax.com/"
+   },
+   {
+    "q": 7,
+    "name": "글로벌 박스오피스 점유(스크린 0.8%)",
+    "value": 6.7,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://investors.imax.com/"
+   },
+   {
+    "q": 7,
+    "name": "조정 EBITDA 마진",
+    "value": 69,
+    "unit": "%",
+    "peer": 21.0,
+    "period": "3Q26",
+    "source": "https://investors.imax.com/"
+   }
+  ],
+  "edge_struct": {
+   "score": 7.0,
+   "why": "스크린의 0.8%로 박스오피스의 6.7%를 번다 — 브랜드·필름메이커 관계·고정비 구조가 동종 극장 체인(EBITDA 마진 21%)과 다르다"
+  },
+  "kill": "2027년 IMAX 박스오피스가 2026년보다 15% 넘게 줄고 신규 계약이 연 80건 아래(2027-12)"
+ },
+ "social": {
+  "as_of": "2026-12-05",
+  "summary": "7월 The Odyssey 개봉 직후 X에서 30년 박스권 돌파·인수설이 돌았고, 9~11월로 갈수록 언급이 줄었다. 최근 7일 언급 없음.",
+  "few": true,
+  "narratives": [
+   {
+    "channel": "X",
+    "theme": "The Odyssey 흥행과 장기 박스권 돌파, 대형 기술사 인수설",
+    "expectation": "소진",
+    "vs_fact": "흥행은 확인(3Q 실적), 인수설은 미확인",
+    "share": 0.7
+   }
+  ],
+  "turn": "2026-07 The Odyssey 개봉 → 11월 이후 언급 급감",
+  "views": []
+ },
+ "terms": {
+  "DMR": "Digital Media Remastering — 일반 영화를 IMAX 화면·음향에 맞게 다시 만드는 공정",
+  "JRSA": "공동수익배분 계약 — IMAX가 장비를 대고 극장 박스오피스 몫을 받는 방식",
+  "인덱싱": "전체 박스오피스 중 IMAX 상영관이 번 몫",
+  "70mm": "필름 영사 방식의 IMAX 최고급 상영관",
+  "IMAX Enhanced": "가정용 기기 인증·라이선스 프로그램",
+  "박스오피스": "극장 입장권 매출 합계",
+  "PLF": "Premium Large Format — 극장 자체 프리미엄 대형 상영관",
+  "VR": "가상현실",
+  "XBRL": "SEC 공시의 기계 판독용 재무 데이터 형식",
+  "LXI": "제61회(Super Bowl 회차 표기)"
+ },
+ "names": [
+  "IMAX",
+  "The Odyssey",
+  "Spider-Man: Brand New Day",
+  "Resident Evil",
+  "Godzilla Minus Zero",
+  "Dune: Part Three",
+  "Avengers: Doomsday",
+  "The Wandering Earth",
+  "Cinemark",
+  "Marcus",
+  "Dolby Laboratories",
+  "Netflix",
+  "Meta",
+  "Disney",
+  "NFL",
+  "AMC",
+  "Brenden Theatres",
+  "VOX",
+  "Maoyan",
+  "Toho",
+  "Richard Gelfond",
+  "Natasha Fernandes",
+  "CNK",
+  "MCS",
+  "DLB",
+  "NFLX",
+  "Quantral",
+  "Roth",
+  "Texas Capital",
+  "B. Riley",
+  "StoneX",
+  "Seaport",
+  "JPMorgan",
+  "Goldman Sachs",
+  "Rosenblatt",
+  "Wells Fargo"
+ ],
+ "sources": [
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921582&type=10-Q",
+  "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921582&type=10-K",
+  "https://investors.imax.com/",
+  "https://www.bloomberg.com/news/videos/2026-12-01/imax-ceo-on-dune-part-3-2027-film-lineup-super-bowl-video"
+ ],
+ "narrative": {
+  "as_of": "2026-12-05",
+  "stage": "확산",
+  "crowding": "보통",
+  "summary": "'극장은 죽는다' 속에서 IMAX만 점유를 넓힌다는 이야기가 The Odyssey(IMAX 박스오피스 $550M+)로 숫자가 됐다. 셀사이드 14명 중 12명이 매수이고 목표가 평균 $60.69다. 다만 컨센서스는 2027년 EPS를 2026년보다 낮게 잡아 '흥행 정점' 시각도 함께 있다.",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "애널리스트 의견",
+      "매수 12·보유 2·매도 0",
+      "14명",
+      "2026-12-05"
+     ],
+     [
+      "목표가 평균",
+      "$60.69(49~69)",
+      "14명",
+      "2026-12-05"
+     ],
+     [
+      "FY2027 EPS 추정",
+      "$2.27(1.89~2.68)",
+      "9명",
+      "2026-12-05"
+     ]
+    ],
+    "read": "3Q 뒤 30일 동안 FY2026 EPS 상향 9건·하향 0건, FY2027 상향 8건·하향 1건이다. 콜 질문은 2027 가이던스, 설치 가속, 70mm 확대, 가격 정책, 중국에 몰렸다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "유통 주식의 약 96%",
+      "yfinance"
+     ],
+     [
+      "공매도 비율",
+      "유통 주식의 21.1%, 8.3일분",
+      "yfinance"
+     ],
+     [
+      "내부자 보유",
+      "약 17.8%",
+      "yfinance"
+     ]
+    ],
+    "read": "공매도가 유통 주식의 21%로 높다 — 흥행 정점·2027 공백에 거는 쪽이 크다는 뜻이다. 13F 증감·내부자 장내 거래는 이번 회차에 확인하지 못했다(미확인)"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "최근 24시간·7일 언급 없음, 7월 11건 → 11월 1건",
+      "2026-12-05"
+     ],
+     [
+      "텔레그램 공개 채널",
+      "해당 글 없음",
+      "2026-12-05"
+     ]
+    ],
+    "read": "리테일 화제는 7월 개봉 직후가 정점이었고 지금은 조용하다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "주요 보도",
+      "Super Bowl LXI 극장 생중계(Disney·NFL)",
+      "2026-11-23"
+     ],
+     [
+      "CEO 인터뷰",
+      "Dune: Part Three·2027 라인업",
+      "2026-12-01"
+     ]
+    ],
+    "read": "보도는 이벤트·라인업 확장에 몰려 있다"
+   }
+  },
+  "factors": [
+   {
+    "name": "점유 확대(스크린 0.8% → 박스오피스 6.7%)",
+    "thesis": "필름메이커가 'IMAX로 찍는다'를 마케팅으로 쓰면서 대작마다 IMAX 몫이 커진다",
+    "inputs": "성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "글로벌 점유 2025년 3.8% → 9개월26 4.6% → 3Q26 6.7%, 미국 인덱싱 9.3%",
+    "status": "강화",
+    "falsifier": "2027년 연간 글로벌 점유가 4% 아래",
+    "source": "3Q26 콜"
+   },
+   {
+    "name": "고정비 레버리지",
+    "thesis": "분기 박스오피스 $250M 위 추가 매출의 85% 안팎이 이익으로 남는다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "-"
+    },
+    "drives": "revision",
+    "quant": "3Q 조정 EBITDA 마진 69%(전년 48.6%), TTM 영업이익률 26.8%(FY2025 20.5%)",
+    "status": "강화",
+    "falsifier": "박스오피스가 늘었는데 조정 EBITDA 마진이 45% 아래",
+    "source": "3Q26 콜·SEC XBRL"
+   },
+   {
+    "name": "네트워크 확장(계약·설치)",
+    "thesis": "계약 100건+, 파이프라인 150개관으로 설치 기반이 연 5% 안팎 늘고 각 상영관이 박스오피스 몫을 낸다",
+    "inputs": "성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "-"
+    },
+    "drives": "revision",
+    "quant": "2026 설치 가이던스 160~175건, 9개월 125건",
+    "status": "유지",
+    "falsifier": "2027 설치 가이던스가 150건 아래",
+    "source": "3Q26 콜"
+   },
+   {
+    "name": "가격 결정력(동적 가격·70mm)",
+    "thesis": "매진·재판매 가격이 보여 준 초과 수요를 극장이 가격으로 받으면 IMAX 몫도 커진다",
+    "inputs": "성장",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "70mm 41개관이 3Q 박스오피스의 13%($92M), 일부 극장 $50 균일가에도 매진",
+    "status": "유지",
+    "falsifier": "2027년 평균 티켓 가격 인상 사례가 확산되지 않음",
+    "source": "3Q26 콜"
+   },
+   {
+    "name": "반대 — 흥행 정점과 2027 공백",
+    "thesis": "2026년은 The Odyssey라는 예외적 흥행이 만든 해다. 컨센서스 FY2027 EPS $2.27은 FY2026 세금 제외 약 $2.78보다 낮다",
+    "inputs": "위험",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "-"
+    },
+    "drives": "both",
+    "quant": "공매도 유통 주식의 21%, 4Q26 EPS 추정 30일 하향 7건",
+    "status": "강화",
+    "falsifier": "2월 2027 박스오피스 가이던스가 2026 실적 이상",
+    "source": "Alpha Vantage 추정·yfinance 공매도·3Q26 콜"
+   }
+  ],
+  "lead": {
+   "summary": "**IMAX는 세계 스크린의 0.8%로 3Q26 글로벌 박스오피스의 6.7%를 벌었다.** 3Q 매출 $174.6M(+64%)에 조정 EBITDA 마진 69%가 났다 — 공동수익배분 상영관은 비용이 고정이라 늘어난 박스오피스가 거의 그대로 이익이 된다. 주가는 Fwd 1Y P/E 22.1배로 동종 4곳 중앙 14.6배보다 높지만, 컨센서스는 2027년 EPS를 2026년보다 낮게 본다.",
+   "value_story": "이 회사의 값은 ① 대작이 없는 해에도 IMAX 점유가 4~5%를 지키는지 ② 설치 기반이 연 5% 안팎 늘어 박스오피스 기반을 넓히는지 ③ 박스오피스 $250M 위 분기의 고정비 레버리지가 반복되는지로 정해진다. 2026년이 예외인지 새 기준선인지가 배수를 가른다.",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 22.1배 — 동종 중앙 14.6배보다 51% 높다. 자기 과거 선행 배수 레인지는 원천 한도로 계산하지 못했다(미확인).",
+    "eps": "컨센서스 조정 EPS FY2026 $3.41(세금 환입 포함) → FY2027 $2.27. 90일 동안 FY2027 추정은 $2.07에서 $2.27로 10% 올랐다."
+   },
+   "why_excited": "7월 The Odyssey가 IMAX 역사상 최대 개봉작이 되면서 주가가 30년 박스권(대략 $10~$30)을 뚫고 올라갔고 X에서는 인수설까지 돌았다. 3Q 실적(11/5)은 조정 EPS $2.21로 추정 $1.02의 두 배를 넘었다. 주가는 11월 고점 $57.73에서 $46 안팎까지 내려왔다가 $50.16이 됐다 — 2027 가이던스가 없는 공백과 공매도 21%가 기대를 누르고 있다.",
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "영사 시스템을 파는 회사에서 박스오피스 몫을 받는 플랫폼으로 바뀌었다 — 반복 매출(영상 처리·유지보수·임대) 비중 TTM 75%(추정).",
+     "evidence": "Easyconomics 표준화 손익(FY2025 영상 처리·유지보수 $217.9M + 기술 임대 $82.2M ÷ 매출 $410.2M)",
+     "drives": "multiple",
+     "status": "진행 중",
+     "falsifier": "시스템 판매 비중이 다시 30%를 넘는다"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "콘텐츠 솔루션(매출총이익률 76%) 비중이 3Q 54%로 올랐다(전년 약 42%). 70mm·라이브 이벤트·현지어 영화가 더한다.",
+     "evidence": "3Q26 콜 — 콘텐츠 매출 $94M(+110%), 기술 $77M(+28%)",
+     "drives": "revision",
+     "status": "진행 중",
+     "falsifier": "콘텐츠 솔루션 매출총이익률이 65% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "레이저 영사·IMAX 카메라·70mm 필름·AI 영상 품질(StreamSmart). 3D 필름 영사기를 나눠 70mm 10~15곳을 늘리는 방안을 검토 중이다(일정·비용 미확정).",
+     "evidence": "3Q26 콜",
+     "drives": "multiple",
+     "status": "태동",
+     "falsifier": "70mm 추가 계획이 2027년 안에 확정되지 않는다"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(계약에서 설치까지 리드타임 숫자를 공시하지 않는다) — 회사는 앞으로 계약→설치 기간이 짧아질 수 있다고만 말했다(2026·2027 영향은 적다)",
+     "evidence": "3Q26 콜 Q&A",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "2027 설치 가이던스가 2026보다 낮다",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": []
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "해당 없음 — 최근 대형 인수 없음. IMAX China 소수지분 인수를 다시 검토할 수 있다고만 밝혔다(미확정).",
+     "evidence": "3Q26 콜 Q&A",
+     "drives": "",
+     "status": "",
+     "falsifier": ""
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "극장 사업자는 상영관 개조·신축 CAPEX로 시스템을 사거나 JRSA로 박스오피스를 나눈다. 스튜디오는 영화 마케팅·배급 예산(OPEX)으로 DMR 수수료를 낸다. 최종 수요는 관객의 여가 지출이다.",
+     "evidence": "3Q26 콜·회사 사업 설명",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "북미·중국 극장 CAPEX 축소 발표",
+     "budgets": [
+      {
+       "business": "콘텐츠 솔루션",
+       "budget": "OPEX",
+       "line": "스튜디오 배급·마케팅 예산(박스오피스 연동 수수료)",
+       "share": 0.54,
+       "driver": "대작 개봉 수·IMAX 점유",
+       "evidence": "3Q26 콜"
+      },
+      {
+       "business": "기술 제품·서비스",
+       "budget": "혼합",
+       "line": "극장 사업자의 상영관 CAPEX(판매)와 박스오피스 수익배분(JRSA)·유지보수",
+       "share": 0.44,
+       "driver": "설치 수·박스오피스",
+       "evidence": "3Q26 콜"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(정부 지출과 직접 연결된 매출 없음)",
+     "evidence": "회사 사업 구조",
+     "drives": "",
+     "status": "",
+     "falsifier": "",
+     "house": {
+      "level": 1,
+      "why": "논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "논의 없음"
+     }
+    },
+    "orders": {
+     "change": "미국 밖 제작 영화 관세 언급(2025년) 같은 행정 조치가 할리우드 배급에 영향을 줄 수 있으나 시행 미확인. 중국 내 외화 쿼터 정책이 IMAX China 라인업을 좌우한다",
+     "evidence": "공개 보도 — 시행 단계 미확인",
+     "drives": "revision",
+     "status": "미확인",
+     "falsifier": "해외 제작 영화 관세 시행",
+     "house": {
+      "level": 1,
+      "why": "의결 기록 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "의결 기록 미확인"
+     }
+    },
+    "laws": {
+     "change": "해당 없음 — 직접 연결 법안 미확인",
+     "evidence": "",
+     "drives": "",
+     "status": "",
+     "falsifier": ""
+    }
+   },
+   "products": [
+    {
+     "kind": "서비스",
+     "name": "콘텐츠 솔루션",
+     "what": "영화를 IMAX 포맷으로 리마스터링(DMR)해 배급하고 박스오피스 몫을 받는 사업, 라이브 이벤트·다큐 배급",
+     "use": "할리우드·중국·일본·인도 영화의 IMAX 상영",
+     "money": "3Q26 매출 $94M(+110%), 매출총이익률 76%",
+     "rev_share": 0.54,
+     "rev_share_prev": 0.42,
+     "mix_basis": "3Q26 vs 3Q25(콜 — 3Q25는 성장률로 역산)",
+     "name_en": "IMAX digital remastering and theatrical distribution",
+     "what_en": "A large curved cinema screen with an audience silhouette, abstract film frames being upscaled"
+    },
+    {
+     "kind": "제품",
+     "name": "기술 제품·서비스",
+     "what": "IMAX 영사·음향 시스템 판매·임대(JRSA), 유지보수, 카메라 대여",
+     "use": "세계 극장 사업자의 프리미엄 대형 상영관",
+     "money": "3Q26 매출 $77M(+28%), 매출총이익률 69%",
+     "rev_share": 0.44,
+     "rev_share_prev": 0.56,
+     "mix_basis": "3Q26 vs 3Q25",
+     "name_en": "IMAX laser projection and sound system",
+     "what_en": "A dual laser cinema projector in a projection booth facing a giant screen"
+    }
+   ]
+  }
+ },
+ "moat": {
+  "summary": "해자는 '필름메이커와 관객이 IMAX를 고르는 브랜드'와 고정비 플랫폼이다. 스크린 0.8%로 박스오피스 6.7%를 번다. Dolby Cinema·극장 자체 PLF가 대체재이고, 박스오피스 전체가 아직 2019년 수준으로 돌아오지 않았다.",
+  "items": [
+   {
+    "kind": "필름메이커·스튜디오 관계(Filmed for IMAX)",
+    "verdict": "강",
+    "claim": "감독들이 IMAX 카메라로 찍고 'IMAX로 봐야 한다'를 마케팅에 쓴다",
+    "evidence": "The Odyssey IMAX 박스오피스 $550M+, 2027~2028 IMAX 촬영작 다수(콜)",
+    "quant": "3Q 글로벌 점유 6.7% vs 스크린 비중 0.8%",
+    "falsifier": "2027 대작 중 IMAX 촬영작이 줄고 점유가 4% 아래"
+   },
+   {
+    "kind": "설치 기반과 수익배분 계약",
+    "verdict": "보통",
+    "claim": "JRSA 상영관은 장비가 깔린 뒤 비용이 고정이라 박스오피스가 오르면 이익이 거의 그대로 남는다",
+    "evidence": "콜 — 분기 박스오피스 $250M 위 추가 매출의 85% 이상이 이익",
+    "quant": "3Q 조정 EBITDA 마진 69%",
+    "falsifier": "수익배분율 인하 재협상 확산"
+   },
+   {
+    "kind": "대체재(Dolby Cinema·극장 자체 PLF)",
+    "verdict": "약",
+    "claim": "극장들이 자체 프리미엄 대형 상영관을 늘리면 IMAX 몫이 줄 수 있다",
+    "evidence": "Dolby Cinema 운영(동종)",
+    "quant": "미확인",
+    "falsifier": "대형 체인이 IMAX 계약 갱신을 하지 않는다"
+   }
+  ]
+ },
+ "ladder": {
+  "exit": {
+   "pe": 20,
+   "net_margin": 0.25,
+   "opm": 0.33,
+   "basis": "출구 P/E 20배는 지금 22.1배보다 낮고 동종 중앙 14.6배보다 높다(반복 매출 비중을 반영). 순이익률 25%·영업이익률 33%는 TTM GAAP 영업이익률 26.8%에 고정비 레버리지가 일부 더해진 값이다(추정)"
+  },
+  "base": {
+   "eps": 2.78,
+   "opm": 0.268,
+   "basis": "TTM 조정 EPS $3.39에서 3Q 세금 환입 $0.63 제외(추정), 영업이익률은 TTM GAAP"
+  },
+  "refs": [
+   {
+    "label": "FY2027 매출 컨센서스($B)",
+    "value": 0.5014
+   },
+   {
+    "label": "FY2028 매출 추정($B)",
+    "value": 0.538
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "시가총액 약 $5.5B — 출구 20배면 순이익 약 $277M, 매출 약 $1.1B. 지금 매출의 2.3배다.",
+    "outlook": "설치 기반 연 5% 성장과 점유 확대만으로는 5년에 닿기 어렵다 — 박스오피스 $2B대가 기준선이 되고 가격 인상이 더해져야 한다"
+   },
+   "3": {
+    "verdict": "경로 미확인",
+    "path": "시가총액 약 $8.3B — 순이익 약 $415M, 매출 약 $1.7B",
+    "outlook": "극장 밖(가정용 Enhanced·VR·차량·라이브) 매출이 의미 있게 커져야 하는데 금액이 공시되지 않았다"
+   },
+   "5": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 $13.8B — 순이익 약 $690M",
+    "outlook": "글로벌 박스오피스 전체 규모($30B대)에 비춰 근거 없음"
+   },
+   "10": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 $27.7B — 순이익 약 $1.4B",
+    "outlook": "근거 없음"
+   }
+  },
+  "summary": "2배는 박스오피스 기준선 상승과 가격 인상이 겹쳐야 하는 조건부이고, 3배 이상은 극장 밖 사업이 숫자로 나오기 전엔 경로가 없다"
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "컨센서스 매출은 FY2026 $489M → FY2027 $501M으로 2%대다 — 2026 흥행 뒤 2027은 평탄하게 본다",
+    "evidence": "Alpha Vantage 추정(12명)"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "스크린 0.8%로 박스오피스 6.7%, 조정 EBITDA 마진 69%(3Q) — 고정비 플랫폼의 수익률",
+    "evidence": "3Q26 어닝콜(2026-11-05)·10-Q https://investors.imax.com/"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "번 돈을 JRSA 장비·극장 지원에 다시 넣어 박스오피스 몫을 사는 구조 — 유동성 $640M",
+    "evidence": "3Q26 어닝콜(2026-11-05)·10-Q https://investors.imax.com/"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "CEO가 1994년부터 회사를 이끌며 스튜디오 관계를 쌓았다. 내부자 보유 약 18%",
+    "evidence": "2026 위임장(DEF 14A)·yfinance 내부자 보유 https://investors.imax.com/"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "3Q EPS가 추정의 두 배, 마진 가이던스 상향 — 다만 2027 추정은 2026보다 낮다",
+    "evidence": "3Q26 어닝콜(2026-11-05)·10-Q https://investors.imax.com/"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배는 순이익 약 $690M이 필요해 경로가 없다",
+    "evidence": "이 리포트의 2·3·5·10배 경로 계산"
+   }
+  },
+  "dissent": {
+   "view": "runway",
+   "why": "흥행 산업이라 해마다 기준선이 흔들리고 컨센서스도 2027 감익을 본다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 글로벌 박스오피스와 IMAX 점유",
+    "조정 EBITDA 마진",
+    "신규 계약·설치 수",
+    "2027 박스오피스 가이던스(2월)"
+   ],
+   "rule": "주가만 빠지고 점유 5% 안팎·마진 45% 이상이면 유지, 2027 가이던스가 2026 실적을 크게 밑돌고 점유가 4% 아래면 논리가 깨진다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "스크린 0.8%, 박스오피스 6.7%",
+    "claim": "3Q26 글로벌 점유 6.7%, 미국 인덱싱 9.3%",
+    "evidence": "2025년 연간 3.8% → 9개월26 4.6%",
+    "variant": "시장은 2026을 The Odyssey 한 편의 예외로 본다 — 그러나 Spider-Man·Resident Evil·Godzilla도 기록을 냈다",
+    "proof": "4Q26·1Q27 점유가 5% 위인지",
+    "source": "3Q26 콜"
+   },
+   {
+    "title": "고정비 레버리지가 숫자로 나왔다",
+    "claim": "매출 +64%에 조정 EBITDA +$69M, 마진 48.6% → 69%",
+    "evidence": "JRSA 추가 매출 이익 전환 거의 100%(콜)",
+    "variant": "FY2027 EPS 추정 $2.27은 마진이 다시 40%대로 돌아간다고 본다",
+    "proof": "2027 조정 EBITDA 마진 가이던스(2월)",
+    "source": "3Q26 콜"
+   },
+   {
+    "title": "2027 라인업은 아직 비어 있다",
+    "claim": "회사도 2027 일정이 100% 차지 않았다고 말했다",
+    "evidence": "Dune 3·Avengers 이월분, Wandering Earth 3, Star Wars 50주년, Frozen 3",
+    "variant": "공매도 21%는 이 공백에 건다",
+    "proof": "2월 가이던스 박스오피스 숫자",
+    "source": "3Q26 콜"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-07-17",
+    "status": "완료",
+    "kind": "생성",
+    "event": "The Odyssey 개봉 — IMAX 역사상 최대 개봉",
+    "reaction": "7월 중 약 +24%"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q26 실적 — 조정 EPS $2.21, EBITDA 마진 69%",
+    "reaction": "11/4 $39.30 → 11/6 $45.11"
+   },
+   {
+    "date": "2026-12-18(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "Avengers: Doomsday·Dune: Part Three 개봉",
+    "check": "연휴 IMAX 박스오피스와 중국 독점 상영 성과",
+    "then": "강하면 4Q 서프라이즈·2027 이월분"
+   },
+   {
+    "date": "2027-02 말(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적과 2027 박스오피스·설치 가이던스",
+    "check": "2027 박스오피스 가이던스가 2026 실적 이상인지",
+    "then": "이상이면 기본~강세, $1.4B 아래면 약세"
+   }
+  ],
+  "trade": {
+   "watch": "11월 고점 $57.73과 11월 말 저점 $45.4 사이 박스권",
+   "confirm": "연휴 박스오피스와 2월 가이던스",
+   "invalid": "2027 가이던스가 $1.4B 아래",
+   "trim": "목표주가 근처는 2027 가이던스 확인이 필요한 자리",
+   "style": "실적·대작 개봉 주간에 크게 움직인다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "점유가 구조적으로 올랐고 고정비 레버리지가 증명됐다",
+    "evidence": [
+     "3Q 점유 6.7%",
+     "조정 EBITDA 마진 69%",
+     "계약 100건+"
+    ],
+    "falsifier": "2027 점유 4% 아래"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "반복 매출 75%의 플랫폼이 극장 체인 배수로 거래될 이유가 없다",
+    "evidence": [
+     "반복 매출 비중 TTM 75%(추정)",
+     "유동성 $640M",
+     "순차입 0.2배"
+    ],
+    "falsifier": "마진 45% 아래"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "2026은 예외일 수 있고 컨센서스도 2027 감익을 본다",
+    "evidence": [
+     "FY2027 EPS $2.27 vs FY2026 세금 제외 약 $2.78",
+     "2027 라인업 미완"
+    ],
+    "falsifier": "2월 가이던스가 2026 이상"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "Fwd 22배는 감익 해에 비싸다",
+    "evidence": [
+     "동종 중앙 14.6배",
+     "공매도 21%"
+    ],
+    "falsifier": "FY2027 EPS 추정이 $2.6 위로"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "흥행 산업의 정점에서 사는 셈이다",
+    "evidence": [
+     "3Q 이익의 큰 몫이 한 편의 영화와 세금 환입"
+    ],
+    "falsifier": "대작 없는 분기에도 마진 50%"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "스크린 0.8%로 박스오피스 6.7%다."
+     },
+     {
+      "seat": "Buy",
+      "text": "반복 매출이 약 75%인 플랫폼이다(추정)."
+     },
+     {
+      "seat": "Neutral",
+      "text": "그 6.7%는 The Odyssey 분기다. 9개월로는 4.6%다."
+     },
+     {
+      "seat": "Sell",
+      "text": "감익 해에 22배다."
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "3Q 이익의 큰 몫은 영화 한 편과 세금 환입이다."
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "반복 매출 75%의 플랫폼에 극장 체인 배수를 대는 건 맞지 않다."
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "마진 69%는 최고 흥행 분기의 숫자다."
+     },
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "점유는 대작이 몰린 분기에 튄다. 연간으로 봐야 한다."
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "반복 매출도 박스오피스에 연동된다. 흥행이 빠지면 같이 빠진다."
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "9개월 점유 4.6%는 The Odyssey 이전 1·2분기도 포함한 숫자다."
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "구조가 달라도 감익 해의 22배는 높다."
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "2월 가이던스가 확인 지점이다.",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "유지한다. 점유와 마진이 확인 지표다."
+     },
+     {
+      "seat": "Neutral",
+      "text": "유지한다."
+     },
+     {
+      "seat": "Sell",
+      "text": "점유 상승은 받아들인다.",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "2027 가이던스를 보기 전까지 낮은 쪽을 유지한다.",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "점유 상승과 고정비 구조는 반박되지 않았다. 2027 공백도 반박되지 않아 최고 등급은 채택하지 않았다",
+   "dissent": "Strong Sell 쪽 — 흥행 정점"
+  }
+ },
+ "leaders": {
+  "as_of": "2026-12-05",
+  "summary": "Richard Gelfond가 오래 CEO를 맡아 스튜디오 관계를 쌓았다. CFO는 Natasha Fernandes. 정계 연결은 확인하지 못했다.",
+  "people": [
+   {
+    "name": "Richard Gelfond",
+    "role": "CEO",
+    "since": "미확인",
+    "profile": "회사 공동 대표를 거쳐 CEO",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://investors.imax.com/"
+   },
+   {
+    "name": "Natasha Fernandes",
+    "role": "CFO",
+    "since": "미확인",
+    "profile": "3Q26 콜에서 재무·자본 배분 답변",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://investors.imax.com/"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "CEO가 직접 스튜디오·감독·중국 이사회와 관계를 관리한다(콜에서 Disney와 Avengers 중국 독점, Netflix 상영 결정, 일본 스튜디오 미팅을 직접 설명)",
+    "strength": 2,
+    "exposure": "미확인",
+    "basis": "콘텐츠 솔루션 매출이 스튜디오 관계에 달려 있으나 연결이 만든 매출을 가를 근거는 없다",
+    "evidence": "3Q26 어닝콜(2026-11-05) https://investors.imax.com/"
+   }
+  ]
+ },
+ "scenario_probs_why": "조정 없음 — 계산값을 그대로 쓴다",
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-12-31",
+   "2024-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     523.492,
+     506.042
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   280.582,
+   265.909
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     45.815,
+     52.815
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     99.447,
+     95.221
+    ],
+    "accum": [
+     67.056,
+     60.097
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 62.446,
+    "amort": 7.516
+   },
+   {
+    "year": 2024,
+    "dep": 65.503,
+    "amort": 5.758
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "da": 14.9,
+    "ppe_net": 245.106,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 16.601,
+    "ppe_net": 240.133,
+    "ppe_gross": 506.042
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 14.913,
+    "ppe_net": 245.073,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 15.896,
+    "ppe_net": 243.672,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 15.606,
+    "ppe_net": 243.836,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 16.031,
+    "ppe_net": 242.91,
+    "ppe_gross": 523.492
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 15.236,
+    "ppe_net": 240.89,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 15.675,
+    "ppe_net": 238.95,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 26.824,
+    "ppe_net": 237.735,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    483.98,
+    377.677
+   ],
+   "ebit": [
+    129.705,
+    69.637
+   ],
+   "acq_amort": [
+    7.516,
+    5.758
+   ],
+   "tax_rate": 0.27,
+   "lease_liab": [
+    null,
+    null,
+    11.304
+   ],
+   "lease_rate": 0.0587,
+   "impairment_cum": 7.0,
+   "capital": {
+    "nwc": [
+     184.249,
+     149.853,
+     151.805
+    ],
+    "ppe": [
+     237.735,
+     243.836,
+     245.106
+    ],
+    "rou": [
+     0.0,
+     0.0,
+     9.393
+    ],
+    "goodwill": [
+     39.027,
+     52.815,
+     52.815
+    ],
+    "intangibles": [
+     28.523,
+     33.467,
+     34.279
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-12-31",
+    "rev": 98.046,
+    "ebit": 7.537,
+    "cogs": 49.199,
+    "capex": 3.176,
+    "da": 13.998,
+    "amort": 1.417,
+    "bal": {
+     "ar": 136.142,
+     "inv": 31.534,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 252.896,
+     "rou": 12.341,
+     "goodwill": 52.815,
+     "intangibles": 32.738,
+     "other": null
+    },
+    "lease": 14.641
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-03-31",
+    "rev": 86.946,
+    "ebit": 11.401,
+    "cogs": 36.895,
+    "capex": 0.364,
+    "da": 13.32,
+    "amort": 1.074,
+    "bal": {
+     "ar": 123.382,
+     "inv": 37.492,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 248.279,
+     "rou": 11.888,
+     "goodwill": 52.815,
+     "intangibles": 33.349,
+     "other": null
+    },
+    "lease": 14.14
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-06-30",
+    "rev": 97.979,
+    "ebit": 14.226,
+    "cogs": 40.092,
+    "capex": 0.645,
+    "da": 13.878,
+    "amort": 1.147,
+    "bal": {
+     "ar": 125.764,
+     "inv": 37.291,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 238.973,
+     "rou": 11.175,
+     "goodwill": 52.815,
+     "intangibles": 33.886,
+     "other": null
+    },
+    "lease": 13.287
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-30",
+    "rev": 103.896,
+    "ebit": 22.032,
+    "cogs": 41.181,
+    "capex": 1.532,
+    "da": 19.279,
+    "amort": 1.107,
+    "bal": {
+     "ar": 135.962,
+     "inv": 45.365,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 238.14,
+     "rou": 10.594,
+     "goodwill": 52.815,
+     "intangibles": 34.343,
+     "other": null
+    },
+    "lease": 12.635
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-31",
+    "rev": 86.018,
+    "ebit": 2.739,
+    "cogs": 42.33,
+    "capex": 3.95,
+    "da": 13.545,
+    "amort": 1.25,
+    "bal": {
+     "ar": 136.259,
+     "inv": 31.584,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 243.299,
+     "rou": 10.599,
+     "goodwill": 52.815,
+     "intangibles": 35.022,
+     "other": null
+    },
+    "lease": 12.702
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-31",
+    "rev": 79.123,
+    "ebit": 12.067,
+    "cogs": 32.234,
+    "capex": 1.104,
+    "da": 15.164,
+    "amort": 1.343,
+    "bal": {
+     "ar": 140.579,
+     "inv": 36.153,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 240.45,
+     "rou": 10.263,
+     "goodwill": 52.815,
+     "intangibles": 34.902,
+     "other": null
+    },
+    "lease": 12.353
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "rev": 88.961,
+    "ebit": 2.872,
+    "cogs": 45.034,
+    "capex": 1.586,
+    "da": 18.838,
+    "amort": 1.321,
+    "bal": {
+     "ar": 121.513,
+     "inv": 37.798,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 237.781,
+     "rou": 9.713,
+     "goodwill": 52.815,
+     "intangibles": 34.856,
+     "other": null
+    },
+    "lease": 11.706
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "rev": 91.452,
+    "ebit": 19.411,
+    "cogs": 40.433,
+    "capex": 1.126,
+    "da": 14.9,
+    "amort": 1.544,
+    "bal": {
+     "ar": 114.193,
+     "inv": 37.612,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 245.106,
+     "rou": 9.393,
+     "goodwill": 52.815,
+     "intangibles": 34.279,
+     "other": null
+    },
+    "lease": 11.304
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 92.672,
+    "ebit": 9.512,
+    "cogs": 44.307,
+    "capex": 4.612,
+    "da": 16.601,
+    "amort": 1.55,
+    "bal": {
+     "ar": 107.669,
+     "inv": 32.84,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 240.133,
+     "rou": 10.019,
+     "goodwill": 52.815,
+     "intangibles": 35.124,
+     "other": null
+    },
+    "lease": 11.861
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "rev": 86.667,
+    "ebit": 16.734,
+    "cogs": 33.491,
+    "capex": 1.645,
+    "da": 14.913,
+    "amort": 1.731,
+    "bal": {
+     "ar": 122.342,
+     "inv": 31.725,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 245.073,
+     "rou": 11.221,
+     "goodwill": 52.815,
+     "intangibles": 35.01,
+     "other": null
+    },
+    "lease": 13.035
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "rev": 91.684,
+    "ebit": 14.346,
+    "cogs": 38.082,
+    "capex": 2.361,
+    "da": 15.896,
+    "amort": 1.809,
+    "bal": {
+     "ar": 126.949,
+     "inv": 36.699,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 243.672,
+     "rou": 11.221,
+     "goodwill": 52.815,
+     "intangibles": 34.332,
+     "other": null
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "rev": 106.654,
+    "ebit": 29.045,
+    "cogs": 39.383,
+    "capex": 2.744,
+    "da": 15.606,
+    "amort": 1.906,
+    "bal": {
+     "ar": 108.418,
+     "inv": 41.435,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 243.836,
+     "rou": 11.221,
+     "goodwill": 52.815,
+     "intangibles": 33.467,
+     "other": null
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 125.207,
+    "ebit": 24.104,
+    "cogs": 53.066,
+    "capex": 1.417,
+    "da": 16.031,
+    "amort": 2.07,
+    "bal": {
+     "ar": 108.079,
+     "inv": 32.505,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 242.91,
+     "rou": 9.3,
+     "goodwill": 45.815,
+     "intangibles": 32.391,
+     "other": null
+    },
+    "lease": 11.065
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "rev": 81.379,
+    "ebit": 9.951,
+    "cogs": 35.568,
+    "capex": 2.132,
+    "da": 15.236,
+    "amort": 2.028,
+    "bal": {
+     "ar": 108.54,
+     "inv": 35.823,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 240.89,
+     "rou": 9.3,
+     "goodwill": 45.815,
+     "intangibles": 30.923,
+     "other": null
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "rev": 102.842,
+    "ebit": 20.774,
+    "cogs": 39.946,
+    "capex": 0.021,
+    "da": 15.675,
+    "amort": 2.164,
+    "bal": {
+     "ar": 114.561,
+     "inv": 39.245,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 238.95,
+     "rou": 9.3,
+     "goodwill": 45.815,
+     "intangibles": 29.74,
+     "other": null
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "rev": 174.552,
+    "ebit": 74.876,
+    "cogs": 48.25,
+    "capex": 1.942,
+    "da": 26.824,
+    "amort": 2.467,
+    "bal": {
+     "ar": 139.042,
+     "inv": 45.207,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 237.735,
+     "rou": null,
+     "goodwill": 39.027,
+     "intangibles": 28.523,
+     "other": null
+    },
+    "lease": null
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2009,
+     3.755
+    ],
+    [
+     2010,
+     6.249
+    ],
+    [
+     2011,
+     7.829
+    ],
+    [
+     2012,
+     11.411
+    ],
+    [
+     2013,
+     14.771
+    ],
+    [
+     2014,
+     16.096
+    ],
+    [
+     2015,
+     12.73
+    ],
+    [
+     2016,
+     16.315
+    ],
+    [
+     2017,
+     20.855
+    ],
+    [
+     2018,
+     13.728
+    ],
+    [
+     2019,
+     5.203
+    ],
+    [
+     2020,
+     5.618
+    ],
+    [
+     2021,
+     6.944
+    ],
+    [
+     2022,
+     5.3
+    ],
+    [
+     2023,
+     10.11
+    ],
+    [
+     2024,
+     5.103
+    ],
+    [
+     2025,
+     5.816
+    ]
+   ],
+   "sga": [
+    [
+     2020,
+     108.485
+    ],
+    [
+     2021,
+     117.322
+    ],
+    [
+     2022,
+     138.043
+    ],
+    [
+     2023,
+     144.406
+    ],
+    [
+     2024,
+     132.701
+    ],
+    [
+     2025,
+     138.455
+    ]
+   ]
+  },
+  "missing": [
+   "기타 영업자산·부채",
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ }
+}

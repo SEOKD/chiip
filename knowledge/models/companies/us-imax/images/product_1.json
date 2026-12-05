@@ -1,0 +1,52 @@
+{
+ "file": "product_1.jpg",
+ "kind": "product",
+ "name": "기술 제품·서비스",
+ "prompt": "A dual laser cinema projector in a projection booth facing a giant screen. Generic unbranded product render of a IMAX laser projection and sound system, plain white background, isometric projection, neutral grayscale with a single accent color #2563EB, soft shadows, clean technical illustration style. No text, no letters, no numbers, no logos, no people. Not photorealistic.",
+ "prompt_ko": "기술 제품·서비스 — 제품·서비스 개념도",
+ "model": "gemini-3.1-flash-image",
+ "size": "1K",
+ "made_at": "2026-12-05T16:11+09:00",
+ "usd": 0.067,
+ "batch": false,
+ "hash": "16815b5f4d124f13",
+ "bom_as_of": null,
+ "bytes": 159914,
+ "convert": "Pillow 없음 — 원본 형식 저장(webp 변환·축소 안 함)",
+ "scope": "company",
+ "view": null,
+ "source": "Gemini API",
+ "check": {
+  "items": [
+   [
+    "메타·해시",
+    1
+   ],
+   [
+    "고정 캡션",
+    1
+   ],
+   [
+    "용량",
+    1
+   ],
+   [
+    "눈 검수(로고·글자·인물·사진 연출)",
+    1
+   ]
+  ],
+  "result": "pass",
+  "pending_visual": false
+ },
+ "approved": null,
+ "attempt": 1,
+ "prompt_extra": "",
+ "visual": {
+  "ok": true,
+  "reason": "",
+  "parts": null,
+  "order_ok": null,
+  "by": "Gemini 비전 자동 검수",
+  "note": "This is an isometric technical illustration of a cinema projection room."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "stem": "20261205_IMAX",
+ "date": "2026-12-05",
+ "ticker": "IMAX",
+ "company": "IMAX",
+ "github": {
+  "md": "https://github.com/SEOKD/chiip/blob/04527e9c2759/outputs/tenbagger/reports/20261205_IMAX.md",
+  "html": "https://github.com/SEOKD/chiip/blob/04527e9c2759/outputs/tenbagger/reports/20261205_IMAX.html",
+  "commit": "04527e9c27599012c4b0bab88fa59e7172fe58d1",
+  "at": "2026-12-05T16:13:20+09:00"
+ },
+ "artifact": {
+  "status": "ok",
+  "url": "https://claude.ai/artifact/8ZJM11vS6JtXxcWpSFuYWu",
+  "at": "2026-12-05T16:13:26+09:00"
+ },
+ "notion": {
+  "status": "ok",
+  "page": "https://www.notion.so/42db5d1e099881599c07d4fa5e70384e",
+  "stock_page": "https://www.notion.so/42db5d1e099881fa8ff1c8412b64fa30",
+  "at": "2026-12-05T16:12:25+09:00"
+ },
+ "telegram": {
+  "sent": true,
+  "notion_ok": true,
+  "at": "2026-12-05T16:13:27+09:00"
+ }
+}

@@ -53,3 +53,4 @@ P-20261108-IND6,2026-11-08,2026-midterm-regulated,데이터센터 송전비 부�
 P-20261108-INQ1,2026-11-08,quarterly-nand-storage-2026Q3,Micron 다음 분기(FQ1 2027) 매출이 컨센서스 $63.1B 이상이다,Micron 실적 보도자료 매출,,2026-12-20,0.55,Industry Quarterly,,,,Chiip,industry_quarterly
 P-20261108-INQ2,2026-11-08,quarterly-nand-storage-2026Q3,삼성전자 4분기 잠정실적 매출이 3분기 195.3조 원 이상이다,삼성전자 잠정실적 공시 매출,,2027-01-10,0.6,Industry Quarterly,,,,Chiip,industry_quarterly
 P-20261108-INQ3,2026-11-08,quarterly-nand-storage-2026Q3,WDC·Seagate 다음 분기 재고 증가율(전분기 대비)이 매출 증가율보다 낮다,10-Q 재무상태표 재고·매출,,2027-02-05,0.55,Industry Quarterly,,,,Chiip,industry_quarterly
+P-20261205-IMAX,2026-12-05,us-imax,IMAX가 2027년 초 발표하는 2027년 글로벌 박스오피스 가이던스(중간값)가 $1.4B 이상이다,회사 4Q26 실적 발표·가이던스,1400000000,2027-03-31,0.6,"기저 0.5 + 2026 가이던스($1.4B)를 '크게 상회'로 올림·2027 라인업(Avengers·Dune 이월분, Wandering Earth 3) +0.15 − 2027 컨센서스 매출이 2026과 평탄(감익) −0.05",,,,Chiip,outputs/tenbagger/reports/20261205_IMAX.json
