@@ -12,8 +12,7 @@ tradingview:
     - {key: US_SMALL, market: america, min: 1000000000, max: 10000000000, exchange: [NYSE, NASDAQ, AMEX]}
     - {key: JP, market: japan, min: 150000000000}
     - {key: KR, market: korea, min: 280000000000}
-    - {key: TW, market: taiwan, min: 30000000000}
-    - {key: HK, market: hongkong, min: 7800000000}
+    # 대만·홍콩은 뺐다(마스터 지시 2026-12-05 "미국, 미국 소형(<10B), 유럽(영국 포함), 일본, 한국만")
     # 유럽은 나라별로 뽑아 합친다. 영국 LSE는 0으로 시작하는 해외 주식 코드를 빼고, 독일은 XETR만
     - {key: EU, market: [uk, germany, france, switzerland, sweden, denmark, norway, netherlands, italy, spain], min: 900000000, min_sek_dkk_nok: 9000000000}
 link: "https://t.me/d_ticker"

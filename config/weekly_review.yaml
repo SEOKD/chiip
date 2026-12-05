@@ -9,8 +9,7 @@ regions:
   - {key: EU, title: "Europe", count: 10}
   - {key: JP, title: "Japan", count: 10}
   - {key: KR, title: "Korea", count: 10}
-  - {key: TW, title: "Taiwan", count: 10}
-  - {key: HK, title: "Hong Kong", count: 10}
+  # 대만·홍콩은 뺐다(마스터 지시 2026-12-05 "미국, 미국 소형(<10B), 유럽(영국 포함), 일본, 한국만")
 limits:
   headline: 60
   bullet: 90
