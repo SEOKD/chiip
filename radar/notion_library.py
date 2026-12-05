@@ -13,6 +13,7 @@ import argparse
 import csv
 import json
 import re
+import time
 import shutil
 import subprocess
 import sys
@@ -279,10 +280,14 @@ def walk(page_id, token, depth=2, sub=None):
         cursor = d.get("next_cursor")
 
 
+DOWNLOAD_SEC = 360
+
+
 def pull(token, rows, cfg, cos, today, limit=40):
     """NOTION_TOKEN 경로(2026-11-04 마스터 지시): 공식 API가 주는 서명 주소(1시간)로 스크립트가 직접 내려받는다 — 모델 복사 없음"""
     have = {r["id"]: r for r in rows}
     new, done, failed = [], 0, []
+    t0 = time.monotonic()   # 내려받기는 DOWNLOAD_SEC 안에서만 — 넘으면 색인만 하고 끝내 결과를 저장한다(2026-12-05 시간 초과로 색인 누락)
     jobs = []
     for root in cfg["roots"]:
         try:
@@ -308,11 +313,11 @@ def pull(token, rows, cfg, cos, today, limit=40):
                        "reference": f"notion-file-block://{bid}/api?name={urllib.parse.quote(name)}"}
                 have[bid] = row
                 new.append(row)
-            if row["status"] in ("new", "failed") and done + len(failed) < limit and url:
+            if row["status"] in ("new", "failed") and done + len(failed) < limit and url and time.monotonic() - t0 < DOWNLOAD_SEC:
                 d, f = put({"files": [{"reference": f"notion-file-block://{bid}/00000000-0000-0000-0000-000000000000?name=x", "url": url}]}, [row], cos)   # put이 블록 id로 행을 찾는다
                 done += d
                 failed += f
-            elif row["kind"] == "pdf" and row["status"] in ("text", "digest") and not (IMG / bid).exists() and done + len(failed) < limit and url:
+            elif row["kind"] == "pdf" and row["status"] in ("text", "digest") and not (IMG / bid).exists() and done + len(failed) < limit and url and time.monotonic() - t0 < DOWNLOAD_SEC:
                 try:   # 이미지 도구 전에 읽은 PDF — 그림만 다시 뽑는다
                     with tempfile.TemporaryDirectory() as tmp:
                         p = Path(tmp) / "doc.pdf"
