@@ -68,3 +68,8 @@
 - 원천: 미국 수입·수출은 USITC DataWeb API(`radar/usitc_dataweb.py monthly`, 토큰 `USITC_DATAWEB_TOKEN` 6개월마다 재발급), 일본 대한국 수출입은 일본 무역통계(trade_hs). 한국 → 미국은 미국의 한국산 수입으로 본다(상대국 통계).
 - 메모리 현물가 보고(`radar/memory_spot.py`) 끝에 한국산 DRAM·플래시 대미 통관액 한 줄을 붙인다(월간 값이라 현물가와 직접 비교하지 않는다).
 - HTS 10단위 나라별 비중 시계열은 `radar/trade_share.py`(Census API).
+
+## 시세·일봉 조회 순서(2026-12-05 마스터 지시 "거기서 먼저 시세 조회하고 안 나오면 TradingView, Fiscal.ai, Easyconomics를 써라")
+- 모든 기능(Pulse·Portfolio·Analysis·Valuation Queue·Industry·Weekly·발굴)은 주가·등락·거래량·일봉을 **먼저** `py radar/market_data.py quote <심볼…>`·`history <심볼> [일수]`로 구한다 — 일봉 캐시(radar/state/bars) → Finnhub·FMP·Polygon·Tiingo·Twelve Data(미국), TWSE·TPEx OpenAPI(대만, 키 없음), 금융위 주식시세정보(한국), EODHD(해외 최후).
+- 거기서 `missing`으로 나온 심볼만 TradingView(get-ohlcv·symbol-data) → Fiscal.ai(company_stock_prices) → Easyconomics(company_price_history) 순으로 채운다. TradingView get-ohlcv는 훅(tv_budget.py)이 market_data가 최근 60분 안에 못 구한 심볼만 통과시킨다.
+- 선행 멀티플·컨센서스·스크리너·기술 지표처럼 키 API에 없는 값은 지금처럼 TradingView·Fiscal.ai·Easyconomics를 쓴다.

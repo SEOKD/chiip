@@ -458,6 +458,17 @@ def history(sym, days=60, env=None, fns=None, cache=True):
     return [], None, why
 
 
+def _miss(syms):
+    """못 구한 심볼 기록 — TradingView get-ohlcv 훅(tv_budget.py)이 이 기록이 있을 때만 통과시킨다"""
+    if not syms:
+        return
+    m = common.load_state("market_data_miss", {}) or {}
+    now = datetime.now(timezone(timedelta(hours=9))).isoformat()
+    for s in syms:
+        m[s] = now
+    common.save_state("market_data_miss", dict(sorted(m.items(), key=lambda kv: kv[1])[-300:]))
+
+
 def connectors(now=None):
     """커넥터 상태 — TradingView(훅 예산 상태), Fiscal.ai·Easyconomics(channel_down), 키 API 사용량"""
     now = now or common.now_kst()
@@ -508,10 +519,13 @@ def main(argv):
         return 0
     if argv[0] == "quote":
         q, why = quote(argv[1:])
+        _miss([s for s in argv[1:] if s not in q])
         print(json.dumps({"quotes": q, "missing": [s for s in argv[1:] if s not in q], "why": why}, ensure_ascii=False, indent=1))
         return 0 if q else 2
     if argv[0] == "history":
         rows, src, why = history(argv[1], int(argv[2]) if len(argv) > 2 else 60)
+        if not rows:
+            _miss([argv[1]])
         print(json.dumps({"symbol": argv[1], "src": src, "rows": rows, "why": why}, ensure_ascii=False))
         return 0 if rows else 2
     raise SystemExit(__doc__)

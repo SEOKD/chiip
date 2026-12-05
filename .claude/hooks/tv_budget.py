@@ -134,6 +134,20 @@ def main(mode):
             st["cache_hits"] = st.get("cache_hits", 0) + 1
             save(st)
             return deny(f"TradingView 같은 조회 캐시 있음({ttl_min(c, tool):.0f}분 이내) — 다시 부르지 말고 Read로 {hit} 의 response를 읽어 쓴다(예산 절약, config/tv_budget.yaml cache_ttl_min)")
+        # 시세·일봉은 키 API 먼저(2026-12-05 마스터 지시 "거기서 먼저 시세 조회하고 안 나오면 TradingView, Fiscal.ai, Easyconomics를 써라"):
+        # get-ohlcv는 radar/market_data.py가 최근 60분 안에 그 심볼을 못 구했다고 적어 둔 경우에만 통과
+        if tool.endswith("mcp-tv-get-ohlcv"):
+            args = inp.get("tool_input") or {}
+            sym = str(args.get("symbol") or args.get("ticker") or "").upper()
+            try:
+                miss = json.loads((ROOT / "radar" / "state" / "market_data_miss.json").read_text(encoding="utf-8"))
+            except Exception:
+                miss = {}
+            t = next((v for k, v in miss.items() if k.upper() == sym or k.upper().split(":")[-1] == sym.split(":")[-1]), None)
+            if not (t and now - datetime.fromisoformat(t) < timedelta(minutes=60)):
+                st["denied"] = st.get("denied", 0) + 1
+                save(st)
+                return deny(f"일봉은 키 API·캐시 먼저 — py radar/market_data.py history {sym or '<심볼>'} [일수]를 돌리고, 거기서 못 구했을 때만(60분 안) TradingView get-ohlcv를 다시 부른다(마스터 지시 2026-12-05)")
         bu = st.get("blocked_until")
         if bu and now < datetime.fromisoformat(bu):
             st["denied"] = st.get("denied", 0) + 1
