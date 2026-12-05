@@ -2,12 +2,12 @@
  "id": "us-acmr",
  "name": "ACM Research",
  "ticker": "ACMR",
- "as_of": "2026-11-12",
+ "as_of": "2026-12-04",
  "unit": "B$",
  "consensus": {
   "eps_history": {
    "basis": "adjusted",
-   "updated_at": "2026-11-07T09:01:47.000Z",
+   "updated_at": "2026-11-18T10:01:03.000Z",
    "source": "Fiscal.ai company_analyst_estimates history(Zacks). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
    "rows": [
     [
@@ -459,6 +459,13 @@
      1
     ],
     [
+     "Q",
+     "2026-12-31",
+     "2026-11-17",
+     0.6,
+     1
+    ],
+    [
      "A",
      "2026-12-31",
      "2026-03-06",
@@ -477,6 +484,13 @@
      "2026-12-31",
      "2026-08-17",
      2.05,
+     1
+    ],
+    [
+     "A",
+     "2026-12-31",
+     "2026-11-17",
+     2.13,
      1
     ],
     [
@@ -502,6 +516,13 @@
     ],
     [
      "Q",
+     "2027-03-31",
+     "2026-11-17",
+     0.44,
+     1
+    ],
+    [
+     "Q",
      "2027-06-30",
      null,
      0.54,
@@ -519,6 +540,13 @@
      "2027-06-30",
      "2026-08-17",
      0.58,
+     1
+    ],
+    [
+     "Q",
+     "2027-06-30",
+     "2026-11-17",
+     0.52,
      1
     ],
     [
@@ -544,6 +572,13 @@
     ],
     [
      "Q",
+     "2027-09-30",
+     "2026-11-17",
+     0.68,
+     1
+    ],
+    [
+     "Q",
      "2027-12-31",
      null,
      0.72,
@@ -561,6 +596,13 @@
      "2027-12-31",
      "2026-08-17",
      0.81,
+     1
+    ],
+    [
+     "Q",
+     "2027-12-31",
+     "2026-11-17",
+     0.75,
      1
     ],
     [
@@ -582,6 +624,13 @@
      "2027-12-31",
      "2026-08-17",
      2.65,
+     1
+    ],
+    [
+     "A",
+     "2027-12-31",
+     "2026-11-17",
+     2.4,
      1
     ]
    ]
@@ -800,43 +849,43 @@
   ],
   "rev": {
    "FY2026": 1.26,
-   "FY2027": 1.72,
-   "FY2028": 2.15
+   "FY2027": 1.7,
+   "FY2028": 2.07
   },
   "rev_basis": "gaap",
   "margin_basis": "non_gaap",
   "ebit_margin": {
-   "FY2026": 0.185,
-   "FY2027": 0.195,
-   "FY2028": 0.205
+   "FY2026": 0.184,
+   "FY2027": 0.187,
+   "FY2028": 0.195
   },
   "ebitda": {
    "FY2026": 0.206,
-   "FY2027": 0.217,
-   "FY2028": 0.227
+   "FY2027": 0.208,
+   "FY2028": 0.217
   },
   "rev_low": {
-   "FY2027": 1.42,
+   "FY2027": 1.45,
    "FY2028": 1.6
   },
   "rev_high": {
-   "FY2027": 2.05,
-   "FY2028": 2.7
+   "FY2027": 1.95,
+   "FY2028": 2.55
   },
   "n_analysts": 3,
   "revisions_90d": {
-   "rev": 0.09,
-   "eps": 0.075
+   "rev": 0.032,
+   "eps": -0.094
   },
   "quarters_est": {
    "2026Q1": 0.231263,
    "2026Q2": 0.292919,
    "2026Q3": 0.367687,
-   "2026Q4": 0.368,
-   "2027Q1": 0.385,
-   "2027Q2": 0.42,
-   "2027Q3": 0.445,
-   "2027Q4": 0.47
+   "2026Q4": 0.368131,
+   "2027Q1": 0.355,
+   "2027Q2": 0.41,
+   "2027Q3": 0.44,
+   "2027Q4": 0.495
   },
   "quarters_act": {
    "2025Q4": 0.24443,
@@ -846,26 +895,26 @@
   },
   "eps_quarters_est": {
    "2026Q4": 0.6,
-   "2027Q1": 0.6,
-   "2027Q2": 0.69,
-   "2027Q3": 0.75,
-   "2027Q4": 0.81
+   "2027Q1": 0.56,
+   "2027Q2": 0.67,
+   "2027Q3": 0.72,
+   "2027Q4": 0.83
   },
   "eps_year": {
    "FY2026": [
-    2.05,
-    2.1
+    2.1,
+    2.13
    ],
    "FY2027": [
-    2.65,
-    2.85
+    2.4,
+    2.78
    ],
    "FY2028": [
-    3.8,
-    3.8
+    3.55,
+    3.55
    ]
   },
-  "note": "Fiscal 자체 추정(agentic consensus 11/6·가이던스 계산) 1순위. Zacks 매출 3명·EPS 1명(8/17 이후 EPS 변경 없음). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+  "note": "Fiscal 자체 추정(agentic consensus 2026-11-25·가이던스 계산) 1순위 — FY2027 매출 $1.70B(11/6 $1.72B)·EPS $2.78(11/6 $2.85). Zacks 매출 3명·EPS 1명: 3Q 뒤(11/17) FY2027 EPS 2.65 → 2.40, FY2027 매출 $1.53B → $1.58B. revisions_90d = Zacks FY2027(매출 9/23 → 11/6, EPS 8/17 → 11/17, EPS 표본 1명). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
   "ratings": {
    "strong_buy": 7,
    "buy": 0,
@@ -883,9 +932,9 @@
   "target_high": 159,
   "revisions": {
    "from_date": "2026-08-17",
-   "to_date": "2026-11-06",
+   "to_date": "2026-11-17",
    "from_label": "2Q 실적 직후",
-   "source": "2Q 뒤(8/17, Zacks 1명) → 3Q 뒤(11/6, Fiscal 추정), 같은 분기끼리. 출처가 달라 방향만 본다. Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+   "source": "2Q 뒤(8/17) → 3Q 뒤(11/17), 같은 원천(Zacks, 애널리스트 1명)·같은 분기끼리. Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
    "rows": [
     {
      "period": "2026Q4",
@@ -897,66 +946,712 @@
      "period": "2027Q1",
      "metric": "EPS",
      "from": 0.52,
-     "to": 0.6
+     "to": 0.44
     },
     {
      "period": "2027Q2",
      "metric": "EPS",
      "from": 0.58,
-     "to": 0.69
+     "to": 0.52
     },
     {
      "period": "2027Q3",
      "metric": "EPS",
      "from": 0.75,
-     "to": 0.75
+     "to": 0.68
     },
     {
      "period": "2027Q4",
      "metric": "EPS",
      "from": 0.81,
-     "to": 0.81
+     "to": 0.75
     },
     {
      "period": "FY2027",
      "metric": "EPS",
      "from": 2.65,
-     "to": 2.85
+     "to": 2.4
     }
    ]
   },
   "price_window": {
    "from": 78.98,
-   "to": 49.88,
-   "note": "8/6 종가(2Q 실적 전날) → 11/12 종가"
+   "to": 41.62,
+   "note": "8/6 종가(2Q 실적 전날) → 12/4 종가"
+  },
+  "revision_breadth": {
+   "as_of": "2026-12-02",
+   "source": "Fiscal.ai company_analyst_estimates history(Zacks). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+   "rows": [
+    [
+     "analyst_eps",
+     "A",
+     "2026-12-31",
+     "2026-08-17",
+     2.05,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2026-12-31",
+     "2026-08-14",
+     1167193000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2027-12-31",
+     "2026-08-17",
+     1531560000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2028-12-31",
+     "2026-08-12",
+     1857410000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2029-12-31",
+     "2025-05-12",
+     1651000000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2026-12-31",
+     "2026-08-17",
+     337015000,
+     4
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2030-12-31",
+     "2025-05-12",
+     1801000000,
+     1
+    ],
+    [
+     "analyst_ebit",
+     "A",
+     "2026-12-31",
+     "2026-08-14",
+     188935000,
+     2
+    ],
+    [
+     "analyst_ebitda",
+     "A",
+     "2026-12-31",
+     "2026-08-11",
+     184795600,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2026-12-31",
+     "2026-08-17",
+     0.57,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-03-31",
+     "2026-08-17",
+     313130000,
+     4
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-06-30",
+     "2026-08-17",
+     350910000,
+     4
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-09-30",
+     "2026-08-17",
+     396547000,
+     4
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-12-31",
+     "2026-08-17",
+     428085000,
+     4
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2026-12-31",
+     "2026-08-14",
+     51833330,
+     3
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-03-31",
+     "2026-08-14",
+     42106670,
+     3
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-06-30",
+     "2026-08-14",
+     61020000,
+     3
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-09-30",
+     null,
+     81400000,
+     2
+    ],
+    [
+     "analyst_ebit",
+     "A",
+     "2027-12-31",
+     "2026-08-14",
+     303920000,
+     2
+    ],
+    [
+     "analyst_ebitda",
+     "Q",
+     "2026-12-31",
+     null,
+     50000000,
+     1
+    ],
+    [
+     "analyst_ebitda",
+     "Q",
+     "2027-03-31",
+     null,
+     32000000,
+     1
+    ],
+    [
+     "analyst_ebitda",
+     "Q",
+     "2027-06-30",
+     null,
+     47000000,
+     1
+    ],
+    [
+     "analyst_ebitda",
+     "A",
+     "2027-12-31",
+     "2026-08-11",
+     294155200,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2027-03-31",
+     "2026-08-17",
+     0.52,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2027-06-30",
+     "2026-08-17",
+     0.58,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2027-09-30",
+     "2026-08-17",
+     0.75,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2027-12-31",
+     "2026-08-17",
+     0.81,
+     1
+    ],
+    [
+     "analyst_eps",
+     "A",
+     "2027-12-31",
+     "2026-08-17",
+     2.65,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2028-03-31",
+     "2026-08-12",
+     404010000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2028-06-30",
+     "2026-08-12",
+     450410000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2028-09-30",
+     "2026-08-12",
+     487490000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2028-12-31",
+     "2026-08-12",
+     515500000,
+     1
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2026-12-31",
+     "2026-09-02",
+     55750000,
+     2
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-03-31",
+     "2026-09-02",
+     50160000,
+     2
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-03-31",
+     "2026-09-18",
+     47660000,
+     2
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-06-30",
+     "2026-09-02",
+     71030000,
+     2
+    ],
+    [
+     "analyst_ebit",
+     "Q",
+     "2027-06-30",
+     "2026-09-18",
+     68530000,
+     2
+    ],
+    [
+     "analyst_ebit",
+     "A",
+     "2027-12-31",
+     "2026-09-18",
+     293920000,
+     2
+    ],
+    [
+     "analyst_ebitda",
+     "A",
+     "2026-12-31",
+     "2026-09-18",
+     184800000,
+     1
+    ],
+    [
+     "analyst_ebitda",
+     "A",
+     "2027-12-31",
+     "2026-09-18",
+     274160000,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2026-12-31",
+     "2026-11-17",
+     0.6,
+     1
+    ],
+    [
+     "analyst_eps",
+     "A",
+     "2026-12-31",
+     "2026-11-17",
+     2.13,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2027-03-31",
+     "2026-11-17",
+     0.44,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2027-06-30",
+     "2026-11-17",
+     0.52,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2027-09-30",
+     "2026-11-17",
+     0.68,
+     1
+    ],
+    [
+     "analyst_eps",
+     "Q",
+     "2027-12-31",
+     "2026-11-17",
+     0.75,
+     1
+    ],
+    [
+     "analyst_eps",
+     "A",
+     "2027-12-31",
+     "2026-11-17",
+     2.4,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2026-12-31",
+     "2026-09-21",
+     334356000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2026-12-31",
+     "2026-09-22",
+     334360000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2026-12-31",
+     "2026-09-23",
+     337015000,
+     4
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2026-12-31",
+     "2026-11-02",
+     341353000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2026-12-31",
+     "2026-11-06",
+     353786000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2026-12-31",
+     "2026-09-21",
+     1165040000,
+     2
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2026-12-31",
+     "2026-09-22",
+     1165040000,
+     2
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2026-12-31",
+     "2026-09-23",
+     1167193000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2026-12-31",
+     "2026-11-05",
+     1260000000,
+     1
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-03-31",
+     "2026-09-21",
+     309036000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-03-31",
+     "2026-09-22",
+     309040000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-03-31",
+     "2026-09-23",
+     313130000,
+     4
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-03-31",
+     "2026-11-02",
+     321173000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-03-31",
+     "2026-11-06",
+     333606000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-06-30",
+     "2026-09-21",
+     344406000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-06-30",
+     "2026-09-22",
+     344410000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-06-30",
+     "2026-09-23",
+     350910000,
+     4
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-06-30",
+     "2026-11-02",
+     359880000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-06-30",
+     "2026-11-06",
+     372313000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-09-30",
+     "2026-09-21",
+     393073000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-09-30",
+     "2026-09-22",
+     393070000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-09-30",
+     "2026-09-23",
+     396547000,
+     4
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-09-30",
+     "2026-11-02",
+     405396000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-09-30",
+     "2026-11-06",
+     417830000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-12-31",
+     "2026-09-21",
+     424400000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-12-31",
+     "2026-09-22",
+     424400000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-12-31",
+     "2026-09-23",
+     428085000,
+     4
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-12-31",
+     "2026-11-02",
+     445113000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "Q",
+     "2027-12-31",
+     "2026-11-06",
+     457546000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2027-12-31",
+     "2026-09-21",
+     1526370000,
+     2
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2027-12-31",
+     "2026-09-22",
+     1526370000,
+     2
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2027-12-31",
+     "2026-09-23",
+     1531560000,
+     3
+    ],
+    [
+     "analyst_revenue",
+     "A",
+     "2027-12-31",
+     "2026-11-06",
+     1581293000,
+     3
+    ]
+   ]
   }
  },
  "multiples_now": {
-  "pe_fwd": 18.89,
-  "ev_ebitda_fwd": 9.26,
-  "pe_fwd2": 13.06,
-  "ev_ebitda_fwd2": 6.71,
-  "pe_fwd3": 10.38,
-  "ev_ebitda_fwd3": 5.4
+  "pe_fwd": 16.32,
+  "ev_ebitda_fwd": 8.09,
+  "pe_fwd2": 11.44,
+  "ev_ebitda_fwd2": 5.85,
+  "pe_fwd3": 9.62,
+  "ev_ebitda_fwd3": 4.95
  },
  "forward": {
-  "as_of": "2026-11-12",
+  "as_of": "2026-12-04",
   "ntm": {
-   "eps": 2.6399999999999997,
-   "ebitda": 355593000,
-   "ebit": 310447000,
-   "revenue": 1618131000,
+   "eps": 2.55,
+   "ebitda": 334193000,
+   "ebit": 289447000,
+   "revenue": 1573131000,
    "rev_ttm": 1136299000
   },
   "horizons": {
    "2": {
-    "eps": 3.8172620000000004,
-    "ebitda": 490964910,
+    "eps": 3.638689,
+    "ebitda": 462359203,
     "ext": 0
    },
    "3": {
-    "eps": 4.802421666666667,
-    "ebitda": 610117750.3758389,
+    "eps": 4.327947233812949,
+    "ebitda": 546639783.8644068,
     "ext": 3
    }
   },
@@ -968,14 +1663,10 @@
    "pe_fwd": "fiscal",
    "ev_ebitda_fwd": "fiscal"
   },
-  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com · 2026-12-05: 추정은 12/1 수집분, 가격만 12/4 종가로 다시 나눔(Fiscal.ai 주간 한도)"
  },
  "history": {
   "pe_fwd": [
-   {
-    "date": "2023-11-30",
-    "value": 22.19
-   },
    {
     "date": "2023-12-29",
     "value": 26.05
@@ -1115,6 +1806,10 @@
    {
     "date": "2026-10-30",
     "value": 18.79
+   },
+   {
+    "date": "2026-11-30",
+    "value": 20.37
    }
   ],
   "ev_ebitda_fwd": [
@@ -1241,6 +1936,18 @@
    {
     "date": "2026-08-31",
     "value": 22.5
+   },
+   {
+    "date": "2026-09-30",
+    "value": 18.05
+   },
+   {
+    "date": "2026-10-30",
+    "value": 7.98
+   },
+   {
+    "date": "2026-11-30",
+    "value": 8.26
    }
   ]
  },
@@ -1252,12 +1959,12 @@
  "main_metric": "eps",
  "main_metric_why": "회사와 애널리스트가 조정 EPS(소수지분 귀속분 제외)로 말한다. ACM 상하이 지분 26.8%가 소수지분이라 EBITDA보다 지배주주 EPS가 주주 몫을 바로 잰다",
  "profile": {
-  "price": 49.88,
+  "price": 41.62,
   "shares_basic": 0.0699,
   "shares_date": "2026-09-30",
   "cash": 1.3437,
   "debt": 0.3507,
-  "source": "가격 = 11/12 종가(TradingView). 주식 = Fiscal 3Q 재무 기준 69.9M(A·B주). 현금 = 현금 $906.4M + 단기투자 $437.2M(9/30, 정기예금 $370.3M 포함). 차입 = 단기 $130.7M + 장기 $212.4M(유동 $64.1M 포함, 10-Q Note 7·9) + 리스 $7.6M = $350.7M. 회사 기준 순현금 약 $0.9B(리스 제외). 미국 현금 $337.9M, 나머지는 중국·홍콩"
+  "source": "가격 = 12/4 종가(TradingView). 주식 = Fiscal 3Q 재무 기준 69.9M(A·B주). 현금 = 현금 $906.4M + 단기투자 $437.2M(9/30, 정기예금 $370.3M 포함). 차입 = 단기 $130.7M + 장기 $212.4M(유동 $64.1M 포함, 10-Q Note 7·9) + 리스 $7.6M = $350.7M. 회사 기준 순현금 약 $0.9B(리스 제외). 미국 현금 $337.9M, 나머지는 중국·홍콩"
  },
  "dilution": {
   "potential_total": 0.0039,
@@ -1277,7 +1984,9 @@
   "da_ttm": 0.026,
   "sbc_ttm": 0.031,
   "basis": "GAAP",
-  "note": "TTM = 4Q25~3Q26. 매출 244.4+231.3+292.9+367.7. GAAP 영업이익 23.0+36.2+49.7+55.5. 조정 EBIT 29.5+41.8+56.3+66.2 = $193.8M. CAPEX = 9M26 $112.5M + 4Q25 약 $13.8M. D&A·SBC TTM은 3Q 값(7.0·10.7)과 직전 TTM으로 근사. 투하자본 = 자기자본(소수지분 포함) 2.468 + 차입 0.343 + 리스 0.008 − 현금·단기투자 1.344"
+  "note": "TTM = 4Q25~3Q26. 매출 244.4+231.3+292.9+367.7. GAAP 영업이익 23.0+36.2+49.7+55.5. 조정 EBIT 29.5+41.8+56.3+66.2 = $193.8M. CAPEX = 9M26 $112.5M + 4Q25 약 $13.8M. D&A·SBC TTM은 3Q 값(7.0·10.7)과 직전 TTM으로 근사. 투하자본 = 자기자본(소수지분 포함) 2.468 + 차입 0.343 + 리스 0.008 − 현금·단기투자 1.344. R&D TTM = 최근 4개 분기 합(손익계산서). 인수 지출 없음",
+  "rnd_ttm": 0.1742,
+  "acq_ttm": 0.0
  },
  "sbc_pct_rev": 0.027,
  "sbc_why": "TTM SBC $26.2M ÷ 매출 $1,037.8M",
@@ -1334,7 +2043,11 @@
    "310×310mm 패널 수평 도금 장비 아시아 고객 출하(10월)",
    "린강 둘째 동 4Q 가동 시작, 생산 면적 2배",
    "4Q 출하 3Q보다 증가, 2027 출하도 성장 계획",
-   "중국 밖 10% 고객 문턱 약 $120M — 1월에 2027 가이던스"
+   "중국 밖 10% 고객 문턱 약 $120M — 1월에 2027 가이던스",
+   "ACM 상하이 11/16 콜(8-K 11/24): 리드타임 약 7~8개월, 첫 동 거의 풀가동, 중국 세정 점유율 장기 목표 60%, 황산 70% 재활용 SPM 신형",
+   "(UBS 12-02 콘퍼런스) 장기 매출 목표 $4B = 중국 본토 $2.5B + 해외 $1.5B",
+   "(UBS 12-02 콘퍼런스) MATCH Act(미 의회 장비 수출통제 법안, 발의 단계): 영향 예측 어렵다, 고객이 필요한 장비를 다 못 구하면 중국 투자 총액이 줄 수 있다",
+   "(UBS 12-02 콘퍼런스) 해외 설치 장비는 연말 20대(3Q 콜은 20대 초과 예상), SPM은 아직 의미 있는 매출 없음, 퍼니스는 2027 기여"
   ],
   "dropped_topics": [
    "2Q의 'H주 홍콩 상장' 진행 상황 언급이 없다",
@@ -1346,7 +2059,8 @@
    "재고 $851M(12월 말 $703M)",
    "매출채권 $705M, 3Q 증가 $196M",
    "단기투자 미실현 손실 $39.1M으로 GAAP EPS $0.02",
-   "엔티티 리스트(ACM 상하이·ACM 코리아)"
+   "엔티티 리스트(ACM 상하이·ACM 코리아)",
+   "(UBS 12-02 콘퍼런스) 중국 WFE는 2026·2027년 이후 안정 전망 — 중국 사이클이 해외보다 늦을 수 있다"
   ],
   "qa_focus": [
    "Roth: 신제품·해외 고객 믹스, 공급망 제약, 린강 둘째 동 일정",
@@ -1426,30 +2140,36 @@
     "confidence": 0.5,
     "source": "3Q 보도자료·콜"
    }
-  ]
+  ],
+  "script": {
+   "kind": "전문",
+   "source": "https://fiscal.ai/company/NasdaqGM-ACMR",
+   "date": "2026-11-05",
+   "via": "fiscal"
+  }
  },
  "peers_basis": "ntm",
- "peers_source": "Fiscal.ai 추정·재무상태표(동종 = 세정·도금 경쟁 Lam·AMAT, 소형 장비 ONTO·CAMT·KLIC). Naura·SCREEN·TEL은 키 없음. Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+ "peers_source": "Fiscal.ai 추정·재무상태표(동종 = 세정·도금 경쟁 Lam·AMAT, 소형 장비 ONTO·CAMT·KLIC). Naura·SCREEN·TEL은 키 없음. Data provided by Zacks Investment Research, Inc., www.zacksdata.com · 2026-12-05: 동종 배수는 12/1 수집값에 12/1 → 12/4 종가 비율을 곱해 갱신(Fiscal.ai 주간 한도, 추정치 재조회 못 함)",
  "peers": [
   {
    "ticker": "LRCX",
    "key": "NASDAQ_LRCX",
    "rev": 26.128,
    "ebit_margin": 0.374,
-   "mcap": 292.57,
-   "pb": 21.04,
-   "ev_sales": 11.06,
+   "mcap": 277.54,
+   "pb": 19.96,
+   "ev_sales": 10.48,
    "growth": 0.415,
    "debt": 3.735,
    "cash": 7.437,
    "goodwill": 0.0,
    "intangibles": 0.0,
-   "pe_fwd": 22.96,
-   "ev_ebitda_fwd": 18.35,
-   "pe_fwd2": 19.75,
-   "ev_ebitda_fwd2": 15.58,
-   "pe_fwd3": 19.18,
-   "ev_ebitda_fwd3": 15.29,
+   "pe_fwd": 19.3,
+   "ev_ebitda_fwd": 15.39,
+   "pe_fwd2": 16.6,
+   "ev_ebitda_fwd2": 13.06,
+   "pe_fwd3": 16.13,
+   "ev_ebitda_fwd3": 12.82,
    "ntm_ebit_margin": 0.3993,
    "ntm_growth": 0.4154,
    "hist_q": [
@@ -1473,29 +2193,30 @@
      "pe_fwd": 33.59,
      "ev_ebitda_fwd": 27.25
     }
-   ]
+   ],
+   "px_note": "배수는 12/1 수집값 × (12/4 종가 196.50 ÷ 12/1 종가 207.14) — 추정 그대로, 가격만 갱신"
   },
   {
    "ticker": "AMAT",
    "key": "NASDAQ_AMAT",
    "rev": 30.837,
    "ebit_margin": 0.314,
-   "mcap": 305.61,
-   "pb": 11.93,
-   "ev_sales": 9.82,
+   "mcap": 284.42,
+   "pb": 11.1,
+   "ev_sales": 9.13,
    "growth": 0.45,
    "debt": 6.544,
    "cash": 9.233,
    "goodwill": 3.873,
    "intangibles": 0.315,
-   "pe_fwd": 20.7,
-   "ev_ebitda_fwd": 17.25,
-   "pe_fwd2": 17.97,
-   "ev_ebitda_fwd2": 15.11,
-   "pe_fwd3": 16.42,
-   "ev_ebitda_fwd3": 14.01,
-   "ntm_ebit_margin": 0.3623,
-   "ntm_growth": 0.3354,
+   "pe_fwd": 17.06,
+   "ev_ebitda_fwd": 14.26,
+   "pe_fwd2": 13.75,
+   "ev_ebitda_fwd2": 11.5,
+   "pe_fwd3": 11.95,
+   "ev_ebitda_fwd3": 10.14,
+   "ntm_ebit_margin": 0.364,
+   "ntm_growth": 0.3557,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1517,27 +2238,28 @@
      "pe_fwd": 29.47,
      "ev_ebitda_fwd": 24.66
     }
-   ]
+   ],
+   "px_note": "배수는 12/1 수집값 × (12/4 종가 321.60 ÷ 12/1 종가 345.56) — 추정 그대로, 가격만 갱신"
   },
   {
    "ticker": "ONTO",
    "key": "NYSE_ONTO",
    "rev": 1.12,
    "ebit_margin": 0.262,
-   "mcap": 9.57,
-   "pb": 4.98,
-   "ev_sales": 8.18,
+   "mcap": 9.14,
+   "pb": 4.75,
+   "ev_sales": 7.79,
    "growth": 0.519,
    "debt": 1.472,
    "cash": 1.882,
    "goodwill": 0.643,
    "intangibles": 0.259,
-   "pe_fwd": 16.8,
-   "ev_ebitda_fwd": 16.38,
-   "pe_fwd2": 14.26,
-   "ev_ebitda_fwd2": 13.85,
-   "pe_fwd3": 12.02,
-   "ev_ebitda_fwd3": 12.03,
+   "pe_fwd": 15.13,
+   "ev_ebitda_fwd": 14.74,
+   "pe_fwd2": 12.84,
+   "ev_ebitda_fwd2": 12.46,
+   "pe_fwd3": 10.83,
+   "ev_ebitda_fwd3": 10.82,
    "ntm_ebit_margin": 0.3537,
    "ntm_growth": 0.5172,
    "hist_q": [
@@ -1561,27 +2283,28 @@
      "pe_fwd": 28,
      "ev_ebitda_fwd": 22.34
     }
-   ]
+   ],
+   "px_note": "배수는 12/1 수집값 × (12/4 종가 188.83 ÷ 12/1 종가 197.77) — 추정 그대로, 가격만 갱신"
   },
   {
    "ticker": "CAMT",
    "key": "NASDAQ_CAMT",
    "rev": 0.509,
    "ebit_margin": 0.278,
-   "mcap": 5.1,
-   "pb": 7.19,
-   "ev_sales": 9.75,
+   "mcap": 4.63,
+   "pb": 6.53,
+   "ev_sales": 8.83,
    "growth": 0.442,
    "debt": 0.488,
    "cash": 0.63,
    "goodwill": 0.113,
    "intangibles": 0.017,
-   "pe_fwd": 22.1,
-   "ev_ebitda_fwd": 21.39,
-   "pe_fwd2": 17.65,
-   "ev_ebitda_fwd2": 16.86,
-   "pe_fwd3": 14.52,
-   "ev_ebitda_fwd3": 13.78,
+   "pe_fwd": 20.8,
+   "ev_ebitda_fwd": 20.09,
+   "pe_fwd2": 16.61,
+   "ev_ebitda_fwd2": 15.83,
+   "pe_fwd3": 13.66,
+   "ev_ebitda_fwd3": 12.95,
    "ntm_ebit_margin": 0.3113,
    "ntm_growth": 0.4427,
    "hist_q": [
@@ -1605,29 +2328,30 @@
      "pe_fwd": 32.45,
      "ev_ebitda_fwd": 27.81
     }
-   ]
+   ],
+   "px_note": "배수는 12/1 수집값 × (12/4 종가 99.21 ÷ 12/1 종가 109.27) — 추정 그대로, 가격만 갱신"
   },
   {
    "ticker": "KLIC",
    "key": "NASDAQ_KLIC",
    "rev": 0.95,
    "ebit_margin": 0.155,
-   "mcap": 3.73,
-   "pb": 4.09,
-   "ev_sales": 3.42,
+   "mcap": 3.5,
+   "pb": 3.84,
+   "ev_sales": 3.18,
    "growth": 0.594,
    "debt": 0.0,
    "cash": 0.517,
    "goodwill": 0.07,
    "intangibles": 0.005,
-   "pe_fwd": 11.79,
-   "ev_ebitda_fwd": 8.19,
+   "pe_fwd": 8.88,
+   "ev_ebitda_fwd": 6.33,
    "pe_fwd2": null,
-   "ev_ebitda_fwd2": 11.17,
+   "ev_ebitda_fwd2": 7.99,
    "pe_fwd3": null,
-   "ev_ebitda_fwd3": 16.11,
-   "ntm_ebit_margin": 0.2416,
-   "ntm_growth": 0.6123,
+   "ev_ebitda_fwd3": 7.82,
+   "ntm_ebit_margin": 0.2767,
+   "ntm_growth": 0.3991,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1646,16 +2370,17 @@
     },
     {
      "date": "2026-09-30",
-     "pe_fwd": 19.64,
+     "pe_fwd": 17.9,
      "ev_ebitda_fwd": null
     }
-   ]
+   ],
+   "px_note": "배수는 12/1 수집값 × (12/4 종가 60.39 ÷ 12/1 종가 64.30) — 추정 그대로, 가격만 갱신"
   }
  ],
  "scenario_probs": {
-  "bear": 0.25,
-  "base": 0.5,
-  "bull": 0.25
+  "bear": 0.45,
+  "base": 0.25,
+  "bull": 0.3
  },
  "overrides": {
   "s2c": 1.1,
@@ -1748,6 +2473,31 @@
   {
    "date": "2026-11-11",
    "tag": "하루 +7.7%, 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-17",
+   "tag": "CEO 이틀간 장내 매도 13만 주 약 $5.65M(Form 4 11/19)",
+   "kind": "내부자"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "하루 −12.5%, 종가 $39.80, 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-23",
+   "tag": "하루 +13.5%, 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "ACM 상하이 11월 IR 기록 8-K(리드타임 7~8개월), 당일 −10.7%",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "하루 −9.4%, 종가 $41.62 — 반도체 장비주 동반 하락(LRCX −6.8%·AMAT −6.5%·ONTO −7.0%, SOXX −6.6%), 회사 공시 없음",
    "kind": "업종"
   }
  ],
@@ -1846,7 +2596,8 @@
   "MY": "말레이시아",
   "TW": "대만",
   "McKechnie": "ACM Research CFO Mark McKechnie",
-  "RMB": "중국 위안화"
+  "RMB": "중국 위안화",
+  "MATCH": "대중 반도체 장비 수출통제를 동맹국까지 맞추려는 미 의회 법안"
  },
  "moat": {
   "summary": "해자는 특허 세정 기술과 빠르게 쌓인 도금 설치 기반, 그리고 중국 국산화가 만든 고객 잠금이다. 다만 마지막은 정책이 만든 것이라 깨질 수 있다.",
@@ -2322,14 +3073,15 @@
   ]
  },
  "capacity": {
-  "as_of": "2026-09-30",
+  "as_of": "2026-11-16",
   "unit": "연 생산액 $B",
-  "summary": "린강 두 동으로 연 $3B 생산이 가능하다고 회사가 말했다. 둘째 동은 4Q 가동을 시작했고 생산 면적이 2배가 된다. FY2026 매출 가이던스는 그 약 42%다.",
+  "summary": "린강 첫 동은 거의 풀가동이고 둘째 동은 4Q에 가동을 시작했다. 두 동을 합치면 연 RMB 20B(회사 영문 발표로는 약 $3B) 생산이 가능하다. FY2026 매출 가이던스는 그 약 42%다. 리드타임은 약 7~8개월이다.",
   "current": {
    "nameplate": 3.0,
    "utilization": "미확인",
    "basis": "회사 발표",
-   "source": "3Q 콜 2026-11-05: 첫 동 양산, 둘째 동 램프업, 두 동 합계 연 $3B"
+   "source": "3Q 콜 2026-11-05: 두 동 합계 연 $3B. ACM 상하이 11/16 콜(8-K 2026-11-24): 첫 동 거의 풀가동, 두 동 합계 연 RMB 20B",
+   "utilization_basis": "첫 동 거의 풀가동(ACM 상하이 11/16 콜), 숫자 미공개"
   },
   "plans": [
    {
@@ -2378,8 +3130,8 @@
    },
    {
     "period": "FY27",
-    "capex": 0.14,
-    "rev": 1.72,
+    "capex": 0.13,
+    "rev": 1.7,
     "kind": "컨센서스"
    }
   ],
@@ -2416,7 +3168,7 @@
  "customers": {
   "as_of": "2026-09-30",
   "period": "3Q26",
-  "summary": "10% 초과 고객은 3Q 2곳 합계 37.3%, 9M 2곳 28.0%다(10-Q). 이름과 고객별 몫은 공시되지 않는다. 매출채권은 5곳이 60.8%다.",
+  "summary": "10% 초과 고객은 3Q 2곳 합계 37.3%, 9M 2곳 28.0%다(10-Q). 이름과 고객별 몫은 공시되지 않는다. 매출채권은 5곳이 60.8%다. 그 밖은 나머지 중국 고객 60~62%(추정), 중국 밖 고객 0~2%(추정, FY2025 중국 외 매출 $3.3M)다.",
   "items": [
    {
     "name": "10% 초과 고객 2곳 합",
@@ -2427,7 +3179,9 @@
     "buys": "세정·도금 장비",
     "source": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm",
     "why": "3Q26 2곳 37.3%(3Q25 2곳 38.9%). 9M은 2곳 28.0%"
-   },
+   }
+  ],
+  "groups_moved": [
    {
     "name": "나머지 중국 고객",
     "share": [
@@ -2455,14 +3209,14 @@
   ]
  },
  "leaders": {
-  "as_of": "2026-11-03",
-  "summary": "창업자 David Wang이 ACMR과 ACM 상하이를 함께 이끈다. B주(의결권 우위)를 가진 창업자 경영이고 9월에 장내 매도가 있었다.",
+  "as_of": "2026-12-02",
+  "summary": "창업자 David Wang이 ACMR과 ACM 상하이를 함께 이끈다. B주(의결권 우위)를 가진 창업자 경영이다. 최근 12개월 임원 장내 매수는 없고 매도는 $56.0M(모두 사전 계획)이다.",
   "people": [
    {
     "name": "David H. Wang",
     "role": "창업자·CEO·사장, ACM 상하이 회장",
     "since": "1998",
-    "profile": "1998년 회사를 세웠다. 2026-09-08~09 장내 매도 14만 주 약 $10.6M(옵션 행사 직후)",
+    "profile": "1998년 회사를 세웠다. 2026-09-08~09 장내 매도 14만 주 약 $10.6M, 2026-11-17~18 장내 매도 13만 주 약 $5.65M(모두 사전 계획 매도)",
     "business": "ACM 상하이 회장 겸직(10-K)",
     "political": "미확인",
     "alumni": "미확인",
@@ -2493,7 +3247,7 @@
   ]
  },
  "narrative": {
-  "as_of": "2026-11-03",
+  "as_of": "2026-12-04",
   "stage": "확산",
   "crowding": "보통",
   "summary": "중국 장비 국산화 수혜주에서 다품목 장비사로 다시 평가받다가 6월 고점 뒤 −65% 꺾였다. 숫자는 계속 좋아졌고 떨어진 것은 배수다.",
@@ -2685,35 +3439,114 @@
      "name": "단일 웨이퍼·Tahoe·준임계 세정",
      "what": "웨이퍼 습식 세정",
      "use": "로직·메모리 전공정",
-     "money": "대당 판매"
+     "money": "대당 판매",
+     "name_en": "single-wafer wet cleaning system for semiconductor wafers",
+     "what_en": "a cleanroom tool with several enclosed process chambers where a spinning silicon wafer is rinsed with chemicals under a megasonic transducer arm",
+     "bom": {
+      "name_en": "single-wafer wet cleaning tool",
+      "as_of": "2026-12-02",
+      "items": [
+       {
+        "no": 1,
+        "part": "공정 챔버",
+        "part_en": "enclosed single-wafer process chamber",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "ACM 자체 설계",
+        "source": "2025 10-K 제품 설명"
+       },
+       {
+        "no": 2,
+        "part": "메가소닉 변환기",
+        "part_en": "megasonic transducer arm above the wafer",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "ACM 자체 설계(SAPS·TEBO 특허)",
+        "source": "2025 10-K 기술 설명"
+       },
+       {
+        "no": 3,
+        "part": "웨이퍼 회전 척",
+        "part_en": "rotating wafer chuck",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "미확인",
+        "source": "2025 10-K 기술 설명"
+       },
+       {
+        "no": 4,
+        "part": "웨이퍼 이송 로봇",
+        "part_en": "wafer transfer robot",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "Ninebell",
+        "source": "2025 10-K 공급사 공시"
+       },
+       {
+        "no": 5,
+        "part": "밸브·유체 부품",
+        "part_en": "chemical delivery valves and tubing",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "Advanced Electric",
+        "source": "2025 10-K 공급사 공시"
+       },
+       {
+        "no": 6,
+        "part": "약액 공급·황산 재활용 모듈",
+        "part_en": "chemical supply cabinet with acid recycling unit",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "ACM 자체 설계",
+        "source": "ACM 상하이 2026-11 IR 기록(8-K 2026-11-24)"
+       },
+       {
+        "no": 7,
+        "part": "제어 전장·전원",
+        "part_en": "control electronics and power supply",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "미공개",
+        "source": "추정"
+       }
+      ]
+     }
     },
     {
      "kind": "제품",
      "name": "ECP·퍼니스·기타",
      "what": "구리 도금·고온 공정",
      "use": "배선·첨단 패키징",
-     "money": "대당 판매"
+     "money": "대당 판매",
+     "name_en": "electrochemical copper plating system and vertical furnace",
+     "what_en": "a cleanroom tool with plating cells that deposit copper on silicon wafers, next to a tall vertical furnace for thermal processing"
     },
     {
      "kind": "제품",
      "name": "첨단 패키징(ECP 제외)·서비스·부품",
      "what": "코터·현상·식각 장비와 부품",
      "use": "패키징 공장",
-     "money": "판매 + 반복 부품"
+     "money": "판매 + 반복 부품",
+     "name_en": "wafer-level packaging coater and developer with field service",
+     "what_en": "cleanroom equipment that coats and develops photoresist on wafers for chip packaging, serviced by field engineers"
     },
     {
      "kind": "제품",
      "name": "Track·PECVD",
      "what": "도포·현상, 박막 증착",
      "use": "노광 전후·절연막",
-     "money": "인증 뒤 판매"
+     "money": "인증 뒤 판매",
+     "name_en": "photoresist track and plasma deposition tools",
+     "what_en": "a cleanroom track system that coats and develops photoresist and a plasma chamber that deposits thin films on wafers"
     },
     {
      "kind": "기술",
      "name": "SAPS·TEBO",
      "what": "메가소닉 세정 특허",
      "use": "미세 패턴 세정",
-     "money": "세정 장비 차별화"
+     "money": "세정 장비 차별화",
+     "name_en": "megasonic wafer cleaning technology",
+     "what_en": "a megasonic transducer above a rotating wafer that removes particles with controlled sound waves in liquid"
     }
    ],
    "lenses": [
@@ -2750,10 +3583,13 @@
      "falsifier": "평가 장비 재고가 다시 늘어난다",
      "lead_time": {
       "unit": "개월",
-      "now": 29,
-      "prior": 17,
-      "prior_when": "2025-09",
-      "basis": "수주잔고 ÷ TTM 매출 근사(자체추론)",
+      "now": [
+       7,
+       8
+      ],
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "basis": "회사 발표(주문→인도) — ACM 상하이 11/16 콜: 수주잔고가 많아 리드타임 약 7~8개월, 둘째 동이 다 돌면 짧아질 수 있다",
       "peers": [
        {
         "name": "Naura",
@@ -2763,7 +3599,8 @@
         "name": "Lam",
         "value": "미확인"
        }
-      ]
+      ],
+      "source": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026075712/recordsofinvestorrelatio.htm"
      }
     },
     {
@@ -2815,11 +3652,11 @@
      }
     },
     "laws": {
-     "change": "해당 없음(이 회사를 직접 겨냥한 법안을 찾지 못했다. 로비 공시는 키가 없어 미확인)",
-     "evidence": "로비 조회 미확인",
+     "change": "MATCH Act(대중 반도체 장비 수출통제 법안)가 발의 단계다. 중심은 액침 노광기이고 세정·도금 장비가 대상인지는 정해지지 않았다. CFO는 12/2 콘퍼런스에서 영향을 예측하기 어렵고, 고객이 필요한 장비를 다 못 구하면 중국 투자 총액이 줄 수 있다고 답했다",
+     "evidence": "UBS 콘퍼런스 2026-12-02 CFO 발언. 법안은 발의 단계 — 의결·시행 아님",
      "drives": "multiple",
      "status": "유지",
-     "falsifier": "중국 장비 자회사를 둔 미국 상장사 규제 법안 발의"
+     "falsifier": "FY2027 국방수권법 최종안에 실리거나 빠진다"
     }
    }
   }
@@ -2831,20 +3668,23 @@
   "ACM 상하이 수주잔고(8-K 첨부) https://www.sec.gov/Archives/edgar/data/1680062/000162828026063896/acmr-acmshbacklogdata_9302.htm",
   "3Q26 잠정 매출 보도자료(8-K 첨부) https://www.sec.gov/Archives/edgar/data/1680062/000162828026067734/a1028_acmrq32026prelimreva.htm",
   "ACM Research 3Q 콜 2026-11-05, 2Q 콜 2026-08-07(요지만)",
-  "Kerrisdale Capital 펀드 레터 2Q26(요지)"
+  "Kerrisdale Capital 펀드 레터 2Q26(요지)",
+  "ACM 상하이 2026-11 IR 활동 기록(8-K 2026-11-24, EX-99.1) https://www.sec.gov/Archives/edgar/data/1680062/000162828026075712/recordsofinvestorrelatio.htm",
+  "UBS Global Technology and AI Conference 2026-12-02 CFO 발언(제3자 전사, knowledge/models/conferences/notes)",
+  "2026-12-05 갱신: 가격·일봉 TradingView 12/4 종가, 동종 종가 polygon·TradingView. 재무·추정은 12/1 Fiscal.ai 수집분(대체 원천 없음 — Fiscal.ai 주간 한도·Easyconomics 일일 한도)"
  ],
  "raw": {
-  "retrieved_at": "2026-11-13T13:20:00+09:00",
+  "retrieved_at": "2026-12-02T09:40:00+09:00",
   "fiscal_profile": {
    "companyKey": "NASDAQ_ACMR",
-   "price": 49.88,
-   "market_cap": 3.4865,
+   "price": 41.62,
+   "market_cap": 2.9138,
    "total_cash": 1.3437,
    "total_debt": 0.3507,
    "shares_outstanding": 0.0699,
-   "as_of": "2026-11-12",
+   "as_of": "2026-12-04",
    "balance_date": "2026-09-30",
-   "note": "yfinance 시가총액 $3.49B(기본 주식 기준). Fiscal 재무상태표 9/30: 현금 906.4·단기투자 437.2·단기차입 130.7·리스 153.3. total_debt 350.7은 리스 포함"
+   "note": "Fiscal calculated_market_cap $3,306.6M(12/1 종가 47.23). Fiscal 재무상태표 9/30: 현금 906.4·단기투자 437.2·단기차입 130.7·리스 153.3. total_debt 350.7은 리스 포함 · 2026-12-05 갱신: Fiscal.ai 주간 한도로 재조회 불가 — 시가총액은 12/1 값 $3,306.6M × (41.62 ÷ 47.23) = $2913.8M(계산), 재무상태표는 9/30 그대로"
   },
   "quarters_gaap": {
    "rev": {
@@ -2880,17 +3720,17 @@
    "2026Q2": 292.9,
    "2026Q3": 367.7,
    "2026Q4": 368.1,
-   "2027Q1": 385.0,
-   "2027Q2": 420.0,
-   "2027Q3": 445.0,
-   "2027Q4": 470.0,
-   "2028Q1": 436.5,
-   "2028Q2": 516.3,
-   "2028Q3": 612.3,
-   "2028Q4": 585.0
+   "2027Q1": 355.0,
+   "2027Q2": 410.0,
+   "2027Q3": 440.0,
+   "2027Q4": 495.0,
+   "2028Q1": 420.2,
+   "2028Q2": 497.0,
+   "2028Q3": 589.5,
+   "2028Q4": 563.2
   },
   "sec": {
-   "purchase_obligations": "3Q 10-Q Note 16은 이번 회차 미대조(SEC 직접 접속 403, 웹 열람이 Note 11에서 잘림). 2Q 10-Q 건설 약정 $0.78M",
+   "purchase_obligations": "3Q 10-Q Note 16(2026-12-02 SEC 원문 대조): 건설 계약 자본 약정 $9.5M(2Q $0.78M). 린강 토지 계약 — 2029-12-12까지 최소 매출·연 세금 RMB 157.6M의 80% 미달 시 위약금 조항",
    "restricted_cash_m": 21.5,
    "cash_by_region_m": {
     "US": 337.9,
@@ -2926,11 +3766,12 @@
    "gaap_ni_9m_m": 107.8,
    "backlog_2026_09_29_usd_b": 2.5,
    "orders_9m_yoy": 1.47,
-   "employees_2025": 2513
+   "employees_2025": 2513,
+   "acms_ir_record_2026_11": "8-K 2026-11-24(Item 8.01, EX-99.1): ACM 상하이 11/16 실적 콜 기록 — 리드타임 약 7~8개월(잔고 탓), 린강 첫 동 거의 풀가동·둘째 동 4Q 가동, 두 동 합계 연 RMB 20B 생산 가능, 2027 세정 매출 꾸준한 성장·비중 소폭 하락, 중국 세정 점유율 장기 목표 60%, SPM은 세정 시장의 약 1/3, 황산 70% 재활용 SPM 신형(10월), 2026 SPM 20대 이상 출하, GM 장기 42~48% 유지(분기 변동은 믹스·환율), 2027 매출 전망은 1월 공시"
   },
   "non_gaap_ebit_ttm_m": 193.8,
   "shares_cover_implied": 0.0699,
-  "note": "SEC 원문 직접 접속은 403(프로젝트 요청 헤더). 10-Q·보도자료는 웹 열람으로 Note 1·2·5·7·9와 손익·현금흐름표를 확인했다"
+  "note": "SEC 원문 직접 접속 가능(2026-12-02, 프로젝트 요청 헤더) — 10-Q Note 16·재무상태표, 11/24 8-K 첨부를 원문으로 확인"
  },
  "narrative_sources_note": "tg 없음, dticker 없음, 노션 자료실 색인 갱신 필요(요지 없음), IB 의견 변경 제목 4건(Goldman Buy $166 포함, 날짜 미확인)",
  "quarters_hist": {
@@ -3684,37 +4525,38 @@
   "CSRC",
   "CleanChip"
  ],
- "scenario_probs_why": "3Q 콜 톤은 높지만(가이던스 상향·수주 +147%) GM 41.6%와 영업현금 적자가 이익의 질을 깎아 약세 25%를 둔다",
+ "scenario_probs_why": "계산값(약세 55·기본 15·강세 30)에서 약세를 10%p 낮추고 기본을 10%p 올렸다. ACM 상하이 수주잔고 RMB 17.1B(9/29, +88%)와 리드타임 7~8개월(11/16 콜)이 2027 상반기 매출을 받친다. 강세는 올리지 않았다 — 3Q 뒤 EPS 추정이 내려갔고 GM이 41.6%다",
  "social": {
-  "none": "Quantral 7일 점수 50(Weak), 24시간 언급 없음, 월간 요약 없음(2026-11-13 조회) — 글이 적어 채널별 이야기를 나누지 않았다"
+  "none": "Quantral 24시간·7일 언급 없음, 월간 요약 없음(2026-12-02 조회) — 글이 적어 채널별 이야기를 나누지 않았다"
  },
  "debate": {
   "panel": [
    {
     "seat": "Strong Buy",
-    "thesis": "수주 +147%와 가이던스 +10% 상향 — 2027 매출 $2B 경로가 열렸는데 Fwd P/E는 동종보다 싸다",
+    "thesis": "수주잔고 $2.5B가 연매출의 두 배인데 12/4 급락으로 Fwd 1Y P/E가 동종 아래로 내려왔다",
     "evidence": [
-     "9M 수주 +147%",
-     "FY2026 가이던스 $1.24~1.28B",
-     "Fwd 1Y P/E 18.9배 vs 동종 중앙 약 21배"
+     "ACM 상하이 수주잔고 RMB 17.1B(9/29, +88%)",
+     "FY2026 가이던스 $1.24~1.28B(+38~42%)",
+     "Fwd 1Y P/E 16.3배 vs 동종 중앙 17.1배"
     ],
-    "falsifier": "1월 2027 가이던스가 $1.6B 미만"
+    "falsifier": "1월 2027 매출 전망이 $1.6B 미만"
    },
    {
     "seat": "Buy",
-    "thesis": "이익 추정은 오르는데 배수만 줄었다 — 다음 4개 분기 EPS $2.64",
+    "thesis": "12/4 하락은 업종 동반 하락이고 회사 숫자는 그대로다 — 다음 4개 분기 EPS $2.55",
     "evidence": [
-     "FY2027 EPS 컨센서스 $2.65 → $2.85",
-     "Fwd 2Y P/E 13.1배"
+     "12/4 −9.4%, 같은 날 Lam −6.8%·AMAT −6.5%, 회사 공시 없음",
+     "Fwd 2Y P/E 11.4배"
     ],
     "falsifier": "4Q GM 41% 미만"
    },
    {
     "seat": "Neutral",
-    "thesis": "매출은 확인됐지만 GM·현금이 확인 전이다 — 4Q를 보고 판단한다",
+    "thesis": "매출은 확인됐지만 GM·현금이 확인 전이고 업사이드가 +10% 안팎이다 — 4Q를 보고 판단한다",
     "evidence": [
      "GM 41.6%(장기 42~48% 하단 아래)",
-     "3Q 영업현금 −$70.4M"
+     "3Q 영업현금 −$70.4M",
+     "3Q 뒤 FY2027 EPS 추정 $2.65 → $2.40(추정 1명)"
     ],
     "falsifier": "4Q GM 43% 이상과 영업현금 흑자"
    },
@@ -3730,11 +4572,11 @@
    },
    {
     "seat": "Strong Sell",
-    "thesis": "중국 단일 시장·엔티티 리스트·지주 할인 — 정책 하나로 배수가 반 토막 난다",
+    "thesis": "중국 단일 시장·엔티티 리스트에 수출통제 법안까지 — 정책 하나로 고객 투자 총액이 준다",
     "evidence": [
      "매출 거의 전부 중국",
      "ACM 상하이 엔티티 리스트",
-     "ACMS 지분 74.6% → 72.8%"
+     "CFO가 12/2 콘퍼런스에서 MATCH Act 영향을 예측하기 어렵다고 답함"
     ],
     "falsifier": "중국 밖 매출 10%(약 $120M) 달성"
    }
@@ -3745,15 +4587,15 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "수주가 9개월 +147%다. 매출 +37%는 시작이다"
+      "text": "잔고가 연매출의 두 배 가까이다. 리드타임 6~8개월이면 2027 상반기 매출은 이미 잔고 안에 있다"
      },
      {
       "seat": "Buy",
-      "text": "이익 추정은 올랐는데 주가는 6월 고점의 40% 수준이다"
+      "text": "사흘 새 주가가 12% 내렸는데 회사가 낸 공시는 없다. 추정은 그대로고 배수만 내려왔다"
      },
      {
       "seat": "Neutral",
-      "text": "매출은 맞췄지만 GM이 41.6%로 내려갔다"
+      "text": "배수가 내려와도 동종보다 4% 낮을 뿐이다. GM은 41.6%다"
      },
      {
       "seat": "Sell",
@@ -3761,7 +4603,7 @@
      },
      {
       "seat": "Strong Sell",
-      "text": "고객 두 곳이 37%이고 전부 중국이다"
+      "text": "고객이 전부 중국이고 수출통제 법안이 의회에 올라 있다"
      }
     ]
    },
@@ -3781,17 +4623,17 @@
      {
       "seat": "Buy",
       "to": "Strong Sell",
-      "text": "미국 현금이 $107M에서 $338M으로 늘어 지주 쪽 여력이 커졌다"
+      "text": "MATCH Act는 발의 단계이고 중심은 액침 노광기다. 세정·도금 장비가 대상인지는 정해지지 않았다"
      },
      {
       "seat": "Strong Sell",
       "to": "Buy",
-      "text": "미국 현금은 공모와 ACMS 지분 매각에서 왔다. 지분율은 계속 줄었다"
+      "text": "대상이 아니어도 고객이 노광기를 못 구하면 라인 전체 투자가 준다. CFO도 그렇게 답했다"
      },
      {
       "seat": "Neutral",
       "to": "Strong Buy",
-      "text": "수주 +147%는 금액이 아니라 증가율이다. 잔고 금액은 9/29 이후 새로 밝히지 않았다"
+      "text": "잔고 금액은 9/29 이후 새로 밝히지 않았다. 12/2에도 같은 숫자를 되풀이했다"
      }
     ]
    },
@@ -3806,22 +4648,22 @@
      {
       "seat": "Neutral",
       "to": "Strong Buy",
-      "text": "GM 개선은 '소폭'이다. 장기 범위 안으로 들어오는지가 숫자로 나와야 한다"
+      "text": "GM 개선은 '소폭'이다. 해외 설치도 '20대 초과'에서 '연말 20대'로 표현이 약해졌다"
      },
      {
       "seat": "Sell",
       "to": "Buy",
-      "text": "Fwd P/E 18.9배는 조정 EPS 기준이다. GAAP EPS는 $0.02였다"
+      "text": "FY2027 EPS 추정은 3Q 뒤 $2.65에서 $2.40으로 내려갔다. 추정이 그대로라는 말은 12월만 맞다"
      },
      {
       "seat": "Buy",
       "to": "Sell",
-      "text": "그 차이는 단기투자 평가 손실 $39M이다. 9M은 평가 이익이다"
+      "text": "그 표본은 1명이다. 5명 평균은 $2.94이고 범위가 $2.40~3.44다. 다만 하단이 $2.40이라는 점은 받아들인다"
      },
      {
       "seat": "Strong Sell",
       "to": "Neutral",
-      "text": "중국 WFE가 꺾이면 수주 증가율이 먼저 무너진다"
+      "text": "중국 WFE가 꺾이면 수주 증가율이 먼저 무너진다. 회사도 중국 사이클이 늦게 올 수 있다고 했다"
      }
     ]
    },
@@ -3830,12 +4672,13 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "현금 전환을 인정해 Buy로 물러선다",
+      "text": "현금 전환과 법안 위험을 인정해 Buy로 물러선다",
       "moved": "Buy"
      },
      {
       "seat": "Buy",
-      "text": "배수 할인이 이익 상향을 덜 반영한다 — Buy"
+      "text": "할인이 4%뿐이고 추정 하단이 $2.40이다. 4Q 숫자 전에는 Neutral이다",
+      "moved": "Neutral"
      },
      {
       "seat": "Neutral",
@@ -3843,28 +4686,928 @@
      },
      {
       "seat": "Sell",
-      "text": "가이던스 상향은 인정한다",
-      "moved": "Neutral"
+      "text": "배수가 내려온 것은 인정하지만 현금이 확인될 때까지 Sell이다"
      },
      {
       "seat": "Strong Sell",
-      "text": "정책 위험을 두고 Sell을 지킨다",
+      "text": "법안은 발의 단계라 Sell로 한 칸 물러선다",
       "moved": "Sell"
      }
     ]
    }
   ],
   "final": {
-   "rating": "Buy",
+   "rating": "Neutral",
    "votes": {
     "Strong Buy": "Buy",
-    "Buy": "Buy",
+    "Buy": "Neutral",
     "Neutral": "Neutral",
-    "Sell": "Neutral",
+    "Sell": "Sell",
     "Strong Sell": "Sell"
    },
-   "reason": "매출과 수주는 1차 자료로 확인됐다. 살아남은 반박은 'GM 41.6%와 영업현금 적자'다 — 4Q GM과 영업현금이 가를 자료다",
-   "dissent": "Strong Sell 자리는 중국 단일 시장·엔티티 리스트 위험을 끝까지 남겼다"
+   "reason": "매출과 수주는 1차 자료로 확인됐지만 12/4 급락 뒤에도 동종 대비 할인은 4%뿐이다. 살아남은 반박은 'GM 41.6%·영업현금 적자'와 'MATCH Act가 고객 투자 총액을 줄일 수 있다'이다 — 4Q GM·영업현금과 FY2027 국방수권법 최종안이 가를 자료다",
+   "dissent": "Buy 자리 한 표는 업종 동반 하락으로 생긴 할인이라는 점을 끝까지 남겼고, Sell 두 표는 현금 전환과 정책 위험을 남겼다"
+  }
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2023-12-31",
+   "2022-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     112.911,
+     56.433
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   17.503,
+   10.047
+  ],
+  "intangibles": [],
+  "dep_annual": [
+   {
+    "year": 2023,
+    "dep": 6.912,
+    "amort": 0.0
+   },
+   {
+    "year": 2022,
+    "dep": 4.839,
+    "amort": 0.0
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "da": 2.389,
+    "ppe_net": 250.099,
+    "ppe_gross": 123.505
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 2.894,
+    "ppe_net": 269.272,
+    "ppe_gross": 294.154
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 3.017,
+    "ppe_net": 277.065,
+    "ppe_gross": 196.997
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 3.339,
+    "ppe_net": 290.944,
+    "ppe_gross": 321.73
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 4.104,
+    "ppe_net": 296.714,
+    "ppe_gross": 329.938
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 5.868,
+    "ppe_net": 314.83,
+    "ppe_gross": 353.594
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 5.466,
+    "ppe_net": 324.02,
+    "ppe_gross": 367.945
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 6.3,
+    "ppe_net": 384.593,
+    "ppe_gross": 434.737
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 6.97,
+    "ppe_net": 414.479,
+    "ppe_gross": 472.669
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    1136.299,
+    880.35
+   ],
+   "ebit": [
+    164.482,
+    130.383
+   ],
+   "acq_amort": [
+    0.0,
+    0.0
+   ],
+   "tax_rate": 0.11,
+   "lease_liab": [
+    7.568,
+    10.002,
+    5.68
+   ],
+   "lease_rate": 0.0301,
+   "impairment_cum": 0.0,
+   "capital": {
+    "nwc": [
+     1422.062,
+     965.042,
+     783.631
+    ],
+    "ppe": [
+     414.479,
+     296.714,
+     250.099
+    ],
+    "rou": [
+     15.84,
+     18.026,
+     5.68
+    ],
+    "intangibles": [
+     3.06,
+     2.706,
+     2.838
+    ],
+    "other": [
+     -5.303,
+     -3.484,
+     15.667
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-12-31",
+    "rev": 108.542,
+    "ebit": 16.67,
+    "cogs": 54.737,
+    "capex": 70.544,
+    "da": 1.262,
+    "amort": null,
+    "bal": {
+     "ar": 182.936,
+     "inv": 393.172,
+     "prepaid": null,
+     "ap": 101.735,
+     "accrued": null,
+     "deferred_rev": 153.773,
+     "ppe": 82.875,
+     "rou": 2.489,
+     "goodwill": null,
+     "intangibles": 1.255,
+     "other": 42.944
+    },
+    "lease": 2.489
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-03-31",
+    "rev": 74.256,
+    "ebit": 8.862,
+    "cogs": 34.27,
+    "capex": 14.895,
+    "da": 1.714,
+    "amort": null,
+    "bal": {
+     "ar": 186.13,
+     "inv": 473.299,
+     "prepaid": null,
+     "ap": 116.558,
+     "accrued": null,
+     "deferred_rev": 180.453,
+     "ppe": 149.904,
+     "rou": 7.408,
+     "goodwill": null,
+     "intangibles": 1.233,
+     "other": -3.716
+    },
+    "lease": 7.408
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-06-30",
+    "rev": 144.577,
+    "ebit": 30.43,
+    "cogs": 75.938,
+    "capex": 6.738,
+    "da": 2.241,
+    "amort": null,
+    "bal": {
+     "ar": 200.745,
+     "inv": 471.094,
+     "prepaid": null,
+     "ap": 116.558,
+     "accrued": null,
+     "deferred_rev": 195.485,
+     "ppe": 159.013,
+     "rou": 7.809,
+     "goodwill": null,
+     "intangibles": 2.107,
+     "other": -3.178
+    },
+    "lease": 7.809
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-30",
+    "rev": 168.569,
+    "ebit": 33.173,
+    "cogs": 80.055,
+    "capex": 27.902,
+    "da": 2.066,
+    "amort": null,
+    "bal": {
+     "ar": 248.477,
+     "inv": 507.431,
+     "prepaid": null,
+     "ap": 116.558,
+     "accrued": null,
+     "deferred_rev": 191.393,
+     "ppe": 190.882,
+     "rou": 7.184,
+     "goodwill": null,
+     "intangibles": 2.163,
+     "other": -2.255
+    },
+    "lease": 7.184
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-31",
+    "rev": 170.321,
+    "ebit": 23.374,
+    "cogs": 91.245,
+    "capex": 12.341,
+    "da": 2.071,
+    "amort": null,
+    "bal": {
+     "ar": 283.186,
+     "inv": 545.395,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 181.368,
+     "ppe": 201.848,
+     "rou": 15.393,
+     "goodwill": null,
+     "intangibles": 2.538,
+     "other": 0.177
+    },
+    "lease": 7.026
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-31",
+    "rev": 152.191,
+    "ebit": 25.232,
+    "cogs": 73.07,
+    "capex": 25.419,
+    "da": 2.518,
+    "amort": null,
+    "bal": {
+     "ar": 296.371,
+     "inv": 545.395,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 182.547,
+     "ppe": 218.822,
+     "rou": 6.498,
+     "goodwill": null,
+     "intangibles": 2.803,
+     "other": 5.002
+    },
+    "lease": 6.498
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "rev": 202.48,
+    "ebit": 37.593,
+    "cogs": 105.696,
+    "capex": 13.093,
+    "da": 2.166,
+    "amort": null,
+    "bal": {
+     "ar": 293.499,
+     "inv": 602.927,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 205.609,
+     "ppe": 228.731,
+     "rou": 6.252,
+     "goodwill": null,
+     "intangibles": 2.836,
+     "other": 5.412
+    },
+    "lease": 6.252
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "rev": 203.976,
+    "ebit": 44.184,
+    "cogs": 99.142,
+    "capex": 32.535,
+    "da": 2.389,
+    "amort": null,
+    "bal": {
+     "ar": 370.589,
+     "inv": 628.72,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 215.678,
+     "ppe": 250.099,
+     "rou": 5.68,
+     "goodwill": null,
+     "intangibles": 2.838,
+     "other": 15.667
+    },
+    "lease": 5.68
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 223.471,
+    "ebit": 43.989,
+    "cogs": 112.656,
+    "capex": 11.416,
+    "da": 2.894,
+    "amort": null,
+    "bal": {
+     "ar": 387.045,
+     "inv": 597.984,
+     "prepaid": 7.507,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 243.949,
+     "ppe": 269.272,
+     "rou": 14.038,
+     "goodwill": null,
+     "intangibles": 3.461,
+     "other": 11.235
+    },
+    "lease": 5.972
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "rev": 172.347,
+    "ebit": 25.777,
+    "cogs": 89.797,
+    "capex": 16.726,
+    "da": 3.017,
+    "amort": null,
+    "bal": {
+     "ar": 387.849,
+     "inv": 609.567,
+     "prepaid": 10.677,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 241.456,
+     "ppe": 277.065,
+     "rou": 17.747,
+     "goodwill": null,
+     "intangibles": 2.997,
+     "other": -5.427
+    },
+    "lease": 9.713
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "rev": 215.372,
+    "ebit": 31.694,
+    "cogs": 110.911,
+    "capex": 14.732,
+    "da": 3.339,
+    "amort": null,
+    "bal": {
+     "ar": 433.662,
+     "inv": 648.278,
+     "prepaid": 14.303,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 221.446,
+     "ppe": 290.944,
+     "rou": 17.285,
+     "goodwill": null,
+     "intangibles": 2.849,
+     "other": -4.607
+    },
+    "lease": 9.274
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "rev": 269.16,
+    "ebit": 28.923,
+    "cogs": 156.011,
+    "capex": 11.015,
+    "da": 4.104,
+    "amort": null,
+    "bal": {
+     "ar": 476.996,
+     "inv": 676.409,
+     "prepaid": 15.143,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 203.506,
+     "ppe": 296.714,
+     "rou": 18.026,
+     "goodwill": null,
+     "intangibles": 2.706,
+     "other": -3.484
+    },
+    "lease": 10.002
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 244.43,
+    "ebit": 23.035,
+    "cogs": 144.523,
+    "capex": 13.81,
+    "da": 5.868,
+    "amort": null,
+    "bal": {
+     "ar": 504.25,
+     "inv": 702.631,
+     "prepaid": 10.567,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 187.809,
+     "ppe": 314.83,
+     "rou": 17.925,
+     "goodwill": null,
+     "intangibles": 2.847,
+     "other": -7.486
+    },
+    "lease": 9.855
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "rev": 231.263,
+    "ebit": 36.177,
+    "cogs": 124.025,
+    "capex": 22.201,
+    "da": 5.466,
+    "amort": null,
+    "bal": {
+     "ar": 526.507,
+     "inv": 737.995,
+     "prepaid": 13.352,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 168.825,
+     "ppe": 324.02,
+     "rou": 17.06,
+     "goodwill": null,
+     "intangibles": 2.722,
+     "other": -7.713
+    },
+    "lease": 8.92
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "rev": 292.919,
+    "ebit": 49.743,
+    "cogs": 158.301,
+    "capex": 65.11,
+    "da": 6.3,
+    "amort": null,
+    "bal": {
+     "ar": 538.389,
+     "inv": 783.119,
+     "prepaid": 25.554,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 165.566,
+     "ppe": 384.593,
+     "rou": 16.634,
+     "goodwill": null,
+     "intangibles": 2.516,
+     "other": -5.88
+    },
+    "lease": 8.41
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "rev": 367.687,
+    "ebit": 55.527,
+    "cogs": 215.275,
+    "capex": 25.174,
+    "da": 6.97,
+    "amort": null,
+    "bal": {
+     "ar": 704.686,
+     "inv": 851.224,
+     "prepaid": 29.364,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 163.212,
+     "ppe": 414.479,
+     "rou": 15.84,
+     "goodwill": null,
+     "intangibles": 3.06,
+     "other": -5.303
+    },
+    "lease": 7.568
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2016,
+     3.259
+    ],
+    [
+     2017,
+     5.138
+    ],
+    [
+     2018,
+     10.38
+    ],
+    [
+     2019,
+     12.9
+    ],
+    [
+     2020,
+     19.119
+    ],
+    [
+     2021,
+     34.207
+    ],
+    [
+     2022,
+     62.226
+    ],
+    [
+     2023,
+     92.709
+    ],
+    [
+     2024,
+     105.473
+    ],
+    [
+     2025,
+     144.989
+    ]
+   ],
+   "sga": []
+  },
+  "missing": [
+   "영업권",
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "1680062",
+  "as_of": "2026-12-05",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-04-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026027358/acmr-2026proxystatements.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-03-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm"
+  },
+  "form4_12m": {
+   "filings": 23,
+   "read": 23,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 74,
+   "sell_usd": 52044048,
+   "sell_planned_n": 74
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "매출 경로가 FY2026→FY2028 연 28%이고 수주잔고가 1년 새 88% 늘었다. 반대 근거는 매출이 거의 전부 중국이라는 점이다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026063896/acmr-acmshbacklogdata_9302.htm"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "ROIC가 약 10%로 자본비용을 넘지 못하고 3Q GM 41.6%는 장기 범위 42~48% 아래다. 특허 세정 기술은 있지만 수익률로 드러나지 않았다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "R&D와 린강 증설에 크게 재투자하지만 9개월 영업현금이 −$106M이라 재투자가 외부 자금과 운전자본에 묶였다. 반대 근거는 재투자율 69%와 생산 면적 2배다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026071670/acmr-20260930.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "최근 12개월 임원 장내 매수는 0건, 매도는 $56.0M이다. 모두 사전 계획 매도이고 창업자가 의결권을 쥔 경영이라는 점은 반대 근거다",
+    "evidence": "Form 4 24건(SEC 제출, 2025-12~2026-11)"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "9개월 수주가 +147%이고 2년 뒤 EPS 추정이 다음 12개월보다 43% 높다. 반대 근거는 3Q 뒤 FY2027 EPS 추정이 2.65에서 2.40으로 내려간 것이다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026075712/recordsofinvestorrelatio.htm"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5년 5배는 연 38% 성장이 필요하다. 소수지분 27%와 중국 집중 할인이 구조적이라 배수 확장 경로를 확인하지 못했다. Fwd 1Y P/E 16.3배는 동종 중앙 17.1배보다 4% 낮을 뿐이라 싸다고 할 근거도 약하다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1680062/000162828026013231/acmr-20251231.htm"
+   }
+  },
+  "dissent": {
+   "view": "moat_returns",
+   "why": "매출이 37% 늘 때 GM이 내려가고 ROIC가 자본비용 아래에 머문다. 성장이 주주 몫의 현금으로 바뀌는지가 확인되지 않았다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 매출총이익률(장기 범위 42~48%)",
+    "영업현금흐름",
+    "ACM 상하이 수주잔고 전년 대비"
+   ],
+   "rule": "가격만 빠지고 세 지표가 살아 있으면 판단을 유지한다"
+  }
+ },
+ "ops": {
+  "q": [
+   {
+    "period": "2022-12-31",
+    "rev": 108542000,
+    "cogs": 54737000,
+    "inventory": 393172000,
+    "ocf": -797000,
+    "capex": -70544000,
+    "fcf": null
+   },
+   {
+    "period": "2023-03-31",
+    "rev": 74256000,
+    "cogs": 34270000,
+    "inventory": 473299000,
+    "ocf": -30494000,
+    "capex": -14895000,
+    "fcf": null
+   },
+   {
+    "period": "2023-06-30",
+    "rev": 144577000,
+    "cogs": 75938000,
+    "inventory": 471094000,
+    "ocf": 6254000,
+    "capex": -6738000,
+    "fcf": null
+   },
+   {
+    "period": "2023-09-30",
+    "rev": 168569000,
+    "cogs": 80055000,
+    "inventory": 507431000,
+    "ocf": -17877000,
+    "capex": -27902000,
+    "fcf": null
+   },
+   {
+    "period": "2023-12-31",
+    "rev": 170321000,
+    "cogs": 91245000,
+    "inventory": 545395000,
+    "ocf": -38301000,
+    "capex": -12341000,
+    "fcf": null
+   },
+   {
+    "period": "2024-03-31",
+    "rev": 152191000,
+    "cogs": 73070000,
+    "inventory": 581140000,
+    "ocf": -9649000,
+    "capex": -25419000,
+    "fcf": null
+   },
+   {
+    "period": "2024-06-30",
+    "rev": 202480000,
+    "cogs": 105696000,
+    "inventory": 602927000,
+    "ocf": 61591000,
+    "capex": -13093000,
+    "fcf": null
+   },
+   {
+    "period": "2024-09-30",
+    "rev": 203976000,
+    "cogs": 99142000,
+    "inventory": 628720000,
+    "ocf": 11913000,
+    "capex": -32535000,
+    "fcf": null
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 223471000,
+    "cogs": 112656000,
+    "inventory": 597984000,
+    "ocf": 88595000,
+    "capex": -11416000,
+    "fcf": null
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 172347000,
+    "cogs": 89797000,
+    "inventory": 609567000,
+    "ocf": 5282000,
+    "capex": -16726000,
+    "fcf": null
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 215372000,
+    "cogs": 110911000,
+    "inventory": 648278000,
+    "ocf": -44901000,
+    "capex": -14732000,
+    "fcf": null
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 269160000,
+    "cogs": 156011000,
+    "inventory": 676409000,
+    "ocf": -4625000,
+    "capex": -11015000,
+    "fcf": null
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 244430000,
+    "cogs": 144523000,
+    "inventory": 702631000,
+    "ocf": 33919000,
+    "capex": -13810000,
+    "fcf": null
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 231263000,
+    "cogs": 124025000,
+    "inventory": 737995000,
+    "ocf": -29538000,
+    "capex": -22201000,
+    "fcf": null
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 292919000,
+    "cogs": 158301000,
+    "inventory": 783119000,
+    "ocf": -6358000,
+    "capex": -65110000,
+    "fcf": null
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 367687000,
+    "cogs": 215275000,
+    "inventory": 851224000,
+    "ocf": -70443000,
+    "capex": -25174000,
+    "fcf": null
+   }
+  ],
+  "orders_label": null,
+  "backlog_label": null,
+  "source": "Fiscal.ai company_financials_standardized(재무상태표·현금흐름표)·company_segments_and_kpis"
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "잔고가 2027 상반기 매출을 받친다",
+    "claim": "수주잔고와 리드타임이 다음 두 분기 매출의 하한을 만든다",
+    "evidence": "ACM 상하이 수주잔고 RMB 17.1B(9/29, 전년 대비 +88%), 9개월 신규 수주 +147%, 리드타임 약 7~8개월",
+    "variant": "컨센서스 FY2027 매출 범위가 $1.45~1.95B로 넓다. 잔고와 리드타임을 보면 하단 쪽 확률은 계산값보다 낮다고 본다",
+    "proof": "1월 ACM 상하이 2027 매출 전망이 $1.7B 이상인지",
+    "source": "ACM 상하이 2026-11 IR 활동 기록(8-K 2026-11-24)"
+   },
+   {
+    "title": "값은 매출이 아니라 GM이 정한다",
+    "claim": "매출이 늘어도 GM이 42% 아래면 EPS 추정은 계속 내려간다",
+    "evidence": "3Q 매출 +37%에 GM 41.6%(2Q 46.0%). 3Q 뒤 FY2027 EPS 추정 $2.65 → $2.40(추정 1명)",
+    "variant": "시장은 수주 +147%를 이익 성장으로 읽지만 이익 추정은 반대로 움직였다. 수주와 이익 사이에 믹스·환율·재고가 있다",
+    "proof": "4Q GM 42% 이상과 장기 범위 42~48% 유지",
+    "source": "3Q26 10-Q, 3Q26 실적 보도자료"
+   },
+   {
+    "title": "동종 대비 할인은 4%로 작다",
+    "claim": "장비주 급락 뒤 배수가 동종 중앙 바로 아래로 내려왔지만 할인 폭은 작다",
+    "evidence": "Fwd 1Y P/E 16.3배, 동종 5곳 중앙 17.1배(12/4 종가, 추정은 12/1 수집분). 12/1에는 18.5배로 동종과 같은 수준이었다",
+    "variant": "주가가 6월 종가 고점에서 67% 내려 싸 보이지만 배수로는 동종보다 4% 낮을 뿐이다. 소수지분 27.2%와 중국 집중을 감안하면 할인 근거가 남는다",
+    "proof": "동종 배수 변화와 ACMS 지분율",
+    "source": "컨센서스, 3Q26 10-Q"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-08-07",
+    "status": "완료",
+    "kind": "생성",
+    "event": "2Q26 실적, 연간 가이던스 하단 상향",
+    "reaction": "+6.1%"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "3Q26 실적 — 가이던스는 올렸지만 GM 41.6%·영업현금 적자",
+    "reaction": "-11.5%"
+   },
+   {
+    "date": "2026-11-24",
+    "status": "완료",
+    "kind": "확인",
+    "event": "ACM 상하이 11/16 콜 기록 공시 — 리드타임 7~8개월, 첫 동 거의 풀가동",
+    "reaction": "원인 구분 미확인"
+   },
+   {
+    "date": "2027-01(회사 예고)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "ACM 상하이 2027 매출 전망·수주잔고 공시",
+    "check": "2027 매출 전망 $1.7B 이상, 잔고 전년 대비 증가율 유지",
+    "then": "$1.7B 이상이면 기본~강세, $1.5B 아래면 약세"
+   },
+   {
+    "date": "2027-02 말(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·10-K",
+    "check": "GM 42% 이상, 4Q 영업현금 흑자, 재고 $900M 아래",
+    "then": "셋 다 맞으면 기본 이상, GM 41% 아래면 약세"
+   },
+   {
+    "date": "수시",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "BIS 엔티티 리스트 변경",
+    "check": "모회사·다른 자회사 추가 지정 여부",
+    "then": "넓어지면 약세"
+   }
+  ],
+  "trade": {
+   "watch": "지지 구간은 11월 종가 저점 $39.80 부근과 겹친다. 기본 시나리오 대비 할인이 있는 구간만 본다",
+   "confirm": "1월 2027 매출 전망 $1.7B 이상과 4Q GM 42% 이상",
+   "invalid": "4Q GM 41% 아래 또는 재고 $900M 초과, 엔티티 리스트 확대",
+   "trim": "목표주가 부근에서는 GM 회복이 숫자로 확인됐는지를 먼저 본다",
+   "style": "11월에 종가 기준 하루 ±10% 넘게 움직인 날이 네 번 있었다. 실적·공시 전후 변동성이 크다"
   }
  }
 }

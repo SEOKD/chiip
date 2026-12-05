@@ -9,13 +9,13 @@ region_mix:
   US: 1.0
 tax: 0.11
 horizon: 10
-as_of: '2026-11-12'
+as_of: '2026-12-04'
 market:
-  date: '2026-11-12'
-  price: 49.88
+  date: '2026-12-04'
+  price: 41.62
   shares: 0.0738
   net_debt: -0.993
-  source: 가격 = 11/12 종가(TradingView). 주식 = Fiscal 3Q 재무 기준 69.9M(A·B주). 현금 = 현금 $906.4M
+  source: 가격 = 12/4 종가(TradingView). 주식 = Fiscal 3Q 재무 기준 69.9M(A·B주). 현금 = 현금 $906.4M
     + 단기투자 $437.2M(9/30, 정기예금 $370.3M 포함). 차입 = 단기 $130.7M + 장기 $212.4M(유동 $64.1M
     포함, 10-Q Note 7·9) + 리스 $7.6M = $350.7M. 회사 기준 순현금 약 $0.9B(리스 제외). 미국 현금 $337.9M,
     나머지는 중국·홍콩
@@ -23,55 +23,55 @@ rev0: 1.26
 ic0: 1.4752
 scenarios:
   base:
-    prob: 0.5
+    prob: 0.25
     growth:
-      start: 0.3651
+      start: 0.3492
       end: 0.035
-      decay: 0.651
+      decay: 0.581
     margin:
-      m0: 0.158
+      m0: 0.157
       target: 0.17
       year_target: 3
       lr: 0.16
       lam: 0.35
       anchors:
+      - 0.16
       - 0.168
-      - 0.178
     s2c: 1.1
   bull:
-    prob: 0.25
+    prob: 0.3
     growth:
-      start: 0.627
+      start: 0.5476
       end: 0.04
-      decay: 0.7010000000000001
+      decay: 0.631
     margin:
-      m0: 0.158
+      m0: 0.157
       target: 0.19
       year_target: 3
       lr: 0.16
       lam: 0.25
       anchors:
+      - 0.16
       - 0.168
-      - 0.178
     s2c: 1.265
   bear:
-    prob: 0.25
+    prob: 0.45
     growth:
-      start: 0.127
+      start: 0.1508
       end: 0.030000000000000002
-      decay: 0.551
+      decay: 0.481
     margin:
-      m0: 0.158
+      m0: 0.157
       target: 0.15
       year_target: 3
       lr: 0.16
       lam: 0.5
       anchors:
+      - 0.16
       - 0.168
-      - 0.178
     s2c: 0.935
 mc:
-  sigma_growth: 0.12
+  sigma_growth: 0.0992
   sigma_margin: 0.02
   sigma_s2c: 0.2
   sigma_wacc: 0.005
@@ -79,18 +79,23 @@ provenance:
   rev0: '회사 가이던스 중간값 [1.24, 1.28] (3Q 콜·보도자료 2026-11-05: FY2026 매출 $1.24~1.28B(+38~42%),
     직전 $1.125~1.175B. 4Q 출하는 3Q보다 많다. 4Q GM은 3Q보다 소폭 개선. CAPEX 약 $175M 유지. 실효세율 약
     10%)'
-  growth: 컨센서스 1년차 36.5%, 2년차 25.0%
-  margin: 1~2년차 컨센서스 16.8%, 17.8% 고정 → 목표 17%(3년차, 덮어쓰기) → 장기 수렴 16%
+  growth: 컨센서스 1년차 34.9%, 2년차 21.8%
+  margin: 1~2년차 컨센서스 16.0%, 16.8% 고정 → 목표 17%(3년차, 덮어쓰기) → 장기 수렴 16%
   s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.77 → 덮어쓰기 1.1
-  range: 컨센서스 최저·최고 추정 → 1년차 성장 12.7%~62.7%
-  probs: '데이터 묶음 지정 {''bear'': 0.25, ''base'': 0.5, ''bull'': 0.25}'
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 15.1%~54.8%
+  probs: '근거 계산 {''bear'': 0.55, ''base'': 0.15, ''bull'': 0.3} → 모델 조정 {''bear'':
+    0.45, ''base'': 0.25, ''bull'': 0.3}(계산값(약세 55·기본 15·강세 30)에서 약세를 10%p 낮추고 기본을
+    10%p 올렸다. ACM 상하이 수주잔고 RMB 17.1B(9/29, +88%)와 리드타임 7~8개월(11/16 콜)이 2027 상반기 매출을
+    받친다. 강세는 올리지 않았다 — 3Q 뒤 EPS 추정이 내려갔고 GM이 41.6%다) — 다음 해 매출 성장 분포로 계산 — 약세 +25.0%
+    아래·강세 +44.8% 위 확률. 내부 관점(컨센서스 +34.9%, σ 35.2%: 범위 39.7% ÷ d2(3) × 1.5) 70% + 외부
+    관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
   overrides: 재고 $851M·매출채권 $705M으로 운전자본이 무겁고 9M 영업현금이 −$106M이다. 한계 자본 효율은 1.2에서 1.1로
     더 낮춘다. 장기 EBIT 이익률은 조정 약 19%에서 SBC 2.7%를 뺀 약 17%, 중국 경쟁과 엔티티 리스트 부품 대체 비용을 감안해
     장기 수렴 16%로 둔다
   shares: 완전 희석 = 기본 0.0699(2026-09-30) + 옵션·RSU·워런트·전환 0.0039 — 3Q26 희석 가중평균 73.6M
     − 기본 69.7M = 3.9M(10-Q 손익계산서). 전환사채 없음
 notes:
-- 자동 생성(build_drivers) 2026-11-13 — 데이터 묶음 2026-11-12
+- 자동 생성(build_drivers) 2026-12-05 — 데이터 묶음 2026-12-04
 - '어닝콜 위험: GM 41.6% — 장기 범위 42~48% 하단 아래'
 - '어닝콜 위험: 3Q 영업현금 −$70.4M, 9M −$106.3M'
 - '어닝콜 위험: 재고 $851M(12월 말 $703M)'
@@ -102,3 +107,7 @@ evidence:
 - 3Q26 잠정 매출 보도자료(8-K 첨부) https://www.sec.gov/Archives/edgar/data/1680062/000162828026067734/a1028_acmrq32026prelimreva.htm
 - ACM Research 3Q 콜 2026-11-05, 2Q 콜 2026-08-07(요지만)
 - Kerrisdale Capital 펀드 레터 2Q26(요지)
+- ACM 상하이 2026-11 IR 활동 기록(8-K 2026-11-24, EX-99.1) https://www.sec.gov/Archives/edgar/data/1680062/000162828026075712/recordsofinvestorrelatio.htm
+- UBS Global Technology and AI Conference 2026-12-02 CFO 발언(제3자 전사, knowledge/models/conferences/notes)
+- '2026-12-05 갱신: 가격·일봉 TradingView 12/4 종가, 동종 종가 polygon·TradingView. 재무·추정은 12/1
+  Fiscal.ai 수집분(대체 원천 없음 — Fiscal.ai 주간 한도·Easyconomics 일일 한도)'
