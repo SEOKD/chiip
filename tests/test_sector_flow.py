@@ -33,6 +33,20 @@ class TestFlow(unittest.TestCase):
         self.assertEqual(ax["반도체 ↔ 소프트웨어"]["lean"], "반도체")
         self.assertEqual(ax["경기민감 ↔ 방어"]["lean"], "경기민감")
 
+    def test_render_without_volume_source(self):
+        # Proviser R-20261205-01: 거래량 원천이 없으면 '1.0배'를 찍지 않고 ±5% 초과에 단일 거래소 표시
+        from datetime import datetime, timezone
+        c = F.cfg()
+        q = {s: {"change": 0.0, "relative_volume_10d_calc": None} for s in F.symbols(c)}
+        q["NASDAQ:SMH"] = {"change": -6.0, "relative_volume_10d_calc": None}
+        r = F.compute(q, c)
+        t = F.render("장마감", datetime(2026, 12, 4, 20, 51, tzinfo=timezone.utc), r, None, None, c)
+        t = t if isinstance(t, str) else t.get("text", "")
+        self.assertNotIn("1.0배", t)
+        self.assertIn("■돈이 들어간 곳(SPY 대비 초과)", t)   # 2026-12-06 양식
+        self.assertTrue(t.startswith("미국 장마감 섹터 로테이션 · 12/05"))
+        self.assertIn("단일 거래소 가격", t)
+
     def test_open_close_compare(self):
         o = {"top": ["A", "B", "C"], "bottom": ["X", "Y", "Z"], "axes": [{"name": "성장 ↔ 가치", "lean": "성장"}]}
         c = {"top": ["A", "X", "D"], "bottom": ["B", "Y", "Q"], "axes": [{"name": "성장 ↔ 가치", "lean": "가치"}]}
