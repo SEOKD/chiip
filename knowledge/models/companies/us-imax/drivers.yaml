@@ -1,0 +1,101 @@
+auto: true
+id: us-imax
+name: IMAX
+ticker: IMAX
+unit: B$
+unit_usd: 1000000000.0
+industry: media_entertainment
+region_mix:
+  US: 0.4
+  CN: 0.25
+  EU: 0.15
+  JP: 0.1
+  KR: 0.1
+tax: 0.27
+horizon: 10
+as_of: '2026-12-05'
+market:
+  date: '2026-12-05'
+  price: 50.16
+  shares: 0.058187
+  net_debt: 0.036135
+  source: 가격 = 2026-12-04 종가 $50.16. 주식 수 55,202,901주(3Q26 10-Q 표지, SEC XBRL dei).
+    현금 $207.9M(9/30). 차입 = 전환사채 장부가 $244.1M(9/30, 원금 $250M·0.75%). 운영 리스 $11.1M(FY2025
+    말)은 차입에 넣지 않고 leases로 따로 적었다. IMAX China 소수지분 $97.8M은 minority로 뺀다
+rev0: 0.489
+ic0: 0.636572
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.0254
+      end: 0.035
+      decay: 0.7
+    margin:
+      m0: 0.3
+      target: 0.32
+      year_target: 3
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.31
+      - 0.32
+    s2c: 0.76
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.172
+      end: 0.04
+      decay: 0.75
+    margin:
+      m0: 0.3
+      target: 0.34
+      year_target: 3
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.31
+      - 0.32
+    s2c: 0.874
+  bear:
+    prob: 0.4
+    growth:
+      start: -0.0245
+      end: 0.030000000000000002
+      decay: 0.6
+    margin:
+      m0: 0.3
+      target: 0.3
+      year_target: 3
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.31
+      - 0.32
+    s2c: 0.646
+mc:
+  sigma_growth: 0.0491
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 0.489
+  growth: 컨센서스 1년차 2.5%, 2년차 7.3%
+  margin: 1~2년차 컨센서스 31.0%, 32.0% 고정 → 목표 32%(3년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.76
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -2.5%~17.2%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.3, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +0.0% 아래·강세 +9.9% 위 확률. 내부 관점(컨센서스 +2.5%, σ 9.0%: 범위 19.7% ÷ d2(12) × 1.5)
+    70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: 완전 희석 = 기본 0.055202901(2026-09-30) + 옵션·RSU·워런트·전환 0.0030 — 3Q26 희석 가중 주식
+    58,007천 − 기본 55,023천 = 주식 보상 증분 2,984천 주(SEC X
+notes:
+- 자동 생성(build_drivers) 2026-12-05 — 데이터 묶음 2026-12-05
+- '어닝콜 위험: 대작 한 편 의존과 개봉 일정 변경'
+- '어닝콜 위험: 설치 일정이 극장 공사·개장 일정에 좌우'
+- '어닝콜 위험: 극장 사업자와의 수익배분 협상'
+evidence:
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921582&type=10-Q
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000921582&type=10-K
+- https://investors.imax.com/
+- https://www.bloomberg.com/news/videos/2026-12-01/imax-ceo-on-dune-part-3-2027-film-lineup-super-bowl-video
