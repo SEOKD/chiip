@@ -25,7 +25,7 @@ STATE = "ib_digest_feed"
 TYPE_HI = re.compile(r"Initiat|Upgrade|Downgrade|Raise|Cut|Primer|Deep ?Dive|Black ?Book|Outlook|Model|Forecast|개시|상향|하향|입문", re.I)
 TYPE_MID = re.compile(r"First ?Take|Earnings|Review|Q[1-4]|[1-4]Q", re.I)
 MAX_PICK = 1      # 한 통에 리포트 1건(2026-11-12 마스터 지시 — 같은 리포트를 여러 통으로 나누지 않는다)
-MAX_SEND = 3      # 회차당 통수 — 고르지 않고 매크로 외 전건을 차례로(2026-11-18 마스터 지시), 남은 것은 다음 회차
+MAX_SEND = 10     # 회차당 통수 — 10통(2026-12-05 마스터 지시 "회차당 1건만 고른다 — 이 조건을 회차당 10건으로 상한을 올리겠다. 주말과 주중 Pulse에 모두 적용"). 전: 3 — 고르지 않고 매크로 외 전건을 차례로(2026-11-18 마스터 지시), 남은 것은 다음 회차
 # 매크로(금리·환율·경제·전략·자산배분·원자재 시황) 자료는 해설하지 않는다(2026-11-18 마스터 지시 "매크로 외 산업 및 기업 관련 pdf는 읽도록").
 # 파일 이름으로 가른다 — 애매하면 산업·기업 쪽으로 둔다(놓치는 쪽보다 한 통 더 보내는 쪽).
 MACRO = re.compile(r"Rates|\bFX\b|Macro|Economics? (Outlook|Indicators|Analyst)|Economics 20|Treasur|Fixed Income|Strategy|Equity Outlook|Global Outlook|"
