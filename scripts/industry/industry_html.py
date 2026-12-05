@@ -138,6 +138,15 @@ def main(argv):
         print(f"[시각물 부족] 그래프 {n}개 < {AC.MIN_CHARTS}개 — 데이터팩 charts에 본문 숫자로 그래프를 더하고 다시 조립한다(scripts/industry/auto_charts.py)")
     if not d.get("tiles"):
         print("[시각물 부족] 머리 수치 타일(tiles)이 없다 — 데이터팩 tiles에 핵심 숫자 4~5개")
+    try:   # 노션 IB 요지를 최대한 본문에(2026-12-05 마스터 지시) — 막지 않고 목록만
+        import notion_library as NL
+        un = NL.unused_digests(d)
+        if un:
+            print(f"[노션 IB] 출처에 붙었지만 본문에 안 쓴 요지 {len(un)}건 — 관련 있으면 수요·반대 검증·증권사 반응 절에 넣고 다시 조립:")
+            for r in un[:15]:
+                print(f"  - {r.get('doc_date') or r.get('added')} {r.get('broker')} {r['name'][:70]} (knowledge/notion/digests/{r['id']}.md)")
+    except Exception as exc:  # noqa: BLE001
+        print(f"[노션 IB] 점검 건너뜀({type(exc).__name__})")
     return 0
 
 

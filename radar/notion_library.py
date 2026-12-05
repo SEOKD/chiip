@@ -93,9 +93,56 @@ def classify(title, cfg):
     return cfg["default_class"]
 
 
-def meta(name):
-    d = re.search(r"(20\d\d)[-_]?(\d\d)[-_]?(\d\d)", name)
-    return (name.split("_")[0] if name.startswith(("JPM_", "MS_", "GS_", "UBS_", "BofA_", "Citi_")) else "미확인", "-".join(d.groups()) if d else "")
+BROKERS = {"JPM": "JPM", "MS": "MS", "GS": "GS", "UBS": "UBS", "BofA": "BofA", "BOA": "BofA", "Citi": "Citi", "Bernstein": "Bernstein", "Barclays": "Barclays",
+           "DB": "DB", "Nomura": "Nomura", "HSBC": "HSBC", "RBC": "RBC", "Jefferies": "Jefferies", "Mizuho": "Mizuho", "Wedbush": "Wedbush", "Evercore": "Evercore",
+           "Cantor": "Cantor", "Macquarie": "Macquarie", "SemiAnalysis": "SemiAnalysis", "CLSA": "CLSA", "Daiwa": "Daiwa", "SMBC": "SMBC"}
+# 본문 첫머리 서명 → 증권사(파일 이름에 증권사가 없을 때, 예: 'Americas_Payment_Technology__…' — 2026-12-05 점검: 880건 중 820건이 '미확인')
+BROKER_TEXT = [("J.P. Morgan", "JPM"), ("J.P.Morgan", "JPM"), ("Morgan Stanley", "MS"), ("Goldman Sachs", "GS"), ("BofA Global Research", "BofA"), ("Bank of America", "BofA"),
+               ("Citi Research", "Citi"), ("Citigroup", "Citi"), ("Bernstein", "Bernstein"), ("Barclays", "Barclays"), ("Deutsche Bank", "DB"), ("Nomura", "Nomura"),
+               ("UBS", "UBS"), ("HSBC", "HSBC"), ("RBC Capital Markets", "RBC"), ("Jefferies", "Jefferies"), ("Mizuho", "Mizuho"), ("SemiAnalysis", "SemiAnalysis")]
+MONTHS = {m: i for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"], 1)}
+_MON = "(" + "|".join(m[:3] for m in MONTHS) + r")[a-z]*\.?"
+
+
+def _date_in(s, cap=""):
+    """문자열에서 첫 날짜 → YYYY-MM-DD (2025~2027만, cap(올린 날) 이후 날짜는 전망 시점이라 건너뛴다 — 'Outlook 2027_2028'·'2027-01-01 시행')"""
+    for rx, f in ((r"(202[5-7])[-_.]?(\d\d)[-_.]?(\d\d)(?!\d)", lambda m: (m[1], m[2], m[3])),
+                  (_MON + r"\s+(\d{1,2}),?\s+(202[5-7])", lambda m: (m[3], MONTHS_N(m[1]), m[2])),
+                  (r"(\d{1,2})\s+" + _MON + r",?\s+(202[5-7])", lambda m: (m[3], MONTHS_N(m[2]), m[1])),
+                  (r"^(2[5-7])(\d\d)(\d\d)(?=[ _])", lambda m: ("20" + m[1], m[2], m[3]))):   # 앞머리 261116
+        for m in re.finditer(rx, s, re.I | re.M):
+            y, mo, d = f(m)
+            try:
+                iso = date(int(y), int(mo), int(d)).isoformat()
+            except (ValueError, TypeError):
+                continue
+            if not cap or iso <= cap:
+                return iso
+    return ""
+
+
+def MONTHS_N(s):
+    return MONTHS.get(next((k for k in MONTHS if k.startswith(s[:3].lower())), ""), 0)
+
+
+def valid_day(s, cap=""):
+    try:
+        iso = date.fromisoformat(str(s)[:10]).isoformat()
+    except ValueError:
+        return ""
+    return iso if not cap or iso <= cap else ""
+
+
+def meta(name, text="", cap=""):
+    """(증권사, 문서일) — 파일 이름 'JPM - 제목'·'JPM_…'·'RBC November 2, 2026 …' 꼴과 본문 첫머리(3,000자)에서 찾는다(2026-12-05 점검으로 보강).
+    cap = 올린 날 — 그보다 뒤 날짜는 문서일이 아니다"""
+    head = re.split(r"\s+-\s+|_| ", str(name), maxsplit=1)[0]
+    broker = BROKERS.get(head) or BROKERS.get(head.upper()) or ""
+    top = (text or "")[:3000]
+    if not broker and top:
+        hit = min(((top.find(k), v) for k, v in BROKER_TEXT if k in top), default=None)
+        broker = hit[1] if hit else ""
+    return broker or "미확인", _date_in(str(name), cap) or _date_in(top, cap)
 
 
 def sync(text, rows, cfg, cos, today):
@@ -110,7 +157,7 @@ def sync(text, rows, cfg, cos, today):
         if fid in have or ext not in cfg["kinds"]:
             continue
         have.add(fid)
-        broker, doc = meta(name)
+        broker, doc = meta(name, "", today)
         new.append({"id": fid, "name": name, "kind": ext, "cls": cls, "page": title, "broker": broker, "doc_date": doc, "entities": ";".join(match(name, "", cos)), "related": "",
                     "status": "new", "chars": 0, "added": today, "reference": m.group(0)})
     return new
@@ -190,6 +237,10 @@ def put(data, rows, cos):
                 done += 1
                 continue
             main_ids = match(row["name"], "", cos)   # 파일 이름 = 주 대상, 본문에만 나오면 관련 회사
+            if row.get("broker") in (None, "", "미확인") or not row.get("doc_date"):   # 본문 첫머리로 증권사·문서일 보강
+                b, dd = meta(row["name"], text, row.get("added") or "")
+                row["broker"] = row["broker"] if row.get("broker") not in (None, "", "미확인") else b
+                row["doc_date"] = valid_day(row.get("doc_date"), row.get("added") or "") or dd
             row.update({"status": "text", "chars": len(text), "entities": ";".join(main_ids), "related": ";".join(x for x in match("", text, cos) if x not in main_ids)})
             done += 1
         except Exception as exc:
@@ -251,7 +302,7 @@ def pull(token, rows, cfg, cos, today, limit=40):
             if row and (row["page"], row["cls"]) != (page, cls) and row["page"] == title:   # 하위 페이지 이름으로 다시 분류
                 row["page"], row["cls"] = page, cls
             if not row:
-                broker, doc = meta(name)
+                broker, doc = meta(name, "", today)
                 row = {"id": bid, "name": name, "kind": ext, "cls": cls, "page": page, "broker": broker, "doc_date": doc,
                        "entities": ";".join(match(name, "", cos)), "related": "", "status": "new", "chars": 0, "added": today,
                        "reference": f"notion-file-block://{bid}/api?name={urllib.parse.quote(name)}"}
@@ -345,8 +396,11 @@ def mentions(r, cid, cos=None):
     c = next((x for x in (cos if cos is not None else _cos()) if x["id"] == cid), None)
     f = CACHE / f"{r['id']}.txt"
     n = 0
-    if c and f.exists():
-        t = f.read_text(encoding="utf-8", errors="ignore")
+    dg = DIGESTS / f"{r['id']}.md"
+    if c and (f.exists() or dg.exists()):
+        t = f.read_text(encoding="utf-8", errors="ignore") if f.exists() else ""
+        if dg.exists() and len(t.strip()) < IMAGE_CHARS:   # 이미지 PDF는 그림을 읽고 쓴 요지로 센다(2026-12-05 점검 — 156건이 후보에서 빠졌다)
+            t += "\n" + dg.read_text(encoding="utf-8", errors="ignore")
         pats = [re.escape(x) for x in c["names"]]
         if len(c["ticker"]) >= 3 and c["ticker"].isalpha():
             n += len(re.findall(r"(?<![A-Za-z])" + re.escape(c["ticker"]) + r"(?![A-Za-z])", t))
@@ -479,6 +533,25 @@ def industry_gate(dp, key, sub=None, members=()):
                          + f" → 요지를 쓰고 py radar/notion_library.py --digest <id> <파일>. 목록: py radar/notion_library.py --industry {key}")
     src = list(dp.get("sources") or [])
     return {**dp, "sources": src + [c for c in cites if c not in src]}
+
+
+def unused_digests(report, rows=None):
+    """리포트 JSON에서 출처로 붙었지만 본문(출처 줄 밖)에 쓰이지 않은 요지 자료 — 막지 않고 알려 준다
+    (2026-12-05 마스터 지시 "연관 있는 pdf가 있다면 최대한 많이 활용하도록 해" — 점검에서 출처 770건 중 본문 사용 약 9%)"""
+    rows = rows if rows is not None else read()
+    body = json.dumps({k: v for k, v in report.items() if k != "sources"}, ensure_ascii=False)
+    src = " ".join(s for s in report.get("sources") or [] if "노션" in s)
+    out = []
+    for r in rows:
+        if r["status"] != "digest" or r["name"] not in src:
+            continue
+        t = doc_title(r["name"])
+        b = r.get("broker") if r.get("broker") not in (None, "", "미확인") else ""
+        d = (r.get("doc_date") or "")[5:]
+        used = (len(t) >= 12 and t[:28] in body) or (b and d and re.search(re.escape(b) + r"[^\"\]]{0,60}?" + re.escape(d), body))
+        if not used:
+            out.append(r)
+    return out
 
 
 BROKER_ALIAS = {"MS": "MS|Morgan[ _]?Stanley", "GS": "GS|Goldman", "JPM": "JPM|JP[ _]?Morgan", "BofA": "BofA|BOFA|BOA|boa|Bank of America", "Citi": "Citi", "Bernstein": "Bernstein",
@@ -629,8 +702,25 @@ def main(argv):
     ap.add_argument("--digest", nargs=2, metavar=("ID", "FILE"))
     ap.add_argument("--pull", action="store_true")
     ap.add_argument("--week", nargs="?", const="", metavar="YYYY-MM-DD")   # 그 주 IB 리포트(Weekly, 2026-11-22)   # NOTION_TOKEN으로 색인·내려받기(2026-11-04)
+    ap.add_argument("--remeta", action="store_true")   # 증권사·문서일 다시 채우기(2026-12-05 점검)
     a = ap.parse_args(argv)
     cfg, rows = config(), read()
+    if a.remeta:
+        n = 0
+        for r in rows:
+            cap = r.get("added") or ""
+            if r.get("broker") not in (None, "", "미확인") and valid_day(r.get("doc_date"), cap):
+                continue
+            p = CACHE / f"{r['id']}.txt"
+            b, dd = meta(r["name"], p.read_text(encoding="utf-8", errors="ignore") if p.exists() else "", cap)
+            nb = r["broker"] if r.get("broker") not in (None, "", "미확인") else b
+            nd = valid_day(r.get("doc_date"), cap) or dd
+            if (nb, nd) != (r.get("broker"), r.get("doc_date")):
+                r["broker"], r["doc_date"], n = nb, nd, n + 1
+        write(rows)
+        ib = [r for r in rows if r["cls"] == "IB 리포트"]
+        print(f"[노션 자료] 메타 보강 {n}건 — IB {len(ib)}건 중 증권사 미확인 {sum(r['broker'] in ('', '미확인') for r in ib)}, 문서일 빈칸 {sum(not r['doc_date'] for r in ib)}")
+        return 0
     if a.week is not None:
         ws = week(a.week or None, rows=rows, cfg=cfg)
         print(f"[노션 IB·주간] {len(ws)}건 — 요지 있음 {sum(r['status'] == 'digest' for r in ws)}, 요지 작성 필요 {sum(r['status'] == 'text' for r in ws)}")
