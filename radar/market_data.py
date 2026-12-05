@@ -12,6 +12,15 @@
 사용: py radar/market_data.py --status
       py radar/market_data.py quote SPY NVDA LSE:RR.        → JSON {심볼: {price, change_pct, volume, avg_volume, at, src}}
       py radar/market_data.py history NVDA [일수=60]          → JSON [{date, open, high, low, close, volume}]
+
+2026-12-05 확장(마스터 지시 "주가를 파악하는 파이프라인을 더 찾자. 그렇게 하면 TradingView, easycomics, Fiscal.ai 일일 한도를 넘기지 않을 수 있을 것 같다"
+· "대만 TWSE·TPEx OpenAPI는 키 없이 URL로 접근하라"):
+  새 원천  Finnhub /quote(미국, 60회/분) · FMP stable/quote·historical-price-eod(250회/일, 묶음 조회는 유료라 종목별) ·
+           Polygon v2/aggs 일봉(5회/분, 전 종목 grouped는 무료 키로 403) · 공공데이터포털 금융위 주식시세정보(한국, 키 DATA_GO_KR_KEY) ·
+           TWSE·TPEx OpenAPI 전 종목 당일 종가(키 없음, 하루 1회 받아 캐시)
+  속도 제한 원천마다 분당·시간당 상한(config market_data.rate) — 넘으면 짧게 기다리거나(≤15초) 다음 원천으로. 429는 하루 전체가 아니라 cooldown_min만 막는다
+           (2026-12-05 Tiingo가 63/900건에서 시간당 50건 한도로 429 → 그날 전체를 막던 문제).
+  일봉 캐시 radar/state/bars/<심볼>.json — 마지막 거래일까지 있으면 호출 없이 돌려주고, 없으면 빈 날짜만 받아 붙인다.
 """
 import json
 import re
@@ -28,7 +37,13 @@ from pollers import common  # noqa: E402
 STATE = "market_data"
 DEFAULT = {"quote": ["tiingo", "twelvedata", "eodhd"], "history": ["tiingo", "twelvedata", "eodhd"],
            "daily_cap": {"tiingo": 900, "twelvedata": 700, "eodhd": 15}}
-KEYS = {"tiingo": "TIINGO_API_KEY", "twelvedata": "TWELVEDATA_API_KEY", "eodhd": "EODHD_API_KEY"}
+KEYS = {"tiingo": "TIINGO_API_KEY", "twelvedata": "TWELVEDATA_API_KEY", "eodhd": "EODHD_API_KEY",
+        "finnhub": "FINNHUB_API_KEY", "fmp": "FMP_API_KEY", "polygon": "POLYGON_API_KEY", "datagokr": "DATA_GO_KR_KEY", "twse": None}
+RATE = {"finnhub": {"min": 55}, "fmp": {"min": 20}, "polygon": {"min": 4}, "tiingo": {"hour": 45}, "twelvedata": {"min": 7}, "datagokr": {"min": 30}}
+COOL = {"tiingo": 65, "twelvedata": 2, "finnhub": 2, "polygon": 2, "fmp": 24 * 60, "eodhd": 24 * 60, "datagokr": 60, "twse": 60}
+KR_EX = {"KRX", "KS", "KQ", "KO", "KOSPI", "KOSDAQ"}
+TW_EX = {"TWSE", "TW", "TPEX", "TWO"}
+BARS = common.ROOT / "radar" / "state" / "bars"
 US_EX = {"NASDAQ", "NYSE", "AMEX", "ARCA", "BATS", "NYSEARCA", "US", ""}
 EOD_EX = {"LSE": "LSE", "XETR": "XETRA", "TSE": "TSE", "KRX": "KO", "KOSDAQ": "KQ", "TWSE": "TW", "HKEX": "HK", "EURONEXT": "PA", "SIX": "SW"}
 
@@ -44,7 +59,7 @@ def split(sym):
     if ":" in s:
         ex, t = s.split(":", 1)
         return ex.upper(), t
-    m = re.match(r"^(.+?)\.(LSE|XETRA|TSE|KO|KQ|TW|HK|PA|SW)$", s)
+    m = re.match(r"^(.+?)\.(LSE|XETRA|TSE|KO|KQ|KS|TW|TWO|HK|PA|SW)$", s)
     return (m.group(2), m.group(1)) if m else ("", s)
 
 
@@ -67,6 +82,9 @@ def _ok(src, st, c, n=1):
     off = (st.get("off") or {}).get(src)
     if off and off >= _day():
         return False
+    until = (common.load_state(STATE + "_until", {}) or {}).get(src)
+    if until and datetime.fromisoformat(until) > datetime.now(timezone.utc):
+        return False
     return st["used"].get(src, 0) + n <= int(c["daily_cap"].get(src, 10 ** 6))
 
 
@@ -76,9 +94,40 @@ def _spend(src, st, n=1):
 
 
 def _off(src, st, why):
-    st.setdefault("off", {})[src] = _day()
+    """429·402 → 원천별 냉각(COOL 분). 하루 상한형(FMP·EODHD)만 그날 전체를 막는다"""
+    mins = COOL.get(src, 60)
     st.setdefault("why", {})[src] = why[:120]
+    if mins >= 24 * 60:
+        st.setdefault("off", {})[src] = _day()
+    else:
+        u = common.load_state(STATE + "_until", {}) or {}
+        u[src] = (datetime.now(timezone.utc) + timedelta(minutes=mins)).isoformat()
+        common.save_state(STATE + "_until", u)
     common.save_state(STATE, st)
+
+
+def _pace(src, c=None):
+    """분당·시간당 상한 — 자리가 15초 안에 나면 기다리고, 아니면 False(다음 원천으로)"""
+    lim = {**RATE.get(src, {}), **(((c or {}).get("rate") or {}).get(src) or {})}
+    if not lim:
+        return True
+    for _ in range(2):
+        r = common.load_state(STATE + "_rate", {}) or {}
+        now = time.time()
+        ts = [t for t in r.get(src, []) if now - t < 3600]
+        wait = 0
+        if lim.get("min") and len([t for t in ts if now - t < 60]) >= lim["min"]:
+            wait = 60 - (now - sorted(t for t in ts if now - t < 60)[-lim["min"]])
+        if lim.get("hour") and len(ts) >= lim["hour"]:
+            wait = max(wait, 3600 - (now - sorted(ts)[-lim["hour"]]))
+        if wait <= 0:
+            r[src] = ts + [now]
+            common.save_state(STATE + "_rate", r)
+            return True
+        if wait > 15:
+            return False
+        time.sleep(wait + 0.5)
+    return False
 
 
 def _get(url):
@@ -147,7 +196,104 @@ def eodhd_quote(key, syms, get=_get):
     return out, 1
 
 
-QUOTE = {"tiingo": tiingo_quote, "twelvedata": twelvedata_quote, "eodhd": eodhd_quote}
+def finnhub_quote(key, syms, get=_get):
+    out, calls = {}, 0
+    for s in [x for x in syms if is_us(x)]:
+        if not _pace("finnhub"):
+            break
+        r = get(f"https://finnhub.io/api/v1/quote?symbol={split(s)[1].upper()}&token={key}")
+        calls += 1
+        if r and r.get("c"):
+            out[s] = {"price": r["c"], "change_pct": r.get("dp"), "volume": None, "avg_volume": None,
+                      "at": datetime.fromtimestamp(int(r["t"]), timezone.utc).isoformat() if r.get("t") else None, "src": "Finnhub"}
+    return out, calls
+
+
+def fmp_quote(key, syms, get=_get):
+    out, calls = {}, 0
+    for s in [x for x in syms if is_us(x)]:
+        if not _pace("fmp"):
+            break
+        d = get(f"https://financialmodelingprep.com/stable/quote?symbol={split(s)[1].upper()}&apikey={key}")
+        calls += 1
+        r = (d or [{}])[0] if isinstance(d, list) else {}
+        if r.get("price"):
+            out[s] = {"price": r["price"], "change_pct": r.get("changePercentage"), "volume": r.get("volume"), "avg_volume": None,
+                      "at": datetime.fromtimestamp(int(r["timestamp"]), timezone.utc).isoformat() if r.get("timestamp") else None, "src": "FMP"}
+    return out, calls
+
+
+def _kr_code(sym):
+    ex, t = split(sym)
+    return t.zfill(6) if ex in KR_EX and t.isdigit() else None
+
+
+def _datagokr(key, code, rows=1, start=None, get=_get):
+    q = {"serviceKey": key, "resultType": "json", "numOfRows": rows, "likeSrtnCd": code}
+    if start:
+        q["beginBasDt"] = start.replace("-", "")
+    d = get("https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo?" + urllib.parse.urlencode(q))
+    items = (((d.get("response") or {}).get("body") or {}).get("items") or {}).get("item") or []
+    return [r for r in (items if isinstance(items, list) else [items]) if r.get("srtnCd") == code]
+
+
+def datagokr_quote(key, syms, get=_get):
+    """한국 — 금융위 주식시세정보(전 영업일 종가, 하루 늦음)"""
+    out, calls = {}, 0
+    for s in syms:
+        code = _kr_code(s)
+        if not code or not _pace("datagokr"):
+            continue
+        rows = _datagokr(key, code, 1, get=get)
+        calls += 1
+        if rows:
+            r = rows[0]
+            out[s] = {"price": float(r["clpr"]), "change_pct": float(r.get("fltRt") or 0), "volume": float(r.get("trqu") or 0), "avg_volume": None,
+                      "at": f"{r['basDt'][:4]}-{r['basDt'][4:6]}-{r['basDt'][6:]}", "src": "금융위 주식시세정보(전 영업일 종가)"}
+    return out, calls
+
+
+def _tw_table(get=_get):
+    """TWSE·TPEx OpenAPI 전 종목 당일 종가 — 키 없음, 하루 1회 받아 캐시(radar/state/tw_close.json)"""
+    st = common.load_state("tw_close", {})
+    if st.get("day") == _day() and st.get("rows"):
+        return st["rows"], 0
+    rows = {}
+    for r in get("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL") or []:
+        try:
+            c, ch = float(r["ClosingPrice"]), float(r.get("Change") or 0)
+            rows[r["Code"]] = {"close": c, "chg": ch, "vol": float(r.get("TradeVolume") or 0), "date": r.get("Date"), "mkt": "TWSE"}
+        except (ValueError, KeyError, TypeError):
+            continue
+    for r in get("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes") or []:
+        try:
+            c, ch = float(r["Close"]), float(str(r.get("Change") or 0).strip() or 0)
+            rows[r["SecuritiesCompanyCode"]] = {"close": c, "chg": ch, "vol": float(r.get("TradingShares") or 0), "date": r.get("Date"), "mkt": "TPEx"}
+        except (ValueError, KeyError, TypeError):
+            continue
+    common.save_state("tw_close", {"day": _day(), "rows": rows})
+    return rows, 2
+
+
+def twse_quote(key, syms, get=_get):
+    tw = [s for s in syms if split(s)[0] in TW_EX]
+    if not tw:
+        return {}, 0
+    rows, calls = _tw_table(get)
+    out = {}
+    for s in tw:
+        r = rows.get(split(s)[1])
+        if r and r["close"]:
+            prev = r["close"] - r["chg"]
+            d = str(r.get("date") or "")   # 민국력 1151204 → 2026-12-04
+            at = f"{int(d[:3]) + 1911}-{d[3:5]}-{d[5:7]}" if len(d) == 7 and d.isdigit() else None
+            out[s] = {"price": r["close"], "change_pct": round(r["chg"] / prev * 100, 3) if prev else None, "volume": r["vol"], "avg_volume": None,
+                      "at": at, "src": f"{r['mkt']} OpenAPI(당일 종가)"}
+    return out, calls
+
+
+QUOTE = {"tiingo": tiingo_quote, "twelvedata": twelvedata_quote, "eodhd": eodhd_quote,
+         "finnhub": finnhub_quote, "fmp": fmp_quote, "datagokr": datagokr_quote, "twse": twse_quote}
 
 
 def tiingo_history(key, sym, start, get=_get):
@@ -175,7 +321,72 @@ def eodhd_history(key, sym, start, get=_get):
              "volume": r.get("volume")} for r in rows or []]
 
 
-HISTORY = {"tiingo": tiingo_history, "twelvedata": twelvedata_history, "eodhd": eodhd_history}
+def polygon_history(key, sym, start, get=_get):
+    if not is_us(sym):
+        return None
+    if not _pace("polygon"):
+        raise RuntimeError("분당 상한")
+    end = common.now_kst().date().isoformat()
+    d = get(f"https://api.polygon.io/v2/aggs/ticker/{split(sym)[1].upper()}/range/1/day/{start}/{end}?adjusted=true&sort=asc&limit=5000&apiKey={key}")
+    return [{"date": datetime.fromtimestamp(r["t"] / 1000, timezone(timedelta(hours=-5))).date().isoformat(), "open": r.get("o"), "high": r.get("h"),
+             "low": r.get("l"), "close": r.get("c"), "volume": r.get("v")} for r in (d or {}).get("results") or []]
+
+
+def fmp_history(key, sym, start, get=_get):
+    if not is_us(sym):
+        return None
+    if not _pace("fmp"):
+        raise RuntimeError("분당 상한")
+    d = get(f"https://financialmodelingprep.com/stable/historical-price-eod/full?symbol={split(sym)[1].upper()}&from={start}&apikey={key}")
+    return sorted(({"date": r["date"][:10], "open": r.get("open"), "high": r.get("high"), "low": r.get("low"), "close": r.get("close"),
+                    "volume": r.get("volume")} for r in (d if isinstance(d, list) else [])), key=lambda r: r["date"])
+
+
+def datagokr_history(key, sym, start, get=_get):
+    code = _kr_code(sym)
+    if not code:
+        return None
+    if not _pace("datagokr"):
+        raise RuntimeError("분당 상한")
+    rows = _datagokr(key, code, 500, start, get=get)
+    return sorted(({"date": f"{r['basDt'][:4]}-{r['basDt'][4:6]}-{r['basDt'][6:]}", "open": float(r["mkp"]), "high": float(r["hipr"]),
+                    "low": float(r["lopr"]), "close": float(r["clpr"]), "volume": float(r.get("trqu") or 0)} for r in rows), key=lambda r: r["date"])
+
+
+HISTORY = {"tiingo": tiingo_history, "twelvedata": twelvedata_history, "eodhd": eodhd_history,
+           "polygon": polygon_history, "fmp": fmp_history, "datagokr": datagokr_history}
+
+
+def _bars_path(sym):
+    return BARS / (re.sub(r"[^A-Za-z0-9._-]", "_", sym.upper()) + ".json")
+
+
+def _last_session(today=None):
+    """마지막으로 끝난 거래일(주말만 고려 — 휴장일은 캐시가 한 번 더 부르는 정도로 넘어간다)"""
+    d = (today or common.now_kst().date()) - timedelta(days=1)
+    while d.weekday() >= 5:
+        d -= timedelta(days=1)
+    return d.isoformat()
+
+
+def _cache_get(sym, days):
+    p = _bars_path(sym)
+    try:
+        c = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return None, []
+    rows = c.get("rows") or []
+    fresh = bool(rows) and (rows[-1]["date"] >= _last_session() or c.get("checked") == _day())
+    return (rows[-days:] if fresh and len(rows) >= min(days, c.get("max_days", days)) else None), rows
+
+
+def _cache_put(sym, rows, src, old=()):
+    m = {r["date"]: r for r in old}
+    m.update({r["date"]: r for r in rows})
+    BARS.mkdir(parents=True, exist_ok=True)
+    allr = [m[k] for k in sorted(m)][-800:]
+    _bars_path(sym).write_text(json.dumps({"src": src, "checked": _day(), "max_days": len(allr), "rows": allr}, ensure_ascii=False), encoding="utf-8")
+    return allr
 
 
 # ---------- 라우터 ----------
@@ -189,14 +400,14 @@ def quote(syms, env=None, fns=None):
         left = [s for s in syms if s not in out]
         if not left:
             break
-        if not env.get(KEYS[src]):
+        if KEYS.get(src) and not env.get(KEYS[src]):
             why[src] = "키 없음"
             continue
         if not _ok(src, st, c, 1):
             why[src] = "오늘 상한·막힘"
             continue
         try:
-            got, calls = fns[src](env[KEYS[src]], left)
+            got, calls = fns[src](env.get(KEYS[src] or "", ""), left)
             _spend(src, st, calls)
             out.update(got)
         except urllib.error.HTTPError as e:
@@ -208,11 +419,18 @@ def quote(syms, env=None, fns=None):
     return out, why
 
 
-def history(sym, days=60, env=None, fns=None):
+def history(sym, days=60, env=None, fns=None, cache=True):
     c, st = cfg(), _st()
     env = env if env is not None else common.load_env()
     fns = fns or HISTORY
+    old = []
+    if cache:
+        hit, old = _cache_get(sym, days)
+        if hit:
+            return hit, "캐시", {}
     start = (common.now_kst().date() - timedelta(days=int(days * 1.5) + 5)).isoformat()
+    if old and len(old) >= days:   # 빈 날짜만 받는다
+        start = old[-1]["date"]
     why = {}
     for src in c["history"]:
         if not env.get(KEYS[src]):
@@ -228,7 +446,8 @@ def history(sym, days=60, env=None, fns=None):
                 continue
             _spend(src, st, 1)
             if rows:
-                return rows[-days:], src, why
+                allr = _cache_put(sym, rows, src, old) if cache else rows
+                return allr[-days:], src, why
             why[src] = "빈 응답"
         except urllib.error.HTTPError as e:
             if e.code in (401, 402, 403, 429):
@@ -258,9 +477,13 @@ def connectors(now=None):
         bad = bool(until and datetime.fromisoformat(until) > now)
         out[ch] = {"ok": not bad, "note": f"막힘 {until[5:16]}까지" if bad else "정상(기록상)"}
     st, c, env = _st(), cfg(), common.load_env()
+    u = common.load_state(STATE + "_until", {}) or {}
     for src in KEYS:
-        out[src] = {"ok": bool(env.get(KEYS[src])) and _ok(src, st, c), "note": f"오늘 {st['used'].get(src, 0)}/{c['daily_cap'].get(src)}" +
-                    ("" if env.get(KEYS[src]) else " · 키 없음") + (f" · 막힘({(st.get('why') or {}).get(src)})" if (st.get('off') or {}).get(src) == _day() else "")}
+        has = not KEYS[src] or bool(env.get(KEYS[src]))
+        cool = u.get(src) and datetime.fromisoformat(u[src]) > datetime.now(timezone.utc)
+        out[src] = {"ok": has and _ok(src, st, c), "note": f"오늘 {st['used'].get(src, 0)}/{c['daily_cap'].get(src, '-')}" +
+                    ("" if has else " · 키 없음") + (f" · 막힘({(st.get('why') or {}).get(src)})" if (st.get('off') or {}).get(src) == _day() else "") +
+                    (f" · 냉각 {datetime.fromisoformat(u[src]).astimezone(timezone(timedelta(hours=9))).strftime('%H:%M')}까지" if cool else "")}
     return out
 
 
