@@ -24,6 +24,10 @@ CFG = ROOT / "config" / "industry_logic.yaml"
 STRENGTH = {"확정사실": 5, "가이던스": 4, "채널체크": 3, "추정": 3, "자체추론": 2, "미확인": 0}
 
 
+TITLE_MAX = 32      # 제목 글자 수 상한(2026-12-05 마스터 지시)
+SUBTITLE_MAX = 60   # 부제목 글자 수 상한 — 한 문장
+
+
 def cfg():
     return yaml.safe_load(CFG.read_text(encoding="utf-8"))
 
@@ -105,6 +109,14 @@ def gate(dp, kind, c=None):
         cov = {str(x.get("country") or "").upper() for x in dp.get("coverage") or []} - {""}
         if len(cov) < c["min_countries"]:
             bad.append(f"다룬 회사의 나라 {len(cov)}곳 — {c['min_countries']}곳 이상(coverage[{{name, country}}], 다른 나라 동종사는 config/industry_peers.yaml)")
+    # 제목·부제목 길이(2026-12-05 마스터 지시 "제목과 부제목에 너무 글이 많이 들어간다. 줄여라") — 숫자·근거·괄호는 한 장 요약·본문으로
+    tl, sl = len(str(dp.get("title") or "")), len(str(dp.get("subtitle") or ""))
+    if tl > TITLE_MAX:
+        bad.append(f"제목 {tl}자 — {TITLE_MAX}자 이내('주제 — 결론 한 구절')")
+    if sl > SUBTITLE_MAX:
+        bad.append(f"부제목 {sl}자 — {SUBTITLE_MAX}자 이내 한 문장, 괄호 풀이·여러 숫자 나열 금지")
+    if "(" in str(dp.get("subtitle") or ""):
+        bad.append("부제목에 괄호 — 풀이는 본문으로")
     title = f"{dp.get('title', '')} {dp.get('industry_name', '')}"
     bad += [f"제목·산업명이 한 나라로 한정됨('{w}')" for w in c.get("country_words", []) if f"{w} " in title[:12] or title.startswith(w)]
     if kind in c.get("market_size_required", []):   # 시장 규모 — 지금 값과 전망(범위), 출처 필수
