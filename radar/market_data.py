@@ -26,7 +26,7 @@
   Marketstack eod(월 100회라 하루 3회, 해외 최후) · companiesmarketcap 순위 CSV(`mcap <분류 경로>`, 하루 1회 캐시 — 약관이 비편집 재배포만 막아 내부 참고용)
   Nasdaq Data Link 무료 키로는 현재 주가 데이터셋이 없다(WIKI는 2018년 종료) — 주가 원천에서 뺀다.
   약관 점검(2026-12-05): nasdaq.com 약관이 자동 수집 명시 금지 → api.nasdaq.com 제외. kabutan·minkabu는 약관 페이지부터 봇에 403(사실상 차단) → 제외.
-  stockanalysis.com 약관 원문 못 찾음 → 확인 전 제외. Cboe 약관은 '개인 비상업 열람·사본 1부'만 → 업무 사용 여부는 마스터 판단 대기.
+  stockanalysis.com 약관 원문 못 찾음 → 확인 전 제외. Cboe 약관은 '개인 비상업 열람·사본 1부'만 — 마스터 사용 승인(2026-12-05 "Use it")했으나 지연 시세 API(cdn-api.cboe.com)가 비브라우저 요청에 Cloudflare 403 → 봇 차단 우회는 하지 않으므로 연결 불가.
 """
 import json
 import re
