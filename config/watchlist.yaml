@@ -26,3 +26,5 @@ tenbagger_gate:           # 2026-11-29 마스터 지시 "Ten-bagger 리스트 �
   report_days: 45         # buy_call.report_days와 같게
   remove_days: 2          # 관문이 넣은 종목이 서로 다른 날 연속 미달이면 종료(사후 보고)
   suggest_n: 5            # Daily '담을 후보' 개수
+book:                     # 내 종목 장부(scripts/portfolio/book.py)
+  rescore_per_run: 8      # 회차마다 알파가 가장 오래된 종목부터 이만큼 재채점(2026-12-05 — 재채점이 밀려 제외 판정이 3주 멈춤). 주중 4회면 하루 32종목

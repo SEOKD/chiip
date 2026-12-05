@@ -49,7 +49,8 @@ def settings():
     a = yaml.safe_load((ROOT / "config" / "alpha.yaml").read_text(encoding="utf-8")) or {}
     w = yaml.safe_load((ROOT / "config" / "watchlist.yaml").read_text(encoding="utf-8")) or {}
     return {"stale_days": int(a.get("stale_days", 14)), "alpha_min": float((w.get("add") or {}).get("alpha_min", 6.0)),
-            "gate_alpha_min": float((w.get("tenbagger_gate") or {}).get("alpha_min", 5.0))}
+            "gate_alpha_min": float((w.get("tenbagger_gate") or {}).get("alpha_min", 5.0)),
+            "rescore_per_run": int((w.get("book") or {}).get("rescore_per_run", 8))}
 
 
 def next_earnings(today):
@@ -112,7 +113,9 @@ def run(today=None):
     rows = judge(hs, alpha, calls, killed, settings(), today, next_earnings(today))
     out = {"as_of": today.isoformat(), "rule": settings(), "rows": rows,
            "count": {v: sum(1 for r in rows if r["verdict"] == v) for v in ("유지", "재점검", "재채점", "제외")},
-           "rescore": [r["id"] for r in rows if r["verdict"] == "재채점"]}
+           # 이번 회차에 재채점할 종목 — 가장 오래된 알파부터 rescore_per_run개(2026-12-05: 회차마다 몇 종목만 골라 채점해 25종목이 3~4주 묵었고, 그동안 제외 판정이 멈췄다)
+           "rescore": [r["id"] for r in sorted((r for r in rows if r["verdict"] == "재채점"), key=lambda r: r["scored_on"] or "")][:settings()["rescore_per_run"]],
+           "rescore_backlog": sum(1 for r in rows if r["verdict"] == "재채점")}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     return out
