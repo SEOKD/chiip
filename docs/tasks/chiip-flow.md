@@ -1,4 +1,4 @@
-# Chiip Flow — 미국 장초·장마감 섹터 로테이션 (예약 작업 chiip-midterm-intraday, 표시 이름 Chiip Flow)
+# Chiip Flow — 미국 장초·장마감 섹터 로테이션 (예약 작업 chiip-midterm-intraday-2, 표시 이름 Chiip Flow — 2026-12-06 옛 id가 잘못 삭제돼 같은 일정·지시문으로 다시 등록)
 
 마스터 지시(2026-11-08): "Chiip Midterm은 앞으로 Chiip Flow로 이름을 바꾸고 미국 주식 시장의 장초, 장마감 섹터 로테이션 흐름을 관측하도록 해라."
 이전 지시(2026-11-07)를 잇는다: 장초·장마감만 보고, 장중에는 보내지 않는다. 중간선거 관측 기간 제한은 없앴다(상시).

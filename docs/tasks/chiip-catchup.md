@@ -10,7 +10,7 @@
 4. `rerun`이 있을 때만 텔레그램을 한 번 보낸다. 형식은 `[Chiip Ops] 누락 회차 재실행: <작업 이름> <회차 KST>(실행 기록 없음|실패)`이고, 발송은 `notify.send(..., "OPS")`로 한다. 없으면 아무것도 보내지 않는다.
 5. 같은 작업이 3회 연속 재실행 대상이면 재실행은 계속한다. 다만 텔레그램 끝에 `반복 누락 — 원인 점검 필요` 한 줄을 붙인다(판정 기록 `radar/state/catchup.json`).
 
-- 고빈도 작업(Pulse 10분·Pulse Weekend 1시간·Ten-bagger 30분)은 재실행하지도, '재실행 거부' 알림을 보내지도 않는다 — 다음 회차가 이어받는다(`catchup.py` NEXT_ROUND, 2026-12-06 마스터 지시 "재실행 거부 … chiip-pulse-weekend … 문제를 해결하라"). Chiip Flow(chiip-midterm-intraday)는 같은 날 마스터 지시로 예약을 지웠다.
+- 고빈도 작업(Pulse 10분·Pulse Weekend 1시간·Ten-bagger 30분)은 재실행하지도, '재실행 거부' 알림을 보내지도 않는다 — 다음 회차가 이어받는다(`catchup.py` NEXT_ROUND, 2026-12-06 마스터 지시 "재실행 거부 … chiip-pulse-weekend … 문제를 해결하라"). Chiip Flow는 남긴다 — 옛 id chiip-midterm-intraday를 지웠다가 같은 날 마스터 지시("Chiip Flow는 남겨둬야지. midterm 수급 관련해서만 지워라")로 chiip-midterm-intraday-2로 다시 등록했다.
 - 재실행된 작업은 원래 지시문대로 돈다. 산출물의 날짜·회차 표기는 실제 실행 시각 기준이고, 재실행이라는 사실은 Ops 알림에만 적는다.
 - `stale`(24시간이 지난 누락)는 재실행하지 않는다. 알림에 `오래된 누락: <작업> <회차>` 줄만 붙인다.
 - 무인 실행에서 앱이 `run_scheduled_task`를 거부하면 텔레그램 `재실행 거부 — 앱에서 지금 실행 필요: <작업>`은 같은 작업·같은 회차에 **한 번만** 보낸다(이미 보낸 회차는 `radar/state/catchup.json`의 `refused`에 적고 다시 보내지 않는다). `--mark`는 하지 않는다. (2026-11-19 마스터 지시 "이게 왜 뜨는 건가? 문제를 해결하라" — 무인 재실행은 앱이 거부해 같은 알림이 반복됐다.)
