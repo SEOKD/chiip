@@ -218,7 +218,7 @@ def build(quarter, industry, dp, c=None):
         tiles = [{"k": "산업 매출(전년)", "v": pct(agg["rev_yoy"]), "sub": f"{n_rep}/{n_all}종목 발표"}, {"k": "GPM 변화", "v": pct(agg["gpm_chg"], "%p"), "sub": "매출 가중"},
                  {"k": "다음 분기 컨센서스", "v": pct(agg["next_q_growth"]), "sub": "전분기 대비"}, {"k": "재고(전분기)", "v": pct(agg["inv_qoq"]), "sub": "매출 가중"}]
     return {"kind": "industry_quarterly", "cycle": "quarterly", "id": f"quarterly-{industry}-{quarter}", "title": dp["title"], "subtitle": dp.get("subtitle", ""),
-            "date": dp["date"], "industry": name, "event": f"{quarter} 분기 결산", "value_add": dp.get("value_add", []), "verdict": {"view": nar["view"]},
+            "date": dp["date"], "industry": name, "event": f"{quarter} 분기 결산", "value_add": dp.get("value_add", []), "verdict": {"view": nar["view"]}, "logic_map": __import__("logic_map").payload(dp),
             "ratings": [{"name": r["name"], "rating": r["rating"]} for r in segs], "tiles": tiles[:4], "summary": [{"q": q, "a": a} for q, a in nar["summary"]],
             "gallery": AC.place(sec, AC.auto(dp, None)), "sections": sec, "sources": dp["sources"], "terms": dp.get("terms") or {}, "names": dp.get("names") or [], "image_plan": image_plan}
 

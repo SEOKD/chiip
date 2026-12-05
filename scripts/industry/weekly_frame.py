@@ -133,7 +133,7 @@ def build(dp, cfg=None):
     image_plan = E.place_images(dp, sec)
     return {"kind": "industry_weekly", "cycle": "weekly", "id": f"weekly-{dp['industry']}-{dp['week']}", "title": dp["title"], "subtitle": dp.get("subtitle", ""),
             "date": dp["date"], "industry": dp.get("industry_name") or W.cfg()["industries"][dp["industry"]]["name"], "event": f"{dp['week']} 주간 산업",
-            "value_add": dp.get("value_add", []), "verdict": {"view": nar["view"]}, "ratings": [{"name": r["name"], "rating": r["rating"]} for r in rows],
+            "value_add": dp.get("value_add", []), "verdict": {"view": nar["view"]}, "logic_map": __import__("logic_map").payload(dp), "ratings": [{"name": r["name"], "rating": r["rating"]} for r in rows],
             "tiles": dp.get("tiles") or [], "summary": [{"q": q, "a": a} for q, a in nar["summary"]], "gallery": AC.place(sec, AC.auto(dp, rows)), "sections": sec,
             "sources": dp["sources"], "terms": dp.get("terms") or {}, "names": dp.get("names") or [], "image_plan": image_plan}
 

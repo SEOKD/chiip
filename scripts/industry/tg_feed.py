@@ -50,7 +50,7 @@ def ratings_lines(ratings):
     for r in ratings or []:
         if r["rating"] not in groups:
             order.append(r["rating"])
-        groups.setdefault(r["rating"], []).append(_plain(r["name"]))
+        groups.setdefault(r["rating"], []).append(_plain(str(r["name"]).split(" — ")[0]))   # 구성 종목 나열은 리포트에(2026-12-05)
     return [f"{ICON.get(k, '•')} **{k}** — {', '.join(groups[k])}" for k in order]
 
 
@@ -121,6 +121,9 @@ def build(d, artifact=None, notion=None):
         L.append(f"사건: {first_sentence(d['event'], 90)}")
     if take:
         L += [""] + takeaways(take)
+    lm = (d.get("logic_map") or {}).get("map") or {}
+    if lm.get("pillars"):   # 논리 지도 한 줄(2026-12-05 마스터 지시 — 화살표로 읽히는 투자 논리)
+        L += ["", "🧭 " + " → ".join(f"{p['claim']}({p['num']})" for p in lm["pillars"])]
     nums = number_lines(d.get("tiles"))
     if nums:
         L += [""] + [f"📊 {x[2:]}" for x in nums]

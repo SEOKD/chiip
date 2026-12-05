@@ -143,6 +143,9 @@ def gate(dp, kind, c=None):
     if dp.get("emerging") and len(L.get("roadmap") or []) < 3:
         bad.append("신생 산업(emerging)은 기술 로드맵(roadmap[{date, milestone, who, status, source}]) 3개 이상")
     bad += ib_gate(dp, kind, L, c)
+    if str(dp.get("date") or "") >= c.get("map_required_from", "9999"):   # 논리 지도(2026-12-05 마스터 지시 — 화살표·도식으로 읽히는 투자 논리)
+        import logic_map
+        bad += [f"논리 지도: {b}" for b in logic_map.gate(L.get("map"))]
     text = json.dumps({k: v for k, v in dp.items() if k not in ("sources",)}, ensure_ascii=False)
     bad += [f"금지 표현 '{w}'" for w in c["banned"] if w in text]
     if any(w in text for w in c["needs_expectations"]) and not L.get("expectations"):

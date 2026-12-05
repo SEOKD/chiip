@@ -207,7 +207,7 @@ def build(dp, cfg=None):
     image_plan = place_images(dp, sec, cfg)
     gallery = charts(dp, rows)
     return {"kind": "industry_event", "id": dp["id"], "title": dp["title"], "subtitle": dp.get("subtitle", ""), "date": dp["date"], "industry": dp["industry"],
-            "event": dp["event"]["name"], "value_add": dp.get("value_add", []), "verdict": {"view": nar.get("view", "")},
+            "event": dp["event"]["name"], "value_add": dp.get("value_add", []), "verdict": {"view": nar.get("view", "")}, "logic_map": __import__("logic_map").payload(dp),
             "ratings": [{"name": r["name"], "rating": r["rating"]} for r in rows],
             "tiles": dp.get("tiles") or [], "summary": [{"q": q, "a": a} for q, a in nar.get("summary", [])], "gallery": gallery, "sections": sec,
             "sources": dp.get("sources") or [], "terms": dp.get("terms") or {}, "names": dp.get("names") or [], "image_plan": image_plan}

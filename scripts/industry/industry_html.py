@@ -88,7 +88,13 @@ def render(d):
     if d.get("ratings"):
         parts.append('<div class="dash">' + "".join(
             f'<div><div class="k">{t(r["name"])}</div><div class="v {TONE.get(r["rating"], "")}">{t(r["rating"])}</div><div class="s">산업 판단 등급</div></div>' for r in d["ratings"]) + "</div>")
-    parts.append(f'<div class="verdict"><b>Chiip View</b><br>{t((d.get("verdict") or {}).get("view"))}</div>')
+    lm = d.get("logic_map")
+    if lm:   # 논리 지도가 첫 화면 — 서술형 View는 지도 아래로 접는다(2026-12-05 마스터 지시)
+        import logic_map
+        parts.append("<h2>투자 논리 지도</h2>" + logic_map.render(lm["map"], lm.get("call"), d.get("ratings"), lm.get("scenarios")))
+        parts.append(f'<details class="verdict"><summary><b>Chiip View</b> — 서술로 읽기</summary>{t((d.get("verdict") or {}).get("view"))}</details>')
+    else:
+        parts.append(f'<div class="verdict"><b>Chiip View</b><br>{t((d.get("verdict") or {}).get("view"))}</div>')
     if d.get("tiles"):
         parts.append('<div class="dash">' + "".join(
             f'<div><div class="k">{t(x.get("k"))}</div><div class="v {x.get("tone", "")}">{t(x.get("v"))}</div><div class="s">{t(x.get("sub"))}</div></div>' for x in d["tiles"]) + "</div>")
