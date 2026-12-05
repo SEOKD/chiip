@@ -9,14 +9,14 @@ region_mix:
   US: 1.0
 tax: 0.21
 horizon: 10
-as_of: '2026-12-01'
+as_of: '2026-12-05'
 market:
-  date: '2026-12-01'
-  price: 40.34
+  date: '2026-12-05'
+  price: 36.79
   shares: 0.023076
   net_debt: -0.0359
-  source: 가격 2026-12-01 종가 $40.34(Easyconomics 일봉, Fiscal.ai $40.35 대조) · 주식 수 23,065,450(2026-10-29,
-    3Q 10-Q 표지) · 현금 $72.0M(제한 현금 $4.5M 별도)·차입 단기 $0.25M + 유동 $0.015M + 장기 $35.9M(10-Q
+  source: 가격 2026-12-04 종가 $36.79(TradingView 일봉) · 주식 수 23,065,450(2026-10-29, 3Q
+    10-Q 표지) · 현금 $72.0M(제한 현금 $4.5M 별도)·차입 단기 $0.25M + 유동 $0.015M + 장기 $35.9M(10-Q
     2026-09-30, 리스 $61.9M 제외)
 rev0: 0.691
 ic0: 0.1972
@@ -89,7 +89,7 @@ provenance:
   shares: 완전 희석 = 기본 0.023065(2026-10-29) + 옵션·RSU·워런트·전환 0.0000 — 3Q 10-Q 희석 가중 주식
     23,075천 − 기본 23,064천 = 11천 주
 notes:
-- 자동 생성(build_drivers) 2026-12-02 — 데이터 묶음 2026-12-01
+- 자동 생성(build_drivers) 2026-12-05 — 데이터 묶음 2026-12-05
 - '어닝콜 위험: Weichai 46%·이사회 과반 지배, 협력 계약 2026-03-20 만료 후 갱신 협상 중'
 - '어닝콜 위험: CFO 사임(11/27)·이사회 의장 사임(12/1) — 임시 CFO 체제'
 - '어닝콜 위험: 증권 집단소송·주주 대표소송 계류'
@@ -107,3 +107,5 @@ evidence:
 - Fiscal.ai company_estimates·표준화 재무(2026-12-02) — Data provided by Zacks Investment
   Research, Inc., www.zacksdata.com
 - Easyconomics(yfinance) company_profile·company_price_history 2026-12-02
+- '2026-12-05 갱신: 가격·일봉 TradingView 12/4 종가(대체 원천 아님). 재무·컨센서스·동종 추정은 12/1~12/2 수집분(Fiscal.ai
+  주간 한도·Easyconomics 일일 한도 소진으로 재조회 못 함). SEC 제출 목록 12/5 확인 — 12/1 8-K 뒤 새 제출 없음'

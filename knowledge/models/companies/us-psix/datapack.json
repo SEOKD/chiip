@@ -2,7 +2,7 @@
  "id": "us-psix",
  "name": "Power Solutions International",
  "ticker": "PSIX",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-05",
  "unit": "B$",
  "industry": "electrical_equipment",
  "region_mix": {
@@ -10,12 +10,12 @@
  },
  "tax": 0.21,
  "profile": {
-  "price": 40.34,
+  "price": 36.79,
   "shares_basic": 0.023065,
   "shares_date": "2026-10-29",
   "cash": 0.072,
   "debt": 0.0361,
-  "source": "가격 2026-12-01 종가 $40.34(Easyconomics 일봉, Fiscal.ai $40.35 대조) · 주식 수 23,065,450(2026-10-29, 3Q 10-Q 표지) · 현금 $72.0M(제한 현금 $4.5M 별도)·차입 단기 $0.25M + 유동 $0.015M + 장기 $35.9M(10-Q 2026-09-30, 리스 $61.9M 제외)"
+  "source": "가격 2026-12-04 종가 $36.79(TradingView 일봉) · 주식 수 23,065,450(2026-10-29, 3Q 10-Q 표지) · 현금 $72.0M(제한 현금 $4.5M 별도)·차입 단기 $0.25M + 유동 $0.015M + 장기 $35.9M(10-Q 2026-09-30, 리스 $61.9M 제외)"
  },
  "dilution": {
   "potential_total": 1.1e-05,
@@ -241,8 +241,8 @@
   },
   "price_window": {
    "from": 49.43,
-   "to": 40.34,
-   "note": "3Q 실적 전 11/3 종가 → 12/1 종가"
+   "to": 36.79,
+   "note": "3Q 실적 전 11/3 종가 → 12/4 종가"
   },
   "ratings": {
    "strong_buy": 3,
@@ -445,19 +445,20 @@
   "PSI 8-K 2026-05-13 전 CEO 사임 https://www.sec.gov/Archives/edgar/data/1137091/000119312526221562/d113596d8k.htm",
   "PSI 3Q26·2Q26 어닝콜 전문(Fiscal.ai company_ir_events_transcript, 2026-12-02 조회)",
   "Fiscal.ai company_estimates·표준화 재무(2026-12-02) — Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
-  "Easyconomics(yfinance) company_profile·company_price_history 2026-12-02"
+  "Easyconomics(yfinance) company_profile·company_price_history 2026-12-02",
+  "2026-12-05 갱신: 가격·일봉 TradingView 12/4 종가(대체 원천 아님). 재무·컨센서스·동종 추정은 12/1~12/2 수집분(Fiscal.ai 주간 한도·Easyconomics 일일 한도 소진으로 재조회 못 함). SEC 제출 목록 12/5 확인 — 12/1 8-K 뒤 새 제출 없음"
  ],
  "raw": {
   "retrieved_at": "2026-12-02T06:30:00+09:00",
   "fiscal_key": "NASDAQ_PSIX",
   "shares_cover_implied": 0.023065,
   "fiscal_profile": {
-   "price": 40.34,
-   "market_cap": 0.9305,
+   "price": 36.79,
+   "market_cap": 0.8486,
    "total_cash": 0.072,
    "total_debt": 0.0361,
    "balance_date": "2026-09-30",
-   "source": "Easyconomics(yfinance) company_profile 2026-12-02 조회(시가총액 $930.5M) · Fiscal.ai calculated_market_cap $930.7M($40.35) 대조, 현금·차입은 10-Q(리스 제외)"
+   "source": "시가총액 = 2026-12-04 종가 $36.79(TradingView) × 기본 주식 23,065,450주(3Q 10-Q 표지) = $848.6M(계산). 현금·차입은 10-Q 2026-09-30(리스 제외). 12/2 조회 때 Easyconomics·Fiscal.ai 시가총액 $930.5M·$930.7M($40.34~40.35)과 주식 수가 맞았다"
   },
   "quarters_gaap": {
    "rev": {
@@ -969,17 +970,17 @@
    "name": "Generac",
    "ticker": "GNRC",
    "key": "NYSE_GNRC",
-   "mcap": 13.602,
+   "mcap": 13.426,
    "rev": 4.619,
    "ebit_margin": 0.159,
    "growth": 0.341,
    "cash": 0.394,
    "debt": 1.334,
-   "pb": 4.52,
+   "pb": 4.46,
    "goodwill": 1.649,
    "intangibles": 0.673,
-   "pe_fwd": 17.07,
-   "ev_ebitda_fwd": 12.26,
+   "pe_fwd": 16.85,
+   "ev_ebitda_fwd": 12.11,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1006,10 +1007,10 @@
      "pe_ttm": 40.98
     }
    ],
-   "pe_fwd2": 10.86,
-   "ev_ebitda_fwd2": 8.4,
-   "pe_fwd3": 9.1,
-   "ev_ebitda_fwd3": 7.25,
+   "pe_fwd2": 10.72,
+   "ev_ebitda_fwd2": 8.3,
+   "pe_fwd3": 8.98,
+   "ev_ebitda_fwd3": 7.16,
    "ntm_ebit_margin": 0.1593,
    "ntm_growth": 0.3407
   },
@@ -1017,17 +1018,17 @@
    "name": "Cummins",
    "ticker": "CMI",
    "key": "NYSE_CMI",
-   "mcap": 62.505,
+   "mcap": 60.844,
    "rev": 35.829,
    "ebit_margin": 0.147,
    "growth": 0.093,
    "cash": 4.185,
    "debt": 7.519,
-   "pb": 4.69,
+   "pb": 4.57,
    "goodwill": 2.221,
    "intangibles": 2.012,
-   "pe_fwd": 14.79,
-   "ev_ebitda_fwd": 10.14,
+   "pe_fwd": 14.4,
+   "ev_ebitda_fwd": 9.88,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1054,10 +1055,10 @@
      "pe_ttm": 21.56
     }
    ],
-   "pe_fwd2": 13.44,
-   "ev_ebitda_fwd2": 8.97,
-   "pe_fwd3": 11.43,
-   "ev_ebitda_fwd3": 8.02,
+   "pe_fwd2": 13.08,
+   "ev_ebitda_fwd2": 8.74,
+   "pe_fwd3": 11.13,
+   "ev_ebitda_fwd3": 7.82,
    "ntm_ebit_margin": 0.1472,
    "ntm_growth": 0.0931
   },
@@ -1065,21 +1066,21 @@
    "name": "Preformed Line Products",
    "ticker": "PLPC",
    "key": "NASDAQ_PLPC",
-   "mcap": 1.434,
+   "mcap": 1.363,
    "rev": 0.772,
    "ebit_margin": 0.116,
    "growth": 0.1,
    "cash": 0.099,
    "debt": 0.056,
-   "pb": 2.8,
+   "pb": 2.66,
    "goodwill": 0.036,
    "intangibles": 0.009,
-   "pe_fwd": 20.07,
-   "ev_ebitda_fwd": 11.28,
-   "pe_fwd2": 18.04,
-   "ev_ebitda_fwd2": 10.16,
-   "pe_fwd3": 16.23,
-   "ev_ebitda_fwd3": 9.28,
+   "pe_fwd": 19.08,
+   "ev_ebitda_fwd": 10.7,
+   "pe_fwd2": 17.15,
+   "ev_ebitda_fwd2": 9.64,
+   "pe_fwd3": 15.43,
+   "ev_ebitda_fwd3": 8.81,
    "ntm_ebit_margin": 0.1165,
    "ntm_growth": 0.0998,
    "hist_q": [
@@ -1105,17 +1106,17 @@
    "name": "Powell Industries",
    "ticker": "POWL",
    "key": "NASDAQ_POWL",
-   "mcap": 6.653,
+   "mcap": 6.156,
    "rev": 1.256,
    "ebit_margin": 0.224,
    "growth": 0.274,
    "cash": 0.861,
    "debt": 0.0,
-   "pb": 7.95,
+   "pb": 7.36,
    "goodwill": 0.006,
    "intangibles": 0.005,
-   "pe_fwd": 22.38,
-   "ev_ebitda_fwd": 15.79,
+   "pe_fwd": 20.71,
+   "ev_ebitda_fwd": 14.44,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1142,10 +1143,10 @@
      "pe_ttm": 30.54
     }
    ],
-   "pe_fwd2": 19.96,
-   "ev_ebitda_fwd2": 14.31,
-   "pe_fwd3": 18.31,
-   "ev_ebitda_fwd3": 13.41,
+   "pe_fwd2": 18.47,
+   "ev_ebitda_fwd2": 13.08,
+   "pe_fwd3": 16.94,
+   "ev_ebitda_fwd3": 12.26,
    "ntm_ebit_margin": 0.2239,
    "ntm_growth": 0.2736
   },
@@ -1153,17 +1154,17 @@
    "name": "Allient",
    "ticker": "ALNT",
    "key": "NASDAQ_ALNT",
-   "mcap": 1.418,
+   "mcap": 1.387,
    "rev": 0.6,
    "ebit_margin": 0.12,
    "growth": 0.126,
    "cash": 0.04,
    "debt": 0.173,
-   "pb": 4.33,
+   "pb": 4.23,
    "goodwill": 0.133,
    "intangibles": 0.078,
-   "pe_fwd": 21.38,
-   "ev_ebitda_fwd": 14.85,
+   "pe_fwd": 20.91,
+   "ev_ebitda_fwd": 14.55,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1191,9 +1192,9 @@
     }
    ],
    "pe_fwd2": null,
-   "ev_ebitda_fwd2": 13.33,
+   "ev_ebitda_fwd2": 13.06,
    "pe_fwd3": null,
-   "ev_ebitda_fwd3": 12.5,
+   "ev_ebitda_fwd3": 12.25,
    "ntm_ebit_margin": 0.1198,
    "ntm_growth": 0.1257
   },
@@ -1201,21 +1202,21 @@
    "name": "Enerflex",
    "ticker": "EFXT",
    "key": "NYSE_EFXT",
-   "mcap": 2.521,
+   "mcap": 2.512,
    "rev": 2.416,
    "ebit_margin": 0.118,
    "growth": 0.12,
    "cash": 0.227,
    "debt": 0.539,
-   "pb": 2.07,
+   "pb": 2.06,
    "goodwill": 0.414,
    "intangibles": 0.024,
-   "pe_fwd": 11.71,
-   "ev_ebitda_fwd": 6.46,
-   "pe_fwd2": 9.18,
-   "ev_ebitda_fwd2": 5.44,
-   "pe_fwd3": 7.51,
-   "ev_ebitda_fwd3": 4.72,
+   "pe_fwd": 11.67,
+   "ev_ebitda_fwd": 6.44,
+   "pe_fwd2": 9.15,
+   "ev_ebitda_fwd2": 5.42,
+   "pe_fwd3": 7.48,
+   "ev_ebitda_fwd3": 4.71,
    "ntm_ebit_margin": 0.1175,
    "ntm_growth": 0.12,
    "hist_q": [
@@ -1239,17 +1240,17 @@
   }
  ],
  "peers_basis": "ntm",
- "peers_source": "Fiscal.ai company_estimates·calculated_market_cap·표준화 재무상태표 최근 분기(2026-09-30), 2026-12-02 조회. 성장 = 다음 4분기 매출 추정 ÷ TTM − 1 · 이익률 = 다음 4분기 EBIT 추정 ÷ 매출 추정. 2026-11-07 판의 동종(Caterpillar·Cummins·GE Vernova·Generac)은 시가총액이 14배 이상 커서 규모가 가까운 전력·산업 장비 회사로 바꿨다(Thermon은 추정 자료 없음 — 제외)",
+ "peers_source": "Fiscal.ai company_estimates·calculated_market_cap·표준화 재무상태표 최근 분기(2026-09-30), 2026-12-02 조회. 성장 = 다음 4분기 매출 추정 ÷ TTM − 1 · 이익률 = 다음 4분기 EBIT 추정 ÷ 매출 추정. 2026-11-07 판의 동종(Caterpillar·Cummins·GE Vernova·Generac)은 시가총액이 14배 이상 커서 규모가 가까운 전력·산업 장비 회사로 바꿨다(Thermon은 추정 자료 없음 — 제외) · 2026-12-05 갱신: 추정치는 12/2 조회분 그대로, 시가총액·배수는 동종사마다 12/1 종가 → 12/4 종가(TradingView 일봉) 비율로 다시 계산(GNRC −1.3%·CMI −2.7%·PLPC −4.9%·POWL −7.5%·ALNT −2.2%·EFXT −0.3%)",
  "multiples_now": {
-  "pe_fwd": 10.62,
-  "ev_ebitda_fwd": 7.59,
-  "pe_fwd2": 9.94,
-  "ev_ebitda_fwd2": 7.12,
-  "pe_fwd3": 8.94,
-  "ev_ebitda_fwd3": 6.46
+  "pe_fwd": 9.69,
+  "ev_ebitda_fwd": 6.95,
+  "pe_fwd2": 9.07,
+  "ev_ebitda_fwd2": 6.52,
+  "pe_fwd3": 8.15,
+  "ev_ebitda_fwd3": 5.91
  },
  "forward": {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-04",
   "ntm": {
    "eps": 3.8,
    "ebitda": 127480000,
@@ -1277,7 +1278,7 @@
    "pe_fwd": "fiscal",
    "ev_ebitda_fwd": "fiscal"
   },
-  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). 추정치는 2026-12-01 수집분, 배수는 12/4 종가로 다시 계산(추정치 재조회 못 함). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
  },
  "history": {
   "pe_fwd": [],
@@ -1547,6 +1548,16 @@
   "source": "Fiscal.ai company_segments_and_kpis(10-Q 최종 시장별 매출) 2026-11-07"
  },
  "events": [
+  {
+   "date": "2026-12-04",
+   "tag": "−4.9%(회사 공시 없음, 원인 미확인)",
+   "kind": "market"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "−4.6%(회사 공시 없음, 원인 미확인)",
+   "kind": "market"
+  },
   {
    "date": "2026-12-01",
    "tag": "이사회 의장(Weichai 지명) 사임 공시, 주가 +12.0%(원인 1차 미확인)",
@@ -2127,7 +2138,7 @@
   "as_of": "2026-12-01",
   "stage": "확산",
   "crowding": "중간",
-  "summary": "'데이터센터 발전기 소형주'가 2/13 종가 $98.77까지 갔지만 지금 $40.34다. 3Q 매출이 +33% QoQ로 돌아섰는데도 시장은 경영진 교체·Weichai 지배·고객 집중·커버리지 3명에 할인을 건다",
+  "summary": "'데이터센터 발전기 소형주'가 2/13 종가 $98.77까지 갔지만 지금 $36.79다. 3Q 매출이 +33% QoQ로 돌아섰는데도 시장은 경영진 교체·Weichai 지배·고객 집중·커버리지 3명에 할인을 건다",
   "layers": {
    "sell_side": {
     "metrics": [
@@ -2294,13 +2305,13 @@
    }
   ],
   "lead": {
-   "summary": "**시장이 산 이야기는 '데이터센터 발전기 수요를 받는 작은 엔진 회사'다.** 3Q 매출 $202.1M(+32.5% QoQ), 전력 시스템 $163.1M, GM 29.7%, EPS $1.30(컨센서스 $0.96)로 숫자는 다시 좋아졌고, 회사는 하반기 매출이 전년 하반기를 넘는다고 전망을 올렸다. 그런데 주가는 2/13 종가 고점 $98.77에서 $40.34로 −59%다. 쟁점은 ①1년 사이 CEO·CFO·이사회 의장이 모두 바뀐 경영진 공백과 Weichai 46% 지배 ②고객 3곳 47% 집중과 분기 변동 ③4Q 이익률 하락 예고와 자재 제약이다.",
+   "summary": "**시장이 산 이야기는 '데이터센터 발전기 수요를 받는 작은 엔진 회사'다.** 3Q 매출 $202.1M(+32.5% QoQ), 전력 시스템 $163.1M, GM 29.7%, EPS $1.30(컨센서스 $0.96)로 숫자는 다시 좋아졌고, 회사는 하반기 매출이 전년 하반기를 넘는다고 전망을 올렸다. 그런데 주가는 2/13 종가 고점 $98.77에서 $36.79로 −63%다. 쟁점은 ①1년 사이 CEO·CFO·이사회 의장이 모두 바뀐 경영진 공백과 Weichai 46% 지배 ②고객 3곳 47% 집중과 분기 변동 ③4Q 이익률 하락 예고와 자재 제약이다.",
    "value_story": "값은 전력 시스템 매출 × GM이다. 데이터센터·석유가스 발전 패키지가 전력 시스템의 대부분인데, 데이터센터 제품은 석유가스 제품보다 GM이 낮다(3Q 콜). 값을 가르는 것은 데이터센터 주문이 분기마다 이어지는지, 석유가스가 돌아오는지, 경영진·지배구조 할인이 줄어드는지다.",
    "premium": {
-    "multiple": "Fwd 1Y P/E 10.6배로 동종 6곳 중앙 18.6배보다 43% 낮다(12/1 종가) — Enerflex 11.7배·Cummins 14.8배·Generac 17.1배·Preformed Line Products 20.1배·Allient 21.4배·Powell 22.4배. Fwd 2Y는 9.9배다.",
+    "multiple": "Fwd 1Y P/E 9.7배로 동종 6곳 중앙 18.0배보다 46% 낮다(12/4 종가) — Enerflex 11.7배·Cummins 14.4배·Generac 16.9배·Preformed Line Products 19.1배·Powell 20.7배·Allient 20.9배. Fwd 2Y는 9.1배다.",
     "eps": "추정 이력이 없어 리비전을 잴 수 없다 — 커버리지 3명. 11/6 이후 추정치 변동 없음"
    },
-   "why_excited": "2025년 데이터센터 발전기 수요로 매출이 크게 늘며 2026년 2월 주가가 종가 $98.77까지 갔다. 3/2 4Q 실적 뒤 하루 −29%, 5/11 1Q 매출이 컨센서스를 20% 밑돌고 CEO가 사임하며 식었다. 11월에는 CFO 사임과 AI 전력주 동반 매도가 겹쳐 11/20 종가 $28.27까지 내렸다가 12/1 $40.34로 돌아왔다.",
+   "why_excited": "2025년 데이터센터 발전기 수요로 매출이 크게 늘며 2026년 2월 주가가 종가 $98.77까지 갔다. 3/2 4Q 실적 뒤 하루 −29%, 5/11 1Q 매출이 컨센서스를 20% 밑돌고 CEO가 사임하며 식었다. 11월에는 CFO 사임과 AI 전력주 동반 매도가 겹쳐 11/20 종가 $28.27까지 내렸다가 12/2 $40.55까지 돌아왔다가 12/4 $36.79로 내렸다.",
    "products": [
     {
      "kind": "제품",
@@ -2439,7 +2450,7 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "thesis": "하반기 전망을 올린 회사가 Fwd 1Y P/E 10.6배다",
+    "thesis": "하반기 전망을 올린 회사가 Fwd 1Y P/E 9.7배다",
     "evidence": [
      "3Q 매출 +32.5% QoQ",
      "2H26 매출 > 2H25 전망",
@@ -2449,9 +2460,9 @@
    },
    {
     "seat": "Buy",
-    "thesis": "동종 중앙보다 43% 싸고 가스엔진 물량을 잡았다",
+    "thesis": "동종 중앙보다 46% 싸고 가스엔진 물량을 잡았다",
     "evidence": [
-     "동종 중앙 18.6배",
+     "동종 중앙 18.0배",
      "2027~28 가스엔진 약 $121.9M 단가 고정",
      "ROIC 32%(리스·영업권 포함)"
     ],
@@ -2494,11 +2505,11 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "전망을 올린 분기에 10.6배다"
+      "text": "전망을 올린 분기에 9.7배다"
      },
      {
       "seat": "Buy",
-      "text": "동종보다 43% 싸고 2년 치 가스엔진을 확보했다"
+      "text": "동종보다 46% 싸고 2년 치 가스엔진을 확보했다"
      },
      {
       "seat": "Neutral",
@@ -2525,7 +2536,7 @@
      {
       "seat": "Sell",
       "to": "Strong Buy",
-      "text": "임시 CFO는 구조조정 자문 출신 계약직이다. 10.6배는 싼 게 아니라 이유가 있는 값이다"
+      "text": "임시 CFO는 구조조정 자문 출신 계약직이다. 9.7배는 싼 게 아니라 이유가 있는 값이다"
      },
      {
       "seat": "Neutral",
@@ -2592,8 +2603,8 @@
     "Sell": "Neutral",
     "Strong Sell": "Sell"
    },
-   "reason": "규칙 등급 Buy를 유지한다. 목표주가 $52(+29%)는 동종 중앙 18.6배가 아니라 12.9배를 쓴 값이라 경영진 공백과 지배구조 할인을 이미 담았다. DCF 기본(+13%)과 몬테카를로 중앙값(+17%)도 현재가 위다",
-   "dissent": "Neutral 두 자리와 Sell 한 자리 — 4Q 이익률 하락 폭과 정식 CFO 선임은 2027년 3월 전까지 가를 수 없다"
+   "reason": "규칙 등급 Buy를 유지한다. 12/2 뒤 새 공시는 없고 가격만 9% 내렸다. 목표주가 $51(+39%)는 동종 중앙 18.0배가 아니라 12.5배를 쓴 값이라 경영진 공백과 지배구조 할인을 이미 담았다. DCF 기본(+21%)과 몬테카를로 중앙값(+26%)도 현재가 위다. 업사이드가 커진 것은 가격 하락 몫이라 등급을 올릴 근거는 아니다",
+   "dissent": "Neutral 두 자리와 Sell 한 자리 — 4Q 이익률 하락 폭과 정식 CFO 선임은 2027년 3월 전까지 가를 수 없고, 이틀 하락의 원인도 확인되지 않았다"
   }
  },
  "names": [
@@ -2635,7 +2646,7 @@
  "people_pack": {
   "route": "sec",
   "cik": "1137091",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-05",
   "proxy": {
    "form": "DEF 14A",
    "date": "2026-06-09",
@@ -2901,7 +2912,7 @@
    },
    "mispricing": {
     "verdict": "fail",
-    "why": "Fwd 1Y P/E 10.6배가 동종 중앙(18.6배)까지 올라도 1.8배다. 5배에는 EPS가 3배 가까이 늘어야 하는데 컨센서스 3년 EPS 성장은 연 8% 안팎이다",
+    "why": "Fwd 1Y P/E 9.7배가 동종 중앙(18.0배)까지 올라도 1.9배다. 5배에는 EPS가 3배 가까이 늘어야 하는데 컨센서스 3년 EPS 성장은 연 8% 안팎이다",
     "evidence": "컨센서스 FY2026~FY2028 EPS $3.57·$3.67·$4.13"
    }
   },
@@ -2938,8 +2949,8 @@
    },
    {
     "title": "할인은 이익이 아니라 사람과 지배구조에 있다",
-    "claim": "ROIC 32%(리스·영업권 포함)·순현금인 회사가 동종 중앙보다 43% 낮은 배수를 받는 이유는 경영진 공백과 Weichai 지배다",
-    "evidence": "Fwd 1Y P/E 10.6배 vs 동종 중앙 18.6배. 2026년 CEO·CFO·의장 교체, 협력 계약 3/20 만료 뒤 갱신 협상, 증권 집단소송 계류",
+    "claim": "ROIC 32%(리스·영업권 포함)·순현금인 회사가 동종 중앙보다 46% 낮은 배수를 받는 이유는 경영진 공백과 Weichai 지배다",
+    "evidence": "Fwd 1Y P/E 9.7배 vs 동종 중앙 18.0배. 2026년 CEO·CFO·의장 교체, 협력 계약 3/20 만료 뒤 갱신 협상, 증권 집단소송 계류",
     "variant": "커버리지 3곳은 모두 최상위 의견이고 목표가 평균이 $72.8~$82.6다. 저는 정식 CFO 선임과 FY26 감사 의견 전까지 할인이 유지된다고 본다",
     "proof": "정식 CFO 선임 8-K, FY26 10-K 내부통제 의견(2027-03)",
     "source": "8-K 2026-11-06·11-19·12-01, 3Q 10-Q"
@@ -3031,7 +3042,7 @@
  "assets": {
   "as_of": "3Q26",
   "unit": "$M",
-  "source": "SEC 공시 데이터(10-K·10-Q) + FY2025 10-K 주석 4·5(유형자산·무형자산 항목) https://www.sec.gov/Archives/edgar/data/1137091/000162828026013207/psix-20251231.htm",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
   "note_periods": [
    "2025-12-31",
    "2024-12-31"
@@ -3741,8 +3752,6 @@
    ],
    "sga": []
   },
-  "missing": [
-   "유형자산 항목별 누적상각(합계만 공시)"
-  ]
+  "missing": []
  }
 }
