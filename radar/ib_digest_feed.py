@@ -8,7 +8,9 @@
   파일 이름 열쇠로 막는다 — 11/12 Top of Mind 중복 발송), 해석은 결론·핵심 주장·근거 숫자·논리·시장 기대와 차이·약한 고리·다음 확인으로 상세하게.
 발송 양식은 이 스크립트가 고정한다(--send). 요약은 자기 말로만(원문 문장·도표 복제 금지 — notion_library --digest가 겹침을 거절), 마스터 개인 봇만.
 사용: py radar/ib_digest_feed.py --status             # 새 IB PDF 후보(prescore 순)
-      py radar/ib_digest_feed.py --send <json 파일>    # [{id, why, conclusion, claims[3~6], numbers[2~6], logic, gap, weak, next}] 1건 → 텔레그램 1통
++ 2026-12-05 마스터 지시 "내가 Notion의 IB Report 페이지에 pdf 업로드 파일을 업로드하는 즉시 산업 & 기업 관련 리포트는 모두 풀이하고 해설해 텔레그램 피드로 공유하라. 제목에 리포트 발행 날짜도 명시하라(pdf 내용 안에 있는 일자로)":
+  매크로는 다시 빼고(본 것으로 표시) 산업·기업 PDF는 하루 상한 없이 전부, 제목 `증권사 - 업종/회사 - 리포트 제목 (YYYY-MM-DD 발행)` — 날짜는 PDF 본문 일자.
+      py radar/ib_digest_feed.py --send <json 파일>    # [{id, title, date, why, conclusion, claims[3~6], numbers[2~6], logic, gap, weak, next}] 1건 → 텔레그램 1통
       py radar/ib_digest_feed.py --done <id> [<id> ...]   # 본 자료 표시(보낸 것·안 고른 것 모두)
 """
 import json
@@ -34,7 +36,7 @@ MACRO = re.compile(r"Rates|\bFX\b|Macro|Economics? (Outlook|Indicators|Analyst)|
 def is_macro(name):
     return bool(MACRO.search(str(name or "").replace("_", " ")))
 MSG_MAX = 3800    # 텔레그램 한 통(4,096자) 안
-DAILY_MAX = 15    # 하루(KST)에 읽어 해설하는 리포트 수 상한(2026-11-23 10건 → 2026-11-28 마스터 지시 15건) — 남은 것은 다음 날
+DAILY_MAX = 999   # 하루 상한 없음 — 올리는 즉시 전부(2026-12-05 마스터 지시). 전 이력: 11-23 10건 → 11-28 15건
 
 
 def report_key(name):
@@ -96,7 +98,10 @@ def status(now=None):
         return {"due": False, "error": type(e).__name__}
     if "done" in st and "baseline" in st and not common.load_state(STATE, {}).get("baseline"):
         common.save_state(STATE, st)   # 첫 기준선 저장
-    macro = []   # 매크로도 해설한다 — 모든 PDF를 읽는다(2026-11-28 마스터 지시 "산업·기업 리포트로 국한하지 말고 모든 pdf를 다 읽어라")
+    macro = [c["id"] for c in cands if c["macro"]]   # 산업·기업만(2026-12-05 마스터 지시 — 11-28 "모든 pdf"를 대신한다). 매크로는 본 것으로 표시
+    if macro and st.get("baseline"):
+        done(macro)
+        cands = [c for c in cands if not c["macro"]]
     left = left_today()
     cands = cands[:left]
     return {"due": bool(cands), "left_today": left, "n": len(cands), "skipped_macro": len(macro),
@@ -115,12 +120,16 @@ def message(picks, rows=None):
     rows = {r["id"]: r for r in (rows if rows is not None else NL.read())}
     p = picks[0]
     r = rows.get(p["id"]) or {}
-    title = re.sub(r"\.pdf$", "", str(r.get("name") or p["id"])).replace("_", " ")
-    meta = " · ".join(x for x in (r.get("broker") if r.get("broker") not in (None, "", "미확인") else "", r.get("doc_date") or "") if x)
-    L = ["[Chiip IB Digest]", f"{title[:110]}" + (f" ({meta})" if meta else ""), "",
-         f"■결론: {p['conclusion']}", "", f"■왜 골랐나: {p['why']}", "", "■핵심 주장", ""]   # ■ 머리 양식·끝 안내문 삭제(마스터 지시 2026-11-16)
-    L += [f"• {x}" for x in p["claims"]]
-    L += ["", "■근거 숫자", ""] + [f"• {x}" for x in p["numbers"]]
+    title = str(p.get("title") or "").strip() or re.sub(r"\.pdf$", "", str(r.get("name") or p["id"])).replace("_", " ")
+    date = str(p.get("date") or r.get("doc_date") or "").strip()
+    # 양식(2026-12-05 마스터 지시): 제목 `증권사 - 업종/회사 - 리포트 제목 (발행일)`, ■ 머리 다음 줄에 본문, 주장·숫자는 줄마다 빈 줄
+    L = ["[Chiip IB Digest]", f"{title[:150]}" + (f" ({date} 발행)" if date else ""), "",
+         "■결론", p["conclusion"], "", "■왜 골랐나", p["why"], "", "■핵심 주장"]
+    for x in p["claims"]:
+        L += ["", f"• {x}"]
+    L += ["", "■근거 숫자"]
+    for x in p["numbers"]:
+        L += ["", f"• {x}"]
     L += ["", "■논리", p["logic"], "", "■시장 기대", p["gap"], "", "■약한 고리", p["weak"], "", "■다음 확인", p["next"]]
     return "\n".join(L)
 
@@ -130,7 +139,11 @@ def check(picks, rows=None):
     if len(picks) != MAX_PICK:
         bad.append(f"한 통에 리포트 {len(picks)}건 — {MAX_PICK}건만(2026-11-12 마스터 지시)")
     for p in picks:
-        miss = [k for k in ("why", "conclusion", "logic", "gap", "weak", "next") if not str(p.get(k) or "").strip()]
+        miss = [k for k in ("title", "date", "why", "conclusion", "logic", "gap", "weak", "next") if not str(p.get(k) or "").strip()]
+        if p.get("date") and not re.fullmatch(r"20\d\d-\d\d-\d\d", str(p["date"])):
+            bad.append(f"{p.get('id')}: date는 PDF 본문 발행일 YYYY-MM-DD")
+        elif p.get("date") and not date_in_text(p["id"], p["date"]):
+            bad.append(f"{p.get('id')}: 발행일 {p['date']}이 PDF 본문에 없음(본문 일자로)")
         if miss:
             bad.append(f"{p.get('id')}: {', '.join(miss)} 없음")
         if not 3 <= len(p.get("claims") or []) <= 6:
@@ -146,6 +159,26 @@ def check(picks, rows=None):
         if n > MSG_MAX:
             bad.append(f"해석본 {n}자 — 한 통 {MSG_MAX}자 안으로")
     return bad
+
+
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def date_in_text(i, date):
+    """발행일이 PDF 본문에 있나(2026-12-05 마스터 지시 'pdf 내용 안에 있는 일자로'). 본문이 없거나 이미지 PDF면 통과"""
+    f = common.ROOT / "radar" / "inbox" / "notion_files" / f"{i}.txt"
+    try:
+        t = f.read_text(encoding="utf-8", errors="ignore")
+    except OSError:
+        return True
+    if len(t) < 300:
+        return True
+    y, m, d = (int(x) for x in date.split("-"))
+    M, Mb = MONTHS[m - 1], MONTHS[m - 1][:3]
+    pats = [rf"{y}-0?{m}-0?{d}\b", rf"{y}\s*[./]\s*0?{m}\s*[./]\s*0?{d}\b", rf"\b0?{m}/0?{d}/(?:{y}|{y % 100})\b", rf"\b0?{d}/0?{m}/{y}\b",
+            rf"\b(?:{M}|{Mb})\.?\s+0?{d}(?:st|nd|rd|th)?,?\s+{y}", rf"\b0?{d}(?:st|nd|rd|th)?\s+(?:{M}|{Mb})\.?,?\s+{y}",
+            rf"{y}\s*년\s*0?{m}\s*월\s*0?{d}\s*일", rf"{y}年\s*0?{m}月\s*0?{d}日", rf"\b{y}{m:02d}{d:02d}\b", rf"\b{y % 100}{m:02d}{d:02d}\b"]
+    return any(re.search(x, t, re.I) for x in pats)
 
 
 def done(ids, sent=False, rows=None):

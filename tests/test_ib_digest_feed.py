@@ -27,16 +27,30 @@ class TestFeed(unittest.TestCase):
 
     def test_send_gate(self):   # 회차당 1건·상세 해석(2026-11-12 마스터 지시)
         rows = [row("n1", "Micron_Upgrade_to_OW.pdf", "co-micron")]
-        ok = [{"id": "n1", "why": "등급 상향", "conclusion": "c", "claims": ["a", "b", "c"], "numbers": ["1", "2"],
+        ok = [{"id": "n1", "title": "JPM - Semis - Micron Upgrade to OW", "date": "2026-11-08", "why": "등급 상향", "conclusion": "c", "claims": ["a", "b", "c"], "numbers": ["1", "2"],
                "logic": "l", "gap": "g", "weak": "w", "next": "n"}]
         self.assertEqual(F.check(ok, rows), [])
         self.assertTrue(F.check(ok * 2, rows))                                     # 2건 이상 거절
         self.assertTrue(F.check([{**ok[0], "claims": ["a", "b"]}], rows))           # 주장 3개 미만
         self.assertTrue(F.check([{**ok[0], "weak": ""}], rows))                     # 약한 고리 없음
         self.assertTrue(F.check([{**ok[0], "logic": "매수하라"}], rows))
+        self.assertTrue(F.check([{**ok[0], "date": ""}], rows))                     # 발행일 없음(2026-12-05)
+        self.assertTrue(F.check([{**ok[0], "date": "Nov 8"}], rows))
         msg = F.message(ok, rows=rows)
-        for k in ("[Chiip IB Digest]", "핵심 주장", "근거 숫자", "■약한 고리", "■다음 확인", "■결론: ", "■시장 기대"):
+        for k in ("[Chiip IB Digest]\nJPM - Semis - Micron Upgrade to OW (2026-11-08 발행)", "■핵심 주장\n\n• a\n\n• b", "■근거 숫자", "■약한 고리\nw", "■다음 확인", "■결론\nc", "■시장 기대"):
             self.assertIn(k, msg)
+
+    def test_date_in_text(self):   # 발행일은 PDF 본문 일자(2026-12-05)
+        import tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "radar" / "inbox" / "notion_files"
+            p.mkdir(parents=True)
+            (p / "x.txt").write_text("x" * 400 + " 3 December 2026 ", encoding="utf-8")
+            with mock.patch.object(F.common, "ROOT", Path(d)):
+                self.assertTrue(F.date_in_text("x", "2026-12-03"))
+                self.assertFalse(F.date_in_text("x", "2026-12-04"))
+                self.assertTrue(F.date_in_text("none", "2026-12-04"))   # 본문 없음 = 통과
 
     def test_same_report_twice_is_one(self):   # 같은 PDF를 두 번 올려 id가 둘(11/12 Top of Mind)
         rows = [row("a", "Top of Mind_ Is the AI cycle durable_.pdf"), row("b", "Top of Mind_ Is the AI cycle durable_.pdf")]
