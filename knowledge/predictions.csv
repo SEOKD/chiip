@@ -54,3 +54,11 @@ P-20261108-INQ1,2026-11-08,quarterly-nand-storage-2026Q3,Micron 다음 분기(FQ
 P-20261108-INQ2,2026-11-08,quarterly-nand-storage-2026Q3,삼성전자 4분기 잠정실적 매출이 3분기 195.3조 원 이상이다,삼성전자 잠정실적 공시 매출,,2027-01-10,0.6,Industry Quarterly,,,,Chiip,industry_quarterly
 P-20261108-INQ3,2026-11-08,quarterly-nand-storage-2026Q3,WDC·Seagate 다음 분기 재고 증가율(전분기 대비)이 매출 증가율보다 낮다,10-Q 재무상태표 재고·매출,,2027-02-05,0.55,Industry Quarterly,,,,Chiip,industry_quarterly
 P-20261205-IMAX,2026-12-05,us-imax,IMAX가 2027년 초 발표하는 2027년 글로벌 박스오피스 가이던스(중간값)가 $1.4B 이상이다,회사 4Q26 실적 발표·가이던스,1400000000,2027-03-31,0.6,"기저 0.5 + 2026 가이던스($1.4B)를 '크게 상회'로 올림·2027 라인업(Avengers·Dune 이월분, Wandering Earth 3) +0.15 − 2027 컨센서스 매출이 2026과 평탄(감익) −0.05",,,,Chiip,outputs/tenbagger/reports/20261205_IMAX.json
+P-20261205-INWC1,2026-12-05,weekly-cybersecurity-2026-W49,NVD 2026년 연간 CVE 집계 — 10만 건대 확정,2026년 등록 CVE 수·12월 월간 공개,,2027-01-15,0.85,Industry Weekly,,,,Chiip,industry_weekly
+P-20261205-INWC2,2026-12-05,weekly-cybersecurity-2026-W49,CRWD–ZS 거래가 공식 발표되지 않는다(보도 단계 유지 또는 무산),양사 8-K·보도자료,,2027-01-31,0.55,Industry Weekly,,,,Chiip,industry_weekly
+P-20261205-INWC3,2026-12-05,weekly-cybersecurity-2026-W49,PANW 2분기 매출총이익률이 75% 아래 — 부품 원가 부담 지속(발표일 미확정),PANW FQ2 매출총이익률·NGS ARR 순증,,2027-02-28,0.6,Industry Weekly,,,,Chiip,industry_weekly
+P-20261205-INWC4,2026-12-05,weekly-cybersecurity-2026-W49,Applied Compute 인수 종결(3QFY27 목표)과 FY28 영업이익률 희석 확인,종결 여부·회사 FY28 마진 언급,,2027-04-30,0.7,Industry Weekly,,,,Chiip,industry_weekly
+P-20261205-INWQ1,2026-12-05,weekly-pqc-qkd-2026-W49,Arqit FY26 확정 실적 — 매출 약 $1M·현금 약 $51M 확인,FY26 매출·현금·증자 여부,,2026-12-31,0.7,Industry Weekly,,,,Chiip,industry_weekly
+P-20261205-INWQ2,2026-12-05,weekly-pqc-qkd-2026-W49,CNSA 2.0 신규 국가안보시스템 조달 준수 의무 시작 — 기한 유지,NSA·DoD 문서의 기한 문구(앞당김 여부),,2027-01-01,0.8,Industry Weekly,,,,Chiip,industry_weekly
+P-20261205-INWQ3,2026-12-05,weekly-pqc-qkd-2026-W49,SEALSQ FY26 실적 — QS7001 PQC 칩 매출이 아직 의미 있게 잡히지 않는다,"QS7001·QVault 매출, FY26 매출($27~36M 가이던스 대비)",,2027-03-31,0.65,Industry Weekly,,,,Chiip,industry_weekly
+P-20261205-INWQ4,2026-12-05,weekly-pqc-qkd-2026-W49,국정원 최종 '암호 안전성 기준' — 중요시스템 2031 확정,최종 기준 기한·대상 범위,,2027-06-30,0.6,Industry Weekly,,,,Chiip,industry_weekly

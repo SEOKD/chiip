@@ -1,0 +1,1261 @@
+{
+ "industry": "cybersecurity",
+ "industry_name": "사이버보안",
+ "week": "2026-W49",
+ "date": "2026-12-05",
+ "emerging": false,
+ "title": "사이버보안 — 수요는 진짜, 값은 먼저 왔다",
+ "subtitle": "AI 취약점 급증과 업계 재편 기대로 보안주가 한 달 새 시장을 30%p 넘게 이겼다",
+ "value_add": [
+  "정량 — 증권사 보고서 7건의 추정·목표가를 한 표로 묶어 '몇 곳 중 몇 곳'으로 수정 방향을 계산",
+  "해석 — 같은 수요(취약점 급증)가 과금 구조에 따라 매출이 되는 곳과 안 되는 곳을 사업군별로 분리",
+  "속도 — 실적(PANW)·재편 보도(CRWD–ZS)·취약점 통계를 2주 안에 한 장에 대조"
+ ],
+ "why_now": "11-18 PANW 1분기 실적에서 차세대 보안 연환산 매출(NGS ARR) 성장이 다시 빨라졌고, 11-20 CrowdStrike가 Zscaler 인수를 협상 중이라는 보도가 나왔으며, 12-01 리서치 하우스가 미국 NVD 등록 취약점(CVE)이 11월에 이미 2025년 전체의 두 배를 넘었다고 집계했다. 보안 ETF(CIBR)는 1주 +16.0%, 대표주는 1주 +27~36%가 됐다(SPY +0.3%). 수요의 근거와 가격의 속도를 나눠 볼 때다",
+ "coverage": [
+  {
+   "name": "Palo Alto Networks",
+   "country": "US"
+  },
+  {
+   "name": "CrowdStrike",
+   "country": "US"
+  },
+  {
+   "name": "Zscaler",
+   "country": "US"
+  },
+  {
+   "name": "Fortinet",
+   "country": "US"
+  },
+  {
+   "name": "Cloudflare",
+   "country": "US"
+  },
+  {
+   "name": "SentinelOne",
+   "country": "US"
+  },
+  {
+   "name": "Okta",
+   "country": "US"
+  },
+  {
+   "name": "Tenable",
+   "country": "US"
+  },
+  {
+   "name": "Check Point",
+   "country": "IL"
+  },
+  {
+   "name": "트렌드마이크로",
+   "country": "JP"
+  },
+  {
+   "name": "안랩",
+   "country": "KR"
+  }
+ ],
+ "narrative": {
+  "view": "사이버보안 수요는 숫자로 확인된다. 미국 NVD 등록 취약점은 2026년 11월 누계 10만 건을 넘어 2025년 전체(약 5만 건)의 두 배가 됐고(리서치 하우스 집계), Gartner는 세계 보안 지출을 2026년 $247.5B → 2027년 $276.1B(+11.6%)로 본다. PANW는 1분기 NGS ARR $9.73B(+66%, 인수 포함)·매출 $3.45B(+39%)를 내고 FY27 매출 가이던스를 $14.52~14.57B로 올렸다 — 직전 컨센서스 $14.17B보다 약 3% 높다. 제 판단은 수요는 진짜지만 가격이 먼저 왔다는 것이다. 대표주 1개월 평균 주가는 SPY를 30%p 넘게 앞섰는데, 같은 기간 이익 추정은 오히려 내려간 곳이 있다 — PANW FY28 EPS는 요지가 있는 증권사 4곳 중 2곳이 낮췄다(인수 비용·하드웨어 부품 원가). 매출총이익률은 1년 새 170bp 낮아졌고 회사는 FY27 내내 부품 원가 부담을 예고했다. 돈의 귀속도 갈린다 — 취약점이 늘어도 인라인 차단·플랫폼 계약으로 과금하는 쪽은 매출이 되지만, 트래픽 정액 과금이나 단일 기능 업체는 덜 된다. 규칙 계산 결과 플랫폼·방화벽, 클라우드·엣지, 엔드포인트·신원은 Cautious(가격이 근거보다 앞섬), 노출 관리는 In-Line이다 — 산업 판단이지 종목 권유가 아니다.",
+  "summary": [
+   [
+    "무엇이 나왔나?",
+    "11-18 PANW 1분기(NGS ARR +66%, 매출 가이던스 상향), 11-20 CRWD–ZS 인수 협상 보도(조건 미공개), 12-01 리서치 하우스의 취약점 급증 집계와 AI 기반 공격 비용 하락 논리."
+   ],
+   [
+    "주가는 얼마나 움직였나?",
+    "1주: PANW +35.9%·NET +31.6%·S +31.4%·FTNT +30.6%·ZS +28.3%·CRWD +26.9%, 보안 ETF CIBR +16.0%. SPY는 +0.3%. PANW·NET은 52주 고점의 1% 안이다."
+   ],
+   [
+    "수요의 근거는?",
+    "NVD 취약점 11월 누계 10만 건(2025년 약 5만 건), 고위험(9.0점 이상) 월간 공개 2.6배(리서치 하우스 집계). Gartner 2027년 보안 지출 +11.6%. PANW는 치명 취약점 발견 빈도가 전년 월평균의 약 7배라고 말했다(회사 발언)."
+   ],
+   [
+    "이익 추정은 따라왔나?",
+    "PANW FY27 매출 추정은 요지가 있는 4곳 모두 올렸지만 FY28 EPS는 4곳 중 2곳(JPM·Bernstein)이 낮췄다 — Applied Compute 인수의 영업이익률 희석(FY28 최대 −200bp)과 메모리 등 부품 원가 때문이다."
+   ],
+   [
+    "재편은 누구에게 유리한가?",
+    "증권사 2곳(Wedbush·Bernstein)은 보안이 소수 플랫폼으로 모인다고 봤다. CRWD–ZS는 성사되면 업계 최대 인수(Wedbush 계산 $40~46B)지만 아직 보도 단계이고, 인수하는 쪽 주가는 시간외 −4~−10%였다."
+   ],
+   [
+    "가격은 무엇을 가정하나?",
+    "11-19 기준 NTM EV/매출 CRWD 34.6배·NET 28.8배·PANW 20.0배·ZS 7.8배. CRWD는 3년 밴드 상위 96%, PANW·NET 89%였고 그 뒤 1주에 27~36% 더 올랐다(자료 작성자 집계)."
+   ],
+   [
+    "증권사는 어떻게 봤나?",
+    "PANW 실적 뒤 요지가 있는 5곳(JPM·GS·Bernstein·MS·Citi) 중 4곳이 매수 계열을 유지했고, 이익 추정 수치가 있는 4곳 중 2곳(JPM·Bernstein)은 FY28 EPS를 낮췄다. 실적 전 BofA는 18배 밸류에 높은 기대를 경고했다. 요지 미작성 0건."
+   ]
+  ],
+  "demand": "수요 동인은 세 겹이다. ① 취약점 — 미국 NVD 등록 CVE가 2026년 11월 누계 10만 건을 넘었다(2025년 약 5만 건). 월간 공개는 1월→10월 4배, 9.0점 이상은 2.6배다(SemiAnalysis 2026-12-01 집계). AI가 취약점 발견 속도를 기업의 패치 속도보다 빠르게 만들어 '패치 공백'이 길어진다는 논리가 증권사·리서치 하우스에 공통이다. ② 예산 — Gartner는 세계 보안 지출을 2026년 $247.5B, 2027년 $276.1B로 본다(+11.6%). ③ AI 사용 보호 — PANW AI 보안 제품(Prisma AIRS) ARR은 다섯 분기 만에 약 $170M·고객 1,000곳 이상이 됐고, 회사는 AI 추론 지출의 2~5%(초기 6~7%)가 보안에 붙는다고 주장한다(검증 안 된 회사 주장). 오픈 웨이트 모델이 토큰 트래픽에서 차지하는 비중이 1년 새 5% 미만에서 60% 이상이 됐다는 JPM 인용은 기업 자체 배포 AI의 보호 수요 근거다.",
+  "supply": "공급은 플랫폼으로 모인다. PANW 플랫폼 통합 계약 고객은 누계 약 2,670곳으로 NGS ARR의 3분의 2, 순매출 유지율 120%다(MS 요지). 대형사는 인수로 기능을 채운다 — PANW는 CyberArk(약 $25B)·Chronosphere(약 $3.35B)·Applied Compute($4.5B, 주식), CRWD는 2026년 SGNL 등 약 $1.7B를 샀고 Zscaler 인수를 협상 중이다(보도). 하드웨어 쪽은 공급 제약이 있다 — 방화벽 수주가 +28%로 빨라졌지만 메모리·프로세서 공급난으로 ZS는 데이터센터 하드웨어를 선구매했고(Wedbush 요지), PANW 하드웨어 제조는 Flex에 의존한다(Citi 요지).",
+  "bottleneck": "병목은 수요가 아니라 마진과 통합이다. ① 부품 원가 — PANW 매출총이익률 75.2%로 1년 전보다 170bp 낮고, 회사는 FY27 내내 하드웨어 부품·클라우드 호스팅 비용 부담을 예고했다. ② 인수 통합 — CyberArk·Chronosphere(영업이익률 두 자릿수 적자)·Applied Compute(데이터센터 CAPEX FY30까지 누적 $3B 미만) 통합으로 PANW FY28 조정 FCF 마진 약속이 40%+에서 데이터센터 CAPEX 제외 38%+로 바뀌었다. ③ 과금 구조 — 같은 트래픽 증가가 NET에는 매출이 되지만 정액 CDN에는 안 된다(사이버보안 투자 아이디어 요지).",
+  "pricing": "가격 결정력은 플랫폼 통합 계약을 가진 쪽에 있다 — 통합 고객 순매출 유지율 120%. 단일 기능 업체는 플랫폼 번들(Microsoft 포함)에 가격 압박을 받는다는 것이 Wedbush 시각이다. AI 보안은 아직 가격이 정해지는 단계(추론 지출의 2~5% 주장)라 비교 불가다.",
+  "gap": "시장은 '취약점 급증 → 보안 매출 가속 → 전 종목 수혜'로 연결했다. 제 판단은 첫 고리는 확인됐지만 두 번째·세 번째가 약하다 — ① 매출 추정은 올랐지만 이익 추정은 인수·원가로 엇갈리고 ② 수혜는 인라인 차단·플랫폼 계약 과금 쪽에 몰린다. 대표주는 이미 밴드 상단(3년 상위 89~96%)에서 1주 +27~36%를 더했다.",
+  "counter": "반대 논리: 취약점이 두 배가 된 것은 일시 사건이 아니라 AI가 공격 비용을 구조적으로 낮춘 결과다 — 리서치 하우스는 2027년 AI 랩의 사이버 방어 매출만 $50B 이상으로 본다(근거 미공개). 재편이 진행되면 남는 플랫폼의 가격 결정력이 커진다. PANW FY27 매출 가이던스 상향폭($395M)은 1분기 상회폭의 약 3배였다.",
+  "kill": "2027년 2월까지 ① PANW 2분기 NGS ARR 순증이 1분기($630M)를 넘고 매출총이익률이 75%를 지키거나 ② 대표 4사(PANW·CRWD·ZS·FTNT) 다음 분기 가이던스가 모두 컨센서스를 3% 이상 웃돌면 '가격이 먼저 왔다'는 제 판단은 틀린 것이다.",
+  "status": "조건부 판단 — Fiscal.ai 주간 한도·Easyconomics 일일 한도 소진으로 비교 기업 매출·시가총액을 증권사 요지와 오전 수집값으로만 맞췄다. ZS 12-02 실적·CRWD 최근 분기 원문은 이번 회차에 열람하지 못했다"
+ },
+ "segments": [
+  {
+   "id": "platform",
+   "name": "플랫폼·방화벽 — Palo Alto·Fortinet·Check Point",
+   "market": 38.2,
+   "expected": 30,
+   "confidence": 0.55,
+   "note": "market = 1개월 주가 평균(PANW +34.4%·FTNT +39.0%·CHKP +27.4%) − SPY(−4.6%), TradingView 12-04 종가. expected = FY27 매출 가이던스 +3% 상향·방화벽 수주 +28%를 인정하되 FY28 EPS 하향(4곳 중 2곳)을 반영(제 판단)"
+  },
+  {
+   "id": "cloud-edge",
+   "name": "클라우드·엣지 보안 — Zscaler·Cloudflare·Akamai",
+   "market": 38.8,
+   "expected": 30,
+   "confidence": 0.5,
+   "note": "market = 1개월 평균(ZS +32.7%·NET +43.2%·AKAM +26.6%) − SPY. ZS는 인수 협상 보도분 포함. expected = NET 웹 트래픽 경유 29.9%·cRPO +37%(회사 발언)와 ZS 인수 프리미엄 가능성을 인정한 수준(제 판단)"
+  },
+  {
+   "id": "endpoint-identity",
+   "name": "엔드포인트·신원 — CrowdStrike·SentinelOne·Okta",
+   "market": 27.7,
+   "expected": 15,
+   "confidence": 0.5,
+   "note": "market = 1개월 평균(CRWD +10.1%·S +38.7%·OKTA +20.4%) − SPY. expected = CRWD NTM EV/매출 34.6배(3년 상위 96%)·대형 인수 희석 위험, 단일 기능 업체의 번들 압박(Wedbush)(제 판단)"
+  },
+  {
+   "id": "exposure",
+   "name": "취약점·노출 관리 — Tenable·Rapid7·Qualys",
+   "market": 25.6,
+   "expected": 15,
+   "confidence": 0.45,
+   "note": "market = 1개월 평균(TENB +19.7%·RPD +27.0%·QLYS +16.3%) − SPY. expected = 취약점 급증의 직접 수혜이지만 기업이 LLM으로 자체 점검하면 시장이 줄 수 있다는 반대 논리(사이버보안 투자 아이디어 요지)(제 판단)"
+  }
+ ],
+ "value_chain": [
+  {
+   "layer": "AI 모델·공격 자동화",
+   "who": "프런티어 AI 랩, 오픈 웨이트 모델",
+   "bottleneck": "공격 비용을 낮춰 취약점 발견을 앞당긴다 — 수요의 원천",
+   "note": "AI 랩이 방어 매출도 가져갈 수 있다(리서치 하우스 시각, 근거 미공개)"
+  },
+  {
+   "layer": "노출 관리·취약점 스캔",
+   "who": "Tenable, Rapid7, Qualys",
+   "bottleneck": "LLM 자체 점검과 플랫폼 번들에 대체될 위험"
+  },
+  {
+   "layer": "인라인 차단(방화벽·SASE·WAF)",
+   "who": "Palo Alto, Fortinet, Check Point, Zscaler, Cloudflare, Akamai",
+   "bottleneck": "하드웨어 부품 원가·공급(메모리·프로세서) — 방화벽 장비는 그 자체가 패치 대상",
+   "note": "PANW 방화벽 수주 +28%"
+  },
+  {
+   "layer": "엔드포인트·신원·SIEM",
+   "who": "CrowdStrike, SentinelOne, Okta, Palo Alto(Cortex·Idira), Microsoft",
+   "bottleneck": "단말 에이전트 중복 — 통합 플랫폼이 점유율을 가져간다"
+  },
+  {
+   "layer": "AI 보안·감독 모델",
+   "who": "Palo Alto(Prisma AIRS·Applied Compute), CrowdStrike(AIDR)",
+   "bottleneck": "추론 컴퓨트 CAPEX — 보안 회사가 컴퓨트 구매자가 된다",
+   "note": "PANW FY30까지 누적 CAPEX $3B 미만·100~150MW"
+  },
+  {
+   "layer": "하드웨어 제조·부품",
+   "who": "Flex(PANW 제조), 메모리·프로세서 공급사",
+   "bottleneck": "부품 원가 상승이 보안 장비 마진을 누른다"
+  }
+ ],
+ "checkpoints": [
+  {
+   "date": "2027-01-15",
+   "what": "NVD 2026년 연간 CVE 집계 — 10만 건대 확정",
+   "metric": "2026년 등록 CVE 수·12월 월간 공개",
+   "p": 0.85,
+   "confirms": "취약점 급증이 수요 근거라는 판단"
+  },
+  {
+   "date": "2027-01-31",
+   "what": "CRWD–ZS 거래가 공식 발표되지 않는다(보도 단계 유지 또는 무산)",
+   "metric": "양사 8-K·보도자료",
+   "p": 0.55,
+   "confirms": "재편 기대가 가격에 먼저 들어갔다는 판단"
+  },
+  {
+   "date": "2027-02-28",
+   "what": "PANW 2분기 매출총이익률이 75% 아래 — 부품 원가 부담 지속(발표일 미확정)",
+   "metric": "PANW FQ2 매출총이익률·NGS ARR 순증",
+   "p": 0.6,
+   "confirms": "매출은 오르고 이익은 엇갈린다는 판단"
+  },
+  {
+   "date": "2027-04-30",
+   "what": "Applied Compute 인수 종결(3QFY27 목표)과 FY28 영업이익률 희석 확인",
+   "metric": "종결 여부·회사 FY28 마진 언급",
+   "p": 0.7,
+   "confirms": "인수 비용이 이익 추정을 누른다는 판단"
+  }
+ ],
+ "counter": [
+  {
+   "text": "AI가 공격 비용을 낮춘 것은 구조 변화다 — 리서치 하우스는 2027년 AI 랩 사이버 방어 매출만 $50B 이상으로 본다(근거 미공개)",
+   "source": "번역_Cybersecurity_Monday_코로나의_순간이_왔다(SemiAnalysis 2026-12-01)"
+  },
+  {
+   "text": "PANW FY27 매출 가이던스 상향폭은 1분기 상회폭의 약 3배였고, 요지가 있는 4곳 모두 FY27 매출 추정을 올렸다",
+   "source": "JPM_PANW_261119 · GS 1Q FY27 · Bernstein FQ1 27 · MS Rising to the Challenge"
+  },
+  {
+   "text": "플랫폼 재편이 진행되면 단일 기능 업체가 인수 후보가 되어 업종 멀티플을 받친다",
+   "source": "2026_11_22_Wedbush_Securities_I_CRWD_Shopping_ZS"
+  },
+  {
+   "text": "ZS는 '레거시' 인식으로 할인된 이탈치이며 내년 큰 폭 상회가 예상된다",
+   "source": "Bernstein - US SMID Software - CrowdStrike + Zscaler, a Smart Move"
+  }
+ ],
+ "sources": [
+  "Palo Alto Networks 1Q FY27 실적 발표(2026-11-18) https://investors.paloaltonetworks.com/",
+  "Gartner 정보보안 지출 전망(보도 인용, 사이버보안 투자 아이디어 2026-11-20 요지)",
+  "NVD 통계 https://nvd.nist.gov/vuln/search/statistics",
+  "Bloomberg CRWD–ZS 협상 보도(2026-11-20) — 증권사 요지 경유, 원문 미열람",
+  "BofA_Palo Alto Networks 1Q27 Preview(2026-11-11)",
+  "JPM_PANW_261119(2026-11-19)",
+  "Citi - Palo Alto Networks (PANW) - 1Q FY27 Call Takeaways(2026-11-18)",
+  "MS - Palo Alto Networks (PANW) - Rising to the Challenge, OW, Top Pick(2026-11-19)",
+  "Bernstein - Palo Alto Networks (PANW) - FQ1 27, NGS ARR Re-Accelerates(2026-11-19)",
+  "GS - Palo Alto Networks (PANW) - 1Q FY27, From Security Budgets to Token Traffic(2026-11-18)",
+  "2026_11_22_Wedbush_Securities_I_CRWD_Shopping_ZS(2026-11-22)",
+  "Bernstein - US SMID Software - CrowdStrike + Zscaler, a Smart Move(2026-11-23)",
+  "261120 사이버보안 투자 아이디어(2026-11-20)",
+  "번역_Cybersecurity_Monday_코로나의_순간이_왔다(SemiAnalysis 2026-12-01)",
+  "TradingView 시세 2026-12-05(12-04 종가) · Easyconomics(yfinance) 2026-12-05 오전 수집값(PQC·QKD 리포트 공용)"
+ ],
+ "tiles": [
+  {
+   "k": "대표 6사 1주",
+   "v": "+27~36%",
+   "sub": "PANW·NET·S·FTNT·ZS·CRWD · SPY +0.3%",
+   "tone": "red"
+  },
+  {
+   "k": "NVD 취약점 11월 누계",
+   "v": "10만 건+",
+   "sub": "2025년 전체 약 5만 건의 2배"
+  },
+  {
+   "k": "세계 보안 지출 2027",
+   "v": "$276.1B",
+   "sub": "2026년 $247.5B 대비 +11.6%(Gartner)"
+  },
+  {
+   "k": "PANW FY28 EPS 하향",
+   "v": "4곳 중 2곳",
+   "sub": "인수 희석·부품 원가",
+   "tone": "blue"
+  },
+  {
+   "k": "PANW 매출총이익률",
+   "v": "75.2%",
+   "sub": "1년 새 −170bp",
+   "tone": "blue"
+  }
+ ],
+ "charts": [
+  {
+   "kind": "hbars",
+   "title": "1주 주가 변화 — 대표주가 보안 ETF보다 두 배 뛰었다(%, 11-27→12-04 종가)",
+   "unit": "%",
+   "gallery": true,
+   "rows": [
+    {
+     "label": "Palo Alto",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 35.9
+      }
+     ]
+    },
+    {
+     "label": "Cloudflare",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 31.6
+      }
+     ]
+    },
+    {
+     "label": "SentinelOne",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 31.4
+      }
+     ]
+    },
+    {
+     "label": "Fortinet",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 30.6
+      }
+     ]
+    },
+    {
+     "label": "Zscaler",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 28.3
+      }
+     ]
+    },
+    {
+     "label": "CrowdStrike",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 26.9
+      }
+     ]
+    },
+    {
+     "label": "Qualys",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "c",
+       "value": 22.8
+      }
+     ]
+    },
+    {
+     "label": "Tenable",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "c",
+       "value": 21.4
+      }
+     ]
+    },
+    {
+     "label": "보안 ETF CIBR",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "e",
+       "value": 16.0
+      }
+     ]
+    },
+    {
+     "label": "Check Point",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "c",
+       "value": 11.5
+      }
+     ]
+    },
+    {
+     "label": "트렌드마이크로",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "c",
+       "value": 8.7
+      }
+     ]
+    },
+    {
+     "label": "안랩",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "c",
+       "value": -0.5
+      }
+     ]
+    },
+    {
+     "label": "SPY",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "e",
+       "value": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "NTM EV/매출 — 밴드 상단 종목이 더 올랐다(배, 11-19 기준)",
+   "unit": "배",
+   "gallery": true,
+   "categories": [
+    "CrowdStrike",
+    "Cloudflare",
+    "Palo Alto",
+    "Zscaler"
+   ],
+   "series": [
+    {
+     "name": "NTM EV/매출",
+     "color": "b",
+     "values": [
+      34.6,
+      28.8,
+      20.0,
+      7.8
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "3년 밸류 밴드 위치 — 0%가 최저, 100%가 최고(11-19 기준)",
+   "unit": "%",
+   "gallery": true,
+   "categories": [
+    "CrowdStrike",
+    "Palo Alto",
+    "Cloudflare",
+    "Zscaler"
+   ],
+   "series": [
+    {
+     "name": "밴드 위치",
+     "color": "c",
+     "values": [
+      96,
+      89,
+      89,
+      24
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "NVD 등록 취약점 — 2026년은 11월에 이미 두 배(만 건)",
+   "unit": "만 건",
+   "after": "② 수요",
+   "categories": [
+    "2025년 전체",
+    "2026년 11월 누계"
+   ],
+   "series": [
+    {
+     "name": "CVE",
+     "color": "c",
+     "values": [
+      5,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "세계 보안 지출 전망($B)",
+   "unit": "$B",
+   "after": "② 수요",
+   "categories": [
+    "2026",
+    "2027"
+   ],
+   "series": [
+    {
+     "name": "지출",
+     "color": "c",
+     "values": [
+      247.5,
+      276.1
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "PANW FY28 EPS 추정 — 실적 뒤 내린 곳이 있다($)",
+   "unit": "$",
+   "after": "⑥",
+   "categories": [
+    "JPM",
+    "Bernstein"
+   ],
+   "series": [
+    {
+     "name": "실적 전",
+     "color": "e",
+     "values": [
+      4.74,
+      5.82
+     ]
+    },
+    {
+     "name": "실적 후",
+     "color": "b",
+     "values": [
+      4.59,
+      5.47
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "PANW FY27 매출 — 직전 컨센서스보다 가이던스가 높다($B)",
+   "unit": "$B",
+   "after": "⑥",
+   "categories": [
+    "직전 컨센서스",
+    "BofA 프리뷰",
+    "회사 가이던스 중간",
+    "JPM·GS",
+    "Bernstein"
+   ],
+   "series": [
+    {
+     "name": "FY27 매출",
+     "color": "c",
+     "values": [
+      14.17,
+      14.15,
+      14.545,
+      14.57,
+      14.98
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "hbars",
+   "title": "1개월 주가 − SPY — 사업군별(%p, 12-04 종가)",
+   "unit": "%p",
+   "after": "⑥",
+   "rows": [
+    {
+     "label": "클라우드·엣지",
+     "bars": [
+      {
+       "name": "초과",
+       "color": "b",
+       "value": 38.8
+      }
+     ]
+    },
+    {
+     "label": "플랫폼·방화벽",
+     "bars": [
+      {
+       "name": "초과",
+       "color": "b",
+       "value": 38.2
+      }
+     ]
+    },
+    {
+     "label": "엔드포인트·신원",
+     "bars": [
+      {
+       "name": "초과",
+       "color": "b",
+       "value": 27.7
+      }
+     ]
+    },
+    {
+     "label": "노출 관리",
+     "bars": [
+      {
+       "name": "초과",
+       "color": "b",
+       "value": 25.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "CRWD–ZS 가정 인수가 — 프리미엄별 지분가치($B, Wedbush 계산)",
+   "unit": "$B",
+   "after": "③ 공급",
+   "categories": [
+    "프리미엄 25%",
+    "35%",
+    "45%"
+   ],
+   "series": [
+    {
+     "name": "지분가치",
+     "color": "c",
+     "values": [
+      40,
+      43,
+      46
+     ]
+    }
+   ]
+  }
+ ],
+ "logic": {
+  "bottom_line": {
+   "call": "보안 수요는 숫자로 확인되지만 대표주 가격은 이익 추정보다 먼저 왔다. 수혜는 인라인 차단·플랫폼 계약 과금 쪽에 몰린다.",
+   "changed": "이 산업 첫 주간 판단. PANW 실적·CRWD–ZS 협상 보도·취약점 급증 집계 뒤 대표주가 1주 +27~36% 오른 것이 계기다.",
+   "vs_prior": "첫 판단"
+  },
+  "map": {
+   "pillars": [
+    {
+     "title": "수요",
+     "claim": "AI가 취약점을 두 배로 늘렸다",
+     "num": "CVE 10만+",
+     "type": "확정사실",
+     "steps": [
+      {
+       "text": "NVD 취약점 11월 누계 10만 건",
+       "num": "2025년의 2배",
+       "type": "확정사실",
+       "link": "공격이 늘고"
+      },
+      {
+       "text": "보안 지출 2027년 $276.1B",
+       "num": "+11.6%",
+       "type": "추정",
+       "link": "예산도"
+      },
+      {
+       "text": "PANW FY27 매출 가이던스 상향",
+       "num": "+3% vs 컨센",
+       "type": "가이던스",
+       "link": "실적으로"
+      }
+     ],
+     "market": "취약점 급증이 전 종목 매출을 끌어올린다",
+     "mine": "수요는 맞다 — 다만 과금 구조별로 다르다"
+    },
+    {
+     "title": "누가 가져가나",
+     "claim": "플랫폼 계약이 돈을 모은다",
+     "num": "NRR 120%",
+     "type": "확정사실",
+     "steps": [
+      {
+       "text": "PANW 통합 계약 2,670곳",
+       "num": "ARR의 2/3",
+       "type": "확정사실",
+       "link": "고객은"
+      },
+      {
+       "text": "CRWD–ZS 협상 보도, 조건 미공개",
+       "type": "채널체크",
+       "link": "재편은"
+      },
+      {
+       "text": "단일 기능 업체는 번들 압박",
+       "type": "추정",
+       "link": "그래서"
+      }
+     ],
+     "market": "재편 기대로 모든 보안주가 오른다",
+     "mine": "인라인 차단·플랫폼만 가격 결정력"
+    },
+    {
+     "title": "가격",
+     "claim": "주가가 이익 추정보다 빨랐다",
+     "num": "1주 +27~36%",
+     "type": "확정사실",
+     "steps": [
+      {
+       "text": "밴드 위치 CRWD 96%·PANW 89%",
+       "type": "추정",
+       "link": "출발점이"
+      },
+      {
+       "text": "PANW FY28 EPS 4곳 중 2곳 하향",
+       "num": "−3~−6%",
+       "type": "추정",
+       "link": "그런데 이익은"
+      },
+      {
+       "text": "매출총이익률 1년 새 −170bp",
+       "num": "75.2%",
+       "type": "확정사실",
+       "link": "원가가"
+      }
+     ],
+     "market": "가속이 이익까지 이어진다",
+     "mine": "매출은 오르고 이익은 엇갈린다"
+    }
+   ],
+   "priced_in": {
+    "text": "대표주가 3년 밸류 밴드 상단에서 다시 한 단계 오른 성장 가속",
+    "num": "1M SPY+30%p",
+    "source": "사이버보안 투자 아이디어(2026-11-20) 밴드 집계, TradingView 2026-12-05, Chiip 계산"
+   },
+   "gap": {
+    "text": "매출 가속은 확인됐지만 이익 추정은 인수·부품 원가로 엇갈린다 — 가격은 둘 다를 가정"
+   },
+   "catalysts": [
+    {
+     "date": "2027-01-15",
+     "what": "NVD 2026년 연간 CVE",
+     "threshold": "10만 건대 확정"
+    },
+    {
+     "date": "2027-01-31",
+     "what": "CRWD–ZS 공식 발표 여부",
+     "threshold": "8-K 계약 공시"
+    },
+    {
+     "date": "2027-02-28",
+     "what": "PANW 2분기 실적",
+     "threshold": "총이익률 75%·ARR 순증 $630M"
+    },
+    {
+     "date": "2027-04-30",
+     "what": "Applied Compute 종결",
+     "threshold": "FY28 마진 희석 폭"
+    }
+   ],
+   "kill": {
+    "text": "PANW 2분기 ARR 순증이 1분기를 넘고 총이익률 75%를 지키거나 대표 4사 가이던스가 모두 컨센서스를 3% 이상 웃돌면 제 판단은 틀린 것이다",
+    "date": "2027-02"
+   }
+  },
+  "debates": [
+   {
+    "q": "취약점 급증은 보안주 전체의 매출 가속인가?",
+    "consensus": {
+     "view": "AI가 공격을 늘렸다 — 모든 보안 회사의 수요가 커진다",
+     "number": "보안 ETF CIBR 1주 +16.0%, 대표 6사 +27~36%",
+     "source": "TradingView 2026-12-05"
+    },
+    "chiip": {
+     "view": "수요는 맞지만 매출이 되는 경로는 과금 구조에 달렸다. 인라인 차단·플랫폼 계약은 매출이 되고, 정액 과금·단일 기능은 덜 된다",
+     "number": "PANW 통합 고객 순매출 유지율 120%, 트래픽 증가가 정액 CDN에는 매출 무관",
+     "evidence": [
+      "MS Rising to the Challenge(2026-11-19)",
+      "사이버보안 투자 아이디어(2026-11-20)"
+     ]
+    },
+    "why_differ": "테마 매수는 업종 전체를 사지만 같은 공격 증가가 회사마다 다른 매출이 된다",
+    "signpost": {
+     "date": "2027-02-28",
+     "metric": "대표 4사 다음 분기 가이던스 vs 컨센서스",
+     "threshold": "4사 모두 +3% 이상 상회"
+    },
+    "p": 0.6
+   },
+   {
+    "q": "매출 가속이 이익 가속으로 이어지나?",
+    "consensus": {
+     "view": "가이던스 상향 — 이익도 따라 오른다",
+     "number": "PANW FY27 매출 가이던스 $14.52~14.57B(직전 컨센 $14.17B)",
+     "source": "JPM_PANW_261119"
+    },
+    "chiip": {
+     "view": "FY27 매출 추정은 4곳 모두 올렸지만 FY28 EPS는 2곳이 내렸다. 인수 희석과 메모리 등 부품 원가가 남은 회계연도 내내 마진을 누른다",
+     "number": "FY28 EPS JPM $4.74→$4.59, Bernstein $5.82→$5.47, 총이익률 −170bp",
+     "evidence": [
+      "JPM_PANW_261119",
+      "Bernstein FQ1 27(2026-11-19)",
+      "MS Rising to the Challenge"
+     ]
+    },
+    "why_differ": "시장은 매출 상향을 보고 증권사는 이익 하향을 함께 적었다 — 주가는 앞쪽만 반영했다",
+    "signpost": {
+     "date": "2027-02-28",
+     "metric": "PANW 2분기 매출총이익률",
+     "threshold": "75% 이상이면 제 판단 약화"
+    },
+    "p": 0.6
+   },
+   {
+    "q": "CRWD–ZS 재편은 업종 멀티플을 끌어올리나?",
+    "consensus": {
+     "view": "재편으로 단일 기능 업체가 인수 후보가 돼 멀티플을 받친다",
+     "number": "ZS 시간외 약 +20%, 1개월 +32.7%",
+     "source": "Bernstein SMID Software(2026-11-23)·TradingView"
+    },
+    "chiip": {
+     "view": "보도 단계이고 조건이 없다. 인수하는 쪽은 희석으로 시간외 −4~−10%였다. 프리미엄은 피인수 1곳에만 붙는다",
+     "number": "가정 인수가 $40~46B(Wedbush 계산), 신주 약 15~17%",
+     "evidence": [
+      "Wedbush CRWD Shopping ZS(2026-11-22)",
+      "Bernstein SMID Software(2026-11-23)"
+     ]
+    },
+    "why_differ": "재편 기대는 업종 전체에 붙었지만 경제적 이득은 피인수 회사 주주에게 간다",
+    "signpost": {
+     "date": "2027-01-31",
+     "metric": "CRWD·ZS 8-K 계약 공시",
+     "threshold": "확정 계약·조건 공개"
+    },
+    "p": 0.55
+   }
+  ],
+  "drivers": [
+   {
+    "pool": "platform",
+    "name": "PANW 매출 동인 — 고객 수(통합 계약) × 고객당 ARR",
+    "volume": {
+     "name": "플랫폼 통합 계약 고객 수(분기 순증 약 170건, 누계 약 2,670)",
+     "chg": 0.068,
+     "source": "MS Rising to the Challenge(2026-11-19) — 170 ÷ 2,500"
+    },
+    "price": {
+     "name": "통합 고객 순매출 유지율",
+     "chg": 0.2,
+     "source": "MS 요지 — NRR 120%"
+    },
+    "mix": "NGS ARR +66%에는 CyberArk 인수분이 섞여 있다 — 유기적 순증 성장 60% 초과(Bernstein). 고객 수 +6.8%(분기)와 기존 고객 확장 +20%(연)의 곱이 유기 성장의 대부분이고, 나머지는 인수"
+   }
+  ],
+  "market_size": {
+   "unit": "$B/년, 세계 정보보안 지출(Gartner 정의 — 서비스·소프트웨어·장비 포함)",
+   "now": {
+    "year": 2026,
+    "value": 247.5,
+    "source": "Gartner(사이버보안 투자 아이디어 2026-11-20 요지 인용)"
+   },
+   "forecast": [
+    {
+     "year": 2027,
+     "low": 276.1,
+     "high": 276.1,
+     "source": "Gartner(같은 인용)"
+    }
+   ],
+   "bridge": "상향식 다리: PANW FY27 매출 가이던스 $14.5B는 2027년 지출의 약 5.3%, ZS FY27 매출 추정 약 $4.05B(Bernstein)는 약 1.5%다(Chiip 계산, 회계 기간 차이로 근사). AI 보안은 회사 주장대로 추론 지출의 2~5%라면 별도 시장이지만 검증 안 된 수치라 합산하지 않는다"
+  },
+  "comps": [
+   {
+    "name": "Palo Alto Networks",
+    "ticker": "PANW",
+    "exposure": "순수 — 플랫폼·방화벽·SASE·Cortex·신원(Idira)",
+    "revenue": "FY27 가이던스 $14.52~14.57B · 최근 12개월 $12.45B",
+    "growth": "+39%(1분기, 인수 포함)",
+    "mcap": "$383.1B",
+    "ev_sales": "NTM 20.0배(11-19)",
+    "note": "1주 +35.9%, 52주 고점 대비 −1.6%",
+    "source": "TradingView 2026-12-05 · Easyconomics(yfinance) 12-05 오전 · JPM 요지",
+    "fiscal": "미수록",
+    "fiscal_note": "Fiscal.ai 주간 한도 소진(12-05)"
+   },
+   {
+    "name": "CrowdStrike",
+    "ticker": "CRWD",
+    "exposure": "순수 — 엔드포인트·클라우드·신원·SIEM",
+    "revenue": "미확인(이번 회차 재무 조회 한도)",
+    "growth": "FQ2 순신규 ARR $333M(+31%)",
+    "mcap": "미확인",
+    "ev_sales": "NTM 34.6배(11-19, 3년 상위 96%)",
+    "note": "1주 +26.9%, P/E 2027E 약 180배(Bernstein)",
+    "source": "TradingView 2026-12-05 · 사이버보안 투자 아이디어·Bernstein 요지",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "Zscaler",
+    "ticker": "ZS",
+    "exposure": "순수 — SSE·제로트러스트",
+    "revenue": "FY27 추정 약 $4.05B(Bernstein)",
+    "growth": "FY27 ARR 가이던스 $4.396~4.426B",
+    "mcap": "약 $48B(11-20 $31.7B × 주가 변화, Chiip 계산)",
+    "ev_sales": "NTM 7.8배(11-19, 3년 하위 24%)",
+    "note": "1주 +28.3%, 인수 협상 보도 대상",
+    "source": "TradingView 2026-12-05 · Wedbush·Bernstein 요지",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "Cloudflare",
+    "ticker": "NET",
+    "exposure": "겸업 — 엣지 네트워크·보안(WAF·Zero Trust)",
+    "revenue": "최근 12개월 $2.73B",
+    "growth": "+39%",
+    "mcap": "$137.6B",
+    "ev_sales": "50.2배(최근 12개월) · NTM 28.8배",
+    "note": "1주 +31.6%, 웹의 29.9% 경유(회사)",
+    "source": "TradingView 2026-12-05 · Easyconomics(yfinance) 12-05 오전",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "Fortinet",
+    "ticker": "FTNT",
+    "exposure": "순수 — 방화벽 장비·SASE",
+    "revenue": "미확인",
+    "growth": "상반기 호조 뒤 둔화 조짐(BofA)",
+    "mcap": "미확인",
+    "ev_sales": "미확인",
+    "note": "1주 +30.6%, 1개월 +39.0%",
+    "source": "TradingView 2026-12-05 · BofA 요지",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "Check Point",
+    "ticker": "CHKP",
+    "exposure": "순수 — 방화벽·이메일 보안(이스라엘)",
+    "revenue": "미확인",
+    "growth": "상반기 호조 뒤 둔화 조짐(BofA)",
+    "mcap": "미확인",
+    "ev_sales": "미확인",
+    "note": "1주 +11.5%, 연초 대비 −2.2%",
+    "source": "TradingView 2026-12-05 · BofA 요지",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "트렌드마이크로",
+    "ticker": "TSE:4704",
+    "exposure": "순수 — 엔드포인트·클라우드 보안(일본)",
+    "revenue": "미확인",
+    "growth": "미확인",
+    "mcap": "미확인",
+    "ev_sales": "미확인",
+    "note": "1주 +8.7%, 1개월 +15.9%",
+    "source": "TradingView 2026-12-05",
+    "fiscal": "미수록"
+   },
+   {
+    "name": "안랩",
+    "ticker": "KRX:053800",
+    "exposure": "순수 — 엔드포인트·보안관제(한국)",
+    "revenue": "미확인",
+    "growth": "미확인",
+    "mcap": "미확인",
+    "ev_sales": "미확인",
+    "note": "연초 대비 +175.0%, 1주 −0.5%",
+    "source": "TradingView 2026-12-05",
+    "fiscal": "미수록"
+   }
+  ],
+  "expectations": [
+   {
+    "what": "대표주 밸류 위치",
+    "value": "11-19 NTM EV/매출 CRWD 34.6배(3년 상위 96%)·NET 28.8배(89%)·PANW 20.0배(89%) → 그 뒤 1주 +27~36%",
+    "implied": "밴드 상단에서 한 번 더 오른 가격은 매출 가속이 이익 가속으로 이어진다는 가정까지 담았다",
+    "source": "사이버보안 투자 아이디어(2026-11-20) 집계 · TradingView 2026-12-05"
+   },
+   {
+    "what": "PANW 가격 vs 증권사 목표가",
+    "value": "종가 $466.61 > 평균 목표가 $421.41(매수 42·보유 11·매도 3)",
+    "implied": "목표가를 올린 곳(JPM $384→$415)도 종가 아래다 — 가격이 추정보다 앞섰다",
+    "source": "Easyconomics(yfinance) 2026-12-05 오전 · JPM 요지"
+   }
+  ],
+  "scenarios": [
+   {
+    "case": "약세",
+    "p": 0.3,
+    "assume": "부품 원가·인수 희석으로 대표주 이익 추정이 더 내려가고, CRWD–ZS가 무산돼 재편 기대가 빠진다",
+    "kpi": "PANW FY28 EPS 컨센서스($, Chiip 추정)",
+    "value": 4.4
+   },
+   {
+    "case": "기본",
+    "p": 0.5,
+    "assume": "매출 가속은 이어지지만 마진 압박이 FY27 내내 남아 이익 추정은 횡보한다",
+    "kpi": "PANW FY28 EPS 컨센서스($, Chiip 추정)",
+    "value": 4.9
+   },
+   {
+    "case": "강세",
+    "p": 0.2,
+    "assume": "취약점 급증이 예산 증액으로 굳고 원가가 안정돼 매출·이익 추정이 함께 오른다",
+    "kpi": "PANW FY28 EPS 컨센서스($, Chiip 추정)",
+    "value": 5.6
+   }
+  ],
+  "base_rate": {
+   "text": "2020~2021년 원격근무 보안 랠리 때도 수요(제로트러스트)는 실제였지만 밴드 상단에서 산 대표주는 2022년 금리·마진 정상화 국면에 크게 되돌렸다. 이번엔 수요 근거(취약점 수)가 더 직접적이지만 출발 밸류가 비슷하게 높다",
+   "source": "Chiip 자체 정리 — 정성 비교"
+  },
+  "cycle": [
+   {
+    "name": "NVD 등록 CVE(연 누계)",
+    "kind": "선행",
+    "now": "2026년 11월 10만 건 돌파",
+    "prior": "2025년 전체 약 5만 건",
+    "read": "공격 표면이 두 배 — 보안 지출의 선행 지표"
+   },
+   {
+    "name": "PANW 방화벽 수주 성장",
+    "kind": "동행",
+    "now": "+28%(FQ1 FY27)",
+    "prior": "+17%(FY26)",
+    "read": "하드웨어 교체 주기가 빨라졌다"
+   },
+   {
+    "name": "PANW 매출총이익률",
+    "kind": "후행",
+    "now": "75.2%",
+    "prior": "1년 전 약 76.9%",
+    "read": "부품 원가가 마진을 누른다 — 메모리 가격 사이클과 연동"
+   }
+  ],
+  "profit_pool": [
+   {
+    "layer": "인라인 차단(방화벽·SASE)",
+    "before": "장비 교체 주기 4~5년",
+    "after": "취약점 급증·노후 장비로 교체 앞당김",
+    "why": "방화벽 수주 +28% — 다만 부품 원가가 마진을 깎는다"
+   },
+   {
+    "layer": "플랫폼 통합 계약",
+    "before": "기능별 분산 구매",
+    "after": "한 플랫폼으로 통합, NRR 120%",
+    "why": "단말 에이전트 중복·운영 부담을 줄인다"
+   },
+   {
+    "layer": "단일 기능(노출 관리·신원)",
+    "before": "독립 예산",
+    "after": "플랫폼 번들·LLM 자체 점검과 경쟁",
+    "why": "인수 후보가 되거나 가격 압박을 받는다(Wedbush)"
+   },
+   {
+    "layer": "AI 보안",
+    "before": "없음",
+    "after": "PANW Prisma AIRS ARR 약 $170M",
+    "why": "추론 지출에 붙는 새 과금 — 비율은 검증 전"
+   }
+  ],
+  "chain": [
+   {
+    "step": "AI가 취약점 발견을 앞당겨 NVD 등록 CVE가 11월 누계 10만 건으로 2025년의 두 배가 됐다",
+    "type": "추정",
+    "ref": "SemiAnalysis 2026-12-01 집계 — NVD 원자료 대조 전"
+   },
+   {
+    "step": "PANW는 1분기 NGS ARR $9.73B(+66%)를 냈고 FY27 매출 가이던스를 직전 컨센서스보다 약 3% 높게 올렸다",
+    "type": "확정사실",
+    "ref": "PANW 1Q FY27 발표(2026-11-18), JPM 요지"
+   },
+   {
+    "step": "같은 실적 뒤 FY28 EPS는 요지 있는 4곳 중 2곳이 낮췄다 — 인수 희석·부품 원가",
+    "type": "추정",
+    "ref": "JPM·Bernstein·GS·MS 요지"
+   },
+   {
+    "step": "수혜는 인라인 차단·플랫폼 계약 과금 쪽에 몰린다",
+    "type": "자체추론",
+    "ref": "사이버보안 투자 아이디어·Wedbush 요지 — 회사별 수혜 매출 비공개"
+   },
+   {
+    "step": "대표주는 밴드 상단(89~96%)에서 1주 +27~36%를 더해 이익 가속까지 가정했다",
+    "type": "자체추론",
+    "ref": "Chiip 계산 — 밴드 집계(11-19)·TradingView(12-05)"
+   }
+  ],
+  "takeaways": [
+   "보안 수요는 진짜다 — NVD 취약점 11월 누계 10만 건으로 2025년의 두 배, 2027년 보안 지출 +11.6%(Gartner).",
+   "PANW FY27 매출 추정은 요지 있는 4곳 모두 올렸지만 FY28 EPS는 4곳 중 2곳이 내렸다 — 인수 희석·부품 원가.",
+   "대표 6사는 1주 +27~36%, 밴드 상단(3년 상위 89~96%)에서 출발했다 — 가격이 이익 추정보다 먼저 왔다.",
+   "CRWD–ZS는 보도 단계다. 재편 프리미엄은 피인수 1곳에 붙고 인수하는 쪽은 희석을 진다.",
+   "판가름은 2027년 2월 PANW 2분기 매출총이익률(75%)과 대표 4사 가이던스다."
+  ],
+  "estimates": [
+   {
+    "company": "Palo Alto Networks",
+    "metric": "매출($B)",
+    "period": "FY2027",
+    "chiip": 14.6,
+    "street": 14.71,
+    "basis": "회사 가이던스 중간 $14.545B에 1분기 상회 습관(소폭)을 더하되 하반기 하드웨어 부품 공급 제약을 반영(자체추론)",
+    "source": "증권사 3곳 평균(JPM $14.57B·GS $14.57B·Bernstein $14.98B) — 각 요지"
+   },
+   {
+    "company": "Palo Alto Networks",
+    "metric": "조정 EPS($)",
+    "period": "FY2028",
+    "chiip": 4.7,
+    "street": 5.0,
+    "basis": "Applied Compute 영업이익률 희석(FY28 최대 −200bp, 회사)을 모델에 넣은 곳과 안 넣은 곳의 차이 — 넣는 쪽으로 기움(자체추론)",
+    "source": "증권사 3곳 평균(JPM $4.59·Bernstein $5.47·BofA 프리뷰 $4.95) — 각 요지"
+   },
+   {
+    "company": "Zscaler",
+    "metric": "매출($B)",
+    "period": "FY2027",
+    "chiip": 4.06,
+    "street": 4.05,
+    "basis": "FY27 ARR 가이던스 중간 $4.41B × 매출/ARR 비율 약 0.92(구독 인식 시차) — 자체추론",
+    "source": "Bernstein SMID Software 요지(2026-11-23)"
+   }
+  ],
+  "revisions": [
+   {
+    "metric": "PANW FY27 매출 추정(실적 뒤, 요지 있는 증권사)",
+    "window": "2026-11-18~11-19",
+    "up": 4,
+    "down": 0,
+    "source": "JPM·GS·Bernstein·MS 요지 — GS $14.19B→$14.57B 등"
+   },
+   {
+    "metric": "PANW FY28 EPS·FCF 추정(실적 뒤)",
+    "window": "2026-11-18~11-19",
+    "up": 2,
+    "down": 2,
+    "source": "하향 JPM·Bernstein(EPS), 상향 GS·MS(FCF) — 각 요지"
+   }
+  ],
+  "valuation_history": [
+   {
+    "name": "Cloudflare",
+    "multiple": "주가 52주 밴드($, 평균 = 200일 평균)",
+    "now": 384.01,
+    "avg": 261.48,
+    "low": 158.83,
+    "high": 389.0,
+    "years": "1년(52주)",
+    "source": "TradingView·Easyconomics(yfinance) 2026-12-05"
+   }
+  ],
+  "sensitivity": [
+   {
+    "driver": "PANW 매출총이익률",
+    "shock": "−100bp(부품 원가 추가 상승)",
+    "metric": "PANW FY27 매출총이익",
+    "impact": "약 −$145M(FY27 매출 $14.5B × 1%)",
+    "basis": "회사 가이던스 매출 × 이익률 변화(자체추론)"
+   },
+   {
+    "driver": "업종 NTM EV/매출 배수",
+    "shock": "3년 밴드 상위 89% → 중간(50%)",
+    "metric": "대표주 기업가치",
+    "impact": "−25~−35%(Chiip 추정)",
+    "basis": "밴드 위치 집계(11-19)에 3년 고저 범위를 선형 적용한 단순 가정(자체추론)"
+   },
+   {
+    "driver": "CRWD–ZS 인수 프리미엄",
+    "shock": "25% → 45%",
+    "metric": "CRWD 신주 발행 비중",
+    "impact": "약 15% → 약 19%",
+    "basis": "Wedbush 가정 계산의 주식 교환 비율에 비례(자체추론)"
+   }
+  ],
+  "exposure": [
+   {
+    "name": "Palo Alto Networks",
+    "lever": "높음",
+    "direction": "취약점·교체 수요에 양(+), 부품 원가·인수 희석에 음(−)",
+    "why": "방화벽 하드웨어와 플랫폼 계약 둘 다 — 메모리 가격에 마진이 노출"
+   },
+   {
+    "name": "Zscaler",
+    "lever": "높음",
+    "direction": "인수 확정에 양(+), 무산에 음(−)",
+    "why": "1개월 +32.7%에 협상 보도분이 섞였다"
+   },
+   {
+    "name": "CrowdStrike",
+    "lever": "높음",
+    "direction": "인수 확정 시 희석으로 음(−), AI 에이전트 보안에 양(+)",
+    "why": "밴드 상위 96% — 가격 부담이 가장 크다"
+   },
+   {
+    "name": "Tenable·Rapid7·Qualys",
+    "lever": "중간",
+    "direction": "취약점 급증에 양(+), LLM 자체 점검·번들에 음(−)",
+    "why": "수요 직접 수혜지만 대체 위험도 직접"
+   },
+   {
+    "name": "Flex·메모리 공급사",
+    "lever": "낮음",
+    "direction": "보안 장비 교체 물량에 양(+)",
+    "why": "PANW 제조 의존·부품 원가 상승의 반대편"
+   }
+  ],
+  "positioning": [
+   {
+    "indicator": "PANW 의견 분포·목표가",
+    "value": "매수 42·보유 11·매도 3, 평균 목표가 $421.41 < 종가 $466.61",
+    "read": "증권사 목표가가 주가를 따라가지 못했다",
+    "source": "Easyconomics(yfinance) 2026-12-05 오전"
+   },
+   {
+    "indicator": "CRWD 증권사 의견(요지 있는 2곳)",
+    "value": "Bernstein 시장수익률·목표가 $177(11-20 종가 $229.44), Wedbush 미확인",
+    "read": "가격 부담을 지적하는 쪽이 있다",
+    "source": "Bernstein SMID Software 요지"
+   },
+   {
+    "indicator": "공매도·옵션 내재 변동성",
+    "value": "미확인",
+    "read": "이번 회차 수집 한도로 미집계",
+    "source": "미확인"
+   }
+  ],
+  "broker_reactions": [
+   {
+    "broker": "JPM(11-19)",
+    "rating": "비중확대 유지",
+    "pt": "$384→$415",
+    "eps": "FY28 EPS $4.74→$4.59",
+    "why": "매출 가이던스 상향폭이 1분기 상회의 약 3배, 다만 인수로 FY28 마진 희석"
+   },
+   {
+    "broker": "GS(11-22)",
+    "rating": "Buy 유지",
+    "pt": "미확인(배수 FCF 50→55배)",
+    "eps": "FY28 매출 $16.01B→$17.39B·FCF $6.50B→$7.61B",
+    "why": "보안 과금이 사용자 수에서 AI 토큰 사용량으로 넓어진다"
+   },
+   {
+    "broker": "Bernstein(11-19)",
+    "rating": "시장수익률 유지",
+    "pt": "소폭 상향(수치 미확인)",
+    "eps": "FY28 EPS $5.82→$5.47",
+    "why": "실적은 강했지만 업종 멀티플이 이미 높다"
+   },
+   {
+    "broker": "MS(11-22)",
+    "rating": "Overweight·Top Pick 유지",
+    "pt": "미확인",
+    "eps": "CY28 주당 FCF $8.30→$8.50",
+    "why": "통합 계약이 세 사업부 성장을 끌었지만 총이익률 −170bp, 싸지 않다"
+   },
+   {
+    "broker": "Citi(11-18)",
+    "rating": "Buy 유지",
+    "pt": "미확인",
+    "eps": "미확인",
+    "why": "AI 지출 대비 보안 부착률 3~5% 수렴, 통합·마진 부담과 유통 의존이 위험"
+   },
+   {
+    "broker": "BofA(11-11, 실적 전)",
+    "rating": "매수",
+    "pt": "$420(변경 없음)",
+    "eps": "FY27 EPS $4.18",
+    "why": "EV/매출 18배로 동종 중간 7배보다 높아 3% 상회·가이던스 상향이 필요"
+   },
+   {
+    "broker": "Wedbush(11-22)",
+    "rating": "PANW 아웃퍼폼",
+    "pt": "$400(차트 판독, 확인 필요)",
+    "eps": "미확인",
+    "why": "보안이 소수 풀스택 플랫폼으로 모이고 단일 기능 업체는 인수 후보가 된다"
+   }
+  ]
+ }
+}

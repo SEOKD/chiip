@@ -1,0 +1,1406 @@
+{
+ "industry": "pqc-qkd",
+ "industry_name": "양자내성암호·양자키분배",
+ "week": "2026-W49",
+ "date": "2026-12-05",
+ "emerging": true,
+ "title": "PQC·QKD — 기한은 그대로, 주가만 당겨졌다",
+ "subtitle": "NSA 권고 뒤 순수 PQC 3사는 두세 배가 됐고 보안 대형사 이익 추정은 엇갈린다",
+ "value_add": [
+  "정량 — 순수 PQC 3사 기업가치 합계를 2031년 시장 추정으로 나눠 가격이 가정한 점유율을 계산",
+  "해석 — 이번 주 촉매 세 건(격자 논문·NSA 권고·빅테크 성명)을 원문 단계로 나눠 '기한·예산·물량'이 바뀌었는지 확인",
+  "속도 — 촉매 사흘 안에 규제 일정·채택 지표·QKD 기관 입장을 한 장에 대조"
+ ],
+ "why_now": "11-30 Anthropic이 구조화 격자 문제에 대한 이론적 양자 알고리즘 논문을 냈고, 12-02 NSA가 국가안보시스템의 PQC 전환을 '즉시 가속'하라고 권고했으며, 같은 날 빅테크 8사가 지지 성명을 냈다. SEALSQ는 5거래일 +238%(보도), 한국 PQC 종목은 1주 +33~131%, 궈둔양자 +66%가 됐다. 그런데 법정 기한(2030·2031·2035)과 예산은 바뀌지 않았다 — 지금 가격이 무엇을 샀는지 확인할 때다",
+ "coverage": [
+  {
+   "name": "SEALSQ",
+   "country": "CH"
+  },
+  {
+   "name": "Arqit",
+   "country": "GB"
+  },
+  {
+   "name": "BTQ Technologies",
+   "country": "CA"
+  },
+  {
+   "name": "Cloudflare",
+   "country": "US"
+  },
+  {
+   "name": "Palo Alto Networks",
+   "country": "US"
+  },
+  {
+   "name": "Lattice Semiconductor",
+   "country": "US"
+  },
+  {
+   "name": "NXP",
+   "country": "NL"
+  },
+  {
+   "name": "Infineon",
+   "country": "DE"
+  },
+  {
+   "name": "IonQ(ID Quantique)",
+   "country": "US"
+  },
+  {
+   "name": "궈둔양자(QuantumCTek)",
+   "country": "CN"
+  },
+  {
+   "name": "엑스게이트",
+   "country": "KR"
+  },
+  {
+   "name": "아이씨티케이",
+   "country": "KR"
+  }
+ ],
+ "narrative": {
+  "view": "이번 주 PQC·QKD 주가는 '양자 위협이 가까워졌다'에 반응했지만, 실제로 바뀐 것은 속도에 대한 압박이지 기한·예산·조달 물량이 아니다. NSA 권고(12-02)는 새 기한 없이 CNSA 2.0 일정(2027-01-01 신규 조달 준수, 2030·2033·2035)을 다시 강조했고, 빅테크 성명은 두 문장에 날짜도 제품 약속도 없다. 11-30 격자 논문은 저자(Anthropic)와 암호학자 패널(CIRG)·IBM 모두 ML-KEM·ML-DSA 실제 파라미터에는 실용적 영향이 없다고 했다. 수요 자체는 진짜다 — 미국 EO 14412는 고가치 시스템 키 확립을 2030년 말, 서명을 2031년 말로 못 박았고, 한국 국정원 초안은 중요시스템 기한을 2035년에서 2031년으로 당겼다. 제 판단은 돈의 귀속이 가격과 다르다는 것이다. 키 교환은 브라우저·클라우드가 무료로 흡수했고(브라우저 트래픽 3분의 2 이상이 이미 PQ), 남는 지출은 인증서·PKI 재구축, 보안칩·HSM 교체, 인벤토리·통합 서비스다. 순수 PQC 3사의 기업가치 합계 약 $1.04B는 최근 12개월 매출 약 $26M의 40배이자 2031년 시장 추정($3.8B)의 27%를 가정한다. 오후 갱신: 노션 사이버보안 IB 자료 8건(PANW 증권사 6곳·CRWD–ZS 2곳)을 대조하니 플랫폼 대형사 상승의 주동인은 PQC가 아니라 AI발 취약점 급증(NVD 11월 누계 10만 건, 2025년의 두 배)이고, PANW FY28 EPS는 요지 있는 4곳 중 2곳이 내렸다 — PQC는 플랫폼에 '기능'으로 흡수된다는 판단이 강해졌다. 또 신규 인증서의 약 40%가 아직 RSA라는 집계는 인증서·PKI 교체 물량이 남았다는 근거다. 순수 PQC·한국 PQC·QKD 사업군을 Cautious, 플랫폼·보안칩 대형사를 In-Line으로 본다.",
+  "summary": [
+   [
+    "이번 주 무엇이 나왔나?",
+    "11-30 Anthropic 격자 논문 4편(구조화 격자의 준다항식 양자 알고리즘, 실제 파라미터엔 비실용), 12-02 NSA 권고 'Immediate Actions to Push Toward Post-Quantum'(새 기한 없음), 같은 날 Amazon·Apple·Google·Microsoft 등 8사 공동 성명(두 문장, 날짜 없음)."
+   ],
+   [
+    "주가는 얼마나 움직였나?",
+    "1주: SEALSQ +191%·BTQ +111%·Arqit +103%·엑스게이트 +131%·아이씨티케이 +102%·궈둔양자 +66%. SPY는 +0.3%. 12-04엔 SEALSQ −4.5%·Arqit −8.2%·BTQ −14.1%로 되돌림이 시작됐다."
+   ],
+   [
+    "기한은 당겨졌나?",
+    "미국은 아니다 — EO 14412(6월)의 2030·2031과 CNSA 2.0 일정 그대로다. 당겨진 곳은 한국(국정원 초안, 2035→2031, 최종 기준은 2027 상반기)과 EU(Quantum Act 제안, 공공 조달 PQC 의무 — 입법 전)다."
+   ],
+   [
+    "돈은 어디로 가나?",
+    "키 교환은 Cloudflare·Apple·Chrome이 무료 기본 탑재해 별도 매출이 작다. 지출은 인증서·PKI·코드 서명 교체, 보안칩·HSM·FPGA, 인벤토리 도구와 통합 서비스로 간다. 미국 연방 민간만 11년 $7.1B(연 약 $0.65B)."
+   ],
+   [
+    "순수 PQC 기업은 얼마를 버나?",
+    "SEALSQ 2026 매출 가이던스 $27~36M(9개월 $16.3M, 대부분 ASIC 설계·기존 보안칩 — PQC 칩 QS7001 매출은 2026년 말 시작 예정, 한 차례 지연), Arqit FY26 약 $1M, BTQ 3분기 0."
+   ],
+   [
+    "QKD는 수혜인가?",
+    "이번 주 새 QKD 수요는 확인되지 않았다. NSA·영국 NCSC·독일 BSI·프랑스 ANSSI는 QKD 비권고를 유지했고, 궈둔양자 9개월 매출은 −16.7%다. 새 주문은 한국 테스트베드(2026년 74억 원)·중국 통신사 망 정도다."
+   ],
+   [
+    "사이버보안 자료는 무엇을 더하나?",
+    "PANW 증권사 6곳 요지 어디에도 PQC는 매출 동인으로 나오지 않는다 — 동인은 취약점 급증·AI 보안(Prisma AIRS ARR 약 $170M)·플랫폼 통합이다. 신규 인증서 약 40%가 RSA(리서치 하우스 인용)라 PKI 교체 몫은 남아 있다."
+   ]
+  ],
+  "demand": "수요는 규제 시계가 만든다. 미국은 EO 14412(2026-06-22)와 OMB M-26-15(06-24)로 고가치·고영향 시스템의 키 확립을 2030-12-31, 서명을 2031-12-31, 전체를 2035년까지 옮기라고 했고, NIST IR 8547 최종본(10-27)은 양자 취약 공개키 알고리즘을 2030년 이후 폐기 예정, 2035년 이후 금지로 정했다. NSA CNSA 2.0은 2027-01-01부터 신규 국가안보시스템 조달에 준수를 요구한다. EU는 2026년 말 착수·2030년 고위험·2035년 전체, 영국 NCSC는 2028·2031·2035, 호주 ASD는 2030년 말 고전 공개키 사용 중단을 권고한다. 한국은 국정원 초안(11-16)이 중요시스템 기한을 2031년으로 당겼고 2026년 시범전환 예산은 45억 원이다. 금액으로 확인되는 수요는 아직 작다 — 미국 연방 민간 이전비 추정 $7.1B(2025~2035, OMB 2024)가 유일한 정부 숫자다.",
+  "supply": "공급은 이미 넘친다. NIST 표준(FIPS 203·204·205, 2024-08)이 확정돼 알고리즘은 공공재이고, OpenSSL·브라우저·운영체제·클라우드 KMS가 ML-KEM·ML-DSA를 기본 제공한다. Cloudflare는 PQ 암호화를 추가 요금 없이 제공하며 브라우저 트래픽의 3분의 2 이상이 PQ다(2026-06). 하드웨어 쪽은 SEALSQ QS7001, Lattice MachXO5-NX TDQ(CNSA 2.0 준수 주장), NXP·Infineon 보안칩, Thales HSM이 경쟁한다. QKD는 궈둔양자·ID Quantique(IonQ 인수, $116.2M)·도시바가 정부·통신사 망에 장비를 공급한다.",
+  "bottleneck": "병목은 알고리즘이 아니라 실행이다. ① 인벤토리 — 미국 GAO 점검에서 24개 기관 중 핵심 관행을 완전히 이행한 곳이 없다 ② 인증서·PKI — 크롬은 기존 X.509 PQ 인증서 대신 Merkle Tree Certificates로 가며 양자내성 루트스토어 요건은 2027년 3분기 확정 예정 ③ 교체 불가 장비 — OMB 비용 추정의 대부분이 PQC로 업그레이드할 수 없는 시스템 교체비다 ④ 인증 — 보안칩은 CC·FIPS 140-3 인증을 다시 받아야 매출이 된다. QKD는 신뢰 노드·거리·인증(키 교환 상대 확인) 문제로 기관이 권고하지 않는다.",
+  "pricing": "가격 결정력은 층마다 다르다. 키 교환 소프트웨어는 무료(가격 0)로 수렴했고, 인증서·PKI는 갱신 주기 단축과 이중 인증서로 물량이 늘 수 있다(자체추론). 보안칩은 CNSA 2.0 인증 제품이 적어 단가를 지킬 여지가 있지만 공개 단가는 미확인이다. QKD 링크 단가는 공개 자료가 2009년 $150~400k뿐이라 비교 불가다.",
+  "gap": "시장은 '양자 위협 → 순수 PQC 기업 매출'로 연결했다. 제 판단은 위협·기한은 맞지만 연결이 두 번 끊긴다 — ① 기한이 바뀌지 않아 2026~2027 조달 물량이 늘었다는 증거가 없고 ② 늘어난 지출의 대부분은 플랫폼(무료 흡수)·대형 보안칩·PKI 회사로 간다. 순수 3사 가격은 2031년 시장의 27%를 가정하는데, 가장 큰 SEALSQ조차 PQC 칩 매출이 아직 0이다.",
+  "counter": "반대 논리: 정부가 '프런티어 AI 기업의 발견'을 근거로 권고를 낸 것은 처음이다 — 다음 단계가 기한 단축이면 조달이 2027년에 몰리고, 소형 보안칩 회사가 인증 제품을 먼저 가진 쪽이 된다. 격자 신뢰도가 더 흔들리면 다양한 수학 기반 하이브리드·QKD 수요가 생긴다. SEALSQ는 현금 $482M으로 희석 위험이 작다. 리서치 하우스는 한 연구자가 GPU 약 2천 장과 AI 도움으로 RSA-896을 고전 방식으로 인수분해했다고 전한다(1차 출처 미확인) — 사실이면 양자 이전에 RSA 교체 압력이 커진다.",
+  "kill": "2027년 상반기 안에 ① NSA·OMB가 기한을 앞당기는 문서를 내거나 ② SEALSQ QS7001·순수 PQC 기업의 정부·통신사 수주가 $10M 단위로 공개되거나 ③ 서방 기관 하나가 QKD를 평가·승인 체계에 넣으면 제 판단(순수 PQC·QKD Cautious)은 틀린 것이다.",
+  "status": "조건부 판단 — NSA 권고·빅테크 성명·CIRG 성명 원문을 직접 열람하지 못했다(2차 보도로 확인). 기한·예산 변화 없음이라는 판단은 원문 확인 시 바뀔 수 있다"
+ },
+ "segments": [
+  {
+   "id": "pure-pqc",
+   "name": "순수 PQC 소형주 — SEALSQ·Arqit·BTQ",
+   "market": 82.5,
+   "expected": 0,
+   "confidence": 0.6,
+   "note": "market = 1개월 주가 변화 평균 − SPY(SEALSQ +145.1%·Arqit +59.5%·BTQ +29.0%, SPY −4.6%, 12-04 종가). expected = 기한·예산·수주 변화가 없으므로 펀더멘털 근거 0(제 판단)"
+  },
+  {
+   "id": "platform",
+   "name": "플랫폼·네트워크 보안 대형사 — Cloudflare·Palo Alto",
+   "market": 43.4,
+   "expected": 40,
+   "confidence": 0.5,
+   "note": "market = 1개월 평균(NET +43.2%·PANW +34.4%) − SPY. 이 상승의 대부분은 AI 취약점 급증에 따른 보안 수요(노션 사이버보안 자료)이고 PQC는 일부 — expected는 그 수요 근거를 인정한 수준(제 판단). 오후 갱신: PANW 실적 뒤 증권사 요지 5곳 모두 동인을 취약점·AI 보안·통합으로 들었고 PQC 언급은 없다. FY28 EPS는 4곳 중 2곳 하향(JPM $4.74→$4.59, Bernstein $5.82→$5.47) — 기대는 유지(사이버보안 리포트 2026-12-05 참조)"
+  },
+  {
+   "id": "secure-silicon",
+   "name": "보안칩·FPGA·IP — Lattice·NXP·Infineon·Rambus",
+   "market": 9.2,
+   "expected": 12,
+   "confidence": 0.5,
+   "note": "market = 1개월 평균(LSCC +37.4%·NXPI +1.9%·IFX −9.8%·RMBS −11.3%) − SPY. expected = CNSA 2.0 신규 조달(2027-01-01)이 인증 보안칩·FPGA 교체로 이어지는 몫(자체추론, 매출 비공개)"
+  },
+  {
+   "id": "kr-pqc",
+   "name": "한국 상장 PQC·보안 — 엑스게이트·아이씨티케이·드림시큐리티·케이씨에스·라온시큐어",
+   "market": 72.0,
+   "expected": 10,
+   "confidence": 0.55,
+   "note": "market = 1개월 평균(엑스게이트 +111.1%·아이씨티케이 +73.3%·드림시큐리티 +63.3%·케이씨에스 +63.2%·라온시큐어 +26.3%) − SPY. expected = 국정원 초안 2031·시범전환 45억 원 규모의 근거(라온시큐어 2027 PQC 매출 가정 25억 원 = 매출의 4% 미만, 증권사 가정)"
+  },
+  {
+   "id": "qkd",
+   "name": "QKD 장비·망 — 궈둔양자·우리로·ID Quantique(IonQ)",
+   "market": 23.9,
+   "expected": -5,
+   "confidence": 0.55,
+   "note": "market = 1개월 평균(궈둔양자 +47.1%·우리로 −8.6%) − SPY. expected = 새 QKD 주문 미확인, 궈둔양자 9개월 매출 −16.7%·3분기 −49.7%, 기관 비권고 유지(제 판단)"
+  }
+ ],
+ "value_chain": [
+  {
+   "layer": "표준·알고리즘",
+   "who": "NIST(FIPS 203·204·205, HQC는 FIPS 207 예정), IETF, 중국 ICCS(자체 표준 공모)",
+   "bottleneck": "공공재 — 가치가 남지 않는다. 다만 격자 신뢰도가 흔들리면 다른 수학 기반 알고리즘 추가가 재설계 비용을 만든다",
+   "note": "11-30 격자 논문 뒤 CIRG·IBM은 최고 보안 등급·이종 하이브리드를 권고"
+  },
+  {
+   "layer": "IP·라이브러리",
+   "who": "PQShield(비상장), SandboxAQ(비상장), Rambus(PQC IP), OpenSSL(무료)",
+   "bottleneck": "무료 오픈소스와 경쟁 — 사이드채널 방어·인증된 하드웨어 IP만 값을 받는다"
+  },
+  {
+   "layer": "보안칩·FPGA·HSM",
+   "who": "SEALSQ(QS7001), Infineon, NXP, STMicro, Microchip, Lattice(MachXO5-NX TDQ), Thales(HSM)",
+   "bottleneck": "CC·FIPS 140-3 인증과 고객 설계 채택(design-in) — 인증 전엔 매출이 아니다",
+   "note": "SEALSQ 2026 인증 로드맵(CC·FIPS 140-3·TCG) 4분기까지"
+  },
+  {
+   "layer": "PKI·인증서·코드 서명",
+   "who": "DigiCert·Entrust·Keyfactor(비상장), Google·Apple 루트 프로그램",
+   "bottleneck": "브라우저 정책 — 크롬은 MTC 기반 양자내성 루트스토어 요건을 2027년 3분기에 정한다",
+   "note": "신규 인증서 약 40%가 아직 RSA(SemiAnalysis 2026-12-01 인용) — 교체 물량이 남았다"
+  },
+  {
+   "layer": "플랫폼·네트워크",
+   "who": "Cloudflare, Palo Alto, Zscaler, Apple, Google, AWS, Microsoft",
+   "bottleneck": "없다 — 키 교환을 기본 무료로 탑재해 별도 PQC 매출이 작다",
+   "note": "브라우저 트래픽 3분의 2 이상 PQ(Cloudflare 2026-06) · PANW 증권사 요지 6건에 PQC 매출 언급 없음"
+  },
+  {
+   "layer": "QKD 장비·망",
+   "who": "궈둔양자, ID Quantique(IonQ), 도시바(비상장), SK브로드밴드·KT(망 운영), 우리로(광자 검출기)",
+   "bottleneck": "기관 비권고·신뢰 노드·거리 — 수요가 정부·통신사 프로젝트에 묶인다"
+  }
+ ],
+ "checkpoints": [
+  {
+   "date": "2026-12-31",
+   "what": "Arqit FY26 확정 실적 — 매출 약 $1M·현금 약 $51M 확인",
+   "metric": "FY26 매출·현금·증자 여부",
+   "p": 0.7,
+   "confirms": "순수 PQC 소형주의 매출 규모가 주가와 무관하다는 판단"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "CNSA 2.0 신규 국가안보시스템 조달 준수 의무 시작 — 기한 유지",
+   "metric": "NSA·DoD 문서의 기한 문구(앞당김 여부)",
+   "p": 0.8,
+   "confirms": "기한은 그대로이고 압박은 속도뿐이라는 판단"
+  },
+  {
+   "date": "2027-03-31",
+   "what": "SEALSQ FY26 실적 — QS7001 PQC 칩 매출이 아직 의미 있게 잡히지 않는다",
+   "metric": "QS7001·QVault 매출, FY26 매출($27~36M 가이던스 대비)",
+   "p": 0.65,
+   "confirms": "순수 PQC 가격이 실적보다 앞서 있다는 판단"
+  },
+  {
+   "date": "2027-06-30",
+   "what": "국정원 최종 '암호 안전성 기준' — 중요시스템 2031 확정",
+   "metric": "최종 기준 기한·대상 범위",
+   "p": 0.6,
+   "confirms": "한국 쪽 수요 앞당김은 실재하지만 금액은 시범사업 규모라는 판단"
+  }
+ ],
+ "counter": [
+  {
+   "text": "NSA가 '프런티어 AI 기업이 일부 암호 시스템 보안에 영향을 주는 발견을 정부에 알렸다'고 처음 근거로 밝혔다 — 공개되지 않은 결과가 있다면 기한 단축은 시간문제다",
+   "source": "NSA CSA PP-26-4956(2026-12-02) — 2차 보도(PostQuantum.com·ExecutiveGov)로 확인, 원문 미열람"
+  },
+  {
+   "text": "격자 결과가 '불편함'에서 끝나지 않으면 패치·전환 러시가 오고, 그 과정의 장애 자체가 보안 지출을 키운다는 리서치 하우스 시각이 있다",
+   "source": "마스터 노션 IB 자료 요지(SemiAnalysis 2026-12-01)"
+  },
+  {
+   "text": "SEALSQ는 현금 $482M(시총의 63%)으로 희석 없이 인증·생산을 끌고 갈 수 있고, 2029년까지 PQC 파이프라인 $100M+를 제시했다",
+   "source": "SEALSQ 6-K(2026-10-15)·Easyconomics(yfinance) 2026-12-05"
+  },
+  {
+   "text": "사이버보안 지출은 AI 취약점 급증으로 구조적으로 늘고 있다 — 플랫폼 대형사 상승은 PQC가 아니어도 근거가 있다",
+   "source": "마스터 노션 IB 자료 요지(사이버보안 투자 아이디어 2026-11-20)"
+  },
+  {
+   "text": "양자 이전에 AI가 고전 암호 분석 비용을 낮출 수 있다 — RSA-896 고전 인수분해 소개(1차 출처 미확인), 신규 인증서의 약 40%가 아직 RSA",
+   "source": "번역_Cybersecurity_Monday_코로나의_순간이_왔다(SemiAnalysis 2026-12-01)"
+  },
+  {
+   "text": "BofA는 RSA-2048 해독에 논리 큐비트 약 4,100개가 필요하고 필요한 물리 큐비트 추정이 2년 새 1,000만→100만→1만 개로 내려왔다고 전한다 — 기한 앞당김 압력의 근거",
+   "source": "Quantum computing FAQ BOA(BofA 2026-11-02)"
+  }
+ ],
+ "sources": [
+  "NIST IR 8547 최종(2026-10-27) https://www.nist.gov/node/1919116",
+  "OMB M-26-15(2026-06-24) https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf",
+  "백악관 EO 14412 팩트시트(2026-06-22) https://www.whitehouse.gov/fact-sheets/2026/06/fact-sheet-president-donald-j-trump-secures-the-nation-against-advanced-cryptographic-attacks/",
+  "NSA CSA 'Immediate Actions to Push Toward Post-Quantum'(2026-12-02) — 원문 403, PostQuantum.com https://postquantum.com/security-pqc/nsa-post-quantum-advisory/",
+  "IBM Research 블로그(2026-12-01) https://research.ibm.com/blog/anthropic-pqc-security",
+  "MIT Technology Review(2026-12-01) https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+  "CNBC 빅테크 공동 성명 보도(2026-12-03) https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+  "OMB PQC 비용 보고서(2024-07) https://bidenwhitehouse.archives.gov/wp-content/uploads/2024/07/REF_PQC-Report_FINAL_Send.pdf",
+  "EU PQC 조정 로드맵(2025-06-23) https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography",
+  "EU Quantum Act 제안(2026-11) https://digital-strategy.ec.europa.eu/en/library/proposal-quantum-act",
+  "영국 NCSC PQC 이전 일정 https://ncsc.gov.uk/guidance/pqc-migration-timelines",
+  "호주 ASD PQC 계획 https://www.cyber.gov.au/business-government/secure-design/planning-post-quantum-cryptography",
+  "바이라인네트워크 국정원 2031 초안(2026-11-16) https://byline.network/2026/11/16-746/",
+  "KISA 2026 PQC 시범전환 공고 https://www.kisa.or.kr/401/form?postSeq=3592",
+  "Cloudflare 블로그(2026-06) https://blog.cloudflare.com/post-quantum-eo-2026",
+  "Google Security Blog MTC(2026-02) https://security.googleblog.com/2026/02/cultivating-robust-and-efficient.html",
+  "SEALSQ 6-K(2026-10-15) https://www.sec.gov/Archives/edgar/data/0001951222/000121390026110120/ea030885901ex99-1.htm",
+  "Arqit FY26 예비 실적(2026-10-08) https://www.globenewswire.com/news-release/2026/10/08/3377280/0/en/index.html",
+  "MarketsandMarkets PQC 시장(2026-10-27) https://www.marketsandmarkets.com/PressReleases/post-quantum-cryptography.asp",
+  "Mordor Intelligence PQC 시장 https://www.mordorintelligence.com/industry-reports/post-quantum-cryptography-market",
+  "NCSC 양자 네트워킹 백서(2025-08-05) https://www.ncsc.gov.uk/whitepaper/quantum-networking-technologies",
+  "ANSSI·BSI·NLNCSA·스웨덴 QKD 공동 입장문(2024-01) https://cyber.gouv.fr/en/publications/jointly-led-international-publications/position-paper-on-quantum-key-distribution",
+  "궈둔양자 9개월 실적(2026-10-22) https://stock.10jqka.com.cn/20261022/c680996285.shtml",
+  "SK브로드밴드 SJC2 양자보안 시험망(2026-11-19) https://thequantuminsider.com/2026/11/19/",
+  "한국경제 양자보안주(2026-11-30) https://www.hankyung.com/article/2026113080986",
+  "Easyconomics(yfinance 집계)·TradingView 시세 2026-12-05",
+  "JPM_PANW_261119 · GS 1Q FY27 · Bernstein FQ1 27 · MS Rising to the Challenge · Citi 1Q FY27 Call Takeaways · BofA 1Q27 Preview(PANW, 2026-11-11~22)",
+  "2026_11_22_Wedbush_Securities_I_CRWD_Shopping_ZS · Bernstein - US SMID Software - CrowdStrike + Zscaler, a Smart Move",
+  "Quantum computing FAQ BOA(BofA 2026-11-02)"
+ ],
+ "tiles": [
+  {
+   "k": "순수 PQC 3사 1주",
+   "v": "+103~191%",
+   "sub": "SEALSQ·Arqit·BTQ · SPY +0.3%",
+   "tone": "red"
+  },
+  {
+   "k": "3사 EV 합계",
+   "v": "$1.04B",
+   "sub": "최근 12개월 매출 $26M의 40배",
+   "tone": "blue"
+  },
+  {
+   "k": "가격이 가정한 점유율",
+   "v": "27%",
+   "sub": "2031년 PQC 시장 추정 $3.8B 대비"
+  },
+  {
+   "k": "보안 대형사 FY28 EPS",
+   "v": "4곳 중 2곳 하향",
+   "sub": "PANW 실적 뒤 — 동인은 PQC 아닌 취약점",
+   "tone": "blue"
+  },
+  {
+   "k": "궈둔양자 9개월 매출",
+   "v": "−16.7%",
+   "sub": "QKD 대표주 · 1주 주가 +66%",
+   "tone": "blue"
+  }
+ ],
+ "charts": [
+  {
+   "kind": "hbars",
+   "title": "1주 주가 변화 — 소형 PQC·QKD가 대형보다 몇 배 더 뛰었다(%, 11-27→12-04 종가)",
+   "unit": "%",
+   "gallery": true,
+   "rows": [
+    {
+     "label": "SEALSQ",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 190.5
+      }
+     ]
+    },
+    {
+     "label": "엑스게이트",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 131.2
+      }
+     ]
+    },
+    {
+     "label": "BTQ",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 111.0
+      }
+     ]
+    },
+    {
+     "label": "Arqit",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 103.4
+      }
+     ]
+    },
+    {
+     "label": "아이씨티케이",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 101.9
+      }
+     ]
+    },
+    {
+     "label": "궈둔양자",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "b",
+       "value": 65.6
+      }
+     ]
+    },
+    {
+     "label": "Lattice",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "c",
+       "value": 40.3
+      }
+     ]
+    },
+    {
+     "label": "Palo Alto",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "c",
+       "value": 35.9
+      }
+     ]
+    },
+    {
+     "label": "Cloudflare",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "c",
+       "value": 31.6
+      }
+     ]
+    },
+    {
+     "label": "NXP",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "c",
+       "value": 8.3
+      }
+     ]
+    },
+    {
+     "label": "SPY",
+     "bars": [
+      {
+       "name": "1주",
+       "color": "e",
+       "value": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "기업가치 vs 최근 12개월 매출 — 순수 PQC 3사($M)",
+   "unit": "$M",
+   "gallery": true,
+   "categories": [
+    "SEALSQ",
+    "Arqit",
+    "BTQ"
+   ],
+   "series": [
+    {
+     "name": "기업가치(EV)",
+     "color": "b",
+     "values": [
+      310.6,
+      369.9,
+      357.5
+     ]
+    },
+    {
+     "name": "최근 12개월 매출",
+     "color": "c",
+     "values": [
+      24.6,
+      1.1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "PQC 시장 추정 — 조사기관마다 2배 차이($B)",
+   "unit": "$B",
+   "gallery": true,
+   "categories": [
+    "M&M 2025",
+    "Mordor 2025",
+    "M&M 2026",
+    "M&M 2030",
+    "Mordor 2030",
+    "M&M 2031"
+   ],
+   "series": [
+    {
+     "name": "시장 규모",
+     "color": "c",
+     "values": [
+      0.42,
+      0.88,
+      0.6,
+      2.84,
+      4.6,
+      3.8
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "미국 PQC 의무 일정 — 이번 주 바뀐 연도는 없다(연도)",
+   "unit": "년",
+   "after": "② 수요",
+   "categories": [
+    "CNSA 2.0 신규 조달",
+    "키 확립(고가치)",
+    "서명(고가치)",
+    "취약 알고리즘 폐기 예정",
+    "연방 전체·사용 금지"
+   ],
+   "series": [
+    {
+     "name": "기한",
+     "color": "c",
+     "values": [
+      2027,
+      2030,
+      2031,
+      2030,
+      2035
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "QKD 대표주 궈둔양자 매출 — 성장은 양자컴퓨팅, QKD는 제자리(백만 위안)",
+   "unit": "백만 위안",
+   "after": "③ 공급·캐파",
+   "categories": [
+    "2024",
+    "2025",
+    "2025 9개월",
+    "2026 9개월"
+   ],
+   "series": [
+    {
+     "name": "매출",
+     "color": "c",
+     "values": [
+      253,
+      310,
+      190,
+      158
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "hbars",
+   "title": "52주 고점 대비 — 급등 뒤에도 순수 PQC는 고점 아래(%, 12-04 종가)",
+   "unit": "%",
+   "after": "⑥",
+   "rows": [
+    {
+     "label": "Cloudflare",
+     "bars": [
+      {
+       "name": "고점 대비",
+       "color": "c",
+       "value": -1.3
+      }
+     ]
+    },
+    {
+     "label": "Lattice",
+     "bars": [
+      {
+       "name": "고점 대비",
+       "color": "c",
+       "value": -8.3
+      }
+     ]
+    },
+    {
+     "label": "Arqit",
+     "bars": [
+      {
+       "name": "고점 대비",
+       "color": "c",
+       "value": -22.8
+      }
+     ]
+    },
+    {
+     "label": "아이씨티케이",
+     "bars": [
+      {
+       "name": "고점 대비",
+       "color": "c",
+       "value": -24.5
+      }
+     ]
+    },
+    {
+     "label": "SEALSQ",
+     "bars": [
+      {
+       "name": "고점 대비",
+       "color": "c",
+       "value": -38.5
+      }
+     ]
+    },
+    {
+     "label": "궈둔양자",
+     "bars": [
+      {
+       "name": "고점 대비",
+       "color": "c",
+       "value": -42.8
+      }
+     ]
+    },
+    {
+     "label": "BTQ",
+     "bars": [
+      {
+       "name": "고점 대비",
+       "color": "c",
+       "value": -65.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "hbars",
+   "title": "공매도 비중 — Arqit가 가장 높다(유통주식 대비 %)",
+   "unit": "%",
+   "after": "수급·포지셔닝",
+   "rows": [
+    {
+     "label": "Arqit",
+     "bars": [
+      {
+       "name": "공매도",
+       "color": "c",
+       "value": 16.2
+      }
+     ]
+    },
+    {
+     "label": "IonQ",
+     "bars": [
+      {
+       "name": "공매도",
+       "color": "c",
+       "value": 11.5
+      }
+     ]
+    },
+    {
+     "label": "Lattice",
+     "bars": [
+      {
+       "name": "공매도",
+       "color": "c",
+       "value": 10.8
+      }
+     ]
+    },
+    {
+     "label": "SEALSQ",
+     "bars": [
+      {
+       "name": "공매도",
+       "color": "c",
+       "value": 4.5
+      }
+     ]
+    },
+    {
+     "label": "Cloudflare",
+     "bars": [
+      {
+       "name": "공매도",
+       "color": "c",
+       "value": 3.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "PANW FY28 EPS 추정 — 보안 대형사 이익은 실적 뒤 내렸다($)",
+   "unit": "$",
+   "after": "⑥",
+   "categories": [
+    "JPM",
+    "Bernstein"
+   ],
+   "series": [
+    {
+     "name": "실적 전",
+     "color": "e",
+     "values": [
+      4.74,
+      5.82
+     ]
+    },
+    {
+     "name": "실적 후",
+     "color": "b",
+     "values": [
+      4.59,
+      5.47
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "bars",
+   "title": "RSA-2048 해독 필요 물리 큐비트 추정 — 2년 새 1천분의 1(만 개)",
+   "unit": "만 개",
+   "after": "② 수요",
+   "categories": [
+    "약 2년 전",
+    "중간",
+    "최근"
+   ],
+   "series": [
+    {
+     "name": "물리 큐비트",
+     "color": "c",
+     "values": [
+      1000,
+      100,
+      1
+     ]
+    }
+   ]
+  }
+ ],
+ "logic": {
+  "bottom_line": {
+   "call": "PQC 수요는 규제 시계가 만들고 그 시계는 이번 주 바뀌지 않았다. 돈은 플랫폼·보안칩·PKI로 가는데 주가는 순수 소형주와 QKD에 몰렸다.",
+   "changed": "오후 갱신(같은 날): 노션 사이버보안·양자 IB 자료 10건 대조 — 플랫폼 대형사 상승의 주동인은 PQC가 아닌 취약점 급증이고 이익 추정은 엇갈린다. PQC가 기능으로 흡수된다는 판단을 보강했다. 등급 변화 없음.",
+   "vs_prior": "유지"
+  },
+  "map": {
+   "pillars": [
+    {
+     "title": "수요",
+     "claim": "규제 기한이 수요를 만든다",
+     "num": "2030·2031",
+     "type": "확정사실",
+     "steps": [
+      {
+       "text": "EO 14412: 키 확립 2030·서명 2031",
+       "type": "확정사실",
+       "link": "기한이 정해졌고"
+      },
+      {
+       "text": "NSA 권고 12-02: 새 기한 없음",
+       "num": "기한 변경 0건",
+       "type": "확정사실",
+       "link": "이번 주에도"
+      },
+      {
+       "text": "연방 민간 이전비 11년 $7.1B",
+       "num": "연 약 $0.65B",
+       "type": "확정사실",
+       "link": "돈으로는"
+      }
+     ],
+     "market": "NSA 권고로 수요가 앞당겨졌다",
+     "mine": "기한·예산 그대로 — 바뀐 건 속도 압박뿐"
+    },
+    {
+     "title": "누가 가져가나",
+     "claim": "키 교환은 이미 무료로 흡수됐다",
+     "num": "트래픽 2/3+",
+     "type": "확정사실",
+     "steps": [
+      {
+       "text": "브라우저·클라우드가 PQ 기본 무료",
+       "type": "확정사실",
+       "link": "그래서"
+      },
+      {
+       "text": "남는 돈은 PKI·보안칩·HSM 교체",
+       "type": "자체추론",
+       "link": "지출은"
+      },
+      {
+       "text": "순수 PQC 3사 매출 합계",
+       "num": "연 $26M",
+       "type": "확정사실",
+       "link": "소형주 몫은"
+      },
+      {
+       "text": "QKD 새 주문 없음·기관 비권고",
+       "num": "궈둔 9M −17%",
+       "type": "확정사실",
+       "link": "QKD는"
+      }
+     ],
+     "market": "순수 PQC·QKD가 최대 수혜",
+     "mine": "대형 플랫폼·보안칩·PKI가 가져간다"
+    },
+    {
+     "title": "가격",
+     "claim": "순수 3사 EV는 매출의 40배",
+     "num": "EV $1.04B",
+     "type": "확정사실",
+     "steps": [
+      {
+       "text": "1주 +103~191%, SPY +0.3%",
+       "type": "확정사실",
+       "link": "주가가 먼저"
+      },
+      {
+       "text": "2031 시장 $3.8B의 27%를 가정",
+       "num": "점유율 27%",
+       "type": "자체추론",
+       "link": "가격이 가정한 몫"
+      },
+      {
+       "text": "SEALSQ PQC 칩 매출 아직 0",
+       "num": "2026말 개시",
+       "type": "가이던스",
+       "link": "그런데 실적은"
+      }
+     ],
+     "market": "2031년 시장의 4분의 1을 가져간다",
+     "mine": "수주·칩 매출 증거가 나오기 전 가격"
+    }
+   ],
+   "priced_in": {
+    "text": "순수 PQC 3사가 2031년 PQC 시장의 27%를 가져간다",
+    "num": "EV/매출 40배",
+    "source": "Easyconomics(yfinance) 2026-12-05 EV, MarketsandMarkets 2026-10-27 시장 추정, Chiip 계산"
+   },
+   "gap": {
+    "text": "수요는 맞지만 돈의 귀속이 다르다 — 무료 플랫폼과 인증 보안칩·PKI 대형사 몫"
+   },
+   "catalysts": [
+    {
+     "date": "2026-12-31",
+     "what": "Arqit FY26 확정 실적",
+     "threshold": "매출 $1M대·현금 $51M — 증자 여부"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "CNSA 2.0 신규 조달 준수 시작",
+     "threshold": "NSA가 기한을 앞당기는가"
+    },
+    {
+     "date": "2027-03-31",
+     "what": "SEALSQ FY26 실적",
+     "threshold": "QS7001 PQC 칩 매출 개시 여부"
+    },
+    {
+     "date": "2027-06-30",
+     "what": "국정원 최종 암호 안전성 기준",
+     "threshold": "중요시스템 2031 확정"
+    }
+   ],
+   "kill": {
+    "text": "기한 단축 문서, 순수 PQC 기업의 $10M 단위 정부·통신사 수주, 서방 기관의 QKD 승인 중 하나가 나오면 제 판단은 틀린 것이다",
+    "date": "2027-06"
+   }
+  },
+  "debates": [
+   {
+    "q": "이번 주 랠리는 PQC 수요가 앞당겨졌다는 증거인가?",
+    "consensus": {
+     "view": "NSA와 빅테크가 함께 '즉시 가속'을 말했다 — 수요가 당겨졌다",
+     "number": "SEALSQ 5거래일 +238%·Arqit +97%(보도)",
+     "source": "TipRanks 2026-12-04"
+    },
+    "chiip": {
+     "view": "법정 기한·예산·조달 물량 중 바뀐 것이 없다. NSA 권고는 새 기한 없이 기존 CNSA 2.0 일정을 재강조했고 빅테크 성명은 날짜·제품 약속이 없다",
+     "number": "기한 변경 0건 — EO 14412 2030·2031, CNSA 2.0 2027-01-01 유지",
+     "evidence": [
+      "NSA CSA PP-26-4956 2차 보도(2026-12-02)",
+      "OMB M-26-15 원문(2026-06-24)",
+      "CNBC 빅테크 성명 보도(2026-12-03)"
+     ]
+    },
+    "why_differ": "시장은 '정부가 서두르라 했다'를 매출로 읽었다. 정책은 발표·의무·예산·조달 단계로 나눠 봐야 하고 이번 주는 발표 단계다",
+    "signpost": {
+     "date": "2027-01-01",
+     "metric": "NSA·DoD의 기한 문구, CNSA 2.0 준수 제품 조달 공고",
+     "threshold": "기한 앞당김 또는 순수 PQC 기업 정부 수주 $10M 이상"
+    },
+    "p": 0.65
+   },
+   {
+    "q": "PQC 지출은 누가 가져가나?",
+    "consensus": {
+     "view": "순수 PQC 기업 — 이름에 'quantum'이 붙은 소형주가 가장 크게 올랐다",
+     "number": "순수 3사 1개월 평균 +78%, 대형 플랫폼 +39%",
+     "source": "TradingView 2026-12-05"
+    },
+    "chiip": {
+     "view": "키 교환은 브라우저·클라우드가 무료로 흡수했다. 남는 지출은 인증서·PKI·코드 서명 교체와 인증 보안칩·HSM·FPGA, 통합 서비스로 간다 — 대형사 몫이다",
+     "number": "브라우저 트래픽 3분의 2 이상 PQ, 순수 3사 매출 합계 연 $26M",
+     "evidence": [
+      "Cloudflare 블로그(2026-06)",
+      "SEALSQ 6-K(2026-10-15)",
+      "Arqit 예비 실적(2026-10-08)",
+      "JPM·GS·Bernstein·MS·Citi PANW 1Q FY27 요지(2026-11-18~22)"
+     ]
+    },
+    "why_differ": "테마 매수는 순수도를 사지만 매출은 고객 설치 기반과 인증 제품을 가진 쪽에 잡힌다",
+    "signpost": {
+     "date": "2027-03-31",
+     "metric": "SEALSQ QS7001 매출, Lattice·NXP의 PQC 제품 매출 언급",
+     "threshold": "순수 PQC 칩 매출 분기 $5M 이상"
+    },
+    "p": 0.6
+   },
+   {
+    "q": "격자 논문으로 QKD가 대안으로 살아나나?",
+    "consensus": {
+     "view": "격자 기반 PQC가 흔들리면 물리 법칙 기반 QKD가 대안이다 — 궈둔양자 1주 +66%",
+     "number": "궈둔양자 1주 +65.6%",
+     "source": "TradingView 2026-12-05"
+    },
+    "chiip": {
+     "view": "저자·CIRG·IBM 모두 실제 파라미터에 실용적 영향이 없다고 했고, NSA·NCSC·BSI·ANSSI는 QKD 비권고를 유지했다. 대응은 이종 하이브리드·최고 보안 등급이지 QKD가 아니다",
+     "number": "기관 입장 변경 0건, 궈둔양자 9개월 매출 −16.7%",
+     "evidence": [
+      "IBM Research 블로그(2026-12-01)",
+      "NCSC 백서(2025-08-05)",
+      "궈둔양자 3분기 보고(2026-10-22)"
+     ]
+    },
+    "why_differ": "QKD는 인증을 스스로 못 하고 신뢰 노드가 필요하다 — 격자 우려가 이 문제를 풀어 주지 않는다",
+    "signpost": {
+     "date": "2027-06-30",
+     "metric": "서방 기관의 QKD 평가·승인 체계 편입, 중국전신·한국 정부의 대형 QKD 조달",
+     "threshold": "기관 1곳 이상 입장 변경 또는 1억 위안 이상 단일 조달"
+    },
+    "p": 0.7
+   }
+  ],
+  "drivers": [
+   {
+    "pool": "pure-pqc",
+    "name": "SEALSQ 매출 동인 — 보안칩·ASIC 물량 × 단가",
+    "volume": {
+     "name": "9개월 매출(대부분 ASIC 설계·기존 VaultIC 보안칩)",
+     "chg": 0.65,
+     "source": "SEALSQ 6-K(2026-10-15) — 9M $16.3M, 전년 대비 +65%"
+    },
+    "price": {
+     "name": "PQC 칩(QS7001) 단가",
+     "chg": null,
+     "source": "미확인 — PQC 칩 매출 미개시"
+    },
+    "mix": "성장 +65%는 PQC가 아니라 IC'Alps 인수 ASIC 설계와 기존 보안칩이 냈다. PQC 칩 물량은 2026년 말 시작 예정이라 동인 분해에서 0이다"
+   }
+  ],
+  "market_size": {
+   "unit": "$B/년, PQC 제품·서비스(조사기관 정의)",
+   "now": {
+    "year": 2026,
+    "value": 0.6,
+    "source": "MarketsandMarkets 2026-10-27"
+   },
+   "forecast": [
+    {
+     "year": 2030,
+     "low": 2.84,
+     "high": 4.6,
+     "source": "하단 MarketsandMarkets 2025-10, 상단 Mordor Intelligence"
+    },
+    {
+     "year": 2031,
+     "low": 3.8,
+     "high": 3.8,
+     "source": "MarketsandMarkets 2026-10-27"
+    }
+   ],
+   "bridge": "상향식 다리: 미국 연방 민간 이전비만 2025~2035년 $7.1B(연 약 $0.65B, OMB 2024)로 조사기관의 2026년 세계 시장 $0.60B보다 크다 — 조사기관 수치는 독립 PQC 제품 매출에 가깝고, HSM·PKI·네트워크 장비 교체에 녹아드는 지출은 잡히지 않는다(자체추론). QKD는 별도 시장으로 2025년 $0.5~0.6B → 2030년 약 $2.6B(Mordor·MarketsandMarkets, 연 32~34%)이지만 Roots Analysis는 2025년 $2.54B로 4배 — 정의가 달라 비교 불가"
+  },
+  "comps": [
+   {
+    "name": "SEALSQ",
+    "ticker": "LAES",
+    "exposure": "순수 PQC 보안칩(매출 대부분은 ASIC 설계·기존 보안칩, PQC 칩 매출 미개시)",
+    "revenue": "최근 12개월 $24.6M",
+    "growth": "+131%(인수 포함)",
+    "mcap": "$762M",
+    "ev_sales": "12.6배 · EV $311M(현금 $482M)",
+    "note": "1주 +190.5%, 52주 고점 대비 −38.5%",
+    "source": "Easyconomics(yfinance)·TradingView 2026-12-05",
+    "fiscal": "미수록",
+    "fiscal_note": "Fiscal.ai 주간 호출 한도 소진(12-05) — 2순위 원천으로 대조"
+   },
+   {
+    "name": "Arqit",
+    "ticker": "ARQQ",
+    "exposure": "순수 PQC 소프트웨어 키 관리(위성 QKD는 2022년 철수)",
+    "revenue": "최근 12개월 $1.1M",
+    "growth": "+8%",
+    "mcap": "$416M",
+    "ev_sales": "341배 · EV $370M",
+    "note": "1주 +103.4%, 공매도 16.2%",
+    "source": "Easyconomics(yfinance)·TradingView 2026-12-05",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "BTQ Technologies",
+    "ticker": "BTQ",
+    "exposure": "순수 PQC(칩·블록체인), 매출 없음",
+    "revenue": "최근 12개월 $0",
+    "growth": "—",
+    "mcap": "$373M",
+    "ev_sales": "산출 불가 · EV $357M",
+    "note": "현금 약 C$21.6M, '상당한 추가 자금 필요'(회사)",
+    "source": "Easyconomics(yfinance)·TradingView 2026-12-05",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "Cloudflare",
+    "ticker": "NET",
+    "exposure": "겸업 — PQ 암호화를 무료 기본 제공(별도 PQC 매출 없음)",
+    "revenue": "최근 12개월 $2.73B",
+    "growth": "+39%",
+    "mcap": "$137.6B",
+    "ev_sales": "50.2배 · 선행 P/E 205배",
+    "note": "1주 +31.6%",
+    "source": "Easyconomics(yfinance)·TradingView 2026-12-05",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "Palo Alto Networks",
+    "ticker": "PANW",
+    "exposure": "겸업 — 네트워크 보안, PQC는 제품 기능",
+    "revenue": "최근 12개월 $12.45B",
+    "growth": "+39%",
+    "mcap": "$383.1B",
+    "ev_sales": "30.7배 · 선행 P/E 94.8배",
+    "note": "1주 +35.9%",
+    "source": "Easyconomics(yfinance)·TradingView 2026-12-05",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "Lattice Semiconductor",
+    "ticker": "LSCC",
+    "exposure": "겸업 — CNSA 2.0 준수 보안 제어 FPGA(PQC 매출 비공개)",
+    "revenue": "최근 12개월 $809M",
+    "growth": "+118%",
+    "mcap": "$20.5B",
+    "ev_sales": "26.3배 · 선행 P/E 32.8배",
+    "note": "1주 +40.3%",
+    "source": "Easyconomics(yfinance)·TradingView 2026-12-05",
+    "fiscal": "미수록",
+    "fiscal_note": "주간 한도 소진"
+   },
+   {
+    "name": "IonQ(ID Quantique 포함)",
+    "ticker": "IONQ",
+    "exposure": "겸업 — QKD는 ID Quantique 인수분($116.2M), 네트워킹 매출 비공개",
+    "revenue": "최근 12개월 $380M",
+    "growth": "+336%(3분기, 파운드리 포함)",
+    "mcap": "$14.3B",
+    "ev_sales": "32.9배",
+    "note": "12-04 −10.5%",
+    "source": "Easyconomics(yfinance) 2026-12-05 · TradingView 미수록(시세 조회 실패)",
+    "fiscal": "미수록",
+    "tv": "미수록"
+   },
+   {
+    "name": "궈둔양자(QuantumCTek)",
+    "ticker": "688027",
+    "exposure": "순수 양자통신(QKD)·양자컴퓨팅, 최대 주주 겸 고객 중국전신",
+    "revenue": "2025년 3.10억 위안(QKD 1.40억)",
+    "growth": "9개월 −16.7%",
+    "mcap": "미확인",
+    "ev_sales": "미확인",
+    "note": "1주 +65.6%, 52주 고점 대비 −42.8%",
+    "source": "TradingView 2026-12-05 · 회사 보고(10jqka 2026-10-22)",
+    "fiscal": "미수록"
+   }
+  ],
+  "roadmap": [
+   {
+    "date": "2024-08-13",
+    "milestone": "NIST FIPS 203·204·205 최종 표준",
+    "who": "NIST",
+    "status": "완료",
+    "source": "NIST"
+   },
+   {
+    "date": "2026-10-27",
+    "milestone": "NIST IR 8547 최종 — 2030 폐기 예정·2035 금지",
+    "who": "NIST",
+    "status": "완료",
+    "source": "NIST 뉴스"
+   },
+   {
+    "date": "2027-01-01",
+    "milestone": "CNSA 2.0 신규 국가안보시스템 조달 준수",
+    "who": "NSA",
+    "status": "예정",
+    "source": "CNSA 2.0 FAQ v2.1(2차 확인)"
+   },
+   {
+    "date": "2027-09-30",
+    "milestone": "크롬 양자내성 루트스토어(MTC) 요건 확정",
+    "who": "Google",
+    "status": "예정(3분기)",
+    "source": "Google Security Blog 2026-02"
+   },
+   {
+    "date": "2030-12-31",
+    "milestone": "미국 고가치 시스템 PQC 키 확립 완료",
+    "who": "OMB·연방 기관",
+    "status": "의무",
+    "source": "OMB M-26-15"
+   },
+   {
+    "date": "2031-12-31",
+    "milestone": "미국 고가치 시스템 PQC 서명 완료 · 한국 중요시스템 전환(초안)",
+    "who": "OMB·국정원",
+    "status": "의무·초안",
+    "source": "OMB M-26-15·바이라인네트워크 2026-11-16"
+   }
+  ],
+  "expectations": [
+   {
+    "what": "순수 PQC 3사 기업가치가 가정한 점유율",
+    "value": "EV 합계 $1.04B ÷ 2031년 PQC 시장 $3.8B = 27%",
+    "implied": "EV/매출 4배(성숙 보안 소프트웨어 하단)로 정당화하려면 3사가 2031년 시장의 27%를 매출로 가져가야 한다 — 지금 3사 몫은 2026년 시장($0.60B)의 약 4%",
+    "source": "Easyconomics(yfinance) 2026-12-05, MarketsandMarkets 2026-10-27, Chiip 계산"
+   },
+   {
+    "what": "SEALSQ 가격",
+    "value": "EV $311M = 2026 매출 가이던스 중간값 $31.5M의 9.9배, 시총 $762M 중 현금 $482M(63%)",
+    "implied": "시총의 3분의 1 남짓($280M)만 사업 가치다 — 가격은 현금 위에 PQC 칩 옵션을 얹은 꼴",
+    "source": "Easyconomics(yfinance) 2026-12-05, SEALSQ 6-K 2026-10-15, Chiip 계산"
+   }
+  ],
+  "scenarios": [
+   {
+    "case": "약세",
+    "p": 0.35,
+    "assume": "기한·예산이 그대로이고 PQC 칩 매출 개시가 또 밀린다. 테마가 식어 소형주가 11월 수준으로 되돌린다",
+    "kpi": "순수 PQC 3사 2027년 매출 합계($M, Chiip 추정)",
+    "value": 30
+   },
+   {
+    "case": "기본",
+    "p": 0.45,
+    "assume": "2027~2030년 인증서·보안칩 교체가 천천히 진행된다. SEALSQ QS7001 매출이 2027년 하반기부터 잡힌다",
+    "kpi": "순수 PQC 3사 2027년 매출 합계($M, Chiip 추정)",
+    "value": 45
+   },
+   {
+    "case": "강세",
+    "p": 0.2,
+    "assume": "추가 격자 결과나 NSA·OMB 기한 단축으로 2027년 조달이 몰리고, 인증 제품을 먼저 가진 소형사가 수주한다",
+    "kpi": "순수 PQC 3사 2027년 매출 합계($M, Chiip 추정)",
+    "value": 75
+   }
+  ],
+  "base_rate": {
+   "text": "Y2K(2000년 날짜 문제) 전환은 기한이 고정된 의무 교체였고 지출은 대형 IT 서비스·컨설팅에 몰렸으며 순수 'Y2K 해결' 소형주는 기한 뒤 대부분 사라졌다. 이번에 다른 점은 기한이 2030~2035년으로 길고 하드웨어 교체(보안칩·HSM)가 섞인다는 것이다",
+   "source": "Chiip 자체 정리 — 정성 비교(외부 관점)"
+  },
+  "cycle": [
+   {
+    "name": "PQ 암호화 브라우저 트래픽 비중(Cloudflare)",
+    "kind": "동행",
+    "now": "3분의 2 이상(2026-06)",
+    "prior": "52%(2025년 말)",
+    "read": "키 교환 전환은 플랫폼 쪽에서 이미 대부분 끝났다 — 다음 단계는 인증서·서명"
+   },
+   {
+    "name": "미국 NVD 등록 CVE(연 누계)",
+    "kind": "선행",
+    "now": "2026년 11월 10만 건 돌파",
+    "prior": "2025년 전체 약 5만 건",
+    "read": "AI가 취약점 발견을 앞당긴다 — 보안 지출 전반의 선행 지표(리서치 하우스 집계)"
+   },
+   {
+    "name": "주요국 PQC 기한 변경 건수(이번 주)",
+    "kind": "선행",
+    "now": "미국 0건 · 한국 초안 1건(2035→2031) · EU 제안 1건",
+    "prior": "—",
+    "read": "앞당김은 한국·EU의 초안·제안 단계뿐이다"
+   },
+   {
+    "name": "RSA-2048 해독 필요 물리 큐비트 추정",
+    "kind": "선행",
+    "now": "약 1만 개",
+    "prior": "약 2년 전 1,000만 개",
+    "read": "위협 시계가 당겨지는 쪽 — 다만 논리 큐비트 약 4,100개 필요, 로드맵은 회사 목표(BofA 인용)"
+   }
+  ],
+  "profit_pool": [
+   {
+    "layer": "키 교환(TLS·VPN)",
+    "before": "별도 제품으로 팔 수 있다는 기대",
+    "after": "브라우저·클라우드·운영체제 무료 기본 탑재",
+    "why": "표준이 공공재가 되고 플랫폼이 비용을 흡수했다"
+   },
+   {
+    "layer": "인증서·PKI·코드 서명",
+    "before": "RSA·ECDSA 인증서 단일",
+    "after": "PQ·이중 인증서, MTC 전환, 루트스토어 재구성",
+    "why": "인증 계층은 무료 흡수가 어렵고 신규 인증서 약 40%가 아직 RSA다(리서치 하우스 인용) — 교체 물량이 남았다(자체추론)"
+   },
+   {
+    "layer": "보안칩·HSM·FPGA",
+    "before": "기존 보안칩 교체 주기",
+    "after": "CNSA 2.0 인증 제품으로 조기 교체",
+    "why": "업그레이드 불가 장비 교체가 연방 이전비 추정의 대부분이다(OMB)"
+   },
+   {
+    "layer": "QKD 장비",
+    "before": "정부·통신사 시범망",
+    "after": "변화 없음 — 기관 비권고 유지",
+    "why": "격자 우려가 QKD의 인증·신뢰 노드 문제를 풀지 않는다"
+   }
+  ],
+  "chain": [
+   {
+    "step": "미국 EO 14412·OMB M-26-15가 고가치 시스템 키 확립 2030년 말·서명 2031년 말 기한을 정했다",
+    "type": "확정사실",
+    "ref": "OMB M-26-15 원문(2026-06-24)"
+   },
+   {
+    "step": "12-02 NSA 권고는 전환 가속을 촉구했지만 새 기한·예산을 정하지 않았다",
+    "type": "확정사실",
+    "ref": "NSA CSA PP-26-4956 — 2차 보도로 확인, 원문 미열람"
+   },
+   {
+    "step": "11-30 격자 논문은 ML-KEM·ML-DSA 실제 파라미터에 실용적 영향이 없다",
+    "type": "확정사실",
+    "ref": "IBM Research 블로그(2026-12-01)·CIRG 평가(2차)"
+   },
+   {
+    "step": "키 교환은 브라우저·클라우드가 무료로 흡수해 별도 매출이 작다",
+    "type": "확정사실",
+    "ref": "Cloudflare 블로그(2026-06)"
+   },
+   {
+    "step": "남는 지출은 인증서·PKI·보안칩·HSM 교체로 가서 대형사가 가져간다",
+    "type": "자체추론",
+    "ref": "OMB 비용 보고서 구성(교체비 중심) — 회사별 PQC 매출 비공개"
+   },
+   {
+    "step": "순수 PQC 3사 가격은 2031년 시장의 27%를 가정하지만 PQC 칩 매출은 아직 0이다",
+    "type": "자체추론",
+    "ref": "Chiip 계산 — EV(yfinance)·시장 추정(MarketsandMarkets)"
+   }
+  ],
+  "takeaways": [
+   "이번 주 바뀐 것은 속도에 대한 압박이지 기한·예산·조달 물량이 아니다 — 미국 기한 변경 0건.",
+   "순수 PQC 3사는 1주 +103~191%로 기업가치 합계 $1.04B, 최근 12개월 매출 $26M의 40배가 됐다.",
+   "키 교환은 이미 무료로 흡수됐다(브라우저 트래픽 3분의 2 이상 PQ) — 돈은 인증서·PKI·보안칩·HSM 교체로 간다.",
+   "보안 대형사 상승은 PQC가 아니라 AI발 취약점 급증 때문이다 — PANW 증권사 요지 6건에 PQC 매출 언급이 없고 FY28 EPS는 4곳 중 2곳이 내렸다.",
+   "QKD는 새 주문도 기관 입장 변화도 없다. 궈둔양자 9개월 매출 −16.7%에 주가만 1주 +66%다."
+  ],
+  "estimates": [
+   {
+    "company": "SEALSQ",
+    "metric": "매출($M)",
+    "period": "FY2026",
+    "chiip": 26.0,
+    "street": 29.05,
+    "basis": "9개월 $16.3M에 3분기 실적(약 $5M) 속도로 4분기 $5~10M을 더함 — PQC 칩 매출이 한 차례 지연돼 가이던스 하단($27M) 근처(자체추론)",
+    "source": "SEALSQ 6-K 2026-10-15, 컨센서스 Easyconomics(yfinance) 2026-12-05(상반기 실적 $11.15M + 하반기 추정 $17.9M)"
+   },
+   {
+    "company": "SEALSQ",
+    "metric": "매출($M)",
+    "period": "FY2027",
+    "chiip": 35.0,
+    "street": 41.3,
+    "basis": "QS7001 매출이 2027년 하반기부터 잡힌다는 기본 시나리오 — 인증 일정(CC·FIPS 140-3) 지연 위험 반영(자체추론)",
+    "source": "Easyconomics(yfinance) 2026-12-05(2027 상·하반기 추정 $17.85M+$23.45M)"
+   },
+   {
+    "company": "BTQ Technologies",
+    "metric": "매출($M)",
+    "period": "2026년 4분기",
+    "chiip": 0.0,
+    "street": 0.19,
+    "basis": "3분기 매출 0·9개월 매출 0이고 상용 계약 공개가 없다(자체추론)",
+    "source": "Easyconomics(yfinance) 2026-12-05, BTQ 3분기 보고(2026-11-17)"
+   }
+  ],
+  "revisions": [
+   {
+    "metric": "순수 PQC 3사 EPS·매출 추정 수정(30일)",
+    "window": "2026-11-05~12-05",
+    "up": 0,
+    "down": 0,
+    "source": "이번 회차 미집계 — Fiscal.ai 주간 한도 소진·Easyconomics 막힘(12-05). 3사 커버리지 애널리스트 1~2명뿐이라 수정 폭 지표의 의미도 작다"
+   },
+   {
+    "metric": "PANW FY28 EPS·FCF 추정(실적 뒤, 플랫폼 대표)",
+    "window": "2026-11-18~11-22",
+    "up": 2,
+    "down": 2,
+    "source": "하향 JPM·Bernstein(EPS), 상향 GS·MS(FCF) — 노션 IB 요지"
+   }
+  ],
+  "valuation_history": [
+   {
+    "name": "SEALSQ",
+    "multiple": "주가 52주 밴드($, 평균 = 200일 평균)",
+    "now": 3.37,
+    "avg": 2.62,
+    "low": 0.88,
+    "high": 5.48,
+    "years": "1년(52주)",
+    "source": "TradingView·Easyconomics(yfinance) 2026-12-05"
+   },
+   {
+    "name": "Arqit",
+    "multiple": "주가 52주 밴드($, 평균 = 200일 평균)",
+    "now": 23.92,
+    "avg": 17.46,
+    "low": 8.91,
+    "high": 30.98,
+    "years": "1년(52주)",
+    "source": "TradingView·Easyconomics(yfinance) 2026-12-05"
+   },
+   {
+    "name": "Cloudflare",
+    "multiple": "주가 52주 밴드($, 평균 = 200일 평균)",
+    "now": 384.01,
+    "avg": 261.48,
+    "low": 158.83,
+    "high": 389.0,
+    "years": "1년(52주)",
+    "source": "TradingView·Easyconomics(yfinance) 2026-12-05"
+   }
+  ],
+  "sensitivity": [
+   {
+    "driver": "SEALSQ QS7001 PQC 칩 매출 개시 시점",
+    "shock": "2026년 말 → 2027년 하반기(6개월 지연)",
+    "metric": "SEALSQ 2027년 매출",
+    "impact": "−$5~10M(컨센서스 $41.3M 대비 −12~24%)",
+    "basis": "PQC 파이프라인 $100M+를 2027~2029년 3년에 나눠 인식한다는 가정에서 반년치(자체추론)"
+   },
+   {
+    "driver": "순수 PQC 3사 EV/매출 배수",
+    "shock": "40배 → 1개월 전 수준(약 20배)",
+    "metric": "3사 EV 합계",
+    "impact": "약 −$0.5B(−50%)",
+    "basis": "1개월 주가 변화(SEALSQ +145%·Arqit +60%·BTQ +29%)를 되돌린다는 단순 가정(자체추론)"
+   },
+   {
+    "driver": "미국 기한 단축",
+    "shock": "키 확립 2030 → 2028",
+    "metric": "연방 민간 이전비 연 지출",
+    "impact": "연 $0.65B → 약 $1.0B(같은 총액을 앞당겨 집행)",
+    "basis": "OMB $7.1B 총액 불변·집행 기간 단축 가정(자체추론)"
+   }
+  ],
+  "exposure": [
+   {
+    "name": "SEALSQ",
+    "lever": "높음",
+    "direction": "기한 단축·CNSA 2.0 조달에 양(+), 인증 지연에 음(−)",
+    "why": "PQC 보안칩 QS7001이 유일한 PQC 매출원이고 아직 매출 전"
+   },
+   {
+    "name": "Arqit",
+    "lever": "높음",
+    "direction": "정부·NATO 계약에 양(+), 매출 지연·증자에 음(−)",
+    "why": "매출 $1M에 시총 $416M — 뉴스 민감도가 실적보다 크다"
+   },
+   {
+    "name": "Lattice Semiconductor",
+    "lever": "중간",
+    "direction": "CNSA 2.0 조달 개시에 양(+)",
+    "why": "CNSA 2.0 준수 보안 제어 FPGA 출하 중 — 회사 전체 매출 대비 비중은 비공개"
+   },
+   {
+    "name": "Cloudflare",
+    "lever": "낮음",
+    "direction": "PQC 전환 자체는 중립(무료 제공), 보안 수요 전반에 양(+)",
+    "why": "PQ 암호화를 무료 기본 제공해 PQC는 매출이 아니라 경쟁력 요소"
+   },
+   {
+    "name": "궈둔양자",
+    "lever": "높음",
+    "direction": "중국 정부·중국전신 QKD 조달에 양(+), 서방 비권고는 영향 작음",
+    "why": "매출이 최대 주주 겸 고객 중국전신 프로젝트에 묶여 있다"
+   },
+   {
+    "name": "엑스게이트·아이씨티케이",
+    "lever": "높음",
+    "direction": "국정원 2031 확정·시범전환 확대에 양(+)",
+    "why": "국내 공공 PQC 시범사업 수행·PQC 암호모듈 보유 — 사업 규모는 시범 단계(2026년 45억 원)"
+   }
+  ],
+  "positioning": [
+   {
+    "indicator": "Arqit 공매도 비중·커버리지",
+    "value": "유통주식의 16.2%, 공매도 잔고 일수 7.0일, 애널리스트 1명",
+    "read": "급등 뒤 숏커버가 섞였을 수 있고 가격을 붙잡을 추정치가 거의 없다",
+    "source": "Easyconomics(yfinance) 2026-12-05"
+   },
+   {
+    "indicator": "SEALSQ 거래량",
+    "value": "12-04 5,427만 주 = 평균(1,194만 주)의 4.5배, 애널리스트 1명",
+    "read": "테마 수급 — 거래량이 주가를 끌었다",
+    "source": "Easyconomics(yfinance) 2026-12-05"
+   },
+   {
+    "indicator": "Cloudflare·Palo Alto 의견 분포",
+    "value": "NET 매수 28·보유 6·매도 4(평균 목표가 $348.74 < 종가 $384.01), PANW 매수 42·보유 11·매도 3(평균 목표가 $421.41 < 종가 $466.61)",
+    "read": "대형사도 평균 목표가를 넘어섰다 — 추정이 따라오는지 볼 차례",
+    "source": "Easyconomics(yfinance) 2026-12-05"
+   }
+  ]
+ }
+}

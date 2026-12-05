@@ -34,6 +34,7 @@ themes:
 industry_refs:   # 산업 리포트 키(정규식) → 노션 파일 이름 패턴. 세부 산업 분류에 없는 신흥 산업은 여기로 연결한다(마스터 지시 2026-11-08)
   "quantum.*": ["Quantum"]
   "(pqc|qkd|quantum-safe).*": ["Quantum", "Cybersecurity", "사이버보안", "Post-Quantum", "Cryptograph"]   # PQC·QKD(2026-12-05 마스터 지시)
+  "(cyber|cybersecurity|security).*": ["Cybersecurity", "사이버보안", "Palo Alto", "PANW", "CrowdStrike", "Zscaler", "Fortinet", "CRWD", "\bZS\b"]   # 사이버보안(2026-12-05 마스터 지시)
   "(nuclear|smr).*": ["Nuclear", "\\bSMR\\b", "Uranium"]
   "(space|satellite).*": ["\\bSpace\\b", "Satellite", "LEO"]
   "(robot|humanoid).*": ["Robot", "Humanoid"]
