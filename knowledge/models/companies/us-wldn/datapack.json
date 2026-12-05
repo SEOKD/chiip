@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-08",
+ "as_of": "2026-12-05",
  "unit": "B$",
  "region_mix": {
   "us": 1.0
@@ -10,12 +10,12 @@
  "ticker": "WLDN",
  "industry": "electrical_equipment",
  "profile": {
-  "price": 66.22,
+  "price": 73.94,
   "shares_basic": 0.015326,
   "shares_date": "2026-11-05",
   "cash": 0.0392,
   "debt": 0.3524,
-  "source": "가격 = 2026-11-06 종가(11/7~8 주말). 주식 수 = 10-Q 표지 15,326,126주(2026-11-05). 현금 = 10-Q 10/2 $39.2M(제한 현금 $3.1M 별도). 차입 = Mantis 종결(10/30) 뒤 CFO 프로포마 총차입 $332M(신규 Term Loan $250M + 회전한도 $35M + 기존 Term Loan A $46.9M), 순차입 $293M(3Q 콜). 10/2 재무상태표 차입은 $61.9M. 차입에는 리스 약 $20.4M(10/2)을 더했다(Fiscal 총차입 $82.3M과 같은 기준)"
+  "source": "가격 = 2026-12-04 종가 $73.94(TradingView 일봉). 주식 수 = 10-Q 표지 15,326,126주(2026-11-05). 현금 = 10-Q 10/2 $39.2M(제한 현금 $3.1M 별도). 차입 = Mantis 종결(10/30) 뒤 CFO 프로포마 총차입 $332M(신규 Term Loan $250M + 회전한도 $35M + 기존 Term Loan A $46.9M), 순차입 $293M(3Q 콜). 10/2 재무상태표 차입은 $61.9M. 차입에는 리스 약 $20.4M(10/2)을 더했다(Fiscal 총차입 $82.3M과 같은 기준)"
  },
  "dilution": {
   "potential_total": 0.00057,
@@ -60,7 +60,7 @@
    "FY2028": 1.245
   },
   "n_analysts": 5,
-  "note": "매출 = 계약매출(GAAP) 기준 Fiscal.ai 자체 추정(2026-11-06): FY2026 $823M, FY2027 $1.02B(회사 예비 목표 '약 $1B'와 일치), FY2028 $1.135B. 이익률 = GAAP EBIT 추정 58.2·87.5·102.0백만$ ÷ 매출. 애널리스트 3명 추정은 순매출 기준(FY2026 $434M·FY2027 $477M)이라 같은 표에 섞지 않았다. 조정 EPS: FY2026 = 회사 가이던스 $5.15~5.25 중간, FY2027 $5.42(범위 $4.70~6.15). 애널리스트 3명 평균 FY2026 $5.07·FY2027 $5.39(10/27, 3Q 발표 전). 조정 EBITDA FY2027 $144M(회사 '$140M 이상'). 의견·목표가는 5명(Strong Buy 4·Hold 1), 목표가 평균 $120(4명). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+  "note": "2026-12-05: 매출·EBITDA 추정은 2026-11-06 값 그대로다(Fiscal.ai 주간 한도). 교차 확인(Alpha Vantage, 1~2명): FY2026 EPS $5.07 → $5.18, FY2027 EPS $5.43 → $5.81로 30일 동안 올랐고, 4Q26 EPS는 $1.05 → $0.98, 1Q27은 $0.94 → $0.61로 내렸다 — 표본이 1~2명이라 방향만 본다. 매출 = 계약매출(GAAP) 기준 Fiscal.ai 자체 추정(2026-11-06): FY2026 $823M, FY2027 $1.02B(회사 예비 목표 '약 $1B'와 일치), FY2028 $1.135B. 이익률 = GAAP EBIT 추정 58.2·87.5·102.0백만$ ÷ 매출. 애널리스트 3명 추정은 순매출 기준(FY2026 $434M·FY2027 $477M)이라 같은 표에 섞지 않았다. 조정 EPS: FY2026 = 회사 가이던스 $5.15~5.25 중간, FY2027 $5.42(범위 $4.70~6.15). 애널리스트 3명 평균 FY2026 $5.07·FY2027 $5.39(10/27, 3Q 발표 전). 조정 EBITDA FY2027 $144M(회사 '$140M 이상'). 의견·목표가는 5명(Strong Buy 4·Hold 1), 목표가 평균 $120(4명). Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
   "eps_history": {
    "basis": "adjusted",
    "updated_at": "2026-11-07T09:09:11.000Z",
@@ -882,15 +882,16 @@
    }
   ],
   "ratings": {
-   "strong_buy": 4,
-   "buy": 0,
-   "hold": 1,
+   "strong_buy": 0,
+   "buy": 4,
+   "hold": 0,
    "sell": 0,
    "strong_sell": 0,
-   "as_of": "2026-11-06",
-   "target_mean": 120,
+   "as_of": "2026-12-05",
+   "target_mean": 111,
    "target_high": 145,
-   "target_low": 100
+   "target_low": 83,
+   "source": "Easyconomics company_profile(yfinance 출처) 4명 — Buy 계열 4(이 원천은 Strong Buy와 Buy를 합쳐 준다), 목표가 평균 $111·범위 $83~145. 2026-11-06에는 5명·평균 $120·범위 $100~145였다(대체 원천 — Fiscal.ai 주간 한도)"
   },
   "quarters_est": {
    "2026Q4": 0.2223,
@@ -976,9 +977,30 @@
    ]
   },
   "price_window": {
-   "from": 74.13,
-   "to": 66.22,
-   "note": "2Q 실적 발표일(8/6) 종가 → 11/6 종가. 리비전 끝(10/27) 뒤 3Q 발표가 있었으나 추정 갱신 전"
+   "from": 70.85,
+   "to": 73.94,
+   "note": "3Q 실적 발표(11/5 장후) 전 마지막 종가 → 12/4 종가"
+  },
+  "alt": {
+   "source": "Alpha Vantage EARNINGS_ESTIMATES 2026-12-05(애널리스트 1~2명) — 교차 확인용",
+   "eps": {
+    "FY2026": 5.175,
+    "FY2027": 5.81
+   },
+   "eps_30d_ago": {
+    "FY2026": 5.07,
+    "FY2027": 5.425
+   },
+   "q": {
+    "2026Q4": {
+     "eps": 0.98,
+     "eps_30d_ago": 1.045
+    },
+    "2027Q1": {
+     "eps": 0.61,
+     "eps_30d_ago": 0.94
+    }
+   }
   }
  },
  "guidance": {
@@ -1169,8 +1191,8 @@
  },
  "sbc_pct_rev": 0.022,
  "scenario_probs": {
-  "bear": 0.25,
-  "base": 0.5,
+  "bear": 0.35,
+  "base": 0.4,
   "bull": 0.25
  },
  "sources": [
@@ -1184,7 +1206,11 @@
   "Fiscal.ai company_estimates·analyst_estimates·analyst_ratings·stock_prices·institutional_holders·insider_transactions(2026-11-08 조회)",
   "Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
   "Easyconomics company_profile(yfinance, 2026-11-08)",
-  "Quantral get_company_score·signals(2026-11-08)"
+  "Quantral get_company_score·signals(2026-11-08)",
+  "Easyconomics company_profile(yfinance, 2026-12-05) — 의견·목표가·공매도 비율(대체 원천)",
+  "Alpha Vantage EARNINGS_ESTIMATES(2026-12-05) — EPS 추정 교차 확인(대체 원천)",
+  "TradingView NASDAQ:WLDN 일봉(2026-11-09~12-04)",
+  "Easyconomics filings_events(2026-11-07 이후 SEC 공시 1건 — Schedule 13G/A 2026-11-16)"
  ],
  "quarters_hist": {
   "source": "Fiscal.ai company_financials_standardized",
@@ -2055,6 +2081,19 @@
    "date": "2026-11-06",
    "tag": "3Q26 실적 다음 날 −6.5%(11/5 장후), 조정 EPS $1.20 제자리·Mantis 순매출 하향",
    "kind": "earnings"
+  },
+  {
+   "date": "2026-11-16",
+   "tag": "기관 지분 5% 이상 정정 공시(Schedule 13G/A)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-23",
+   "tag": "−4.9%(회사 사건 없음, 원인 미확인)"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "장중 저점 $63.93 뒤 반등 시작(회사 사건 없음, 원인 미확인)"
   }
  ],
  "revision_events": [
@@ -2115,15 +2154,15 @@
    "ticker": "TTEK",
    "rev": 5.069,
    "ebit_margin": 0.121,
-   "mcap": 10.316,
+   "mcap": 9.934,
    "pb": 5.57,
    "debt": 0.793,
    "cash": 0.0,
    "ev_sales": 2.19,
    "ev_ebitda": 16.59,
    "growth": -0.076,
-   "pe_fwd": 22.76,
-   "ev_ebitda_fwd": 15.91,
+   "pe_fwd": 21.92,
+   "ev_ebitda_fwd": 15.32,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -2146,10 +2185,10 @@
      "ev_ebitda_fwd": 13.45
     }
    ],
-   "pe_fwd2": 20.46,
-   "ev_ebitda_fwd2": 14.73,
-   "pe_fwd3": 18.64,
-   "ev_ebitda_fwd3": 13.72,
+   "pe_fwd2": 19.7,
+   "ev_ebitda_fwd2": 14.18,
+   "pe_fwd3": 17.95,
+   "ev_ebitda_fwd3": 13.21,
    "ntm_ebit_margin": 0.1227,
    "ntm_growth": 0.0545
   },
@@ -2157,15 +2196,15 @@
    "ticker": "AMRC",
    "rev": 2.024,
    "ebit_margin": 0.067,
-   "mcap": 1.147,
+   "mcap": 1.231,
    "pb": 0.93,
    "debt": 1.997,
    "cash": 0.0,
    "ev_sales": 1.55,
    "ev_ebitda": 12.54,
    "growth": 0.089,
-   "pe_fwd": 16.5,
-   "ev_ebitda_fwd": 11.72,
+   "pe_fwd": 17.7,
+   "ev_ebitda_fwd": 12.58,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -2173,10 +2212,10 @@
      "ev_ebitda_fwd": 13.09
     }
    ],
-   "pe_fwd2": 10.58,
-   "ev_ebitda_fwd2": 9.12,
-   "pe_fwd3": 10.66,
-   "ev_ebitda_fwd3": 8.35,
+   "pe_fwd2": 11.35,
+   "ev_ebitda_fwd2": 9.79,
+   "pe_fwd3": 11.44,
+   "ev_ebitda_fwd3": 8.96,
    "ntm_ebit_margin": 0.0607,
    "ntm_growth": 0.1038
   },
@@ -2226,15 +2265,15 @@
    "ticker": "J",
    "rev": 14.219,
    "ebit_margin": 0.046,
-   "mcap": 17.427,
+   "mcap": 18.194,
    "pb": 5.34,
    "debt": 2.876,
    "cash": 0.0,
    "ev_sales": 1.43,
    "ev_ebitda": 23.55,
    "growth": 0.201,
-   "pe_fwd": 18.14,
-   "ev_ebitda_fwd": 13.18,
+   "pe_fwd": 18.94,
+   "ev_ebitda_fwd": 13.76,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -2257,10 +2296,10 @@
      "ev_ebitda_fwd": 11.98
     }
    ],
-   "pe_fwd2": 15.17,
-   "ev_ebitda_fwd2": 11.81,
-   "pe_fwd3": 13.4,
-   "ev_ebitda_fwd3": 10.79,
+   "pe_fwd2": 15.84,
+   "ev_ebitda_fwd2": 12.33,
+   "pe_fwd3": 13.99,
+   "ev_ebitda_fwd3": 11.26,
    "ntm_ebit_margin": 0.1045,
    "ntm_growth": 0.2381
   },
@@ -2308,16 +2347,16 @@
   }
  ],
  "peers_basis": "ttm",
- "peers_source": "동종 = 에너지·인프라 엔지니어링 서비스(Tetra Tech·Bowman·Jacobs·AECOM)와 에너지 효율 사업자(Ameresco). 매출·EBIT 이익률·성장 = Fiscal.ai 추정 표의 최근 4분기 실적 합(TTM, GAAP EBIT), EV/매출·EV/EBITDA·P/B = daily ratios 2026-11-05~06. debt는 EV − 시총으로 역산한 순차입(근사). 동종의 매출에는 하도급 통과분 비중이 회사마다 달라 EV/매출은 비교력이 낮다",
+ "peers_source": "2026-12-05: Tetra Tech·Ameresco·Jacobs 배수는 2026-11-06 추정에 11/6→12/4 주가 변화(−3.7%·+7.3%·+4.4%)만 반영했다(추정 불변 가정, EV 배수도 같은 비율 근사). Bowman·AECOM은 12/4 일봉을 받지 못해 11/6 값 그대로다 — Fiscal.ai 주간 한도로 추정을 다시 받지 못했다. 이전: 동종 = 에너지·인프라 엔지니어링 서비스(Tetra Tech·Bowman·Jacobs·AECOM)와 에너지 효율 사업자(Ameresco). 매출·EBIT 이익률·성장 = Fiscal.ai 추정 표의 최근 4분기 실적 합(TTM, GAAP EBIT), EV/매출·EV/EBITDA·P/B = daily ratios 2026-11-05~06. debt는 EV − 시총으로 역산한 순차입(근사). 동종의 매출에는 하도급 통과분 비중이 회사마다 달라 EV/매출은 비교력이 낮다",
  "multiple_view": {
   "adj": -0.1,
-  "why": "Mantis 차입으로 순차입이 프로포마 약 $293M(조정 EBITDA 약 2배)으로 늘었고, Mantis 순매출이 회사 전달치보다 38% 낮게 다시 잡혔다. 2027년 세율 정상화로 EPS 성장이 EBITDA 성장보다 크게 낮다. 9개월 기준 10% 넘는 고객은 없지만 3Q에 LADWP가 10.2%로 올라왔다"
+  "why": "Mantis 차입으로 순차입이 프로포마 약 $293M(조정 EBITDA 약 2배)으로 늘었고, Mantis 순매출이 회사 전달치보다 38% 낮게 다시 잡혔다. 2027년 세율 정상화로 EPS 성장이 EBITDA 성장보다 크게 낮다. 9개월 기준 10% 넘는 고객은 없지만 3Q에 LADWP가 10.2%로 올라왔다 (2026-12-05 유지 — 11/8 뒤 새 회사 공시는 지분 공시 1건뿐이라 근거가 그대로다)"
  },
  "target_view": {
   "adj": 0.0,
   "why": "요인에 없는 조정은 하지 않는다"
  },
- "scenario_probs_why": "어닝콜 톤 '상향' 규칙(약세 20·기본 50·강세 30)에서 약세를 25%로 올리고 강세를 25%로 낮춤 — 인수 차입으로 순차입이 7배 늘었고, 데이터센터 정치 역풍·VIX 28 국면이라 하방 꼬리가 크다(자체추론)",
+ "scenario_probs_why": "계산 확률(약세 45·기본 20·강세 35)은 약세·강세 경계가 매출 성장 +20%·+27%로 좁아 기본이 20%뿐이다. 회사의 2027 예비 목표(계약매출 약 $1B·조정 EBITDA $140M 이상)가 그 사이에 있어 기본에 무게를 옮긴다 — 약세 −10%p·강세 −10%p. 약세를 35%로 남긴 이유는 순차입이 $40M에서 프로포마 $293M으로 늘었기 때문이다",
  "terms": {
   "IDIQ": "총액 한도 안에서 개별 발주로 일하는 정부 계약",
   "NYPA": "뉴욕전력청",
@@ -2343,7 +2382,8 @@
   "ESPC": "에너지 절감액으로 설비 비용을 갚는 성과 계약",
   "LTV": "기존 고객 재주문 비중",
   "LED": "발광 다이오드 조명",
-  "VIX": "S&P500 옵션 내재 변동성 지수"
+  "VIX": "S&P500 옵션 내재 변동성 지수",
+  "JP": "일본"
  },
  "names": [
   "AECOM",
@@ -2536,7 +2576,7 @@
    {
     "name": "LADWP 가로등 효율화 계약 확장",
     "status": "확정",
-    "total": 0.11,
+    "total": "미확인",
     "no_sum": true,
     "progress": "미확인",
     "margin": "미확인",
@@ -2544,7 +2584,9 @@
     "blockers": [
      "LADWP 램프 속도"
     ],
-    "source": "2Q 콜(2026-08-06), 10-Q 고객 집중 주석"
+    "source": "2Q 콜(2026-08-06), 10-Q 고객 집중 주석",
+    "included_in": "고정가 계약 잔여 이행의무",
+    "note": "발표 계약 총액 $110M(콜 발표) — 고정가 잔여 이행의무 $492.6M에 든 몫을 회사가 나눠 밝히지 않아 남은 금액은 미공시로 두고 합계에 따로 더하지 않는다"
    },
    {
     "name": "NYPA 10년 다수 수주 IDIQ",
@@ -2565,7 +2607,7 @@
    {
     "name": "CCNY 중앙 열원 설비 개선",
     "status": "확정",
-    "total": 0.053,
+    "total": "미확인",
     "no_sum": true,
     "progress": "미확인",
     "margin": "미확인",
@@ -2573,12 +2615,14 @@
     "blockers": [
      "공공 조달 일정"
     ],
-    "source": "2Q 콜"
+    "source": "2Q 콜",
+    "included_in": "고정가 계약 잔여 이행의무",
+    "note": "발표 계약 총액 $53M(콜 발표) — 고정가 잔여 이행의무 $492.6M에 든 몫을 회사가 나눠 밝히지 않아 남은 금액은 미공시로 두고 합계에 따로 더하지 않는다"
    },
    {
     "name": "SoCalREN 5년 에너지 효율 계약",
     "status": "확정",
-    "total": 0.049,
+    "total": "미확인",
     "no_sum": true,
     "progress": "미확인",
     "margin": "미확인",
@@ -2588,12 +2632,14 @@
     "blockers": [
      "주 규제 예산"
     ],
-    "source": "2Q 콜"
+    "source": "2Q 콜",
+    "included_in": "고정가 계약 잔여 이행의무",
+    "note": "발표 계약 총액 $49M(콜 발표) — 고정가 잔여 이행의무 $492.6M에 든 몫을 회사가 나눠 밝히지 않아 남은 금액은 미공시로 두고 합계에 따로 더하지 않는다"
    },
    {
     "name": "바이오가스 열병합·마이크로그리드",
     "status": "확정",
-    "total": 0.031,
+    "total": "미확인",
     "no_sum": true,
     "progress": "미확인",
     "margin": "미확인",
@@ -2601,12 +2647,14 @@
     "blockers": [
      "장비 조달"
     ],
-    "source": "2Q 콜"
+    "source": "2Q 콜",
+    "included_in": "고정가 계약 잔여 이행의무",
+    "note": "발표 계약 총액 $31M(콜 발표) — 고정가 잔여 이행의무 $492.6M에 든 몫을 회사가 나눠 밝히지 않아 남은 금액은 미공시로 두고 합계에 따로 더하지 않는다"
    },
    {
     "name": "데이터센터 변전소(Menlo Digital, 50MW)",
     "status": "확정",
-    "total": 0.02,
+    "total": "미확인",
     "no_sum": true,
     "progress": "미확인",
     "margin": "미확인",
@@ -2615,12 +2663,14 @@
      "변압기·개폐기 리드타임",
      "전력망 연계 승인"
     ],
-    "source": "3Q 콜"
+    "source": "3Q 콜",
+    "included_in": "고정가 계약 잔여 이행의무",
+    "note": "발표 계약 총액 $20M(콜 발표) — 고정가 잔여 이행의무 $492.6M에 든 몫을 회사가 나눠 밝히지 않아 남은 금액은 미공시로 두고 합계에 따로 더하지 않는다"
    },
    {
     "name": "텍사스 BESS 2건(75MW 외)",
     "status": "확정",
-    "total": 0.031,
+    "total": "미확인",
     "no_sum": true,
     "progress": "미확인",
     "margin": "미확인",
@@ -2628,7 +2678,9 @@
     "blockers": [
      "배터리 조달·연계"
     ],
-    "source": "2Q·3Q 콜($15M·$16M)"
+    "source": "2Q·3Q 콜($15M·$16M)",
+    "included_in": "고정가 계약 잔여 이행의무",
+    "note": "발표 계약 총액 $31M(콜 발표) — 고정가 잔여 이행의무 $492.6M에 든 몫을 회사가 나눠 밝히지 않아 남은 금액은 미공시로 두고 합계에 따로 더하지 않는다"
    },
    {
     "name": "643MW 에너지 인프라 프로젝트 제한적 착수 통지",
@@ -3173,14 +3225,14 @@
   "none": "서비스 회사라 가격(시간당 단가)·물량(청구 시간·인력)을 공시하지 않는다. 업종 PPI 대용으로 잰다"
  },
  "social": {
-  "as_of": "2026-11-08",
-  "summary": "대화 강도는 7일 Moderate(61)이고 24시간 언급은 없다. 글 대부분이 X 한 계정의 강세 글과 내부자 매도 공시 피드다. 표본이 작아 리테일 전체의 기대로 읽기 어렵다.",
+  "as_of": "2026-12-05",
+  "summary": "언급 적음 — 12/5 기준 7일 대화 점수가 잡히지 않고(추적 언급 없음) 주간 리테일 순위도 최근 2주 상위권 밖이다. 11월 초에는 7일 Moderate(61)였다. 표본이 작아 리테일 전체의 기대로 읽기 어렵다.",
   "narratives": [
    {
     "channel": "X",
     "theme": "고성장 전력망 서비스주인데 P/E가 10배대 초반이다",
     "expectation": "상향",
-    "vs_fact": "확인 — Fwd 1Y P/E 13.1배로 동종 중앙값보다 낮다. 단 2026년 EPS는 세율 0%라 정상 세율이면 배수가 더 높다",
+    "vs_fact": "확인 — Fwd 1Y P/E 14.6배로 동종 중앙값보다 낮다. 단 2026년 EPS는 세율 0%라 정상 세율이면 배수가 더 높다",
     "share": 0.45
    },
    {
@@ -3205,13 +3257,15 @@
     "share": 0.05
    }
   ],
-  "turn": "월간 요약 미수록. 7~9월 X 강세 글이 2Q 실적(8/6)·Mantis 발표(9/22) 전후로 몰렸고, 3Q 실적(11/5) 뒤 24시간 언급은 없다"
+  "turn": "월간 요약 미수록. 7~9월 X 강세 글이 2Q 실적(8/6)·Mantis 발표(9/22) 전후로 몰렸고, 3Q 실적(11/5) 뒤 24시간 언급은 없다",
+  "few": true,
+  "views": []
  },
  "narrative": {
   "as_of": "2026-11-08",
   "stage": "확산",
   "crowding": "낮음",
-  "summary": "'전력망 병목을 푸는 자산 경량 서비스주'라는 이야기는 숫자로 올라왔다(조정 EBITDA TTM +29%). 주가는 1월 고점 대비 −51%다. 시장은 차입 인수와 세율 정상화로 EPS 성장이 멈추는 2027년을 먼저 가격에 넣었다.",
+  "summary": "'전력망 병목을 푸는 자산 경량 서비스주'라는 이야기는 숫자로 올라왔다(조정 EBITDA TTM +29%). 주가는 1월 고점 대비 −45%다. 시장은 차입 인수와 세율 정상화로 EPS 성장이 멈추는 2027년을 먼저 가격에 넣었다.",
   "layers": {
    "sell_side": {
     "metrics": [
@@ -3223,8 +3277,8 @@
      ],
      [
       "목표가 평균·범위",
-      "$120 ($100~$145, 4명)",
-      "11/6 종가 $66.22 대비 평균 +81% — 시장 기대의 증거이지 Chiip 목표주가가 아니다",
+      "$111 ($83~$145, 4명)",
+      "12/4 종가 $73.94 대비 평균 +50% — 시장 기대의 증거이지 Chiip 목표주가가 아니다",
       "11/06 기준"
      ],
      [
@@ -3351,7 +3405,7 @@
     },
     "drives": "multiple",
     "quant": "순차입 $40M(10/2) → $293M(프로포마), Mantis 순매출 $120M → $75M",
-    "status": "확산",
+    "status": "유지",
     "falsifier": "2027년 3분기 순레버리지 2배 미만 달성",
     "source": "10-Q·3Q 콜"
    },
@@ -3366,16 +3420,16 @@
     },
     "drives": "revision",
     "quant": "FY2027 EPS 컨센서스 +4% vs 조정 EBITDA +31%",
-    "status": "확산",
+    "status": "유지",
     "falsifier": "2027 가이던스 조정 EPS가 $6 이상",
     "source": "10-K 세금 주석·3Q 콜"
    }
   ],
   "lead": {
-   "summary": "Willdan의 값은 **유기 성장 × 인수로 산 상업 고객 − 부채 이자와 세금** 세 가지로 정해진다. 3Q 순매출 $112.2M(+18%, 유기 +12%), 조정 EBITDA $28.3M(+22%), 2027 조정 EBITDA 목표 $140M 이상까지 숫자는 올랐다. 주가는 1/27 종가 고점 $134.94 대비 −51%, Fwd 1Y EV/EBITDA 9.2배로 동종 중앙값 13.2배보다 낮다. 할인의 이유는 **부채와 세금**이다. Mantis 인수로 순차입이 프로포마 $293M이 됐고, 2027년 EPS 컨센서스는 세율 정상화로 +4%에 그친다.",
+   "summary": "Willdan의 값은 **유기 성장 × 인수로 산 상업 고객 − 부채 이자와 세금** 세 가지로 정해진다. 3Q 순매출 $112.2M(+18%, 유기 +12%), 조정 EBITDA $28.3M(+22%), 2027 조정 EBITDA 목표 $140M 이상까지 숫자는 올랐다. 주가는 1/27 종가 고점 $134.94 대비 −45%, Fwd 1Y EV/EBITDA 10.8배로 동종 중앙값 13.8배보다 낮다. 할인의 이유는 **부채와 세금**이다. Mantis 인수로 순차입이 프로포마 $293M이 됐고, 2027년 EPS 컨센서스는 세율 정상화로 +4%에 그친다.",
    "value_story": "성장축은 에너지 부문(3Q 계약매출 $184.8M, 유기 +17%)이다. 유틸리티 효율 프로그램이 바닥을 깔고, 데이터센터·상업 고객의 변전소·BESS·에너지 관리가 위를 연다. 원가의 절반이 하도급 통과분이라 이익은 순매출(계약매출의 약 52%)에서 나온다. 멀티플은 이 성장이 인수 없이도 두 자릿수냐와, 부채를 2027년 안에 2배 아래로 줄이느냐로 정해진다.",
    "premium": {
-    "multiple": "지금은 할인이다. Fwd 1Y EV/EBITDA 9.2배는 동종 중앙값 13.2배보다 낮고, 1/30 21.9배에서 −58%다. 2025년 하반기의 프리미엄은 '전력망·데이터센터 서비스 희소성'이 만들었고, 2/27 4Q25 실적 뒤 하루 −25.5%와 차입 인수가 지웠다.",
+    "multiple": "지금은 할인이다. Fwd 1Y EV/EBITDA 10.8배는 동종 중앙값 13.8배보다 낮고, 1/30 21.9배에서 −51%다. 2025년 하반기의 프리미엄은 '전력망·데이터센터 서비스 희소성'이 만들었고, 2/27 4Q25 실적 뒤 하루 −25.5%와 차입 인수가 지웠다.",
     "eps": "EBITDA 추정은 강하고 EPS 추정은 약하다. FY2027 조정 EBITDA 컨센서스는 $144M(+31%)인데 조정 EPS는 $5.42(+4%)다. 2026년 EPS는 GAAP 세율 0%(179D)라 부풀어 있고, 2027년에는 세금과 Mantis 이자 약 $16M(추정)가 붙는다."
    },
    "why_excited": "열광의 정점은 1월이었다. 첫째, 위치다. AI 데이터센터 부하가 전력망을 압박하고 Willdan은 그 설계·효율을 파는 몇 안 되는 상장 소형주다. 둘째, 이익률이다. 조정 EBITDA율이 2025년 21.8%에서 올라갔다. 셋째, 실적이다. 2025년 내내 EPS가 추정을 크게 넘었다. 식은 이유도 실적에 있다. 2/27 4Q25 실적 다음 날 −25.5%(원인 미확인 — 4Q EPS는 추정을 넘었다), 4/27 −14.2%(원인 미확인), 11/6 3Q 뒤 −6.5%(조정 EPS 제자리·Mantis 순매출 하향).",
@@ -3523,7 +3577,7 @@
    "ev_ebitda": 12,
    "ebitda_margin": 0.15,
    "net_margin": 0.08,
-   "basis": "출구 EV/EBITDA 12배는 동종 Fwd 1Y 중앙값(13.2배)에서 부채·인수 의존 할인을 뺀 값(추정)이다. 계약매출 대비 EBITDA율 15%는 2027 목표($140M ÷ $1B = 14%)와 장기 목표(순매출 대비 20%대 후반 × 순매출 비중 약 52%)의 사이, 순이익률 8%는 정상 세율 25%와 이자를 뺀 값이다(추정)"
+   "basis": "출구 EV/EBITDA 12배는 동종 Fwd 1Y 중앙값(13.8배)에서 부채·인수 의존 할인을 뺀 값(추정)이다. 계약매출 대비 EBITDA율 15%는 2027 목표($140M ÷ $1B = 14%)와 장기 목표(순매출 대비 20%대 후반 × 순매출 비중 약 52%)의 사이, 순이익률 8%는 정상 세율 25%와 이자를 뺀 값이다(추정)"
   },
   "refs": [
    {
@@ -3567,53 +3621,53 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "thesis": "EBITDA로 보면 동종보다 30% 싸고 성장은 더 빠르다",
+    "thesis": "EBITDA로 보면 동종보다 22% 싸고 유기 성장은 두 자릿수다",
     "evidence": [
-     "Fwd 1Y EV/EBITDA 9.2배 vs 동종 중앙값 13.2배",
-     "2027 조정 EBITDA 목표 $140M 이상(+27% 이상)",
-     "3Q 유기 순매출 +12%, 에너지 +17%"
+     "Fwd 1Y EV/EBITDA 10.8배 vs 동종 중앙 13.8배",
+     "3Q 유기 순매출 +12%·조정 EBITDA +22%",
+     "2027 조정 EBITDA 예비 목표 $140M 이상"
     ],
-    "falsifier": "2월 말 2027 정식 가이던스가 EBITDA $140M 아래"
+    "falsifier": "2027 정식 가이던스 EBITDA $140M 미만"
    },
    {
     "seat": "Buy",
-    "thesis": "Mantis는 싸게 샀고 부채는 1년 안에 줄어든다",
+    "thesis": "Mantis는 EBITDA 약 10.8배에 샀고 FCF로 부채를 줄일 수 있다",
     "evidence": [
-     "Mantis EBITDA 약 10.8배 인수",
-     "LTM FCF $64.5M, 2027 FCF 약 $98M 이상(CFO)",
-     "순레버리지 2027년 3분기 2배 미만 목표"
+     "FCF는 조정 EBITDA의 70% 이상(CFO)",
+     "순레버리지 2027년 3분기 2배 미만 목표",
+     "이연 법인세 자산 $31M"
     ],
-    "falsifier": "2027년 상반기 순차입이 줄지 않는다"
+    "falsifier": "1Q27 순차입 증가"
    },
    {
     "seat": "Neutral",
-    "thesis": "EBITDA는 늘지만 주주 몫인 EPS는 2027년에 멈춘다",
+    "thesis": "EBITDA는 늘지만 주주 몫인 EPS는 2027년에 거의 멈춘다",
     "evidence": [
-     "FY2027 EPS 컨센서스 $5.42(+4%)",
-     "2026년 GAAP 세율 0%(179D)",
+     "FY2027 EPS 추정 $5.43~5.81(FY2026 가이던스 $5.15~5.25)",
+     "179D 공제 종료",
      "Mantis 이자 연 약 $16M(추정)"
     ],
-    "falsifier": "2027 가이던스 조정 EPS가 $6 이상"
+    "falsifier": "2027 조정 EPS 가이던스 $6 이상"
    },
    {
     "seat": "Sell",
-    "thesis": "인수 숫자가 흔들리고 내부자는 판다",
+    "thesis": "인수 숫자가 한 번 깎였고 내부자는 팔기만 했다",
     "evidence": [
      "Mantis 순매출 $120M → 약 $75M",
-     "의장·CEO 장내 매도, 매수 0건",
-     "공매도 유통주식의 12.2%"
+     "Form 4 매도 10건 $12.5M·매수 0건",
+     "공매도 유통주식의 11.9%"
     ],
-    "falsifier": "4Q 실적에서 Mantis 기여가 회사 전달치와 맞는다"
+    "falsifier": "4Q Mantis 기여가 회사 전달치 이상"
    },
    {
     "seat": "Strong Sell",
-    "thesis": "데이터센터 정치 역풍이 성장축을 꺾는다",
+    "thesis": "DCF로는 지금 가격도 비싸고 데이터센터 역풍이 상업 성장을 꺾는다",
     "evidence": [
-     "3Q 콜 첫 질문이 데이터센터 역풍",
-     "선거 뒤 연계 지연 질문(Clear Street)",
+     "DCF 12개월 뒤 값 $56(현재가 $73.94)",
+     "프로포마 ROIC 5.9% < 자기자본비용 11%",
      "3Q 계약매출이 2Q보다 7% 낮다"
     ],
-    "falsifier": "4Q·1Q 데이터센터 수주 발표가 이어진다"
+    "falsifier": "643MW 착수 통지의 정식 계약 전환"
    }
   ],
   "rounds": [
@@ -3622,23 +3676,23 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "2027 목표 EBITDA에 9배면 성장 프리미엄은 0이다"
+      "text": "주가가 11/6 $66.22에서 $73.94로 12% 올랐는데도 Fwd 1Y EV/EBITDA는 10.8배다. 동종 중앙 13.8배와의 차이는 아직 22%다."
      },
      {
       "seat": "Buy",
-      "text": "FCF가 EBITDA의 70%라 부채는 숫자로 줄어든다"
+      "text": "한 달 동안 새 회사 공시는 지분 공시 1건뿐이다. 논리는 그대로이고 가를 날짜는 2월 말이다. 그때까지 FCF가 EBITDA의 70%를 넘는지가 부채 논쟁을 끝낸다."
      },
      {
       "seat": "Neutral",
-      "text": "주주가 받는 것은 EBITDA가 아니라 세후 이익이다"
+      "text": "EPS 추정은 FY2027 $5.43에서 $5.81로 올랐지만 표본이 2명이고, 1Q27 추정은 $0.94에서 $0.61로 내렸다. 이익의 질을 아직 못 믿는다는 뜻이다."
      },
      {
       "seat": "Sell",
-      "text": "인수 실사 숫자가 한 분기 만에 38% 줄었다"
+      "text": "애널리스트 목표가 평균이 $120에서 $111로 내려왔고 하단은 $100에서 $83이 됐다. 3Q 뒤 셀사이드도 숫자를 깎았다."
      },
      {
       "seat": "Strong Sell",
-      "text": "데이터센터가 막히면 상업 3분의 1이 흔들린다"
+      "text": "DCF 기본값은 12개월 뒤 $56이다. GAAP 영업이익률 7%에 정상 세율을 쓰면 지금 가격을 설명하지 못한다."
      }
     ]
    },
@@ -3647,28 +3701,28 @@
     "remarks": [
      {
       "seat": "Buy",
-      "to": "Sell",
-      "text": "Mantis 계약매출 $120M은 그대로고, 순매출 재분류로 이익률은 35%로 오히려 높아졌다"
+      "to": "Strong Sell",
+      "text": "DCF는 주식보상과 인수 상각을 뺀 GAAP 이익을 쓴다. 상각은 현금이 아니고 CFO는 FCF가 조정 EBITDA의 70% 이상이라고 했다 — $140M이면 FCF 약 $98M, 시가총액 $1.13B의 8.6%다."
      },
      {
-      "seat": "Neutral",
+      "seat": "Sell",
       "to": "Strong Buy",
-      "text": "EV/EBITDA는 세금을 무시한다. 정상 세율로는 P/E가 13배가 아니다"
+      "text": "동종 중앙 13.8배에는 시가총액 $8~17B인 Tetra Tech·Jacobs·AECOM이 들어 있다. 규모가 맞는 두 곳(Ameresco·Bowman)만 보면 범위가 넓어 '22% 할인'은 동종 선택에 달렸다."
      },
      {
       "seat": "Strong Buy",
       "to": "Neutral",
-      "text": "세율 정상화는 한 번의 계단이고 2028년부터 EPS가 EBITDA를 따라간다"
+      "text": "EPS가 멈추는 이유는 세율 0% → 정상과 이자다. 둘 다 2027년 한 해에 다 반영되고, 2년 뒤 EPS 추정은 다음 12개월보다 20% 높다."
      },
      {
-      "seat": "Sell",
+      "seat": "Neutral",
       "to": "Buy",
-      "text": "레버리지 목표가 12개월 뒤라 그 사이 금리·실적 위험을 다 진다"
+      "text": "FCF 70%는 목표이지 실적이 아니다. 순차입 $293M에 이자 연 $16M이면 FCF의 6분의 1이 이자로 나간다."
      },
      {
       "seat": "Strong Sell",
-      "to": "Strong Buy",
-      "text": "유기 성장 12%에 인수로 산 7%를 얹은 19%다"
+      "to": "Buy",
+      "text": "Mantis 순매출이 석 달 만에 38% 낮게 다시 잡혔다. 같은 일이 EBITDA율 35%에서도 생기지 않는다는 근거가 없다."
      }
     ]
    },
@@ -3677,28 +3731,28 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "to": "Strong Sell",
-      "text": "CEO는 파이프라인이 2029년 너머까지 있다고 했고 유틸리티 쪽은 데이터센터와 무관하다"
+      "to": "Sell",
+      "text": "규모 차이는 판단 조정 −10%로 이미 깎았다. 그 뒤 선정 배수가 13.7배이고 기본 시나리오 $103이 거기서 나온다."
      },
      {
       "seat": "Buy",
-      "to": "Neutral",
-      "text": "FY2028 EPS 컨센서스 $6.30은 +16%다"
+      "to": "Strong Sell",
+      "text": "순매출 재분류는 하도급 비용을 빼는 회계 기준 문제였고 계약매출 $120M은 그대로다. 이익 기여가 달라졌다는 공시는 없다."
      },
      {
       "seat": "Neutral",
-      "to": "Buy",
-      "text": "그 $6.30은 1명 추정이고 범위가 $5.10~7.50이다"
+      "to": "Strong Buy",
+      "text": "선정 배수 13.7배에는 내러티브 +5%와 수주 가시성 +7%가 들어 있다. 차트는 아직 하락 추세이고 200일선 $80.7 아래다."
      },
      {
       "seat": "Sell",
-      "to": "Strong Buy",
-      "text": "공매도 12%는 누군가 이 숫자를 믿지 않는다는 뜻이다"
+      "to": "Buy",
+      "text": "내부자는 12개월 동안 한 주도 사지 않았다. 고점 대비 반 토막인 가격에서도 매수가 0건이다."
      },
      {
       "seat": "Strong Sell",
-      "to": "Buy",
-      "text": "LADWP가 3Q 10.2%로 새 집중 고객이 됐다"
+      "to": "Strong Buy",
+      "text": "약세 시나리오 $61은 EBITDA $125M에 10.3배를 준 값이다. EBITDA가 $140M에 못 미치고 배수도 지금 수준이면 $61도 지키기 어렵다."
      }
     ]
    },
@@ -3707,23 +3761,28 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "2월 가이던스가 $140M을 지키면 배수가 돌아온다"
+      "text": "한 달 사이 12% 오른 만큼 여유가 줄었다. 최고 등급은 2월 가이던스 확인 뒤로 미룬다.",
+      "moved": "Buy"
      },
      {
       "seat": "Buy",
-      "text": "부채 상환 속도가 확인되는 1Q27까지가 쟁점이다"
+      "text": "목표주가 $91까지 +23%, 약세 $61까지 −17%다. 손익비가 유지된다.",
+      "moved": "Buy"
      },
      {
       "seat": "Neutral",
-      "text": "EPS 성장이 다시 보일 때까지 배수는 묶인다"
+      "text": "EPS의 질과 내부자 매도가 풀리지 않았다. 2월 말까지 자리를 지킨다.",
+      "moved": "Neutral"
      },
      {
       "seat": "Sell",
-      "text": "4Q의 Mantis 숫자가 첫 시험이다"
+      "text": "셀사이드 목표가 하향은 인정받았지만 EBITDA 할인 논리를 깨지는 못했다.",
+      "moved": "Neutral"
      },
      {
       "seat": "Strong Sell",
-      "text": "데이터센터 수주가 끊기면 2027 목표가 무너진다"
+      "text": "DCF와 ROIC가 자본비용 아래라는 사실은 그대로다.",
+      "moved": "Sell"
      }
     ]
    }
@@ -3737,24 +3796,24 @@
     "Sell": "Neutral",
     "Strong Sell": "Sell"
    },
-   "reason": "EBITDA 기준 할인(Fwd 1Y EV/EBITDA 9.2배 vs 동종 13.2배)과 FCF로 부채를 줄일 수 있다는 논리는 반박을 견뎠다. 그러나 2027 EPS가 세금·이자로 멈춘다는 반박도 살아남아, 최고 등급까지는 가지 않는다",
-   "dissent": "Strong Sell 자리는 데이터센터 정치 역풍이 상업 고객 3분의 1을 흔든다는 주장을 끝까지 유지했다"
+   "reason": "EBITDA 기준 할인(Fwd 1Y EV/EBITDA 10.8배 vs 동종 13.8배)과 FCF로 부채를 줄일 수 있다는 논리는 반박을 견뎠다. 다만 동종 규모 차이·내부자 매수 0건·DCF가 현재가 아래라는 반박이 살아남아 최고 등급까지는 가지 않는다",
+   "dissent": "Strong Sell 자리 — 프로포마 ROIC 5.9%가 자기자본비용 11% 아래이고 DCF 12개월 뒤 값이 $56이다"
   }
  },
  "raw": {
   "retrieved_at": "2026-11-08T20:30:00+09:00",
   "fiscal_profile": {
    "companyKey": "NASDAQ_WLDN",
-   "price": 66.22,
-   "market_cap": 1.0149,
+   "price": 73.94,
+   "market_cap": 1.1332,
    "total_cash": 0.0392,
    "total_debt": 0.0823,
    "shares_outstanding": 0.015326,
    "ev_sales": 1.36,
    "ev_ebitda": 13.74,
-   "as_of": "2026-11-06",
+   "as_of": "2026-12-04",
    "balance_date": "2026-10-02",
-   "note": "시총 = Fiscal calculated_market_cap 11/6 $1.0149B(표지 15,326,126주 × $66.22와 일치). 총차입 $82.3M = 차입 61.9 + 리스 약 20.4(10/2). Mantis 차입 전"
+   "note": "시총 = 표지 15,326,126주 × 2026-12-04 종가 $73.94 = $1.1332B(2026-11-06 Fiscal.ai calculated_market_cap $1.0149B @ $66.22). 총차입 $82.3M = 차입 61.9 + 리스 약 20.4(10/2). Mantis 차입 전"
   },
   "quarters_gaap": {
    "rev": {
@@ -3826,5 +3885,839 @@
   },
   "why": "장기 수렴 EBIT 이익률 기본값 15%는 하도급 통과분이 계약매출의 절반인 사업에 맞지 않는다. 회사 장기 목표(조정 EBITDA ÷ 순매출 20%대 후반) × 순매출 비중 약 52% − 감가상각·주식보상 약 4~5%p ≈ 계약매출 대비 GAAP EBIT 약 10%(추정) · 재투자 효율 s2c 1.5 → 4.0: CAPEX가 매출의 약 1%(TTM $7.7M)이고 CFO가 FCF를 조정 EBITDA의 70% 이상으로 제시했다. 1년차 성장(23.8%)의 상당 부분은 이미 투하자본(프로포마 $684M)에 들어간 Mantis 몫이라 1.5를 쓰면 인수 자본을 두 번 센다. 유기 성장의 재투자는 운전자본 위주다(추정)",
   "s2c": 4.0
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "1370450",
+  "as_of": "2026-12-05",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926048621/wldn-20260617xdef14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926020767/wldn-20260102x10k.htm"
+  },
+  "form4_12m": {
+   "filings": 35,
+   "read": 35,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 10,
+   "sell_usd": 12478180,
+   "sell_planned_n": 0
+  }
+ },
+ "assets": {
+  "as_of": "4Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2026-01-02",
+   "2024-12-27"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     80.711,
+     70.962
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   49.22,
+   41.428
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     179.53,
+     140.991
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     104.608,
+     104.469
+    ],
+    "accum": [
+     69.087,
+     75.055
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2026,
+    "dep": 8.8,
+    "amort": 9.8
+   },
+   {
+    "year": 2024,
+    "dep": 7.5,
+    "amort": 7.2
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-27",
+    "da": 3.716,
+    "ppe_net": 28.955,
+    "ppe_gross": 68.642
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-27",
+    "da": 3.808,
+    "ppe_net": 29.534,
+    "ppe_gross": 70.962
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-04-04",
+    "da": 4.44,
+    "ppe_net": 30.474,
+    "ppe_gross": 73.518
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-07-04",
+    "da": 5.504,
+    "ppe_net": 30.901,
+    "ppe_gross": 75.629
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-10-03",
+    "da": 3.913,
+    "ppe_net": 31.314,
+    "ppe_gross": 78.206
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-01-02",
+    "da": 4.829,
+    "ppe_net": 31.491,
+    "ppe_gross": 80.711
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-04-03",
+    "da": 5.446,
+    "ppe_net": 30.954,
+    "ppe_gross": 83.114
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-07-03",
+    "da": 6.971,
+    "ppe_net": 29.595,
+    "ppe_gross": 84.679
+   },
+   {
+    "q": "4Q26",
+    "end": "2026-10-02",
+    "da": 5.78,
+    "ppe_net": 28.37,
+    "ppe_gross": 85.746
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 4Q26",
+    "TTM 4Q25"
+   ],
+   "rev": [
+    774.356,
+    651.926
+   ],
+   "ebit": [
+    53.763,
+    44.584
+   ],
+   "acq_amort": [
+    9.8,
+    7.2
+   ],
+   "tax_rate": 0.25,
+   "lease_liab": [
+    18.686,
+    16.205,
+    16.102
+   ],
+   "lease_rate": 0.0619,
+   "impairment_cum": 17.971,
+   "capital": {
+    "nwc": [
+     -56.828,
+     -66.003,
+     -43.292
+    ],
+    "ppe": [
+     28.37,
+     31.314,
+     28.955
+    ],
+    "rou": [
+     17.136,
+     14.242,
+     14.366
+    ],
+    "goodwill": [
+     223.204,
+     177.506,
+     131.144
+    ],
+    "intangibles": [
+     59.832,
+     35.622,
+     26.541
+    ],
+    "other": [
+     1.601,
+     2.358,
+     2.509
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-12-30",
+    "rev": 113.256,
+    "ebit": 4.598,
+    "cogs": 70.149,
+    "capex": 2.633,
+    "da": 4.249,
+    "amort": null,
+    "bal": {
+     "ar": 60.202,
+     "inv": null,
+     "prepaid": 6.454,
+     "ap": 28.833,
+     "accrued": 59.11,
+     "deferred_rev": 12.585,
+     "ppe": 22.537,
+     "rou": 12.39,
+     "goodwill": 130.124,
+     "intangibles": 41.486,
+     "other": 10.361
+    },
+    "lease": 13.224
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-03-31",
+    "rev": 102.603,
+    "ebit": 4.014,
+    "cogs": 61.322,
+    "capex": 3.488,
+    "da": 4.2,
+    "amort": null,
+    "bal": {
+     "ar": 51.917,
+     "inv": null,
+     "prepaid": 5.431,
+     "ap": 29.312,
+     "accrued": 40.548,
+     "deferred_rev": 15.526,
+     "ppe": 24.495,
+     "rou": 12.75,
+     "goodwill": 130.124,
+     "intangibles": 38.861,
+     "other": 13.893
+    },
+    "lease": 14.231
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-06-30",
+    "rev": 119.077,
+    "ebit": 2.474,
+    "cogs": 78.444,
+    "capex": 2.274,
+    "da": 4.128,
+    "amort": null,
+    "bal": {
+     "ar": 54.572,
+     "inv": null,
+     "prepaid": 5.399,
+     "ap": 35.155,
+     "accrued": 36.954,
+     "deferred_rev": 14.95,
+     "ppe": 25.494,
+     "rou": 13.894,
+     "goodwill": 130.124,
+     "intangibles": 36.237,
+     "other": 15.348
+    },
+    "lease": 15.608
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-29",
+    "rev": 132.738,
+    "ebit": 3.837,
+    "cogs": 89.31,
+    "capex": 1.821,
+    "da": 4.19,
+    "amort": null,
+    "bal": {
+     "ar": 66.343,
+     "inv": null,
+     "prepaid": 5.279,
+     "ap": 32.755,
+     "accrued": 45.773,
+     "deferred_rev": 15.406,
+     "ppe": 26.16,
+     "rou": 12.695,
+     "goodwill": 131.144,
+     "intangibles": 34.155,
+     "other": 15.354
+    },
+    "lease": 14.558
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-29",
+    "rev": 155.677,
+    "ebit": 11.749,
+    "cogs": 101.252,
+    "capex": 2.342,
+    "da": 3.913,
+    "amort": null,
+    "bal": {
+     "ar": 69.677,
+     "inv": null,
+     "prepaid": 3.888,
+     "ap": 33.193,
+     "accrued": 54.129,
+     "deferred_rev": 13.183,
+     "ppe": 27.097,
+     "rou": 12.465,
+     "goodwill": 131.144,
+     "intangibles": 31.956,
+     "other": 3.807
+    },
+    "lease": 14.295
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-29",
+    "rev": 122.489,
+    "ebit": 5.361,
+    "cogs": 75.071,
+    "capex": 1.971,
+    "da": 3.592,
+    "amort": null,
+    "bal": {
+     "ar": 50.792,
+     "inv": null,
+     "prepaid": 5.863,
+     "ap": 34.518,
+     "accrued": 38.411,
+     "deferred_rev": 16.427,
+     "ppe": 27.539,
+     "rou": 12.803,
+     "goodwill": 131.144,
+     "intangibles": 30.085,
+     "other": 4.146
+    },
+    "lease": 14.625
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-28",
+    "rev": 140.996,
+    "ebit": 6.448,
+    "cogs": 92.192,
+    "capex": 2.154,
+    "da": 3.629,
+    "amort": null,
+    "bal": {
+     "ar": 61.985,
+     "inv": null,
+     "prepaid": 6.108,
+     "ap": 31.917,
+     "accrued": 45.305,
+     "deferred_rev": 17.464,
+     "ppe": 28.228,
+     "rou": 15.338,
+     "goodwill": 131.144,
+     "intangibles": 28.279,
+     "other": 2.421
+    },
+    "lease": 17.119
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-27",
+    "rev": 158.252,
+    "ebit": 8.674,
+    "cogs": 106.651,
+    "capex": 1.949,
+    "da": 3.716,
+    "amort": null,
+    "bal": {
+     "ar": 63.109,
+     "inv": null,
+     "prepaid": 5.329,
+     "ap": 38.007,
+     "accrued": 58.521,
+     "deferred_rev": 15.202,
+     "ppe": 28.955,
+     "rou": 14.366,
+     "goodwill": 131.144,
+     "intangibles": 26.541,
+     "other": 2.509
+    },
+    "lease": 16.102
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-27",
+    "rev": 144.061,
+    "ebit": 10.87,
+    "cogs": 89.102,
+    "capex": 2.339,
+    "da": 3.808,
+    "amort": null,
+    "bal": {
+     "ar": 65.557,
+     "inv": null,
+     "prepaid": 4.979,
+     "ap": 33.766,
+     "accrued": 62.776,
+     "deferred_rev": 21.556,
+     "ppe": 29.534,
+     "rou": 14.035,
+     "goodwill": 140.991,
+     "intangibles": 29.414,
+     "other": 1.557
+    },
+    "lease": 15.743
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-04-04",
+    "rev": 152.386,
+    "ebit": 7.036,
+    "cogs": 94.725,
+    "capex": 2.31,
+    "da": 4.44,
+    "amort": null,
+    "bal": {
+     "ar": 59.692,
+     "inv": null,
+     "prepaid": 7.186,
+     "ap": 41.634,
+     "accrued": 39.373,
+     "deferred_rev": 23.128,
+     "ppe": 30.474,
+     "rou": 12.007,
+     "goodwill": 173.922,
+     "intangibles": 42.418,
+     "other": 2.066
+    },
+    "lease": 14.39
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-07-04",
+    "rev": 173.473,
+    "ebit": 11.816,
+    "cogs": 105.148,
+    "capex": 2.207,
+    "da": 5.504,
+    "amort": null,
+    "bal": {
+     "ar": 55.416,
+     "inv": null,
+     "prepaid": 6.355,
+     "ap": 42.455,
+     "accrued": 59.651,
+     "deferred_rev": 23.418,
+     "ppe": 30.901,
+     "rou": 11.044,
+     "goodwill": 182.376,
+     "intangibles": 34.119,
+     "other": 2.537
+    },
+    "lease": 13.197
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-10-03",
+    "rev": 182.006,
+    "ebit": 14.862,
+    "cogs": 114.917,
+    "capex": 2.407,
+    "da": 3.913,
+    "amort": null,
+    "bal": {
+     "ar": 66.742,
+     "inv": null,
+     "prepaid": 5.436,
+     "ap": 50.1,
+     "accrued": 64.769,
+     "deferred_rev": 23.312,
+     "ppe": 31.314,
+     "rou": 14.242,
+     "goodwill": 177.506,
+     "intangibles": 35.622,
+     "other": 2.358
+    },
+    "lease": 16.205
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-01-02",
+    "rev": 173.687,
+    "ebit": 10.433,
+    "cogs": 111.08,
+    "capex": 2.463,
+    "da": 4.829,
+    "amort": null,
+    "bal": {
+     "ar": 64.604,
+     "inv": null,
+     "prepaid": 7.528,
+     "ap": 45.628,
+     "accrued": 82.434,
+     "deferred_rev": 21.565,
+     "ppe": 31.491,
+     "rou": 16.6,
+     "goodwill": 179.53,
+     "intangibles": 35.521,
+     "other": 2.693
+    },
+    "lease": 18.432
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-04-03",
+    "rev": 155.114,
+    "ebit": 7.292,
+    "cogs": 91.958,
+    "capex": 2.024,
+    "da": 5.446,
+    "amort": null,
+    "bal": {
+     "ar": 80.773,
+     "inv": null,
+     "prepaid": 8.382,
+     "ap": 42.153,
+     "accrued": 50.848,
+     "deferred_rev": 20.345,
+     "ppe": 30.954,
+     "rou": 17.332,
+     "goodwill": 179.545,
+     "intangibles": 33.107,
+     "other": 2.073
+    },
+    "lease": 19.129
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-07-03",
+    "rev": 231.028,
+    "ebit": 19.734,
+    "cogs": 143.574,
+    "capex": 1.647,
+    "da": 6.971,
+    "amort": null,
+    "bal": {
+     "ar": 84.25,
+     "inv": null,
+     "prepaid": 10.296,
+     "ap": 62.916,
+     "accrued": 79.156,
+     "deferred_rev": 30.271,
+     "ppe": 29.595,
+     "rou": 18.173,
+     "goodwill": 212.169,
+     "intangibles": 68.933,
+     "other": 1.822
+    },
+    "lease": 19.909
+   },
+   {
+    "q": "4Q26",
+    "end": "2026-10-02",
+    "rev": 214.527,
+    "ebit": 16.304,
+    "cogs": 132.074,
+    "capex": 1.518,
+    "da": 5.78,
+    "amort": null,
+    "bal": {
+     "ar": 97.546,
+     "inv": null,
+     "prepaid": 12.168,
+     "ap": 51.529,
+     "accrued": 88.736,
+     "deferred_rev": 26.277,
+     "ppe": 28.37,
+     "rou": 17.136,
+     "goodwill": 223.204,
+     "intangibles": 59.832,
+     "other": 1.601
+    },
+    "lease": 18.686
+   }
+  ],
+  "missing": [
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "midterm": {
+  "sub": "power_infra",
+  "etf": "NASDAQ:GRID",
+  "note": "매출 전부가 미국·캐나다. 고객의 3분의 2가 유틸리티·공공 기관이라 전력망·에너지 효율 예산에 노출된다. 정책 채널 노출은 업종 기본값"
+ },
+ "sector_kpis": {
+  "lens": "industrials",
+  "as_of": "3Q26",
+  "kpis": [
+   {
+    "q": 1,
+    "name": "고정가 계약 잔여 이행의무",
+    "value": 492.6,
+    "unit": "$M",
+    "peer": null,
+    "period": "2026-10-02",
+    "source": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926123492/wldn-20261002x10q.htm"
+   },
+   {
+    "q": 1,
+    "name": "잔여 이행의무 ÷ 월평균 계약매출",
+    "value": 7.6,
+    "unit": "개월",
+    "peer": null,
+    "period": "TTM",
+    "source": "Chiip 계산 — $492.6M ÷ TTM 월평균 $64.5M(시간·자재 계약 제외)"
+   },
+   {
+    "q": 1,
+    "name": "수주 ÷ 매출(book-to-bill)",
+    "value": null,
+    "unit": "배",
+    "peer": null,
+    "period": "3Q26",
+    "source": "회사 미공시"
+   },
+   {
+    "q": 2,
+    "name": "12개월 안 인식 비중",
+    "value": 68,
+    "unit": "%",
+    "peer": null,
+    "period": "2026-10-02",
+    "source": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926123492/wldn-20261002x10q.htm"
+   },
+   {
+    "q": 2,
+    "name": "최대 고객 매출 비중(LADWP)",
+    "value": 10.2,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926123492/wldn-20261002x10q.htm"
+   },
+   {
+    "q": 3,
+    "name": "유기 순매출 성장",
+    "value": 12,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/1370450/000110465926123346/wldn-20261105x8k.htm"
+   },
+   {
+    "q": 5,
+    "name": "조정 EBITDA ÷ 순매출",
+    "value": 25.2,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26",
+    "source": "Chiip 계산 — $28.3M ÷ $112.2M(3Q 8-K)"
+   },
+   {
+    "q": 6,
+    "name": "반복 고객 일 비중",
+    "value": 80,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26 콜",
+    "source": "회사 발언 '80% 이상'(3Q 콜) — 계약상 반복 매출은 아니다"
+   },
+   {
+    "q": 7,
+    "name": "TTM 계약매출 성장",
+    "value": 18.8,
+    "unit": "%",
+    "peer": null,
+    "period": "TTM 3Q26",
+    "source": "Chiip 계산 — 10-Q 분기 합"
+   }
+  ],
+  "edge_struct": {
+   "score": 5.5,
+   "why": "유기 순매출 +12%와 조정 EBITDA율 25%는 엔지니어링 서비스 동종보다 높지만, 프로포마 ROIC가 5.9%로 자본비용 아래이고 성장의 큰 몫을 인수로 샀다"
+  },
+  "kill": "2027-02 말 정식 가이던스의 조정 EBITDA가 $140M 아래이거나 유기 순매출 성장이 2개 분기 연속 한 자릿수"
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "컨센서스 매출 경로가 FY2026 $0.82B → FY2028 $1.14B(연 17%)이고 회사가 2027년 계약매출 약 $1B를 예비 목표로 냈다 — 다만 그중 Mantis 인수분이 계약매출 약 $120M이다",
+    "evidence": "3Q26 실적 8-K https://www.sec.gov/Archives/edgar/data/1370450/000110465926123346/wldn-20261105x8k.htm"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "Mantis 차입을 넣은 프로포마 ROIC가 5.9%로 자기자본비용 11%보다 낮다. 재수주 실적(NYPA 10년 IDIQ)은 있지만 해자 판정은 모두 '보통' 이하다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1370450/000110465926123492/wldn-20261002x10q.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "설비 재투자율은 0%에 가깝고 성장 자본은 인수에 쓴다 — 1년 안에 Burton·KCS·Mantis($285M 전액 차입)를 샀고 Mantis 순매출이 회사 전달치 $120M에서 약 $75M으로 다시 잡혔다. 반대 근거: 인수가는 EBITDA 약 10.8배로 동종 배수보다 낮다",
+    "evidence": "Mantis 종결 8-K https://www.sec.gov/Archives/edgar/data/1370450/000110465926123327/wldn-20261030x8k.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "최근 12개월 Form 4 장내 매수 0건·매도 10건 $12.5M(사전 계획 표시 0건)이다. 반대 근거: 매도는 옵션 행사와 묶인 거래이고 2023년 말 회장·CEO를 분리했다",
+    "evidence": "Form 4 35건·2026 위임장 https://www.sec.gov/Archives/edgar/data/1370450/000110465926048621/wldn-20260617xdef14a.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "2년 뒤 EPS 추정이 다음 12개월보다 +20% 높고, FY2026 가이던스를 두 분기 연속 올렸다. 반대 근거: 2027년 EPS는 179D 공제 종료와 인수 이자로 +4~12%에 그친다",
+    "evidence": "3Q26 실적 8-K https://www.sec.gov/Archives/edgar/data/1370450/000110465926123346/wldn-20261105x8k.htm"
+   },
+   "mispricing": {
+    "verdict": "unknown",
+    "why": "5년 5배에는 연 38% 성장이 필요한데 매출 경로는 연 17%다 — 배수가 동종(13.8배)으로 돌아와도 약 1.3배라 5배 경로를 판정할 재료가 없다",
+    "evidence": ""
+   }
+  },
+  "dissent": {
+   "view": "moat_returns",
+   "why": "인수로 투하자본이 $414M에서 $684M으로 늘어 Mantis 이익이 4개 분기 온전히 잡히기 전에는 ROIC가 자본비용을 넘는지 확인할 수 없다"
+  },
+  "hold": {
+   "kpis": [
+    "유기 순매출 성장(3Q +12%)",
+    "조정 EBITDA ÷ 순매출(3Q 25.2%)",
+    "순차입 ÷ 조정 EBITDA(프로포마 약 2.7배)"
+   ],
+   "rule": "가격만 빠지고 유기 성장 두 자릿수·EBITDA율 25% 안팎이 유지되면 논리는 살아 있다. 순차입이 2027년 상반기에 줄지 않으면 다시 본다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "기준 지표는 EPS가 아니라 EBITDA",
+    "claim": "2027년 EPS 정체는 세율이 0%에서 정상으로 가는 한 번의 계단과 인수 이자 때문이고, 영업 체력은 늘고 있다",
+    "evidence": "3Q 순매출 $112.2M(+18%, 유기 +12%)·조정 EBITDA $28.3M(+22%), 2027 예비 목표 조정 EBITDA $140M 이상(FY2026 가이던스 중간 $110M 대비 +27% 이상)",
+    "variant": "시장은 Fwd 1Y EV/EBITDA 10.8배(동종 중앙 13.8배)를 준다 — EBITDA가 늘어도 세금·이자 뒤 주주 몫으로 오지 않는다는 가정이다. 저는 계단이 한 번뿐이라고 본다(자체추론)",
+    "proof": "2027-02 말 정식 가이던스의 조정 EBITDA $140M 이상과 조정 EPS 수준",
+    "source": "3Q26 실적 8-K·3Q 콜"
+   },
+   {
+    "title": "Mantis는 숫자가 한 번 깎였다",
+    "claim": "인수 논리는 4Q 실적의 Mantis 기여로만 증명된다",
+    "evidence": "인수가 $285M 전액 차입, 순매출이 회사 전달치 $120M에서 약 $75M으로 재분류, EBITDA율 약 35%(회사), 순차입 $40M → 프로포마 $293M",
+    "variant": "시장 할인의 절반은 이 재분류에서 왔다고 본다. 계약매출 $120M은 그대로라 이익 기여는 같을 수 있다 — 확인 전에는 가설이다",
+    "proof": "4Q26 실적의 Mantis 순매출·조정 EBITDA(2027-02 말), 1Q27 순차입",
+    "source": "3Q 콜·Mantis 종결 8-K(2026-10-30)"
+   },
+   {
+    "title": "고객의 3분의 2는 데이터센터와 무관하다",
+    "claim": "데이터센터 정치 역풍이 닿는 곳은 상업 고객 약 3분의 1이고, 나머지는 유틸리티·공공 다년 프로그램이다",
+    "evidence": "고정가 계약 잔여 이행의무 $492.6M(12개월 안 68%), NYPA 10년 IDIQ 재수주, LADWP 3Q 매출의 10.2%",
+    "variant": "선거 뒤 전력 인프라 업종 전체가 함께 빠졌지만 이 회사 매출의 다수는 규제 기관이 승인한 효율 예산에서 나온다",
+    "proof": "643MW 착수 통지의 정식 계약 전환(2027 상반기), 4Q 상업 수주 발표",
+    "source": "3Q26 10-Q·3Q 콜"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-09-22",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "Mantis $285M 전액 차입 인수 발표",
+    "reaction": "원인 구간 — 6/17~7/31 −26% 뒤 추가 약세"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "3Q26 실적 — 가이던스 상향·2027 예비 목표, 조정 EPS $1.20 제자리·Mantis 순매출 하향",
+    "reaction": "−6.5%"
+   },
+   {
+    "date": "2026-11-24",
+    "status": "완료",
+    "kind": "생성",
+    "event": "장중 저점 $63.93 뒤 반등(회사 사건 없음)",
+    "reaction": "12/4 종가까지 +9.4%(11/24 종가 $67.57 → $73.94)"
+   },
+   {
+    "date": "2027-02 말(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·2027 정식 가이던스·FY2026 10-K",
+    "check": "조정 EBITDA $140M 이상, Mantis 순매출 분기 약 $19M, 유기 순매출 두 자릿수",
+    "then": "모두 충족이면 기본 시나리오, EBITDA $140M 미만이면 약세"
+   },
+   {
+    "date": "2027 상반기(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "643MW 에너지 인프라 착수 통지의 정식 계약 전환",
+    "check": "계약 금액 공시 여부",
+    "then": "전환되면 상업 고객 논리가 강해지고, 취소·지연이면 약세 논리(데이터센터 역풍)에 무게"
+   },
+   {
+    "date": "2027-05(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "1Q27 실적",
+    "check": "순차입이 프로포마 $293M에서 줄기 시작하는지",
+    "then": "줄면 2027년 3분기 2배 미만 목표가 보이고, 늘면 할인 유지"
+   }
+  ],
+  "trade": {
+   "watch": "11/6 실적 다음 날 저점 $61.51과 11/24 저점 $63.93이 겹치는 구간 — 실적 충격을 두 번 받아낸 가격대다",
+   "confirm": "2월 말 정식 가이던스의 조정 EBITDA $140M 이상과 4Q Mantis 기여가 회사 전달치와 맞는 것",
+   "invalid": "2027 조정 EBITDA 가이던스가 $140M 아래이거나 추가 차입 인수가 나온다",
+   "trim": "배수가 동종 중앙(13.8배) 근처까지 돌아오면 할인 해소 논리가 끝난다",
+   "style": "하루 평균 거래량이 약 21만 주로 얇고 공매도가 유통주식의 11.9%라 실적일 전후 변동이 크다(지난 네 번 실적 다음 날 −25.5%·+18.7%·+17.0%·−6.5%)"
+  }
  }
 }
