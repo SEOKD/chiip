@@ -21,6 +21,12 @@
   속도 제한 원천마다 분당·시간당 상한(config market_data.rate) — 넘으면 짧게 기다리거나(≤15초) 다음 원천으로. 429는 하루 전체가 아니라 cooldown_min만 막는다
            (2026-12-05 Tiingo가 63/900건에서 시간당 50건 한도로 429 → 그날 전체를 막던 문제).
   일봉 캐시 radar/state/bars/<심볼>.json — 마지막 거래일까지 있으면 호출 없이 돌려주고, 없으면 빈 날짜만 받아 붙인다.
+2026-12-05 추가(마스터 "Alpaca·J-Quants·Marketstack·Nasdaq Data Link 넣었다 · robots.txt가 허용한 사이트 5곳도 파이프라인으로 연결하라"):
+  Alpaca 스냅숏(미국, 여러 종목 1회 — 키 ID+시크릿 둘 다 있어야, 시크릿 대기) · J-Quants v2 일봉(일본, x-api-key, 무료 플랜은 지연 — 이력용) ·
+  Marketstack eod(월 100회라 하루 3회, 해외 최후) · companiesmarketcap 순위 CSV(`mcap <분류 경로>`, 하루 1회 캐시 — 약관이 비편집 재배포만 막아 내부 참고용)
+  Nasdaq Data Link 무료 키로는 현재 주가 데이터셋이 없다(WIKI는 2018년 종료) — 주가 원천에서 뺀다.
+  약관 점검(2026-12-05): nasdaq.com 약관이 자동 수집 명시 금지 → api.nasdaq.com 제외. kabutan·minkabu는 약관 페이지부터 봇에 403(사실상 차단) → 제외.
+  stockanalysis.com 약관 원문 못 찾음 → 확인 전 제외. Cboe 약관은 '개인 비상업 열람·사본 1부'만 → 업무 사용 여부는 마스터 판단 대기.
 """
 import json
 import re
@@ -28,6 +34,7 @@ import sys
 import time
 import urllib.error
 import urllib.parse
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -38,9 +45,11 @@ STATE = "market_data"
 DEFAULT = {"quote": ["tiingo", "twelvedata", "eodhd"], "history": ["tiingo", "twelvedata", "eodhd"],
            "daily_cap": {"tiingo": 900, "twelvedata": 700, "eodhd": 15}}
 KEYS = {"tiingo": "TIINGO_API_KEY", "twelvedata": "TWELVEDATA_API_KEY", "eodhd": "EODHD_API_KEY",
-        "finnhub": "FINNHUB_API_KEY", "fmp": "FMP_API_KEY", "polygon": "POLYGON_API_KEY", "datagokr": "DATA_GO_KR_KEY", "twse": None}
-RATE = {"finnhub": {"min": 55}, "fmp": {"min": 20}, "polygon": {"min": 4}, "tiingo": {"hour": 45}, "twelvedata": {"min": 7}, "datagokr": {"min": 30}}
-COOL = {"tiingo": 65, "twelvedata": 2, "finnhub": 2, "polygon": 2, "fmp": 24 * 60, "eodhd": 24 * 60, "datagokr": 60, "twse": 60}
+        "finnhub": "FINNHUB_API_KEY", "fmp": "FMP_API_KEY", "polygon": "POLYGON_API_KEY", "datagokr": "DATA_GO_KR_KEY", "twse": None,
+        "alpaca": "ALPACA_SECRET_KEY", "jquants": "JQUANTS_REFRESH_TOKEN", "marketstack": "MARKETSTACK_API_KEY"}
+JP_EX = {"TSE", "TYO", "JP", "T"}
+RATE = {"alpaca": {"min": 150}, "jquants": {"min": 20}, "finnhub": {"min": 55}, "fmp": {"min": 20}, "polygon": {"min": 4}, "tiingo": {"hour": 45}, "twelvedata": {"min": 7}, "datagokr": {"min": 30}}
+COOL = {"tiingo": 65, "twelvedata": 2, "finnhub": 2, "polygon": 2, "fmp": 10, "eodhd": 24 * 60, "datagokr": 60, "twse": 60}
 KR_EX = {"KRX", "KS", "KQ", "KO", "KOSPI", "KOSDAQ"}
 TW_EX = {"TWSE", "TW", "TPEX", "TWO"}
 BARS = common.ROOT / "radar" / "state" / "bars"
@@ -59,7 +68,7 @@ def split(sym):
     if ":" in s:
         ex, t = s.split(":", 1)
         return ex.upper(), t
-    m = re.match(r"^(.+?)\.(LSE|XETRA|TSE|KO|KQ|KS|TW|TWO|HK|PA|SW)$", s)
+    m = re.match(r"^(.+?)\.(LSE|XETRA|TSE|T|KO|KQ|KS|TW|TWO|HK|PA|SW)$", s)
     return (m.group(2), m.group(1)) if m else ("", s)
 
 
@@ -292,7 +301,43 @@ def twse_quote(key, syms, get=_get):
     return out, calls
 
 
-QUOTE = {"tiingo": tiingo_quote, "twelvedata": twelvedata_quote, "eodhd": eodhd_quote,
+def alpaca_quote(key, syms, get=None):
+    """Alpaca 스냅숏 — 키 ID(ALPACA_API_KEY)+시크릿(ALPACA_SECRET_KEY), 여러 종목 1회"""
+    us = [x for x in syms if is_us(x)]
+    if not us or not _pace("alpaca"):
+        return {}, 0
+    env = common.load_env()
+    tick = {split(x)[1].upper(): x for x in us}
+    req = urllib.request.Request("https://data.alpaca.markets/v2/stocks/snapshots?feed=iex&symbols=" + ",".join(tick),
+                                 headers={"APCA-API-KEY-ID": env.get("ALPACA_API_KEY", ""), "APCA-API-SECRET-KEY": key, "User-Agent": "ChiipResearch/1.0"})
+    d = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
+    out = {}
+    for t, r in (d or {}).items():
+        s = tick.get(t)
+        last = ((r or {}).get("latestTrade") or {}).get("p")
+        prev = ((r or {}).get("prevDailyBar") or {}).get("c")
+        if s and last:
+            out[s] = {"price": last, "change_pct": round((last / prev - 1) * 100, 3) if prev else None, "volume": ((r.get("dailyBar") or {}).get("v")),
+                      "avg_volume": None, "at": (r.get("latestTrade") or {}).get("t"), "src": "Alpaca(IEX)"}
+    return out, 1
+
+
+def marketstack_quote(key, syms, get=_get):
+    """해외 최후 — 월 100회라 하루 3회(daily_cap)"""
+    codes = {}
+    for x in syms:
+        ex, t = split(x)
+        codes[(t if ex in US_EX else f"{t}.{ {'TSE': 'XTKS', 'T': 'XTKS', 'LSE': 'XLON', 'XETRA': 'XETRA', 'HK': 'XHKG', 'HKEX': 'XHKG', 'PA': 'XPAR'}.get(ex, ex)}")] = x
+    d = get(f"https://api.marketstack.com/v2/eod/latest?access_key={key}&symbols={','.join(codes)}")
+    out = {}
+    for r in (d or {}).get("data") or []:
+        s = codes.get(r.get("symbol"))
+        if s and r.get("close"):
+            out[s] = {"price": r["close"], "change_pct": None, "volume": r.get("volume"), "avg_volume": None, "at": str(r.get("date"))[:10], "src": "Marketstack(종가)"}
+    return out, 1
+
+
+QUOTE = {"alpaca": alpaca_quote, "marketstack": marketstack_quote, "tiingo": tiingo_quote, "twelvedata": twelvedata_quote, "eodhd": eodhd_quote,
          "finnhub": finnhub_quote, "fmp": fmp_quote, "datagokr": datagokr_quote, "twse": twse_quote}
 
 
@@ -353,7 +398,47 @@ def datagokr_history(key, sym, start, get=_get):
                     "low": float(r["lopr"]), "close": float(r["clpr"]), "volume": float(r.get("trqu") or 0)} for r in rows), key=lambda r: r["date"])
 
 
-HISTORY = {"tiingo": tiingo_history, "twelvedata": twelvedata_history, "eodhd": eodhd_history,
+def jquants_history(key, sym, start, get=None):
+    """J-Quants v2 일봉(x-api-key) — 무료 플랜은 지연 데이터라 이력 보충용"""
+    ex, t = split(sym)
+    if ex not in JP_EX or not t[:4].isdigit():
+        return None
+    if not _pace("jquants"):
+        raise RuntimeError("분당 상한")
+    req = urllib.request.Request(f"https://api.jquants.com/v2/equities/bars/daily?code={t[:4]}",
+                                 headers={"x-api-key": key, "User-Agent": "ChiipResearch/1.0"})
+    d = json.loads(urllib.request.urlopen(req, timeout=30).read().decode("utf-8"))
+    return sorted(({"date": r["Date"], "open": r.get("AdjO"), "high": r.get("AdjH"), "low": r.get("AdjL"), "close": r.get("AdjC"), "volume": r.get("AdjVo")}
+                   for r in (d or {}).get("data") or [] if r.get("AdjC") is not None and r["Date"] >= start), key=lambda r: r["date"])
+    # 무료 플랜은 약 12주 지연 — 최근 구간을 물으면 빈 목록(지난 날짜를 현재처럼 돌려주지 않는다)
+
+
+def marketstack_history(key, sym, start, get=_get):
+    ex, t = split(sym)
+    code = t if ex in US_EX else f"{t}.{ {'TSE': 'XTKS', 'T': 'XTKS', 'LSE': 'XLON', 'XETRA': 'XETRA', 'HK': 'XHKG', 'HKEX': 'XHKG', 'PA': 'XPAR'}.get(ex, ex)}"
+    d = get(f"https://api.marketstack.com/v2/eod?access_key={key}&symbols={code}&date_from={start}&limit=1000")
+    return sorted(({"date": str(r["date"])[:10], "open": r.get("adj_open") or r.get("open"), "high": r.get("adj_high") or r.get("high"),
+                    "low": r.get("adj_low") or r.get("low"), "close": r.get("adj_close") or r.get("close"), "volume": r.get("volume")}
+                   for r in (d or {}).get("data") or []), key=lambda r: r["date"])
+
+
+def mcap(path, get=None):
+    """companiesmarketcap 순위 CSV(전 세계 시가총액·USD 가격) — 하루 1회 캐시. 약관상 비편집 재배포 금지 → 내부 참고만, 피드에 표를 옮기지 않는다"""
+    path = path.strip("/")
+    st = common.load_state("mcap_cache", {})
+    if (st.get(path) or {}).get("day") == _day():
+        return st[path]["rows"]
+    import csv
+    import io
+    raw = common.http_get(f"https://companiesmarketcap.com/{path}/?download=csv", timeout=30).decode("utf-8")
+    rows = [{"rank": int(r["Rank"]), "name": r["Name"], "symbol": r["Symbol"], "mcap_usd": float(r["marketcap"] or 0),
+             "price_usd": float(r["price (USD)"] or 0), "country": r["country"]} for r in csv.DictReader(io.StringIO(raw)) if r.get("Rank")]
+    st[path] = {"day": _day(), "rows": rows}
+    common.save_state("mcap_cache", st)
+    return rows
+
+
+HISTORY = {"jquants": jquants_history, "marketstack": marketstack_history, "tiingo": tiingo_history, "twelvedata": twelvedata_history, "eodhd": eodhd_history,
            "polygon": polygon_history, "fmp": fmp_history, "datagokr": datagokr_history}
 
 
@@ -522,6 +607,10 @@ def main(argv):
         _miss([s for s in argv[1:] if s not in q])
         print(json.dumps({"quotes": q, "missing": [s for s in argv[1:] if s not in q], "why": why}, ensure_ascii=False, indent=1))
         return 0 if q else 2
+    if argv[0] == "mcap":
+        rows = mcap(argv[1] if len(argv) > 1 else "semiconductors/largest-semiconductor-companies-by-market-cap")
+        print(json.dumps(rows[: int(argv[2]) if len(argv) > 2 else 50], ensure_ascii=False))
+        return 0 if rows else 2
     if argv[0] == "history":
         rows, src, why = history(argv[1], int(argv[2]) if len(argv) > 2 else 60)
         if not rows:

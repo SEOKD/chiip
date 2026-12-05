@@ -91,9 +91,10 @@ market_data:
   # 2026-12-05 마스터 지시 "주가를 파악하는 파이프라인을 더 찾자 … TradingView, easycomics, Fiscal.ai 일일 한도를 넘기지 않을 수 있을 것 같다" · "대만 TWSE·TPEx OpenAPI는 키 없이 URL로"
   # 미국 시세 Finnhub(60/분) → FMP → Tiingo IEX → Twelve Data / 대만 TWSE·TPEx(키 없음, 하루 1회 전 종목) / 한국 금융위 주식시세정보 / 해외 최후 EODHD
   # 일봉은 radar/state/bars 캐시 → Polygon(5/분) → FMP → Tiingo → Twelve Data → 금융위 → EODHD
-  quote: [finnhub, fmp, tiingo, twelvedata, twse, datagokr, eodhd]
-  history: [polygon, fmp, tiingo, twelvedata, datagokr, eodhd]
-  daily_cap: {tiingo: 900, twelvedata: 700, eodhd: 15, finnhub: 20000, fmp: 230, polygon: 5000, datagokr: 9000, twse: 20}
+  # 2026-12-05 추가: Alpaca(미국 여러 종목 1회, 시크릿 대기) 맨 앞 · J-Quants(일본 일봉, 지연) · Marketstack(월 100회 → 하루 3회, 최후)
+  quote: [alpaca, finnhub, fmp, tiingo, twelvedata, twse, datagokr, eodhd, marketstack]
+  history: [polygon, fmp, tiingo, twelvedata, datagokr, jquants, eodhd, marketstack]
+  daily_cap: {tiingo: 900, twelvedata: 700, eodhd: 15, finnhub: 20000, fmp: 230, polygon: 5000, datagokr: 9000, twse: 20, alpaca: 5000, jquants: 500, marketstack: 3}
   # 분당·시간당 속도(무료 한도보다 아래). 넘으면 ≤15초는 기다리고 아니면 다음 원천 — 429는 원천별 짧은 냉각만(radar/market_data.py COOL)
   rate: {finnhub: {min: 55}, fmp: {min: 20}, polygon: {min: 4}, tiingo: {hour: 45}, twelvedata: {min: 7}, datagokr: {min: 30}}
 connector_fallback:
