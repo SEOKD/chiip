@@ -101,6 +101,11 @@ def produced(tid, slot, now):
     return None
 
 
+# 1시간 안에 다음 회차가 도는 작업은 재실행·'재실행 거부' 알림을 내지 않는다 — 다음 회차가 이어받는다
+# (2026-12-06 마스터 지시 "[Chiip Ops] 재실행 거부 — 앱에서 지금 실행 필요: chiip-pulse-weekend (05:00 KST 회차) … 문제를 해결하라")
+NEXT_ROUND = {"chiip-pulse", "chiip-pulse-weekend", "chiip-tenbagger"}
+
+
 def judge(doc, state=None):
     state = state if state is not None else (json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {})
     now = _dt(doc["now"]) if doc.get("now") else datetime.now(KST)
@@ -142,6 +147,9 @@ def judge(doc, state=None):
                 out.setdefault("limit_hold", []).append(tid)
                 continue
 
+        if tid in NEXT_ROUND:
+            out.setdefault("next_round", []).append(tid)   # 알림 없음
+            continue
         key = slot.isoformat()
         if (state.get(tid) or {}).get("slot") == key:
             out["skipped"].append(tid)   # 이 회차는 이미 재실행했다
