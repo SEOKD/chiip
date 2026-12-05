@@ -99,9 +99,19 @@ def conf_key(name, host, d):
 def _ids():
     try:
         import transcript_watch
-        return transcript_watch._ids()
+        out = dict(transcript_watch._ids())
     except Exception:
-        return {}
+        out = {}
+    # 발굴 명부(마스터 TradingView 와치리스트·테마 universe)의 미국 종목도 추적한다 —
+    # 2026-12-05 마스터 지시 "퀀티뉴엄 UBS Conference 콜은 왜 Pulse로 다루지 않았나": QNT가 실적 감시 목록에 없어 '일정만'이었다
+    try:
+        import re
+        txt = (common.ROOT / "config" / "discovery.yaml").read_text(encoding="utf-8")
+        for m in re.finditer(r'\{"id": "([^"]+)"[^{}]*?"market": "us", "code": "([A-Z.\-]+)"', txt):
+            out.setdefault(m.group(2), m.group(1))
+    except Exception:
+        pass
+    return out
 
 
 def _tier(cid):
@@ -212,8 +222,14 @@ def scan_inbox(st, ids, c, now, days=4):
 def roll(st, now, c=None):
     """예정 → 행사 뒤 대기 → 기한 만료, 오래된 기록 정리"""
     c = c or cfg()
+    ids = None
     for r in st.get("events", {}).values():
         t = datetime.fromisoformat(r["utc"])
+        if r["status"] == "listed":   # 감시 대응표가 넓어지면(발굴 명부 등) 이미 '일정만'인 건도 추적으로 올린다(2026-12-05)
+            ids = _ids() if ids is None else ids
+            cid = ids.get(r["key"]) or ids.get(r["ticker"])
+            if cid:
+                r.update(id=cid, tracked=True, status="scheduled")
         if r["status"] == "scheduled" and t + timedelta(hours=1) <= now:
             r["status"] = "wait"
         if r["status"] == "wait" and t + timedelta(days=c.get("wait_days", 14)) < now:

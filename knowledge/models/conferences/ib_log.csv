@@ -15,3 +15,7 @@ done_at,id,ticker,date,host,conf,event_id,note,feed
 2026-12-05T00:53+09:00,co-mastec,MTZ,2026-12-01,UBS,UBS Global Industrials and Transportation Conference 2026,812446,knowledge/models/conferences/notes\co-mastec\2026-12-01_UBS.md,Y
 2026-12-05T00:53+09:00,co-teradyne,TER,2026-12-01,UBS,30th Annual UBS Global Technology and AI Conference,798446,knowledge/models/conferences/notes\co-teradyne\2026-11-30_UBS.md,Y
 2026-12-05T00:53+09:00,co-ttm,TTMI,2026-12-02,Bank of America,BofA Securities Leveraged Finance Conference,821823,knowledge/models/conferences/notes\co-ttm\2026-12-01_BofA.md,Y
+2026-12-05T07:14+09:00,co-nvent,NVT,2026-12-01,UBS,UBS Global Industrials and Transportation Conference 2026,808359,knowledge/models/conferences/notes/co-nvent/2026-12-01_UBS.md,Y
+2026-12-05T08:28+09:00,co-caci,CACI,2026-12-01,UBS,UBS Global Industrials and Transportation Conference 2026,809553,knowledge/models/conferences/notes/co-caci/2026-12-01_UBS.md,
+2026-12-05T08:29+09:00,us-flex,FLEX,2026-12-02,Goldman Sachs,Goldman Sachs Industrials and Materials Conference 2026,821534,knowledge/models/conferences/notes/us-flex/2026-12-02_GS.md,
+2026-12-05T09:25+09:00,us-qnt,QNT,2026-12-02,UBS,UBS 30th Annual Global Technology and AI Conference,821824,knowledge/models/conferences/notes/us-qnt/2026-12-02_UBS.md,Y
