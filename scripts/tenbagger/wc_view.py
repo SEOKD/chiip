@@ -34,6 +34,21 @@ def _days(bal, flow):
     return bal / flow * DAYS if bal is not None and flow else None
 
 
+def fill_cogs(H, dp):
+    """assets.hist에 매출원가가 비면 quarters_hist에서 채운다 — 같은 분기 끝 날짜, 단위는 두 매출의 비율로 맞춘다
+    (2026-12-05 MLI: hist cogs가 비어 재고·매입채무 일수와 현금전환주기가 없어 운전자본 절이 빠지고 옛 재고 그림이 나갔다. 59곳 중 9곳 같은 형태)"""
+    if all(x.get("cogs") is not None for x in H):
+        return H
+    qh = {str(r.get("period"))[:10]: r for r in ((dp.get("quarters_hist") or {}).get("q") or []) if r.get("rev")}
+    out = []
+    for x in H:
+        r = qh.get(str(x.get("end"))[:10])
+        if x.get("cogs") is None and r and r.get("cogs") is not None and x.get("rev"):
+            x = {**x, "cogs": r["cogs"] * x["rev"] / r["rev"] if r["cogs"] is not None else None, "cogs_from": "quarters_hist"}
+        out.append(x)
+    return out
+
+
 def rows(dp):
     """분기별 운전자본 지표 — 실적 분기 뒤에 추정 분기(est)를 잇는다. 재료가 모자라면 []"""
     a = (dp or {}).get("assets") or {}
@@ -45,6 +60,7 @@ def rows(dp):
     except Exception:   # 추정 재료가 모자라도 실적 분기는 그린다
         F, drv = [], None
     amort_q = (drv or {}).get("amort_q") or 0.0
+    H = fill_cogs(H, dp)
     seq = [dict(x) for x in H] + [dict(x, ebit=(x["ebita"] - amort_q) if x.get("ebita") is not None else None) for x in F]
     out = []
     for i, x in enumerate(seq):
@@ -79,7 +95,7 @@ def efficiency(r, M):
     if dn > 0 and dr > 0:
         s = f"최근 1년 운전자본에 {M(dn)}를 더 묶어 TTM 매출이 {M(dr)} 늘었다 — 매출 1달러를 늘리는 데 운전자본 {dn / dr:.2f}달러"
         if de is not None and de > 0:
-            s += f", 운전자본 1달러당 영업이익 {de / dn:.2f}달러. 늘어난 영업이익({M(de)})의 {dn / de * 100:.0f}%가 현금이 되지 못하고 운전자본에 묶였다"
+            s += f", 운전자본 1달러당 영업이익 {de / dn:.2f}달러. " + (f"늘어난 영업이익({M(de)})의 {dn / de * 100:.0f}%가 현금이 되지 못하고 운전자본에 묶였다" if dn <= de else f"운전자본 증가가 늘어난 영업이익({M(de)})보다 {dn / de:.1f}배 커 성장분 이익이 모두 운전자본에 묶이고도 모자랐다")
         elif de is not None:
             s += f"인데 영업이익은 {M(de)}로 줄었다 — 운전자본을 넣고도 이익이 따라오지 않았다"
         return s
@@ -102,19 +118,25 @@ def section(dp):
     R = rows(dp)
     act = [r for r in R if not r["est"]]
     est = [r for r in R if r["est"]]
-    if len(act) < 5 or act[-1]["ccc"] is None:
+    if len(act) < 5 or act[-1]["nwc"] is None or act[-1]["int"] is None or abs(act[-1]["int"]) > 2:   # 매출이 거의 없는 회사(집약도 ±200% 초과)는 뜻이 없다   # CCC가 없어도(매입채무 미분리·원가 미공시) 집약도·성장 효율은 낸다(2026-12-05)
         return None
     cur = (dp.get("currency_symbol") or "$").strip() if dp.get("currency_symbol") else "$"
     unit = str((dp.get("assets") or {}).get("unit", "$M")).replace("$", "").strip() or "M"
     M = lambda v: arv._m(v, cur, unit)
     now, yago = act[-1], act[-5]
-    head = [f"**현금전환주기 {now['ccc']:.0f}일({now['q']}) — 1년 전 {yago['ccc']:.0f}일에서 {now['ccc'] - yago['ccc']:+.0f}일**" if yago["ccc"] is not None
-            else f"**현금전환주기 {now['ccc']:.0f}일({now['q']})**"]
-    head[0] += (f"(매출채권 {now['dso']:.0f}일" + (f" + 재고 {now['dio']:.0f}일" if now["dio"] is not None else "") + f" − 매입채무 {now['dpo']:.0f}일)")
+    if now["ccc"] is not None:
+        head = [f"**현금전환주기 {now['ccc']:.0f}일({now['q']}) — 1년 전 {yago['ccc']:.0f}일에서 {now['ccc'] - yago['ccc']:+.0f}일**" if yago["ccc"] is not None
+                else f"**현금전환주기 {now['ccc']:.0f}일({now['q']})**"]
+        head[0] += (f"(매출채권 {now['dso']:.0f}일" + (f" + 재고 {now['dio']:.0f}일" if now["dio"] is not None else "") + f" − 매입채무 {now['dpo']:.0f}일)")
+    else:
+        why = "매출원가 자료가 없어" if now["dio"] is None and now["dpo"] is None else "매입채무를 따로 공시하지 않아(미지급비용에 합산)"
+        bits = [f"매출채권 {now['dso']:.0f}일" if now["dso"] is not None else None, f"재고 {now['dio']:.0f}일" if now["dio"] is not None else None]
+        head = [f"**순운전자본 {M(now['nwc'])}({now['q']}), TTM 매출의 {now['int'] * 100:.1f}%**" + (f"(1년 전 {yago['int'] * 100:.1f}%)" if yago["int"] is not None else "")
+                + f" — 현금전환주기는 {why} 계산하지 않는다" + (f"({' · '.join(b for b in bits if b)})" if any(bits) else "")]
     drv = _driver(now, yago)
     if drv and abs(drv[1]) >= 1:
         head.append(f"가장 크게 움직인 항목은 {drv[0]}({drv[2]:+.0f}일)")
-    if now["int"] is not None:
+    if now["int"] is not None and now["ccc"] is not None:
         head.append(f"순운전자본 {M(now['nwc'])}는 TTM 매출의 {now['int'] * 100:.1f}%" + (f"(1년 전 {yago['int'] * 100:.1f}%)" if yago["int"] is not None else ""))
     e = efficiency(now, M)
     if e:
