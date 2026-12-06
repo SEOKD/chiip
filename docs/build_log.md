@@ -186,3 +186,4 @@
 - `radar/ib_conf.py` + `config/ib_conf.yaml` + `scripts/fiscal/templates/ib_conf_calendar.js`: 일정(--cal-code/--cal-put, 레이더 수집함 참가 예고·'Presents at' 합침) → `knowledge/models/conferences/ib_calendar.json` · 감시 종목 전사 대기(행사 뒤 14일, --check/--put) · 노트 `knowledge/models/conferences/notes/` · --done · --alpha('알파 산정' 대기열) · 월요일 주간 일정(run_hourly) · 데이터 허브 원천 `ib_conf`(알파 산정·Analysis).
 - Pulse 1-1c(`docs/tasks/chiip-pulse.md`), 양식 `knowledge/methods/earnings_format.md` ⑥, 실적 주가 줄 `session.py --event … --tag 행사일`.
 - 첫 건: 샌디스크 UBS 12-02 피드 발송·노트·알파 재산정 대기. connector_watch 훅이 execute_code 자바스크립트 오류를 Fiscal 장애로 기록하던 것을 고쳤다.
+- 2026-12-06 Proviser 주간 리포트 점검(10건): 10건 모두 오류 확인, BKSY 11건·CRDO 14건 반영·Artifact 재게시·수정판 발송. 나머지 8건은 권한 분류기가 저장소 쓰기를 거부해 초안만(outputs/tenbagger/proviser_staged/20261206/, 마스터 결정 대기). 목표주가·등급 변동 없음. 반복 오류 R-20261206-01.
