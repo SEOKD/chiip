@@ -1,0 +1,52 @@
+{
+ "file": "product_1.jpg",
+ "kind": "product",
+ "name": "서버 네트워크 어댑터·스마트 NIC",
+ "prompt": "A printed circuit board network interface card with multiple optical ports, abstract. Generic unbranded product render of a server network adapter and FPGA SmartNIC, plain white background, isometric projection, neutral grayscale with a single accent color #2563EB, soft shadows, clean technical illustration style. No text, no letters, no numbers, no logos, no people. Not photorealistic.",
+ "prompt_ko": "서버 네트워크 어댑터·스마트 NIC — 제품·서비스 개념도",
+ "model": "gemini-3.1-flash-image",
+ "size": "1K",
+ "made_at": "2026-12-06T20:26+09:00",
+ "usd": 0.067,
+ "batch": false,
+ "hash": "ba19de73516bae6d",
+ "bom_as_of": null,
+ "bytes": 128369,
+ "convert": "Pillow 없음 — 원본 형식 저장(webp 변환·축소 안 함)",
+ "scope": "company",
+ "view": null,
+ "source": "Gemini API",
+ "check": {
+  "items": [
+   [
+    "메타·해시",
+    1
+   ],
+   [
+    "고정 캡션",
+    1
+   ],
+   [
+    "용량",
+    1
+   ],
+   [
+    "눈 검수(로고·글자·인물·사진 연출)",
+    1
+   ]
+  ],
+  "result": "pass",
+  "pending_visual": false
+ },
+ "approved": null,
+ "attempt": 1,
+ "prompt_extra": "",
+ "visual": {
+  "ok": true,
+  "reason": "",
+  "parts": null,
+  "order_ok": null,
+  "by": "Gemini 비전 자동 검수",
+  "note": "This is a clean isometric 3D render of a network interface card."
+ }
+}

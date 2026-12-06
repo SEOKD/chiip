@@ -82,3 +82,7 @@ time,stem,ticker,step,status,detail
 2026-12-05T16:13:20+09:00,20261205_IMAX,IMAX,github,ok,https://github.com/SEOKD/chiip/blob/04527e9c2759/outputs/tenbagger/reports/20261205_IMAX.md
 2026-12-05T16:13:26+09:00,20261205_IMAX,IMAX,artifact,ok,https://claude.ai/artifact/8ZJM11vS6JtXxcWpSFuYWu
 2026-12-05T16:13:27+09:00,20261205_IMAX,IMAX,telegram,ok,노션 포함
+2026-12-06T20:40:55+09:00,20261206_SILC,SILC,github,ok,https://github.com/SEOKD/chiip/blob/5d4d1fce12e7/outputs/tenbagger/reports/20261206_SILC.md
+2026-12-06T20:41:05+09:00,20261206_SILC,SILC,artifact,ok,https://claude.ai/artifact/K5VmNyQAxMN7RoCjrJwUAq
+2026-12-06T20:41:27+09:00,20261206_SILC,SILC,notion,ok,https://www.notion.so/42eb5d1e0998819dbf58fa2b6c2cc6f8
+2026-12-06T20:41:30+09:00,20261206_SILC,SILC,telegram,ok,노션 포함

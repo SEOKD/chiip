@@ -27,3 +27,4 @@ date,ticker,rating,rule_rating,price,upside,rr,dcf_up,vol,hyst,volz,ex3,ex6,ex12
 2026-11-03,STRL,Strong Buy,Strong Buy,335.45,0.5025,14.876,0.6969,0.8542,Strong Buy,Buy,,,
 2026-11-04,AESI,Neutral,Neutral,8.23,0.13,2.308,-0.7409,0.6566,Neutral,Neutral,,,
 2026-12-05,IMAX,Sell,Strong Sell,50.16,-0.3022,0.026,-0.6871,0.4284,Strong Sell,Sell,,,,0.015
+2026-12-06,SILC,Sell,Strong Sell,40.97,-0.7706,-0.622,-0.3239,0.9932,Strong Sell,Strong Sell,,,,0.015

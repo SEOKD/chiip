@@ -1,0 +1,28 @@
+{
+ "stem": "20261206_SILC",
+ "date": "2026-12-06",
+ "ticker": "SILC",
+ "company": "Silicom",
+ "github": {
+  "md": "https://github.com/SEOKD/chiip/blob/5d4d1fce12e7/outputs/tenbagger/reports/20261206_SILC.md",
+  "html": "https://github.com/SEOKD/chiip/blob/5d4d1fce12e7/outputs/tenbagger/reports/20261206_SILC.html",
+  "commit": "5d4d1fce12e721617413009de5e2653226f8d99b",
+  "at": "2026-12-06T20:40:55+09:00"
+ },
+ "artifact": {
+  "status": "ok",
+  "url": "https://claude.ai/artifact/K5VmNyQAxMN7RoCjrJwUAq",
+  "at": "2026-12-06T20:41:05+09:00"
+ },
+ "notion": {
+  "status": "ok",
+  "page": "https://www.notion.so/42eb5d1e0998819dbf58fa2b6c2cc6f8",
+  "stock_page": "https://www.notion.so/42eb5d1e0998810392d4f26fd0b49cc8",
+  "at": "2026-12-06T20:41:27+09:00"
+ },
+ "telegram": {
+  "sent": true,
+  "notion_ok": true,
+  "at": "2026-12-06T20:41:30+09:00"
+ }
+}

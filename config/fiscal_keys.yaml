@@ -82,6 +82,9 @@ keys:
   us-imax:
     checked: '2026-12-05'
     key: NYSE_IMAX
+  us-silc:
+    checked: '2026-12-06'
+    key: NASDAQ_SILC
   us-imsr:
     checked: '2026-11-24'
     key: NASDAQ_IMSR
