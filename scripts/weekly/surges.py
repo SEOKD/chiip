@@ -74,7 +74,8 @@ def md_lines(rows):
         return []
     L = ["", "## 급등 종목, 왜 올랐나", ""]
     for r in rows:
-        L += [f"### {r['market']} · {r['name']} +{round(r['pct'])}% — {r['kind']}", f"- 왜: {r['why']}", f"- 근거: {r['source']} (확인 경로: {' · '.join(r.get('routes') or [])})", f"- 다음 확인: {r['next']}", ""]
+        # 확인 경로(inbox·텔레그램·easyconomics)는 관문 검사에만 쓰고 보고서에는 싣지 않는다(2026-12-06 마스터 지시)
+        L += [f"### {r['market']} · {r['name']} +{round(r['pct'])}% — {r['kind']}", f"- 왜: {r['why']}", f"- 근거: {r['source']}", f"- 다음 확인: {r['next']}", ""]
     return L + [NOTE]
 
 
@@ -85,6 +86,6 @@ def html_section(rows):
     cards = "".join(
         f'<div class="card"><h3>{e(r["market"])} · {e(r["name"])} <span class="up">+{round(r["pct"])}%</span></h3>'
         f'<p class="k">{e(r["desc"])} · {"회사 사건" if r["kind"] in OWN else "회사 외 요인"}: {e(r["kind"])}</p>'
-        f'<dl><dt>왜</dt><dd>{e(r["why"])}</dd><dt>근거</dt><dd>{e(r["source"])}<br><small>확인 경로: {e(" · ".join(r.get("routes") or []))}</small></dd><dt>다음 확인</dt><dd>{e(r["next"])}</dd></dl></div>'
+        f'<dl><dt>왜</dt><dd>{e(r["why"])}</dd><dt>근거</dt><dd>{e(r["source"])}</dd><dt>다음 확인</dt><dd>{e(r["next"])}</dd></dl></div>'
         for r in rows)
     return f'<section><h2>급등 종목, 왜 올랐나</h2>{cards}<p class="note">{e(NOTE)}</p></section>'
