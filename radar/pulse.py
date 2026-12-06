@@ -888,6 +888,14 @@ def fetch_telegram(st):
     return out[:TOP["텔레그램"]]
 
 
+def _earnings_unsent():
+    try:
+        import transcript_watch
+        return transcript_watch.unsent(days=2)
+    except Exception as exc:
+        return [{"error": f"{type(exc).__name__}: {exc}"[:120]}]
+
+
 def run(now=None, peek=False):
     """peek=True면 판정만 하고 상태·자료 파일을 건드리지 않는다(결정론 문턱, ADR-013 H2)"""
     now = now or common.now_kst()
@@ -1068,6 +1076,7 @@ def run(now=None, peek=False):
     data = {"run_at": common.iso(now), "since": since, "counts": counts, "errors": errors,
             "sources": [{k: origin.apply(s, now).get(k) for k in keep} for s in picked],
             "sent_recent": _sent_recent(now),   # 지난 24시간 보낸 사건 — 같은 사건은 새 사실이 있을 때만 "update"로(pulse_feed 중복 관문)
+            "earnings_unsent": _earnings_unsent(),   # 콜 반영 정리 파일을 쓰고 안 보낸 건(2일 안) — 이 회차에 보내고 --done(2026-12-06 세일즈포스 누락)
             "candidates": candidates(sources, watch)[:20],
             "queue": {"alpha": [{"id": x["id"], "name": x.get("name"), "reason": x.get("reason")} for x in q], "busy": busy},
             "transcripts": tw, "ib_conf": ibc, "jp_transcripts": jp, "exclusive": ex, "repair": heal, "social": soc, "inst13f": i13, "fiscal_ir_docs": fdocs, "industry_quarter": iq, "industry_event": iev, "ib_digest": ibd, "channel_check": mcc, "gpu_weekly": gpu, "token_index": tki, "memory_spot": mspot, "spot_report": rdm, "breadth": brd, "gpu_daily": gday, "report_requests": rreq, "body_hold": body_hold, "tg_other": st.pop("tg_other", []), "deliver_max": DELIVER_MAX, "earnings_max": EARNINGS_MAX}

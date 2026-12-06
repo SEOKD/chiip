@@ -235,6 +235,46 @@ def put(path, now=None):
             for r in to_summarize(st)]
 
 
+def _first_line(text):
+    return next((ln.strip() for ln in text.splitlines() if ln.strip()), "")
+
+
+def was_sent(path, r=None):
+    """파일 첫 줄(제목)이 개인 봇 발송 기록(radar/state/sent/<날짜>.jsonl)에 있나 — 전문 발견일부터 오늘까지"""
+    import notify
+    head = _first_line(notify.brand(Path(path).read_text(encoding="utf-8")))[:40]
+    if not head:
+        return False
+    start = datetime.fromtimestamp(Path(path).stat().st_mtime, timezone.utc) + timedelta(hours=9) - timedelta(days=1)
+    day = start.date()
+    while day <= (datetime.now(timezone.utc) + timedelta(hours=9)).date():
+        f = common.ROOT / "radar" / "state" / "sent" / f"{day.strftime('%Y%m%d')}.jsonl"
+        if f.exists():
+            for ln in f.read_text(encoding="utf-8").splitlines():
+                try:
+                    if json.loads(ln).get("text", "").lstrip().startswith(head):
+                        return True
+                except ValueError:
+                    continue
+        day += timedelta(days=1)
+    return False
+
+
+def unsent(days=7, now=None):
+    """완료로 표시됐지만 ④ 파일이 발송 기록에 없는 건 — Pulse 회차가 다시 보낸다"""
+    now = now or datetime.now(timezone.utc)
+    out = []
+    for r in (common.load_state(STATE, {}).get("events") or {}).values():
+        if r.get("status") != "done" or r.get("no_feed") or not r.get("done_at"):
+            continue
+        if now - datetime.fromisoformat(r["done_at"]) > timedelta(days=days):
+            continue
+        f = earnings_files(r).get(4)
+        if f and not was_sent(common.ROOT / f, r):
+            out.append({"key": r["key"], "event": r["event"], "ticker": r.get("ticker"), "file": f})
+    return out
+
+
 def done(key, event, no_feed=None, now=None):
     """정리 완료 — ④ 인사이트 피드 파일이 없으면 완료로 치지 않는다(다음 회차가 다시 잡는다). 피드를 못 쓰는 사유가 있으면 no_feed로 남긴다"""
     st = common.load_state(STATE, {})
@@ -243,6 +283,9 @@ def done(key, event, no_feed=None, now=None):
         return "해당 건 없음"
     if 4 not in earnings_files(r) and not no_feed:
         return f"미완료 — 인사이트 피드 파일 없음({_rel(feed_path(r))}). 보낸 뒤 다시, 못 쓰면 --no-feed <이유>"
+    if 4 in earnings_files(r) and not no_feed and not was_sent(common.ROOT / earnings_files(r)[4], r):
+        # 파일만 쓰고 텔레그램 발송이 빠진 채 완료 처리되던 구멍(2026-12-06 마스터 지적 — 세일즈포스 12/3 콜 반영 ②가 09:19 파일만 남고 안 나감)
+        return f"미완료 — {earnings_files(r)[4]}을 쓰고 아직 보내지 않았다. notify.send(본문, 'PULSE')로 보낸 뒤 다시 --done"
     r.update({"status": "done", "done_at": (now or datetime.now(timezone.utc)).isoformat()})
     if no_feed:
         r["no_feed"] = no_feed
