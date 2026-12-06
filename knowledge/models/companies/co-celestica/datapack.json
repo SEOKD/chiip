@@ -2,7 +2,7 @@
  "id": "co-celestica",
  "name": "Celestica",
  "ticker": "CLS",
- "as_of": "2026-11-04",
+ "as_of": "2026-12-06",
  "unit": "B$",
  "quarters_hist": {
   "source": "Fiscal.ai company_financials_standardized",
@@ -232,31 +232,31 @@
   ]
  },
  "multiples_now": {
-  "pe_fwd": 13.72,
-  "ev_ebitda_fwd": 8.47,
-  "pe_fwd2": 9.2,
-  "ev_ebitda_fwd2": 5.77,
-  "pe_fwd3": 6.7,
-  "ev_ebitda_fwd3": 4.27
+  "pe_fwd": 11.64,
+  "ev_ebitda_fwd": 7.14,
+  "pe_fwd2": 7.19,
+  "ev_ebitda_fwd2": 4.51,
+  "pe_fwd3": 5.76,
+  "ev_ebitda_fwd3": 3.68
  },
  "forward": {
-  "as_of": "2026-11-03",
+  "as_of": "2026-12-01",
   "ntm": {
-   "eps": 18.94314,
-   "ebitda": 3354137667,
-   "ebit": 3150708447,
-   "revenue": 35263677381,
+   "eps": 17.62193,
+   "ebitda": 3134376331,
+   "ebit": 2930947110,
+   "revenue": 32825000000,
    "rev_ttm": 18230200000
   },
   "horizons": {
    "2": {
-    "eps": 28.25669,
-    "ebitda": 4923615441,
+    "eps": 28.54037,
+    "ebitda": 4953258038,
     "ext": 0
    },
    "3": {
-    "eps": 38.78852744186047,
-    "ebitda": 6650448278.664192,
+    "eps": 35.59839744186046,
+    "ebitda": 6075468805.829893,
     "ext": 3
    }
   },
@@ -268,11 +268,30 @@
    "pe_fwd": "fiscal",
    "ev_ebitda_fwd": "fiscal"
   },
-  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. CLS 추정 변경 이력 없음(커버리지 없음) — 과거 레인지 비움."
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
  },
  "history": {
   "pe_fwd": [],
-  "ev_ebitda_fwd": []
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-31",
+    "value": 41.29
+   },
+   {
+    "date": "2026-03-31",
+    "value": 34.06
+   },
+   {
+    "date": "2026-06-30",
+    "value": 37.92
+   },
+   {
+    "date": "2026-09-30",
+    "value": 34.19
+   }
+  ],
+  "pe_ttm_source": "Fiscal.ai company_ratios LTM ratio_price_to_earnings(분기말 가격 ÷ 최근 4개 분기 GAAP EPS)"
  },
  "consensus": {
   "surprise": [
@@ -427,27 +446,27 @@
    "hold": 0,
    "sell": 0,
    "strong_sell": 0,
-   "as_of": "2026-11-04",
+   "as_of": "2026-12-02",
    "source": "yfinance",
-   "target_mean": 461.43,
+   "target_mean": 444.73,
    "target_high": 535,
-   "target_low": 385
+   "target_low": 325
   },
   "rev": {
    "FY2026": 21.0003,
    "FY2027": 40.0,
-   "FY2028": 54.0
+   "FY2028": 51.0
   },
   "rev_basis": "gaap",
   "margin_basis": "non_gaap",
   "ebit_margin": {
    "FY2026": 0.0841,
    "FY2027": 0.09,
-   "FY2028": 0.0926
+   "FY2028": 0.093
   },
   "rev_low": {
    "FY2027": 36.364,
-   "FY2028": 43.0
+   "FY2028": 38.0
   },
   "rev_high": {
    "FY2027": 50.702,
@@ -459,14 +478,14 @@
   },
   "quarters_est": {
    "2026Q4": 6.425,
-   "2027Q1": 8.3223,
-   "2027Q2": 9.4071,
-   "2027Q3": 11.1093,
-   "2027Q4": 11.1613,
-   "2028Q1": 12.3418,
-   "2028Q2": 13.0671,
-   "2028Q3": 14.5968,
-   "2028Q4": 13.9943
+   "2027Q1": 7.2,
+   "2027Q2": 8.6,
+   "2027Q3": 10.6,
+   "2027Q4": 13.6,
+   "2028Q1": 11.6561,
+   "2028Q2": 12.3412,
+   "2028Q3": 13.7858,
+   "2028Q4": 13.2168
   },
   "quarters_act": {
    "2025Q4": 3.6549,
@@ -476,10 +495,10 @@
   },
   "eps_quarters_est": {
    "2026Q4": 3.47,
-   "2027Q1": 4.42,
-   "2027Q2": 5.05,
-   "2027Q3": 6.01,
-   "2027Q4": 6.03
+   "2027Q1": 3.816,
+   "2027Q2": 4.609,
+   "2027Q3": 5.727,
+   "2027Q4": 7.348
   },
   "eps_year": {
    "FY2026": [
@@ -493,20 +512,20 @@
     47.02
    ],
    "FY2028": [
-    30.0,
-    21.0,
-    37.0
+    28.6,
+    20.0,
+    36.0
    ]
   },
-  "target_mean": 461.43,
-  "target_low": 385,
+  "target_mean": 444.73,
+  "target_low": 325,
   "target_high": 535,
   "price_window": {
    "from": 318.24,
-   "to": 259.94,
-   "note": "2Q 실적 콜 7/27 종가 → 11/3 종가"
+   "to": 205.1,
+   "note": "2Q 실적 콜 7/27 종가 → 12/4 종가"
   },
-  "note": "Fiscal 자체 추정(가이던스 계산·agentic consensus) 1순위. CLS는 Zacks 커버리지가 없어 리비전 이력·분기 컨센서스 이력이 없다. 의견 분포·목표가는 yfinance(Easyconomics company_profile, 25명). revisions_90d.rev는 2Q 콜 때 2027 매출 약 $33B(Barclays 질문의 '약 $13B 증가' 기준, 추정) → $40B로 계산한 추정치"
+  "note": "Fiscal 자체 추정(가이던스 계산 10/27·agentic consensus 11/4) 1순위. 2027 분기 배분이 하반기로 더 쏠렸다(1Q $7.2B·EPS $3.82 → 4Q $13.6B·EPS $7.35, 합계는 가이던스 $40B·$21.50 그대로). FY2028 매출 $51.0B·EPS $28.6(11/4판 $54B·$30은 그때 값). CLS는 Zacks 커버리지가 없어 리비전 이력이 없다. 의견 분포·목표가는 yfinance(Easyconomics company_profile, 25명, 12/2). revisions_90d.rev는 2Q 콜 때 2027 매출 약 $33B(추정) → $40B로 계산한 추정치 · 12/6 갱신: 추정치는 12/1 수집분 그대로(Fiscal.ai 주간 한도). Alpha Vantage FY2027 EPS 평균 $21.78(9명, 7일 전 $21.77, 30일 전 $19.45)로 대조 — 지난 7일 변화 없음"
  },
  "industry": "electronics",
  "region_mix": {
@@ -516,12 +535,12 @@
  "main_metric": "eps",
  "main_metric_why": "회사가 조정 EPS와 조정 영업이익률로 가이던스를 내고, 감가상각이 선행 EBITDA의 6% 안팎이라 P/E가 기준이다",
  "profile": {
-  "price": 259.94,
+  "price": 205.1,
   "shares_basic": 0.126112,
   "shares_date": "2026-10-21",
   "cash": 3.9613,
   "debt": 1.0311,
-  "source": "가격 = 11/3 종가. 주식 = 3Q 10-Q 표지 126,111,808주(10/21). 현금 = 9/30 $3,961.3M. 차입 = 신용 한도 차입과 금융 리스 $818.8M + 운용 리스 $212.3M(10-Q 6번 주석)"
+  "source": "가격 = 12/4 종가 $205.10(TradingView, 12/6 조회). 주식 = 3Q 10-Q 표지 126,111,808주(10/21). 현금 = 9/30 $3,961.3M. 차입 = 신용 한도 차입과 금융 리스 $818.8M + 운용 리스 $212.3M(10-Q 6번 주석)"
  },
  "dilution": {
   "potential_total": 0.0013,
@@ -540,129 +559,308 @@
   "da_ttm": 0.1848,
   "sbc_ttm": 0.0841,
   "basis": "GAAP",
-  "note": "TTM = 4Q25~3Q26. 매출 3,654.9+4,047.0+4,698.6+5,829.7. 영업이익 314.4+272.1+458.3+460.0. CAPEX 94.7+229.5+263.8+274.1. 투하자본 = 자기자본 6.214 + 차입·리스 1.0311 − 현금 3.9613"
+  "note": "TTM = 4Q25~3Q26. 매출 3,654.9+4,047.0+4,698.6+5,829.7. 영업이익 314.4+272.1+458.3+460.0. CAPEX 94.7+229.5+263.8+274.1. 투하자본 = 자기자본 6.214 + 차입·리스 1.0311 − 현금 3.9613",
+  "rnd_ttm": 0.1689,
+  "acq_ttm": 0.0
  },
  "sbc_pct_rev": 0.005,
  "sbc_why": "조정 이익률은 SBC를 뺀 값이다. TTM SBC $84.1M ÷ 매출 $18.23B = 0.46%를 다시 차감한다",
  "peers_basis": "ttm",
- "peers_source": "Fiscal.ai 표준 재무제표(최근 4개 분기)·calculated_market_cap(11/3)·Forward 배수. 동종 = 북미 상장 EMS·ODM 5곳(Jabil·Flex·Sanmina·Fabrinet·Plexus)",
+ "peers_source": "Fiscal.ai 표준 재무제표(최근 4개 분기)·calculated_market_cap(11/3)·Forward 배수. 동종 = 북미 상장 EMS·ODM 5곳(Jabil·Flex·Sanmina·Fabrinet·Plexus) · 12/6: 동종 배수는 12/1 수집 Forward 배수에 12/1 → 12/4 종가 비율을 곱한 환산값(JBL 258.54→245.68, FLEX 80.89→73.98, SANM 165.77→153.94, FN 361.99→323.13, PLXS 211.90→200.93). EV 배수는 순차입을 고정하고 시가총액만 환산",
  "peers": [
   {
    "ticker": "JBL",
    "key": "NYSE_JBL",
    "rev": 35.954,
    "ebit_margin": 0.0474,
-   "mcap": 27.9782,
-   "pb": 17.3,
+   "mcap": 26.5865,
+   "pb": 16.44,
    "debt": 3.379,
    "cash": 1.739,
    "ev_sales": 0.82,
    "growth": 0.206,
    "goodwill": 1.225,
    "intangibles": 0.603,
-   "pe_fwd": 15.48,
-   "ev_ebitda_fwd": 8.93,
-   "pe_fwd2": 12.07,
-   "ev_ebitda_fwd2": 7.59,
-   "pe_fwd3": 10.29,
-   "ev_ebitda_fwd3": 6.86,
-   "ntm_ebit_margin": 0.0599,
-   "ntm_growth": 0.2377
+   "pe_fwd": 13.89,
+   "ev_ebitda_fwd": 8.5,
+   "pe_fwd2": 10.92,
+   "ev_ebitda_fwd2": 7.19,
+   "pe_fwd3": 9.45,
+   "ev_ebitda_fwd3": 6.59,
+   "ntm_ebit_margin": 0.0598,
+   "ntm_growth": 0.2439,
+   "hist_q": [
+    {
+     "date": "2025-11-30",
+     "pe_ttm": 32.77
+    },
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 19.35,
+     "ev_ebitda_fwd": 9.05
+    },
+    {
+     "date": "2026-02-28",
+     "pe_ttm": 35.57
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 19.86,
+     "ev_ebitda_fwd": 10.44
+    },
+    {
+     "date": "2026-05-31",
+     "pe_ttm": 45.51
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 24.28,
+     "ev_ebitda_fwd": 12.99
+    },
+    {
+     "date": "2026-08-31",
+     "pe_ttm": 31.31
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 17.15,
+     "ev_ebitda_fwd": 9.33
+    }
+   ],
+   "price_scale": {
+    "from": 258.54,
+    "to": 245.68,
+    "note": "12/1 → 12/4 종가 비율로 배수 환산(추정치는 12/1 수집분)"
+   }
   },
   {
    "ticker": "FLEX",
    "key": "NASDAQ_FLEX",
    "rev": 30.954,
    "ebit_margin": 0.0506,
-   "mcap": 32.5495,
-   "pb": 5.61,
+   "mcap": 29.769,
+   "pb": 5.13,
    "debt": 5.213,
    "cash": 3.083,
    "ev_sales": 1.12,
    "growth": 0.175,
    "goodwill": 1.843,
    "intangibles": 0.701,
-   "pe_fwd": 13.94,
-   "ev_ebitda_fwd": 10.92,
-   "pe_fwd2": 10.39,
-   "ev_ebitda_fwd2": 8.71,
-   "pe_fwd3": 8.24,
-   "ev_ebitda_fwd3": 7.27,
-   "ntm_ebit_margin": 0.0822,
-   "ntm_growth": 0.3013
+   "pe_fwd": 11.48,
+   "ev_ebitda_fwd": 8.24,
+   "pe_fwd2": 8.65,
+   "ev_ebitda_fwd2": 6.24,
+   "pe_fwd3": 6.45,
+   "ev_ebitda_fwd3": 5.02,
+   "ntm_ebit_margin": 0.0789,
+   "ntm_growth": 0.3318,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 17.75,
+     "ev_ebitda_fwd": 10.35,
+     "pe_ttm": 27.09
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 18.34,
+     "ev_ebitda_fwd": 10.79,
+     "pe_ttm": 28.09
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 33.16,
+     "ev_ebitda_fwd": 19.51,
+     "pe_ttm": 56.64
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 19.64,
+     "ev_ebitda_fwd": 12.5,
+     "pe_ttm": 41.4
+    }
+   ],
+   "price_scale": {
+    "from": 80.89,
+    "to": 73.98,
+    "note": "12/1 → 12/4 종가 비율로 배수 환산(추정치는 12/1 수집분)"
+   }
   },
   {
    "ticker": "SANM",
    "key": "NASDAQ_SANM",
    "rev": 12.7634,
    "ebit_margin": 0.0415,
-   "mcap": 8.8162,
-   "pb": 3.19,
+   "mcap": 8.187,
+   "pb": 2.96,
    "debt": 2.1723,
    "cash": 1.8449,
    "ev_sales": 0.72,
    "growth": 0.586,
    "goodwill": 0.1219,
    "intangibles": 0.0,
-   "pe_fwd": 12.95,
-   "ev_ebitda_fwd": 10.37,
-   "pe_fwd2": 10.79,
-   "ev_ebitda_fwd2": 8.83,
-   "pe_fwd3": 9.99,
-   "ev_ebitda_fwd3": 8.14,
-   "ntm_ebit_margin": 0.0689,
-   "ntm_growth": 0.2066
+   "pe_fwd": 9.33,
+   "ev_ebitda_fwd": 6.28,
+   "pe_fwd2": 7.4,
+   "ev_ebitda_fwd2": 5.3,
+   "pe_fwd3": 6.47,
+   "ev_ebitda_fwd3": 4.76,
+   "ntm_ebit_margin": 0.0725,
+   "ntm_growth": 0.2747,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 14.61,
+     "ev_ebitda_fwd": 7.79,
+     "pe_ttm": 36.84
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 11.72,
+     "ev_ebitda_fwd": 8.01,
+     "pe_ttm": 27.67
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 20.45,
+     "ev_ebitda_fwd": 13.63,
+     "pe_ttm": 42.32
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 15.86,
+     "ev_ebitda_fwd": 10.93
+    },
+    {
+     "date": "2026-10-03",
+     "pe_ttm": 33.44
+    }
+   ],
+   "price_scale": {
+    "from": 165.77,
+    "to": 153.94,
+    "note": "12/1 → 12/4 종가 비율로 배수 환산(추정치는 12/1 수집분)"
+   }
   },
   {
    "ticker": "FN",
    "key": "NYSE_FN",
    "rev": 5.1374,
    "ebit_margin": 0.1002,
-   "mcap": 12.9772,
-   "pb": 5.16,
+   "mcap": 11.5841,
+   "pb": 4.61,
    "debt": 0.0747,
    "cash": 0.7558,
    "ev_sales": 2.39,
    "growth": 0.43,
    "goodwill": 0.0,
    "intangibles": 0.0023,
-   "pe_fwd": 18.79,
-   "ev_ebitda_fwd": 15.58,
-   "pe_fwd2": 15.91,
-   "ev_ebitda_fwd2": 13.21,
-   "pe_fwd3": 13.89,
-   "ev_ebitda_fwd3": 11.56,
+   "pe_fwd": 16.77,
+   "ev_ebitda_fwd": 13.81,
+   "pe_fwd2": 14.26,
+   "ev_ebitda_fwd2": 11.76,
+   "pe_fwd3": 12.46,
+   "ev_ebitda_fwd3": 10.29,
    "ntm_ebit_margin": 0.1092,
-   "ntm_growth": 0.348
+   "ntm_growth": 0.3431,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 31,
+     "ev_ebitda_fwd": 25.2,
+     "pe_ttm": 45.82
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 33.47,
+     "ev_ebitda_fwd": 27.01,
+     "pe_ttm": 47.42
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 32.16,
+     "ev_ebitda_fwd": 26.8,
+     "pe_ttm": 40.21
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 21.65,
+     "ev_ebitda_fwd": 17.08,
+     "pe_ttm": 31.5
+    }
+   ],
+   "price_scale": {
+    "from": 361.99,
+    "to": 323.13,
+    "note": "12/1 → 12/4 종가 비율로 배수 환산(추정치는 12/1 수집분)"
+   }
   },
   {
    "ticker": "PLXS",
    "key": "NASDAQ_PLXS",
    "rev": 4.965,
    "ebit_margin": 0.0531,
-   "mcap": 5.7776,
-   "pb": 3.67,
+   "mcap": 5.4785,
+   "pb": 3.48,
    "debt": 0.2608,
    "cash": 0.2812,
    "ev_sales": 1.16,
    "growth": 0.231,
    "goodwill": 0.0,
    "intangibles": 0.0,
-   "pe_fwd": 19.98,
-   "ev_ebitda_fwd": 12.57,
-   "pe_fwd2": 17.14,
-   "ev_ebitda_fwd2": 11.31,
-   "pe_fwd3": 15.37,
-   "ev_ebitda_fwd3": 10.47,
-   "ntm_ebit_margin": 0.0607,
-   "ntm_growth": 0.165
+   "pe_fwd": 18.19,
+   "ev_ebitda_fwd": 12.48,
+   "pe_fwd2": 15.46,
+   "ev_ebitda_fwd2": 11.1,
+   "pe_fwd3": 13.67,
+   "ev_ebitda_fwd3": 10.01,
+   "ntm_ebit_margin": 0.0618,
+   "ntm_growth": 0.1708,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 19.63,
+     "ev_ebitda_fwd": 11.66
+    },
+    {
+     "date": "2026-01-03",
+     "pe_ttm": 23.68
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 25.5,
+     "ev_ebitda_fwd": 15.7
+    },
+    {
+     "date": "2026-04-04",
+     "pe_ttm": 30.31
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 33.82,
+     "ev_ebitda_fwd": 22.68
+    },
+    {
+     "date": "2026-07-04",
+     "pe_ttm": 40.58
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 26.14,
+     "ev_ebitda_fwd": 16.82
+    },
+    {
+     "date": "2026-10-03",
+     "pe_ttm": 36.86
+    }
+   ],
+   "price_scale": {
+    "from": 211.9,
+    "to": 200.93,
+    "note": "12/1 → 12/4 종가 비율로 배수 환산(추정치는 12/1 수집분)"
+   }
   }
  ],
- "scenario_probs": {
-  "bear": 0.25,
-  "base": 0.5,
-  "bull": 0.25
- },
  "multiple_view": {
   "adj": 0.0,
   "why": "성장은 동종보다 훨씬 빠르지만 상위 3개 고객이 매출의 66%이고 2027년 현금을 순사용한다. 두 요인이 상쇄된다고 보고 판단 조정은 0으로 둔다"
@@ -857,20 +1055,26 @@
     "confidence": 1.0,
     "source": "3Q 10-Q"
    }
-  ]
+  ],
+  "script": {
+   "kind": "전문",
+   "source": "https://fiscal.ai/company/TSX-CLS",
+   "date": "2026-10-27",
+   "via": "fiscal"
+  }
  },
  "raw": {
-  "retrieved_at": "2026-11-04T10:05:00+09:00",
+  "retrieved_at": "2026-12-02T10:40:00+09:00",
   "fiscal_profile": {
    "companyKey": "NYSE_CLS",
-   "price": 259.94,
-   "market_cap": 32.7784,
+   "price": 205.1,
+   "market_cap": 25.8656,
    "total_cash": 3.9613,
    "total_debt": 1.0311,
    "shares_outstanding": 0.126112,
-   "as_of": "2026-11-03",
+   "as_of": "2026-12-04",
    "balance_date": "2026-09-30",
-   "note": "calculated_market_cap 11/3 $32,778.4M ÷ 종가 $259.94 = 126.1M주(10-Q 표지 126,111,808주와 같다). Fiscal 차입 $818.8M(신용 한도+금융 리스)에 운용 리스 $212.3M을 더해 $1,031.1M(yfinance total_debt와 같다). terminalUrl https://fiscal.ai/company/TSX-CLS"
+   "note": "calculated_market_cap 12/1 $29,039.6M ÷ 종가 $230.29 = 126.1M주(10-Q 표지 126,111,808주와 같다). Fiscal 차입 $818.8M(신용 한도+금융 리스)에 운용 리스 $212.3M을 더해 $1,031.1M. terminalUrl https://fiscal.ai/company/TSX-CLS · 12/6 갱신: 가격만 12/4 종가 $205.10(TradingView)로 바꿨고 시가총액 = 126.112M주 × $205.10 = $25,865.6M(계산). Fiscal.ai 주간 한도로 추정치·재무는 12/1 수집분 그대로"
   },
   "quarters_gaap": {
    "rev": {
@@ -929,14 +1133,14 @@
    "2026Q2": 4698.6,
    "2026Q3": 5829.7,
    "2026Q4": 6425.0,
-   "2027Q1": 8322.3,
-   "2027Q2": 9407.1,
-   "2027Q3": 11109.3,
-   "2027Q4": 11161.3,
-   "2028Q1": 12341.8,
-   "2028Q2": 13067.1,
-   "2028Q3": 14596.8,
-   "2028Q4": 13994.3
+   "2027Q1": 7200.0,
+   "2027Q2": 8600.0,
+   "2027Q3": 10600.0,
+   "2027Q4": 13600.0,
+   "2028Q1": 11656.1,
+   "2028Q2": 12341.2,
+   "2028Q3": 13785.8,
+   "2028Q4": 13216.8
   },
   "sec": {
    "10q": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/cls-20260930.htm",
@@ -948,7 +1152,9 @@
    "checks": "R-20261031-01: ① 구매 약정 — 10-Q에 계약상 약정 표 없음(10-K 항목, FY2026 10-K에서 확인 필요, 미확인) ② 제한 현금 — 10-Q 언급 없음 ③ 10% 초과 고객 3곳 35%·17%·14%(전년 30%·15%·14%) ④ 정부 지원·전략 계약 — 10-Q에 없음. 매출채권 매각 프로그램 $700.8M 신규"
   },
   "estimates_note": "2026Q1~Q3는 실적, 나머지는 Fiscal.ai 추정 평균(가이던스 계산·agentic consensus). 범위: 4Q26 $6,275~6,575M, FY2027 $36,364~50,702M, FY2028 $43,000~64,000M",
-  "shares_cover_implied": 0.126112
+  "shares_cover_implied": 0.126112,
+  "sec_recheck_2026_12_02": "11/4 이후 새 8-K·10-Q 없음(Form 4 3건뿐, SEC 제출 목록 확인). 10-K Item 2: 주요 거점 22곳, 생산 면적 약 8.0M sq ft(2026-02-27)",
+  "retrieved_at_price": "2026-12-06T22:30+09:00"
  },
  "terms": {
   "CCS": "연결·클라우드 솔루션 부문(데이터센터 네트워킹·컴퓨트·스토리지)",
@@ -1398,7 +1604,7 @@
   ]
  },
  "capacity": {
-  "as_of": "2026-11-03",
+  "as_of": "2026-12-02",
   "unit": "거점(면적·라인 미공시)",
   "summary": "회사는 명목 캐파와 가동률을 숫자로 내지 않는다. 2026 CAPEX 약 $1.0B, 2027 $1.5~2.0B는 이미 수주한 프로그램용이라고 밝혔다. 증설은 태국 캠퍼스, 텍사스 리처드슨·포트워스, 일본, 말레이시아다",
   "current": {
@@ -1471,7 +1677,170 @@
     "kind": "가이던스"
    }
   ],
-  "sites_none": "미등록 — 태국·텍사스·일본·말레이시아 시설 좌표와 호기 자료를 아직 등록하지 않았다(임차·소유 구분 미확인)"
+  "sites_none": "미등록 — 태국·텍사스·일본·말레이시아 시설 좌표와 호기 자료를 아직 등록하지 않았다(임차·소유 구분 미확인)",
+  "facilities": {
+   "count": 22,
+   "count_basis": "FY2025 10-K Item 2 Properties — 주요 거점 22곳(지역 단위, 여러 사업장을 묶은 곳 포함), 생산 면적 합계 약 8.0M sq ft(2026-02-27). 아래는 면적 상위 12곳",
+   "source": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm",
+   "items": [
+    {
+     "name": "태국 거점",
+     "location": "태국",
+     "owned": "소유",
+     "use": "제조·설계(ATS·CCS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시 (소유·임차 혼합)",
+     "area": {
+      "value": 1695000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "말레이시아 거점",
+     "location": "말레이시아",
+     "owned": "소유",
+     "use": "제조·설계(ATS·CCS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시 (소유·임차 혼합)",
+     "area": {
+      "value": 1635000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "멕시코 거점",
+     "location": "멕시코",
+     "owned": "임차",
+     "use": "제조·설계(ATS·CCS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시",
+     "area": {
+      "value": 732000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "미국 텍사스 거점",
+     "location": "미국 텍사스",
+     "owned": "임차",
+     "use": "제조·설계(ATS·CCS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시",
+     "area": {
+      "value": 673000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "중국 거점",
+     "location": "중국",
+     "owned": "소유",
+     "use": "제조·설계(ATS·CCS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시 (소유·임차 혼합)",
+     "area": {
+      "value": 546000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "일본 거점",
+     "location": "일본",
+     "owned": "소유",
+     "use": "제조·설계(ATS·CCS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시 (소유·임차 혼합)",
+     "area": {
+      "value": 544000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "루마니아 거점",
+     "location": "루마니아",
+     "owned": "소유",
+     "use": "제조·설계(ATS·CCS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시",
+     "area": {
+      "value": 313000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "캐나다 거점",
+     "location": "캐나다",
+     "owned": "임차",
+     "use": "제조·설계(ATS·CCS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시",
+     "area": {
+      "value": 223000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "인도네시아 거점",
+     "location": "인도네시아",
+     "owned": "소유",
+     "use": "제조·설계(ATS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시 (소유·임차 혼합)",
+     "area": {
+      "value": 221000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "한국 거점",
+     "location": "한국",
+     "owned": "소유",
+     "use": "제조·설계(ATS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시 (소유·임차 혼합)",
+     "area": {
+      "value": 208000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "미국 오리건 거점",
+     "location": "미국 오리건",
+     "owned": "임차",
+     "use": "제조·설계(ATS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시",
+     "area": {
+      "value": 198000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "미국 캘리포니아 거점",
+     "location": "미국 캘리포니아",
+     "owned": "임차",
+     "use": "제조·설계(ATS·CCS)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 생산능력 미공시 — 면적만 공시",
+     "area": {
+      "value": 153000,
+      "unit": "sq ft"
+     },
+     "status": "가동"
+    }
+   ]
+  }
  },
  "pipeline": {
   "as_of": "2026-10-27",
@@ -1557,8 +1926,8 @@
   ]
  },
  "leaders": {
-  "as_of": "2026-11-04",
-  "summary": "Rob Mionis가 CEO이고, 10/1부터 Todd Ankenmann이 CFO, 전 CFO Mandeep Chawla가 신설 Group President다. 정치·사모임 연결은 공개 자료로 확인하지 못했다(로비 공시 조회는 키가 없어 미확인)",
+  "as_of": "2026-12-02",
+  "summary": "Rob Mionis가 CEO이고, 10/1부터 Todd Ankenmann이 CFO, 전 CFO Mandeep Chawla가 신설 Group President다. 정치·사모임 연결은 공개 자료로 확인하지 못했다(로비 공시 조회는 키가 없어 미확인). 최근 12개월 Form 4: 임원 장내 매수 0건, 매도 149건 $151.0M(149건 모두 사전 계획 매도)",
   "people": [
    {
     "name": "Rob Mionis",
@@ -1630,6 +1999,32 @@
     "hs": "8517",
     "why": "회사가 일본으로 스위칭 생산을 옮겨 일본 쪽 흐름이 생긴다(참고)"
    }
+  ],
+  "products": [
+   {
+    "name": "AI·클라우드 서버 조립(HPS·EMS)",
+    "hs": "847150",
+    "share": 0.5,
+    "inputs": [
+     "server"
+    ],
+    "basis": "처리 장치(서버)"
+   },
+   {
+    "name": "네트워크 스위치 조립",
+    "hs": "851762",
+    "share": 0.3,
+    "basis": "데이터 송수신 기기"
+   },
+   {
+    "name": "산업·항공 전자 조립",
+    "hs": "853400",
+    "share": 0.2,
+    "inputs": [
+     "pcb"
+    ],
+    "basis": "인쇄회로 조립품 대용"
+   }
   ]
  },
  "ma": {
@@ -1688,6 +2083,36 @@
    "date": "2026-10-30",
    "tag": "자사주 매입(NCIB) 승인 공시",
    "kind": "8-K"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "하루 −13.0%, 공시 없음. 원인 미확인",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "하루 −16.1%, 공시 없음. 기술주 동반 하락 보도(원인 확정 아님)",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-11-25",
+   "tag": "종가 $191.95, 장중 $169.54 — 52주 최저",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-11-25",
+   "tag": "Dell'Oro 3Q 보고서: 이더넷 AI 백엔드 스위치 매출 공동 1위(보도)",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-11-30",
+   "tag": "하루 +8.4%, 원인 미확인",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "하루 −10.9%(종가 $205.10), 새 공시 없음. 기술주 동반 하락 보도(NVDA −7.8%·FLEX −7.7%·SANM −7.1%)",
+   "kind": "sector"
   }
  ],
  "revision_events": [
@@ -1729,7 +2154,7 @@
   "as_of": "2026-11-04",
   "stage": "컨센서스",
   "crowding": "중간",
-  "summary": "AI 데이터센터 스위치·랙을 설계까지 맡는 위탁 제조사라는 이야기다. 주가는 6/2 $472에서 11/3 $259.94로 −45%다. 같은 기간 회사는 2027 매출을 $40B로 올렸다. 이익 추정은 올랐는데 배수가 줄었다 — 증자, 2027 현금 순사용, 고객 3곳 66% 집중이 할인의 이유다",
+  "summary": "AI 데이터센터 스위치·랙을 설계까지 맡는 위탁 제조사라는 이야기다. 주가는 6/2 종가 $472.40에서 12/4 $205.10으로 −57%다. 같은 기간 회사는 2027 매출을 $40B로 올렸다. 이익 추정은 올랐는데 배수가 줄었다 — 증자, 2027 현금 순사용, 고객 3곳 66% 집중이 할인의 이유다",
   "layers": {
    "sell_side": {
     "metrics": [
@@ -1737,13 +2162,13 @@
       "의견 분포",
       "Buy 25 · Hold 0 · Sell 0",
       "전원 매수",
-      "yfinance(11/4)"
+      "yfinance(12/2)"
      ],
      [
       "목표가 평균",
-      "$461(범위 $385~535)",
-      "현재가 대비 +78%",
-      "yfinance"
+      "$445(범위 $325~535)",
+      "12/4 종가 대비 +117%",
+      "yfinance(12/2)"
      ],
      [
       "확신 목록 대형사",
@@ -1752,7 +2177,7 @@
       "IB 노트 요지(마스터 노션)"
      ]
     ],
-    "read": "셀사이드는 만장일치 매수지만 목표가는 이익보다 덜 올렸다 — 배수 상향은 기대하지 않는다는 뜻이다"
+    "read": "셀사이드는 만장일치 매수이고 평균 목표가는 지금 값의 두 배를 넘는다. 목표가 하단 $325도 지금 값보다 58% 높다 — 주가와 목표가의 거리가 벌어진 채 좁혀지지 않고 있다"
    },
    "buy_side": {
     "metrics": [
@@ -1787,12 +2212,12 @@
      ],
      [
       "텔레그램 공개 채널",
-      "0건",
-      "미수집 아님(검색 결과 없음)",
-      "tg_channels"
+      "최근 21일 4건",
+      "태국 수출 통계 글(10월 수출액 전년 대비 +81.4%, 단서)·증권사 리서치 요약",
+      "tg_channels(12/6)"
      ]
     ],
-    "read": "리테일이 끈 주식이 아니다. 공매도도 작다"
+    "read": "리테일이 끈 주식이 아니다. 공매도도 작다. 12/4 급락일에도 추적 커뮤니티 언급은 늘지 않았다"
    },
    "media": {
     "metrics": [
@@ -1803,7 +2228,7 @@
       "언론 제목"
      ]
     ],
-    "read": "AI 인프라 업종 하락 기사 안에서 함께 다뤄진다"
+    "read": "12/4 급락은 기술주 동반 하락 기사 안에서 다뤄졌다. 회사 고유 사건 보도는 없다"
    }
   },
   "factors": [
@@ -1884,10 +2309,10 @@
    }
   ],
   "lead": {
-   "summary": "Celestica는 하이퍼스케일러의 AI 데이터센터에 들어가는 이더넷 스위치와 맞춤 칩 랙을 설계부터 생산까지 맡는 캐나다 회사다. 2027 매출을 $40B(+90%)로 제시했는데 주가는 6월 고점보다 45% 낮다. 주가를 정하는 것은 수요가 아니라 그 매출이 현금으로 바뀌는가와 고객 3곳 집중이다",
-   "value_story": "Fwd 1Y P/E 13.7배로 동종 5곳 중앙값 15.5배보다 낮다. 2027 가이던스 EPS $21.50으로는 12.1배다. 시장은 성장률 90%를 EMS 배수로 사고 있다. 할인의 근거는 셋 — 2027 현금 순사용, 상위 3사 66%, 8월 증자(주식 약 +9.7%). 이 셋 중 현금이 먼저 풀리면 배수가 오르고, 고객 한 곳이 흔들리면 이익 자체가 빠진다",
+   "summary": "Celestica는 하이퍼스케일러의 AI 데이터센터에 들어가는 이더넷 스위치와 맞춤 칩 랙을 설계부터 생산까지 맡는 캐나다 회사다. 2027 매출을 $40B(+90%)로 제시했는데 주가는 6월 초 종가 고점보다 57% 낮다. 주가를 정하는 것은 수요가 아니라 그 매출이 현금으로 바뀌는가와 고객 3곳 집중이다",
+   "value_story": "Fwd 1Y P/E 11.6배로 동종 5곳 중앙값 13.9배보다 낮다. 2027 가이던스 EPS $21.50으로는 9.5배다. 시장은 성장률 90%를 EMS 배수로 사고 있다. 할인의 근거는 셋 — 2027 현금 순사용, 상위 3사 66%, 8월 증자(주식 약 +9.7%). 이 셋 중 현금이 먼저 풀리면 배수가 오르고, 고객 한 곳이 흔들리면 이익 자체가 빠진다",
    "premium": {
-    "multiple": "Fwd 1Y P/E 13.7배, 동종 중앙값 15.5배보다 약 11% 낮다. Fabrinet(18.8배)·Plexus(20.0배)보다 싸고 Flex(13.9배)·Sanmina(13.0배)와 비슷하다",
+    "multiple": "Fwd 1Y P/E 11.6배, 동종 중앙값 13.9배보다 약 16% 낮다. Fabrinet(16.8배)·Plexus(18.2배)·Jabil(13.9배)보다 싸고 Flex(11.5배)와 비슷하며 Sanmina(9.3배)보다는 비싸다. 동종 배수는 12/1 추정치에 12/4 종가를 넣은 환산값이다",
     "eps": "2027 매출은 2Q 콜 때 약 $33B(추정)에서 $40B로 올랐다. 분기 EPS 컨센서스 이력은 확인하지 못했다(미확인)"
    },
    "why_excited": "2025년 $78에서 2026년 6월 $472까지 올랐다. 800G 스위치와 구글 TPU 랙이 '위탁 제조사가 AI 인프라 회사가 된다'는 이야기를 만들었다. 식은 이유는 8월 증자(−15%), 10월 AI 인프라 업종 하락, 그리고 3Q 콜의 2027 현금 순사용이다",
@@ -1897,21 +2322,27 @@
      "name": "네트워킹 스위치(HPS 포함)",
      "what": "이더넷 스위치·스케일업 스위치",
      "use": "AI 데이터센터 백엔드 망",
-     "money": "대당 판매가(실리콘 포함)"
+     "money": "대당 판매가(실리콘 포함)",
+     "name_en": "data center Ethernet switch for AI networking",
+     "what_en": "a rack-mounted high-speed Ethernet switch chassis with rows of optical transceiver ports, fans and power supplies, installed in a data center rack"
     },
     {
      "kind": "서비스",
      "name": "AI 컴퓨트·스토리지",
      "what": "맞춤 칩 서버·랙 조립·검증",
      "use": "하이퍼스케일러 AI 학습·추론",
-     "money": "랙당 위탁 제조비(실리콘 대부분 제외)"
+     "money": "랙당 위탁 제조비(실리콘 대부분 제외)",
+     "name_en": "AI compute server rack",
+     "what_en": "a full data center rack filled with accelerator server trays, liquid cooling manifolds, power shelves and cabling"
     },
     {
      "kind": "서비스",
      "name": "ATS(항공·산업·반도체 장비)",
      "what": "장비 모듈·보드 위탁 제조",
      "use": "반도체 장비·항공·헬스테크",
-     "money": "프로그램별 제조비"
+     "money": "프로그램별 제조비",
+     "name_en": "electronics manufacturing for aerospace and industrial equipment",
+     "what_en": "a factory line assembling precision electronic modules and machined subsystems for aerospace, industrial and semiconductor equipment"
     }
    ],
    "lenses": [
@@ -2023,10 +2454,10 @@
     "seat": "Strong Buy",
     "name": "정하윤",
     "house": "가상 리서치 하우스 한빛증권",
-    "thesis": "2027 가이던스 EPS $21.50에 12배다. 90% 성장을 EMS 배수로 산다",
+    "thesis": "2027 가이던스 EPS $21.50에 9.5배다. 90% 성장을 EMS 배수보다 싸게 산다",
     "evidence": [
      "2027 매출 $40B, 조정 영업이익률 9%",
-     "Fwd 1Y P/E 13.7배 vs 동종 15.5배",
+     "Fwd 1Y P/E 11.6배 vs 동종 13.9배",
      "순현금 약 $2.9B"
     ],
     "falsifier": "4Q 매출이 가이던스 하단 $6.275B 아래"
@@ -2075,7 +2506,7 @@
     "evidence": [
      "10% 초과 고객 1이 35%",
      "2027 하반기 쏠림",
-     "AI 인프라 업종 10월 하락"
+     "AI 인프라 업종 10~12월 하락"
     ],
     "falsifier": "4번째 10% 고객 등장"
    }
@@ -2086,7 +2517,7 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "2027 가이던스 EPS $21.50에 지금 주가는 12.1배다. 동종 중앙값 15.5배까지만 가도 $333이다"
+      "text": "2027 가이던스 EPS $21.50에 지금 주가는 9.5배다. 동종 중앙값 13.9배까지만 가도 $299다"
      },
      {
       "seat": "Buy",
@@ -2112,7 +2543,7 @@
      {
       "seat": "Neutral",
       "to": "Strong Buy",
-      "text": "$21.50은 가이던스 범위 $14.70~47.02의 가운데가 아니다. 하단이면 17.7배로 할인이 아니다"
+      "text": "$21.50은 가이던스 범위 $14.70~47.02의 가운데가 아니다. 하단이면 14.0배로 동종 중앙값과 같아 할인이 없다"
      },
      {
       "seat": "Buy",
@@ -2157,7 +2588,7 @@
      {
       "seat": "Sell",
       "to": "Strong Buy",
-      "text": "동종 중앙값 15.5배는 Fabrinet·Plexus가 끌어올린 값이다. Jabil·Flex·Sanmina는 13~15배다"
+      "text": "동종 중앙값 13.9배 위쪽은 Fabrinet·Plexus가 끌어올린 값이다. Flex·Sanmina는 9~12배다. 다음 4개 분기 EPS $17.62에 그 배수를 주면 지금 값과 차이가 거의 없다"
      },
      {
       "seat": "Strong Sell",
@@ -2171,12 +2602,13 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "배수 하단 논리는 남는다. 다만 하반기 쏠림을 인정해 한 단계 내린다",
+      "text": "12/4 급락으로 배수 하단 논리는 더 강해졌다. 다만 하반기 쏠림을 인정해 한 단계 내린다",
       "moved": "Buy"
      },
      {
       "seat": "Buy",
-      "text": "현금 순사용 범위가 나오기 전까지 Buy를 유지한다"
+      "text": "목표주가까지 여력이 10% 안팎이고 그 값이 약세 확률을 10%p 낮춘 판단에 기대고 있다. 현금 순사용 범위가 나올 때까지 한 단계 내린다",
+      "moved": "Neutral"
      },
      {
       "seat": "Neutral",
@@ -2196,15 +2628,15 @@
    }
   ],
   "final": {
-   "rating": "Buy",
+   "rating": "Neutral",
    "votes": {
     "Strong Buy": "Buy",
-    "Buy": "Buy",
+    "Buy": "Neutral",
     "Neutral": "Neutral",
     "Sell": "Neutral",
     "Strong Sell": "Sell"
    },
-   "reason": "2027 가이던스 대비 배수가 동종보다 낮다는 반박은 살아남았다. 현금 순사용 범위가 숫자로 없다는 반박도 살아남아 강한 쪽으로 가지 못했다",
+   "reason": "2027 가이던스 대비 배수가 동종보다 낮다는 반박은 살아남았다. 그러나 다음 4개 분기 EPS 기준 여력은 10% 안팎이고, 그 여력은 약세 확률을 계산값보다 10%p 낮춘 판단에 기댄다. 현금 순사용 범위가 숫자로 없다는 반박도 살아남아 가운데에 둔다",
    "dissent": "Sell 자리: 고객 1곳 35%와 2027 하반기 쏠림은 가이던스 한 번 놓치면 배수와 이익이 함께 빠지는 구조다"
   }
  },
@@ -2216,7 +2648,8 @@
   "CFO 교체 8-K(2026-09-11) https://www.sec.gov/Archives/edgar/data/1030894/000110465926107079/tm2625204d1_8k.htm",
   "자사주 매입 8-K(2026-10-30) https://www.sec.gov/Archives/edgar/data/1030894/000103089426000054/cls-20261030.htm",
   "Celestica 3Q 콜·분석가의 날 2026-10-27, 2Q 콜 2026-07-27(요지만)",
-  "라이선스 자료 요지 포함(IB 업종·확신 목록 노트, 마스터 노션) — 외부 공유 금지"
+  "라이선스 자료 요지 포함(IB 업종·확신 목록 노트, 마스터 노션) — 외부 공유 금지",
+  "Celestica FY2025 10-K https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm"
  ],
  "narrative_sources_note": "narrative_sources: 애널리스트 의견 변경 제목 21건, 커뮤니티·업종 제목은 걸러냄. 텔레그램 공개 채널 해당 글 없음. 로비 LDA 키 없음(미확인)",
  "overrides": {
@@ -2226,5 +2659,719 @@
    "lr": 0.09
   },
   "why": "규칙의 장기 이익률 15%는 위탁 제조사에 맞지 않는다 — 회사 2027 조정 영업이익률 가이던스가 9%이고 동종 TTM GAAP은 4~10%다. 장기도 9%로 둔다. 자본 효율은 TTM 5.55가 과거 저투자 기간 값이라 높다. 2027 매출 증가 약 $19B에 CAPEX $1.5~2B와 운전자본 투자(현금 순사용)가 붙어 증분 매출 ÷ 증분 자본을 약 3.5로 둔다(추정)"
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-12-31",
+   "2024-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     1630.7,
+     1532.2
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   1044.7,
+   995.0
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     333.1,
+     340.5
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     1119.9,
+     1119.2
+    ],
+    "accum": [
+     853.7,
+     811.2
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 130.1,
+    "amort": 45.6
+   },
+   {
+    "year": 2024,
+    "dep": 108.3,
+    "amort": 43.5
+   }
+  ],
+  "quarters": [
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 40.0,
+    "ppe_net": 537.2,
+    "ppe_gross": 1532.2
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 37.4,
+    "ppe_net": 536.5,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 45.3,
+    "ppe_net": 549.4,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 40.3,
+    "ppe_net": 551.9,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 52.7,
+    "ppe_net": 586.0,
+    "ppe_gross": 1630.7
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 39.6,
+    "ppe_net": 711.3,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 44.0,
+    "ppe_net": 1026.3,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 48.5,
+    "ppe_net": 1403.3,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    18230.2,
+    11281.7
+   ],
+   "ebit": [
+    1504.8,
+    928.9
+   ],
+   "acq_amort": [
+    45.6,
+    43.5
+   ],
+   "tax_rate": 0.21,
+   "lease_liab": [
+    212.3,
+    138.0,
+    null
+   ],
+   "lease_rate": 0.07,
+   "impairment_cum": 0.0,
+   "capital": {
+    "nwc": [
+     -1730.0,
+     336.2,
+     0.0
+    ],
+    "ppe": [
+     1403.3,
+     551.9,
+     0.0
+    ],
+    "rou": [
+     194.7,
+     124.5,
+     0.0
+    ],
+    "goodwill": [
+     333.3,
+     340.7,
+     0.0
+    ],
+    "intangibles": [
+     234.2,
+     275.4,
+     0.0
+    ],
+    "other": [
+     -35.7,
+     -108.0,
+     0.0
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 2545.7,
+    "ebit": 202.6,
+    "cogs": 2248.5,
+    "capex": 47.6,
+    "da": 40.0,
+    "amort": 11.5,
+    "bal": {
+     "ar": null,
+     "inv": 1760.6,
+     "prepaid": 259.3,
+     "ap": 1294.8,
+     "accrued": null,
+     "deferred_rev": 511.6,
+     "ppe": 537.2,
+     "rou": 124.4,
+     "goodwill": 340.5,
+     "intangibles": 308.0,
+     "other": -89.2
+    },
+    "lease": 135.1
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "rev": 2648.6,
+    "ebit": 128.8,
+    "cogs": 2374.7,
+    "capex": 36.7,
+    "da": 37.4,
+    "amort": 11.1,
+    "bal": {
+     "ar": null,
+     "inv": 1788.3,
+     "prepaid": 149.3,
+     "ap": 1377.8,
+     "accrued": null,
+     "deferred_rev": 471.8,
+     "ppe": 536.5,
+     "rou": 124.6,
+     "goodwill": 340.5,
+     "intangibles": 297.5,
+     "other": -102.1
+    },
+    "lease": 136.0
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "rev": 2893.4,
+    "ebit": 272.5,
+    "cogs": 2522.4,
+    "capex": 32.5,
+    "da": 45.3,
+    "amort": 11.1,
+    "bal": {
+     "ar": null,
+     "inv": 1918.1,
+     "prepaid": 251.3,
+     "ap": 1595.2,
+     "accrued": null,
+     "deferred_rev": 396.6,
+     "ppe": 549.4,
+     "rou": 123.5,
+     "goodwill": 340.8,
+     "intangibles": 286.8,
+     "other": -105.7
+    },
+    "lease": 138.1
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "rev": 3194.0,
+    "ebit": 325.0,
+    "cogs": 2777.9,
+    "capex": 37.3,
+    "da": 40.3,
+    "amort": 11.4,
+    "bal": {
+     "ar": null,
+     "inv": 2046.7,
+     "prepaid": 350.9,
+     "ap": 1679.8,
+     "accrued": null,
+     "deferred_rev": 381.6,
+     "ppe": 551.9,
+     "rou": 124.5,
+     "goodwill": 340.7,
+     "intangibles": 275.4,
+     "other": -108.0
+    },
+    "lease": 138.0
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 3654.9,
+    "ebit": 314.4,
+    "cogs": 3221.8,
+    "capex": 94.7,
+    "da": 52.7,
+    "amort": 12.0,
+    "bal": {
+     "ar": null,
+     "inv": 2188.0,
+     "prepaid": 251.5,
+     "ap": 1866.1,
+     "accrued": 1066.9,
+     "deferred_rev": 407.1,
+     "ppe": 586.0,
+     "rou": 124.1,
+     "goodwill": 333.1,
+     "intangibles": 266.2,
+     "other": -101.9
+    },
+    "lease": 139.2
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "rev": 4047.0,
+    "ebit": 272.1,
+    "cogs": 3609.8,
+    "capex": 229.5,
+    "da": 39.6,
+    "amort": 10.9,
+    "bal": {
+     "ar": null,
+     "inv": 2672.9,
+     "prepaid": 178.6,
+     "ap": 3087.9,
+     "accrued": 1066.9,
+     "deferred_rev": 388.7,
+     "ppe": 711.3,
+     "rou": 149.8,
+     "goodwill": 333.0,
+     "intangibles": 255.6,
+     "other": 25.8
+    },
+    "lease": 167.8
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "rev": 4698.6,
+    "ebit": 458.3,
+    "cogs": 4121.1,
+    "capex": 263.8,
+    "da": 44.0,
+    "amort": 11.9,
+    "bal": {
+     "ar": null,
+     "inv": 3401.7,
+     "prepaid": 298.7,
+     "ap": 3819.7,
+     "accrued": 1066.9,
+     "deferred_rev": 481.4,
+     "ppe": 1026.3,
+     "rou": 152.7,
+     "goodwill": 332.9,
+     "intangibles": 244.9,
+     "other": 36.6
+    },
+    "lease": 170.8
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "rev": 5829.7,
+    "ebit": 460.0,
+    "cogs": 5188.9,
+    "capex": 274.1,
+    "da": 48.5,
+    "amort": 10.5,
+    "bal": {
+     "ar": null,
+     "inv": 4509.7,
+     "prepaid": 309.6,
+     "ap": 5040.6,
+     "accrued": 1508.7,
+     "deferred_rev": 481.4,
+     "ppe": 1403.3,
+     "rou": 194.7,
+     "goodwill": 333.3,
+     "intangibles": 234.2,
+     "other": -35.7
+    },
+    "lease": 212.3
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2022,
+     46.3
+    ],
+    [
+     2023,
+     60.9
+    ],
+    [
+     2024,
+     78.0
+    ],
+    [
+     2025,
+     118.2
+    ]
+   ],
+   "sga": [
+    [
+     2022,
+     267.3
+    ],
+    [
+     2023,
+     303.2
+    ],
+    [
+     2024,
+     293.5
+    ],
+    [
+     2025,
+     259.9
+    ]
+   ]
+  },
+  "missing": [
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "1030894",
+  "as_of": "2026-12-06",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-04-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000018/cls-20260408.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm"
+  },
+  "form4_12m": {
+   "filings": 86,
+   "read": 40,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 149,
+   "sell_usd": 151001608,
+   "sell_planned_n": 149
+  }
+ },
+ "scenario_probs_why": "계산값(약세 55·기본 35·강세 10)에서 약세를 10%p 낮추고 기본·강세를 5%p씩 올렸다. 2027 매출 +90%는 회사가 부품·램프 위험을 넣었다고 밝힌 공식 가이던스이고, 3Q 매출은 가이던스 상단을 넘었다. 같은 규모 기업의 기저율만큼 약세를 두지는 않는다. 다만 이익이 2027 하반기에 몰려 있어 조정 폭은 한도까지만 쓴다",
+ "social": {
+  "as_of": "2026-12-06",
+  "few": true,
+  "views": [],
+  "summary": "최근 7일 추적 커뮤니티 언급은 없다(점수 없음 — 낮은 점수가 아니다). 11월 한 달은 글 5건(X·서브스택, 점수 70 Moderate), 10월은 26건으로 3Q 실적과 2027 매출 $40B 가이던스를 두고 의견이 갈렸다. 급락 구간(11/20~25, 12/4)에 리테일 글은 늘지 않았다"
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "회사가 2027 매출 $40B(+90%)를 가이던스로 냈고 2028 추정은 $51B다. 반대 근거는 10% 초과 고객 3곳이 매출의 66%라는 점이다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926118978/tm2628147d1_8k.htm"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM 영업이익 $1.50B가 투하자본 $3.28B 위에서 나와 자본수익률이 자본비용을 크게 넘는다. 반대 근거는 이중 공급 관행과 고객 집중이라 해자 판정은 보통이다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000050/cls-20260930.htm"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "CAPEX가 2026 약 $1.0B에서 2027 $1.5~2.0B로 늘고 회사는 이미 수주한 프로그램용이라고 밝혔다. 반대 근거는 2027 현금 순사용과 재고 $4.51B다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926118978/tm2628147d1_8k.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "최근 12개월 임원 장내 매수는 0건, 매도는 149건 $151.0M이다. 149건 모두 사전 계획 매도라는 점과 10월 CFO 교체가 내부 승계였다는 점은 반대 근거다",
+    "evidence": "Form 4 84건(SEC 제출, 2025-12~2026-11)"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "2년 뒤 EPS 추정이 다음 12개월보다 62% 높다. 반대 근거는 그 증가가 2027 하반기 두 프로그램에 몰려 있다는 점이다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1030894/000110465926118978/tm2628147d1_8k.htm"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "시가총액 $26B에서 5년 5배는 2028 추정 EPS $28.6 이후에도 고성장이 이어져야 한다. 2029년 이후 경로를 확인할 자료가 없다. Fwd 1Y P/E 11.6배가 동종 중앙 13.9배보다 낮다는 점은 반대 근거다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1030894/000103089426000011/cls-20251231.htm"
+   }
+  },
+  "dissent": {
+   "view": "people",
+   "why": "주가가 고점에서 절반이 됐는데 임원 장내 매수가 한 건도 없다. 사전 계획 매도가 대부분이라 방향을 단정할 수는 없지만 확신의 증거도 없다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 조정 영업이익률(2027 가이던스 9%)",
+    "FCF와 현금 회전일",
+    "10% 초과 고객 몫"
+   ],
+   "rule": "가격만 빠지고 세 지표가 살아 있으면 판단을 유지한다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "가이던스는 그대로인데 값만 내렸다",
+    "claim": "11월 하락은 회사 숫자가 아니라 배수에서 나왔다",
+    "evidence": "11/3 $259.94 → 12/4 $205.10(−21%), 11/25 종가 $191.95. 12/4 하루 −10.9%. 그 사이 새 8-K·가이던스 변경 없음. 2027 가이던스 매출 $40B·조정 영업이익률 9% 유지",
+    "variant": "시장은 AI 인프라 수요를 의심해 판다고 읽히지만, 회사 수요 지표는 바뀐 것이 없다. Fwd 1Y P/E 11.6배는 동종 중앙 13.9배보다 낮다",
+    "proof": "4Q26 매출이 가이던스 $6.275~6.575B 안에 드는지",
+    "source": "3Q26 실적 8-K, SEC 제출 목록"
+   },
+   {
+    "title": "이익은 2027 하반기에 몰려 있다",
+    "claim": "다음 4개 분기 EPS는 2027 연간 가이던스보다 낮다",
+    "evidence": "다음 4개 분기 EPS 추정 $17.62, 2027 가이던스 $21.50. 분기 EPS 추정은 1Q27 $3.82에서 4Q27 $7.35로 올라간다",
+    "variant": "12개월 배수로 보면 싸 보이지만, 그 이익의 큰 몫이 하반기 두 프로그램에 달려 있다. 밀리면 약세 시나리오가 먼저 온다",
+    "proof": "1Q27 가이던스와 상반기 1.6T·Helios 램프 매출",
+    "source": "3Q 콜·분석가의 날 2026-10-27"
+   },
+   {
+    "title": "할인의 몫은 현금 전환이다",
+    "claim": "매출이 두 배가 되는 해에 현금은 줄어든다",
+    "evidence": "재고 $4.51B(연초 $2.19B), 3Q 매출채권 매각 $700.8M 신규, 2027 현금 순사용 예고, 순현금 약 $2.9B",
+    "variant": "수요가 아니라 운전자본이 값을 누른다고 본다. 현금 회전일이 지켜지면 할인이 줄어든다",
+    "proof": "4Q26 FCF 흑자와 현금 회전일 45일 이하",
+    "source": "3Q26 10-Q"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-10-27",
+    "status": "완료",
+    "kind": "생성",
+    "event": "3Q26 실적·분석가의 날 — 2027 매출 $40B 가이던스",
+    "reaction": "+12.1%"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "공시 없이 급락(원인 미확인)",
+    "reaction": "-13.0%"
+   },
+   {
+    "date": "2026-11-20",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "기술주 동반 하락 보도 속 급락(원인 확정 아님)",
+    "reaction": "-16.1%"
+   },
+   {
+    "date": "2026-12-04",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "공시 없이 급락 — 기술주 동반 하락 보도(원인 확정 아님)",
+    "reaction": "-10.9%"
+   },
+   {
+    "date": "2027-01 말(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·1Q27 가이던스",
+    "check": "4Q 매출 $6.275B 이상, 조정 EPS $3.37 이상, FCF 흑자, 현금 회전일 45일 이하",
+    "then": "모두 맞으면 기본~강세, 매출이 하단 아래면 약세"
+   },
+   {
+    "date": "2027-02(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY2026 10-K",
+    "check": "구매 약정 잔액, 10% 초과 고객 몫, 재고",
+    "then": "고객 1위 몫이 꺾이면 약세"
+   },
+   {
+    "date": "2027 상반기",
+    "status": "예정",
+    "kind": "확인",
+    "event": "AMD Helios 스위치·1.6T 램프",
+    "check": "상반기 분기 매출 $7.2B·$8.6B 추정 달성",
+    "then": "달성하면 하반기 쏠림 위험이 줄어든다"
+   }
+  ],
+  "trade": {
+   "watch": "11/25 종가 저점 $191.95와 겹치는 지지 구간 가운데 기본 시나리오 대비 할인이 있는 곳만 본다",
+   "confirm": "4Q26 매출이 가이던스 범위 안이고 FCF가 흑자",
+   "invalid": "4Q 매출이 $6.275B 아래이거나 2027 가이던스 하향, 추가 증자",
+   "trim": "목표주가 부근에서는 2027 하반기 프로그램 일정이 숫자로 확인됐는지를 먼저 본다",
+   "style": "11/5 −13.0%, 11/20 −16.1%, 12/4 −10.9%처럼 공시 없는 날에도 하루 10% 넘게 움직였다. 실적 전후 변동성이 크다"
+  }
+ },
+ "scenario_probs": {
+  "bear": 0.45,
+  "base": 0.4,
+  "bull": 0.15
+ },
+ "ops": {
+  "q": [
+   {
+    "period": "2022-12-31",
+    "inventory": 2350300000,
+    "ocf": 101300000,
+    "capex": -32300000,
+    "fcf": null
+   },
+   {
+    "period": "2023-03-31",
+    "inventory": 2403300000,
+    "ocf": 45200000,
+    "capex": -33100000,
+    "fcf": null
+   },
+   {
+    "period": "2023-06-30",
+    "inventory": 2345600000,
+    "ocf": 100400000,
+    "capex": -32100000,
+    "fcf": null
+   },
+   {
+    "period": "2023-09-30",
+    "inventory": 2261100000,
+    "ocf": 62600000,
+    "capex": -27000000,
+    "fcf": null
+   },
+   {
+    "period": "2023-12-31",
+    "inventory": 2104300000,
+    "ocf": 118000000,
+    "capex": -32900000,
+    "fcf": null
+   },
+   {
+    "period": "2024-03-31",
+    "inventory": 1951600000,
+    "ocf": 108100000,
+    "capex": -40400000,
+    "fcf": null
+   },
+   {
+    "period": "2024-06-30",
+    "inventory": 1843900000,
+    "ocf": 99600000,
+    "capex": -36900000,
+    "fcf": null
+   },
+   {
+    "period": "2024-09-30",
+    "inventory": 1820500000,
+    "ocf": 122800000,
+    "capex": -46000000,
+    "fcf": null
+   },
+   {
+    "period": "2024-12-31",
+    "inventory": 1760600000,
+    "ocf": 74900000,
+    "capex": -47600000,
+    "fcf": null
+   },
+   {
+    "period": "2025-03-31",
+    "inventory": 1788300000,
+    "ocf": 130300000,
+    "capex": -36700000,
+    "fcf": null
+   },
+   {
+    "period": "2025-06-30",
+    "inventory": 1918100000,
+    "ocf": 152400000,
+    "capex": -32500000,
+    "fcf": null
+   },
+   {
+    "period": "2025-09-30",
+    "inventory": 2046700000,
+    "ocf": 126200000,
+    "capex": -37300000,
+    "fcf": null
+   },
+   {
+    "period": "2025-12-31",
+    "inventory": 2188000000,
+    "ocf": 250600000,
+    "capex": -94700000,
+    "fcf": null
+   },
+   {
+    "period": "2026-03-31",
+    "inventory": 2672900000,
+    "ocf": 356300000,
+    "capex": -229500000,
+    "fcf": null
+   },
+   {
+    "period": "2026-06-30",
+    "inventory": 3401700000,
+    "ocf": 410900000,
+    "capex": -263800000,
+    "fcf": null
+   },
+   {
+    "period": "2026-09-30",
+    "inventory": 4509700000,
+    "ocf": 389700000,
+    "capex": -274100000,
+    "fcf": null
+   }
+  ],
+  "orders_label": null,
+  "backlog_label": null,
+  "source": "Fiscal.ai company_financials_standardized(재무상태표·현금흐름표)"
  }
 }
