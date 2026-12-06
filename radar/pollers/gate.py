@@ -8,6 +8,7 @@
    종목이 안 잡힌 항목은 정책·학회·협회·X·리서치·지정 매체 기사만 저장(업계 전반 자료). 보도자료·공시는 종목이 있어야 한다.
 """
 import json
+import re
 from datetime import datetime, timedelta
 
 from . import common
@@ -198,7 +199,66 @@ def is_fresh(item, stage="collect"):
     if dt is None:
         return dtype not in rule.get("drop_undated", [])
     hours = limits.get(dtype, limits.get("default", 48))
-    return common.now_kst() - dt <= timedelta(hours=hours)  # 미래 시각(지방 회의 예정일 등)은 통과
+    if common.now_kst() - dt > timedelta(hours=hours):
+        return False
+    # 본문 일자 대조(2026-12-06 마스터 지시 "시의성을 준수하도록 하라" — Nebius×Bloom 5-20 보도자료가 사이트맵 수정 시각 12-06으로 새 글처럼 나갔다):
+    # published_at이 수정 시각·탐지 시각 대체값이면 실제 발행일이 아니다. URL·제목·요약의 명시 일자, 없으면 원문 페이지의 발행 메타를 본다
+    cd = content_date(item, fetch=_unverified(item, dt))
+    return cd is None or common.now_kst() - cd <= timedelta(hours=max(hours, 72))
+
+
+MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+
+
+def _unverified(item, dt):
+    """published_at이 실제 발행일이 아닐 수 있는가 — 사이트맵 lastmod이거나 탐지 시각과 2분 안(수집기가 날짜를 못 찾아 '지금'을 넣은 경우)"""
+    if "lastmod" in str(item.get("snippet") or ""):
+        return True
+    try:
+        det = datetime.fromisoformat(str(item.get("detected_at")))
+        return abs((det - dt).total_seconds()) < 120
+    except (TypeError, ValueError):
+        return False
+
+
+def _dates_in(text):
+    out = []
+    for y, m, d in re.findall(r"(20\d\d)[/._-](\d{1,2})[/._-](\d{1,2})(?!\d)", text):
+        out.append((int(y), int(m), int(d)))
+    for mon, d, y in re.findall(r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2}),?\s+(20\d\d)", text, re.I):
+        out.append((int(y), MONTHS.index(mon.lower()[:3]) + 1, int(d)))
+    for y, m, d in re.findall(r"(20\d\d)\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일", text):
+        out.append((int(y), int(m), int(d)))
+    res = []
+    for y, m, d in out:
+        try:
+            res.append(datetime(y, m, d, 23, 59, tzinfo=common.KST))
+        except ValueError:
+            pass
+    return res
+
+
+META = re.compile(r'(?:article:published_time|datePublished|"pubdate"|name="date"|property="og:published_time")[^>]{0,80}?(?:content=|:)\s*"?(20\d\d-\d\d-\d\d)', re.I)
+
+
+def content_date(item, fetch=False):
+    """본문이 말하는 발행일(가장 늦은 명시 일자) — URL·제목·요약, fetch면 원문 페이지 발행 메타(robots 허용 시). 못 찾으면 None"""
+    ds = _dates_in(" ".join(str(item.get(k) or "") for k in ("url", "title")))
+    if not ds and fetch and item.get("url", "").startswith("http"):
+        try:
+            import urllib.robotparser
+            from urllib.parse import urlsplit
+            u = urlsplit(item["url"])
+            rp = urllib.robotparser.RobotFileParser(f"{u.scheme}://{u.netloc}/robots.txt")
+            rp.read()
+            if rp.can_fetch("*", item["url"]):
+                html = common.http_get(item["url"], timeout=15).decode("utf-8", "replace")[:400000]
+                ds = [datetime.fromisoformat(x).replace(hour=23, minute=59, tzinfo=common.KST) for x in META.findall(html)]
+                if not ds:
+                    ds = _dates_in(re.sub(r"<[^>]+>", " ", html)[:20000])[:1]   # 본문 앞쪽 첫 일자(머리 날짜줄)
+        except Exception:
+            return None
+    return max(ds) if ds else None
 
 
 def apply(items):

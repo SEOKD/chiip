@@ -25,3 +25,17 @@ class T1(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestContentDate(unittest.TestCase):   # 2026-12-06 마스터 지시 "시의성을 준수하도록 하라"
+    def test_url_date_overrides_fake_published(self):
+        import sys as _s
+        from pathlib import Path as _P
+        _s.path.insert(0, str(_P(__file__).resolve().parents[1] / "radar"))
+        from pollers import gate as G
+        it = {"url": "https://x.com/news/2026/05/20/old", "title": "t", "published_at": G.common.iso(G.common.now_kst()),
+              "detected_at": G.common.iso(G.common.now_kst()), "doc_type": "보도자료", "snippet": ""}
+        self.assertFalse(G.is_fresh(it, "collect"))
+        it2 = dict(it, url="https://x.com/news/new-post")
+        G.content_date = (lambda item, fetch=False: None) if False else G.content_date
+        self.assertTrue(G.is_fresh(dict(it2, detected_at="2000-01-01T00:00:00+09:00"), "collect"))
