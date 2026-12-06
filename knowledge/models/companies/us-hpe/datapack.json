@@ -1,0 +1,3757 @@
+{
+ "id": "us-hpe",
+ "name": "Hewlett Packard Enterprise",
+ "ticker": "HPE",
+ "as_of": "2026-12-04",
+ "unit": "B$",
+ "industry": "computers",
+ "region_mix": {
+  "US": 0.375,
+  "EU": 0.356,
+  "JP": 0.06,
+  "KR": 0.02,
+  "TW": 0.02,
+  "CN": 0.02,
+  "ROW": 0.149
+ },
+ "tax": 0.14,
+ "main_metric": "eps",
+ "main_metric_why": "회사가 비GAAP 희석 EPS로 연간·분기 가이던스를 낸다(FY27 $5.05~5.35). 선행 EPS 흑자, EBITDA만 가이던스하지 않는다",
+ "profile": {
+  "price": 46.22,
+  "shares_basic": 1.316,
+  "shares_date": "2026-10-31",
+  "cash": 5.753,
+  "debt": 18.645,
+  "source": "가격 = 2026-12-04 종가(TradingView). 주식 수 1,316M주(2026-10-31 재무상태표, 4Q 실적 보도자료). 현금 $5,753M. 차입 = 단기 $3,645M + 장기 $15,000M = $18,645M — 운용리스 부채 $1,712M(2025-10-31 값, 2026-10-31 값은 10-K 제출 전이라 미확인)은 leases 칸에 따로 둔다. 차입 가운데 금융 서비스(고객 리스·할부)에 붙는 몫이 2025-10-31 기준 $11.6B였다(10-K)"
+ },
+ "dilution": {
+  "potential_total": 0.1143,
+  "date": "2026-10-31",
+  "source": "직원 주식 보상 희석 효과 34M주(4Q 실적 보도자료 EPS 계산표) + Series C 의무전환우선주 76.1M주(최소 전환 비율, 2027-09-01 전환 — 주가가 낮으면 93.2M주까지) + Oracle 워런트 최대 4.16M주(행사가 $0.01, 구매 마일스톤 베스팅, 10-Q). RSU 잔량은 2025-10-31 기준 75.4M주",
+  "share_class_note": ""
+ },
+ "financials": {
+  "rev_ttm": 46.739,
+  "ebit_ttm": 4.564,
+  "invested_capital": 42.225,
+  "capex_ttm": 2.704,
+  "da_ttm": 3.456,
+  "sbc_ttm": 0.743,
+  "rev_growth_ttm": 0.363,
+  "acq_ttm": 0.0,
+  "rnd_ttm": 3.887,
+  "basis": "GAAP",
+  "note": "TTM = FY26 4개 분기 합(4Q 실적 보도자료). GAAP 영업이익 $4,564M(비GAAP $7,043M). 투하자본 = 자기자본 $27,556M + 비지배 $65M + 차입 $18,645M + 운용리스 $1,712M − 현금 $5,753M = $42,225M. 설비투자 $2,704M은 고객 임대 장비 투자를 포함한 총액(유형자산 매각 대금 $688M 차감 전). 매출 성장 = $46,739M ÷ $34,296M − 1(Juniper 2025-07 편입 포함, 회사 정규화 기준 +23%)"
+ },
+ "sbc_pct_rev": 0.0159,
+ "sbc_why": "컨센서스·가이던스 이익이 비GAAP(주식 보상 제외) 기준 — FY26 주식 보상 $743M ÷ 매출 $46,739M",
+ "consensus": {
+  "rev": {
+   "FY2027": 60.43,
+   "FY2028": 66.23
+  },
+  "rev_low": {
+   "FY2027": 53.05,
+   "FY2028": 54.35
+  },
+  "rev_high": {
+   "FY2027": 63.75,
+   "FY2028": 72.68
+  },
+  "ebit_margin": {
+   "FY2027": 0.148,
+   "FY2028": 0.151
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "eps": {
+   "FY2027": 5.2217,
+   "FY2028": 5.9731
+  },
+  "eps_low": {
+   "FY2027": 4.69,
+   "FY2028": 5.3
+  },
+  "eps_high": {
+   "FY2027": 5.61,
+   "FY2028": 6.72
+  },
+  "n_analysts": 21,
+  "revisions_90d": {
+   "eps": 0.26
+  },
+  "quarters_act": {
+   "2026Q1": 9.301,
+   "2026Q2": 10.678,
+   "2026Q3": 12.213,
+   "2026Q4": 14.547
+  },
+  "quarters_est": {
+   "2027Q1": 14.644,
+   "2027Q2": 14.19,
+   "2027Q3": 15.833,
+   "2027Q4": 16.928
+  },
+  "ratings": {
+   "buy": 17,
+   "hold": 10,
+   "sell": 0,
+   "total": 27,
+   "target_mean": 64.58,
+   "target_low": 50,
+   "target_high": 88,
+   "as_of": "2026-12-07",
+   "source": "Easyconomics 개요(yfinance)"
+  },
+  "source": "연간 매출·EPS 평균·최저·최고·애널리스트 수 = Alpha Vantage 추정(2026-12-07, 21명) — 대체 원천. 분기 매출 추정 = Easyconomics 재무제표 탭 추정 열(네 분기 합 $61.6B로 연간 평균 $60.4B보다 높다 — 출처가 달라 범위로 읽는다). 비GAAP 영업이익률은 컨센서스 미수록 — EPS 평균 × 가이던스 희석 주식(FY27 1.43B, 콜)에서 역산한 계산값(FY27 14.8%, 회사 가이던스 14~15%)",
+  "note": "FY27 EPS 평균은 90일 전 $4.14 → 지금 $5.22(+26%), 최근 30일 상향 17건·하향 0건",
+  "surprise": [
+   {
+    "period": "2026Q1",
+    "report_date": "2026-01-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 9301,
+    "est": 9349.4,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-03-09"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-04-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 10678,
+    "est": 9779.1,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-06-01"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-07-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 12213,
+    "est": 11968.9,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-09-02"
+   },
+   {
+    "period": "2026Q4",
+    "report_date": "2026-10-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 14547,
+    "est": 14473.9,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-11-23"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-01-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.65,
+    "est": 0.5865,
+    "est_src": "yfinance",
+    "basis": "non_gaap",
+    "earnings_date": "2026-03-09"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-04-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.79,
+    "est": 0.5347,
+    "est_src": "yfinance",
+    "basis": "non_gaap",
+    "earnings_date": "2026-06-01"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-07-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 1.11,
+    "est": 0.9316,
+    "est_src": "yfinance",
+    "basis": "non_gaap",
+    "earnings_date": "2026-09-02"
+   },
+   {
+    "period": "2026Q4",
+    "report_date": "2026-10-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 1.43,
+    "est": 1.2821,
+    "est_src": "yfinance",
+    "basis": "non_gaap",
+    "earnings_date": "2026-11-23"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-01-31",
+    "metric": "EBIT",
+    "unit": "M$",
+    "actual": 1182,
+    "est": null,
+    "basis": "non_gaap",
+    "earnings_date": "2026-03-09"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-04-30",
+    "metric": "EBIT",
+    "unit": "M$",
+    "actual": 1423,
+    "est": null,
+    "basis": "non_gaap",
+    "earnings_date": "2026-06-01"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-07-31",
+    "metric": "EBIT",
+    "unit": "M$",
+    "actual": 1979,
+    "est": null,
+    "basis": "non_gaap",
+    "earnings_date": "2026-09-02"
+   },
+   {
+    "period": "2026Q4",
+    "report_date": "2026-10-31",
+    "metric": "EBIT",
+    "unit": "M$",
+    "actual": 2459,
+    "est": null,
+    "basis": "non_gaap",
+    "earnings_date": "2026-11-23"
+   }
+  ],
+  "price_window": {
+   "from": 51.83,
+   "to": 46.22,
+   "note": "3Q 실적 콜 9/2 종가 → 12/4 종가"
+  }
+ },
+ "guidance": {
+  "rev_fy0": [
+   59.4,
+   63.1
+  ],
+  "ebit_margin_fy0": 0.145,
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "items": [
+   "FY27 매출 성장 27~35%($59.4~63.1B) — 6월 +8~12% → 9월 +13~17% → 11월 재상향",
+   "FY27 비GAAP EPS $5.05~5.35(9월 $4.40~4.60), GAAP EPS $3.68~3.98",
+   "FY27 비GAAP 영업이익 성장 23~30%, 영업이익률 14~15%(콜)",
+   "FY27 잉여현금흐름 최소 $5.5B, 그 75% 이상을 배당·자사주로 — 자사주 약 $3B(콜)",
+   "FY27 네트워킹 매출 성장 10%대 후반~20%대 초반·영업이익률 20%대 중후반, 클라우드·AI 매출 성장 30~40%·영업이익률 약 14%(콜)",
+   "1Q FY27 매출 $14.0~14.6B, 비GAAP EPS $1.30~1.40"
+  ],
+  "next": {
+   "period": "1Q27",
+   "rev": 14300,
+   "rev_cons": 14322,
+   "eps": 1.35,
+   "eps_cons": 1.356,
+   "unit": "$M",
+   "basis": "회사 가이던스 중간(매출 $14.0~14.6B, 비GAAP EPS $1.30~1.40). 컨센서스 = Alpha Vantage 분기 추정 평균(16~17명)"
+  },
+  "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm · 4Q FY26 어닝콜"
+ },
+ "call": {
+  "date": "2026-11-23",
+  "prev_date": "2026-09-02",
+  "tone": "up",
+  "tone_score": 8.9,
+  "tone_delta": -0.1,
+  "guidance_direction": "raise",
+  "source": "Easyconomics 실적 정리·어닝콜 변화 비교(4Q FY26 2026-11-23, 직전 3Q FY26 2026-09-02) — 대체 원천 · 실적 보도자료(8-K EX-99.1) · UBS 콘퍼런스 노트(2026-12-02)",
+  "script": {
+   "kind": "전문",
+   "source": "Easyconomics earnings_summary·earnings_call_changes(제3자 전사)",
+   "date": "2026-11-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+  },
+  "kpis": [
+   "4Q 매출 $14.55B(+50%), 비GAAP EPS $1.43(+131%) — 컨센서스 $14.47B·$1.28 상회",
+   "4Q 매출총이익률 38.0%(3Q 40.1%), 비GAAP 영업이익률 16.9%",
+   "클라우드·AI 매출 $11.26B(+69%)·영업이익률 18.4%, 서버 매출 +95%",
+   "네트워킹 매출 $3.06B(+12%)·영업이익률 22.1%, 주문 +56%",
+   "AI 시스템 주문 $4.5B·매출 $2.5B, 네트워킹 AI 주문 $1.2B·연말 잔고 $1.7B",
+   "FY26 잉여현금흐름 $4.5B, 재고 $14.1B, 순레버리지 1.4배"
+  ],
+  "guidance_change": "FY27 매출 성장 +13~17% → +27~35%, 비GAAP EPS $4.40~4.60 → $5.05~5.35, 잉여현금흐름 최소 $5.0B → $5.5B. 클라우드·AI 영업이익률 약 13% → 약 14%",
+  "new": [
+   "Helios(AMD 가속기 랙)를 FY27 가이던스에 처음 넣었다 — 9월에는 일정이 굳지 않았다며 뺐다",
+   "Vultr에서 $1B 넘는 Helios 랙 주문",
+   "FY27 자사주 약 $3B·분기 배당 19% 인상($0.17), 자사주 한도 $5B 증액",
+   "Juniper 통합 완료 선언, 비용 시너지 목표 $800M(FY28)",
+   "(UBS 12-02 콘퍼런스) 취소·이중 주문 징후 없음, Helios 스케일업 스위치는 Celestica와 고객별로 나눠 갖는다, 2027년 부품가 전가는 1대 1에 가깝다"
+  ],
+  "gone": [
+   "\"협력사 클린룸 증설로 2027년 공급이 나아진다\"는 9월 설명 — 이번에는 제약이 2028년 하반기까지라고 했다"
+  ],
+  "analyst_focus": [
+   "BofA",
+   "Evercore",
+   "Morgan Stanley",
+   "UBS",
+   "JPMorgan",
+   "Barclays",
+   "Raymond James"
+  ],
+  "risks": [
+   "FY27 하반기 매출총이익률 하락 — AI 서버 비중 상승과 원가가 판매가보다 빨리 오르는 구조",
+   "메모리·NAND 공급 제약이 2028년 하반기까지",
+   "Helios·Oracle 매출이 하반기에 몰려 데이터센터 준비·부품 리드타임에 따라 밀릴 수 있다",
+   "네트워크 부품 리드타임 28~40주",
+   "4Q 스토리지 매출은 공공·기업 대형 거래 몇 건의 영향"
+  ],
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "FY27 매출 성장 목표 상향",
+    "label": "FY27 매출 목표",
+    "prior": "+13~17%",
+    "latest": "+27~35%($59.4~63.1B)",
+    "driver": "rev0",
+    "shift": 0.139,
+    "confidence": 0.8,
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   },
+   {
+    "id": "F2",
+    "kind": "신규",
+    "item": "Helios를 가이던스에 편입, Vultr $1B 넘는 주문",
+    "label": "Helios 편입",
+    "prior": "가이던스에서 제외",
+    "latest": "기여 포함(하반기 집중)",
+    "driver": "growth_start",
+    "shift": 0.01,
+    "confidence": 0.5,
+    "source": "4Q FY26 어닝콜(2026-11-23) · Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm"
+   },
+   {
+    "id": "F3",
+    "kind": "업데이트",
+    "item": "Juniper 비용 시너지 목표",
+    "label": "Juniper 시너지",
+    "prior": "$600M(FY28)",
+    "latest": "$800M(FY28)",
+    "driver": "margin_lr",
+    "shift": 0.003,
+    "confidence": 0.5,
+    "source": "Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm"
+   },
+   {
+    "id": "F4",
+    "kind": "부정",
+    "item": "하반기 원가가 판매가보다 빨리 오른다",
+    "label": "하반기 마진 하락",
+    "prior": "AI 비중·거래 구성 정상화로 완만한 하락",
+    "latest": "원가 상승이 가격 인상을 앞선다고 명시",
+    "driver": "margin_target",
+    "shift": -0.005,
+    "confidence": 0.8,
+    "source": "4Q FY26 어닝콜(2026-11-23)"
+   }
+  ]
+ },
+ "peers_basis": "ntm",
+ "peers_source": "동종 = HPE가 10-K 경쟁사로 적은 회사 가운데 미국 상장·시가총액 0.2~5배 범위 5곳: Dell(서버·스토리지), Super Micro(AI 서버), NetApp(스토리지), Arista(데이터센터 네트워크), Nokia(라우팅·광 네트워크). 가격·시총·TTM 이익률·선행 P/E = Easyconomics 개요(yfinance, 2026-12-04 종가) — 대체 원천. 선행 P/E는 '다음 회계연도 EPS' 기준이라 회계연도가 7월·4월·6월에 끝나는 회사는 12개월 선행보다 조금 먼 이익이다(배수가 낮게 나오는 쪽). Cisco(18.1배)는 가장 직접적인 네트워크 경쟁사지만 시가총액이 HPE의 7배라 규모 기준 밖이어서 참고로만 적는다. Pure Storage(현 Everpure)·Lenovo는 같은 원천에 자료가 없어 뺐다",
+ "peers": [
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "rev": 179.129,
+   "ebit_margin": 0.1125,
+   "mcap": 225.82,
+   "pb": null,
+   "debt": 37.697,
+   "cash": 13.553,
+   "ev_sales": 1.394,
+   "growth": 1.034,
+   "pe_fwd": 10.21,
+   "hist_q": [
+    {
+     "date": "2026-01-31",
+     "pe_ttm": 11.06
+    },
+    {
+     "date": "2026-04-30",
+     "pe_ttm": 15.3
+    },
+    {
+     "date": "2026-07-31",
+     "pe_ttm": 22.05
+    },
+    {
+     "date": "2026-10-31",
+     "pe_ttm": 16.81
+    }
+   ]
+  },
+  {
+   "ticker": "NTAP",
+   "name": "NetApp",
+   "rev": 7.986,
+   "ebit_margin": 0.2608,
+   "mcap": 33.7,
+   "pb": 20.43,
+   "debt": 2.533,
+   "cash": 3.396,
+   "ev_sales": 4.112,
+   "growth": 0.349,
+   "pe_fwd": 13.97,
+   "hist_q": [
+    {
+     "date": "2026-01-31",
+     "pe_ttm": 12.59
+    },
+    {
+     "date": "2026-04-30",
+     "pe_ttm": 13.59
+    },
+    {
+     "date": "2026-07-31",
+     "pe_ttm": 19.44
+    },
+    {
+     "date": "2026-10-31",
+     "pe_ttm": 19.98
+    }
+   ]
+  },
+  {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "rev": 11.89,
+   "ebit_margin": 0.4383,
+   "mcap": 247.69,
+   "pb": 15.06,
+   "debt": 0.0,
+   "cash": 14.359,
+   "ev_sales": 19.624,
+   "growth": 0.585,
+   "pe_fwd": 32.47,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 44.42
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 38.73
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 49.1
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 52.07
+    }
+   ]
+  },
+  {
+   "ticker": "SMCI",
+   "name": "Super Micro Computer",
+   "rev": 53.991,
+   "ebit_margin": 0.0833,
+   "mcap": 16.17,
+   "pb": 1.37,
+   "debt": 9.179,
+   "cash": 6.913,
+   "ev_sales": 0.42,
+   "growth": 2.975,
+   "pe_fwd": 3.53,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 16.63
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 9.94
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 8.19
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 8.15
+    }
+   ]
+  },
+  {
+   "ticker": "NOK",
+   "name": "Nokia",
+   "rev": 20.848,
+   "ebit_margin": 0.0989,
+   "mcap": 44.82,
+   "pb": 1.88,
+   "debt": 3.374,
+   "cash": 5.006,
+   "ev_sales": 2.076,
+   "growth": 0.097,
+   "pe_fwd": 16.43,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 18.93
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 21.95
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 33.3
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 23.59
+    }
+   ]
+  }
+ ],
+ "multiples_now": {
+  "pe_fwd": 8.852,
+  "pe_fwd2": 7.74,
+  "growth": 0.293,
+  "note": "Fwd 1Y = FY2027(2026-11~2027-10) 비GAAP EPS 평균 $5.22, Fwd 2Y = FY2028 $5.97. 성장 = FY27 매출 컨센서스 $60.43B ÷ FY26 $46.74B − 1"
+ },
+ "forward": {
+  "as_of": "2026-12-04",
+  "ntm": {
+   "eps": 5.2217,
+   "revenue": 60430000000,
+   "rev_ttm": 46739000000
+  },
+  "horizons": {
+   "2": {
+    "eps": 5.9731,
+    "ext": 2
+   }
+  },
+  "guided": {
+   "eps": true,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "alphavantage"
+  },
+  "source": "Fwd 1Y = FY2027 비GAAP EPS 평균 $5.22(Alpha Vantage, 21명, 범위 $4.69~5.61), Fwd 2Y = FY2028 $5.97(19명). Fwd 3Y는 추정 없음(미확인). 과거 선행 배수 이력은 대체 원천이 없어 비웠다"
+ },
+ "multiple_view": {
+  "adj": -0.12,
+  "why": "동종 중앙값은 네트워크 전업(Arista 32.5배)이 끌어올린 값이다. HPE 이익의 약 60%는 서버·스토리지에서 나오므로 이익 구성으로 가중한 배수를 기준으로 낮춘다 — 네트워크 3곳(Arista 32.5·Cisco 18.1·Nokia 16.4)의 가운데 값 18.1배 × FY27 영업이익 몫 약 40% + 서버·스토리지 3곳(Dell 10.2·NetApp 14.0·Super Micro 3.5)의 가운데 값 10.2배 × 약 60% = 13.4배로, 15.2배보다 12% 낮다"
+ },
+ "target_view": {
+  "adj": 0.0,
+  "why": "요인에 안 잡히는 판단 없음"
+ },
+ "moat": {
+  "summary": "해자는 넓지 않다. 서버·스토리지는 부품을 사서 조립·통합하는 사업이라 가격 결정력이 메모리·GPU 쪽에 있고, 버티는 힘은 깔아 둔 장비에 붙는 서비스·금융과 네트워크 운영 소프트웨어에서 나온다. FY26 GAAP 영업이익 기준 투하자본 수익률은 약 9%로 자본비용(약 11%)에 못 미친다.",
+  "items": [
+   {
+    "kind": "설치 기반에 붙는 서비스·금융",
+    "verdict": "보통",
+    "claim": "기업·공공 고객에 깔린 서버·스토리지·네트워크 장비에 유지보수·구독·리스가 붙어 장비 교체 때 다시 선택될 확률을 높인다",
+    "evidence": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm — 이연 수익 $10.9B(2026-07-31) · 4Q FY26 어닝콜(2026-11-23) — 전사 ARR $3.5B 이상(+12%), 4Q 금융 취급액 $2.1B(+43%)",
+    "quant": "이연 수익 $10.9B, ARR $3.5B(+12%), 금융채권 약 $9.9B",
+    "falsifier": "ARR 성장이 한 자릿수로 내려가거나 이연 수익이 2개 분기 연속 줄어든다"
+   },
+   {
+    "kind": "네트워크 운영 소프트웨어와 통합 제품군",
+    "verdict": "보통",
+    "claim": "Aruba Central과 Juniper Mist의 운영 자동화 소프트웨어가 무선·스위치·라우터를 한 관리 화면에 묶어 장비를 바꾸는 비용을 키운다",
+    "evidence": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm — FY26 네트워킹 영업이익률 22.3% · 4Q FY26 어닝콜(2026-11-23) — 4Q 네트워킹 주문 +56%, FY26 주문 +30%",
+    "quant": "네트워킹 영업이익률 22.3%(클라우드·AI 15.2%), FY27 목표 20%대 중후반",
+    "falsifier": "캠퍼스·지점 매출 성장이 Cisco·Arista보다 2개 분기 연속 낮다"
+   },
+   {
+    "kind": "부품 구매 규모와 랙 통합 기술",
+    "verdict": "약함",
+    "claim": "대량 선구매와 액체 냉각 랙 통합 역량으로 부족한 메모리·가속기를 먼저 확보한다. 다만 값은 부품 업체가 정한다",
+    "evidence": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm — 구매 약정 약 $30.4B(2025-10-31 약 $3.3B), 메모리 부족이 FY26 내내 지속 · 4Q FY26 어닝콜(2026-11-23) — FY27 하반기 AI 서버 원가가 판매가보다 빨리 오른다",
+    "quant": "4Q 매출총이익률 38.0%(3Q 40.1%), 클라우드·AI 영업이익률 4Q 18.4% → FY27 약 14%",
+    "falsifier": "클라우드·AI 영업이익률이 12% 아래로 내려간다"
+   }
+  ]
+ },
+ "narrative": {
+  "as_of": "2026-12-07",
+  "stage": "컨센서스",
+  "crowding": "중립 — 매수 의견 17·보유 10, 10월 고점 뒤 차익 실현",
+  "summary": "\"AI 서버와 Juniper 네트워크를 함께 파는 기업용 인프라 회사\"라는 이야기는 2026년 6~10월에 주가를 $47에서 $73까지 올렸고 이제 널리 알려졌다. 11월 실적 뒤 논쟁은 성장이 아니라 그 성장이 얼마의 이익으로 남느냐로 옮겨 갔다.",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "애널리스트 의견",
+      "매수 17 · 보유 10 · 매도 0",
+      "27명",
+      "yfinance(12/7)"
+     ],
+     [
+      "목표가 평균",
+      "$64.58(범위 $50~88)",
+      "12/4 종가 대비 +40%",
+      "yfinance(12/7)"
+     ],
+     [
+      "FY27 EPS 추정",
+      "$4.14 → $5.22",
+      "90일 +26%, 30일 상향 17·하향 0",
+      "Alpha Vantage(12/7)"
+     ]
+    ],
+    "read": "추정치는 가이던스를 따라 크게 올랐지만 평균(매출 $60.4B·EPS $5.22)이 회사 가이던스 중간($61.3B·$5.20)과 거의 같다 — 셀사이드는 회사 숫자를 받아 적었고 그 위를 보지 않는다. 콜 질문은 클라우드·AI 마진이 18.4%에서 14%로 내려가는 이유에 몰렸다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "유통 주식의 약 90%",
+      "",
+      "yfinance"
+     ],
+     [
+      "행동주의 주주",
+      "Elliott — 2025-07 협력 계약, 2026-06 Elliott 파트너 이사 선임",
+      "지분율 미공시",
+      "8-K"
+     ],
+     [
+      "내부자 12개월",
+      "장내 매수 0건 · 매도 18건 $49.7M",
+      "사전 계획 16건",
+      "SEC Form 4"
+     ]
+    ],
+    "read": "Elliott이 이사회 안에 있다(전략 위원회, 이사 정원 상한 두 번 수정). 회사는 FY27에 잉여현금의 75% 이상을 돌려주고 자사주 약 $3B를 사겠다고 했다 — 가장 큰 매수자는 회사 자신이다. 내부자는 12개월 동안 사지 않았다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "7일 50(Weak), 24시간 언급 없음 · 11월 22건",
+      "8~9월 75(Strong) → 10~11월 36",
+      "2026-12-07"
+     ],
+     [
+      "공매도",
+      "유통 주식의 4.1%",
+      "",
+      "yfinance"
+     ],
+     [
+      "텔레그램 공개 채널",
+      "최근 21일 언급 없음",
+      "",
+      "tg_channels(12/7)"
+     ]
+    ],
+    "read": "리테일이 끄는 주식이 아니다. 5월 레딧의 \"숨은 AI주\" 주장은 전직 직원들의 반박을 받았고, 11월 글은 대부분 마진과 재고를 다뤘다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "투자 매체 제목",
+      "'싸 보이지만 $30B 각주를 읽어 보라'·'기업 생성 AI 도입의 가장 좋은 지표'",
+      "",
+      "2026-12-01~12-03"
+     ],
+     [
+      "의견 변경",
+      "11/16 한 증권사 목표가 $92 → $80",
+      "",
+      "보도 제목"
+     ]
+    ],
+    "read": "매체의 초점은 둘이다 — 구매 약정 급증(10-Q 각주)과 기업 AI 수요의 바로미터라는 위치"
+   }
+  },
+  "factors": [
+   {
+    "name": "가격이 끄는 서버 초호황",
+    "thesis": "메모리·SSD 값이 오르고 서버당 탑재량이 늘어 판매가가 뛰었다. 공급이 묶여 있는 동안은 매출과 이익이 함께 는다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "revision",
+    "quant": "4Q 서버 매출 $8.79B(+95%), FY27 클라우드·AI 매출 +30~40%, FY27 EPS 추정 90일 +26%",
+    "status": "강화",
+    "falsifier": "1Q FY27 서버 매출이 전 분기보다 줄거나 클라우드·AI 영업이익률이 14% 아래",
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm · 3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+   },
+   {
+    "name": "Juniper로 바뀌는 이익 구성",
+    "thesis": "이익률 22%대 네트워킹이 회사 이익의 40%를 넘으면 서버 회사가 아니라 네트워크 회사에 가까운 배수를 받는다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "FY26 네트워킹 매출 $11.3B·영업이익 $2.53B(부문 영업이익의 33%), FY27 4Q 목표 40% 이상, 시너지 $800M",
+    "status": "유지",
+    "falsifier": "FY27 네트워킹 영업이익률이 20%대 초반에 머문다",
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm · Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm"
+   },
+   {
+    "name": "AI 네트워크·Helios 랙",
+    "thesis": "AMD 가속기 랙에 Juniper 스케일업 스위치가 랙당 6개 들어가 서버와 네트워크를 함께 판다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "네트워킹 AI 주문 4Q $1.2B·잔고 $1.7B, FY27 말 누적 주문 목표 $7.5~8.0B, Vultr $1.2B",
+    "status": "강화",
+    "falsifier": "FY27 말 누적 주문이 $7.5B에 못 미치거나 Helios 출하가 FY28로 밀린다",
+    "source": "4Q FY26 어닝콜(2026-11-23) · Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm"
+   },
+   {
+    "name": "주주환원과 행동주의",
+    "thesis": "잉여현금 $5.5B의 75% 이상 환원과 Elliott의 감시가 낮은 배수의 바닥을 받친다",
+    "inputs": "자본 배분",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "FY27 자사주 약 $3B(시가총액의 4.9%), 배당 +19%, 자사주 한도 약 $7.3B",
+    "status": "강화",
+    "falsifier": "분기 자사주 매입이 $500M 아래로 줄거나 FY27 잉여현금흐름 가이던스 하향",
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   },
+   {
+    "name": "마진 이동과 $30B 약정(반대 내러티브)",
+    "thesis": "이익은 메모리·가속기 업체로 가고 조립 회사에는 얇은 마진과 재고 위험이 남는다. 가격이 꺾이면 약정과 재고가 손실로 바뀐다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "강"
+    },
+    "drives": "multiple",
+    "quant": "구매 약정 $3.3B → $30.4B, 재고 $6.35B → $14.09B, 4Q 매출총이익률 40.1% → 38.0%, 실적 다음 날 −16.3%",
+    "status": "강화",
+    "falsifier": "1Q FY27 매출총이익률이 38% 이상을 지키고 재고가 줄기 시작한다",
+    "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm · 4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   }
+  ],
+  "lead": {
+   "summary": "**HPE는 FY26 4분기에 매출 $14.5B(+50%)·비GAAP EPS $1.43(+131%)을 냈고 FY27 매출 목표를 석 달 만에 +13~17%에서 +27~35%로 올렸다.** 그런데 주가는 실적 다음 날 16% 내렸다. 성장의 가장 큰 몫이 대수가 아니라 메모리 값 전가이고, 회사가 하반기에는 원가가 판매가보다 빨리 오른다고 말했기 때문이다.",
+   "value_story": "이 회사의 값은 ① 클라우드·AI 영업이익률이 가이던스 14% 근처에서 버티는지 ② 이익률 22%대 네트워킹이 이익의 40%를 넘는지 ③ 구매 약정 약 $30.4B와 재고 $14.1B가 메모리 값이 꺾일 때 손실로 바뀌지 않는지에 달려 있다. 첫째와 둘째는 FY27 분기 실적으로, 셋째는 12월 중순 FY26 10-K의 약정 주석으로 확인된다.",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 8.9배 — 동종 중앙값 15.2배보다 42% 낮다(할인). 분기말 후행 P/E는 1월 10.3배 → 7월 15.1배 → 10월 13.8배였다",
+    "eps": "컨센서스 비GAAP EPS FY2027 $5.22(범위 $4.69~5.61) → FY2028 $5.97(+14%). FY27 추정은 90일 동안 +26% 올랐다"
+   },
+   "why_excited": "6월 가이던스 상향 다음 날 +19.5%가 시작이었다. \"AI 서버 + Juniper 네트워크 + 메모리 값 전가\"가 겹치며 10/9 종가 $73.46까지 올랐고 1년 수익률은 지금도 +102%다. 식은 이유는 둘이다 — 11월 초 AI 인프라주 전반의 급락(11/5 −11.8%), 그리고 4Q 실적에서 드러난 마진 하락·재고 급증이다. 열광의 근거였던 가격 전가가 이제 약세 논리의 근거가 됐다.",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "서버",
+     "what": "기업·클라우드용 범용 서버와 AI 가속기 서버·랙(액체 냉각 포함)",
+     "use": "기업 데이터센터, 클라우드 사업자, 국가 AI 설비",
+     "money": "4Q FY26 매출 $8.79B(+95%) — 대당 판매가",
+     "name_en": "enterprise rack server for AI and data centers",
+     "what_en": "A rack-mounted enterprise server chassis with the top cover removed, showing memory modules, processors with heat sinks, GPU accelerator cards, solid-state drives, power supplies and cooling fans",
+     "bom": [
+      {
+       "no": 1,
+       "part": "CPU(x86 프로세서)",
+       "part_en": "two server processors under tall heat sinks",
+       "supplier": "Intel·AMD",
+       "status": "공시",
+       "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+      },
+      {
+       "no": 2,
+       "part": "GPU·AI 가속기",
+       "part_en": "a row of GPU accelerator cards",
+       "supplier": "NVIDIA·AMD",
+       "status": "공시",
+       "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+      },
+      {
+       "no": 3,
+       "part": "메모리(DRAM) 모듈",
+       "part_en": "rows of DRAM memory modules beside the processors",
+       "supplier": "미확인(이름 미공시)",
+       "status": "공시",
+       "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+      },
+      {
+       "no": 4,
+       "part": "SSD 저장 장치",
+       "part_en": "solid-state drives in front drive bays",
+       "supplier": "미확인(이름 미공시)",
+       "status": "공시",
+       "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+      },
+      {
+       "no": 5,
+       "part": "네트워크 칩·어댑터",
+       "part_en": "a network interface card with a networking chip",
+       "supplier": "Broadcom 등",
+       "status": "공시",
+       "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+      },
+      {
+       "no": 6,
+       "part": "액체 냉각 장치",
+       "part_en": "liquid cooling cold plates and coolant tubes",
+       "supplier": "자체 설계",
+       "status": "회사 발표",
+       "source": "4Q FY26 어닝콜(2026-11-23)"
+      },
+      {
+       "no": 7,
+       "part": "기판·전원·섀시",
+       "part_en": "motherboard, power supply units and chassis",
+       "supplier": "미확인(위탁 제조사 이름 미공시)",
+       "status": "추정",
+       "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+      }
+     ]
+    },
+    {
+     "kind": "제품",
+     "name": "네트워킹",
+     "what": "무선·스위치·라우터와 보안 장비, 이를 묶어 관리하는 운영 소프트웨어(Aruba·Juniper)",
+     "use": "기업 캠퍼스·지점, 데이터센터, 통신사",
+     "money": "4Q FY26 매출 $3.06B(+12%) — 장비 + 구독·지원",
+     "name_en": "data center Ethernet switch and router",
+     "what_en": "A rack-mounted Ethernet switch chassis with rows of optical transceiver ports, cooling fans and power supplies in a data center rack"
+    },
+    {
+     "kind": "제품",
+     "name": "스토리지",
+     "what": "기업용 저장 장치(Alletra)와 사설 AI 클라우드 묶음",
+     "use": "기업·공공 데이터 저장, AI 학습·추론 데이터",
+     "money": "4Q FY26 매출 $1.48B(+34%)",
+     "name_en": "enterprise storage array",
+     "what_en": "A rack-mounted enterprise storage array with rows of drive bays and status lights"
+    },
+    {
+     "kind": "서비스",
+     "name": "금융 서비스",
+     "what": "고객이 장비를 리스·할부·사용량 요금으로 쓰게 하는 금융",
+     "use": "HPE 장비 구매 고객",
+     "money": "4Q FY26 매출 $0.90B, 분기 취급액 $2.1B(+43%)",
+     "name_en": "IT equipment leasing",
+     "what_en": "An office desk with a lease contract document beside a small server rack"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "Juniper 인수(2025-07)로 네트워킹 매출이 FY25 $6.5B에서 FY26 $11.3B가 됐고 부문 영업이익의 33%를 낸다. 회사는 FY27 4분기에 40%를 넘긴다고 본다",
+     "evidence": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm · 4Q FY26 어닝콜(2026-11-23)",
+     "drives": "multiple",
+     "status": "진행 중",
+     "falsifier": "FY27 네트워킹 영업이익률이 20%대 초반에 머문다"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "방향이 엇갈린다 — 네트워킹(이익률 22%)은 커지지만 FY27 하반기에는 이익률이 낮은 AI 서버 비중이 더 빨리 커진다. 회사 영업이익률 가이던스는 14~15%로 FY26 15.1%보다 낮다",
+     "evidence": "4Q FY26 어닝콜(2026-11-23)",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "FY27 비GAAP 영업이익률이 15%를 넘는다"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "AMD Helios 랙 — 가속기 72개에 Juniper 스케일업 스위치 트레이 6개와 액체 냉각을 묶은 통합 랙. 다만 스위치는 Celestica와 고객별로 나눠 갖는다고 밝혔다",
+     "evidence": "4Q FY26 어닝콜(2026-11-23) · UBS 12-02 콘퍼런스",
+     "drives": "both",
+     "status": "진행 중",
+     "falsifier": "Helios 출하가 FY28로 밀린다"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "주문에서 출하까지를 부품 리드타임이 정한다 — 네트워크 부품 28주, 일부 40주 이상. 주문 증가율이 매출 증가율의 3.5~4배(네트워킹)다",
+     "evidence": "4Q FY26 어닝콜(2026-11-23) · UBS 12-02 콘퍼런스",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "FY27 하반기 네트워킹 매출 성장이 20%에 못 미친다",
+     "lead_time": {
+      "unit": "주",
+      "basis": "부품 주문→입고(회사 설명)",
+      "now": [
+       28,
+       40
+      ],
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": [
+       {
+        "name": "Cisco",
+        "value": "미확인"
+       },
+       {
+        "name": "Arista",
+        "value": "미확인"
+       }
+      ]
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "Juniper($13.6B, 2025-07 종결) 통합 완료를 선언했고 비용 시너지 목표를 $450M → $600M → $800M(FY28)으로 올렸다. H3C 잔여 지분 19%를 약 $1.36B에 모두 팔았다",
+     "evidence": "Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm · 3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm",
+     "drives": "revision",
+     "status": "강화",
+     "falsifier": "FY28 시너지 목표 하향"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "서버·스토리지·네트워크 장비는 고객의 설비투자 예산에서 나오고, 유지보수·구독(ARR $3.5B)과 리스는 운영 예산에서 나온다. 기업 고객의 사내 AI 추론 설비 구축이 새 수요다",
+     "evidence": "4Q FY26 어닝콜(2026-11-23) · 노션 자료실 IB 설문 요지(2026-12-02, 미국 기업 103곳 — 약 80%가 사내 AI 설비 보유, 설문 응답)",
+     "drives": "revision",
+     "status": "강화",
+     "falsifier": "기업 서버 주문 증가율이 한 자릿수로 둔화",
+     "budgets": [
+      {
+       "business": "서버·스토리지",
+       "budget": "CAPEX",
+       "line": "데이터센터 장비 투자",
+       "share": 0.706,
+       "driver": "기업·클라우드의 AI·범용 서버 증설, 메모리 가격",
+       "evidence": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+      },
+      {
+       "business": "네트워킹",
+       "budget": "혼합",
+       "line": "네트워크 장비 투자 + 구독·지원료",
+       "share": 0.21,
+       "driver": "Wi-Fi 7 교체, AI 데이터센터 스위칭·라우팅",
+       "evidence": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+      },
+      {
+       "business": "금융 서비스",
+       "budget": "OPEX",
+       "line": "장비 리스·사용량 요금",
+       "share": 0.062,
+       "driver": "금융 취급액(4Q $2.1B)",
+       "evidence": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(반도체 보조금 등 직접 지원 수령 공시 없음 — 10-K의 정부 지원은 연구개발 크레딧 $196M)",
+     "evidence": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+     "drives": "",
+     "status": "",
+     "falsifier": "",
+     "house": {
+      "level": 1,
+      "why": "관련 의결 기록을 찾지 못했다"
+     },
+     "senate": {
+      "level": 1,
+      "why": "관련 의결 기록을 찾지 못했다"
+     }
+    },
+    "orders": {
+     "change": "관세 — 제조·최종 조립이 해외 외주에 퍼져 있어 관세가 원가에 닿는다고 10-K가 적었다. 연방 지출·인력 축소로 정부 계약 지연·축소가 있었다",
+     "evidence": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm · 3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "관세로 매출총이익률이 50bp 넘게 하락했다는 회사 설명",
+     "house": {
+      "level": 1,
+      "why": "관련 의결 기록을 찾지 못했다"
+     },
+     "senate": {
+      "level": 1,
+      "why": "관련 의결 기록을 찾지 못했다"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(회사를 직접 겨냥한 연방 법안을 찾지 못했다 — 3분기 로비 신고 쟁점은 국방·과학기술·통신·조세·통상)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": ""
+    }
+   }
+  }
+ },
+ "raw": {
+  "retrieved_at": "2026-12-07T06:30+09:00",
+  "shares_cover_implied": 1.316,
+  "estimates_sales_m": {
+   "FY2027": 60430,
+   "FY2028": 66235
+  },
+  "easyconomics_profile": {
+   "source": "Easyconomics company_profile(yfinance)",
+   "price": 46.22,
+   "market_cap": 60.826,
+   "total_cash": 5.753,
+   "total_debt": 18.645,
+   "shares_outstanding": 1.316,
+   "as_of": "2026-12-04",
+   "balance_date": "2026-10-31",
+   "forward_pe": 7.74,
+   "eps_forward": 5.973,
+   "target_price": 64.58
+  },
+  "fiscal_profile": {
+   "source": "Fiscal.ai 주간 한도로 미조회 — Easyconomics 개요(yfinance)로 대체",
+   "price": 46.22,
+   "market_cap": 60.826,
+   "total_cash": 5.753,
+   "total_debt": 18.645,
+   "balance_date": "2026-10-31"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2026Q1": 9.301,
+    "2026Q2": 10.678,
+    "2026Q3": 12.213,
+    "2026Q4": 14.547
+   },
+   "op_income": {
+    "2026Q1": 0.47,
+    "2026Q2": 0.747,
+    "2026Q3": 1.393,
+    "2026Q4": 1.954
+   },
+   "note": "분기 실적 보도자료(8-K EX-99.1) GAAP 값"
+  },
+  "balance_2026_10_31": {
+   "equity": 27.556,
+   "nci": 0.065,
+   "debt_current": 3.645,
+   "debt_lt": 15.0,
+   "lease_current": 0.316,
+   "lease_lt": 1.396,
+   "cash": 5.753,
+   "restricted_cash": 0.087,
+   "inventory": 14.094,
+   "accounts_payable": 17.358,
+   "goodwill_intangibles": 29.212,
+   "total_assets": 88.472,
+   "note": "4Q FY26 실적 보도자료 재무상태표(미감사). 리스 부채는 2025-10-31 값(10-K) — FY26 10-K 제출 전"
+  },
+  "sec": {
+   "cik": 1645590,
+   "filings": [
+    "8-K 2026-11-23 4Q FY26 실적(Item 2.02) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm",
+    "10-Q 2026-09-03 https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm",
+    "10-K 2025-12-18 https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+    "8-K 2026-09-30 Networking Investor Day",
+    "8-K 2026-11-18 Elliott 협약 수정·이사 선임"
+   ],
+   "note_antidilutive": "FY26 3Q·9개월 0주(10-Q), FY26 4Q 미확인"
+  }
+ },
+ "industry_why": "매출의 73%가 서버·스토리지(Cloud & AI), 24%가 네트워크 장비 — 기업용 컴퓨팅 하드웨어",
+ "region_why": "FY26 9개월 지역 매출(10-Q): 미국 37.5%, 미국 외 미주 5.2%, 유럽·중동·아프리카 35.6%, 아시아태평양·일본 21.7%. 아시아 안 나라별 몫은 미공시라 나눈 값은 추정",
+ "price_source": "TradingView 일봉 NYSE:HPE 2026-12-04 종가 $46.22",
+ "leases": {
+  "liab": 1.712,
+  "rate": 0.045,
+  "in_debt": false,
+  "source": "FY2025 10-K 리스 주석(2025-10-31) — 운용리스 부채 $1,712M, 가중평균 할인율 4.5%"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2026-01-30",
+    "value": 10.3
+   },
+   {
+    "date": "2026-04-30",
+    "value": 11.51
+   },
+   {
+    "date": "2026-07-31",
+    "value": 15.11
+   },
+   {
+    "date": "2026-10-30",
+    "value": 13.84
+   }
+  ],
+  "pe_ttm_source": "TradingView 분기말 종가 ÷ 그 분기까지 4개 분기 비GAAP EPS 합(실적 보도자료)",
+  "peers_note": "동종 후행 P/E = TradingView 월말 종가 ÷ 그 분기까지 4개 분기 비GAAP EPS 합(Easyconomics 개요의 분기 실적, yfinance)"
+ },
+ "next_event": {
+  "date": "2027-03-09",
+  "tag": "1Q FY27 실적(추정 — 전년 3/9 발표 기준, 회사 미공지)"
+ },
+ "quarters_hist": {
+  "source": "SEC 공시 데이터(XBRL companyfacts) 분기 손익 — 4분기 = 연간 − 9개월. 매출원가·기타(무형상각·인수 비용·손상)는 최근 5개 분기만 실적 보도자료 값(그 전 분기는 매출원가 항목이 표준 태그로 없어 비움). FY26 4Q는 실적 보도자료(10-K 제출 전)",
+  "key": "NYSE_HPE",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2016-01-31",
+    "rev": 12724000000,
+    "cogs": null,
+    "rd": 585000000,
+    "sga": 1998000000,
+    "op": 384000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2016-04-30",
+    "rev": 12711000000,
+    "cogs": null,
+    "rd": 624000000,
+    "sga": 2021000000,
+    "op": 492000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2016-07-31",
+    "rev": 12210000000,
+    "cogs": null,
+    "rd": 555000000,
+    "sga": 1938000000,
+    "op": 2497000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2016-10-31",
+    "rev": 12478000000,
+    "cogs": null,
+    "rd": 534000000,
+    "sga": 1864000000,
+    "op": 777000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2017-01-31",
+    "rev": 11407000000,
+    "cogs": 4689000000,
+    "rd": 485000000,
+    "sga": 1759000000,
+    "op": 463000000,
+    "gp": 6718000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2017-04-30",
+    "rev": 7445000000,
+    "cogs": 4799000000,
+    "rd": 486000000,
+    "sga": 1449000000,
+    "op": 182000000,
+    "gp": 2646000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2017-07-31",
+    "rev": 8209000000,
+    "cogs": 5306000000,
+    "rd": 508000000,
+    "sga": 1512000000,
+    "op": 147000000,
+    "gp": 2903000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2017-10-31",
+    "rev": 7660000000,
+    "cogs": 5383000000,
+    "rd": 364000000,
+    "sga": 1288000000,
+    "op": -224000000,
+    "gp": 2277000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2018-01-31",
+    "rev": 7674000000,
+    "cogs": 5491000000,
+    "rd": 388000000,
+    "sga": 1202000000,
+    "op": 261000000,
+    "gp": 2183000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2018-04-30",
+    "rev": 7468000000,
+    "cogs": 5196000000,
+    "rd": 402000000,
+    "sga": 1227000000,
+    "op": 397000000,
+    "gp": 2272000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2018-07-31",
+    "rev": 7764000000,
+    "cogs": 5384000000,
+    "rd": 434000000,
+    "sga": 1203000000,
+    "op": 516000000,
+    "gp": 2380000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2018-10-31",
+    "rev": 7946000000,
+    "cogs": 5489000000,
+    "rd": 439000000,
+    "sga": 1219000000,
+    "op": 684000000,
+    "gp": 2457000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2019-01-31",
+    "rev": 7553000000,
+    "cogs": 5207000000,
+    "rd": 466000000,
+    "sga": 1211000000,
+    "op": 456000000,
+    "gp": 2346000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2019-04-30",
+    "rev": 7150000000,
+    "cogs": 4845000000,
+    "rd": 457000000,
+    "sga": 1214000000,
+    "op": 434000000,
+    "gp": 2305000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2019-07-31",
+    "rev": 7217000000,
+    "cogs": 4768000000,
+    "rd": 481000000,
+    "sga": 1253000000,
+    "op": -76000000,
+    "gp": 2449000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2019-10-31",
+    "rev": 7215000000,
+    "cogs": 4822000000,
+    "rd": 438000000,
+    "sga": 1229000000,
+    "op": 460000000,
+    "gp": 2393000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2020-01-31",
+    "rev": 6949000000,
+    "cogs": 4667000000,
+    "rd": 485000000,
+    "sga": 1218000000,
+    "op": 348000000,
+    "gp": 2282000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2020-04-30",
+    "rev": 6009000000,
+    "cogs": 4095000000,
+    "rd": 450000000,
+    "sga": 1109000000,
+    "op": -834000000,
+    "gp": 1914000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2020-07-31",
+    "rev": 6816000000,
+    "cogs": 4749000000,
+    "rd": 455000000,
+    "sga": 1131000000,
+    "op": 12000000,
+    "gp": 2067000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2020-10-31",
+    "rev": 7208000000,
+    "cogs": 5002000000,
+    "rd": 484000000,
+    "sga": 1166000000,
+    "op": 145000000,
+    "gp": 2206000000,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2021-01-31",
+    "rev": 6833000000,
+    "cogs": null,
+    "rd": 468000000,
+    "sga": 1159000000,
+    "op": 222000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2021-04-30",
+    "rev": 6700000000,
+    "cogs": null,
+    "rd": 503000000,
+    "sga": 1199000000,
+    "op": 278000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2021-07-31",
+    "rev": 6897000000,
+    "cogs": null,
+    "rd": 506000000,
+    "sga": 1291000000,
+    "op": 282000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2021-10-31",
+    "rev": 7354000000,
+    "cogs": null,
+    "rd": 502000000,
+    "sga": 1280000000,
+    "op": 350000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2022-01-31",
+    "rev": 6961000000,
+    "cogs": null,
+    "rd": 504000000,
+    "sga": 1201000000,
+    "op": 448000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2022-04-30",
+    "rev": 6713000000,
+    "cogs": null,
+    "rd": 517000000,
+    "sga": 1249000000,
+    "op": 207000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2022-07-31",
+    "rev": 6951000000,
+    "cogs": null,
+    "rd": 509000000,
+    "sga": 1229000000,
+    "op": 466000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2022-10-31",
+    "rev": 7871000000,
+    "cogs": null,
+    "rd": 515000000,
+    "sga": 1262000000,
+    "op": -339000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2023-01-31",
+    "rev": 7809000000,
+    "cogs": null,
+    "rd": 623000000,
+    "sga": 1257000000,
+    "op": 591000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2023-04-30",
+    "rev": 6973000000,
+    "cogs": null,
+    "rd": 570000000,
+    "sga": 1269000000,
+    "op": 520000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2023-07-31",
+    "rev": 7002000000,
+    "cogs": null,
+    "rd": 578000000,
+    "sga": 1302000000,
+    "op": 471000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2023-10-31",
+    "rev": 7351000000,
+    "cogs": null,
+    "rd": 578000000,
+    "sga": 1332000000,
+    "op": 507000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2024-01-31",
+    "rev": 6755000000,
+    "cogs": null,
+    "rd": 582000000,
+    "sga": 1216000000,
+    "op": 525000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2024-04-30",
+    "rev": 7204000000,
+    "cogs": null,
+    "rd": 590000000,
+    "sga": 1215000000,
+    "op": 425000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2024-07-31",
+    "rev": 7710000000,
+    "cogs": null,
+    "rd": 547000000,
+    "sga": 1229000000,
+    "op": 547000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2024-10-31",
+    "rev": 8458000000,
+    "cogs": null,
+    "rd": 527000000,
+    "sga": 1211000000,
+    "op": 693000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2025-01-31",
+    "rev": 7854000000,
+    "cogs": null,
+    "rd": 475000000,
+    "sga": 1268000000,
+    "op": 433000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2025-04-30",
+    "rev": 7627000000,
+    "cogs": null,
+    "rd": 540000000,
+    "sga": 1298000000,
+    "op": -1109000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2025-07-31",
+    "rev": 9136000000,
+    "cogs": null,
+    "rd": 622000000,
+    "sga": 1496000000,
+    "op": 247000000,
+    "gp": null,
+    "da": null,
+    "other": null
+   },
+   {
+    "period": "2025-10-31",
+    "rev": 9679000000,
+    "cogs": 6438000000,
+    "rd": 881000000,
+    "sga": 1642000000,
+    "op": -8000000,
+    "gp": 3241000000,
+    "da": null,
+    "other": 726000000
+   },
+   {
+    "period": "2026-01-31",
+    "rev": 9301000000,
+    "cogs": 5961000000,
+    "rd": 744000000,
+    "sga": 1698000000,
+    "op": 470000000,
+    "gp": 3340000000,
+    "da": null,
+    "other": 428000000
+   },
+   {
+    "period": "2026-04-30",
+    "rev": 10678000000,
+    "cogs": 6778000000,
+    "rd": 922000000,
+    "sga": 1830000000,
+    "op": 747000000,
+    "gp": 3900000000,
+    "da": null,
+    "other": 401000000
+   },
+   {
+    "period": "2026-07-31",
+    "rev": 12213000000,
+    "cogs": 7314000000,
+    "rd": 1158000000,
+    "sga": 1962000000,
+    "op": 1393000000,
+    "gp": 4899000000,
+    "da": null,
+    "other": 386000000
+   },
+   {
+    "period": "2026-10-31",
+    "rev": 14547000000,
+    "cogs": 9020000000,
+    "gp": 5527000000,
+    "rd": 1063000000,
+    "sga": 2185000000,
+    "da": null,
+    "other": 325000000,
+    "op": 1954000000
+   }
+  ]
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-10-31",
+   "2024-10-31"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     12630.0,
+     12154.0
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   6628.0,
+   6490.0
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     23770.0,
+     18086.0
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     7411.0,
+     1028.0
+    ],
+    "accum": [
+     1043.0,
+     518.0
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 2200.0,
+    "amort": 511.0
+   },
+   {
+    "year": 2024,
+    "dep": 2300.0,
+    "amort": 267.0
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-07-31",
+    "da": 625.0,
+    "ppe_net": 5738.0,
+    "ppe_gross": 12176.0
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-10-31",
+    "da": 640.0,
+    "ppe_net": 5664.0,
+    "ppe_gross": 12154.0
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-01-31",
+    "da": 599.0,
+    "ppe_net": 5412.0,
+    "ppe_gross": 12036.0
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-04-30",
+    "da": 574.0,
+    "ppe_net": 5407.0,
+    "ppe_gross": 12288.0
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-07-31",
+    "da": 687.0,
+    "ppe_net": 6118.0,
+    "ppe_gross": 13001.0
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-10-31",
+    "da": 877.0,
+    "ppe_net": 6002.0,
+    "ppe_gross": 12630.0
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-01-31",
+    "da": 872.0,
+    "ppe_net": 5911.0,
+    "ppe_gross": 12708.0
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-04-30",
+    "da": 877.0,
+    "ppe_net": 5597.0,
+    "ppe_gross": 12367.0
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-07-31",
+    "da": 864.0,
+    "ppe_net": 5645.0,
+    "ppe_gross": 12436.0
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    41871.0,
+    33075.0
+   ],
+   "ebit": [
+    2602.0,
+    264.0
+   ],
+   "acq_amort": [
+    511.0,
+    267.0
+   ],
+   "tax_rate": 0.14,
+   "lease_liab": [
+    null,
+    null,
+    null
+   ],
+   "lease_rate": 0.045,
+   "impairment_cum": 3436.0,
+   "capital": {
+    "nwc": [
+     4513.0,
+     3681.0,
+     1164.0
+    ],
+    "ppe": [
+     5645.0,
+     6118.0,
+     5738.0
+    ],
+    "goodwill": [
+     23907.0,
+     23767.0,
+     17988.0
+    ],
+    "intangibles": [
+     5547.0,
+     6637.0,
+     477.0
+    ],
+    "other": [
+     -9241.0,
+     -8672.0,
+     0.0
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-10-31",
+    "rev": 7871.0,
+    "ebit": -339.0,
+    "cogs": null,
+    "capex": 1000.0,
+    "da": 618.0,
+    "amort": 73.0,
+    "bal": {
+     "ar": 4101.0,
+     "inv": 5161.0,
+     "prepaid": 3559.0,
+     "ap": 8717.0,
+     "accrued": null,
+     "deferred_rev": 3451.0,
+     "ppe": 5784.0,
+     "rou": 854.0,
+     "goodwill": 17403.0,
+     "intangibles": 733.0,
+     "other": 4350.0
+    },
+    "lease": 1019.0
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-01-31",
+    "rev": 7809.0,
+    "ebit": 591.0,
+    "cogs": null,
+    "capex": 794.0,
+    "da": 656.0,
+    "amort": 73.0,
+    "bal": {
+     "ar": 4201.0,
+     "inv": 4644.0,
+     "prepaid": 3133.0,
+     "ap": 6535.0,
+     "accrued": null,
+     "deferred_rev": 3533.0,
+     "ppe": 5990.0,
+     "rou": 854.0,
+     "goodwill": 17421.0,
+     "intangibles": 675.0,
+     "other": 4350.0
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-04-30",
+    "rev": 6973.0,
+    "ebit": 520.0,
+    "cogs": null,
+    "capex": 688.0,
+    "da": 651.0,
+    "amort": 71.0,
+    "bal": {
+     "ar": 3711.0,
+     "inv": 4317.0,
+     "prepaid": 3035.0,
+     "ap": 5501.0,
+     "accrued": null,
+     "deferred_rev": 3621.0,
+     "ppe": 6013.0,
+     "rou": 854.0,
+     "goodwill": 17733.0,
+     "intangibles": 675.0,
+     "other": 4350.0
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-07-31",
+    "rev": 7002.0,
+    "ebit": 471.0,
+    "cogs": null,
+    "capex": 671.0,
+    "da": 654.0,
+    "amort": 72.0,
+    "bal": {
+     "ar": 3448.0,
+     "inv": 4541.0,
+     "prepaid": 3029.0,
+     "ap": 5604.0,
+     "accrued": null,
+     "deferred_rev": 3654.0,
+     "ppe": 6089.0,
+     "rou": null,
+     "goodwill": 17994.0,
+     "intangibles": 725.0,
+     "other": null
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-10-31",
+    "rev": 7351.0,
+    "ebit": 507.0,
+    "cogs": null,
+    "capex": 675.0,
+    "da": 655.0,
+    "amort": 72.0,
+    "bal": {
+     "ar": 3481.0,
+     "inv": 4607.0,
+     "prepaid": 3047.0,
+     "ap": 7136.0,
+     "accrued": null,
+     "deferred_rev": 3658.0,
+     "ppe": 5989.0,
+     "rou": 980.0,
+     "goodwill": 17988.0,
+     "intangibles": 654.0,
+     "other": 4831.0
+    },
+    "lease": 1160.0
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-01-31",
+    "rev": 6755.0,
+    "ebit": 525.0,
+    "cogs": null,
+    "capex": 656.0,
+    "da": 657.0,
+    "amort": 71.0,
+    "bal": {
+     "ar": 3781.0,
+     "inv": 6049.0,
+     "prepaid": 3027.0,
+     "ap": 8125.0,
+     "accrued": null,
+     "deferred_rev": 3718.0,
+     "ppe": 5997.0,
+     "rou": 980.0,
+     "goodwill": 17988.0,
+     "intangibles": 582.0,
+     "other": 4831.0
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-04-30",
+    "rev": 7204.0,
+    "ebit": 425.0,
+    "cogs": null,
+    "capex": 560.0,
+    "da": 642.0,
+    "amort": 67.0,
+    "bal": {
+     "ar": 3840.0,
+     "inv": 7326.0,
+     "prepaid": 3939.0,
+     "ap": 10119.0,
+     "accrued": null,
+     "deferred_rev": 3783.0,
+     "ppe": 5817.0,
+     "rou": 980.0,
+     "goodwill": 17988.0,
+     "intangibles": 515.0,
+     "other": 4831.0
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-07-31",
+    "rev": 7710.0,
+    "ebit": 547.0,
+    "cogs": null,
+    "capex": 543.0,
+    "da": 625.0,
+    "amort": 60.0,
+    "bal": {
+     "ar": 3857.0,
+     "inv": 7679.0,
+     "prepaid": 3516.0,
+     "ap": 10085.0,
+     "accrued": null,
+     "deferred_rev": 3803.0,
+     "ppe": 5738.0,
+     "rou": null,
+     "goodwill": 17988.0,
+     "intangibles": 477.0,
+     "other": null
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-10-31",
+    "rev": 8458.0,
+    "ebit": 693.0,
+    "cogs": null,
+    "capex": 608.0,
+    "da": 640.0,
+    "amort": 69.0,
+    "bal": {
+     "ar": 3550.0,
+     "inv": 7810.0,
+     "prepaid": 3380.0,
+     "ap": 11064.0,
+     "accrued": null,
+     "deferred_rev": 3904.0,
+     "ppe": 5664.0,
+     "rou": 1408.0,
+     "goodwill": 18086.0,
+     "intangibles": 510.0,
+     "other": 5711.0
+    },
+    "lease": 1570.0
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-01-31",
+    "rev": 7854.0,
+    "ebit": 433.0,
+    "cogs": null,
+    "capex": 528.0,
+    "da": 599.0,
+    "amort": 38.0,
+    "bal": {
+     "ar": 3450.0,
+     "inv": 8577.0,
+     "prepaid": 3783.0,
+     "ap": 10747.0,
+     "accrued": null,
+     "deferred_rev": 3905.0,
+     "ppe": 5412.0,
+     "rou": 1408.0,
+     "goodwill": 18086.0,
+     "intangibles": 508.0,
+     "other": 5747.0
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-04-30",
+    "rev": 7627.0,
+    "ebit": -1109.0,
+    "cogs": null,
+    "capex": 547.0,
+    "da": 574.0,
+    "amort": 37.0,
+    "bal": {
+     "ar": 3899.0,
+     "inv": 8096.0,
+     "prepaid": 4002.0,
+     "ap": 9316.0,
+     "accrued": null,
+     "deferred_rev": 4172.0,
+     "ppe": 5407.0,
+     "rou": 1408.0,
+     "goodwill": 16725.0,
+     "intangibles": 512.0,
+     "other": 5605.0
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-07-31",
+    "rev": 9136.0,
+    "ebit": 247.0,
+    "cogs": null,
+    "capex": 576.0,
+    "da": 687.0,
+    "amort": 126.0,
+    "bal": {
+     "ar": 5656.0,
+     "inv": 7163.0,
+     "prepaid": 4835.0,
+     "ap": 8662.0,
+     "accrued": null,
+     "deferred_rev": 5311.0,
+     "ppe": 6118.0,
+     "rou": null,
+     "goodwill": 23767.0,
+     "intangibles": 6637.0,
+     "other": -8672.0
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-10-31",
+    "rev": 9679.0,
+    "ebit": -8.0,
+    "cogs": null,
+    "capex": 641.0,
+    "da": 877.0,
+    "amort": 310.0,
+    "bal": {
+     "ar": 5290.0,
+     "inv": 6352.0,
+     "prepaid": 3753.0,
+     "ap": 7731.0,
+     "accrued": null,
+     "deferred_rev": 5358.0,
+     "ppe": 6002.0,
+     "rou": 1535.0,
+     "goodwill": 23770.0,
+     "intangibles": 6368.0,
+     "other": 5064.0
+    },
+    "lease": 1712.0
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-01-31",
+    "rev": 9301.0,
+    "ebit": 470.0,
+    "cogs": null,
+    "capex": 569.0,
+    "da": 872.0,
+    "amort": 311.0,
+    "bal": {
+     "ar": 4931.0,
+     "inv": 6913.0,
+     "prepaid": 4683.0,
+     "ap": 8379.0,
+     "accrued": null,
+     "deferred_rev": 5483.0,
+     "ppe": 5911.0,
+     "rou": 1535.0,
+     "goodwill": 23828.0,
+     "intangibles": 6101.0,
+     "other": 4945.0
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-04-30",
+    "rev": 10678.0,
+    "ebit": 747.0,
+    "cogs": null,
+    "capex": 583.0,
+    "da": 877.0,
+    "amort": 323.0,
+    "bal": {
+     "ar": 6286.0,
+     "inv": 9034.0,
+     "prepaid": 5053.0,
+     "ap": 11311.0,
+     "accrued": null,
+     "deferred_rev": 5621.0,
+     "ppe": 5597.0,
+     "rou": 1535.0,
+     "goodwill": 23828.0,
+     "intangibles": 5820.0,
+     "other": 4870.0
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-07-31",
+    "rev": 12213.0,
+    "ebit": 1393.0,
+    "cogs": null,
+    "capex": 745.0,
+    "da": 864.0,
+    "amort": 315.0,
+    "bal": {
+     "ar": 6185.0,
+     "inv": 11823.0,
+     "prepaid": 5800.0,
+     "ap": 13734.0,
+     "accrued": null,
+     "deferred_rev": 5561.0,
+     "ppe": 5645.0,
+     "rou": null,
+     "goodwill": 23907.0,
+     "intangibles": 5547.0,
+     "other": -9241.0
+    },
+    "lease": null
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2013,
+     1956.0
+    ],
+    [
+     2014,
+     2197.0
+    ],
+    [
+     2015,
+     1676.0
+    ],
+    [
+     2016,
+     1714.0
+    ],
+    [
+     2017,
+     1490.0
+    ],
+    [
+     2018,
+     1667.0
+    ],
+    [
+     2019,
+     1842.0
+    ],
+    [
+     2020,
+     1874.0
+    ],
+    [
+     2021,
+     1979.0
+    ],
+    [
+     2022,
+     2045.0
+    ],
+    [
+     2023,
+     2349.0
+    ],
+    [
+     2024,
+     2246.0
+    ],
+    [
+     2025,
+     2518.0
+    ]
+   ],
+   "sga": [
+    [
+     2013,
+     8601.0
+    ],
+    [
+     2014,
+     8717.0
+    ],
+    [
+     2015,
+     5142.0
+    ],
+    [
+     2016,
+     5380.0
+    ],
+    [
+     2017,
+     5012.0
+    ],
+    [
+     2018,
+     4921.0
+    ],
+    [
+     2019,
+     4907.0
+    ],
+    [
+     2020,
+     4624.0
+    ],
+    [
+     2021,
+     4929.0
+    ],
+    [
+     2022,
+     4941.0
+    ],
+    [
+     2023,
+     5160.0
+    ],
+    [
+     2024,
+     4871.0
+    ],
+    [
+     2025,
+     5704.0
+    ]
+   ]
+  },
+  "missing": [
+   "리스 사용권자산",
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "1645590",
+  "as_of": "2026-12-07",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-02-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2025-12-18",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+  },
+  "form4_12m": {
+   "filings": 94,
+   "read": 40,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 18,
+   "sell_usd": 49676370,
+   "sell_planned_n": 16
+  }
+ },
+ "scenario_probs_why": "조정 없음 — 계산값을 그대로 쓴다",
+ "weakest": "FY27 성장의 가장 큰 몫이 대수가 아니라 판매가(메모리·SSD 가격 전가)다. 메모리 가격이 꺾이면 매출과 이익이 함께 줄고, 그때 구매 약정 약 $30.4B(2026-07-31)와 재고 $14.1B가 시세보다 비싼 부품으로 남는다. 약정의 가격 조건은 공시되지 않았다.",
+ "segments_hist": {
+  "segments": {
+   "서버": [
+    {
+     "period": "2025-10-31",
+     "rev": 4514000000
+    },
+    {
+     "period": "2026-01-31",
+     "rev": 4232000000
+    },
+    {
+     "period": "2026-04-30",
+     "rev": 5454000000
+    },
+    {
+     "period": "2026-07-31",
+     "rev": 6766000000
+    },
+    {
+     "period": "2026-10-31",
+     "rev": 8790000000
+    }
+   ],
+   "스토리지": [
+    {
+     "period": "2025-10-31",
+     "rev": 1106000000
+    },
+    {
+     "period": "2026-01-31",
+     "rev": 1061000000
+    },
+    {
+     "period": "2026-04-30",
+     "rev": 1175000000
+    },
+    {
+     "period": "2026-07-31",
+     "rev": 1291000000
+    },
+    {
+     "period": "2026-10-31",
+     "rev": 1480000000
+    }
+   ],
+   "네트워킹": [
+    {
+     "period": "2025-10-31",
+     "rev": 2722000000
+    },
+    {
+     "period": "2026-01-31",
+     "rev": 2706000000
+    },
+    {
+     "period": "2026-04-30",
+     "rev": 2690000000
+    },
+    {
+     "period": "2026-07-31",
+     "rev": 2893000000
+    },
+    {
+     "period": "2026-10-31",
+     "rev": 3056000000
+    }
+   ],
+   "금융 서비스": [
+    {
+     "period": "2025-10-31",
+     "rev": 889000000
+    },
+    {
+     "period": "2026-01-31",
+     "rev": 876000000
+    },
+    {
+     "period": "2026-04-30",
+     "rev": 904000000
+    },
+    {
+     "period": "2026-07-31",
+     "rev": 883000000
+    },
+    {
+     "period": "2026-10-31",
+     "rev": 900000000
+    }
+   ]
+  },
+  "source": "분기 실적 보도자료(8-K EX-99.1) 세그먼트 표 — FY26 1분기에 세그먼트를 다시 묶어(서버·하이브리드 클라우드·금융 서비스 → 클라우드·AI) 소급 재작성된 5개 분기만 같은 기준으로 맞출 수 있다. 12개 분기 이력은 대체 원천이 없어 비웠다"
+ },
+ "events": [
+  {
+   "date": "2026-06-01",
+   "tag": "2Q FY26 실적·FY26 가이던스 상향(다음 날 +19.5%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-09-02",
+   "tag": "3Q FY26 실적(다음 날 +5.0%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-09-30",
+   "tag": "Networking Investor Day — FY27 네트워킹 전망·시너지 상향, Vultr 주문",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "AI 인프라주 동반 급락(−11.8%, 회사 공시 없음)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-18",
+   "tag": "Elliott 협약 2차 수정·이사 선임 8-K",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "−10.1%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-23",
+   "tag": "4Q FY26 실적(장 마감 뒤) — 정규장 +17.4%는 발표 전 움직임",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "실적 다음 날 −16.3%(마진 하락·하반기 원가 경고)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-12-02",
+   "tag": "UBS 기술 콘퍼런스 발표",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2025-12-04",
+   "kind": "실적",
+   "tag": "4Q FY25 실적·FY26 전망",
+   "q": "4Q25",
+   "session": "after",
+   "note": "8-K 장 마감 뒤"
+  },
+  {
+   "date": "2026-03-09",
+   "kind": "실적",
+   "tag": "1Q FY26 실적",
+   "q": "1Q26",
+   "session": "after",
+   "note": "8-K 장 마감 뒤"
+  },
+  {
+   "date": "2026-06-01",
+   "kind": "실적",
+   "tag": "2Q FY26 실적·FY26 가이던스 상향",
+   "q": "2Q26",
+   "session": "after",
+   "note": "8-K 장 마감 뒤"
+  },
+  {
+   "date": "2026-09-02",
+   "kind": "실적",
+   "tag": "3Q FY26 실적·FY27 틀 상향",
+   "q": "3Q26",
+   "session": "after",
+   "note": "8-K 장 마감 뒤"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "내러티브",
+   "tag": "Networking Investor Day — 네트워킹 전망·시너지 상향",
+   "note": "8-K EX-99.1"
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "실적",
+   "tag": "4Q FY26 실적·FY27 가이던스 재상향",
+   "q": "4Q26",
+   "session": "after",
+   "note": "8-K 장 마감 뒤"
+  }
+ ],
+ "social": {
+  "as_of": "2026-12-07",
+  "few": false,
+  "summary": "7일 대화 점수 50(Weak), 최근 24시간 추적 언급 없음. 월별 점수는 8~9월 75(Strong) → 10~11월 36(Weak)으로 내려왔다. 11월 22건의 중심은 실적 다음 날 급락의 이유 — 마진과 재고다.",
+  "narratives": [
+   {
+    "channel": "X",
+    "theme": "주문은 좋은데 이익은 부품 업체가 가져간다 — 메모리·GPU 값이 오르면 서버 회사 마진이 눌린다",
+    "expectation": "하향",
+    "vs_fact": "확인 — 4Q 매출총이익률 38.0%(전 분기 40.1%), 회사가 하반기 원가가 판매가보다 빨리 오른다고 밝혔다",
+    "share": 0.45
+   },
+   {
+    "channel": "X",
+    "theme": "가이던스 상향 폭이 크다 — FY27 매출 $59.4~63.1B, EPS $5.05~5.35가 추정치를 넘는다",
+    "expectation": "상향",
+    "vs_fact": "확인 — 실적 보도자료 수치와 같다",
+    "share": 0.2
+   },
+   {
+    "channel": "유튜브",
+    "theme": "배수가 싸고 기업·주권 AI 수요가 다음 성장 물결",
+    "expectation": "상향",
+    "vs_fact": "미확인 — 회사는 누적 AI 주문의 60% 이상이 기업·주권 고객이라고 했지만 수익성은 따로 공시하지 않는다",
+    "share": 0.2
+   },
+   {
+    "channel": "레딧",
+    "theme": "Juniper 인수가 Junos 제품을 망칠 것이라는 네트워크 실무자 불만",
+    "expectation": "하향",
+    "vs_fact": "미확인 — 회사 숫자로는 네트워킹 주문 +56%, 제품 통합의 품질 영향은 확인할 자료가 없다",
+    "share": 0.15
+   }
+  ],
+  "turn": "2026-05(레딧에서 \"숨은 AI주\" 주장에 전직 직원들이 반박, Negative) → 06(가이던스 상향 급등 뒤 차익 실현 글) → 08~09(돌파·신고가 근접, Strong) → 10 중순(AI 주도주 급락) → 11-23 실적 뒤(마진 논쟁, Weak)",
+  "views": [
+   {
+    "side": "약세",
+    "source": "X",
+    "date": "2026-11-23",
+    "claim": "서버 매출이 거의 두 배가 됐지만 매출총이익률이 한 분기에 220bp 내렸고 재고가 1년 새 $6.4B에서 $14.1B로 늘었다 — 비싼 메모리·GPU를 먼저 떠안은 모습이라는 주장",
+    "check": "확인"
+   },
+   {
+    "side": "약세",
+    "source": "유튜브(증권사 방송)",
+    "date": "2026-11-24",
+    "claim": "랙 단위 AI 거래의 이익을 가속기 회사가 가져가 조립 회사에는 얇은 마진만 남는다는 \"마진 이동\" 주장",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "약세",
+    "source": "X",
+    "date": "2026-11-23",
+    "claim": "좋은 숫자에도 주가가 빠지는 것은 성장률의 변화율이 꺾였기 때문이라는 주장",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "강세",
+    "source": "X",
+    "date": "2026-11-23",
+    "claim": "1분기 매출·EPS 가이던스와 FY27 매출·EPS·잉여현금흐름 가이던스가 모두 추정치를 넘었다는 정리",
+    "check": "확인"
+   },
+   {
+    "side": "강세",
+    "source": "유튜브(증권사 방송)",
+    "date": "2026-11-24",
+    "claim": "분기는 \"혼재\"지만 밸류에이션이 매력적이고 기업·주권 AI 지출이 본격화하면 성장 물결이 한 번 더 온다는 견해",
+    "check": "사실관계 미확인"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-10-31",
+  "basis": "GAAP — 4Q FY26 실적 보도자료 손익계산서",
+  "summary": "4Q GAAP 매출총이익률 38.0%(1년 전 33.5%, 전 분기 40.1%), GAAP 영업이익률 13.4%(1년 전 −0.1%). 1년 동안의 개선은 판매가 인상이 부품 원가 상승을 앞선 것과 매출이 50% 느는 동안 판관비·연구개발비가 덜 늘어난 것에서 나왔다. 전 분기 대비로는 방향이 바뀌었다 — 서버 비중이 커지고 원가가 따라 올라 매출총이익률이 2.1%p 내렸다.",
+  "periods": [
+   {
+    "period": "4Q25",
+    "rev": 9.679,
+    "cogs": 6.438,
+    "rd": 0.881,
+    "sga": 1.642,
+    "other": 0.726
+   },
+   {
+    "period": "4Q26",
+    "rev": 14.547,
+    "cogs": 9.02,
+    "rd": 1.063,
+    "sga": 2.185,
+    "other": 0.325
+   }
+  ],
+  "periods_note": "단위 $B. 기타 = 무형자산 상각 + 인수·처분 비용 + 손상(4Q25 손상 $260M 포함)",
+  "costs": [
+   {
+    "name": "제품·서비스 매출원가(부품·외주 조립·서비스 인력)",
+    "stage": "매출원가",
+    "pct_rev": 0.62,
+    "prior_pct": 0.665,
+    "fixed": 0.15,
+    "driver": "메모리·SSD·가속기·CPU 구매가와 서버 비중",
+    "basis": "공시",
+    "input": "memory",
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   },
+   {
+    "name": "연구개발비",
+    "stage": "연구개발",
+    "pct_rev": 0.073,
+    "prior_pct": 0.091,
+    "fixed": 0.8,
+    "driver": "네트워크·서버·소프트웨어 개발 인력",
+    "basis": "공시",
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   },
+   {
+    "name": "판매관리비",
+    "stage": "판관비",
+    "pct_rev": 0.15,
+    "prior_pct": 0.17,
+    "fixed": 0.6,
+    "driver": "영업 인력·변동 보상",
+    "basis": "공시",
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   },
+   {
+    "name": "무형자산 상각·인수 비용",
+    "stage": "기타",
+    "pct_rev": 0.022,
+    "prior_pct": 0.075,
+    "fixed": 1.0,
+    "driver": "Juniper 인수 무형자산 상각 일정(FY27 약 $1.09B)",
+    "basis": "공시",
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   }
+  ],
+  "products": [
+   {
+    "name": "서버",
+    "rev_share": 0.604,
+    "rev_share_prev": 0.466,
+    "mix_basis": "4Q FY26 $8,790M ÷ $14,547M vs 4Q FY25 $4,514M ÷ $9,679M",
+    "gpm": 0.28,
+    "gpm_basis": "추정 — 제품별 매출총이익률은 미공시. 전사 매출총이익 $5,527M에서 네트워킹 추정분(58%)을 뺀 나머지 사업의 이익률이 약 33%이고, 서버는 스토리지·금융보다 낮다고 보아 28% 안팎으로 둔다. 공시 값은 클라우드·AI 부문 영업이익률 18.4%뿐",
+    "bom": [
+     {
+      "item": "메모리(DRAM)·SSD",
+      "share": [
+       0.25,
+       0.45
+      ],
+      "basis": "추정",
+      "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm — 서버 매출 증가가 주로 메모리·SSD 등 부품가 상승에 따른 판매가 상승이라는 설명(몫은 미공시)",
+      "pass_through": "미확인",
+      "why": "서버당 탑재량과 단가가 함께 올랐다",
+      "input": "memory"
+     },
+     {
+      "item": "GPU·AI 가속기",
+      "share": [
+       0.15,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm — GPU는 NVIDIA 단일 공급원으로 예시(몫은 미공시)",
+      "pass_through": "미확인",
+      "why": "AI 시스템 매출 4Q $2.5B의 원가 대부분",
+      "input": "logic_ic"
+     },
+     {
+      "item": "CPU(x86)",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm — x86 프로세서는 Intel·AMD",
+      "pass_through": "미확인",
+      "why": "범용 서버의 기본 부품",
+      "input": "logic_ic"
+     },
+     {
+      "item": "기판·전원·섀시·냉각과 외주 조립",
+      "share": [
+       0.1,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm — 제조는 주로 ODM·위탁 제조사",
+      "pass_through": "미확인",
+      "why": "랙 통합·액체 냉각 포함",
+      "input": "pcb"
+     }
+    ]
+   },
+   {
+    "name": "네트워킹",
+    "rev_share": 0.21,
+    "rev_share_prev": 0.281,
+    "mix_basis": "4Q FY26 $3,056M ÷ $14,547M vs 4Q FY25 $2,722M ÷ $9,679M",
+    "gpm": 0.58,
+    "gpm_basis": "추정 — 미공시. 네트워크 장비 업계의 통상 수준(50%대 후반)으로 두었다. 공시 값은 부문 영업이익률 22.1%뿐",
+    "bom": [
+     {
+      "item": "스위치·라우터 칩",
+      "share": [
+       0.3,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm — 표준 칩은 Broadcom 등을 예시",
+      "pass_through": "미확인",
+      "why": "스위치 원가의 핵심",
+      "input": "logic_ic"
+     },
+     {
+      "item": "광 부품·기판·전원",
+      "share": [
+       0.2,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "4Q FY26 어닝콜(2026-11-23) — 네트워크 부품 리드타임 28~40주",
+      "pass_through": "미확인",
+      "why": "리드타임이 매출 전환 속도를 정한다",
+      "input": "pcb"
+     },
+     {
+      "item": "소프트웨어·지원 서비스 인력",
+      "share": [
+       0.1,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+      "pass_through": "미확인",
+      "why": "구독·유지보수 원가"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-02",
+  "summary": "약한 고리는 메모리다. 회사는 메모리·NAND 제약이 적어도 2028년 하반기까지 간다고 보고 9개월 사이 구매 약정을 약 $3.3B에서 약 $30.4B로 늘렸다. 물량은 확보했지만 값은 공급자가 정하고, 약정의 가격 조건은 공시되지 않았다. 네트워크 부품은 리드타임 28~40주가 매출 전환을 늦춘다.",
+  "links": [
+   {
+    "item": "메모리(DRAM)·SSD",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "메모리 업체(이름 미공시)",
+      "role": "서버 DRAM·NAND·SSD",
+      "status": "공시",
+      "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+     }
+    ],
+    "qualified": 3,
+    "capacity": "부족",
+    "capacity_basis": "4Q FY26 어닝콜(2026-11-23) — 메모리·NAND 제약이 적어도 2028년 하반기까지",
+    "lead_weeks": "미확인",
+    "lead_normal": 15,
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 0.7,
+    "region": "한국(서버 DRAM 3사 구조와 생산지 — 업계 구조에 따른 추정, HPE 공시 아님)",
+    "secured": "장기계약",
+    "why": "구매 약정 약 $30.4B(2026-07-31, FY27분 $11.6B) — 메모리·SSD를 수요에 앞서 확보했다고 10-Q가 적었다. 평소 부품 주문은 90~120일분 공급원 수 3은 서버 DRAM 3사 구조에 따른 추정이다(HPE는 메모리 공급사 이름을 공시하지 않는다)",
+    "input": "memory",
+    "relief": "미확인 — 9월에는 2027년 개선을 말했으나 11월에 2028년 하반기까지로 늦췄다",
+    "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm · 4Q FY26 어닝콜(2026-11-23)"
+   },
+   {
+    "item": "GPU·AI 가속기",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "NVIDIA",
+      "role": "GPU(10-K가 단일 공급원으로 예시)",
+      "status": "공시",
+      "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+     },
+     {
+      "name": "AMD",
+      "role": "Instinct 가속기 — Helios 랙(랙당 72개)",
+      "status": "회사 발표",
+      "source": "4Q FY26 어닝콜(2026-11-23)"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "빠듯",
+    "capacity_basis": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm — GPU·가속기 공급 제약 기재",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 1.0,
+    "region": "대만(첨단 공정 위탁 생산 — 업계 구조에 따른 추정)",
+    "secured": "미확인",
+    "why": "시장 전체의 단일 공급원이라 차질이 생기면 업계 전체 문제라는 것이 회사 설명",
+    "input": "logic_ic",
+    "relief": "미확인",
+    "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm · 3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+   },
+   {
+    "item": "스위치·라우터 칩과 네트워크 부품",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Broadcom",
+      "role": "표준 네트워크 칩(10-K 예시)",
+      "status": "공시",
+      "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "4Q FY26 어닝콜(2026-11-23) — 부품 리드타임 28주, 일부 40주 이상",
+    "lead_weeks": 40,
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "장기계약",
+    "why": "네트워킹 구매 약정을 3Q에 두 배, 4Q에 25% 넘게 더 늘렸다 — 주문이 매출보다 50% 이상 많아 공급이 매출 전환 속도를 정한다",
+    "input": "logic_ic",
+    "relief": "미확인 — 회사는 FY27 하반기에 전환이 빨라진다고 본다",
+    "source": "4Q FY26 어닝콜(2026-11-23) · Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2025-10-31",
+  "unit": "거점(면적만 공시)",
+  "summary": "회사는 생산능력과 가동률을 숫자로 내지 않는다. 제조는 대부분 외주(ODM·위탁 제조사)이고 자체 제조는 일부 완제품뿐이다. 그래서 공급의 한계는 공장이 아니라 부품 확보다 — 구매 약정 약 $30.4B와 재고 $14.1B가 사실상의 \"캐파\"다.",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "10-K는 운영 공간 약 1,000만 제곱피트(소유 30%·임차 70%)만 공시",
+   "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+  },
+  "plans": [],
+  "capex": [
+   {
+    "period": "FY25",
+    "capex": 2.292,
+    "rev": 34.296,
+    "kind": "실적"
+   },
+   {
+    "period": "FY26",
+    "capex": 2.704,
+    "rev": 46.739,
+    "kind": "실적"
+   }
+  ],
+  "sites_none": "위성으로 판독할 자체 대형 공장을 공시하지 않는다 — 제조는 주로 외주이고 10-K는 시설별 소유·용도·면적을 밝히지 않는다",
+  "facilities": {
+   "count": 19,
+   "count_basis": "FY2025 10-K Item 2 Properties가 주요 제품 개발·서비스·제조·연구소 소재지로 이름을 든 19곳 — 시설 수 자체는 미공시이고 전체 면적은 약 1,300만 제곱피트(비운 공간 300만 포함)",
+   "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+   "items": [
+    {
+     "name": "Aguadilla",
+     "location": "푸에르토리코",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Alpharetta",
+     "location": "미국 조지아",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Andover",
+     "location": "미국 매사추세츠",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Chippewa Falls",
+     "location": "미국 위스콘신",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Colorado Springs",
+     "location": "미국 콜로라도",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Fort Collins",
+     "location": "미국 콜로라도",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Herndon",
+     "location": "미국 버지니아",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Houston",
+     "location": "미국 텍사스",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Milpitas",
+     "location": "미국 캘리포니아",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Roseville",
+     "location": "미국 캘리포니아",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "San Jose",
+     "location": "미국 캘리포니아",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Spring(본사)",
+     "location": "미국 텍사스",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Sunnyvale",
+     "location": "미국 캘리포니아",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Westford",
+     "location": "미국 매사추세츠",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Amsterdam",
+     "location": "네덜란드",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Erskine",
+     "location": "영국 스코틀랜드",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Bangalore",
+     "location": "인도",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Singapore",
+     "location": "싱가포르",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Taipei",
+     "location": "대만",
+     "owned": "미확인",
+     "use": "제품 개발·서비스·제조·연구소 가운데 하나(시설별 용도 미공시)",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력·면적 미공시",
+     "status": "가동"
+    }
+   ]
+  }
+ },
+ "customers": {
+  "as_of": "2025-10-31",
+  "period": "FY2025",
+  "summary": "매출의 10%를 넘는 고객은 유통사 1곳(FY2025 약 10%, 이름 미공개)뿐이다. FY2024에는 유통사 2곳이 14%·11%였다. 최종 고객은 기업·공공·통신사로 넓게 퍼져 있고, AI 주문의 60% 이상이 기업·주권 고객이라는 것이 회사 설명이다. FY26 고객 집중은 10-K 제출 전이라 미확인이다.",
+  "items": [
+   {
+    "name": "10% 고객 1(이름 미공개)",
+    "alias": "10-K 주요 고객(유통사)",
+    "share": 0.1,
+    "prior": 0.14,
+    "basis": "공시",
+    "buys": "서버·네트워킹 재판매",
+    "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+    "why": "FY2025 매출의 약 10%, 2025-10-31 매출채권의 10%. FY2024는 유통사 2곳 14%·11%"
+   },
+   {
+    "name": "Vultr",
+    "alias": "Vultr",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "회사 발표",
+    "buys": "Helios 랙 시스템(AMD 가속기 + Juniper 스위치)",
+    "source": "Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm",
+    "why": "$1.2B 주문 — 매출 인식 시점은 미기재, 회사는 FY27 하반기 집중이라고 설명"
+   },
+   {
+    "name": "Oracle",
+    "alias": "Oracle Corp.",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "AI 데이터센터용 네트워크 장비",
+    "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm",
+    "why": "구매 마일스톤에 따라 베스팅되는 워런트(최대 4.16M주)를 2026-07-02 발행 — 계약 금액은 미공시"
+   }
+  ],
+  "regions": {
+   "미국": 0.375,
+   "미국 외 미주": 0.052,
+   "유럽·중동·아프리카": 0.356,
+   "아시아태평양·일본": 0.217,
+   "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm — FY26 9개월"
+  }
+ },
+ "pipeline": {
+  "as_of": "2026-11-23",
+  "summary": "회사는 전체 수주 잔고 금액을 내지 않는다. 확인되는 것은 이연 수익 $10.9B(2026-07-31), 네트워킹 AI 잔고 $1.7B, 회사가 밝힌 개별 주문 두 건이다. FY26 전체 주문은 +51%로 매출 성장(+36%)을 앞섰다.",
+  "items": [
+   {
+    "name": "이연 수익(서비스·구독 계약)",
+    "status": "확정",
+    "total": 10.92,
+    "progress": "미확인",
+    "progress_basis": "인식 예상 — FY26 잔여 26%·FY27 31%·FY28 20%",
+    "margin": "미확인",
+    "start": "2026-08",
+    "end": "2030 이후",
+    "blockers": [
+     "갱신율 미공시"
+    ],
+    "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+   },
+   {
+    "name": "네트워킹 AI 잔고",
+    "status": "확정",
+    "total": 1.7,
+    "progress": "미확인",
+    "progress_basis": "FY26 말 잔고(콜) — FY27 말 누적 주문 목표 $7.5~8.0B",
+    "margin": "미확인",
+    "start": "2026-11",
+    "end": "미확인",
+    "blockers": [
+     "부품 리드타임 28~40주",
+     "데이터센터 준비 일정"
+    ],
+    "source": "4Q FY26 어닝콜(2026-11-23)"
+   },
+   {
+    "name": "Vultr Helios 랙 주문",
+    "status": "확정",
+    "total": 1.2,
+    "progress": 0.0,
+    "progress_basis": "회사 발표 주문 — 출하는 FY27 하반기 집중(콜)",
+    "margin": "미확인",
+    "start": "2027-05",
+    "end": "미확인",
+    "blockers": [
+     "AMD 가속기 공급",
+     "고객 데이터센터 준비"
+    ],
+    "source": "Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm"
+   },
+   {
+    "name": "대형 기업 고객 온프레미스 추론 주문",
+    "status": "조건부",
+    "total": 3.5,
+    "progress": "미확인",
+    "progress_basis": "경영진 발언(UBS 12-02 콘퍼런스) — 공시 문서로는 미확인",
+    "margin": "미확인",
+    "start": "미확인",
+    "end": "미확인",
+    "blockers": [
+     "고객명·인식 일정 미공개"
+    ],
+    "source": "UBS 12-02 콘퍼런스"
+   },
+   {
+    "name": "Oracle AI 데이터센터 네트워크 협력",
+    "status": "조건부",
+    "total": "미확인",
+    "progress": "미확인",
+    "progress_basis": "워런트가 구매 마일스톤에 따라 베스팅 — 구매액 미공시",
+    "margin": "미확인",
+    "start": "2026-07",
+    "end": "2029-06",
+    "blockers": [
+     "마일스톤 조건 미공개"
+    ],
+    "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+   }
+  ]
+ },
+ "sync": {
+  "why": "서버 매출은 판매가가 메모리 가격을 따라 움직인다(10-Q: 서버 매출 증가의 주된 이유가 부품가 상승에 따른 판매가 상승). 메모리·서버 물가 지수와 서버 매출의 시차를 본다. 분기 세그먼트 이력이 5개뿐이라 통계는 참고용이다",
+  "indicators": [
+   {
+    "label": "미국 반도체·메모리 PPI",
+    "source": "ppi",
+    "input": "memory",
+    "country": "us",
+    "why": "서버 부품 원가이자 판매가의 동인",
+    "segment": "서버"
+   },
+   {
+    "label": "미국 서버 PPI",
+    "source": "ppi",
+    "input": "server",
+    "country": "us",
+    "why": "서버 판매가",
+    "segment": "서버"
+   }
+  ],
+  "products": [
+   {
+    "name": "서버",
+    "hs": "847150",
+    "share": 0.6,
+    "inputs": [
+     "memory",
+     "server"
+    ],
+    "basis": "처리 장치(서버)"
+   },
+   {
+    "name": "네트워킹",
+    "hs": "851762",
+    "share": 0.21,
+    "basis": "데이터 송수신 기기"
+   }
+  ]
+ },
+ "pq": {
+  "none": "회사는 출하 대수·평균 판매가를 숫자로 공시하지 않는다. 10-Q와 콜은 FY26 서버 성장이 주로 판매가 상승이고 대수는 공급 제약으로 묶였다고 설명한다 — 가격이 끄는 국면이라는 정성 판단만 가능하다"
+ },
+ "ma": {
+  "deals": [
+   {
+    "target": "Juniper Networks",
+    "closed": "2025-07-02",
+    "price": 13.625,
+    "target_rev": 5.885,
+    "financing": {
+     "cash": 0.0,
+     "debt": 12.125,
+     "new_shares": 1.5
+    },
+    "synergies": [
+     {
+      "type": "원가",
+      "name": "인력·공급망 통합과 제품군 정리",
+      "run_rate": 0.8,
+      "full_year": 2028,
+      "prob": 0.8,
+      "margin": 1.0,
+      "mechanism": "Aruba와 Juniper의 중복 조직·조달·제품 계열을 합친다. 달성에 약 $800M을 쓴다고 10-K가 적었다. 목표는 $450M → $600M → $800M으로 올랐다",
+      "source": "Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm · FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+     }
+    ],
+    "note": "주당 $40 현금, 총 대가 $13,625M. 영업권 $7,272M·무형자산 $6,219M. 조달은 2024-09 선순위 채권 $9.0B·의무전환우선주 $1.5B·텀론(전액 상환). 인수 뒤 4개월(2025-07~10) 매출 기여 $2,096M·영업이익 $419M. 인수 대상 매출은 프로포마 차이로 계산한 값",
+    "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+   }
+  ],
+  "acquirer": {
+   "eps": 5.22,
+   "shares": 1.4303,
+   "tax": 0.14,
+   "year0": 2027
+  }
+ },
+ "midterm": {
+  "sub": "servers",
+  "exposure": {
+   "tariff_codify": 0.5
+  },
+  "why": "제조·최종 조립이 멕시코·말레이시아·대만 등 해외 외주에 퍼져 있어 관세가 원가에 닿는다(10-K 위험 요인). 정부 매출 비중은 미공시"
+ },
+ "photos": [],
+ "ladder": {
+  "exit": {
+   "pe": 13,
+   "net_margin": 0.12,
+   "opm": 0.15,
+   "basis": "출구 P/E 13배는 선정 배수 12.8배와 비슷하고 지금 8.9배보다 높다. 순이익률 12%·영업이익률 15%는 FY27 가이던스(비GAAP 영업이익률 14~15%) 수준"
+  },
+  "base": {
+   "eps": 3.97,
+   "opm": 0.151,
+   "basis": "FY26 비GAAP EPS $3.97·비GAAP 영업이익률 15.1%(실적 보도자료)"
+  },
+  "refs": [
+   {
+    "label": "FY2027 매출 컨센서스($B)",
+    "value": 60.43
+   },
+   {
+    "label": "FY2028 매출 컨센서스($B)",
+    "value": 66.23
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "주가 약 $92 — 출구 13배면 EPS 약 $7.1이 필요하다. FY2028 추정 $5.97에서 연 9% 성장과 자사주 매입으로 2년 더 가야 닿는다",
+    "outlook": "메모리 값이 꺾여도 EPS가 줄지 않는다는 확인이 먼저다 — 네트워킹 이익 몫 40% 이상이 조건"
+   },
+   "3": {
+    "verdict": "경로 미확인",
+    "path": "주가 약 $139 — 출구 13배에 EPS 약 $10.7, FY26의 2.7배",
+    "outlook": "매출 $90B 안팎과 영업이익률 15% 유지가 함께 필요한데 FY28 뒤 성장 근거가 없다"
+   },
+   "5": {
+    "verdict": "닫힘",
+    "path": "주가 약 $231 — 출구 13배에 EPS 약 $17.8",
+    "outlook": "시가총액 $300B 넘는 기업용 하드웨어 회사 — 근거 없음"
+   }
+  },
+  "summary": "2배는 배수 회복(8.9배 → 13배)과 FY28 뒤 이익 유지가 함께 필요하고, 3배부터는 경로가 보이지 않는다."
+ },
+ "guru": {
+  "horizon_years": 3,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "FY27 매출은 +29% 늘지만 FY28 컨센서스는 +10%이고, FY27 성장의 가장 큰 몫이 판매가다. 5년에 매출 2배(연 15%) 경로에는 못 미친다. 반대 근거는 네트워킹 FY26~29 연 10%대 후반 성장 목표",
+    "evidence": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm · Alpha Vantage 추정(2026-12-07)"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "FY26 GAAP 영업이익 기준 투하자본 수익률 약 9%로 자본비용 약 11%에 못 미친다. 영업권·무형자산 $29.2B(Juniper)가 분모를 키웠다. 비GAAP으로는 약 14%",
+    "evidence": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "번 돈의 75% 이상을 배당·자사주로 돌려주는 단계다. 설비투자 $2.7B의 상당 부분은 고객 임대 장비이고 재투자 수익률은 자본비용 아래다",
+    "evidence": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm · FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "CEO는 1996년 입사해 2018년부터 회사를 이끌었고 Juniper 통합을 계획보다 빨리 끝냈다. 그러나 12개월 동안 내부자 장내 매수는 0건·매도 $49.7M이고, 2026 주총 보수 안건 찬성률은 약 74%(계산)로 낮았으며, 행동주의 주주가 이사회에 들어와 있다",
+    "evidence": "SEC Form 4(최근 12개월) · 2026 위임장(DEF 14A, 2026-02-11) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm · 8-K(2026-11-18) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000092/hpe-20261118.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "FY27 EPS 추정이 90일 동안 +26% 올랐고 30일 상향 17건·하향 0건이다. 가이던스는 6월·9월·11월 세 번 올랐다. 반대 근거는 하반기 매출총이익률 하락 경고",
+    "evidence": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm · Alpha Vantage 추정(2026-12-07)"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배는 EPS 약 $17.8이 필요해 경로가 없다. 지금 가격의 논점은 2배 안쪽 — 8.9배가 13배로 돌아오느냐다",
+    "evidence": "이 리포트의 2·3·5배 경로 계산"
+   }
+  },
+  "dissent": {
+   "view": "moat_returns",
+   "why": "가장 약한 곳은 수익률이다 — 호황 한가운데서도 투하자본 수익률이 자본비용을 넘지 못했다. 메모리 값이 꺾인 뒤에도 이익이 남는지가 증명되지 않았다"
+  },
+  "hold": {
+   "kpis": [
+    "클라우드·AI 영업이익률(가이던스 약 14%)",
+    "네트워킹 영업이익률과 부문 이익 몫",
+    "재고와 구매 약정 금액",
+    "분기 자사주 매입액",
+    "네트워킹 AI 누적 주문"
+   ],
+   "rule": "주가만 빠지고 클라우드·AI 영업이익률 14% 안팎·네트워킹 이익 몫 상승·재고 감소가 이어지면 투자 논리는 유지된다. 재고 평가손이나 약정 손실이 공시되면 다시 판단한다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "성장은 확인, 남는 이익은 미확인",
+    "claim": "Fwd 1Y P/E 8.9배 — 동종 중앙값 15.2배보다 42% 낮다",
+    "evidence": "FY27 매출 +27~35%·EPS $5.05~5.35 가이던스, 그러나 클라우드·AI 영업이익률은 4Q 18.4% → FY27 약 14%",
+    "variant": "시장은 메모리 값이 꺾이면 이익이 함께 꺼진다고 본다. 제가 보기에 그 위험은 실제지만 지금 배수는 네트워킹 이익(부문 이익의 33%, 이익률 22%)까지 서버 값으로 치고 있다",
+    "proof": "1Q FY27 실적(3월) — 클라우드·AI 영업이익률과 네트워킹 이익 몫",
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   },
+   {
+    "title": "$30B 약정의 가격 조건",
+    "claim": "구매 약정 약 $3.3B → 약 $30.4B, 재고 $6.35B → $14.09B",
+    "evidence": "10-Q: 메모리·SSD를 수요에 앞서 확보, 변동 가격 계약은 기준일 시세로 추정",
+    "variant": "물량 확보는 호황에서 무기지만 가격이 고정이면 하락기에 손실이다. 고정·변동 비율은 공시되지 않았다",
+    "proof": "FY26 10-K 약정 주석(12월 중순)",
+    "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+   },
+   {
+    "title": "현금은 실제로 돌아온다",
+    "claim": "FY27 잉여현금흐름 최소 $5.5B, 75% 이상 환원, 자사주 약 $3B",
+    "evidence": "FY26 잉여현금흐름 $4.5B(가이던스 최소 $3.75B), 4Q 자사주 약 $790M, 순레버리지 1.4배",
+    "variant": "재고가 더 늘면 현금흐름이 먼저 깎인다 — FY26 영업현금흐름은 매입채무 증가($7.7B → $17.4B)의 도움을 받았다",
+    "proof": "분기 자사주 매입액과 매입채무·재고 추이",
+    "source": "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-06-01",
+    "status": "완료",
+    "kind": "확산",
+    "event": "2Q FY26 실적·가이던스 상향",
+    "reaction": "다음 날 +19.5%"
+   },
+   {
+    "date": "2026-09-02",
+    "status": "완료",
+    "kind": "확산",
+    "event": "3Q FY26 실적·FY27 틀 상향",
+    "reaction": "다음 날 +5.0%"
+   },
+   {
+    "date": "2026-11-23",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "4Q FY26 실적 — 가이던스 재상향, 마진 하락 경고",
+    "reaction": "다음 날 −16.3%"
+   },
+   {
+    "date": "2026-12-18",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY26 10-K(추정 — 전년 12/18 제출) — 구매 약정·고객 집중 주석",
+    "reaction": "",
+    "check": "구매 약정 금액과 가격 조건, 10% 초과 고객",
+    "then": "고정 가격 비중이 크면 약세 시나리오를 기준으로 다시 본다"
+   },
+   {
+    "date": "2027-03-09",
+    "status": "예정",
+    "kind": "확인",
+    "event": "1Q FY27 실적(추정)",
+    "reaction": "",
+    "check": "클라우드·AI 영업이익률 16% 이상, 재고 감소, 자사주 매입액",
+    "then": "16% 이상이면 할인 근거가 약해진다"
+   }
+  ],
+  "trade": {
+   "watch": "실적 발표 전후 변동이 크다 — 최근 세 번의 실적 다음 날이 +19.5%·+5.0%·−16.3%였다",
+   "confirm": "1Q FY27 클라우드·AI 영업이익률 16% 이상과 재고 감소",
+   "invalid": "재고 평가손·약정 손실 공시 또는 FY27 EPS 가이던스 하향",
+   "trim": "목표주가 근처는 네트워킹 이익 몫 40% 확인이 필요한 자리",
+   "style": "AI 인프라주와 함께 움직인다 — 11월에 하루 10% 넘는 변동이 네 번"
+  }
+ },
+ "leaders": {
+  "as_of": "2026-12-07",
+  "summary": "CEO Antonio Neri는 HP·HPE에서만 30년 일한 내부 출신이고 2018년부터 CEO다. 네트워킹은 Juniper CEO였던 Rami Rahim이 맡는다. 2025-07 행동주의 주주 Elliott과 협력 계약을 맺은 뒤 이사회가 크게 바뀌었다 — Elliott 파트너를 포함해 16개월 동안 4명이 새로 들어왔다.",
+  "people": [
+   {
+    "name": "Antonio F. Neri",
+    "role": "사장 겸 CEO(2018-02~), 이사",
+    "since": "1996 입사",
+    "profile": "58세(2026 위임장). HP 서버·네트워킹·기술 서비스 사업부장을 거쳐 2017-06 사장. 위임장은 콜센터에서 CEO까지 30년 넘게 한 회사에서 일했다고 적는다",
+    "business": "Elevance Health 이사(2017-12~)",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "2026 위임장(DEF 14A, 2026-02-11) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm"
+   },
+   {
+    "name": "Marie E. Myers",
+    "role": "최고재무책임자(2024-01~)",
+    "since": "2024-01 입사",
+    "profile": "57세(2025-12 10-K). HP Inc. CFO(2021-02~2024-01), UiPath CFO(2018-12~2019-12)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm"
+   },
+   {
+    "name": "Rami Rahim",
+    "role": "네트워킹 사장(2025-07~)",
+    "since": "2025-07(Juniper 인수 종결)",
+    "profile": "54세(2025-12 10-K). Juniper Networks CEO 겸 이사(2014-11~2025-07). 보수의 성과 지표가 네트워킹 사업부 영업이익(3년)이다",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "2026 위임장(DEF 14A, 2026-02-11) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm"
+   },
+   {
+    "name": "Patricia F. Russo",
+    "role": "이사회 의장(독립, 2015-11~)",
+    "since": "2015",
+    "profile": "73세(2026 위임장). 전 Alcatel-Lucent CEO(2006~2008), 전 Lucent Technologies 회장·CEO",
+    "business": "General Motors·KKR·Merck 이사",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "2026 위임장(DEF 14A, 2026-02-11) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "Rami Rahim — Juniper의 통신사·클라우드 고객 관계가 HPE 네트워킹으로 넘어왔다. Oracle의 AI 데이터센터 네트워크 협력(워런트 발행)이 인수 뒤에 나왔다",
+    "strength": 3,
+    "exposure": "미확인",
+    "basis": "연결이 매출을 만들었다고 볼 근거는 없다 — Oracle 구매액은 미공시",
+    "evidence": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+   },
+   {
+    "network": "비즈니스",
+    "link": "Elliott — 2025-07 협력 계약, 전략 위원회 신설, 2026-06 Elliott 파트너 Christopher Hsu 이사 선임. 지분율은 공시되지 않았다(계약상 지명권 유지 조건 순보유 2.0%, 취득 상한 9.9%)",
+    "strength": 3,
+    "exposure": "미확인",
+    "basis": "자본 배분(FY27 자사주 약 $3B)에 영향을 줬는지는 확인할 자료가 없다",
+    "evidence": "8-K(2025-07-16) https://www.sec.gov/Archives/edgar/data/1645590/000164559025000081/hpe-20250716.htm · 8-K(2026-11-18) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000092/hpe-20261118.htm"
+   }
+  ],
+  "holders": "5% 이상 주주 — BlackRock 8.9%(2025-12-31), Vanguard 계열 두 법인 7.52%·5.58%(2026-03-31). Elliott 지분율은 미공시. 최근 12개월 내부자 장내 매수 0건·매도 18건 $49.7M(사전 계획 16건)",
+  "board": "이사 15명(8-K 합산 계산, 2026-11-18 현재) — 2026-04 주총 뒤 12명에서 Hsu(6월)·Goulden(7월)·Nason(11월)이 더해졌다. 의장과 CEO 분리. 2026 주총 보수 안건 찬성률 약 74%(계산). CEO FY2025 총보수 $23.5M(주식 약 84%, 계산)"
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "이익이 가이던스대로만 나와도 8.9배는 틀린 가격이다",
+    "evidence": [
+     "Fwd 1Y P/E 8.9배 vs 동종 중앙값 15.2배",
+     "FY27 EPS 가이던스 $5.05~5.35, 추정 90일 +26%",
+     "잉여현금 최소 $5.5B의 75% 이상 환원"
+    ],
+    "falsifier": "FY27 EPS 가이던스 하향"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "네트워킹 이익 몫이 커지는 만큼 배수가 따라온다",
+    "evidence": [
+     "네트워킹 영업이익률 22.3%, 부문 이익의 33%",
+     "FY27 4분기 40% 이상 목표",
+     "Juniper 시너지 $800M"
+    ],
+    "falsifier": "FY27 네트워킹 영업이익률 20%대 초반"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "성장은 확인됐지만 남는 이익은 10-K와 1분기를 봐야 안다",
+    "evidence": [
+     "클라우드·AI 영업이익률 18.4% → 약 14%",
+     "구매 약정 약 $30.4B의 가격 조건 미공시",
+     "실적 다음 날 −16.3%"
+    ],
+    "falsifier": "1Q 클라우드·AI 영업이익률 16% 이상"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "가격이 끄는 성장은 가격이 꺾이면 되돌려진다",
+    "evidence": [
+     "서버 성장의 주된 이유가 판매가(10-Q)",
+     "재고 $6.35B → $14.09B",
+     "4Q 매출총이익률 전 분기 대비 −2.1%p"
+    ],
+    "falsifier": "메모리 값 하락 분기에 서버 매출이 유지된다"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "호황에도 자본비용을 못 번 회사가 $30B 약정을 졌다",
+    "evidence": [
+     "GAAP 기준 투하자본 수익률 약 9%",
+     "영업권·무형자산 $29.2B",
+     "내부자 12개월 매수 0건·매도 $49.7M"
+    ],
+    "falsifier": "약정 대부분이 변동 가격으로 확인된다"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "분기 매출 $14.5B에 가이던스를 세 번 올린 회사가 이익의 8.9배다. 동종 가운데 이보다 싼 곳은 회계 신뢰 문제가 있는 Super Micro뿐이다."
+     },
+     {
+      "seat": "Buy",
+      "text": "서버만 보면 Dell의 10.2배가 맞는 자다. 그러나 이익의 3분의 1이 이익률 22%의 네트워킹에서 나오고 그 몫이 커진다. 이익 구성으로 가중하면 13배 안팎이다."
+     },
+     {
+      "seat": "Neutral",
+      "text": "숫자는 좋았는데 주가가 16% 빠진 이유를 봐야 한다. 회사가 직접 하반기에는 원가가 판매가보다 빨리 오른다고 했다. 약정 $30.4B의 조건을 모른 채 등급을 올릴 수 없다."
+     },
+     {
+      "seat": "Sell",
+      "text": "10-Q가 서버 성장의 주된 이유를 판매가 상승이라고 적었다. 대수는 공급에 묶여 있다. 가격으로 번 매출은 가격이 꺾이면 사라진다."
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "호황 한가운데서 GAAP 투하자본 수익률이 9%다. 그런 회사가 1년 치 영업이익의 여섯 배가 넘는 구매 약정을 졌다."
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "회사는 메모리 제약이 2028년 하반기까지 간다고 봤고 12월 콘퍼런스에서 취소·이중 주문 징후가 없다고 했다. 가격이 꺾이는 시점은 FY27 밖이다."
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "9월에는 2027년에 공급이 나아진다고 했던 회사다. 석 달 만에 전망을 바꿨고 다음에도 바꿀 수 있다. FY27 추정 하단 $4.69로도 약세 시나리오 값은 지금 가격 근처다."
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "네트워킹 영업이익률은 1년 전 23.4%에서 22.1%로 오히려 내렸다. 40% 몫은 목표이지 실적이 아니다."
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Buy",
+      "to": "Neutral",
+      "text": "이익률 하락은 변동 보상 때문이라고 회사가 답했고 주문은 +56%다. 시너지 목표가 $600M에서 $800M으로 오른 것은 비용 쪽 증거다."
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "영업현금흐름 $6.6B는 매입채무가 $7.7B에서 $17.4B로 늘어난 덕이다. 약정이 고정 가격이면 하락기에 환원 여력부터 준다."
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "비GAAP 기준 수익률은 약 14%이고 차이는 Juniper 무형자산 상각이다. 순레버리지는 1.4배로 목표 2배 아래다."
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "약정 조건이 확인되기 전이라는 지적은 받아들인다. 한 단계 낮춘다.",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "배수 할인 42%는 네트워킹 몫을 감안하면 과하다. 유지한다.",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Neutral",
+      "text": "약세 시나리오 값이 지금 가격 근처라 하방이 얕다는 점은 인정한다. 다만 10-K 전에는 유지한다.",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Sell",
+      "text": "FY27 숫자가 가이던스로 뒷받침된다는 점은 받아들인다. 가격이 꺾이는 신호가 나올 때까지 한 단계 올린다.",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "수익률과 약정 문제는 그대로다. 다만 현금 환원이 실제로 집행되고 있어 한 단계 올린다.",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "배수 할인(8.9배 vs 15.2배)과 가이던스 상향은 반박되지 않았고 약세 시나리오 값이 지금 가격 근처다. 그러나 약정 약 $30.4B의 가격 조건과 가격이 끄는 성장의 지속성은 아직 확인되지 않았다 — 가장 높은 등급은 받아들여지지 않았다.",
+   "dissent": "Neutral 쪽 — FY26 10-K 약정 주석과 1분기 마진을 보기 전에는 올릴 수 없다"
+  }
+ },
+ "terms": {
+  "ARR": "연간 반복 매출 — 지금 구독·서비스 계약이 1년 동안 낼 매출",
+  "GreenLake": "HPE의 구독형 인프라 관리 플랫폼",
+  "Helios": "AMD 가속기 72개를 한 랙에 묶은 AI 랙 설계",
+  "Juniper": "HPE가 2025년 인수한 네트워크 장비 회사",
+  "Aruba": "HPE의 무선·캠퍼스 네트워크 사업",
+  "Aruba Central": "Aruba 장비를 관리하는 클라우드 소프트웨어",
+  "Mist": "Juniper의 네트워크 운영 자동화 소프트웨어",
+  "Junos": "Juniper 장비의 운영체제",
+  "Alletra": "HPE의 기업용 저장 장치 제품군",
+  "H3C": "중국 네트워크 장비 회사 — HPE가 지분을 모두 매각",
+  "DRAM": "서버 주기억장치용 메모리",
+  "NAND": "저장용 플래시 메모리",
+  "SSD": "플래시 메모리 저장 장치",
+  "GPU": "AI 연산에 쓰는 그래픽 처리 장치",
+  "CPU": "중앙 처리 장치",
+  "ODM": "설계·생산을 대신하는 제조 업체",
+  "Form 4": "임원·대주주 주식 거래 신고서",
+  "XBRL": "SEC 공시의 기계 판독용 재무 데이터 형식",
+  "Wi-Fi 7": "최신 무선랜 규격",
+  "스케일업": "한 랙 안의 가속기들을 묶는 네트워크",
+  "x86": "Intel·AMD 서버 프로세서의 명령어 구조",
+  "Instinct": "AMD의 AI 가속기 제품명",
+  "PPI": "생산자 물가 지수",
+  "RSU": "양도 제한 조건부 주식 보상",
+  "bp": "0.01%p",
+  "의무전환우선주": "정해진 날 보통주로 바뀌는 우선주 — 2027-09-01 전환",
+  "워런트": "정해진 값에 주식을 살 권리",
+  "온프레미스": "기업이 자기 건물에 두는 설비",
+  "추론": "학습된 AI 모델을 실제로 돌려 답을 내는 연산"
+ },
+ "names": [
+  "Hewlett Packard Enterprise",
+  "HPE",
+  "HP",
+  "HP Inc.",
+  "Dell",
+  "Dell Technologies",
+  "Super Micro",
+  "Super Micro Computer",
+  "NetApp",
+  "Arista",
+  "Arista Networks",
+  "Nokia",
+  "Cisco",
+  "Lenovo",
+  "Pure Storage",
+  "Everpure",
+  "NVIDIA",
+  "AMD",
+  "Intel",
+  "Broadcom",
+  "Oracle",
+  "Vultr",
+  "Celestica",
+  "Elliott",
+  "BlackRock",
+  "Vanguard",
+  "UBS",
+  "BofA",
+  "Evercore",
+  "Morgan Stanley",
+  "JPMorgan",
+  "Barclays",
+  "Raymond James",
+  "Alpha Vantage",
+  "TradingView",
+  "Quantral",
+  "Elevance Health",
+  "UiPath",
+  "General Motors",
+  "KKR",
+  "Merck",
+  "Alcatel-Lucent",
+  "Lucent Technologies",
+  "HCLTech",
+  "SEC",
+  "DELL",
+  "NTAP",
+  "ANET",
+  "SMCI",
+  "NOK",
+  "CSCO",
+  "Juniper Networks",
+  "yfinance",
+  "Easyconomics",
+  "X"
+ ],
+ "sources": [
+  "4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm",
+  "4Q FY26 실적 8-K(Item 2.02, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/hpe-20261123.htm",
+  "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm",
+  "FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+  "Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm",
+  "2026 위임장(DEF 14A, 2026-02-11) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm",
+  "Elliott 협약 수정·이사 선임 8-K(Item 1.01·5.02, 2026-11-18) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000092/hpe-20261118.htm",
+  "SEC Form 4(최근 12개월)",
+  "SEC 공시 데이터(XBRL) 분기 손익 44개",
+  "Alpha Vantage 추정(2026-12-07) — 대체 원천",
+  "Easyconomics 개요·실적 정리·어닝콜 변화·콘퍼런스 전사(2026-12-07) — 대체 원천",
+  "TradingView 일봉(2026-12-04까지)·동종 월봉"
+ ]
+}

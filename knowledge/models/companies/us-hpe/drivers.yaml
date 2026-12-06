@@ -1,0 +1,110 @@
+auto: true
+id: us-hpe
+name: Hewlett Packard Enterprise
+ticker: HPE
+unit: B$
+unit_usd: 1000000000.0
+industry: computers
+region_mix:
+  US: 0.375
+  EU: 0.356
+  JP: 0.06
+  KR: 0.02
+  TW: 0.02
+  CN: 0.02
+  ROW: 0.149
+tax: 0.14
+horizon: 10
+as_of: '2026-12-04'
+market:
+  date: '2026-12-04'
+  price: 46.22
+  shares: 1.4303
+  net_debt: 12.892
+  source: 가격 = 2026-12-04 종가(TradingView). 주식 수 1,316M주(2026-10-31 재무상태표, 4Q 실적 보도자료).
+    현금 $5,753M. 차입 = 단기 $3,645M + 장기 $15,000M = $18,645M — 운용리스 부채 $1,712M(2025-10-31
+    값, 2026-10-31 값은 10-K 제출 전이라 미확인)은 leases 칸에 따로 둔다. 차입 가운데 금융 서비스(고객 리스·할부)에 붙는
+    몫이 2025-10-31 기준 $11.6B였다(10-K)
+rev0: 61.25
+ic0: 42.225
+scenarios:
+  base:
+    prob: 0.45
+    growth:
+      start: 0.0813
+      end: 0.035
+      decay: 0.7
+    margin:
+      m0: 0.1291
+      target: 0.1351
+      year_target: 2
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.1351
+    s2c: 1.107
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.1866
+      end: 0.04
+      decay: 0.75
+    margin:
+      m0: 0.1291
+      target: 0.1551
+      year_target: 2
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.1351
+    s2c: 1.273
+  bear:
+    prob: 0.25
+    growth:
+      start: -0.1127
+      end: 0.030000000000000002
+      decay: 0.6
+    margin:
+      m0: 0.1291
+      target: 0.1151
+      year_target: 2
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.1351
+    s2c: 0.941
+mc:
+  sigma_growth: 0.0748
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [59.4, 63.1] (4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm
+    · 4Q FY26 어닝콜)
+  growth: 컨센서스 1년차 8.1%
+  margin: 1년차 컨센서스 13.5% 고정 → 목표 14%(2년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.107
+  range: 컨센서스 최저·최고 추정(FY2028) → 1년차 성장 -11.3%~18.7%
+  probs: '근거 계산 {''bear'': 0.25, ''base'': 0.45, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 -1.6% 아래·강세 +13.4% 위 확률. 내부 관점(컨센서스 +8.1%, σ 12.0%: 범위 29.9% ÷ d2(21) × 1.5)
+    70% + 외부 관점(같은 규모 >500억$ 실제 1년 성장, 중앙값 +3.6%) 30%'
+  shares: 완전 희석 = 기본 1.316(2026-10-31) + 옵션·RSU·워런트·전환 0.1143 — 직원 주식 보상 희석 효과 34M주(4Q
+    실적 보도자료 EPS 계산표) + Series C 의무전환우선주 7
+notes:
+- 자동 생성(build_drivers) 2026-12-07 — 데이터 묶음 2026-12-04
+- '어닝콜 위험: FY27 하반기 매출총이익률 하락 — AI 서버 비중 상승과 원가가 판매가보다 빨리 오르는 구조'
+- '어닝콜 위험: 메모리·NAND 공급 제약이 2028년 하반기까지'
+- '어닝콜 위험: Helios·Oracle 매출이 하반기에 몰려 데이터센터 준비·부품 리드타임에 따라 밀릴 수 있다'
+evidence:
+- 4Q FY26 실적 보도자료(8-K EX-99.1, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm
+- 4Q FY26 실적 8-K(Item 2.02, 2026-11-23) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/hpe-20261123.htm
+- 3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm
+- FY2025 10-K https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm
+- Networking Investor Day 보도자료(8-K EX-99.1, 2026-09-30) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000084/hpenetworkinginvestorday20.htm
+- 2026 위임장(DEF 14A, 2026-02-11) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000019/hpe-20260210.htm
+- Elliott 협약 수정·이사 선임 8-K(Item 1.01·5.02, 2026-11-18) https://www.sec.gov/Archives/edgar/data/1645590/000164559026000092/hpe-20261118.htm
+- SEC Form 4(최근 12개월)
+- SEC 공시 데이터(XBRL) 분기 손익 44개
+- Alpha Vantage 추정(2026-12-07) — 대체 원천
+- Easyconomics 개요·실적 정리·어닝콜 변화·콘퍼런스 전사(2026-12-07) — 대체 원천
+- TradingView 일봉(2026-12-04까지)·동종 월봉
