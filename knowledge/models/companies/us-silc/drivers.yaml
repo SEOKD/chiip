@@ -1,0 +1,95 @@
+auto: true
+id: us-silc
+name: Silicom
+ticker: SILC
+unit: B$
+unit_usd: 1000000000.0
+industry: telecom_equipment
+region_mix:
+  US: 0.75
+  EU: 0.15
+  JP: 0.05
+  KR: 0.05
+tax: 0.23
+horizon: 10
+as_of: '2026-12-06'
+market:
+  date: '2026-12-06'
+  price: 40.97
+  shares: 0.005748
+  net_debt: -0.021641
+  source: 가격 = 2026-12-04 종가 $40.97. 주식 수 5,747,611주(Easyconomics 개요, yfinance). 3Q26
+    가중 주식 5,784천 주(6-K). 현금 = 현금 $13.7M + 단기 유가증권 $13.9M = $27.6M(2026-09-30, 6-K
+    재무상태표). 장기 유가증권 $17.3M은 비영업자산(nonop)으로 따로 더한다. 이자부 차입 없음 — 차입 $6.0M은 리스 부채
+rev0: 0.097
+ic0: 0.094907
+nonop: 0.017317  # 장기 유가증권 $17.3M(2026-09-30, 6-K) — 비영업자산으로 더한다
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.2371
+      end: 0.035
+      decay: 0.7
+    margin:
+      m0: -0.055
+      target: -0.01
+      year_target: 2
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - -0.01
+    s2c: 0.912
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.332
+      end: 0.04
+      decay: 0.75
+    margin:
+      m0: -0.055
+      target: 0.0125
+      year_target: 2
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - -0.01
+    s2c: 1.049
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.1423
+      end: 0.030000000000000002
+      decay: 0.6
+    margin:
+      m0: -0.055
+      target: -0.0325
+      year_target: 2
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - -0.01
+    s2c: 0.775
+mc:
+  sigma_growth: 0.0474
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [0.096, 0.098] (3Q26 실적 보도자료(6-K, 2026-10-29)·2Q26 실적 보도자료(6-K,
+    2026-07-29))
+  growth: 컨센서스 1년차 23.7%
+  margin: 1년차 컨센서스 -1.0% 고정 → 목표 -1%(2년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.912
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.3, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +19.0% 아래·강세 +28.5% 위 확률. 내부 관점(컨센서스 +23.7%, σ 10.9%: 추정 범위 없음 — 5% + 0.25
+    × |성장률|) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: 완전 희석 = 기본 0.005747611(2026-12-04) + 옵션·RSU·워런트·전환 0.0000 — 미확인 — 옵션·RSU
+    잔량은 20-F에 있으나 이번 회차에 원문 확인 못 함. 3Q 비GAAP 희석 EPS
+notes:
+- 자동 생성(build_drivers) 2026-12-06 — 데이터 묶음 2026-12-06
+- '어닝콜 위험: 소수 대형 고객 매출 의존'
+- '어닝콜 위험: 재고 $72.8M — 수요 둔화 시 평가손 위험(1H26 재고 평가손 $2.7M)'
+- '어닝콜 위험: AI 추론 매출의 실제 규모 미공시'
+evidence: []
