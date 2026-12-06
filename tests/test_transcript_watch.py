@@ -77,7 +77,14 @@ class TestTranscriptWatch(unittest.TestCase):
         self.assertTrue(tw.done("NASDAQ_AAA", "q3-2026", now=NOW).startswith("미완료"))   # ④ 없이는 완료가 아니다
         self.assertEqual(len(tw.to_summarize(self.state)), 1)
         Path(self.tmp.name, "20261030_AAA_4.txt").write_text("x", encoding="utf-8")
-        self.assertEqual(tw.done("NASDAQ_AAA", "q3-2026", now=NOW), "완료")
+        orig = tw.was_sent
+        tw.was_sent = lambda *a, **k: False
+        self.assertTrue(tw.done("NASDAQ_AAA", "q3-2026", now=NOW).startswith("미완료"))   # 파일만 쓰고 안 보냈으면 완료가 아니다(2026-12-06)
+        tw.was_sent = lambda *a, **k: True
+        try:
+            self.assertEqual(tw.done("NASDAQ_AAA", "q3-2026", now=NOW), "완료")
+        finally:
+            tw.was_sent = orig
         self.assertEqual(tw.to_summarize(self.state), [])
 
     def test_summary_written_before_transcript_is_redone(self):
