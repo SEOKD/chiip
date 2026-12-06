@@ -65,6 +65,31 @@ def footnotes(d):
                 b["text"] = cut(b["text"])
             if isinstance(b.get("items"), list):
                 b["items"] = [cut(x) for x in b["items"]]
+            if b.get("type") == "table":   # 표의 출처 열은 빼고 각주로(2026-12-06 마스터 지시 "표마다 출처를 기재하지 말고 최하단에 작은 글씨로 다 넣어라")
+                b["title"] = cut(b.get("title") or "") if b.get("title") else b.get("title")
+                hs = b.get("headers") or []
+                for j, h in enumerate(hs):   # '시장 견해(출처)'처럼 내용 열에 붙은 출처는 칸 끝 괄호만 각주로
+                    if "출처" in str(h) and str(h).strip() not in ("출처", "근거·출처", "출처·근거"):
+                        hs[j] = re.sub(r"\s*\(출처\)|·?출처", "", str(h)).strip() or h
+                        for r in b.get("rows") or []:
+                            if j < len(r):
+                                r[j] = cut(str(r[j]))
+                ix = [i for i, h in enumerate(hs) if str(h).strip() in ("출처", "근거·출처", "출처·근거")]
+                if ix:
+                    marks = []
+                    for r in b.get("rows") or []:
+                        for i in ix:
+                            v = str(r[i]).strip() if i < len(r) else ""
+                            if v and v not in ("—", "-", "미확인"):
+                                if v not in notes:
+                                    notes.append(v)
+                                n = notes.index(v) + 1
+                                if n not in marks:
+                                    marks.append(n)
+                    b["headers"] = [h for i, h in enumerate(hs) if i not in ix]
+                    b["rows"] = [[c for i, c in enumerate(r) if i not in ix] for r in b.get("rows") or []]
+                    if marks and b.get("title"):
+                        b["title"] = str(b["title"]) + "".join(("," if k else "") + str(n).translate(SUP) for k, n in enumerate(sorted(marks)[:12]))
     return notes
 
 
