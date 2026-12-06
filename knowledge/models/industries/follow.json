@@ -1,0 +1,1081 @@
+{
+ "as_of": "2026-12-06T10:16:17+09:00",
+ "ids": {
+  "us-ionq": {
+   "name": "IonQ",
+   "reports": [
+    "weekly/2026-W45-quantum-computing",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-rgti": {
+   "name": "Rigetti",
+   "reports": [
+    "weekly/2026-W45-quantum-computing"
+   ]
+  },
+  "us-qbts": {
+   "name": "D-Wave",
+   "reports": [
+    "weekly/2026-W45-quantum-computing"
+   ]
+  },
+  "us-qnt": {
+   "name": "Quantinuum",
+   "reports": [
+    "weekly/2026-W45-quantum-computing"
+   ]
+  },
+  "co-ibm": {
+   "name": "IBM",
+   "reports": [
+    "weekly/2026-W45-quantum-computing",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "jp-fujitsu": {
+   "name": "Fujitsu",
+   "reports": [
+    "weekly/2026-W45-quantum-computing"
+   ]
+  },
+  "us-laes": {
+   "name": "SEALSQ",
+   "reports": [
+    "weekly/2026-W45-quantum-computing",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-arqq": {
+   "name": "Arqit",
+   "reports": [
+    "weekly/2026-W45-quantum-computing",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "co-coherent": {
+   "name": "Coherent",
+   "reports": [
+    "weekly/2026-W45-quantum-computing"
+   ]
+  },
+  "us-keys": {
+   "name": "Keysight",
+   "reports": [
+    "weekly/2026-W45-quantum-computing"
+   ]
+  },
+  "us-gfs": {
+   "name": "GlobalFoundries(상무부 $375M)",
+   "reports": [
+    "weekly/2026-W45-quantum-computing"
+   ]
+  },
+  "co-alphabet": {
+   "name": "Google",
+   "reports": [
+    "weekly/2026-W45-quantum-computing",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-infq": {
+   "name": "Infleqtion",
+   "reports": [
+    "weekly/2026-W45-quantum-computing"
+   ]
+  },
+  "co-amazon": {
+   "name": "AWS Braket",
+   "reports": [
+    "weekly/2026-W45-quantum-computing",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "co-microsoft": {
+   "name": "Azure Quantum",
+   "reports": [
+    "weekly/2026-W45-quantum-computing",
+    "weekly/2026-W49-cybersecurity",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "co-nvidia": {
+   "name": "NVIDIA",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators",
+    "weekly/2026-W47-dram-hbm"
+   ]
+  },
+  "co-amd": {
+   "name": "AMD",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators",
+    "weekly/2026-W47-dram-hbm"
+   ]
+  },
+  "co-broadcom": {
+   "name": "Broadcom",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators"
+   ]
+  },
+  "co-marvell": {
+   "name": "Marvell",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators"
+   ]
+  },
+  "us-cbrs": {
+   "name": "Cerebras",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators"
+   ]
+  },
+  "tw-3443": {
+   "name": "GUC",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators"
+   ]
+  },
+  "tw-3661": {
+   "name": "알칩(Alchip)",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators"
+   ]
+  },
+  "jp-socionext": {
+   "name": "소시오넥스트(Socionext)",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators"
+   ]
+  },
+  "co-tsmc": {
+   "name": "TSMC",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators",
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "us-asx": {
+   "name": "ASE",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators"
+   ]
+  },
+  "co-skhynix": {
+   "name": "SK하이닉스",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators",
+    "weekly/2026-W47-dram-hbm",
+    "weekly/2026-W47-tech-hardware-storage",
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-samsung": {
+   "name": "삼성전자",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators",
+    "weekly/2026-W47-dram-hbm",
+    "weekly/2026-W47-tech-hardware-storage",
+    "weekly/2026-W48-semicap-equipment",
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-micron": {
+   "name": "마이크론",
+   "reports": [
+    "weekly/2026-W46-ai-accelerators",
+    "weekly/2026-W47-dram-hbm",
+    "weekly/2026-W47-tech-hardware-storage",
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "tw-2408": {
+   "name": "난야(Nanya)",
+   "reports": [
+    "weekly/2026-W47-dram-hbm"
+   ]
+  },
+  "tw-2344": {
+   "name": "윈본드(Winbond)",
+   "reports": [
+    "weekly/2026-W47-dram-hbm"
+   ]
+  },
+  "us-peng": {
+   "name": "Penguin Solutions",
+   "reports": [
+    "weekly/2026-W47-dram-hbm"
+   ]
+  },
+  "us-sgh": {
+   "name": "Penguin Solutions",
+   "reports": [
+    "weekly/2026-W47-dram-hbm"
+   ]
+  },
+  "co-rambus": {
+   "name": "Rambus",
+   "reports": [
+    "weekly/2026-W47-dram-hbm",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-nlst": {
+   "name": "Netlist",
+   "reports": [
+    "weekly/2026-W47-dram-hbm"
+   ]
+  },
+  "co-apple": {
+   "name": "Apple",
+   "reports": [
+    "weekly/2026-W47-dram-hbm",
+    "weekly/2026-W47-tech-hardware-storage",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "co-amat": {
+   "name": "AMAT",
+   "reports": [
+    "weekly/2026-W47-dram-hbm",
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-lam": {
+   "name": "Lam",
+   "reports": [
+    "weekly/2026-W47-dram-hbm",
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-tel": {
+   "name": "TEL",
+   "reports": [
+    "weekly/2026-W47-dram-hbm",
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-asml": {
+   "name": "ASML",
+   "reports": [
+    "weekly/2026-W47-dram-hbm",
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-sandisk": {
+   "name": "Sandisk",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "co-wdc": {
+   "name": "Western Digital",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "co-seagate": {
+   "name": "Seagate",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "us-p": {
+   "name": "Everpure(구 Pure Storage)",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "co-dell": {
+   "name": "Dell Technologies",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "co-smci": {
+   "name": "Super Micro Computer",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "tw-2382": {
+   "name": "콴타컴퓨터",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "us-hpq": {
+   "name": "HP Inc.",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "us-logi": {
+   "name": "Logitech",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "jp-kioxia": {
+   "name": "Kioxia",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "us-ntap": {
+   "name": "NetApp",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "us-hpe": {
+   "name": "HPE",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "tw-3231": {
+   "name": "위스트론",
+   "reports": [
+    "weekly/2026-W47-tech-hardware-storage"
+   ]
+  },
+  "co-gevernova": {
+   "name": "GE Vernova",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment",
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-siemensenergy": {
+   "name": "Siemens Energy",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment",
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-hdhyundaielec": {
+   "name": "HD현대일렉트릭",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-hyosunghi": {
+   "name": "효성중공업",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-doosan": {
+   "name": "두산에너빌리티",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-doosanenerbility": {
+   "name": "두산에너빌리티",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-wartsila": {
+   "name": "Wartsila",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-innio": {
+   "name": "INNIO",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-bloom": {
+   "name": "Bloom Energy",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-nuscale": {
+   "name": "NuScale Power",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-hitachi": {
+   "name": "히타치(비교)",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-lselectric": {
+   "name": "LS일렉트릭",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment",
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-mhi": {
+   "name": "미쓰비시중공업",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-caterpillar": {
+   "name": "Caterpillar",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment",
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "tw-8028": {
+   "name": "PSI",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "co-enchantedrock": {
+   "name": "ERock",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "us-xe": {
+   "name": "X-Energy",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "us-imsr": {
+   "name": "Terrestrial Energy",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment"
+   ]
+  },
+  "us-bwxt": {
+   "name": "BWXT",
+   "reports": [
+    "weekly/2026-W48-heavy-electrical-equipment",
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "co-kla": {
+   "name": "KLA",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-advantest": {
+   "name": "Advantest",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-teradyne": {
+   "name": "Teradyne",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-hanmisemi": {
+   "name": "한미반도체",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-wonikips": {
+   "name": "원익IPS",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "jp-kokusai": {
+   "name": "국제전기",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-jusung": {
+   "name": "주성",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "us-onto": {
+   "name": "Onto",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "us-nvmi": {
+   "name": "Nova",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-lasertec": {
+   "name": "Lasertec",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-isc": {
+   "name": "ISC",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-leeno": {
+   "name": "리노공업",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "co-intel": {
+   "name": "Intel",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "tw-2609": {
+   "name": "YMTC",
+   "reports": [
+    "weekly/2026-W48-semicap-equipment"
+   ]
+  },
+  "us-noc": {
+   "name": "Northrop Grumman",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "us-lhx": {
+   "name": "L3Harris",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "us-hii": {
+   "name": "Huntington Ingalls",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "us-mrcy": {
+   "name": "Mercury Systems",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "us-drs": {
+   "name": "Leonardo DRS",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "co-rheinmetall": {
+   "name": "Rheinmetall",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "de-rheinmetall": {
+   "name": "Rheinmetall",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "co-safran": {
+   "name": "Safran",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "fr-safran": {
+   "name": "Safran",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "fr-exosens": {
+   "name": "Exosens",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "se-saab": {
+   "name": "Saab",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "kr-100590": {
+   "name": "Mercury",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "gr-theon": {
+   "name": "THEON",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "co-hensoldt": {
+   "name": "Hensoldt",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "de-hensoldt": {
+   "name": "Hensoldt",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "us-fly": {
+   "name": "Firefly",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "co-airbus": {
+   "name": "에어버스(미국 우주 사업 매각 추진)",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "us-satl": {
+   "name": "Satellogic",
+   "reports": [
+    "weekly/2026-W49-aerospace-defense"
+   ]
+  },
+  "us-panw": {
+   "name": "Palo Alto Networks",
+   "reports": [
+    "weekly/2026-W49-cybersecurity",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-crwd": {
+   "name": "CrowdStrike",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "us-zs": {
+   "name": "Zscaler",
+   "reports": [
+    "weekly/2026-W49-cybersecurity",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-ftnt": {
+   "name": "Fortinet",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "us-net": {
+   "name": "Cloudflare",
+   "reports": [
+    "weekly/2026-W49-cybersecurity",
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-s": {
+   "name": "SentinelOne",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "us-okta": {
+   "name": "Okta",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "us-tenb": {
+   "name": "Tenable",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "us-chkp": {
+   "name": "Check Point",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "jp-4704": {
+   "name": "트렌드마이크로",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "kr-053800": {
+   "name": "안랩",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "us-rpd": {
+   "name": "Rapid7",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "us-qlys": {
+   "name": "Qualys",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "us-akam": {
+   "name": "Akamai",
+   "reports": [
+    "weekly/2026-W49-cybersecurity"
+   ]
+  },
+  "co-vertiv": {
+   "name": "Vertiv",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-eaton": {
+   "name": "Eaton",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-hubbell": {
+   "name": "Hubbell",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-nvent": {
+   "name": "nVent Electric",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-powell": {
+   "name": "Powell Industries",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-schneider": {
+   "name": "Schneider Electric",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-abb": {
+   "name": "ABB",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-prysmian": {
+   "name": "Prysmian",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-samsungsdi": {
+   "name": "삼성SDI",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-fujikura": {
+   "name": "Fujikura",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-cummins": {
+   "name": "커민스",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-vicor": {
+   "name": "Vicor",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-delta": {
+   "name": "델타",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "jp-6367": {
+   "name": "Daikin",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-jci": {
+   "name": "JCI",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-lge": {
+   "name": "LG(냉동기)",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "kr-373220": {
+   "name": "LG에너지솔루션",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "jp-6752": {
+   "name": "파나소닉",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-ens": {
+   "name": "EnerSys",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-nexans": {
+   "name": "넥상스",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-nkt": {
+   "name": "NKT",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-taihan": {
+   "name": "대한전선",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-lscorp": {
+   "name": "LS",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "co-plpc": {
+   "name": "Preformed Line",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-amsc": {
+   "name": "AMSC",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-envx": {
+   "name": "Enovix",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-ses": {
+   "name": "SES AI",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-ampx": {
+   "name": "Amprius",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-kulr": {
+   "name": "KULR",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-mvst": {
+   "name": "Microvast",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-sldp": {
+   "name": "Solid Power",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-eose": {
+   "name": "Eos",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-nrgv": {
+   "name": "Energy Vault",
+   "reports": [
+    "weekly/2026-W49-electrical-components-equipment"
+   ]
+  },
+  "us-btq": {
+   "name": "BTQ Technologies",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-lscc": {
+   "name": "Lattice Semiconductor",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "co-nxp": {
+   "name": "NXP",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "co-infineon": {
+   "name": "Infineon",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "kr-356680": {
+   "name": "엑스게이트",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "kr-456010": {
+   "name": "아이씨티케이",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-stm": {
+   "name": "STMicro",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "co-stmicro": {
+   "name": "STMicro",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-mchp": {
+   "name": "Microchip",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "fr-thales": {
+   "name": "Thales(HSM)",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "kr-017670": {
+   "name": "SK브로드밴드",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "us-kt": {
+   "name": "KT(망 운영)",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "kr-046970": {
+   "name": "우리로(광자 검출기)",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "kr-203650": {
+   "name": "드림시큐리티",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "kr-115500": {
+   "name": "케이씨에스",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  },
+  "kr-042510": {
+   "name": "라온시큐어",
+   "reports": [
+    "weekly/2026-W49-pqc-qkd"
+   ]
+  }
+ },
+ "unresolved": {
+  "Xanadu": "weekly/2026-W45-quantum-computing",
+  "캠브리콘(Cambricon)": "weekly/2026-W46-ai-accelerators",
+  "하이곤(Hygon)": "weekly/2026-W46-ai-accelerators",
+  "캠브리콘": "weekly/2026-W46-ai-accelerators",
+  "하이곤": "weekly/2026-W46-ai-accelerators",
+  "하이퍼스케일러": "weekly/2026-W46-ai-accelerators",
+  "NeoCloud": "weekly/2026-W46-ai-accelerators",
+  "국가 AI": "weekly/2026-W46-ai-accelerators",
+  "몬타지(Montage Technology)": "weekly/2026-W47-dram-hbm",
+  "CXMT": "weekly/2026-W47-dram-hbm",
+  "몬타지": "weekly/2026-W47-dram-hbm",
+  "서버 OEM": "weekly/2026-W47-dram-hbm",
+  "중국 장비사": "weekly/2026-W47-dram-hbm",
+  "DDR4 중심)": "weekly/2026-W47-dram-hbm",
+  "Lenovo": "weekly/2026-W47-tech-hardware-storage",
+  "미국 전력회사(송전망)": "weekly/2026-W48-heavy-electrical-equipment",
+  "코로케이션": "weekly/2026-W48-heavy-electrical-equipment",
+  "데이터센터 개발사": "weekly/2026-W48-heavy-electrical-equipment",
+  "네오클라우드": "weekly/2026-W48-heavy-electrical-equipment",
+  "NAURA": "weekly/2026-W48-semicap-equipment",
+  "AMEC": "weekly/2026-W48-semicap-equipment",
+  "트랙(코터": "weekly/2026-W48-semicap-equipment",
+  "디벨로퍼) TEL": "weekly/2026-W48-semicap-equipment",
+  "중국 NAURA": "weekly/2026-W48-semicap-equipment",
+  "Piotech": "weekly/2026-W48-semicap-equipment",
+  "F-35 공급망(라인메탈 동체 포함)": "weekly/2026-W49-aerospace-defense",
+  "프런티어 AI 랩": "weekly/2026-W49-cybersecurity",
+  "오픈 웨이트 모델": "weekly/2026-W49-cybersecurity",
+  "Idira)": "weekly/2026-W49-cybersecurity",
+  "Applied Compute)": "weekly/2026-W49-cybersecurity",
+  "메모리": "weekly/2026-W49-cybersecurity",
+  "프로세서 공급사": "weekly/2026-W49-cybersecurity",
+  "포전트": "weekly/2026-W49-electrical-components-equipment",
+  "유럽 케이블 3사": "weekly/2026-W49-electrical-components-equipment",
+  "Factorial": "weekly/2026-W49-electrical-components-equipment",
+  "궈둔양자(QuantumCTek)": "weekly/2026-W49-pqc-qkd",
+  "204": "weekly/2026-W49-pqc-qkd",
+  "205": "weekly/2026-W49-pqc-qkd",
+  "HQC는 FIPS 207 예정)": "weekly/2026-W49-pqc-qkd",
+  "DigiCert": "weekly/2026-W49-pqc-qkd",
+  "Entrust": "weekly/2026-W49-pqc-qkd",
+  "궈둔양자": "weekly/2026-W49-pqc-qkd"
+ }
+}

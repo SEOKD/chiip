@@ -1,0 +1,83 @@
+# 산업 리포트 종목 실적 팔로우 (마스터 지시 2026-12-06, radar/industry_follow.py)
+# names: datapack 이름 → 종목 id(실체 사전·글로벌 명부로 못 찾은 것만). 비상장·기관·일반 명사는 적지 않는다(미대응으로 남는다).
+# 중국 A주(캠브리콘·하이곤·NAURA·AMEC·Piotech·궈둔양자·몬타지)는 감시 명부에 id가 없어 아직 미대응 — 명부에 생기면 여기에 적는다.
+names:
+  Rigetti: us-rgti
+  D-Wave: us-qbts
+  Arqit: us-arqq
+  Google: co-alphabet
+  Google Cloud: co-alphabet
+  Azure Quantum: co-microsoft
+  마이크론: co-micron
+  알칩: tw-3661
+  소시오넥스트: jp-socionext
+  난야(Nanya): tw-2408
+  난야: tw-2408
+  윈본드(Winbond): tw-2344
+  Penguin: us-peng
+  AMAT: co-amat
+  어플라이드 머티어리얼즈(AMAT): co-amat
+  Lam: co-lam
+  램리서치(Lam): co-lam
+  램리서치: co-lam
+  TEL: co-tel
+  도쿄일렉트론(TEL): co-tel
+  콴타컴퓨터: tw-2382
+  콴타: tw-2382
+  위스트론: tw-3231
+  HP Inc.: us-hpq
+  HP: us-hpq
+  Kioxia: jp-kioxia
+  WD: co-wdc
+  히타치(비교): co-hitachi
+  히타치 에너지: co-hitachi
+  미쓰비시중공업: co-mhi
+  국제전기: jp-kokusai
+  주성: co-jusung
+  Onto: us-onto
+  노스롭 그러먼: us-noc
+  노스롭: us-noc
+  라인메탈(추진제): co-rheinmetall
+  라인메탈(탄약): co-rheinmetall
+  라인메탈 차량: co-rheinmetall
+  라인메탈 외: co-rheinmetall
+  THEON: gr-theon
+  Firefly: us-fly
+  에어버스(미국 우주 사업 매각 추진): co-airbus
+  DRS: us-drs
+  사프란: co-safran
+  Check Point: us-chkp
+  트렌드마이크로: jp-4704
+  안랩: kr-053800
+  Palo Alto: us-panw
+  Palo Alto(Cortex: us-panw
+  Palo Alto(Prisma AIRS: us-panw
+  지멘스에너지: co-siemensenergy
+  캐터필러: co-caterpillar
+  커민스: co-cummins
+  이튼: co-eaton
+  Powell: co-powell
+  슈나이더: co-schneider
+  버티브: co-vertiv
+  델타: co-delta
+  Daikin: jp-6367
+  JCI: co-jci
+  LG(냉동기): co-lge
+  파나소닉: jp-6752
+  허벨: co-hubbell
+  프리즈미안: co-prysmian
+  넥상스: co-nexans
+  NKT: co-nkt
+  Preformed Line: co-plpc
+  Eos: us-eose
+  Lattice: us-lscc
+  Lattice(MachXO5-NX TDQ): us-lscc
+  KT(망 운영): us-kt
+  SK브로드밴드: kr-017670      # 비상장 자회사 — 모회사 SK텔레콤 실적으로 팔로우
+  드림시큐리티: kr-203650
+  케이씨에스: kr-115500
+  아이씨티케이: kr-456010
+# 리포트 본문·마스터 지시에는 있으나 datapack 이름 목록에 없는 종목(리포트 폴더 → id)
+extra:
+  weekly/2026-W49-pqc-qkd: [co-ibm, fr-thales]   # 마스터 예시 "Thales, IBM, Arqit, BTQ, SEALSQ"
+exclude: []

@@ -50,6 +50,7 @@ JOBS = [  # (job id, module, interval_min)
     ("jp-ir-audit", "pollers.jp_ir_audit", 10080),  # 일본 IR 자료실·전문·Q&A 커버리지 표, 주 1회(전 사이트를 읽어 약 10분, 모델 없음, 마스터 지시 2026-11-01)
     ("jp-tv-docs", "jp_tv_docs", 60),  # 일본 어닝콜 전사 확인 대상 갱신(TradingView 호출은 펄스 회차의 모델이 3종목씩, 2026-11-02 마스터 지시)
     ("self-heal", "self_heal", 60),  # 수집 채널 이상 탐지·재시도(모델 없음, 2026-11-02 마스터 지시)
+    ("industry-follow", "industry_follow", 180),  # 산업 리포트 종목 → 실적 팔로우 명부(2026-12-06 마스터 지시, datapack이 새로울 때만 1~2분)
     ("notion-library", "notion_library", 30),  # 노션 첨부 색인·본문 추출, NOTION_TOKEN 경로(모델 없음, 2026-11-04 마스터 지시)
     ("trade-ppi", "trade_ppi", 1440),
     ("ppi-release", "ppi_release", 10),  # BLS PPI 발표일(calendar.csv)에만 발표 10분 뒤~3시간 BLS만 묻고 새 달·개정을 반영, inbox 한 건(모델 없음, 마스터 지시 2026-11-13)
@@ -115,7 +116,7 @@ JOB_TIMEOUT_MIN = 10
 # trade-hs(성공 기록 없음, 급등 품목 파일 9일 묵음)·src-attention(성공 기록 없음, 13번 연속 시간 초과)·jp-ir-audit(주 1회, 약 10분).
 # 시간 초과도 실행으로 기록돼(mark_run) 다음 날 같은 한도에 다시 끊겼다. 이 작업들은 한도만큼 예산이 남은 회차에만 시작하고, 모자라면 다음 회차로 미룬다
 # (밀린 비율이 커져 곧 회차 맨 앞에 선다). 25분 + 시작 비용은 Windows 작업 30분 한도 안이다
-HEAVY = {"trade-ppi": 25, "trade-hs": 25, "src-attention": 25, "jp-ir-audit": 25, "notion-library": 25}   # notion-library: 12-05 13:07 뒤 10분 한도에 9번 끊겨 IB Report 304건 색인 누락
+HEAVY = {"trade-ppi": 25, "trade-hs": 25, "src-attention": 25, "jp-ir-audit": 25, "notion-library": 25, "industry-follow": 10}   # notion-library: 12-05 13:07 뒤 10분 한도에 9번 끊겨 IB Report 304건 색인 누락
 # 25분에도 끊긴 작업(trade-ppi 11/24 12:01)은 단계마다 진행을 적는다(radar/resume.py). 시간 초과 때 진행이 늘었으면 하루 뒤가 아니라
 # RETRY_MIN 뒤에 이어 돌린다. 진행이 그대로면 예전처럼 다음 날 — 막힌 원천이 매 회차를 잡아먹지 않게
 RESUMABLE = {"trade-ppi": "trade_ppi", "trade-hs": "trade_hs", "src-attention": "attention"}

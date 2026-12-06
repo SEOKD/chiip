@@ -48,6 +48,12 @@ def extra_focus():
         s |= portfolio_ids()   # 마스터 포트폴리오(config/portfolio.yaml, 2026-10-29)
         s |= {c["id"] for c in common.defense_companies()}   # 방위 섹터 지도(config/defense.yaml, 2026-10-29 마스터 지시)
         s |= {c["id"] for c in common.consumer_companies()}   # 소비재·게임·콘텐츠IP 지도(config/consumer.yaml, 2026-10-30 마스터 지시)
+        try:   # 산업 리포트로 다룬 섹터의 종목 — 실적을 계속 팔로우(2026-12-06 마스터 지시, radar/industry_follow.py)
+            import industry_follow
+            s |= industry_follow.follow_ids()
+        except ImportError:
+            from radar import industry_follow
+            s |= industry_follow.follow_ids()
         s |= common.watch_theme_ids()   # 원자력·위성 밸류체인(config/discovery.yaml watch 테마, 2026-10-31 마스터 지시)
         p = common.ROOT / "knowledge" / "models" / "alpha" / "latest.json"
         if p.exists():
@@ -72,6 +78,11 @@ def watch_ids():
         ids |= {u["id"] for u in (common.load_yaml("config/earnings_watch.yaml") or {}).get("extra") or []}
         ids |= set((common.load_yaml("config/entity_overrides.yaml") or {}).get("always_watch") or [])   # 실체 보정 파일의 상시 감시(2026-11-10 jp-sbg)
         ids |= expanded_ids() - ids
+        try:   # 산업 리포트 종목 실적 팔로우(2026-12-06 마스터 지시) — 공시·실적을 포커스와 무관하게 저장
+            import industry_follow
+        except ImportError:
+            from radar import industry_follow
+        ids |= industry_follow.follow_ids()
         _CACHE["watch"] = ids
     return _CACHE["watch"]
 
