@@ -33,6 +33,7 @@ themes:
   - {match: ["Machinery", "Automation", "Robot"], subs: [Industrial Machinery & Supplies & Components, Semiconductor Materials & Equipment]}
 industry_refs:   # 산업 리포트 키(정규식) → 노션 파일 이름 패턴. 세부 산업 분류에 없는 신흥 산업은 여기로 연결한다(마스터 지시 2026-11-08)
   "quantum.*": ["Quantum"]
+  "enterprise-software.*": ["Software", "SaaS", "Salesforce", "\\bCRM\\b", "Snowflake", "\\bSNOW\\b", "CrowdStrike", "Zscaler", "MongoDB", "Okta", "ServiceNow", "Workday", "Atlassian", "Adobe", "HubSpot", "Datadog", "Palantir", "Oracle", "Microsoft", "Agentforce", "Cybersecurity", "사이버보안", "소프트웨어", "Seat"]   # 엔터프라이즈 소프트웨어(2026-12-06 마스터 지시)
   "(pqc|qkd|quantum-safe).*": ["Quantum", "Cybersecurity", "사이버보안", "Post-Quantum", "Cryptograph"]   # PQC·QKD(2026-12-05 마스터 지시)
   "(cyber|cybersecurity|security).*": ["Cybersecurity", "사이버보안", "Palo Alto", "PANW", "CrowdStrike", "Zscaler", "Fortinet", "CRWD", "\bZS\b"]   # 사이버보안(2026-12-05 마스터 지시)
   "(nuclear|smr).*": ["Nuclear", "\\bSMR\\b", "Uranium"]
