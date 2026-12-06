@@ -1,4 +1,4 @@
-"""숏 리포트 대상 회사 사이트 직접 감시 — 사이트맵 lastmod로 새·고친 블로그·뉴스·IR 글을 잡는다 (2026-11-09 시의성 점검:
+"""숏 리포트 대상 회사 사이트 직접 감시 — 사이트맵 lastmod로 새(2026-12-06부터 고친 글 제외) 블로그·뉴스·IR 글을 잡는다 (2026-11-09 시의성 점검:
 Cerebras가 Culper 수명 주장을 반박한 회사 블로그(2026-11-05 14:00 UTC)를 8-K·보도자료·언론 색인만 보다가 3일 뒤 2차 보도(MLQ.ai 11/8)로 잡았다)
 
 config/short_watch.yaml target_sites — 회사마다 사이트맵(색인이면 하위까지 한 단계)과 경로 정규식(블로그·뉴스·IR).
@@ -67,17 +67,21 @@ def poll(env=None, now=None):
             rx = re.compile(s.get("path") or r"/(blog|news|press|newsroom|investors?)/", re.I)
             prev = st["seen"].get(s["sitemap"])   # 사이트맵 단위(한 회사에 사이트맵이 여럿일 수 있다)
             keys = {}
+            # 고친 글(lastmod만 바뀐 옛 URL)은 내지 않는다 — 2026-12-06 마스터 지적 "2026년 5월 20일 소식인데 지금 제공한 이유는?"
+            # (Nebius×Bloom Energy 5-20 보도자료를 Nebius가 12-06에 손봐 lastmod가 바뀌자 새 글로 냈다). 처음 보는 URL만 새 글이다
+            urls_seen = set(st.setdefault("urls", {}).get(s["sitemap"]) or []) | {k.split("|", 1)[0] for k in prev or []}
             for url, lm in entries(s["sitemap"]):
                 if not rx.search(url):
                     continue
                 k = f"{url}|{lm.isoformat() if lm else ''}"
                 keys[k] = 1
-                if prev is not None and k not in prev and (lm is None or now - lm <= look):
+                if prev is not None and k not in prev and url not in urls_seen and (lm is None or now - lm <= look):
                     title = urllib.parse.unquote(url.rstrip("/").rsplit("/", 1)[-1]).replace("-", " ")
                     items.append(common.make_item(SRC, hashlib.sha1(k.encode()).hexdigest()[:16], url, f"[{s['company']} company site] {title}",
                                                   common.iso(lm.astimezone(timezone(timedelta(hours=9)))) if lm else common.iso(common.now_kst()),
                                                   "회사 원문", "en", f"sitemap lastmod {lm.isoformat() if lm else 'none'} — short-campaign target company post",
                                                   extra={"entity_ids": s.get("entity_ids") or [], "source_class": "회사 원문", "short_target": s.get("campaign")}))
+            st["urls"][s["sitemap"]] = sorted(urls_seen | {k.split("|", 1)[0] for k in keys})
             st["seen"][s["sitemap"]] = sorted(set(prev or []) | set(keys))[-5000:]
         except Exception as exc:
             errors.append(f"{s['company']}: {type(exc).__name__}")

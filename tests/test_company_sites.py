@@ -28,6 +28,9 @@ class TestCompanySites(unittest.TestCase):
                 self.assertEqual(len(items), 1)                                 # 반박 블로그를 게시 10분 뒤에 잡는다
                 self.assertIn("what-it-took", items[0]["url"])
                 self.assertEqual(C.poll(now=T), [])                                  # 같은 글을 두 번 내지 않는다
+            EDIT = [(u, datetime(2026, 11, 5, 14, 5, tzinfo=timezone.utc)) if "moe-guide" in u else (u, lm) for u, lm in NEW]
+            with mock.patch.object(C, "entries", return_value=EDIT):
+                self.assertEqual(C.poll(now=T), [])   # 옛 글 수정(lastmod만 바뀜)은 새 글이 아니다(2026-12-06 Nebius×Bloom 5-20 보도자료)
 
 
 if __name__ == "__main__":
