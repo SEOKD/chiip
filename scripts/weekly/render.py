@@ -101,10 +101,28 @@ def leadtime_model(lt):
 
 def check(d, c):
     """품질 관문 — 분량·개수·금지 표현"""
-    lim = c["limits"]
+    lim = dict(c["limits"])
+    v2 = c.get("changes_v2") if d.get("_week", "") >= c.get("changes_v2_from", "9999") else None
     _short("headline", d["headline"], lim["headline"])
     _within("bullets", d["bullets"], lim["bullets"])
-    _within("changes", d["changes"], lim["changes"])
+    if v2:   # 전 섹터 10건 안팎(2026-12-06 마스터 지시 "AI 섹터뿐 아니라 전 섹터에 걸쳐 이벤트와 내러티브 및 수급 변화 … 10가지 정도")
+        _within("changes", d["changes"], v2["count"])
+        lim["prose_chars"] = lim["prose_chars"] + int(v2.get("prose_extra", 0))
+        secs = [x.get("sector") for x in d["changes"]]
+        bad = [f"{x.get('title')}: sector '{x.get('sector')}'" for x in d["changes"] if x.get("sector") not in v2["sectors"]]
+        bad += [f"{x.get('title')}: kind '{x.get('kind')}'" for x in d["changes"] if x.get("kind") not in v2["kinds"]]
+        if bad:
+            raise ValueError("changes 섹터·종류 — " + " / ".join(bad[:5]) + f" (sector: {'·'.join(v2['sectors'])}, kind: {'·'.join(v2['kinds'])})")
+        if len(set(secs)) < v2["min_sectors"]:
+            raise ValueError(f"changes 섹터 {len(set(secs))}곳 — {v2['min_sectors']}곳 이상(AI 밖 섹터의 이벤트·내러티브·수급도 본다)")
+        over = [s for s in set(secs) if secs.count(s) > v2["max_per_sector"]]
+        if over:
+            raise ValueError(f"changes 한 섹터 {v2['max_per_sector']}건 초과: {', '.join(over)}")
+        few = [k for k in v2["kinds"] if sum(x.get("kind") == k for x in d["changes"]) < v2["min_per_kind"]]
+        if few:
+            raise ValueError(f"changes 종류 부족(각 {v2['min_per_kind']}건 이상): {', '.join(few)}")
+    else:
+        _within("changes", d["changes"], lim["changes"])
     if not d.get("_sectors"):   # 계산된 섹터 온도(sector_moves)가 없을 때만 모델이 쓴 sectors를 잰다(이전 주차)
         _within("sectors", d["sectors"], lim["sectors"])
     _within("next", d["next"], lim["next"])
@@ -156,7 +174,8 @@ def to_md(d, movers):
     L += surges.md_lines(d.get("_surges"))   # 급등 종목 원인(2026-11-14 마스터 지시)
     L += ["", "## 이번 주 바뀐 것", ""]
     for i, x in enumerate(d["changes"], 1):
-        L += [f"### {i}. {x['title']}", f"- 무엇이: {x['what']}", f"- 왜 중요한가: {x['why']}", f"- 유리: {x['winners']}", f"- 불리: {x['losers']}", f"- 다음 확인: {x['next']}", ""]
+        tag = f" [{x['sector']}·{x['kind']}]" if x.get("sector") and x.get("kind") else ""
+        L += [f"### {i}. {x['title']}{tag}", f"- 무엇이: {x['what']}", f"- 왜 중요한가: {x['why']}", f"- 유리: {x['winners']}", f"- 불리: {x['losers']}", f"- 다음 확인: {x['next']}", ""]
     if d.get("_sectors"):   # AI 밸류체인 + 시장보다 크게 움직인 섹터(2026-11-14 마스터 지시)
         L += ["## 섹터 온도", "", SECTOR_HEAD, "", "| 섹터 | 주간 | S&P 대비 | 20일 | EPS 추정 | 실린 이유 · 읽기 |", "|---|---|---|---|---|---|"]
         L += [f"| {x['name']} | {_sign(x['r5'] * 100)} | {_sign(x['rs5'] * 100)} | {_sign(x['r20'] * 100)} | {_opt(x.get('eps_rev'))} | {x['why_in']}{' · ' + x['read'] if x.get('read') else ''} |" for x in d["_sectors"]]
@@ -218,7 +237,7 @@ def to_html(d, movers):
     block = ticker_block(d, movers)
     regs = "".join(f"<div><h3>{_e(r['title'])}</h3>" + "".join(f'<div class="m"><b>+{round(float(x["pct_change"]))}%</b><span>{_e(x["name_ko"])}<small>{_e(x["desc_ko"])}</small></span></div>' for x in r["rows"]) + "</div>" for r in movers)
     idx = "".join(f'<div><span>{_e(x["name"])}</span><b class="{"up" if x["pct"] >= 0 else "down"}">{_sign(x["pct"])}</b></div>' for x in d["indices"])
-    cards = "".join(f'<div class="card"><h3>{i}. {_e(x["title"])}</h3><dl><dt>무엇이</dt><dd>{_e(x["what"])}</dd><dt>왜 중요</dt><dd>{_e(x["why"])}</dd><dt>유리</dt><dd>{_e(x["winners"])}</dd><dt>불리</dt><dd>{_e(x["losers"])}</dd><dt>다음 확인</dt><dd>{_e(x["next"])}</dd></dl></div>' for i, x in enumerate(d["changes"], 1))
+    cards = "".join(f'<div class="card"><h3>{i}. {_e(x["title"])}{(" <small>" + _e(x["sector"]) + " · " + _e(x["kind"]) + "</small>") if x.get("sector") and x.get("kind") else ""}</h3><dl><dt>무엇이</dt><dd>{_e(x["what"])}</dd><dt>왜 중요</dt><dd>{_e(x["why"])}</dd><dt>유리</dt><dd>{_e(x["winners"])}</dd><dt>불리</dt><dd>{_e(x["losers"])}</dd><dt>다음 확인</dt><dd>{_e(x["next"])}</dd></dl></div>' for i, x in enumerate(d["changes"], 1))
     if d.get("_sectors"):
         sec = "".join(f"<tr><td>{_e(x['name'])}</td><td>{_pct(x['r5'] * 100)}</td><td>{_pct(x['rs5'] * 100)}</td><td>{_pct(x['r20'] * 100)}</td><td>{_e(_opt(x.get('eps_rev')))}</td><td><small>{_e(x['why_in'])}</small>{'<br>' + _e(x['read']) if x.get('read') else ''}</td></tr>" for x in d["_sectors"])
         sechead = "<tr><th>섹터</th><th>주간</th><th>S&amp;P 대비</th><th>20일</th><th>EPS 추정</th><th>실린 이유 · 읽기</th></tr>"
@@ -266,6 +285,7 @@ def render(week):
         d["_sectors"] = [{**x, "read": reads.get(x["id"], "")} for x in sector_moves.pick(sm, c.get("sector_moves"))]
     # GPU 렌털료 블록은 2026-11-14 마스터 지시로 Pulse 월요일 점검(radar/gpu_weekly.py)으로 옮겼다 — config gpu_block: true면 다시 싣는다
     d["_gpu"] = bool(c.get("gpu_block", False))
+    d["_week"] = week
     check(d, c)
     # 급등 종목 원인 — json에 surges가 있으면 관문을 지켜야 렌더된다. 없으면 절을 빼고 알린다(2026-11-14 이전 주차 재렌더용)
     strict = week >= c.get("routes_from", "2026-W46")   # 근거 경로 관문(2026-11-14 마스터 지시) — 이 주차부터
