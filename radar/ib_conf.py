@@ -288,7 +288,9 @@ def to_check(st, now, c=None):
         route = "easyconomics" if is_us(r["key"], c) else ("tradingview" if r["tier"] < 2 else None)
         if route and tk not in out:
             out[tk] = {"ticker": tk, "key": r["key"], "id": r["id"], "route": route, "tier": r["tier"], "date": r["date"], "conf": r["conf"]}
-    rows = sorted(out.values(), key=lambda x: (x["tier"], x["date"]))
+    # 한 번도 안 본 종목 먼저(2026-12-06 마스터 지적 "Snowflake도 UBS Conference에 참석했는데 왜 안 다루나" — 대기 140건에 회차당 8건,
+    # tier·행사일 순이라 tier 2 SNOW가 사흘 동안 한 번도 조회되지 않았다), 그다음 가장 오래 안 본 순
+    rows = sorted(out.values(), key=lambda x: (x["ticker"] in last, x["tier"], last.get(x["ticker"], ""), x["date"]))
     return rows[: c.get("check_per_round", 8)]
 
 
