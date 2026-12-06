@@ -240,30 +240,10 @@ def _first_line(text):
 
 
 def was_sent(path, r=None):
-    """파일 첫 줄(제목)이 개인 봇 발송 기록(radar/state/sent/<날짜>.jsonl)에 있나 — 전문 발견일부터 오늘까지"""
-    import notify
-    body = notify.brand(Path(path).read_text(encoding="utf-8"))
-    head = _first_line(body)[:40]
-    if not head:
-        return False
-    # ④ 파일이 '콜 인사이트' 블록 조각뿐일 때가 있다(d1 — 그 블록은 ② 마지막 통 끝에 붙어 나간다). 제목 일치만 보면 이미 보낸 것을 미발송으로 잘못 본다
-    # (2026-12-06 재발송 사고: SNOW·AGX·GCO 조각이 중복 발송). 본문 줄('·'·'■' 다음 글) 하나라도 보낸 글에 있으면 보낸 것으로 친다
-    keys = [ln.strip().lstrip("·■ ").strip()[:30] for ln in body.splitlines() if ln.strip().startswith(("·", "■ "))]
-    keys = [k for k in keys if len(k) >= 15 and "콜 인사이트" not in k][:3]
-    start = datetime.fromtimestamp(Path(path).stat().st_mtime, timezone.utc) + timedelta(hours=9) - timedelta(days=3)
-    day = start.date()
-    while day <= (datetime.now(timezone.utc) + timedelta(hours=9)).date():
-        f = common.ROOT / "radar" / "state" / "sent" / f"{day.strftime('%Y%m%d')}.jsonl"
-        if f.exists():
-            for ln in f.read_text(encoding="utf-8").splitlines():
-                try:
-                    sent = json.loads(ln).get("text", "")
-                    if sent.lstrip().startswith(head) or any(k in sent for k in keys):
-                        return True
-                except ValueError:
-                    continue
-        day += timedelta(days=1)
-    return False
+    """발송 여부 — 판정은 재발송 관문 scripts/ops/resend.py 하나로(2026-12-06 마스터 지시 "시스템에 명시하라"). '미발송'이 아니면(이미 발송·불확실) 보낸 것으로 친다"""
+    sys.path.insert(0, str(common.ROOT / "scripts" / "ops"))
+    import resend
+    return resend.judge(path)[0] != "미발송"
 
 
 def unsent(days=7, now=None):
