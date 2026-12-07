@@ -9042,3 +9042,42 @@ params:
     data: radar/state/v2_queue.json
     last_fit: null
     oos_metric: null
+- id: prm-tb-rate-ib-weights
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#rating.ib.weights
+  value: {relative: 0.30, valuation: 0.20, narrative: 0.15, volume: 0.10, catalyst: 0.10, risk: 0.15}
+  unit: 가중치(합 1)
+  status: prior
+  prior:
+    value: {relative: 0.30, valuation: 0.20, narrative: 0.15, volume: 0.10, catalyst: 0.10, risk: 0.15}
+    basis: 'IB식 등급(마스터 지시 2026-12-07) — 상대 기대수익을 가장 무겁게, 밸류 교차·위험을 다음으로. 거래량·촉매는 정량 칸이 빈 종목이 많아 낮게 시작'
+    source: 증권사 등급 정의(커버리지 대비 12~18개월 기대 총수익)와 Barber et al. 2001 JF 56(2) 등급 수익률 — 값은 치입 운영 가정
+  fit:
+    method: 등급 뒤 3·6·12개월 시장 대비 초과수익 — 등급 순서와 초과수익 순위 상관(scripts/tenbagger/rating_ledger.py fit, 원장 ib 칸)
+    target: 순위 상관 개선, 한 번에 1개 가중치, 중첩 표본 외 검정
+- id: prm-tb-rate-ib-cuts
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#rating.ib.cuts
+  value: {strong_buy: 0.45, buy: 0.15, neutral: -0.15, sell: -0.45}
+  unit: 종합 점수(−1~+1)
+  status: prior
+  prior:
+    value: {strong_buy: 0.45, buy: 0.15, neutral: -0.15, sell: -0.45}
+    basis: '과거 80건 재계산에서 Buy·Strong Buy 약 41% — 등급 비율 상한 40%와 맞는 위치'
+    source: 치입 운영 가정(2026-12-07 재계산)
+  fit:
+    method: 위와 같음
+    target: 등급 순서와 초과수익 순위 상관
+- id: prm-tb-rate-ib-buycap
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#rating.ib.buy_share_cap
+  value: 0.4
+  unit: 비율(커버리지 중 Buy·Strong Buy)
+  status: prior
+  prior:
+    value: 0.4
+    basis: '증권사 등급 분포 공시에서 Buy 비중이 대체로 40~60%라는 점을 보수적으로 잡음 — 넘으면 기존 Buy 무리 중앙 점수 미만 새 Buy는 Neutral'
+    source: 미국 FINRA Rule 2241 등급 분포 공시 관행 — 하우스별 값 미확인
+  fit:
+    method: 비중 상한 유무 그림자 비교
+    target: Buy 무리 초과수익

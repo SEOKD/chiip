@@ -23,7 +23,7 @@ REPORTS = ROOT / "outputs" / "tenbagger" / "reports"
 COMPANIES = ROOT / "knowledge" / "models" / "companies"
 ORDER = ["Strong Sell", "Sell", "Neutral", "Buy", "Strong Buy"]
 HORIZONS = {3: 63, 6: 126, 12: 252}
-COLS = ["date", "ticker", "rating", "rule_rating", "price", "upside", "rr", "dcf_up", "vol", "hyst", "volz", "ex3", "ex6", "ex12", "moat"]
+COLS = ["date", "ticker", "rating", "rule_rating", "price", "upside", "rr", "dcf_up", "vol", "hyst", "volz", "ex3", "ex6", "ex12", "moat", "ib"]
 MIN_N = 30
 
 
@@ -133,7 +133,7 @@ def log():
         vol = ann_vol(key[1], lab["vol_scaled"]["window"])
         rs.append({"date": key[0], "ticker": key[1], "rating": v["rating"], "rule_rating": v.get("rule_rating") or rule(up, rr, du, r), "price": v.get("price"),
                    "upside": up, "rr": rr, "dcf_up": du, "vol": vol or "", "hyst": hyst(up, rr, du, r, last.get(key[1]), lab["hysteresis"]["band"]),
-                   "volz": volz(up, vol, lab["vol_scaled"]), "ex3": "", "ex6": "", "ex12": "", "moat": moat_score(key[1])})
+                   "volz": volz(up, vol, lab["vol_scaled"]), "ex3": "", "ex6": "", "ex12": "", "moat": moat_score(key[1]), "ib": (v.get("ib_rating") or {}).get("score", "")})
         last[key[1]] = v["rating"]
         have.add(key)
         n += 1

@@ -30,14 +30,10 @@ FIELDS = ["date", "id", "ticker", "html", "view"]
 REPEAT_DAYS = 30
 MIN_UPSIDE = 0.10    # 업사이드 +10% 미만 종목은 Analysis로 다루지 않는다(마스터 지시 2026-11-29 "업사이드가 +10% 이상인 종목만 다뤄라") — 마스터 요청 대기열은 예외
 MIN_RR = 1.0        # 손익비 1.0 미만도 다루지 않는다(마스터 지시 2026-12-01 "업사이드가 10%에다가 손익비 1.0 이상인 종목을 Analysis 리포트로")
-# 2026-12-07 마스터 지시 "알파 5.0 이상이고 Buy 등급인 종목만 Analysis 리포트로 쓰도록 바꿔라" — 위 두 값(10%·1.0)을 리포트 규칙 등급 Buy 문턱으로 바꾼다.
-# 등급 규칙(config/tenbagger.yaml rating.buy — report_layout.rating·rating_ledger.rule과 같은 값)을 읽어 늘 같게 둔다. DCF 조건(dcf_min)은 리포트 전에 잴 수 없어 쓰지 않는다
-try:
-    _BUY = yaml.safe_load((ROOT / "config" / "tenbagger.yaml").read_text(encoding="utf-8"))["rating"]["buy"]
-    MIN_UPSIDE, MIN_RR = float(_BUY["upside"]), float(_BUY["rr"])   # 지금 0.15·1.5
-    MIN_RR = min(MIN_RR, 1.0)   # 마스터 지시 2026-12-07 "Buy 등급·알파 5.0 이상 기준에 손익비 1.0 이상을 추가하라" — 관문 손익비는 1.0(Buy 업사이드 문턱은 등급 규칙 그대로)
-except (OSError, KeyError, TypeError, ValueError):
-    MIN_UPSIDE, MIN_RR = 0.15, 1.0
+# 2026-12-07 마스터 지시 "Buy 문턱을 +15%로 고정하지 마라 … IB 리서치 하우스 방식" — 관문 = 리포트 IB식 등급(ib_rating.py) Buy·Strong Buy + 알파 5.0 이상 + 손익비 1.0 이상.
+# 업사이드 숫자 문턱은 없다. 남은 숫자 조건은 바닥뿐(업사이드 음수·손익비 1.0 미만이면 Buy가 될 수 없다)
+MIN_UPSIDE, MIN_RR = 0.0, 1.0
+GRADES = ("Strong Buy", "Buy")
 UPSIDE_DAYS = 120    # 등급 원장의 지난 업사이드를 이 기간까지 믿는다(그 뒤 종가로 다시 환산)
 REPEAT_MIN_DAYS = 7    # 주중 매시간 회차에서 후보가 바닥났을 때만 — 이보다 짧으면 같은 내용 반복이다
 
@@ -85,7 +81,7 @@ def low_upside(today, uni):
             rr = float(r.get("rr") or "nan")
         except ValueError:
             rr = float("nan")
-        if up < MIN_UPSIDE or rr < MIN_RR:
+        if up < MIN_UPSIDE or rr < MIN_RR or r.get("rating") not in GRADES:
             out |= {tk} | ({eid} if eid else set())
     seen = set(last) | {ids.get(tk) for tk in last}
     out |= {k for k in v2_fail() if k not in seen}   # 리포트가 없는 종목은 v2 밸류에이션이 있으면 그것으로 미리 거른다(2026-12-01)
@@ -286,7 +282,7 @@ def report_low(eid, why):
         nm, tk = u.get("name") or eid, u.get("ticker") or ""
         line = notify.company_line([eid]) if hasattr(notify, "company_line") else ""
         parts = ["Chiip Analysis — 업사이드 미달로 건너뜀", nm + (f"({tk})" if tk else ""), line or "",
-                 f"사유: {why}", f"기준: Buy 등급(목표주가 업사이드 +{MIN_UPSIDE:.0%} 이상)·알파 5.0 이상·손익비 {MIN_RR} 이상만 리포트(14일 뒤 다시 후보)"]
+                 f"사유: {why}", f"기준: IB식 등급 Buy 이상(상대 기대수익·밸류 교차·내러티브·거래량·촉매·위험 종합)·알파 5.0 이상·손익비 {MIN_RR} 이상만 리포트(14일 뒤 다시 후보)"]
         txt = "\n".join(x for x in parts if x)
         notify.send(txt, level="P2")
     except Exception as e:   # 보고 실패가 회차를 멈추지 않게

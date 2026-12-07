@@ -388,8 +388,9 @@ def main(argv):
             v = d["verdict"]
             print(f"[양식 3] {p} · 구매 등급 {v['rating']} · 업사이드 {v['upside']:+.0%} · 다운사이드 {v['downside']:+.0%} · 손익비 {v['rr']:.1f} · 선정 멀티플 {sel['value']:.1f}배")
             import pick_report   # 업사이드 +10% 미만은 발행하지 않는다(마스터 지시 2026-11-29 "업사이드가 +10% 이상인 종목만 다뤄라")
-            if not a.any_upside and not a.legacy and v.get("upside") is not None and float(v["upside"]) < pick_report.MIN_UPSIDE:
-                why = f"업사이드 {float(v['upside']):+.1%} < +{pick_report.MIN_UPSIDE:.0%}"
+            if not a.any_upside and not a.legacy and v.get("rating") not in pick_report.GRADES:   # IB식 등급 Buy 이상만 발행(2026-12-07)
+                ib = v.get("ib_rating") or {}
+                why = f"IB식 등급 {v.get('rating')}(종합 {ib.get('score')}, 업사이드 {float(v.get('upside') or 0):+.1%}, 손익비 {float(v.get('rr') or 0):.1f}" + (", " + "; ".join(ib.get("caps") or []) if ib.get("caps") else "") + ")"
                 pick_report.block(a.entity, why)
                 raise SystemExit(f"[업사이드 관문] {why} — 발행하지 않는다(렌더·노션·텔레그램·--done 금지). 14일 건너뜀으로 기록했다. "
                                  "같은 회차에서 py scripts/tenbagger/pick_report.py 로 다음 종목을 받아 쓴다(한 회차 세 종목까지).")

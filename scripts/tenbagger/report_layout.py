@@ -624,14 +624,19 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
                             r["market"].get("net_debt", (prof.get("debt") or 0) - (prof.get("cash") or 0)), shares, cfg["target_price"], ((dp.get("consensus") or {}).get("ratings") or {}).get("target_mean"))
     s.update({"weighted_up": s["upside"], "target": pt["target"], "upside": pt["upside"]})
     s["chart"].update({"target": pt["target"]})
-    grade, deb = debate_view.decide(dp, rating(s["upside"], s["rr"], dcf_up, cfg))   # 규칙 등급 → 가상 애널리스트 5인 토론으로 조율(2026-11-03 마스터 지시)
-    if s["upside"] < 0 and grade in ("Strong Buy", "Buy"):   # 업사이드가 음수면 Buy·Strong Buy를 주지 않는다 — 토론 조율로 올라가도 Neutral에서 멈춘다(마스터 지시 2026-12-07)
-        grade, deb = "Neutral", {**deb, "final": "Neutral", "capped": True}
+    import ib_rating, rating_ledger   # IB식 종합 등급(마스터 지시 2026-12-07 — 업사이드 고정 문턱 대신 상대 기대수익·밸류 교차·내러티브·거래량·촉매·위험, scripts/tenbagger/ib_rating.py)
+    ib_grade, ib = ib_rating.grade(s, dcf_up, dp, sel, flow.load_ohlcv(entity), cfg["rating"].get("ib"), moat=rating_ledger.moat_score(dp.get("ticker")) or 0)
+    grade, deb = debate_view.decide(dp, ib_grade)   # IB식 등급 → 가상 애널리스트 5인 토론으로 조율(2026-11-03 마스터 지시)
+    grade, fl = ib_rating.floor(grade, s["upside"], s["rr"], cfg["rating"].get("ib"))   # 업사이드 음수·손익비 1.0 미만이면 토론이 올려도 Buy 없음(2026-12-07)
+    if fl:
+        deb = {**deb, "final": grade, "capped": True}
+        ib["caps"] = ib["caps"] + ["토론 뒤 " + x for x in fl]
+    ib["threshold_rule"] = rating(s["upside"], s["rr"], dcf_up, cfg)   # 옛 고정 문턱 규칙 — 비교용 기록만
     v = d.setdefault("verdict", {})
     alpha = v.get("insight") if v.get("insight") is not None else v.get("alpha")
     cur = sym(dp)
     v.update({"rating": grade, "rule_rating": deb["rule"], "upside": round(s["upside"], 4), "downside": round(s["downside"], 4), "rr": round(s["rr"], 3), "price": s["price"], "bear": s["bear"], "bull": s["bull"], "dcf_up": round(dcf_up, 4) if dcf_up is not None else None, "dcf_status": dq["status"], "dcf_flags": dq["flags"] + dq["warns"], "target": pt["target"], "target_text": price_fmt(cur, pt["target"], s["price"]), "narrative_warns": nw, "target_place": pt["place"], "target_reach": round(pt["reach"], 3),
-              "weighted_upside": round(s["weighted_up"], 4), "upside_basis": f"목표주가 {price_fmt(cur, pt['target'], s['price'])}"})
+              "weighted_upside": round(s["weighted_up"], 4), "upside_basis": f"목표주가 {price_fmt(cur, pt['target'], s['price'])}", "ib_rating": ib})
     v.pop("confidence", None)
     m_short = {"label_short": sel["label"], "current": sel["now"][0], "peer_p50": sel["peer_p50"], "basis": sel["basis"]}
     d["tiles"] = dashboard(dp, s, m_short, alpha, grade, r["mcap"], r["unit"], entity)
