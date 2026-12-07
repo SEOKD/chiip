@@ -250,11 +250,19 @@ def status():
             k = keys(kind)
             sent = (st.get(kind) or {})
             upd = [n for n, lab in (("tf", "TrendForce"), ("dx", "DRAMeXchange")) if k[n] and k[n] != sent.get(n)]
+            # 매주 월요일 주간 보고(2026-12-08 마스터 지시 "매주 월요일마다 업데이트해. 그때 DRAMeXchange에 수치가 업데이트된다. NAND와 DRAM 모두"):
+            # 이번 주(월요일 기준) DRAM·NAND 보고를 아직 안 보냈으면, 값이 바뀐 회차에 보내고 — 월요일 17시(KST)까지 안 바뀌면 그때 '변동 없음'으로라도 보낸다.
+            # 월요일을 놓치면(PC 꺼짐 등) 그 주 안 첫 회차가 보낸다
+            week = (now.date() - timedelta(days=now.weekday())).isoformat()
+            weekly_due = sent.get("week") != week and (now.weekday() > 0 or now.hour >= 17)
+            if not upd and weekly_due:
+                upd = ["weekly"]
             if not upd:
                 out[kind] = {"due": False}
                 continue
             png, summ = chart(kind)
-            out[kind] = {"due": True, "png": str(png), "summary": summ, "updated": [SPEC[kind]["src_up"] if n == "tf" else SPEC[kind]["src_dn"] for n in upd]}
+            out[kind] = {"due": True, "png": str(png), "summary": summ, "updated": [SPEC[kind]["src_up"] if n == "tf" else SPEC[kind]["src_dn"] for n in upd if n != "weekly"],
+                         "weekly_no_change": upd == ["weekly"]}
         except (Exception, SystemExit) as e:
             out[kind] = {"due": False, "error": f"{type(e).__name__}: {str(e)[:120]}"}
     out["dx_check"] = {"at": now.isoformat(timespec="minutes"), "monday_window": monday, "error": dx_err}
@@ -267,7 +275,8 @@ def send(kind, read=""):
     ok = notify.send_photo(png, caption(summ, read)[:1000], "P1")
     if ok:
         st = common.load_state(STATE, {})
-        st[kind] = keys(kind)
+        n = common.now_kst().date()
+        st[kind] = dict(keys(kind), week=(n - timedelta(days=n.weekday())).isoformat())   # 이번 주 보고 완료(월요일 주간 보고)
         common.save_state(STATE, st)
     return ok
 
