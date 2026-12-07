@@ -13,6 +13,7 @@
 7. `data/users/me` 의 `check`를 읽는다. `failed`이거나 `runs`가 있으면 무엇이 틀렸는지 보고에 적는다(페이지 코드는 고치지 않는다 — 마스터에게 보고).
 8. `outputs/consumer/trends_<오늘>.md`와 `knowledge/models/consumer_trends/` 변경분만 커밋·푸시(한국어 메시지, 다른 파일은 건드리지 않는다. --force·--no-verify 금지).
 9. 보고: 문턱 업종 수·이름, 상향식 경보 수, 원천 오류(macro_latest.json·discovery_latest.json의 errors). 바뀐 것이 없으면 한 줄.
+10. **노션 기록·텔레그램 링크 피드**(2026-12-07 마스터 지시 "Consumer Trends는 왜 노션에도 기록이 안 돼 있고, html 링크를 텔레그램 피드로 안 보내 주는가?" — 위 '해석·텔레그램 발송 없음'을 대신한다): `py scripts/consumer/publish_trends.py --prep` → 노션 커넥터(notion-create-pages)로 `parent`(Weekly 페이지) 아래 `title` 하위 페이지를 만들고 `body` 파일 내용을 본문으로 넣는다(`existing_page`가 있으면 그 페이지를 갱신). 성공하면 `--notion <페이지 URL>`, 실패하면 `--notion-fail "<이유>"`. 그다음 `--send` — 개인 봇 한 통(문턱 업종 요약 + 대시보드 링크 + 노션 링크). 같은 날짜 판은 한 번만 보낸다.
 
 ## 경계
 - 수집기·설정·페이지를 고치지 않는다. 숫자를 지어내지 않는다 — 원천 오류면 그대로 보고.
