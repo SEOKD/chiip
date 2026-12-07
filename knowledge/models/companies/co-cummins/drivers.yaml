@@ -1,0 +1,106 @@
+auto: true
+id: co-cummins
+name: Cummins Inc.
+ticker: CMI
+unit: B$
+unit_usd: 1000000000.0
+industry: machinery
+region_mix:
+  US: 0.558
+  CN: 0.112
+  ROW: 0.33
+tax: 0.23
+horizon: 10
+as_of: '2026-12-04'
+market:
+  date: '2026-12-04'
+  price: 444.05
+  shares: 0.138302
+  net_debt: 3.334
+  source: 가격 = 2026-12-04 종가(TradingView). 주식 수 137,077,890주(3Q26 10-Q 표지, 2026-09-30).
+    현금 $4,185M(현금 $3,571M + 시장성 증권 $614M). 차입 $7,519M = 단기차입 $731M(은행 차입 $383M + 기업어음
+    $348M) + 유동 장기부채 $154M + 장기부채 $6,634M(금융리스 $128M 포함). 운용리스 부채 $601M은 leases 칸에
+    따로 둔다 — 3Q26 10-Q https://www.sec.gov/Archives/edgar/data/26172/000002617226000037/cmi-20260930.htm
+rev0: 37.037
+ic0: 17.266
+scenarios:
+  base:
+    prob: 0.4
+    growth:
+      start: 0.0638
+      end: 0.035
+      decay: 0.9
+    margin:
+      m0: 0.137
+      target: 0.1574
+      year_target: 3
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.148
+      - 0.1574
+    s2c: 2.075
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.1201
+      end: 0.04
+      decay: 0.9
+    margin:
+      m0: 0.137
+      target: 0.1774
+      year_target: 3
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.148
+      - 0.1574
+    s2c: 2.386
+  bear:
+    prob: 0.35
+    growth:
+      start: 0.0152
+      end: 0.030000000000000002
+      decay: 0.8
+    margin:
+      m0: 0.137
+      target: 0.1374
+      year_target: 3
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.148
+      - 0.1574
+    s2c: 1.764
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [37.037, 37.037] (3Q26 실적 보도자료(8-K EX-99, 2026-11-05) https://www.sec.gov/Archives/edgar/data/26172/000002617226000035/cmi2026q38-kex99.htm
+    · 3Q26 어닝콜(2026-11-05))
+  growth: 컨센서스 1년차 6.4%, 2년차 7.9%
+  margin: 1~2년차 컨센서스 14.8%, 15.7% 고정 → 목표 16%(3년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 2.075
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 1.5%~12.0%
+  probs: '근거 계산 {''bear'': 0.35, ''base'': 0.4, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +4.0% 아래·강세 +9.2% 위 확률. 내부 관점(컨센서스 +6.4%, σ 4.5%: 범위 10.5% ÷ d2(19) × 1.5)
+    70% + 외부 관점(같은 규모 100~500억$ 실제 1년 성장, 중앙값 +3.4%) 30%'
+  shares: 완전 희석 = 기본 0.137078(2026-09-30) + 옵션·RSU·워런트·전환 0.0012 — 스톡옵션 395,727주(전부
+    행사 가능, 가중평균 행사가 $158.39) + 미확정 성과주 407,557주
+notes:
+- 자동 생성(build_drivers) 2026-12-07 — 데이터 묶음 2026-12-04
+- '어닝콜 위험: 4분기 파워 시스템 내재 이익률 약 22.5% — 회사는 기준선이 아니라고 했다'
+- '어닝콜 위험: 북미 픽업 엔진 수요 추가 둔화(디젤 가격·금리)'
+- '어닝콜 위험: EPA 2027 최종 규칙의 미준수 부담금 규모 — 고객이 주문을 미루고 있다'
+evidence:
+- 3Q26 10-Q https://www.sec.gov/Archives/edgar/data/26172/000002617226000037/cmi-20260930.htm
+- 3Q26 실적 보도자료(8-K EX-99, 2026-11-05) https://www.sec.gov/Archives/edgar/data/26172/000002617226000035/cmi2026q38-kex99.htm
+- 2Q26 실적 보도자료(8-K EX-99, 2026-08-04) https://www.sec.gov/Archives/edgar/data/26172/000002617226000026/cmi2026q28-kex99.htm
+- FY2025 10-K https://www.sec.gov/Archives/edgar/data/26172/000002617226000009/cmi-20251231.htm
+- 2026 위임장(DEF 14A, 2026-04-02) https://www.sec.gov/Archives/edgar/data/26172/000110465926039158/tm261336-2_def14a.htm
+- Investor Day(2026-05-21) 발표 — Easyconomics IR 자료(제3자 전사)
+- Fiscal.ai 재무·추정·세그먼트(2026-12-07 조회)
+- TradingView NYSE:CMI 일봉 760개(2026-12-07 조회)
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
