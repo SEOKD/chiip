@@ -101,8 +101,42 @@ def poll(env=None, days=3):
                 "실적" if "실적" in labels else DOC_TYPE.get(form.split("/")[0], "공시"), "en",
                 f"{u['name']} {form} {items_s} {r.get('primaryDocDescription', [''] * len(r['form']))[i]}",
                 extra={"entities_matched": [u["id"]], "report_nm": form, "sec_items": items_s, "tier": "글로벌", "sec_always": bool(u.get("always"))}))
+    try:
+        items += poll_expanded({str(ticker_of(u) or "").upper() for u in uni})
+    except Exception as exc:
+        print("확장 감시 8-K 건너뜀:", type(exc).__name__, exc)
     common.save_state("sec_filings", state)
     return items
+
+
+def poll_expanded(covered, days=1):
+    """확장 감시 종목(글로벌 명부·산업 리포트 팔로우 등 gate.watch_ids)의 중요 8-K — 종목마다 제출 목록을 부르지 않고
+    EDGAR 전문검색으로 최근 8-K 전체를 한 번에 받아 거른다(2026-12-07 마스터 지적 "테슬라가 스페이스X와의 합병 논의가 최종 결렬됐다는 공시가 나왔는데
+    왜 즉각 가져오지 못하나?" — us-tsla는 감시 목록에 있었지만 이 수집기는 valuation·earnings_watch 종목만 돌았다).
+    covered = 위 본 루프가 이미 본 티커. 항목 없는 8-K는 건너뛴다. 실적(2.02)도 함께 낸다."""
+    from . import sec_earnings_all as A
+    watch = gate.watch_ids()
+    today = common.now_kst().date()
+    out = []
+    for adsh, s in A.fetch_hits(today - timedelta(days=days), today, max_pages=6):
+        name, tk, cik = A.parse_name((s.get("display_names") or [""])[0])
+        if not tk or tk.upper() in covered:
+            continue
+        eid = "us-" + "".join(ch for ch in tk.lower() if ch.isalnum())
+        if eid not in watch:
+            continue
+        its = s.get("items") or []
+        labels = [ITEM_LABEL[x] for x in its if x in ITEM_LABEL]
+        if not labels:
+            continue
+        url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh.replace('-', '')}/" + str(s.get("_id", "").split(":", 1)[-1] if ":" in str(s.get("_id", "")) else "")
+        form = (s.get("root_forms") or s.get("forms") or ["8-K"])[0] if isinstance(s.get("root_forms") or s.get("forms"), list) else "8-K"
+        out.append(common.make_item(
+            SOURCE_ID, adsh, url, f"[SEC {form} {'·'.join(labels)}] {name}",
+            s.get("file_date") or today.isoformat(), "실적" if "실적" in labels else "공시", "en",
+            f"{name} {form} {','.join(its)}",
+            extra={"entities_matched": [eid], "report_nm": form, "sec_items": ",".join(its), "tier": "글로벌", "sec_expanded": True}))
+    return out
 
 
 if __name__ == "__main__":
