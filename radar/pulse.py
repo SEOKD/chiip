@@ -924,7 +924,20 @@ def run(now=None, peek=False):
             errors.append(f"{key}: {type(exc).__name__}")
     for it in sources:
         it["score"] = score(it, it["source_class"])
-    sources.sort(key=lambda x: -x["score"])
+    try:   # 핵심 팔로우 알파 순(2026-12-07 마스터 지시 "알파가 높은 순으로 소식을 가져와") — 같은 점수 띠(0.5 단위) 안에서 알파 순위가 앞선 종목 먼저
+        import core_follow
+        rk = core_follow.rank()
+    except Exception:
+        rk = {}
+
+    def _rank(x):
+        ids = list(x.get("entities_matched") or []) + list(x.get("entity_ids") or [])
+        return min((rk.get(i, 10 ** 6) for i in ids), default=10 ** 6)
+    for it in sources:
+        r = _rank(it)
+        if r < 10 ** 6:
+            it["follow_rank"] = r
+    sources.sort(key=lambda x: (-round(x["score"] * 2) / 2, _rank(x), -x["score"]))
     try:   # 이미 보낸 원문(실시간 알림·이전 Pulse)은 모델에 다시 넘기지 않는다(2026-11-22 마스터 지시 "Pulse가 중복된 정보를 여러 번 …", radar/story_ledger.py).
         import story_ledger   # IR 질의응답·실적은 제 장부가 따로 있어 그대로 둔다. 속보 판단(이미 보낸 알림)도 다시 싣지 않는다(2026-11-24 마스터 지시 "Pulse로 중복된 소식을 전달하지 마라")
         sent_urls = {u for e in story_ledger.recent(now) for u in e.get("urls") or []}

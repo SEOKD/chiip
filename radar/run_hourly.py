@@ -51,6 +51,7 @@ JOBS = [  # (job id, module, interval_min)
     ("jp-tv-docs", "jp_tv_docs", 60),  # 일본 어닝콜 전사 확인 대상 갱신(TradingView 호출은 펄스 회차의 모델이 3종목씩, 2026-11-02 마스터 지시)
     ("self-heal", "self_heal", 60),  # 수집 채널 이상 탐지·재시도(모델 없음, 2026-11-02 마스터 지시)
     ("daily-new", "daily_new", 60),  # 신규 발굴 할당 하루 20종목(알파 이력 없는 종목만, 08시 이후 첫 회차 1번) → v2_queue 알파 산정(2026-12-07 마스터 지시)
+    ("core-follow", "core_follow", 180),  # 핵심 팔로우 명단(발굴·섹터 대표·대형·알파 산정) 알파 순 + 섹터 대표 미산정 하루 10개 알파 대기열(2026-12-07 마스터 지시)
     ("industry-follow", "industry_follow", 180),  # 산업 리포트 종목 → 실적 팔로우 명부(2026-12-06 마스터 지시, datapack이 새로울 때만 1~2분)
     ("notion-library", "notion_library", 30),  # 노션 첨부 색인·본문 추출, NOTION_TOKEN 경로(모델 없음, 2026-11-04 마스터 지시)
     ("trade-ppi", "trade_ppi", 1440),

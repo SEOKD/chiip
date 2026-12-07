@@ -1,0 +1,5975 @@
+{
+ "as_of": "2026-12-07T21:20:51+09:00",
+ "n": 641,
+ "rows": [
+  {
+   "id": "co-ttm",
+   "name": "TTM Technologies",
+   "src": [
+    "섹터 대표:Electronic Components",
+    "알파 산정"
+   ],
+   "alpha": 6.99,
+   "rank": 1
+  },
+  {
+   "id": "co-ultraclean",
+   "name": "Ultra Clean",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.97,
+   "rank": 2
+  },
+  {
+   "id": "us-axti",
+   "name": "AXT",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.89,
+   "rank": 3
+  },
+  {
+   "id": "co-vicor",
+   "name": "Vicor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.75,
+   "rank": 4
+  },
+  {
+   "id": "co-daeduck",
+   "name": "대덕전자",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.7,
+   "rank": 5
+  },
+  {
+   "id": "co-innio",
+   "name": "INNIO",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.67,
+   "rank": 6
+  },
+  {
+   "id": "asia-tw-8299",
+   "name": "Phison",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.6,
+   "rank": 7
+  },
+  {
+   "id": "co-elitematerial",
+   "name": "Elite Material",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.45,
+   "rank": 8
+  },
+  {
+   "id": "us-cohu",
+   "name": "Cohu",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.42,
+   "rank": 9
+  },
+  {
+   "id": "co-skhynix",
+   "name": "SK하이닉스",
+   "src": [
+    "섹터 대표:Semiconductors",
+    "알파 산정"
+   ],
+   "alpha": 6.4,
+   "rank": 10
+  },
+  {
+   "id": "co-isc",
+   "name": "ISC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.4,
+   "rank": 11
+  },
+  {
+   "id": "co-coherent",
+   "name": "Coherent",
+   "src": [
+    "섹터 대표:Electronic Components",
+    "알파 산정"
+   ],
+   "alpha": 6.37,
+   "rank": 12
+  },
+  {
+   "id": "co-sterling",
+   "name": "Sterling Infrastructure",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.37,
+   "rank": 13
+  },
+  {
+   "id": "co-broadcom",
+   "name": "Broadcom",
+   "src": [
+    "섹터 대표:Semiconductors",
+    "알파 산정"
+   ],
+   "alpha": 6.35,
+   "rank": 14
+  },
+  {
+   "id": "us-psix",
+   "name": "Power Solutions International",
+   "src": [
+    "섹터 대표:Heavy Electrical Equipment",
+    "알파 산정"
+   ],
+   "alpha": 6.35,
+   "rank": 15
+  },
+  {
+   "id": "co-solaris",
+   "name": "Solaris Energy Infrastructure",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.35,
+   "rank": 16
+  },
+  {
+   "id": "co-propetro",
+   "name": "ProPetro Holding",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.35,
+   "rank": 17
+  },
+  {
+   "id": "co-powell",
+   "name": "Powell Industries",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.32,
+   "rank": 18
+  },
+  {
+   "id": "co-lumentum",
+   "name": "Lumentum",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.27,
+   "rank": 19
+  },
+  {
+   "id": "jp-uniontool",
+   "name": "Union Tool",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.25,
+   "rank": 20
+  },
+  {
+   "id": "co-ciena",
+   "name": "Ciena",
+   "src": [
+    "섹터 대표:Communications Equipment",
+    "알파 산정"
+   ],
+   "alpha": 6.21,
+   "rank": 21
+  },
+  {
+   "id": "co-doosan",
+   "name": "두산",
+   "src": [
+    "섹터 대표:Industrial Conglomerates",
+    "알파 산정"
+   ],
+   "alpha": 6.2,
+   "rank": 22
+  },
+  {
+   "id": "tw-auras",
+   "name": "오라스(Auras Technology)",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.2,
+   "rank": 23
+  },
+  {
+   "id": "co-celestica",
+   "name": "Celestica",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.14,
+   "rank": 24
+  },
+  {
+   "id": "co-besi",
+   "name": "BE Semiconductor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.1,
+   "rank": 25
+  },
+  {
+   "id": "us-ceco",
+   "name": "CECO Environmental",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.09,
+   "rank": 26
+  },
+  {
+   "id": "co-sanil",
+   "name": "산일전기",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.06,
+   "rank": 27
+  },
+  {
+   "id": "co-wdc",
+   "name": "Western Digital",
+   "src": [
+    "섹터 대표:Technology Hardware, Storage & Peripherals",
+    "알파 산정"
+   ],
+   "alpha": 6.05,
+   "rank": 28
+  },
+  {
+   "id": "us-aaoi",
+   "name": "Applied Optoelectronics",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 6.01,
+   "rank": 29
+  },
+  {
+   "id": "co-credo",
+   "name": "Credo",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.99,
+   "rank": 30
+  },
+  {
+   "id": "co-bloom",
+   "name": "Bloom Energy",
+   "src": [
+    "섹터 대표:Heavy Electrical Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.91,
+   "rank": 31
+  },
+  {
+   "id": "co-iqe",
+   "name": "IQE",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.9,
+   "rank": 32
+  },
+  {
+   "id": "us-clfd",
+   "name": "Clearfield",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.88,
+   "rank": 33
+  },
+  {
+   "id": "co-ftai",
+   "name": "FTAI Aviation",
+   "src": [
+    "섹터 대표:Aerospace & Defense",
+    "알파 산정"
+   ],
+   "alpha": 5.85,
+   "rank": 34
+  },
+  {
+   "id": "co-oklo",
+   "name": "Oklo",
+   "src": [
+    "섹터 대표:Independent Power Producers & Energy Traders",
+    "알파 산정"
+   ],
+   "alpha": 5.84,
+   "rank": 35
+  },
+  {
+   "id": "us-lpth",
+   "name": "LightPath Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.82,
+   "rank": 36
+  },
+  {
+   "id": "co-cummins",
+   "name": "Cummins",
+   "src": [
+    "섹터 대표:Construction Machinery & Heavy Transportation Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.8,
+   "rank": 37
+  },
+  {
+   "id": "it-fincantieri",
+   "name": "Fincantieri",
+   "src": [
+    "섹터 대표:Construction Machinery & Heavy Transportation Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.8,
+   "rank": 38
+  },
+  {
+   "id": "jp-towa",
+   "name": "TOWA",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.8,
+   "rank": 39
+  },
+  {
+   "id": "us-cbrs",
+   "name": "Cerebras Systems",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.75,
+   "rank": 40
+  },
+  {
+   "id": "us-nrgv",
+   "name": "Energy Vault",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.72,
+   "rank": 41
+  },
+  {
+   "id": "co-wonikips",
+   "name": "원익IPS",
+   "src": [
+    "섹터 대표:Semiconductor Materials & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.7,
+   "rank": 42
+  },
+  {
+   "id": "co-vertiv",
+   "name": "Vertiv",
+   "src": [
+    "섹터 대표:Electrical Components & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.7,
+   "rank": 43
+  },
+  {
+   "id": "co-samsung",
+   "name": "삼성전자",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.7,
+   "rank": 44
+  },
+  {
+   "id": "us-mpwr",
+   "name": "Monolithic Power Systems",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.7,
+   "rank": 45
+  },
+  {
+   "id": "us-frvo",
+   "name": "Fervo Energy",
+   "src": [
+    "섹터 대표:Renewable Electricity",
+    "알파 산정"
+   ],
+   "alpha": 5.69,
+   "rank": 46
+  },
+  {
+   "id": "us-veco",
+   "name": "Veeco Instruments",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.69,
+   "rank": 47
+  },
+  {
+   "id": "co-asteralabs",
+   "name": "Astera Labs",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.67,
+   "rank": 48
+  },
+  {
+   "id": "co-atlasenergy",
+   "name": "Atlas Energy Solutions",
+   "src": [
+    "섹터 대표:Oil & Gas Equipment & Services",
+    "알파 산정"
+   ],
+   "alpha": 5.66,
+   "rank": 49
+  },
+  {
+   "id": "co-sandisk",
+   "name": "SanDisk",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.66,
+   "rank": 50
+  },
+  {
+   "id": "co-argan",
+   "name": "Argan",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.63,
+   "rank": 51
+  },
+  {
+   "id": "co-eotechnics",
+   "name": "이오테크닉스",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.61,
+   "rank": 52
+  },
+  {
+   "id": "co-isupetasys",
+   "name": "이수페타시스",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.6,
+   "rank": 53
+  },
+  {
+   "id": "co-asml",
+   "name": "ASML",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.57,
+   "rank": 54
+  },
+  {
+   "id": "us-fps",
+   "name": "Forgent Power Solutions",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.57,
+   "rank": 55
+  },
+  {
+   "id": "co-liberty",
+   "name": "Liberty Energy",
+   "src": [
+    "섹터 대표:Oil & Gas Equipment & Services",
+    "알파 산정"
+   ],
+   "alpha": 5.56,
+   "rank": 56
+  },
+  {
+   "id": "us-hpe",
+   "name": "Hewlett Packard Enterprise",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.56,
+   "rank": 57
+  },
+  {
+   "id": "us-mtsi",
+   "name": "MACOM Technology Solutions",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.51,
+   "rank": 58
+  },
+  {
+   "id": "us-nbis",
+   "name": "us-nbis",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.5,
+   "rank": 59
+  },
+  {
+   "id": "us-nne",
+   "name": "Nano Nuclear Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.5,
+   "rank": 60
+  },
+  {
+   "id": "us-aehr",
+   "name": "Aehr Test Systems",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.49,
+   "rank": 61
+  },
+  {
+   "id": "co-comfort",
+   "name": "Comfort Systems USA",
+   "src": [
+    "섹터 대표:Construction & Engineering",
+    "알파 산정"
+   ],
+   "alpha": 5.48,
+   "rank": 62
+  },
+  {
+   "id": "co-generac",
+   "name": "Generac",
+   "src": [
+    "섹터 대표:Electrical Components & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.46,
+   "rank": 63
+  },
+  {
+   "id": "co-corning",
+   "name": "Corning",
+   "src": [
+    "섹터 대표:Electronic Components",
+    "알파 산정"
+   ],
+   "alpha": 5.44,
+   "rank": 64
+  },
+  {
+   "id": "us-hnrg",
+   "name": "Hallador Energy",
+   "src": [
+    "섹터 대표:Independent Power Producers & Energy Traders",
+    "알파 산정"
+   ],
+   "alpha": 5.43,
+   "rank": 65
+  },
+  {
+   "id": "co-primoris",
+   "name": "Primoris Services",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.42,
+   "rank": 66
+  },
+  {
+   "id": "us-klic",
+   "name": "Kulicke and Soffa Industries",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.42,
+   "rank": 67
+  },
+  {
+   "id": "us-riot",
+   "name": "Riot Platforms",
+   "src": [
+    "섹터 대표:Application Software",
+    "알파 산정"
+   ],
+   "alpha": 5.41,
+   "rank": 68
+  },
+  {
+   "id": "us-sitm",
+   "name": "SiTime",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.41,
+   "rank": 69
+  },
+  {
+   "id": "us-belfa",
+   "name": "Bel Fuse",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.4,
+   "rank": 70
+  },
+  {
+   "id": "co-lasertec",
+   "name": "Lasertec",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.4,
+   "rank": 71
+  },
+  {
+   "id": "co-marvell",
+   "name": "Marvell",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.4,
+   "rank": 72
+  },
+  {
+   "id": "co-leeno",
+   "name": "리노공업",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.4,
+   "rank": 73
+  },
+  {
+   "id": "co-simmtech",
+   "name": "심텍",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.4,
+   "rank": 74
+  },
+  {
+   "id": "co-hdhyundaielec",
+   "name": "HD현대일렉트릭",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.4,
+   "rank": 75
+  },
+  {
+   "id": "co-siemensenergy",
+   "name": "Siemens Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.4,
+   "rank": 76
+  },
+  {
+   "id": "us-cifr",
+   "name": "Cipher Digital",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.39,
+   "rank": 77
+  },
+  {
+   "id": "us-umac",
+   "name": "Unusual Machines",
+   "src": [
+    "섹터 대표:Aerospace & Defense",
+    "알파 산정"
+   ],
+   "alpha": 5.35,
+   "rank": 78
+  },
+  {
+   "id": "us-aaon",
+   "name": "AAON",
+   "src": [
+    "섹터 대표:Building Products",
+    "알파 산정"
+   ],
+   "alpha": 5.34,
+   "rank": 79
+  },
+  {
+   "id": "us-atom",
+   "name": "Atomera",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.33,
+   "rank": 80
+  },
+  {
+   "id": "co-seagate",
+   "name": "Seagate",
+   "src": [
+    "섹터 대표:Technology Hardware, Storage & Peripherals",
+    "알파 산정"
+   ],
+   "alpha": 5.32,
+   "rank": 81
+  },
+  {
+   "id": "co-nvent",
+   "name": "nVent Electric",
+   "src": [
+    "섹터 대표:Electrical Components & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.31,
+   "rank": 82
+  },
+  {
+   "id": "us-bksy",
+   "name": "BlackSky Technology",
+   "src": [
+    "섹터 대표:Research & Consulting Services",
+    "알파 산정"
+   ],
+   "alpha": 5.31,
+   "rank": 83
+  },
+  {
+   "id": "co-quanta-services",
+   "name": "Quanta Services",
+   "src": [
+    "섹터 대표:Construction & Engineering",
+    "알파 산정"
+   ],
+   "alpha": 5.3,
+   "rank": 84
+  },
+  {
+   "id": "co-soulbrain",
+   "name": "솔브레인",
+   "src": [
+    "섹터 대표:Specialty Chemicals",
+    "알파 산정"
+   ],
+   "alpha": 5.3,
+   "rank": 85
+  },
+  {
+   "id": "co-doosanenerbility",
+   "name": "두산에너빌리티",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.3,
+   "rank": 86
+  },
+  {
+   "id": "us-mvis",
+   "name": "MicroVision",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.3,
+   "rank": 87
+  },
+  {
+   "id": "us-nlst",
+   "name": "Netlist",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.3,
+   "rank": 88
+  },
+  {
+   "id": "us-mwh",
+   "name": "SOLV Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.3,
+   "rank": 89
+  },
+  {
+   "id": "co-munters",
+   "name": "Munters",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.3,
+   "rank": 90
+  },
+  {
+   "id": "co-aixtron",
+   "name": "Aixtron",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.3,
+   "rank": 91
+  },
+  {
+   "id": "us-algm",
+   "name": "Allegro MicroSystems",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.29,
+   "rank": 92
+  },
+  {
+   "id": "us-smtc",
+   "name": "Semtech",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.29,
+   "rank": 93
+  },
+  {
+   "id": "co-formfactor",
+   "name": "FormFactor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.27,
+   "rank": 94
+  },
+  {
+   "id": "co-rogers",
+   "name": "Rogers Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.24,
+   "rank": 95
+  },
+  {
+   "id": "co-kla",
+   "name": "KLA",
+   "src": [
+    "섹터 대표:Semiconductor Materials & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.22,
+   "rank": 96
+  },
+  {
+   "id": "co-nrg",
+   "name": "NRG Energy",
+   "src": [
+    "섹터 대표:Independent Power Producers & Energy Traders",
+    "알파 산정"
+   ],
+   "alpha": 5.22,
+   "rank": 97
+  },
+  {
+   "id": "us-halo",
+   "name": "Halozyme Therapeutics",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.22,
+   "rank": 98
+  },
+  {
+   "id": "co-asmi",
+   "name": "ASM International",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.2,
+   "rank": 99
+  },
+  {
+   "id": "us-orn",
+   "name": "Orion Group Holdings",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.2,
+   "rank": 100
+  },
+  {
+   "id": "co-nittobo",
+   "name": "Nittobo",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.2,
+   "rank": 101
+  },
+  {
+   "id": "co-hanmisemi",
+   "name": "한미반도체",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.2,
+   "rank": 102
+  },
+  {
+   "id": "fr-exosens",
+   "name": "Exosens",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.2,
+   "rank": 103
+  },
+  {
+   "id": "co-micron",
+   "name": "Micron",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.19,
+   "rank": 104
+  },
+  {
+   "id": "co-oracle",
+   "name": "Oracle",
+   "src": [
+    "섹터 대표:Systems Software",
+    "알파 산정"
+   ],
+   "alpha": 5.14,
+   "rank": 105
+  },
+  {
+   "id": "us-aip",
+   "name": "Arteris",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.14,
+   "rank": 106
+  },
+  {
+   "id": "co-amat",
+   "name": "Applied Materials",
+   "src": [
+    "섹터 대표:Semiconductor Materials & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.13,
+   "rank": 107
+  },
+  {
+   "id": "co-vistra",
+   "name": "Vistra",
+   "src": [
+    "섹터 대표:Independent Power Producers & Energy Traders",
+    "알파 산정"
+   ],
+   "alpha": 5.13,
+   "rank": 108
+  },
+  {
+   "id": "co-mastec",
+   "name": "MasTec",
+   "src": [
+    "섹터 대표:Construction & Engineering",
+    "알파 산정"
+   ],
+   "alpha": 5.11,
+   "rank": 109
+  },
+  {
+   "id": "co-amd",
+   "name": "AMD",
+   "src": [
+    "섹터 대표:Semiconductors",
+    "알파 산정"
+   ],
+   "alpha": 5.1,
+   "rank": 110
+  },
+  {
+   "id": "co-semco",
+   "name": "삼성전기",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.1,
+   "rank": 111
+  },
+  {
+   "id": "us-aeis",
+   "name": "Advanced Energy Industries",
+   "src": [
+    "섹터 대표:Electronic Equipment & Instruments",
+    "알파 산정"
+   ],
+   "alpha": 5.09,
+   "rank": 112
+  },
+  {
+   "id": "us-ampx",
+   "name": "Amprius Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.09,
+   "rank": 113
+  },
+  {
+   "id": "us-lasr",
+   "name": "nLIGHT",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.07,
+   "rank": 114
+  },
+  {
+   "id": "co-babcock",
+   "name": "Babcock & Wilcox",
+   "src": [
+    "섹터 대표:Heavy Electrical Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.06,
+   "rank": 115
+  },
+  {
+   "id": "us-wldn",
+   "name": "Willdan Group",
+   "src": [
+    "섹터 대표:Research & Consulting Services",
+    "알파 산정"
+   ],
+   "alpha": 5.06,
+   "rank": 116
+  },
+  {
+   "id": "us-ctrn",
+   "name": "Citi Trends",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.05,
+   "rank": 117
+  },
+  {
+   "id": "us-acmr",
+   "name": "ACM Research",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.04,
+   "rank": 118
+  },
+  {
+   "id": "co-teradyne",
+   "name": "Teradyne",
+   "src": [
+    "섹터 대표:Semiconductor Materials & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 5.03,
+   "rank": 119
+  },
+  {
+   "id": "us-fly",
+   "name": "Firefly Aerospace",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.02,
+   "rank": 120
+  },
+  {
+   "id": "us-expe",
+   "name": "Expedia Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.01,
+   "rank": 121
+  },
+  {
+   "id": "jp-mtg",
+   "name": "MTG",
+   "src": [
+    "섹터 대표:Personal Care Products",
+    "알파 산정"
+   ],
+   "alpha": 5.0,
+   "rank": 122
+  },
+  {
+   "id": "co-fujikura",
+   "name": "Fujikura",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.0,
+   "rank": 123
+  },
+  {
+   "id": "co-unimicron",
+   "name": "Unimicron",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 5.0,
+   "rank": 124
+  },
+  {
+   "id": "us-amsc",
+   "name": "American Superconductor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.96,
+   "rank": 125
+  },
+  {
+   "id": "us-xe",
+   "name": "X-Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.96,
+   "rank": 126
+  },
+  {
+   "id": "us-wulf",
+   "name": "TeraWulf",
+   "src": [
+    "섹터 대표:Application Software",
+    "알파 산정"
+   ],
+   "alpha": 4.95,
+   "rank": 127
+  },
+  {
+   "id": "us-idt",
+   "name": "IDT Corporation",
+   "src": [
+    "섹터 대표:Integrated Telecommunication Services",
+    "알파 산정"
+   ],
+   "alpha": 4.95,
+   "rank": 128
+  },
+  {
+   "id": "us-crml",
+   "name": "Critical Metals",
+   "src": [
+    "섹터 대표:Diversified Metals & Mining",
+    "알파 산정"
+   ],
+   "alpha": 4.95,
+   "rank": 129
+  },
+  {
+   "id": "tw-chpt",
+   "name": "Chunghwa Precision Test",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.95,
+   "rank": 130
+  },
+  {
+   "id": "us-ichr",
+   "name": "Ichor Holdings",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.92,
+   "rank": 131
+  },
+  {
+   "id": "us-viav",
+   "name": "Viavi Solutions",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.91,
+   "rank": 132
+  },
+  {
+   "id": "co-lotteem",
+   "name": "롯데에너지머티리얼즈",
+   "src": [
+    "섹터 대표:Electronic Components",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 133
+  },
+  {
+   "id": "co-fabrinet",
+   "name": "Fabrinet",
+   "src": [
+    "섹터 대표:Electronic Manufacturing Services",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 134
+  },
+  {
+   "id": "us-apld",
+   "name": "Applied Digital",
+   "src": [
+    "섹터 대표:Internet Services & Infrastructure",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 135
+  },
+  {
+   "id": "co-taihan",
+   "name": "대한전선",
+   "src": [
+    "섹터 대표:Electrical Components & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 136
+  },
+  {
+   "id": "co-gevernova",
+   "name": "GE Vernova",
+   "src": [
+    "섹터 대표:Heavy Electrical Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 137
+  },
+  {
+   "id": "co-emcor",
+   "name": "EMCOR",
+   "src": [
+    "섹터 대표:Construction & Engineering",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 138
+  },
+  {
+   "id": "co-valmont",
+   "name": "Valmont Industries",
+   "src": [
+    "섹터 대표:Industrial Machinery & Supplies & Components",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 139
+  },
+  {
+   "id": "co-skc",
+   "name": "SKC",
+   "src": [
+    "섹터 대표:Commodity Chemicals",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 140
+  },
+  {
+   "id": "us-leu",
+   "name": "Centrus Energy",
+   "src": [
+    "섹터 대표:Coal & Consumable Fuels",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 141
+  },
+  {
+   "id": "us-rex",
+   "name": "REX American Resources",
+   "src": [
+    "섹터 대표:Oil & Gas Refining & Marketing",
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 142
+  },
+  {
+   "id": "co-rambus",
+   "name": "Rambus",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 143
+  },
+  {
+   "id": "co-amkor",
+   "name": "Amkor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 144
+  },
+  {
+   "id": "co-plpc",
+   "name": "Preformed Line Products",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 145
+  },
+  {
+   "id": "co-myr",
+   "name": "MYR Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 146
+  },
+  {
+   "id": "co-ies",
+   "name": "IES Holdings",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 147
+  },
+  {
+   "id": "us-kmt",
+   "name": "KENNAMETAL INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 148
+  },
+  {
+   "id": "us-kopn",
+   "name": "Kopin",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 149
+  },
+  {
+   "id": "co-hubersuhner",
+   "name": "Huber+Suhner",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 150
+  },
+  {
+   "id": "jp-seikogroup",
+   "name": "Seiko Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 151
+  },
+  {
+   "id": "tw-allring",
+   "name": "Allring Tech",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 152
+  },
+  {
+   "id": "cn-688234",
+   "name": "cn-688234",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 153
+  },
+  {
+   "id": "de-renk",
+   "name": "Renk Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 154
+  },
+  {
+   "id": "us-bwxt",
+   "name": "BWX Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 155
+  },
+  {
+   "id": "jp-dnp",
+   "name": "jp-dnp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 156
+  },
+  {
+   "id": "us-avav",
+   "name": "us-avav",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 157
+  },
+  {
+   "id": "jp-tok",
+   "name": "Tokyo Ohka Kogyo",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 158
+  },
+  {
+   "id": "us-ecg",
+   "name": "Everus Construction Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 159
+  },
+  {
+   "id": "us-mli",
+   "name": "Mueller Industries",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 160
+  },
+  {
+   "id": "us-adbe",
+   "name": "Adobe",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 161
+  },
+  {
+   "id": "us-cnm",
+   "name": "Core & Main",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.9,
+   "rank": 162
+  },
+  {
+   "id": "us-flex",
+   "name": "Flex",
+   "src": [
+    "섹터 대표:Electronic Manufacturing Services",
+    "알파 산정"
+   ],
+   "alpha": 4.88,
+   "rank": 163
+  },
+  {
+   "id": "us-diod",
+   "name": "Diodes",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.88,
+   "rank": 164
+  },
+  {
+   "id": "us-enph",
+   "name": "Enphase Energy",
+   "src": [
+    "섹터 대표:Semiconductor Materials & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.87,
+   "rank": 165
+  },
+  {
+   "id": "co-constellation",
+   "name": "Constellation Energy",
+   "src": [
+    "섹터 대표:Electric Utilities",
+    "알파 산정"
+   ],
+   "alpha": 4.86,
+   "rank": 166
+  },
+  {
+   "id": "jp-kioxia",
+   "name": "jp-kioxia",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.85,
+   "rank": 167
+  },
+  {
+   "id": "co-dell",
+   "name": "Dell",
+   "src": [
+    "섹터 대표:Technology Hardware, Storage & Peripherals",
+    "알파 산정"
+   ],
+   "alpha": 4.84,
+   "rank": 168
+  },
+  {
+   "id": "us-bhe",
+   "name": "Benchmark Electronics",
+   "src": [
+    "섹터 대표:Electronic Manufacturing Services",
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 169
+  },
+  {
+   "id": "co-mirion",
+   "name": "Mirion Technologies",
+   "src": [
+    "섹터 대표:Electronic Equipment & Instruments",
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 170
+  },
+  {
+   "id": "us-move",
+   "name": "Corvex",
+   "src": [
+    "섹터 대표:Internet Services & Infrastructure",
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 171
+  },
+  {
+   "id": "us-npk",
+   "name": "National Presto Industries",
+   "src": [
+    "섹터 대표:Aerospace & Defense",
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 172
+  },
+  {
+   "id": "co-melco",
+   "name": "Mitsubishi Electric",
+   "src": [
+    "섹터 대표:Industrial Conglomerates",
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 173
+  },
+  {
+   "id": "us-th",
+   "name": "Target Hospitality",
+   "src": [
+    "섹터 대표:Hotels, Resorts & Cruise Lines",
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 174
+  },
+  {
+   "id": "us-peng",
+   "name": "Penguin Solutions",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 175
+  },
+  {
+   "id": "us-aosl",
+   "name": "Alpha and Omega Semiconductor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 176
+  },
+  {
+   "id": "us-envx",
+   "name": "Enovix",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 177
+  },
+  {
+   "id": "us-cenx",
+   "name": "CENTURY ALUMINUM CO",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 178
+  },
+  {
+   "id": "us-ltrx",
+   "name": "Lantronix",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 179
+  },
+  {
+   "id": "us-itg",
+   "name": "ITG",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 180
+  },
+  {
+   "id": "co-advantest",
+   "name": "Advantest",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 181
+  },
+  {
+   "id": "co-nkt",
+   "name": "NKT",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 182
+  },
+  {
+   "id": "us-mdb",
+   "name": "MongoDB",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 183
+  },
+  {
+   "id": "us-abtc",
+   "name": "American Bitcoin",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.8,
+   "rank": 184
+  },
+  {
+   "id": "us-bdc",
+   "name": "Belden",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.78,
+   "rank": 185
+  },
+  {
+   "id": "us-ese",
+   "name": "ESCO Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.78,
+   "rank": 186
+  },
+  {
+   "id": "us-lscc",
+   "name": "Lattice Semiconductor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.76,
+   "rank": 187
+  },
+  {
+   "id": "co-amphenol",
+   "name": "Amphenol",
+   "src": [
+    "섹터 대표:Electronic Components",
+    "알파 산정"
+   ],
+   "alpha": 4.75,
+   "rank": 188
+  },
+  {
+   "id": "co-caterpillar",
+   "name": "Caterpillar",
+   "src": [
+    "섹터 대표:Construction Machinery & Heavy Transportation Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.75,
+   "rank": 189
+  },
+  {
+   "id": "us-nxt",
+   "name": "Nextpower",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.75,
+   "rank": 190
+  },
+  {
+   "id": "us-fatn",
+   "name": "FatPipe",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.75,
+   "rank": 191
+  },
+  {
+   "id": "us-plxs",
+   "name": "Plexus",
+   "src": [
+    "섹터 대표:Electronic Manufacturing Services",
+    "알파 산정"
+   ],
+   "alpha": 4.72,
+   "rank": 192
+  },
+  {
+   "id": "co-talen",
+   "name": "Talen Energy",
+   "src": [
+    "섹터 대표:Independent Power Producers & Energy Traders",
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 193
+  },
+  {
+   "id": "us-phr",
+   "name": "Phreesia",
+   "src": [
+    "섹터 대표:Health Care Technology",
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 194
+  },
+  {
+   "id": "us-nano",
+   "name": "Forge Nano",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 195
+  },
+  {
+   "id": "us-powi",
+   "name": "Power Integrations",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 196
+  },
+  {
+   "id": "co-enchantedrock",
+   "name": "ERock",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 197
+  },
+  {
+   "id": "us-corz",
+   "name": "Core Scientific, Inc./tx",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 198
+  },
+  {
+   "id": "us-fsly",
+   "name": "Fastly, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 199
+  },
+  {
+   "id": "us-flnc",
+   "name": "Fluence Energy, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 200
+  },
+  {
+   "id": "us-fcel",
+   "name": "us-fcel",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 201
+  },
+  {
+   "id": "us-next",
+   "name": "us-next",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 202
+  },
+  {
+   "id": "us-ee",
+   "name": "Excelerate Energy, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 203
+  },
+  {
+   "id": "us-mxl",
+   "name": "MAXLINEAR, INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 204
+  },
+  {
+   "id": "us-qbts",
+   "name": "D-Wave Quantum Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 205
+  },
+  {
+   "id": "us-qnt",
+   "name": "Quantinuum Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 206
+  },
+  {
+   "id": "us-asti",
+   "name": "us-asti",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 207
+  },
+  {
+   "id": "us-swmr",
+   "name": "Swarmer, Inc",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 208
+  },
+  {
+   "id": "us-imsr",
+   "name": "Terrestrial Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 209
+  },
+  {
+   "id": "us-almu",
+   "name": "Aeluma",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 210
+  },
+  {
+   "id": "co-mycronic",
+   "name": "Mycronic",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 211
+  },
+  {
+   "id": "us-rdw",
+   "name": "Redwire",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 212
+  },
+  {
+   "id": "us-nxe",
+   "name": "NexGen Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 213
+  },
+  {
+   "id": "tw-tuc",
+   "name": "Taiwan Union Technology",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 214
+  },
+  {
+   "id": "tw-mpi",
+   "name": "MPI(旺矽)",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.7,
+   "rank": 215
+  },
+  {
+   "id": "co-bakerhughes",
+   "name": "Baker Hughes",
+   "src": [
+    "섹터 대표:Oil & Gas Equipment & Services",
+    "알파 산정"
+   ],
+   "alpha": 4.69,
+   "rank": 216
+  },
+  {
+   "id": "us-lfus",
+   "name": "Littelfuse",
+   "src": [
+    "섹터 대표:Electronic Components",
+    "알파 산정"
+   ],
+   "alpha": 4.65,
+   "rank": 217
+  },
+  {
+   "id": "co-hubbell",
+   "name": "Hubbell",
+   "src": [
+    "섹터 대표:Electrical Components & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.65,
+   "rank": 218
+  },
+  {
+   "id": "us-gva",
+   "name": "Granite Construction",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.65,
+   "rank": 219
+  },
+  {
+   "id": "co-dycom",
+   "name": "Dycom Industries",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.65,
+   "rank": 220
+  },
+  {
+   "id": "co-arista",
+   "name": "Arista",
+   "src": [
+    "섹터 대표:Communications Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 221
+  },
+  {
+   "id": "co-itron",
+   "name": "Itron",
+   "src": [
+    "섹터 대표:Electronic Equipment & Instruments",
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 222
+  },
+  {
+   "id": "co-ibiden",
+   "name": "Ibiden",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 223
+  },
+  {
+   "id": "co-intel",
+   "name": "Intel",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 224
+  },
+  {
+   "id": "us-nvts",
+   "name": "Navitas Semiconductor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 225
+  },
+  {
+   "id": "us-docn",
+   "name": "DigitalOcean Holdings, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 226
+  },
+  {
+   "id": "us-iren",
+   "name": "IREN Ltd",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 227
+  },
+  {
+   "id": "us-hut",
+   "name": "Hut 8 Corp.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 228
+  },
+  {
+   "id": "us-tsem",
+   "name": "us-tsem",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 229
+  },
+  {
+   "id": "us-onds",
+   "name": "Ondas",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 230
+  },
+  {
+   "id": "us-kulr",
+   "name": "KULR Technology Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 231
+  },
+  {
+   "id": "co-schneider",
+   "name": "Schneider Electric",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 232
+  },
+  {
+   "id": "co-vat",
+   "name": "VAT Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 233
+  },
+  {
+   "id": "tw-iteq",
+   "name": "ITEQ",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 234
+  },
+  {
+   "id": "eu-cwr",
+   "name": "Ceres Power",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 235
+  },
+  {
+   "id": "tw-gpt",
+   "name": "Grand Process Technology",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 236
+  },
+  {
+   "id": "tw-gallant",
+   "name": "Gallant Micro Machining",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.6,
+   "rank": 237
+  },
+  {
+   "id": "co-coreweave",
+   "name": "CoreWeave",
+   "src": [
+    "섹터 대표:Internet Services & Infrastructure",
+    "알파 산정"
+   ],
+   "alpha": 4.56,
+   "rank": 238
+  },
+  {
+   "id": "us-sdrl",
+   "name": "Seadrill",
+   "src": [
+    "섹터 대표:Oil & Gas Drilling",
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 239
+  },
+  {
+   "id": "us-entg",
+   "name": "ENTEGRIS INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 240
+  },
+  {
+   "id": "us-clsk",
+   "name": "CLEANSPARK, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 241
+  },
+  {
+   "id": "us-mara",
+   "name": "MARA Holdings, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 242
+  },
+  {
+   "id": "us-lumn",
+   "name": "Lumen Technologies, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 243
+  },
+  {
+   "id": "us-ccec",
+   "name": "us-ccec",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 244
+  },
+  {
+   "id": "us-glng",
+   "name": "us-glng",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 245
+  },
+  {
+   "id": "us-dlng",
+   "name": "us-dlng",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 246
+  },
+  {
+   "id": "us-laes",
+   "name": "us-laes",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 247
+  },
+  {
+   "id": "us-mob",
+   "name": "us-mob",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.55,
+   "rank": 248
+  },
+  {
+   "id": "us-sanm",
+   "name": "Sanmina",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.52,
+   "rank": 249
+  },
+  {
+   "id": "co-lam",
+   "name": "Lam Research",
+   "src": [
+    "섹터 대표:Semiconductor Materials & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 250
+  },
+  {
+   "id": "co-smci",
+   "name": "Super Micro",
+   "src": [
+    "섹터 대표:Technology Hardware, Storage & Peripherals",
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 251
+  },
+  {
+   "id": "us-ora",
+   "name": "Ormat Technologies",
+   "src": [
+    "섹터 대표:Renewable Electricity",
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 252
+  },
+  {
+   "id": "co-nuscale",
+   "name": "NuScale Power",
+   "src": [
+    "섹터 대표:Heavy Electrical Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 253
+  },
+  {
+   "id": "us-blbd",
+   "name": "Blue Bird",
+   "src": [
+    "섹터 대표:Construction Machinery & Heavy Transportation Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 254
+  },
+  {
+   "id": "us-oled",
+   "name": "Universal Display",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 255
+  },
+  {
+   "id": "co-ase",
+   "name": "ASE",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 256
+  },
+  {
+   "id": "us-vpg",
+   "name": "Vishay Precision Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 257
+  },
+  {
+   "id": "us-mchp",
+   "name": "Microchip Technology",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 258
+  },
+  {
+   "id": "us-mrcy",
+   "name": "Mercury Systems",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 259
+  },
+  {
+   "id": "us-satl",
+   "name": "Satellogic",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 260
+  },
+  {
+   "id": "us-amba",
+   "name": "Ambarella",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 261
+  },
+  {
+   "id": "us-lunr",
+   "name": "Intuitive Machines",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 262
+  },
+  {
+   "id": "us-mair",
+   "name": "Madison Air Solutions",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 263
+  },
+  {
+   "id": "jp-sbg",
+   "name": "jp-sbg",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 264
+  },
+  {
+   "id": "us-path",
+   "name": "UiPath",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.5,
+   "rank": 265
+  },
+  {
+   "id": "us-app",
+   "name": "AppLovin",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.46,
+   "rank": 266
+  },
+  {
+   "id": "us-lyca",
+   "name": "Lycia Therapeutics",
+   "src": [
+    "섹터 대표:Biotechnology",
+    "알파 산정"
+   ],
+   "alpha": 4.45,
+   "rank": 267
+  },
+  {
+   "id": "us-hii",
+   "name": "Huntington Ingalls Industries",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.45,
+   "rank": 268
+  },
+  {
+   "id": "us-akam",
+   "name": "AKAMAI TECHNOLOGIES INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.45,
+   "rank": 269
+  },
+  {
+   "id": "us-cw",
+   "name": "CURTISS WRIGHT CORP",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.45,
+   "rank": 270
+  },
+  {
+   "id": "us-ionq",
+   "name": "IonQ, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.45,
+   "rank": 271
+  },
+  {
+   "id": "co-chemring",
+   "name": "Chemring",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.45,
+   "rank": 272
+  },
+  {
+   "id": "us-gwre",
+   "name": "Guidewire",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.45,
+   "rank": 273
+  },
+  {
+   "id": "co-jusung",
+   "name": "주성엔지니어링",
+   "src": [
+    "섹터 대표:Semiconductor Materials & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.4,
+   "rank": 274
+  },
+  {
+   "id": "co-onsemi",
+   "name": "onsemi",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.4,
+   "rank": 275
+  },
+  {
+   "id": "us-bmi",
+   "name": "BADGER METER INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.4,
+   "rank": 276
+  },
+  {
+   "id": "us-flng",
+   "name": "us-flng",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.4,
+   "rank": 277
+  },
+  {
+   "id": "co-abb",
+   "name": "ABB",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.4,
+   "rank": 278
+  },
+  {
+   "id": "co-legrand",
+   "name": "Legrand",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.4,
+   "rank": 279
+  },
+  {
+   "id": "tw-avc",
+   "name": "Asia Vital Components",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.4,
+   "rank": 280
+  },
+  {
+   "id": "gr-theon",
+   "name": "Theon International",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.4,
+   "rank": 281
+  },
+  {
+   "id": "co-nvidia",
+   "name": "NVIDIA",
+   "src": [
+    "섹터 대표:Semiconductors",
+    "알파 산정"
+   ],
+   "alpha": 4.38,
+   "rank": 282
+  },
+  {
+   "id": "us-bbw",
+   "name": "Build-A-Bear Workshop",
+   "src": [
+    "섹터 대표:Other Specialty Retail",
+    "알파 산정"
+   ],
+   "alpha": 4.35,
+   "rank": 283
+  },
+  {
+   "id": "us-fac",
+   "name": "Factorial Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.35,
+   "rank": 284
+  },
+  {
+   "id": "us-ccxi",
+   "name": "Churchill Capital Corp XI",
+   "src": [
+    "섹터 대표:Asset Management & Custody Banks",
+    "알파 산정"
+   ],
+   "alpha": 4.34,
+   "rank": 285
+  },
+  {
+   "id": "us-ipgp",
+   "name": "IPG Photonics",
+   "src": [
+    "섹터 대표:Electronic Equipment & Instruments",
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 286
+  },
+  {
+   "id": "co-synopsys",
+   "name": "Synopsys",
+   "src": [
+    "섹터 대표:Application Software",
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 287
+  },
+  {
+   "id": "us-flr",
+   "name": "Fluor",
+   "src": [
+    "섹터 대표:Construction & Engineering",
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 288
+  },
+  {
+   "id": "us-drs",
+   "name": "Leonardo DRS",
+   "src": [
+    "섹터 대표:Aerospace & Defense",
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 289
+  },
+  {
+   "id": "us-uti",
+   "name": "Universal Technical Institute",
+   "src": [
+    "섹터 대표:Education Services",
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 290
+  },
+  {
+   "id": "us-uber",
+   "name": "Uber",
+   "src": [
+    "섹터 대표:Passenger Ground Transportation",
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 291
+  },
+  {
+   "id": "co-nxp",
+   "name": "NXP",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 292
+  },
+  {
+   "id": "us-adtn",
+   "name": "ADTRAN Holdings",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 293
+  },
+  {
+   "id": "us-acls",
+   "name": "Axcelis Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 294
+  },
+  {
+   "id": "co-nexans",
+   "name": "Nexans",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 295
+  },
+  {
+   "id": "co-wartsila",
+   "name": "Wartsila",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 296
+  },
+  {
+   "id": "tw-yageo",
+   "name": "Yageo",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 297
+  },
+  {
+   "id": "us-csiq",
+   "name": "Canadian Solar",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 298
+  },
+  {
+   "id": "us-rtx",
+   "name": "us-rtx",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.3,
+   "rank": 299
+  },
+  {
+   "id": "co-servicenow",
+   "name": "ServiceNow",
+   "src": [
+    "섹터 대표:Systems Software",
+    "알파 산정"
+   ],
+   "alpha": 4.25,
+   "rank": 300
+  },
+  {
+   "id": "us-cal",
+   "name": "Caleres",
+   "src": [
+    "섹터 대표:Apparel Retail",
+    "알파 산정"
+   ],
+   "alpha": 4.25,
+   "rank": 301
+  },
+  {
+   "id": "us-le",
+   "name": "Lands End",
+   "src": [
+    "섹터 대표:Apparel Retail",
+    "알파 산정"
+   ],
+   "alpha": 4.25,
+   "rank": 302
+  },
+  {
+   "id": "us-plug",
+   "name": "PLUG POWER INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.25,
+   "rank": 303
+  },
+  {
+   "id": "jp-ihi",
+   "name": "jp-ihi",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.25,
+   "rank": 304
+  },
+  {
+   "id": "us-taco",
+   "name": "us-taco",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.24,
+   "rank": 305
+  },
+  {
+   "id": "us-osis",
+   "name": "OSI Systems",
+   "src": [
+    "섹터 대표:Electronic Equipment & Instruments",
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 306
+  },
+  {
+   "id": "co-hitachi",
+   "name": "Hitachi",
+   "src": [
+    "섹터 대표:Industrial Conglomerates",
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 307
+  },
+  {
+   "id": "co-ajinomoto",
+   "name": "Ajinomoto",
+   "src": [
+    "섹터 대표:Packaged Foods & Meats",
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 308
+  },
+  {
+   "id": "co-samsungsdi",
+   "name": "삼성SDI",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 309
+  },
+  {
+   "id": "us-cts",
+   "name": "CTS Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 310
+  },
+  {
+   "id": "co-tel",
+   "name": "Tokyo Electron",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 311
+  },
+  {
+   "id": "us-q",
+   "name": "Qnity Electronics",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 312
+  },
+  {
+   "id": "co-arm",
+   "name": "Arm",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 313
+  },
+  {
+   "id": "us-eose",
+   "name": "Eos Energy Enterprises",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 314
+  },
+  {
+   "id": "co-hensoldt",
+   "name": "Hensoldt",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 315
+  },
+  {
+   "id": "co-soitec",
+   "name": "Soitec",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 316
+  },
+  {
+   "id": "co-halma",
+   "name": "Halma",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 317
+  },
+  {
+   "id": "tw-bizlink",
+   "name": "BizLink",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 318
+  },
+  {
+   "id": "us-yss",
+   "name": "York Space Systems",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 319
+  },
+  {
+   "id": "asia-tw-7892",
+   "name": "asia-tw-7892",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 320
+  },
+  {
+   "id": "us-iot",
+   "name": "Samsara",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.2,
+   "rank": 321
+  },
+  {
+   "id": "co-jci",
+   "name": "Johnson Controls",
+   "src": [
+    "섹터 대표:Building Products",
+    "알파 산정"
+   ],
+   "alpha": 4.15,
+   "rank": 322
+  },
+  {
+   "id": "us-cprt",
+   "name": "Copart",
+   "src": [
+    "섹터 대표:Diversified Support Services",
+    "알파 산정"
+   ],
+   "alpha": 4.15,
+   "rank": 323
+  },
+  {
+   "id": "us-xyl",
+   "name": "Xylem Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.15,
+   "rank": 324
+  },
+  {
+   "id": "us-sre",
+   "name": "SEMPRA",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.15,
+   "rank": 325
+  },
+  {
+   "id": "us-lng",
+   "name": "Cheniere Energy, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.15,
+   "rank": 326
+  },
+  {
+   "id": "us-evlv",
+   "name": "Evolv Technologies Holdings, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.15,
+   "rank": 327
+  },
+  {
+   "id": "us-tkr",
+   "name": "Timken",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.15,
+   "rank": 328
+  },
+  {
+   "id": "us-ui",
+   "name": "Ubiquiti",
+   "src": [
+    "섹터 대표:Communications Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 329
+  },
+  {
+   "id": "co-lginnotek",
+   "name": "LG이노텍",
+   "src": [
+    "섹터 대표:Electronic Components",
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 330
+  },
+  {
+   "id": "co-cadence",
+   "name": "Cadence",
+   "src": [
+    "섹터 대표:Application Software",
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 331
+  },
+  {
+   "id": "us-dnow",
+   "name": "DNOW",
+   "src": [
+    "섹터 대표:Trading Companies & Distributors",
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 332
+  },
+  {
+   "id": "us-vsxy",
+   "name": "Victoria's Secret",
+   "src": [
+    "섹터 대표:Apparel Retail",
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 333
+  },
+  {
+   "id": "us-hlit",
+   "name": "Harmonic",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 334
+  },
+  {
+   "id": "no-kongsberg",
+   "name": "Kongsberg Gruppen",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 335
+  },
+  {
+   "id": "co-adi",
+   "name": "Analog Devices",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 336
+  },
+  {
+   "id": "us-indi",
+   "name": "indie Semiconductor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 337
+  },
+  {
+   "id": "us-avnw",
+   "name": "Aviat Networks",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 338
+  },
+  {
+   "id": "us-dgii",
+   "name": "Digi International",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 339
+  },
+  {
+   "id": "co-prysmian",
+   "name": "Prysmian",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 340
+  },
+  {
+   "id": "co-mtuaero",
+   "name": "MTU Aero Engines",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 341
+  },
+  {
+   "id": "tw-topoint",
+   "name": "Topoint Technology",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 342
+  },
+  {
+   "id": "tw-delta",
+   "name": "Delta Electronics",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 343
+  },
+  {
+   "id": "us-stm",
+   "name": "STMicroelectronics",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 344
+  },
+  {
+   "id": "us-ant",
+   "name": "us-ant",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 345
+  },
+  {
+   "id": "jp-nof",
+   "name": "jp-nof",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 346
+  },
+  {
+   "id": "us-txt",
+   "name": "us-txt",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.1,
+   "rank": 347
+  },
+  {
+   "id": "us-fslr",
+   "name": "First Solar",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.05,
+   "rank": 348
+  },
+  {
+   "id": "us-net",
+   "name": "Cloudflare, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.05,
+   "rank": 349
+  },
+  {
+   "id": "us-gtlb",
+   "name": "GitLab",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.05,
+   "rank": 350
+  },
+  {
+   "id": "us-infq",
+   "name": "Infleqtion",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.05,
+   "rank": 351
+  },
+  {
+   "id": "us-noc",
+   "name": "Northrop Grumman",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.05,
+   "rank": 352
+  },
+  {
+   "id": "us-chpt",
+   "name": "ChargePoint",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.05,
+   "rank": 353
+  },
+  {
+   "id": "jp-6376",
+   "name": "Nikkiso",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.05,
+   "rank": 354
+  },
+  {
+   "id": "us-vsh",
+   "name": "Vishay Intertechnology",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.03,
+   "rank": 355
+  },
+  {
+   "id": "us-u",
+   "name": "Unity Software",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.03,
+   "rank": 356
+  },
+  {
+   "id": "co-f5",
+   "name": "F5",
+   "src": [
+    "섹터 대표:Communications Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 357
+  },
+  {
+   "id": "co-nokia",
+   "name": "Nokia",
+   "src": [
+    "섹터 대표:Communications Equipment",
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 358
+  },
+  {
+   "id": "co-commvault",
+   "name": "Commvault",
+   "src": [
+    "섹터 대표:Systems Software",
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 359
+  },
+  {
+   "id": "us-nndm",
+   "name": "Nano Dimension",
+   "src": [
+    "섹터 대표:Industrial Machinery & Supplies & Components",
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 360
+  },
+  {
+   "id": "us-gco",
+   "name": "Genesco",
+   "src": [
+    "섹터 대표:Apparel Retail",
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 361
+  },
+  {
+   "id": "co-infineon",
+   "name": "Infineon",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 362
+  },
+  {
+   "id": "us-visn",
+   "name": "Vistance Networks",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 363
+  },
+  {
+   "id": "us-irm",
+   "name": "IRON MOUNTAIN INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 364
+  },
+  {
+   "id": "us-etr",
+   "name": "ENTERGY CORP /DE/",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 365
+  },
+  {
+   "id": "us-peg",
+   "name": "PUBLIC SERVICE ENTERPRISE GROUP INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 366
+  },
+  {
+   "id": "us-kmi",
+   "name": "KINDER MORGAN, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 367
+  },
+  {
+   "id": "us-et",
+   "name": "Energy Transfer LP",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 368
+  },
+  {
+   "id": "co-leonardo",
+   "name": "Leonardo",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 369
+  },
+  {
+   "id": "jp-murata",
+   "name": "Murata Manufacturing",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 370
+  },
+  {
+   "id": "fr-exail",
+   "name": "Exail Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 371
+  },
+  {
+   "id": "jp-toppan",
+   "name": "TOPPAN Holdings",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 372
+  },
+  {
+   "id": "jp-tokyokeiki",
+   "name": "Tokyo Keiki",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 373
+  },
+  {
+   "id": "us-crm",
+   "name": "Salesforce",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 374
+  },
+  {
+   "id": "us-lhx",
+   "name": "L3Harris Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 375
+  },
+  {
+   "id": "jp-hoya",
+   "name": "jp-hoya",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 376
+  },
+  {
+   "id": "de-ohb",
+   "name": "de-ohb",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 377
+  },
+  {
+   "id": "jp-ushio",
+   "name": "Ushio",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 4.0,
+   "rank": 378
+  },
+  {
+   "id": "us-vuzi",
+   "name": "Vuzix",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.96,
+   "rank": 379
+  },
+  {
+   "id": "us-vsts",
+   "name": "Vestis",
+   "src": [
+    "섹터 대표:Diversified Support Services",
+    "알파 산정"
+   ],
+   "alpha": 3.95,
+   "rank": 380
+  },
+  {
+   "id": "us-coo",
+   "name": "Cooper Companies",
+   "src": [
+    "섹터 대표:Health Care Supplies",
+    "알파 산정"
+   ],
+   "alpha": 3.95,
+   "rank": 381
+  },
+  {
+   "id": "us-five",
+   "name": "Five Below",
+   "src": [
+    "섹터 대표:Other Specialty Retail",
+    "알파 산정"
+   ],
+   "alpha": 3.95,
+   "rank": 382
+  },
+  {
+   "id": "us-extr",
+   "name": "Extreme Networks",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.95,
+   "rank": 383
+  },
+  {
+   "id": "us-s",
+   "name": "SentinelOne",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.95,
+   "rank": 384
+  },
+  {
+   "id": "co-ti",
+   "name": "Texas Instruments",
+   "src": [
+    "섹터 대표:Semiconductors",
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 385
+  },
+  {
+   "id": "co-lgcns",
+   "name": "LG CNS",
+   "src": [
+    "섹터 대표:IT Consulting & Other Services",
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 386
+  },
+  {
+   "id": "us-veev",
+   "name": "Veeva Systems",
+   "src": [
+    "섹터 대표:Health Care Technology",
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 387
+  },
+  {
+   "id": "us-kbr",
+   "name": "KBR, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 388
+  },
+  {
+   "id": "us-ida",
+   "name": "IDACORP",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 389
+  },
+  {
+   "id": "us-shls",
+   "name": "Shoals Technologies Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 390
+  },
+  {
+   "id": "us-sedg",
+   "name": "SolarEdge Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 391
+  },
+  {
+   "id": "us-road",
+   "name": "Construction Partners",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 392
+  },
+  {
+   "id": "us-dlr",
+   "name": "DIGITAL REALTY TRUST, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 393
+  },
+  {
+   "id": "fr-thales",
+   "name": "fr-thales",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 394
+  },
+  {
+   "id": "us-ttan",
+   "name": "ServiceTitan",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.9,
+   "rank": 395
+  },
+  {
+   "id": "us-grml",
+   "name": "Greenland Mines",
+   "src": [
+    "섹터 대표:Precious Metals & Minerals",
+    "알파 산정"
+   ],
+   "alpha": 3.88,
+   "rank": 396
+  },
+  {
+   "id": "us-bsp",
+   "name": "us-bsp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.85,
+   "rank": 397
+  },
+  {
+   "id": "us-xifr",
+   "name": "XPLR Infrastructure",
+   "src": [
+    "섹터 대표:Renewable Electricity",
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 398
+  },
+  {
+   "id": "us-carr",
+   "name": "Carrier Global",
+   "src": [
+    "섹터 대표:Building Products",
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 399
+  },
+  {
+   "id": "us-uls",
+   "name": "UL Solutions",
+   "src": [
+    "섹터 대표:Research & Consulting Services",
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 400
+  },
+  {
+   "id": "us-tko",
+   "name": "TKO Group",
+   "src": [
+    "섹터 대표:Movies & Entertainment",
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 401
+  },
+  {
+   "id": "us-swbi",
+   "name": "Smith & Wesson",
+   "src": [
+    "섹터 대표:Leisure Products",
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 402
+  },
+  {
+   "id": "us-pi",
+   "name": "Impinj",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 403
+  },
+  {
+   "id": "us-wolf",
+   "name": "Wolfspeed",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 404
+  },
+  {
+   "id": "us-aten",
+   "name": "A10 Networks",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 405
+  },
+  {
+   "id": "us-tsm",
+   "name": "us-tsm",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 406
+  },
+  {
+   "id": "us-mass",
+   "name": "908 Devices",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 407
+  },
+  {
+   "id": "co-nordicsemi",
+   "name": "Nordic Semiconductor",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 408
+  },
+  {
+   "id": "us-ses",
+   "name": "SES AI",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 409
+  },
+  {
+   "id": "us-csco",
+   "name": "Cisco",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 410
+  },
+  {
+   "id": "us-p",
+   "name": "Everpure",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 411
+  },
+  {
+   "id": "se-saab",
+   "name": "Saab",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 412
+  },
+  {
+   "id": "gb-cohort",
+   "name": "Cohort",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 413
+  },
+  {
+   "id": "fr-safran",
+   "name": "fr-safran",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.8,
+   "rank": 414
+  },
+  {
+   "id": "co-caci",
+   "name": "CACI International",
+   "src": [
+    "섹터 대표:Research & Consulting Services",
+    "알파 산정"
+   ],
+   "alpha": 3.75,
+   "rank": 415
+  },
+  {
+   "id": "us-whd",
+   "name": "Cactus Inc.",
+   "src": [
+    "섹터 대표:Oil & Gas Equipment & Services",
+    "알파 산정"
+   ],
+   "alpha": 3.75,
+   "rank": 416
+  },
+  {
+   "id": "co-tsmc",
+   "name": "TSMC",
+   "src": [
+    "섹터 대표:Semiconductors",
+    "알파 산정"
+   ],
+   "alpha": 3.7,
+   "rank": 417
+  },
+  {
+   "id": "jp-fujitsu",
+   "name": "Fujitsu",
+   "src": [
+    "섹터 대표:IT Consulting & Other Services",
+    "알파 산정"
+   ],
+   "alpha": 3.7,
+   "rank": 418
+  },
+  {
+   "id": "co-eaton",
+   "name": "Eaton",
+   "src": [
+    "섹터 대표:Electrical Components & Equipment",
+    "알파 산정"
+   ],
+   "alpha": 3.7,
+   "rank": 419
+  },
+  {
+   "id": "co-shinetsu",
+   "name": "Shin-Etsu Chemical",
+   "src": [
+    "섹터 대표:Specialty Chemicals",
+    "알파 산정"
+   ],
+   "alpha": 3.7,
+   "rank": 420
+  },
+  {
+   "id": "us-cveo",
+   "name": "Civeo",
+   "src": [
+    "섹터 대표:Diversified Support Services",
+    "알파 산정"
+   ],
+   "alpha": 3.7,
+   "rank": 421
+  },
+  {
+   "id": "us-hov",
+   "name": "Hovnanian",
+   "src": [
+    "섹터 대표:Homebuilding",
+    "알파 산정"
+   ],
+   "alpha": 3.7,
+   "rank": 422
+  },
+  {
+   "id": "us-sldp",
+   "name": "Solid Power",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.7,
+   "rank": 423
+  },
+  {
+   "id": "us-indv",
+   "name": "Indivior Pharmaceuticals, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.7,
+   "rank": 424
+  },
+  {
+   "id": "co-thales",
+   "name": "Thales",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.7,
+   "rank": 425
+  },
+  {
+   "id": "us-lth",
+   "name": "Life Time Group Holdings",
+   "src": [
+    "섹터 대표:Leisure Facilities",
+    "알파 산정"
+   ],
+   "alpha": 3.69,
+   "rank": 426
+  },
+  {
+   "id": "co-qualcomm",
+   "name": "Qualcomm",
+   "src": [
+    "섹터 대표:Semiconductors",
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 427
+  },
+  {
+   "id": "us-erii",
+   "name": "Energy Recovery",
+   "src": [
+    "섹터 대표:Industrial Machinery & Supplies & Components",
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 428
+  },
+  {
+   "id": "us-bur",
+   "name": "Burford Capital",
+   "src": [
+    "섹터 대표:Specialized Finance",
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 429
+  },
+  {
+   "id": "us-syna",
+   "name": "Synaptics",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 430
+  },
+  {
+   "id": "us-repx",
+   "name": "Riley Exploration Permian, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 431
+  },
+  {
+   "id": "us-pgen",
+   "name": "PRECIGEN, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 432
+  },
+  {
+   "id": "us-frd",
+   "name": "FRIEDMAN INDUSTRIES INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 433
+  },
+  {
+   "id": "us-novt",
+   "name": "Novanta",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 434
+  },
+  {
+   "id": "co-mhi",
+   "name": "Mitsubishi Heavy Industries",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 435
+  },
+  {
+   "id": "co-safran",
+   "name": "Safran",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 436
+  },
+  {
+   "id": "us-onen",
+   "name": "ONE Nuclear Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.6,
+   "rank": 437
+  },
+  {
+   "id": "us-pvh",
+   "name": "PVH",
+   "src": [
+    "섹터 대표:Apparel, Accessories & Luxury Goods",
+    "알파 산정"
+   ],
+   "alpha": 3.59,
+   "rank": 438
+  },
+  {
+   "id": "us-dg",
+   "name": "Dollar General",
+   "src": [
+    "섹터 대표:Consumer Staples Merchandise Retail",
+    "알파 산정"
+   ],
+   "alpha": 3.56,
+   "rank": 439
+  },
+  {
+   "id": "co-alphabet",
+   "name": "Alphabet",
+   "src": [
+    "섹터 대표:Interactive Media & Services",
+    "알파 산정"
+   ],
+   "alpha": 3.55,
+   "rank": 440
+  },
+  {
+   "id": "us-spcx",
+   "name": "SPACE EXPLORATION TECHNOLOGIES CORP",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.55,
+   "rank": 441
+  },
+  {
+   "id": "us-box",
+   "name": "Box",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.55,
+   "rank": 442
+  },
+  {
+   "id": "us-cwen",
+   "name": "Clearway Energy",
+   "src": [
+    "섹터 대표:Renewable Electricity",
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 443
+  },
+  {
+   "id": "us-fele",
+   "name": "Franklin Electric",
+   "src": [
+    "섹터 대표:Industrial Machinery & Supplies & Components",
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 444
+  },
+  {
+   "id": "us-vsec",
+   "name": "VSE Corp",
+   "src": [
+    "섹터 대표:Aerospace & Defense",
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 445
+  },
+  {
+   "id": "us-irdm",
+   "name": "Iridium Communications",
+   "src": [
+    "섹터 대표:Alternative Carriers",
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 446
+  },
+  {
+   "id": "us-aeo",
+   "name": "American Eagle Outfitters",
+   "src": [
+    "섹터 대표:Apparel Retail",
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 447
+  },
+  {
+   "id": "us-atyr",
+   "name": "aTyr Pharma",
+   "src": [
+    "섹터 대표:Biotechnology",
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 448
+  },
+  {
+   "id": "us-bkh",
+   "name": "Black Hills Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 449
+  },
+  {
+   "id": "us-evrg",
+   "name": "Evergy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 450
+  },
+  {
+   "id": "us-ens",
+   "name": "EnerSys",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 451
+  },
+  {
+   "id": "us-acm",
+   "name": "AECOM",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 452
+  },
+  {
+   "id": "us-okta",
+   "name": "Okta",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 453
+  },
+  {
+   "id": "us-cang",
+   "name": "Cango",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 454
+  },
+  {
+   "id": "eu-airbus",
+   "name": "eu-airbus",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 455
+  },
+  {
+   "id": "us-lmt",
+   "name": "us-lmt",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.5,
+   "rank": 456
+  },
+  {
+   "id": "us-d",
+   "name": "Dominion Energy",
+   "src": [
+    "섹터 대표:Multi-Utilities",
+    "알파 산정"
+   ],
+   "alpha": 3.45,
+   "rank": 457
+  },
+  {
+   "id": "us-lii",
+   "name": "Lennox International",
+   "src": [
+    "섹터 대표:Building Products",
+    "알파 산정"
+   ],
+   "alpha": 3.45,
+   "rank": 458
+  },
+  {
+   "id": "us-m",
+   "name": "Macy's",
+   "src": [
+    "섹터 대표:Broadline Retail",
+    "알파 산정"
+   ],
+   "alpha": 3.45,
+   "rank": 459
+  },
+  {
+   "id": "us-nov",
+   "name": "NOV Inc.",
+   "src": [
+    "섹터 대표:Oil & Gas Equipment & Services",
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 460
+  },
+  {
+   "id": "us-sig",
+   "name": "Signet Jewelers",
+   "src": [
+    "섹터 대표:Other Specialty Retail",
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 461
+  },
+  {
+   "id": "us-wkhs",
+   "name": "Workhorse Group",
+   "src": [
+    "섹터 대표:Automobile Manufacturers",
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 462
+  },
+  {
+   "id": "us-srfm",
+   "name": "Surf Air Mobility",
+   "src": [
+    "섹터 대표:Passenger Airlines",
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 463
+  },
+  {
+   "id": "us-arry",
+   "name": "Array Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 464
+  },
+  {
+   "id": "us-insw",
+   "name": "International Seaways, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 465
+  },
+  {
+   "id": "us-lpg",
+   "name": "DORIAN LPG LTD.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 466
+  },
+  {
+   "id": "us-bkti",
+   "name": "BK Technologies Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 467
+  },
+  {
+   "id": "co-hexagon",
+   "name": "Hexagon",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 468
+  },
+  {
+   "id": "us-ntap",
+   "name": "NetApp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.4,
+   "rank": 469
+  },
+  {
+   "id": "us-axp",
+   "name": "American Express",
+   "src": [
+    "섹터 대표:Consumer Finance",
+    "알파 산정"
+   ],
+   "alpha": 3.39,
+   "rank": 470
+  },
+  {
+   "id": "us-trex",
+   "name": "Trex",
+   "src": [
+    "섹터 대표:Building Products",
+    "알파 산정"
+   ],
+   "alpha": 3.38,
+   "rank": 471
+  },
+  {
+   "id": "co-ibm",
+   "name": "IBM",
+   "src": [
+    "섹터 대표:IT Consulting & Other Services",
+    "알파 산정"
+   ],
+   "alpha": 3.35,
+   "rank": 472
+  },
+  {
+   "id": "us-ndsn",
+   "name": "Nordson",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.35,
+   "rank": 473
+  },
+  {
+   "id": "us-kr",
+   "name": "Kroger",
+   "src": [
+    "섹터 대표:Food Retail",
+    "알파 산정"
+   ],
+   "alpha": 3.33,
+   "rank": 474
+  },
+  {
+   "id": "co-rollsroyce",
+   "name": "Rolls-Royce",
+   "src": [
+    "섹터 대표:Industrial Machinery & Supplies & Components",
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 475
+  },
+  {
+   "id": "co-equinix",
+   "name": "Equinix",
+   "src": [
+    "섹터 대표:Data Center REITs",
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 476
+  },
+  {
+   "id": "us-cvs",
+   "name": "CVS Health",
+   "src": [
+    "섹터 대표:Health Care Services",
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 477
+  },
+  {
+   "id": "us-hqy",
+   "name": "HealthEquity",
+   "src": [
+    "섹터 대표:Managed Health Care",
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 478
+  },
+  {
+   "id": "us-por",
+   "name": "Portland General Electric",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 479
+  },
+  {
+   "id": "us-swks",
+   "name": "Skyworks Solutions",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 480
+  },
+  {
+   "id": "us-ava",
+   "name": "Avista Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 481
+  },
+  {
+   "id": "us-hcat",
+   "name": "Health Catalyst, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 482
+  },
+  {
+   "id": "us-sana",
+   "name": "Sana Biotechnology, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 483
+  },
+  {
+   "id": "us-rei",
+   "name": "RING ENERGY, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 484
+  },
+  {
+   "id": "us-jynt",
+   "name": "JOINT Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 485
+  },
+  {
+   "id": "us-skin",
+   "name": "SkinHealth Systems Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 486
+  },
+  {
+   "id": "us-ww",
+   "name": "WW INTERNATIONAL, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 487
+  },
+  {
+   "id": "us-bcyc",
+   "name": "BICYCLE THERAPEUTICS PLC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 488
+  },
+  {
+   "id": "us-evc",
+   "name": "ENTRAVISION COMMUNICATIONS CORP",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 489
+  },
+  {
+   "id": "us-boom",
+   "name": "DMC Global Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 490
+  },
+  {
+   "id": "us-prta",
+   "name": "PROTHENA CORP PUBLIC LTD CO",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 491
+  },
+  {
+   "id": "co-bae",
+   "name": "BAE Systems",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 492
+  },
+  {
+   "id": "gb-babcock",
+   "name": "Babcock International",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 493
+  },
+  {
+   "id": "us-gd",
+   "name": "us-gd",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.3,
+   "rank": 494
+  },
+  {
+   "id": "us-j",
+   "name": "Jacobs Solutions",
+   "src": [
+    "섹터 대표:Research & Consulting Services",
+    "알파 산정"
+   ],
+   "alpha": 3.29,
+   "rank": 495
+  },
+  {
+   "id": "co-snowflake",
+   "name": "Snowflake",
+   "src": [
+    "섹터 대표:Internet Services & Infrastructure",
+    "알파 산정"
+   ],
+   "alpha": 3.2,
+   "rank": 496
+  },
+  {
+   "id": "co-meta",
+   "name": "Meta",
+   "src": [
+    "섹터 대표:Interactive Media & Services",
+    "알파 산정"
+   ],
+   "alpha": 3.2,
+   "rank": 497
+  },
+  {
+   "id": "co-alfalaval",
+   "name": "Alfa Laval",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.2,
+   "rank": 498
+  },
+  {
+   "id": "us-pbf",
+   "name": "PBF Energy Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.2,
+   "rank": 499
+  },
+  {
+   "id": "co-airbus",
+   "name": "Airbus",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.2,
+   "rank": 500
+  },
+  {
+   "id": "co-renk",
+   "name": "Renk",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.2,
+   "rank": 501
+  },
+  {
+   "id": "co-rheinmetall",
+   "name": "Rheinmetall",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.2,
+   "rank": 502
+  },
+  {
+   "id": "us-wwd",
+   "name": "Woodward",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.2,
+   "rank": 503
+  },
+  {
+   "id": "co-samsungsds",
+   "name": "삼성SDS",
+   "src": [
+    "섹터 대표:IT Consulting & Other Services",
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 504
+  },
+  {
+   "id": "co-nextera",
+   "name": "NextEra Energy",
+   "src": [
+    "섹터 대표:Electric Utilities",
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 505
+  },
+  {
+   "id": "us-aep",
+   "name": "American Electric Power",
+   "src": [
+    "섹터 대표:Electric Utilities",
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 506
+  },
+  {
+   "id": "co-siemens",
+   "name": "Siemens",
+   "src": [
+    "섹터 대표:Industrial Conglomerates",
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 507
+  },
+  {
+   "id": "us-ttek",
+   "name": "Tetra Tech",
+   "src": [
+    "섹터 대표:Environmental & Facilities Services",
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 508
+  },
+  {
+   "id": "us-fe",
+   "name": "FirstEnergy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 509
+  },
+  {
+   "id": "us-fet",
+   "name": "FORUM ENERGY TECHNOLOGIES, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 510
+  },
+  {
+   "id": "jp-takaratomy",
+   "name": "Takara Tomy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 511
+  },
+  {
+   "id": "us-pnw",
+   "name": "Pinnacle West Capital",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 512
+  },
+  {
+   "id": "us-crus",
+   "name": "Cirrus Logic",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 513
+  },
+  {
+   "id": "us-lyts",
+   "name": "LSI Industries",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 514
+  },
+  {
+   "id": "us-mbi",
+   "name": "MBIA INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 515
+  },
+  {
+   "id": "us-cold",
+   "name": "AMERICOLD REALTY TRUST",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 516
+  },
+  {
+   "id": "us-tbi",
+   "name": "TrueBlue, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 517
+  },
+  {
+   "id": "us-aiot",
+   "name": "Powerfleet, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 518
+  },
+  {
+   "id": "us-asan",
+   "name": "Asana",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 519
+  },
+  {
+   "id": "us-saic",
+   "name": "SAIC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.1,
+   "rank": 520
+  },
+  {
+   "id": "us-dci",
+   "name": "Donaldson",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.07,
+   "rank": 521
+  },
+  {
+   "id": "us-wec",
+   "name": "WEC Energy Group",
+   "src": [
+    "섹터 대표:Multi-Utilities",
+    "알파 산정"
+   ],
+   "alpha": 3.05,
+   "rank": 522
+  },
+  {
+   "id": "us-ni",
+   "name": "NiSource",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.05,
+   "rank": 523
+  },
+  {
+   "id": "us-oge",
+   "name": "OGE Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.05,
+   "rank": 524
+  },
+  {
+   "id": "us-cms",
+   "name": "CMS Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.05,
+   "rank": 525
+  },
+  {
+   "id": "us-so",
+   "name": "Southern Company",
+   "src": [
+    "섹터 대표:Electric Utilities",
+    "알파 산정"
+   ],
+   "alpha": 3.0,
+   "rank": 526
+  },
+  {
+   "id": "us-duk",
+   "name": "Duke Energy",
+   "src": [
+    "섹터 대표:Electric Utilities",
+    "알파 산정"
+   ],
+   "alpha": 3.0,
+   "rank": 527
+  },
+  {
+   "id": "us-brkr",
+   "name": "Bruker Corp",
+   "src": [
+    "섹터 대표:Life Sciences Tools & Services",
+    "알파 산정"
+   ],
+   "alpha": 3.0,
+   "rank": 528
+  },
+  {
+   "id": "co-adyen",
+   "name": "Adyen",
+   "src": [
+    "섹터 대표:Transaction & Payment Processing Services",
+    "알파 산정"
+   ],
+   "alpha": 3.0,
+   "rank": 529
+  },
+  {
+   "id": "us-nwe",
+   "name": "NorthWestern Energy Group",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.0,
+   "rank": 530
+  },
+  {
+   "id": "co-qinetiq",
+   "name": "QinetiQ",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.0,
+   "rank": 531
+  },
+  {
+   "id": "co-saab",
+   "name": "Saab",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.0,
+   "rank": 532
+  },
+  {
+   "id": "us-neon",
+   "name": "Neonode",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.0,
+   "rank": 533
+  },
+  {
+   "id": "us-bx",
+   "name": "us-bx",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 3.0,
+   "rank": 534
+  },
+  {
+   "id": "us-cnp",
+   "name": "CenterPoint Energy",
+   "src": [
+    "섹터 대표:Multi-Utilities",
+    "알파 산정"
+   ],
+   "alpha": 2.95,
+   "rank": 535
+  },
+  {
+   "id": "us-jnj",
+   "name": "Johnson & Johnson",
+   "src": [
+    "섹터 대표:Pharmaceuticals",
+    "알파 산정"
+   ],
+   "alpha": 2.95,
+   "rank": 536
+  },
+  {
+   "id": "us-logi",
+   "name": "Logitech",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.95,
+   "rank": 537
+  },
+  {
+   "id": "us-a",
+   "name": "Agilent Technologies",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.93,
+   "rank": 538
+  },
+  {
+   "id": "us-wat",
+   "name": "Waters",
+   "src": [
+    "섹터 대표:Life Sciences Tools & Services",
+    "알파 산정"
+   ],
+   "alpha": 2.9,
+   "rank": 539
+  },
+  {
+   "id": "co-amazon",
+   "name": "Amazon",
+   "src": [
+    "섹터 대표:Broadline Retail",
+    "알파 산정"
+   ],
+   "alpha": 2.9,
+   "rank": 540
+  },
+  {
+   "id": "us-invx",
+   "name": "Innovex International, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.9,
+   "rank": 541
+  },
+  {
+   "id": "us-floc",
+   "name": "Flowco Holdings Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.9,
+   "rank": 542
+  },
+  {
+   "id": "us-fwona",
+   "name": "us-fwona",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.9,
+   "rank": 543
+  },
+  {
+   "id": "us-docu",
+   "name": "DocuSign",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.9,
+   "rank": 544
+  },
+  {
+   "id": "us-crl",
+   "name": "Charles River Laboratories",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.89,
+   "rank": 545
+  },
+  {
+   "id": "us-cbrl",
+   "name": "Cracker Barrel",
+   "src": [
+    "섹터 대표:Restaurants",
+    "알파 산정"
+   ],
+   "alpha": 2.85,
+   "rank": 546
+  },
+  {
+   "id": "us-azta",
+   "name": "Azenta, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.85,
+   "rank": 547
+  },
+  {
+   "id": "us-cpay",
+   "name": "Corpay",
+   "src": [
+    "섹터 대표:Transaction & Payment Processing Services",
+    "알파 산정"
+   ],
+   "alpha": 2.84,
+   "rank": 548
+  },
+  {
+   "id": "us-msi",
+   "name": "Motorola Solutions",
+   "src": [
+    "섹터 대표:Communications Equipment",
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 549
+  },
+  {
+   "id": "us-ke",
+   "name": "Kimball Electronics",
+   "src": [
+    "섹터 대표:Electronic Manufacturing Services",
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 550
+  },
+  {
+   "id": "us-ftnt",
+   "name": "Fortinet",
+   "src": [
+    "섹터 대표:Systems Software",
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 551
+  },
+  {
+   "id": "us-nwl",
+   "name": "Newell Brands",
+   "src": [
+    "섹터 대표:Housewares & Specialties",
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 552
+  },
+  {
+   "id": "us-smmt",
+   "name": "Summit Therapeutics",
+   "src": [
+    "섹터 대표:Biotechnology",
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 553
+  },
+  {
+   "id": "us-ottr",
+   "name": "Otter Tail Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 554
+  },
+  {
+   "id": "us-crsr",
+   "name": "Corsair Gaming",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 555
+  },
+  {
+   "id": "us-purr",
+   "name": "Hyperliquid Strategies Inc",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 556
+  },
+  {
+   "id": "us-qtrx",
+   "name": "Quanterix Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 557
+  },
+  {
+   "id": "us-mvst",
+   "name": "Microvast Holdings",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 558
+  },
+  {
+   "id": "co-stmicro",
+   "name": "STMicroelectronics",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 559
+  },
+  {
+   "id": "jp-9104",
+   "name": "jp-9104",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 560
+  },
+  {
+   "id": "jp-kyocera",
+   "name": "jp-kyocera",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 561
+  },
+  {
+   "id": "us-bfa",
+   "name": "Brown-Forman",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.8,
+   "rank": 562
+  },
+  {
+   "id": "us-txnm",
+   "name": "TXNM Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.75,
+   "rank": 563
+  },
+  {
+   "id": "us-ed",
+   "name": "Consolidated Edison",
+   "src": [
+    "섹터 대표:Multi-Utilities",
+    "알파 산정"
+   ],
+   "alpha": 2.7,
+   "rank": 564
+  },
+  {
+   "id": "us-xom",
+   "name": "ExxonMobil",
+   "src": [
+    "섹터 대표:Integrated Oil & Gas",
+    "알파 산정"
+   ],
+   "alpha": 2.7,
+   "rank": 565
+  },
+  {
+   "id": "us-ilmn",
+   "name": "ILLUMINA, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.7,
+   "rank": 566
+  },
+  {
+   "id": "us-rvty",
+   "name": "REVVITY, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.7,
+   "rank": 567
+  },
+  {
+   "id": "us-pacb",
+   "name": "PacBio",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.7,
+   "rank": 568
+  },
+  {
+   "id": "us-gne",
+   "name": "Genie Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.7,
+   "rank": 569
+  },
+  {
+   "id": "co-dassaultsys",
+   "name": "Dassault Systemes",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.7,
+   "rank": 570
+  },
+  {
+   "id": "us-avtr",
+   "name": "Avantor",
+   "src": [
+    "섹터 대표:Life Sciences Tools & Services",
+    "알파 산정"
+   ],
+   "alpha": 2.65,
+   "rank": 571
+  },
+  {
+   "id": "us-ctkb",
+   "name": "Cytek Biosciences",
+   "src": [
+    "섹터 대표:Life Sciences Tools & Services",
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 572
+  },
+  {
+   "id": "us-xel",
+   "name": "XCEL ENERGY INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 573
+  },
+  {
+   "id": "us-vlto",
+   "name": "Veralto Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 574
+  },
+  {
+   "id": "us-eix",
+   "name": "EDISON INTERNATIONAL",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 575
+  },
+  {
+   "id": "us-gkos",
+   "name": "GLAUKOS Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 576
+  },
+  {
+   "id": "us-bio",
+   "name": "BIO-RAD LABORATORIES, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 577
+  },
+  {
+   "id": "us-lope",
+   "name": "Grand Canyon Education, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 578
+  },
+  {
+   "id": "jp-8031",
+   "name": "jp-8031",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 579
+  },
+  {
+   "id": "jp-8001",
+   "name": "jp-8001",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 580
+  },
+  {
+   "id": "jp-8002",
+   "name": "jp-8002",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 581
+  },
+  {
+   "id": "jp-8058",
+   "name": "jp-8058",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 582
+  },
+  {
+   "id": "jp-8309",
+   "name": "jp-8309",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.6,
+   "rank": 583
+  },
+  {
+   "id": "us-ntgr",
+   "name": "NETGEAR",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.5,
+   "rank": 584
+  },
+  {
+   "id": "co-microsoft",
+   "name": "Microsoft",
+   "src": [
+    "섹터 대표:Systems Software",
+    "알파 산정"
+   ],
+   "alpha": 2.4,
+   "rank": 585
+  },
+  {
+   "id": "us-fwonk",
+   "name": "Formula One Group",
+   "src": [
+    "섹터 대표:Movies & Entertainment",
+    "알파 산정"
+   ],
+   "alpha": 2.4,
+   "rank": 586
+  },
+  {
+   "id": "us-txg",
+   "name": "10x Genomics, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.4,
+   "rank": 587
+  },
+  {
+   "id": "us-tbch",
+   "name": "Turtle Beach",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.4,
+   "rank": 588
+  },
+  {
+   "id": "co-sap",
+   "name": "SAP",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.4,
+   "rank": 589
+  },
+  {
+   "id": "us-panw",
+   "name": "Palo Alto Networks",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.4,
+   "rank": 590
+  },
+  {
+   "id": "co-apple",
+   "name": "Apple",
+   "src": [
+    "섹터 대표:Technology Hardware, Storage & Peripherals",
+    "알파 산정"
+   ],
+   "alpha": 2.3,
+   "rank": 591
+  },
+  {
+   "id": "us-hrl",
+   "name": "Hormel Foods",
+   "src": [
+    "섹터 대표:Packaged Foods & Meats",
+    "알파 산정"
+   ],
+   "alpha": 2.3,
+   "rank": 592
+  },
+  {
+   "id": "us-rgco",
+   "name": "RGC Resources",
+   "src": [
+    "섹터 대표:Gas Utilities",
+    "알파 산정"
+   ],
+   "alpha": 2.3,
+   "rank": 593
+  },
+  {
+   "id": "us-almr",
+   "name": "Alamar Biosciences, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.3,
+   "rank": 594
+  },
+  {
+   "id": "us-amc",
+   "name": "AMC ENTERTAINMENT HOLDINGS, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.3,
+   "rank": 595
+  },
+  {
+   "id": "us-es",
+   "name": "Eversource Energy",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.3,
+   "rank": 596
+  },
+  {
+   "id": "us-mtd",
+   "name": "Mettler-Toledo",
+   "src": [
+    "섹터 대표:Life Sciences Tools & Services",
+    "알파 산정"
+   ],
+   "alpha": 2.23,
+   "rank": 597
+  },
+  {
+   "id": "us-vrex",
+   "name": "Varex Imaging",
+   "src": [
+    "섹터 대표:Health Care Equipment",
+    "알파 산정"
+   ],
+   "alpha": 2.2,
+   "rank": 598
+  },
+  {
+   "id": "jp-8306",
+   "name": "jp-8306",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.2,
+   "rank": 599
+  },
+  {
+   "id": "us-cosm",
+   "name": "Cosmos Health",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.2,
+   "rank": 600
+  },
+  {
+   "id": "us-v",
+   "name": "Visa",
+   "src": [
+    "섹터 대표:Transaction & Payment Processing Services",
+    "알파 산정"
+   ],
+   "alpha": 2.1,
+   "rank": 601
+  },
+  {
+   "id": "us-ma",
+   "name": "Mastercard",
+   "src": [
+    "섹터 대표:Transaction & Payment Processing Services",
+    "알파 산정"
+   ],
+   "alpha": 2.1,
+   "rank": 602
+  },
+  {
+   "id": "us-pypl",
+   "name": "PayPal",
+   "src": [
+    "섹터 대표:Transaction & Payment Processing Services",
+    "알파 산정"
+   ],
+   "alpha": 2.1,
+   "rank": 603
+  },
+  {
+   "id": "us-omcl",
+   "name": "OMNICELL, INC.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.1,
+   "rank": 604
+  },
+  {
+   "id": "us-kdp",
+   "name": "Keurig Dr Pepper Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.1,
+   "rank": 605
+  },
+  {
+   "id": "us-crct",
+   "name": "Cricut, Inc.",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.1,
+   "rank": 606
+  },
+  {
+   "id": "us-trns",
+   "name": "TRANSCAT INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.1,
+   "rank": 607
+  },
+  {
+   "id": "us-hmh",
+   "name": "HMH Holding Inc",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.1,
+   "rank": 608
+  },
+  {
+   "id": "us-he",
+   "name": "HAWAIIAN ELECTRIC INDUSTRIES INC",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.1,
+   "rank": 609
+  },
+  {
+   "id": "co-palantir",
+   "name": "Palantir",
+   "src": [
+    "섹터 대표:Application Software",
+    "알파 산정"
+   ],
+   "alpha": 2.0,
+   "rank": 610
+  },
+  {
+   "id": "us-dtb",
+   "name": "DTE Energy",
+   "src": [
+    "섹터 대표:Multi-Utilities",
+    "알파 산정"
+   ],
+   "alpha": 2.0,
+   "rank": 611
+  },
+  {
+   "id": "us-aee",
+   "name": "Ameren",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.0,
+   "rank": 612
+  },
+  {
+   "id": "us-ppl",
+   "name": "PPL Corp",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.0,
+   "rank": 613
+  },
+  {
+   "id": "co-dassaultav",
+   "name": "Dassault Aviation",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 2.0,
+   "rank": 614
+  },
+  {
+   "id": "jp-9101",
+   "name": "jp-9101",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 1.9,
+   "rank": 615
+  },
+  {
+   "id": "us-zs",
+   "name": "Zscaler",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 1.7,
+   "rank": 616
+  },
+  {
+   "id": "us-cost",
+   "name": "us-cost",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 1.5,
+   "rank": 617
+  },
+  {
+   "id": "us-slab",
+   "name": "Silicon Labs",
+   "src": [
+    "알파 산정"
+   ],
+   "alpha": 1.4,
+   "rank": 618
+  },
+  {
+   "id": "us-hhs",
+   "name": "Harte Hanks",
+   "src": [
+    "섹터 대표:Advertising",
+    "알파 산정"
+   ],
+   "alpha": 1.1,
+   "rank": 619
+  },
+  {
+   "id": "co-lselectric",
+   "name": "010120",
+   "src": [
+    "섹터 대표:Electrical Components & Equipment"
+   ],
+   "alpha": null,
+   "rank": 620
+  },
+  {
+   "id": "co-lge",
+   "name": "066570",
+   "src": [
+    "섹터 대표:Consumer Electronics"
+   ],
+   "alpha": null,
+   "rank": 621
+  },
+  {
+   "id": "us-bbci",
+   "name": "Bradbury Capital Inc.",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 622
+  },
+  {
+   "id": "us-pdyn",
+   "name": "Palladyne AI Corp.",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 623
+  },
+  {
+   "id": "us-lyv",
+   "name": "Live Nation Entertainment",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 624
+  },
+  {
+   "id": "us-ati",
+   "name": "ATI Inc.",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 625
+  },
+  {
+   "id": "gb-chemring",
+   "name": "Chemring Group",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 626
+  },
+  {
+   "id": "us-vsat",
+   "name": "Viasat",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 627
+  },
+  {
+   "id": "us-npo",
+   "name": "Enpro",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 628
+  },
+  {
+   "id": "us-onto",
+   "name": "Onto Innovation",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 629
+  },
+  {
+   "id": "us-camt",
+   "name": "Camtek",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 630
+  },
+  {
+   "id": "us-hwm",
+   "name": "Howmet Aerospace",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 631
+  },
+  {
+   "id": "us-krmn",
+   "name": "Karman Space & Defense",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 632
+  },
+  {
+   "id": "us-mda",
+   "name": "MDA Space",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 633
+  },
+  {
+   "id": "us-rbc",
+   "name": "RBC Bearings",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 634
+  },
+  {
+   "id": "gb-bae",
+   "name": "BAE Systems",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 635
+  },
+  {
+   "id": "us-rcat",
+   "name": "Red Cat Holdings",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 636
+  },
+  {
+   "id": "jp-khi",
+   "name": "Kawasaki Heavy Industries",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 637
+  },
+  {
+   "id": "us-sphr",
+   "name": "Sphere Entertainment",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 638
+  },
+  {
+   "id": "us-pl",
+   "name": "Planet Labs",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 639
+  },
+  {
+   "id": "us-nvmi",
+   "name": "Nova",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 640
+  },
+  {
+   "id": "us-uuuu",
+   "name": "Energy Fuels",
+   "src": [
+    "신규 발굴"
+   ],
+   "alpha": null,
+   "rank": 641
+  }
+ ]
+}

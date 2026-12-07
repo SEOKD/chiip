@@ -55,6 +55,11 @@ def extra_focus():
         except ImportError:
             from radar import industry_follow
             s |= industry_follow.follow_ids()
+        try:   # 핵심 팔로우 — 발굴 종목·섹터 대표·대형·알파 산정 종목 전부(2026-12-07 마스터 지시, radar/core_follow.py)
+            import core_follow
+        except ImportError:
+            from radar import core_follow
+        s |= core_follow.follow_ids()
         s |= common.watch_theme_ids()   # 원자력·위성 밸류체인(config/discovery.yaml watch 테마, 2026-10-31 마스터 지시)
         p = common.ROOT / "knowledge" / "models" / "alpha" / "latest.json"
         if p.exists():
@@ -84,6 +89,11 @@ def watch_ids():
         except ImportError:
             from radar import industry_follow
         ids |= industry_follow.follow_ids()
+        try:
+            import core_follow
+        except ImportError:
+            from radar import core_follow
+        ids |= core_follow.follow_ids()
         _CACHE["watch"] = ids
     return _CACHE["watch"]
 
