@@ -88,7 +88,7 @@ CHANNEL_ALERTS = common.ROOT / "knowledge" / "models" / "discovery" / "channel_a
 def _spot_due(rdm):
     """현물가 보고는 종류별(dram·nand)로 due가 들어 있다 — 회차를 여는 조건에 빠져 DRAM 11-30·12-07 보고가 일주일 동안 나가지 않았다
     (2026-12-07 마스터 지적 "DRAMeXchange가 … 12월 7일에도 업데이트됐다. 그런데 왜 … 안 보내는가?")"""
-    return isinstance(rdm, dict) and any(isinstance(v, dict) and v.get("due") for v in rdm.values())
+    return isinstance(rdm, dict) and any(isinstance(v, dict) and k in ("dram", "nand") and v.get("due") for k, v in rdm.items())
 
 def sector_hit(it):
     """AI 밸류체인 밖 섹터 지도 종목의 1차 사건 → 섹터 id, 아니면 None (2026-11-13 종목 범위 확대 1단계, config/sector_map.yaml pulse, ADR-025).

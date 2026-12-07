@@ -220,12 +220,25 @@ def status():
         memory_spot.update()
     except Exception:
         pass
-    try:
-        import dx_spot
-        import trendforce_spot
-        trendforce_spot.merge(dx_spot.live(common.http_get(dx_spot.URL, timeout=40).decode("utf-8", "ignore")))   # Session Average 변화 = 갱신, 날짜는 오늘(2026-12-07 마스터 지시)   # DRAMeXchange 첫 화면 표 저장만(dx_spot 발송 상태는 건드리지 않는다)
-    except Exception:
-        pass
+    # DRAMeXchange 첫 화면은 Pulse 회차마다 본다. 월요일 13시(KST) 이후는 주간 갱신 구간 — 실패하면 한 번 더 시도하고 결과를 남긴다
+    # (2026-12-07 마스터 지시 "매주 월요일 오후 1시 이후 업데이트되니까 매주 월요일 13시 이후 도는 Pulse에는 반드시 https://www.dramexchange.com/ 사이트를 보고
+    #  수치가 업데이트되면 그래프를 그려 제공하도록 하라"). 갱신 판정은 Session Average 값 변화, 날짜는 오늘(dx_spot.live)
+    now = common.now_kst()
+    monday = now.weekday() == 0 and now.hour >= 13
+    dx_err = None
+    for attempt in range(2 if monday else 1):
+        try:
+            import dx_spot
+            import trendforce_spot
+            trendforce_spot.merge(dx_spot.live(common.http_get(dx_spot.URL, timeout=40).decode("utf-8", "ignore")))
+            dx_err = None
+            break
+        except Exception as e:
+            dx_err = f"{type(e).__name__}: {str(e)[:80]}"
+            if attempt == 0 and monday:
+                import time
+                time.sleep(5)
+    common.record_health("dx-spot-pulse", dx_err is None, dx_err)
     try:
         import rdimm_spot
         rdimm_spot.tf_update()
@@ -244,6 +257,7 @@ def status():
             out[kind] = {"due": True, "png": str(png), "summary": summ, "updated": [SPEC[kind]["src_up"] if n == "tf" else SPEC[kind]["src_dn"] for n in upd]}
         except (Exception, SystemExit) as e:
             out[kind] = {"due": False, "error": f"{type(e).__name__}: {str(e)[:120]}"}
+    out["dx_check"] = {"at": now.isoformat(timespec="minutes"), "monday_window": monday, "error": dx_err}
     return out
 
 
