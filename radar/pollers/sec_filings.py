@@ -13,9 +13,13 @@ from . import common, gate
 SOURCE_ID = "src-sec-filings"
 SUB = "https://data.sec.gov/submissions/CIK{cik:0>10}.json"
 LOOKUP = "https://efts.sec.gov/LATEST/search-index"
-FORMS = {"8-K", "8-K/A", "10-Q", "10-K", "6-K", "6-K/A", "20-F", "S-1", "S-1/A", "F-1", "F-1/A", "424B4", "DEF 14A", "SC 13D", "SCHEDULE 13D", "425"}   # SCHEDULE 13D = EDGAR 새 서식명(2026-11-04 점검: SK하이닉스 13D 누락)
+FORMS = {"8-K", "8-K/A", "10-Q", "10-K", "6-K", "6-K/A", "20-F", "S-1", "S-1/A", "F-1", "F-1/A", "424B4", "DEF 14A", "SC 13D", "SCHEDULE 13D", "425",
+         # 자금 조달(증자·전환사채·자동 일괄신고) — 2026-12-07 마스터 지적 "코어위브에 S-3ASR·예비 투자설명서 보충이 올라왔는데 왜 바로 팔로업하지 못했는가" (424B4만 있었다)
+         "S-3", "S-3/A", "S-3ASR", "F-3", "F-3/A", "F-3ASR", "424B1", "424B2", "424B3", "424B5", "424B7", "FWP"}   # SCHEDULE 13D = EDGAR 새 서식명(2026-11-04 점검: SK하이닉스 13D 누락)
 ITEM_LABEL = {"2.02": "실적", "1.01": "중요 계약", "1.02": "계약 해지", "2.01": "인수·처분", "2.05": "구조조정",
               "2.06": "손상", "5.02": "임원 변동", "7.01": "IR 자료", "8.01": "기타 중요 사항", "3.02": "증권 발행"}
+FINANCING = {"S-3": "일괄신고", "S-3/A": "일괄신고", "S-3ASR": "자동 일괄신고", "F-3": "일괄신고", "F-3/A": "일괄신고", "F-3ASR": "자동 일괄신고",
+             "424B1": "투자설명서", "424B2": "투자설명서 보충", "424B3": "투자설명서 보충", "424B5": "투자설명서 보충(증자·채권)", "424B7": "투자설명서 보충(매도 주주)", "FWP": "자유 서식 설명서"}
 DOC_TYPE = {"S-1": "공시", "F-1": "공시", "424B4": "공시", "8-K": "공시", "10-Q": "실적", "10-K": "실적", "6-K": "공시", "20-F": "실적"}
 
 
@@ -94,7 +98,7 @@ def poll(env=None, days=3):
                 continue  # 항목 없는 8-K(규정 공시 등)는 건너뜀
             acc = r["accessionNumber"][i]
             url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace('-', '')}/{r['primaryDocument'][i]}"
-            tag = "·".join(labels) if labels else form
+            tag = "·".join(labels) if labels else (f"{FINANCING[form]} — 자금 조달" if form in FINANCING else form)
             items.append(common.make_item(
                 SOURCE_ID, acc, url, f"[SEC {form} {tag}] {d.get('name', u['name'])}",
                 r.get("acceptanceDateTime", [""] * len(r["form"]))[i] or r["filingDate"][i],
@@ -118,7 +122,7 @@ def poll_expanded(covered, days=1):
     watch = gate.watch_ids()
     today = common.now_kst().date()
     out = []
-    for adsh, s in A.fetch_hits(today - timedelta(days=days), today, max_pages=6):
+    for adsh, s in A.fetch_hits(today - timedelta(days=days), today, max_pages=6) + A.fetch_hits(today - timedelta(days=days), today, max_pages=3, forms="S-3ASR,S-3,F-3ASR,424B5,424B2,424B7"):
         name, tk, cik = A.parse_name((s.get("display_names") or [""])[0])
         if not tk or tk.upper() in covered:
             continue
@@ -127,6 +131,9 @@ def poll_expanded(covered, days=1):
             continue
         its = s.get("items") or []
         labels = [ITEM_LABEL[x] for x in its if x in ITEM_LABEL]
+        fm = str((s.get("root_forms") or s.get("forms") or [""])[0] if isinstance(s.get("root_forms") or s.get("forms"), list) else s.get("form") or "")
+        if not labels and fm in FINANCING:
+            labels = [f"{FINANCING[fm]} — 자금 조달"]
         if not labels:
             continue
         url = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh.replace('-', '')}/" + str(s.get("_id", "").split(":", 1)[-1] if ":" in str(s.get("_id", "")) else "")
