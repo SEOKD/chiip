@@ -30,6 +30,13 @@ FIELDS = ["date", "id", "ticker", "html", "view"]
 REPEAT_DAYS = 30
 MIN_UPSIDE = 0.10    # 업사이드 +10% 미만 종목은 Analysis로 다루지 않는다(마스터 지시 2026-11-29 "업사이드가 +10% 이상인 종목만 다뤄라") — 마스터 요청 대기열은 예외
 MIN_RR = 1.0        # 손익비 1.0 미만도 다루지 않는다(마스터 지시 2026-12-01 "업사이드가 10%에다가 손익비 1.0 이상인 종목을 Analysis 리포트로")
+# 2026-12-07 마스터 지시 "알파 5.0 이상이고 Buy 등급인 종목만 Analysis 리포트로 쓰도록 바꿔라" — 위 두 값(10%·1.0)을 리포트 규칙 등급 Buy 문턱으로 바꾼다.
+# 등급 규칙(config/tenbagger.yaml rating.buy — report_layout.rating·rating_ledger.rule과 같은 값)을 읽어 늘 같게 둔다. DCF 조건(dcf_min)은 리포트 전에 잴 수 없어 쓰지 않는다
+try:
+    _BUY = yaml.safe_load((ROOT / "config" / "tenbagger.yaml").read_text(encoding="utf-8"))["rating"]["buy"]
+    MIN_UPSIDE, MIN_RR = float(_BUY["upside"]), float(_BUY["rr"])   # 지금 0.15·1.5
+except (OSError, KeyError, TypeError, ValueError):
+    MIN_UPSIDE, MIN_RR = 0.15, 1.5
 UPSIDE_DAYS = 120    # 등급 원장의 지난 업사이드를 이 기간까지 믿는다(그 뒤 종가로 다시 환산)
 REPEAT_MIN_DAYS = 7    # 주중 매시간 회차에서 후보가 바닥났을 때만 — 이보다 짧으면 같은 내용 반복이다
 
@@ -305,7 +312,7 @@ def pick(today=None):
             hit = uni.get(key) or next((u for u in uni.values() if (u.get("ticker") or "").upper() == key.upper()), None)
             base = hit or {"id": f"us-{key.lower()}" if key.isalpha() and q["mode"] else key, "name": key, "ticker": key}
             return {**base, "reason": "마스터 요청 대기열", **({"mode": q["mode"], "note": q["note"]} if q["mode"] else {})}
-    done = done | low_upside(today, uni)   # 업사이드 +10% 미만은 대기열 밖에서 고르지 않는다(2026-11-29)
+    done = done | low_upside(today, uni)   # Buy 등급 문턱(업사이드·손익비) 미달은 대기열 밖에서 고르지 않는다(2026-11-29 → 2026-12-07 Buy 문턱)
     al = ROOT / "knowledge" / "models" / "alpha" / "latest.json"
     d = json.loads(al.read_text(encoding="utf-8")) if al.exists() else {}
     th = float(d.get("threshold", 5.0))
