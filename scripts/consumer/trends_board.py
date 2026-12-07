@@ -72,7 +72,7 @@ def render(macro, disc, day):
             L.append(f"| {'▲' if r['flag'] == 'up' else '▼'} {r['name']} | {r['month']} | {pct(r['yoy3'])} | {pp(r['accel_pp'])} | {zz(r['z'])} | {ex_short(r['exposure'])} |")
     else:
         L.append("이번에는 없다.")
-    L += ["", f"문턱: 가속 ±{(macro.get('alert') or {}).get('accel_pp', 3)}%p와 5년 z ±1.5가 같은 방향(가계조사 품목은 ±8%p — 표본 잡음)."]
+    L += ["", f"문턱: 가속 ±{(macro.get('alert') or {}).get('accel_pp', 3)}%p와 5년 z ±1.5가 같은 방향(가계조사 품목은 표본 조사라 ±8%p)."]
     for fam, title in FAMILY:
         rows = h.get(fam) or []
         if not rows:
@@ -96,7 +96,7 @@ def render(macro, disc, day):
         L += ["", f"## ■ {title}", "", "| 업종 | 기준 달 | 3개월 YoY | 가속 | 5년 z | 실질 근사 | 노출 종목(가설) |", "|---|---|---|---|---|---|---|"]
         for r in rows:
             mark = "▲ " if r["flag"] == "up" else "▼ " if r["flag"] == "down" else ""
-            L.append(f"| {mark}{r['name']}{' ·잡음' if r['noisy'] else ''} | {r['month']} | {pct(r['yoy3'])} | {pp(r['accel_pp'])} | {zz(r['z'])} | {pct(r['real_yoy3'])} | {ex_short(r['exposure'], 3)} |")
+            L.append(f"| {mark}{r['name']} | {r['month']} | {pct(r['yoy3'])} | {pp(r['accel_pp'])} | {zz(r['z'])} | {pct(r['real_yoy3'])} | {ex_short(r['exposure'], 3)} |")
     pr = prices(macro)
     if pr:
         L += ["", "## ■ 미국 업종 물가(BLS CPI, 계절조정) — 가격 결정력·관세 전가", "", "| 품목 | 기준 달 | 3개월 YoY | 가속 | 5년 z |", "|---|---|---|---|---|"]
