@@ -4,18 +4,18 @@
  "ticker": "FPS",
  "industry": "electrical_equipment",
  "unit": "B$",
- "as_of": "2026-11-17",
+ "as_of": "2026-12-08",
  "tax": 0.25,
  "multiples_now": {
-  "pe_fwd": 14.78,
-  "ev_ebitda_fwd": 9.93,
-  "pe_fwd2": 9.69,
-  "ev_ebitda_fwd2": 6.91,
-  "pe_fwd3": 7.19,
-  "ev_ebitda_fwd3": 5.17
+  "pe_fwd": 14.86,
+  "ev_ebitda_fwd": 9.98,
+  "pe_fwd2": 9.74,
+  "ev_ebitda_fwd2": 6.95,
+  "pe_fwd3": 7.23,
+  "ev_ebitda_fwd3": 5.19
  },
  "forward": {
-  "as_of": "2026-11-16",
+  "as_of": "2026-12-07",
   "ntm": {
    "eps": 1.392085,
    "ebitda": 729104000,
@@ -82,6 +82,10 @@
    {
     "date": "2026-10-30",
     "value": 17.62
+   },
+   {
+    "date": "2026-11-30",
+    "value": 14.15
    }
   ],
   "ev_ebitda_fwd": [
@@ -116,6 +120,10 @@
    {
     "date": "2026-10-30",
     "value": 11.61
+   },
+   {
+    "date": "2026-11-30",
+    "value": 9.21
    }
   ]
  },
@@ -3670,9 +3678,9 @@
   "rev_basis": "gaap",
   "margin_basis": "non_gaap",
   "eps": {
-   "FY2027": 1.37,
-   "FY2028": 2.01,
-   "FY2029": 2.79
+   "FY2027": 1.3683,
+   "FY2028": 2.0233,
+   "FY2029": 2.9067
   },
   "eps_low": {
    "FY2028": 1.84,
@@ -3700,18 +3708,19 @@
    "2028-03-31": 0.9743
   },
   "ratings": {
-   "strong_buy": 13,
+   "strong_buy": 12,
    "buy": 0,
-   "hold": 2,
+   "hold": 3,
    "sell": 0,
    "strong_sell": 0,
-   "as_of": "2026-11-06",
-   "target_mean": 44.43,
-   "target_median": 44.0,
+   "as_of": "2026-11-17",
+   "target_mean": 42.142,
+   "target_median": 43.0,
    "target_high": 58.0,
-   "target_low": 33.0,
+   "target_low": 25.0,
    "n_targets": 14,
-   "source": "Fiscal.ai company_analyst_ratings(Zacks) — yfinance 12 매수·2 보유, 목표가 평균 $42.57과 대조. Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+   "source": "Fiscal.ai company_analyst_ratings(의견 2026-11-17·목표가 2026-11-24, 2026-12-07 조회 — Data provided by Zacks Investment Research, Inc., www.zacksdata.com)",
+   "target_as_of": "2026-11-24"
   },
   "revisions": {
    "from_date": "2026-09-14",
@@ -3765,9 +3774,9 @@
   },
   "price_window": {
    "from": 28.64,
-   "to": 20.57,
+   "to": 20.33,
    "from_date": "2026-09-14",
-   "to_date": "2026-11-16"
+   "to_date": "2026-12-07"
   },
   "source": "Fiscal.ai 자체 추정(company_estimates 2026-11-16, FY27 = 회사 가이던스 반영) 1순위. EBIT 이익률·EPS 범위·애널리스트 수는 Zacks(company_analyst_estimates). FY28 매출은 Fiscal.ai $3.9B vs Zacks $3.51B(5명)로 차이가 크다. Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
  },
@@ -3892,8 +3901,8 @@
    "growth": 0.2009,
    "goodwill": 20.298,
    "intangibles": 12.264,
-   "pe_fwd": 20.45,
-   "ev_ebitda_fwd": 15.47,
+   "pe_fwd": 19.93,
+   "ev_ebitda_fwd": 15.12,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -3916,10 +3925,10 @@
      "ev_ebitda_fwd": 21.33
     }
    ],
-   "pe_fwd2": 18.39,
-   "ev_ebitda_fwd2": 13.75,
-   "pe_fwd3": 16.16,
-   "ev_ebitda_fwd3": 12.27,
+   "pe_fwd2": 17.92,
+   "ev_ebitda_fwd2": 13.43,
+   "pe_fwd3": 15.75,
+   "ev_ebitda_fwd3": 11.99,
    "ntm_ebit_margin": 0.2087,
    "ntm_growth": 0.1834
   },
@@ -3937,8 +3946,8 @@
    "growth": 0.4795,
    "goodwill": 2.676,
    "intangibles": 1.757,
-   "pe_fwd": 17.09,
-   "ev_ebitda_fwd": 11.76,
+   "pe_fwd": 17.07,
+   "ev_ebitda_fwd": 11.75,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -3961,10 +3970,10 @@
      "ev_ebitda_fwd": 16.59
     }
    ],
-   "pe_fwd2": 13.42,
-   "ev_ebitda_fwd2": 9.73,
-   "pe_fwd3": 11.57,
-   "ev_ebitda_fwd3": 8.59,
+   "pe_fwd2": 13.4,
+   "ev_ebitda_fwd2": 9.72,
+   "pe_fwd3": 11.56,
+   "ev_ebitda_fwd3": 8.58,
    "ntm_ebit_margin": 0.2155,
    "ntm_growth": 0.3225
   },
@@ -3982,13 +3991,13 @@
    "growth": 0.0712,
    "goodwill": 0.006,
    "intangibles": 0.005,
-   "pe_fwd": 22.65,
-   "ev_ebitda_fwd": 14.94,
+   "pe_fwd": 19.94,
+   "ev_ebitda_fwd": 13.81,
    "hist_q": [
     {
      "date": "2025-12-31",
      "pe_fwd": 6.7,
-     "ev_ebitda_fwd": 13.9
+     "ev_ebitda_fwd": 13.87
     },
     {
      "date": "2026-03-31",
@@ -4006,12 +4015,12 @@
      "ev_ebitda_fwd": 20.05
     }
    ],
-   "pe_fwd2": 19.99,
-   "ev_ebitda_fwd2": 13.05,
-   "pe_fwd3": 18.56,
-   "ev_ebitda_fwd3": 12.26,
-   "ntm_ebit_margin": 0.2069,
-   "ntm_growth": 0.1542
+   "pe_fwd2": 17.78,
+   "ev_ebitda_fwd2": 12.51,
+   "pe_fwd3": 16.31,
+   "ev_ebitda_fwd3": 11.73,
+   "ntm_ebit_margin": 0.2239,
+   "ntm_growth": 0.2736
   },
   {
    "name": "Hubbell",
@@ -4027,8 +4036,8 @@
    "growth": 0.1597,
    "goodwill": 4.368,
    "intangibles": 3.143,
-   "pe_fwd": 18.96,
-   "ev_ebitda_fwd": 14.37,
+   "pe_fwd": 19.54,
+   "ev_ebitda_fwd": 14.73,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -4051,10 +4060,10 @@
      "ev_ebitda_fwd": 15.24
     }
    ],
-   "pe_fwd2": 17.0,
-   "ev_ebitda_fwd2": 13.32,
-   "pe_fwd3": 15.7,
-   "ev_ebitda_fwd3": 12.52,
+   "pe_fwd2": 17.52,
+   "ev_ebitda_fwd2": 13.66,
+   "pe_fwd3": 16.18,
+   "ev_ebitda_fwd3": 12.84,
    "ntm_ebit_margin": 0.2318,
    "ntm_growth": 0.148
   },
@@ -4072,8 +4081,8 @@
    "growth": 0.3527,
    "goodwill": 2.2796,
    "intangibles": 1.7361,
-   "pe_fwd": 20.38,
-   "ev_ebitda_fwd": 14.22,
+   "pe_fwd": 18.9,
+   "ev_ebitda_fwd": 13.19,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -4096,10 +4105,10 @@
      "ev_ebitda_fwd": 20.47
     }
    ],
-   "pe_fwd2": 16.55,
-   "ev_ebitda_fwd2": 11.64,
-   "pe_fwd3": 13.13,
-   "ev_ebitda_fwd3": 9.27,
+   "pe_fwd2": 15.35,
+   "ev_ebitda_fwd2": 10.8,
+   "pe_fwd3": 12.18,
+   "ev_ebitda_fwd3": 8.6,
    "ntm_ebit_margin": 0.2519,
    "ntm_growth": 0.4274
   }
@@ -4508,13 +4517,13 @@
  },
  "price_source": "TradingView 2026-11-16 종가",
  "profile": {
-  "price": 20.57,
+  "price": 20.33,
   "shares_basic": 0.304429,
   "shares_date": "2026-09-30",
   "cash": 0.199916,
   "debt": 0.703858,
   "share_class_note": "Up-C 구조 — Class A 274,527,094주 + Class B 29,901,795주(Opco 단위와 1:1 교환 가능) = 304.43M주를 경제적 주식 수로 쓴다(10-Q 재무상태표 2026-09-30)",
-  "source": "가격 = 2026-11-16 TradingView 종가 $20.57. 주식 수 = Class A 274.53M + Class B 29.90M(10-Q 2026-09-30). 현금 $199.9M(제한 현금 $22.9M 별도, TRA 지급 전용). 차입 = 텀론 장부가 $581.3M(액면 $597.0M) + 운용 리스 $122.5M. 별도로 TRA(세금 수익 약정) 미지급금 $483.0M이 있다 — 차입에 넣지 않고 위험 절에 적는다(이연법인세자산 $465.2M과 짝)"
+  "source": "가격 = 2026-12-07 TradingView 종가 $20.33. 주식 수 = Class A 274.53M + Class B 29.90M(10-Q 2026-09-30). 현금 $199.9M(제한 현금 $22.9M 별도, TRA 지급 전용). 차입 = 텀론 장부가 $581.3M(액면 $597.0M) + 운용 리스 $122.5M. 별도로 TRA(세금 수익 약정) 미지급금 $483.0M이 있다 — 차입에 넣지 않고 위험 절에 적는다(이연법인세자산 $465.2M과 짝)"
  },
  "dilution": {
   "potential_total": 0.000334,
@@ -4538,18 +4547,18 @@
  "main_metric": "eps",
  "main_metric_why": "회사가 연간 조정 EPS($1.30~1.44)와 조정 EBITDA를 함께 가이던스로 내고, 감가상각+상각(1Q $12.0M)이 조정 EBITDA($104.9M)의 약 11%라 EPS를 기준으로 쓴다. 조정 EPS는 Class B 전환을 가정한 전체 주식 기준이다",
  "raw": {
-  "retrieved_at": "2026-11-17T18:40+09:00",
+  "retrieved_at": "2026-12-08T06:55+09:00",
   "fiscal_profile": {
    "companyKey": "NYSE_FPS",
    "terminalUrl": "https://fiscal.ai/company/NYSE-FPS",
-   "price": 20.57,
-   "market_cap": 6.2621,
+   "price": 20.33,
+   "market_cap": 6.189,
    "total_cash": 0.199916,
    "total_debt": 0.703858,
    "shares_outstanding": 0.304429,
-   "as_of": "2026-11-16",
+   "as_of": "2026-12-07",
    "balance_date": "2026-09-30",
-   "note": "Fiscal.ai company_profile은 가격·시총을 주지 않아 10-Q 재무상태표(2026-09-30)와 TradingView 종가로 채웠다. 시총 = 304.43M주 × $20.57 = $6.26B(계산, yfinance 시총 $6.262B와 같다)"
+   "note": "Fiscal.ai company_profile은 가격·시총을 주지 않아 10-Q 재무상태표(2026-09-30)와 TradingView 종가로 채웠다. 시총 = 304.43M주 × $20.33 = $6.19B(계산, 2026-12-07 종가)"
   },
   "quarters_gaap": {
    "rev": {
@@ -4900,6 +4909,31 @@
    "date": "2026-11-16",
    "tag": "CEO·CFO 등 4명 장내 매수 $1.08M(Form 4)",
    "kind": "8-K"
+  },
+  {
+   "date": "2026-11-17",
+   "tag": "최고회계책임자 장내 매수 $65K(Form 4)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "사외이사 장내 매수 $462K, $18.48(Form 4) — 이 무렵 상장 뒤 최저 종가권",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-26",
+   "tag": "증권사 데이터센터 전력·냉방 장비사 14곳 면담 메모: 미리 조립하는 스키드 모듈 수요 급증, 과잉 주문 우려(공개 텔레그램 채널 요약 — 원문 미확인)",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "종가 $24.01 — 11/20 저점 대비 +29% 반등(원인 미확인)",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-12-07",
+   "tag": "하루 −7.2%(종가 $20.33) — 회사 공시 없음, 원인 미확인",
+   "kind": "sector"
   }
  ],
  "revision_events": [
@@ -5898,9 +5932,9 @@
  },
  "photos": [],
  "narrative": {
-  "as_of": "2026-11-17",
-  "stage": "소멸",
-  "crowding": "낮음(공매도 유통 주식의 7.2%, Quantral 7일 77 Strong·24시간 63 Moderate, ApeWisdom 771위)",
+  "as_of": "2026-12-07",
+  "stage": "태동",
+  "crowding": "낮음(공매도 유통 주식의 9.2%, Quantral 7일 61 Moderate·11월 81 Strong, 고점 대비 −69%)",
   "summary": "'미국산 데이터센터 변압기·스위치기어를 가장 빨리 내는 회사'라는 이야기는 6월 종가 $64.59에서 정점이었다. 스폰서 매각 세 번, CFO 교체·수주 공시 중단, 선거 뒤 데이터센터 규제 우려가 이어지며 주가는 고점보다 68% 낮다. 같은 기간 FY27 EPS 추정은 올랐다.",
   "layers": {
    "sell_side": {
@@ -6089,7 +6123,7 @@
    "summary": "Forgent의 기업가치는 **잔고 $3.0B를 증설 공장에서 이익률을 올리며 매출로 바꾸는 속도**가 정한다. 매출은 +69%, 연간 가이던스는 세 지표 모두 올랐는데 주가는 6월 종가 고점보다 68% 낮다 — 하락은 이익이 아니라 배수에서 나왔다. 시장은 수주 공시 중단·CFO 교체·스폰서 매각·데이터센터 규제를 '2028년 주문 공백'의 신호로 읽고 있다.",
    "value_story": "이 회사는 데이터센터·전력망·대형 산업 시설에 들어가는 중·저전압 배전 설비(스위치기어·변압기·배전반·PDU)를 주문 설계로 만드는 미국 회사다. 2023년 사모펀드 Neos가 여러 제조사를 묶어 만들었고 2026년 2월 상장했다. 매출의 74%가 맞춤 제품, 22%가 공장에서 묶어 내는 파워트레인 모듈이다. 가치는 '공급 부족 기간 동안 늘린 공장을 얼마나 빨리 채우고, 부족이 풀린 뒤에도 납기 우위가 남느냐'다.",
    "premium": {
-    "multiple": "Fwd 1Y P/E 14.8배로 동종 5곳(Eaton·nVent·Powell·Hubbell·Vertiv) 중앙값 20.4배보다 27% 낮다. 상장 뒤 자기 범위(17.6~69.4배, 월말)의 바닥 아래다. 시장은 동종 중 가장 빠른 성장에 할인을 준다.",
+    "multiple": "Fwd 1Y P/E 14.9배로 동종 5곳(Eaton·nVent·Powell·Hubbell·Vertiv) 중앙값 19.5배보다 24% 낮다. 상장 뒤 자기 범위(월말 14.2~69.4배)의 바닥 근처다. 시장은 동종 중 가장 빠른 성장에 할인을 준다.",
     "eps": "다음 4개 분기 EPS 컨센서스 $1.39는 TTM 조정 EPS $0.79의 약 1.8배(계산)이고, FY28 EPS 컨센서스 $2.01(+47%)은 동종보다 훨씬 빠르다."
    },
    "why_excited": "상반기 투자자들은 '미국이 변압기의 4분의 3을 수입하는데 이 회사는 미국에서 짧은 납기로 만든다'는 이야기로 몰렸다 — 공모가 $27에서 6월 $64.59. 열기는 스폰서 세 차례 매각, 10/22 CFO 교체와 수주 공시 중단(하루 −21.5%), 11월 선거 뒤 데이터센터 규제 우려(이틀 −33%)로 식었다.",
@@ -6334,30 +6368,37 @@
   }
  },
  "social": {
-  "as_of": "2026-11-17",
+  "as_of": "2026-12-07",
   "few": false,
-  "summary": "언급은 X에 몰려 있다(Quantral 7일 77·Strong). 강세 쪽은 '실적은 기록인데 주가는 공모가 아래', 약세·신중 쪽은 스폰서 지분 오버행과 데이터센터 반대 여론이다.",
+  "summary": "언급은 여전히 X에 몰려 있다(Quantral 7일 61·Moderate, 11월 81·Strong에서 낮아짐). 12월 첫 주에 '백로그가 2027년과 2028년 일부를 덮는다'는 강세 글과 내부자 매수를 근거로 한 분할 매수 글이 늘었고, '모두가 FPS 얘기를 한다'는 과열 경계 글도 나왔다.",
   "narratives": [
    {
     "channel": "X",
-    "theme": "매출 +69%·가이던스 상향에도 상장가 아래 — 비대칭 기회",
+    "theme": "잔고가 2027~28년을 덮는데 가격은 고점의 3분의 1 — 비대칭 기회",
     "expectation": "상향",
-    "vs_fact": "확인 — 1Q 보도자료",
-    "share": 0.6
+    "vs_fact": "확인 — 1Q 보도자료(잔고 약 $3.0B, 가이던스 상향)",
+    "share": 0.55
    },
    {
     "channel": "X",
-    "theme": "스폰서 지분 오버행",
-    "expectation": "하향",
-    "vs_fact": "확인 — Form 4 매각 네 차례·Class B 29.9M주 잔여",
-    "share": 0.25
+    "theme": "내부자 6명 장내 매수 약 $1.6M",
+    "expectation": "상향",
+    "vs_fact": "확인 — Form 4(11/16~11/23)",
+    "share": 0.2
    },
    {
     "channel": "X",
-    "theme": "데이터센터 반대 여론으로 AI 인프라주 약세",
+    "theme": "스폰서 지분 오버행·과열 경계",
     "expectation": "하향",
-    "vs_fact": "미확인 — 회사는 고객 점검 결과 '변화 없음'",
+    "vs_fact": "확인 — 스폰서 Class B 잔여, 매각 이력",
     "share": 0.15
+   },
+   {
+    "channel": "텔레그램",
+    "theme": "스키드 모듈 과잉 주문 우려(증권사 면담 메모 요약)",
+    "expectation": "혼재",
+    "vs_fact": "미확인 — 원문 미확인, 회사 B/B는 1을 넘는다",
+    "share": 0.1
    }
   ],
   "views": [
@@ -6387,21 +6428,29 @@
    },
    {
     "side": "새 쟁점",
-    "claim": "실적 뒤 CEO·CFO 등 4명이 $1.08M 장내 매수",
+    "claim": "사외이사·최고회계책임자까지 내부자 6명 장내 매수 약 $1.6M(1년 만의 첫 매수)",
     "basis": "Form 4",
     "source": "Quantral(내부자 공시)",
-    "date": "2026-11-16",
+    "date": "2026-11-23",
     "check": "확인"
+   },
+   {
+    "side": "약세",
+    "claim": "모두가 FPS를 말한다 — 쏠림 경계",
+    "basis": "X 글 요약",
+    "source": "X",
+    "date": "2026-12-06",
+    "check": "사실관계 미확인"
    }
   ],
-  "turn": "9월 4Q 실적 때 강세 글이 몰렸고(월 21건), 8월에는 데이터센터 반대 여론으로 부정 우세였다. 11월은 내부자 매수 외 글이 적다"
+  "turn": "9월 4Q 실적 때 강세 글이 몰렸고(월 21건), 8월은 데이터센터 반대 여론으로 부정 우세였다. 11월은 내부자 매수로 Strong(81), 12월 첫 주는 강세 논지 확산과 과열 경계가 섞여 Moderate(63)다"
  },
  "ladder": {
   "exit": {
    "pe": 20,
    "net_margin": 0.14,
    "opm": 0.2,
-   "basis": "출구 P/E 20배는 동종 Fwd 1Y 중앙값 20.4배 근처. 순이익률 14%·영업이익률 20%는 FY28 조정 EBIT 이익률 컨센서스 24%에서 주식 보상·상각을 뺀 수준(추정)"
+   "basis": "출구 P/E 20배는 동종 Fwd 1Y 중앙값 19.5배 근처. 순이익률 14%·영업이익률 20%는 FY28 조정 EBIT 이익률 컨센서스 24%에서 주식 보상·상각을 뺀 수준(추정)"
   },
   "refs": [
    {
@@ -6441,10 +6490,10 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "thesis": "FY27 EPS 추정이 9월 이후 +25% 올랐는데 주가는 −28% — Fwd 1Y P/E 14.8배는 동종 중앙 20.4배보다 27% 싸다",
+    "thesis": "FY27 EPS 추정이 9월 이후 +25% 올랐는데 주가는 −28% — Fwd 1Y P/E 14.9배는 동종 중앙 19.5배보다 24% 싸다",
     "evidence": [
      "FY27 EPS $1.07→$1.35",
-     "Fwd P/E 14.8배 vs 동종 20.4배",
+     "Fwd P/E 14.9배 vs 동종 19.5배",
      "1Q 매출 +69%"
     ],
     "falsifier": "2Q 매출이 가이던스 하단 $560M 미만"
@@ -6627,7 +6676,7 @@
     "title": "FY27은 확정 주문이 받친다",
     "claim": "잔고가 FY27 매출 가이던스 $2.45~2.65B를 100% 덮는다",
     "evidence": "6월 잔고 $3.0B(확정 구매 주문만, LOI·MOU 제외), 1Q 매출 $479M으로 가이던스 상단 초과(1Q 콜·보도자료)",
-    "variant": "시장은 '2027이 오지 않을 것처럼' 가격을 매긴다 — Fwd 1Y P/E 14.8배는 동종 중앙 20.4배보다 27% 낮다",
+    "variant": "시장은 '2027이 오지 않을 것처럼' 가격을 매긴다 — Fwd 1Y P/E 14.9배는 동종 중앙 19.5배보다 24% 낮다",
     "proof": "2Q·3Q 매출이 가이던스 경로(2Q $560~590M) 위",
     "source": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000045/exhibit991earningsrelease_.htm"
    },
@@ -6707,6 +6756,72 @@
    "invalid": "2Q 매출이 하단 $560M 미만이거나 이연매출이 2개 분기 연속 감소, 또는 연간 가이던스 하향",
    "trim": "목표주가 근처에서는 하이퍼스케일러 주문 확인 전 배수 회복이 먼저 왔는지 본다",
    "style": "하루 평균 변동이 약 11%(Quantral)라 이벤트 직전 추격을 경계한다"
+  }
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "2080126",
+  "as_of": "2026-12-08",
+  "annual": {
+   "form": "10-K",
+   "date": "2026-09-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm"
+  },
+  "form4_12m": {
+   "filings": 23,
+   "read": 23,
+   "buy_n": 7,
+   "buy_usd": 1605315,
+   "sell_n": 12,
+   "sell_usd": 649782000,
+   "sell_planned_n": 0
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "FY27 매출 가이던스 $2.45~2.65B(+58% 안팎), 잔고 약 $3.0B로 FY2027→FY2029 컨센서스 매출 경로가 연 39%다. 데이터센터 전력 배전은 신규 캠퍼스마다 다시 사야 하는 설비라 시장이 아직 커진다. 반대 근거: 2028년 이후 주문 공백 우려가 주가에 실려 있다.",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000045/exhibit991earningsrelease_.htm"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "ROIC 13.4%는 자본비용(약 10~11%)을 조금 넘는 정도이고, 해자 4항목 중 3개가 '보통'·1개 '약함'이다 — 납기 우위는 공급 부족이 풀리면 줄어드는 성격이다. 반대 근거: 증설 램프가 끝나면 ROIC가 오를 여지가 있다.",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "2025~26년 1.8M sq ft(기존의 약 4배)를 새로 깔았고 설비 재투자율이 41%다. 다음 투자는 티후아나 파워트레인 증설로, 잔고의 약 40%를 차지하는 모듈 사업에 돈이 들어간다.",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000035/fps-20260630.htm"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "CEO는 Vertiv에서 분사·상장을 함께한 데이터센터 전력 경력자이고, 1Q 실적 뒤 CEO·CFO 등 4명이 약 $1.1M을 장내 매수했다. 반대 근거: 최근 12개월 Form 4 매도 $650M 대부분은 스폰서 Neos 지분 매각이고 10월 CFO가 바뀌었다.",
+    "evidence": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2080126&type=4 · knowledge/models/companies/us-fps/datapack.json(people_pack)"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "FY27 가이던스를 매출·조정 EBITDA·EPS 세 지표 모두 올렸고, 2년 뒤 EPS가 다음 12개월보다 +53%다. 1Q B/B는 4Q의 3.3배에서 내려왔지만 잔고는 줄지 않았다.",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2080126/000208012626000045/exhibit991earningsrelease_.htm"
+   },
+   "mispricing": {
+    "verdict": "pass",
+    "why": "Fwd 1Y P/E 14.9배로 동종 5곳(Eaton·nVent·Powell·Hubbell·Vertiv) 중앙 19.5배보다 24% 낮고, 고점 대비 −68%의 하락은 이익 추정이 아니라 배수에서 나왔다. 5배 경로는 매출과 배수가 함께 받쳐야 해 희소하다.",
+    "evidence": "knowledge/models/companies/us-fps/datapack.json(multiples_now·peers, Fiscal.ai Forward 배수 2026-12-07)"
+   }
+  },
+  "dissent": {
+   "view": "moat_returns",
+   "why": "납기 우위는 공급 부족이 만든 것이라 Eaton·Schneider·Siemens 증설이 풀리면 가격과 이익률이 같이 내려갈 수 있다 — 이것이 배수 할인의 본질이다."
+  },
+  "hold": {
+   "kpis": [
+    "수주잔고와 B/B(분기)",
+    "조정 EBITDA 이익률(24% 안팎 유지 여부)",
+    "파워트레인 모듈 매출 비중"
+   ],
+   "rule": "가격만 빠지고 잔고·이익률이 유지되면 투자 논리는 그대로다"
   }
  }
 }
