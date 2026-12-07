@@ -223,7 +223,7 @@ def status():
     try:
         import dx_spot
         import trendforce_spot
-        trendforce_spot.merge(dx_spot.parse(common.http_get(dx_spot.URL, timeout=40).decode("utf-8", "ignore"))[1])   # DRAMeXchange 첫 화면 표 저장만(dx_spot 발송 상태는 건드리지 않는다)
+        trendforce_spot.merge(dx_spot.live(common.http_get(dx_spot.URL, timeout=40).decode("utf-8", "ignore")))   # Session Average 변화 = 갱신, 날짜는 오늘(2026-12-07 마스터 지시)   # DRAMeXchange 첫 화면 표 저장만(dx_spot 발송 상태는 건드리지 않는다)
     except Exception:
         pass
     try:

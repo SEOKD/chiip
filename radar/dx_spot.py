@@ -248,9 +248,41 @@ def backfill(since="20251125", pause=6.0, done_key="wb_done"):
     return total
 
 
+def live(text, rows_now=None, today=None):
+    """실시간 첫 화면 행 — 사이트의 'Last Update' 날짜를 믿지 않고 Session Average 값이 바뀌었는지로 갱신을 판정한다
+    (2026-12-07 마스터 지시 "12월 7일인데도 Last Update:Nov.30 2026 14:40라고 돼 있다. 그럼에도 내가 추적하라는 DRAM 및 NAND 현물가격 평균(Session Average)이
+    바뀌면 업데이트하도록 하라. 사이트에 있는 업데이트 날짜는 보지 마라. 스케줄상 현 날짜를 봐라").
+    품목마다 저장된 최신 행과 평균(·고·저)이 다르면 오늘(KST) 날짜로 바꿔 새 관측으로 낸다. 같으면 저장된 최신 행의 날짜를 그대로 둔다(새 관측 아님)."""
+    _, rows = parse(text)
+    now = common.now_kst()
+    today = today or now.date().isoformat()
+    last, any_last = {}, {}
+    for r in rows_now if rows_now is not None else T.read_rows():
+        if r.get("avg") in ("", None):
+            continue
+        if r["item"] not in any_last or r["date"] > any_last[r["item"]]["date"]:
+            any_last[r["item"]] = r
+        if "dramexchange.com" not in str(r.get("url") or ""):
+            continue   # 같은 원천(DRAMeXchange 첫 화면·그 아카이브)끼리 비교
+        if r["item"] not in last or r["date"] > last[r["item"]]["date"]:
+            last[r["item"]] = r
+    out = []
+    for r in rows:
+        prev = last.get(r["item"])
+        same = prev is not None and all(abs(float(prev.get(k) or 0) - float(r.get(k) or 0)) < 1e-6 for k in ("avg", "high", "low"))
+        a = any_last.get(r["item"])   # 다른 원천(TrendForce 인사이트 글)이 같은 주 값을 이미 실었으면(반올림 0.1% 안) 새 관측이 아니다 — 12.657 vs 12.659
+        if not same and a is not None and a["date"] >= (prev or {}).get("date", "") and abs(float(a["avg"]) - float(r["avg"] or 0)) <= 0.001 * abs(float(a["avg"])):
+            same, prev = True, a
+        if same:
+            out.append(dict(r, date=prev["date"], updated=prev["updated"]))
+        else:
+            out.append(dict(r, date=today, updated=now.strftime("%Y-%m-%d %H:%M"), site_update=r["updated"]))
+    return out
+
+
 def run(send=True):
     import notify
-    _, rows = parse(common.http_get(URL, timeout=40).decode("utf-8", "ignore"))
+    rows = live(common.http_get(URL, timeout=40).decode("utf-8", "ignore"))   # 값 변화 = 갱신(사이트 날짜 무시, 2026-12-07)
     upd = {}
     for r in rows:
         k = next(v[0] for v in TABLES.values() if v[1] == r["table"])
