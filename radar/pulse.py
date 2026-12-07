@@ -84,6 +84,12 @@ TRENDS_LATEST = common.ROOT / "knowledge" / "models" / "consumer_trends" / "disc
 CHANNEL_ALERTS = common.ROOT / "knowledge" / "models" / "discovery" / "channel_alerts.json"   # 발굴 채널 경보(scripts/discovery/channels.py, 2026-11-15 ADR-043)
 
 
+
+def _spot_due(rdm):
+    """현물가 보고는 종류별(dram·nand)로 due가 들어 있다 — 회차를 여는 조건에 빠져 DRAM 11-30·12-07 보고가 일주일 동안 나가지 않았다
+    (2026-12-07 마스터 지적 "DRAMeXchange가 … 12월 7일에도 업데이트됐다. 그런데 왜 … 안 보내는가?")"""
+    return isinstance(rdm, dict) and any(isinstance(v, dict) and v.get("due") for v in rdm.values())
+
 def sector_hit(it):
     """AI 밸류체인 밖 섹터 지도 종목의 1차 사건 → 섹터 id, 아니면 None (2026-11-13 종목 범위 확대 1단계, config/sector_map.yaml pulse, ADR-025).
     감시 이름 사전(entities)·기술 키워드에 안 걸려 버려지던 보도자료·공시만 살린다. 종목은 '(NYSE: XYZ)' 표기 또는 일치한 엔티티로 잇는다"""
@@ -1045,7 +1051,7 @@ def run(now=None, peek=False):
     except Exception as exc:
         body_hold = []
         errors.append(f"본문 보류: {type(exc).__name__}")
-    if not sources and not body_hold and (not q or busy) and not tw.get("due") and not ibc.get("due") and not jp.get("due") and not ex.get("due") and not heal.get("due") and not soc.get("due") and not i13.get("due") and not fdocs.get("due") and not iq.get("due") and not iev.get("due") and not ibd.get("due") and not gpu.get("due") and not tki.get("due") and not mspot.get("due") and not gday.get("due") and not rreq.get("due"):
+    if not sources and not body_hold and (not q or busy) and not tw.get("due") and not ibc.get("due") and not jp.get("due") and not ex.get("due") and not heal.get("due") and not soc.get("due") and not i13.get("due") and not fdocs.get("due") and not iq.get("due") and not iev.get("due") and not ibd.get("due") and not gpu.get("due") and not tki.get("due") and not mspot.get("due") and not gday.get("due") and not rreq.get("due") and not _spot_due(rdm):
         if not peek:
             common.save_state(STATE, st)
         return None, (f"[펄스] 새 원본 없음 · 알파 산정 대기 {len(q)}{'(valuation-queue 실행 창)' if busy and q else ''}"
