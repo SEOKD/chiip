@@ -152,15 +152,20 @@ def scenario_build(d, dp, mm, sel, shares, co=None, ke=None):
         raise SystemExit("판단 시나리오 확률 합이 1이 아니다")
     spread = config()["multiple_select"]["spread"]
     ev_metric = sel["basis"] != "pe_fwd"
+    rev_metric = sel["basis"] == "ev_sales"   # 선행 이익·EBITDA 모두 적자인 매출 전 기업(2026-11-15 OKLO) — EV/매출 × 매출이어야 한다. 예전엔 EV/매출에 ebitda를 곱했다
     base_case = next((k for k in c["cases"] if k["name"] == "기본"), {})
-    h, h_ratio, h_why = case_horizon(dp, mm, base_case, ev_metric)
+    h, h_ratio, h_why = (1, 1.0, None) if rev_metric else case_horizon(dp, mm, base_case, ev_metric)
     disc = (1 + (ke or 0.10)) ** (h - 1)
     if h_why:
         c["horizon_why"] = h_why
     for k in c["cases"]:
         name = k["name"]
         m = sel["value"] * h_ratio * (1 + spread[{"약세": "bear", "강세": "bull"}.get(name, "base")])
-        if ev_metric:
+        if rev_metric:
+            if k.get("rev") is None:
+                raise SystemExit(f"시나리오 {name}: 기준이 EV/매출이라 rev(B$, 12개월 뒤 다음 4개 분기 매출)가 필요하다")
+            k["value"] = round((m * float(k["rev"]) - net_debt) / shares / disc, 2)
+        elif ev_metric:
             if k.get("ebitda") is None:
                 raise SystemExit(f"시나리오 {name}: 주요 지표가 EBITDA라 ebitda가 필요하다")
             k["value"] = round((m * float(k["ebitda"]) - net_debt) / shares / disc, 2)
@@ -177,7 +182,7 @@ def scenario_build(d, dp, mm, sel, shares, co=None, ke=None):
     weighted = sum(float(k["prob"]) * k["value"] for k in c["cases"])
     return {"chart": c, "price": price, "bull": cases["강세"]["value"], "base": cases["기본"]["value"], "bear": cases["약세"]["value"], "weighted": weighted,
             "upside": weighted / price - 1, "downside": cases["약세"]["value"] / price - 1, "bull_up": cases["강세"]["value"] / price - 1,
-            "rr": reward_risk(price, cases["강세"]["value"], cases["약세"]["value"]) or 0.0, "cases": c["cases"], "metric_name": "EBITDA" if ev_metric else "EPS", "sym": sym(dp)}
+            "rr": reward_risk(price, cases["강세"]["value"], cases["약세"]["value"]) or 0.0, "cases": c["cases"], "metric_name": "매출" if rev_metric else ("EBITDA" if ev_metric else "EPS"), "sym": sym(dp)}
 
 
 FRAME = {"일봉": "일봉", "주봉": "주봉", "월봉": "월봉"}
@@ -348,6 +353,8 @@ def price_stats(entity, price):
 
 
 def _money_m(v, unit="$M"):
+    if unit == "$M" and abs(v) >= 1000:   # $1,000M 이상은 $B로(prepublish_check '금액 표기', 2026-11-22)
+        return f"${v / 1000:.2f}B"
     return f"${v:,.0f}M" if unit == "$M" else f"{v}"
 
 
@@ -357,10 +364,14 @@ def dashboard(dp, s, mm, alpha, grade, mcap, unit, entity):
     from_high, yr = price_stats(entity, s["price"])
     ev = mcap + (prof.get("debt") or 0) - (prof.get("cash") or 0)
     cur = sym(dp)
-    money = lambda x: f"{cur}{x:,.2f}B"
-    tiles = [{"k": "주가", "v": f"{cur}{s['price']:,.2f}", "sub": f"고점 대비 {from_high:+.0%} · 1년 {yr:+.0%}" if from_high is not None else "미확인", "tone": "red" if (from_high or 0) < -0.3 else ""},
-             {"k": "시가총액", "v": money(mcap), "sub": f"EV {money(ev)}"},
-             {"k": "업사이드", "v": f"{s['upside']:+.0%}", "sub": f"목표주가 {cur}{s['target']:,.0f} · 다운사이드 {s['downside']:+.0%} · 손익비 {s['rr']:.1f}", "tone": "red" if s["upside"] > 0 else "blue"}]
+    money = lambda x: f"₩{x / 1000:,.0f}T" if cur == "₩" and x >= 1000 else f"{cur}{x:,.2f}B"
+    # 1년이 안 된 상장주는 '1년 변화'가 없다 — 첫 봉 대비로 쓴다(Proviser 2026-11-02, EROC)
+    since = "상장 첫날 종가 대비" if len(flow.load_ohlcv(entity) or []) < 240 else "1년"
+    decimals = 0 if cur in ("₩", "¥") else 2
+    tiles = [{"k": "주가", "v": f"{cur}{s['price']:,.{decimals}f}", "sub": f"고점 대비 {from_high:+.0%} · {since} {yr:+.0%}" if from_high is not None else "미확인", "tone": "red" if (from_high or 0) < -0.3 else ""},
+             # v2 시가총액은 완전 희석 주식 기준 — 본문의 기본 주식 시총과 섞이지 않게 기준을 적는다(Proviser 2026-11-03, ACMR·MPWR)
+             {"k": "시가총액", "v": money(mcap), "sub": f"완전 희석 기준 · EV {money(ev)}"},
+             {"k": "업사이드", "v": f"{s['upside']:+.0%}", "sub": f"목표주가 {price_fmt(cur, s['target'], s['price'])} · 다운사이드 {s['downside']:+.0%} · 손익비(강세÷약세) {s['rr']:.1f}", "tone": "red" if s["upside"] > 0 else "blue"}]
     ra = cons.get("ratings") or {}
     counts = " · ".join(f"{name} {ra.get(k, 0)}" for k, name in ANALYST)
     tiles.append({"k": "구매등급", "v": grade, "sub": f"애널리스트 {sum(ra.get(k, 0) for k, _ in ANALYST)}명: {counts}" if ra else "애널리스트 등급 미확인",
@@ -368,9 +379,14 @@ def dashboard(dp, s, mm, alpha, grade, mcap, unit, entity):
     tiles.append({"k": "멀티플", "v": f"{mm['label_short']} {mm['current']:.1f}배", "sub": f"동종 중앙값 {mm['peer_p50']:.1f}배"})
     g = (dp.get("guidance") or {}).get("next") or {}
     if g:
-        head = " · ".join(x for x in (f"{cur}{g['rev']:,.0f}M" if g.get("rev") is not None else "", f"{cur}{g['eps']:.2f}" if g.get("eps") is not None else "") if x)
-        vs = " · ".join(x for x in (f"{cur}{g['rev_cons']:,.0f}M" if g.get("rev_cons") is not None else "", f"{cur}{g['eps_cons']:.2f}" if g.get("eps_cons") is not None else "") if x)
-        tiles.append({"k": f"가이던스 {g.get('period', '')}".strip(), "v": head, "sub": f"컨센서스 {vs}" if vs else "컨센서스 미확인"})
+        # EBITDA만 가이던스로 내는 회사(2026-11-04 AESI)는 ebitda·ebitda_cons($M)로 쓴다
+        mm_ = lambda v: f"{cur}{v / 1000:.2f}B" if abs(v) >= 1000 else f"{cur}{v:,.0f}M"   # 1,000M 이상은 B로(prepublish_check '금액 표기', 2026-11-22)
+        head = " · ".join(x for x in (mm_(g["rev"]) if g.get("rev") is not None else "", f"{cur}{g['eps']:.2f}" if g.get("eps") is not None else "",
+                                      f"EBITDA {mm_(g['ebitda'])}" if g.get("ebitda") is not None else "") if x)
+        vs = " · ".join(x for x in (mm_(g["rev_cons"]) if g.get("rev_cons") is not None else "", f"{cur}{g['eps_cons']:.2f}" if g.get("eps_cons") is not None else "",
+                                    f"EBITDA {mm_(g['ebitda_cons'])}" if g.get("ebitda_cons") is not None else "") if x)
+        # 회사가 숫자 가이던스를 내지 않고 컨센서스만 있을 때 빈 타일이 되지 않게(2026-12-01 PUMP — prepublish '타일' 실패)
+        tiles.append({"k": f"가이던스 {g.get('period', '')}".strip(), "v": head or "숫자 가이던스 없음", "sub": f"컨센서스 {vs}" if vs else "컨센서스 미확인"})
     else:
         tiles.append({"k": "가이던스", "v": "없음", "sub": "회사가 숫자를 내지 않았다"})
     tiles.append({"k": "알파", "v": f"{alpha}/10", "sub": "텐배거 가능성 점수"})
@@ -483,11 +499,12 @@ def valuation_section(s, sel, mm, r, co, sec, name, decision_line, pt, dp=None):
                else f"DCF는 목표주가와 등급에 쓰지 않았다 — {' · '.join(dq['flags'])}.")
     if dq["usable"] and dq.get("warns"):
         dcf_txt += f" DCF 주의: {' · '.join(dq['warns'])}."
-    B = [{"type": "hl", "text": f"**목표주가 {cur}{pt['target']:,.0f}, 업사이드 {s['upside']:+.0%}.** 자리는 {pt['place']}이고 도달 확률은 약 {pt['reach']:.0%}다. 기본 {cur}{s['base']:,.0f}, 강세 {cur}{s['bull']:,.0f}({s['bull_up']:+.0%}), 약세 {cur}{s['bear']:,.0f}({s['downside']:+.0%}). "
+    pf_ = lambda x: price_fmt(cur, x, s["price"])   # 2026-11-20 MVIS: $1 미만 주가가 '$0'으로 반올림되던 문제 — 아래 상방 문장과 같은 형식
+    B = [{"type": "hl", "text": f"**목표주가 {pf_(pt['target'])}, 업사이드 {s['upside']:+.0%}.** 자리는 {pt['place']}이고 도달 확률은 약 {pt['reach']:.0%}다. 기본 {pf_(s['base'])}, 강세 {pf_(s['bull'])}({s['bull_up']:+.0%}), 약세 {pf_(s['bear'])}({s['downside']:+.0%}). "
                                 + dcf_txt}]
     B.append({"type": "chart", "chart": target_price.chart(pt, s)})
-    B.append({"type": "boxes", "items": [{"title": f"{k['name']} {cur}{k['value']:,.0f} ({k['value'] / s['price'] - 1:+.0%})", "tag": f"확률 {k['prob']:.0%}",
-                                          "lines": [["가정", f"{k['multiple']:.1f}배 × {s['metric_name']} " + (f"{cur}{k['eps']:.2f}" if k.get("eps") is not None else f"{cur}{k['ebitda']:,.2f}B")], ["근거", k.get("why", "")]]} for k in s["cases"]]})
+    B.append({"type": "boxes", "items": [{"title": f"{k['name']} {pf_(k['value'])} ({k['value'] / s['price'] - 1:+.0%})", "tag": f"확률 {k['prob']:.0%}",
+                                          "lines": [["가정", f"{k['multiple']:.1f}배 × {s['metric_name']} " + (f"{cur}{k['eps']:.2f}" if k.get("eps") is not None else (f"{cur}{k['rev'] * 1000:,.0f}M" if k.get("rev") is not None and k.get("ebitda") is None else f"{cur}{k['ebitda']:,.2f}B"))], ["근거", k.get("why", "")]]} for k in s["cases"]]})
     B.append({"type": "table", "title": f"멀티플 선정 — {sel['label']}", "headers": ["단계", "조정", "근거"], "rows": sel["rows"]})
     peers = [[x["ticker"]] + [("-" if x.get(k) is None else f"{x[k]:.1f}") for k in sel["keys"]] + [f"{x['growth']:.0%}", f"{x['ebit_margin']:.0%}", "-" if x.get("roic") is None else f"{x['roic']:.0%}"] for x in mm["peers"]]
     B.append({"type": "table", "title": "동종 레인지", "headers": ["회사"] + sel["labels"] + ["성장", "영업이익률", "ROIC"], "rows": peers + [[f"**{name}**"] + [f"{v:.1f}" for v in sel["now"]] + ["", "", ""]]})
@@ -545,7 +562,7 @@ MISJUDGE = re.compile(r"시장이[^.。\n]{0,40}(간과|오판|반만|절반만|
 
 def price_fmt(cur, x, ref):
     """주가 표기 — $20 미만이면 소수 둘째 자리(ADR-041: LPTH 목표 $4.3이 '$4(−43%)'로 찍혀 −47%처럼 읽혔다)"""
-    return f"{cur}{x:,.2f}" if ref < 20 else f"{cur}{x:,.0f}"
+    return f"{cur}{x:,.2f}" if min(ref, x) < 20 else f"{cur}{x:,.0f}"   # 2026-11-29 LASR: 주가 ≥ $20인데 목표 $18.8이 '$19'로 찍혀 prepublish 타일 점검과 어긋났다 — 목표가 $20 미만이어도 소수
 
 
 def text_checks(d, r, s):
@@ -608,11 +625,13 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
     s.update({"weighted_up": s["upside"], "target": pt["target"], "upside": pt["upside"]})
     s["chart"].update({"target": pt["target"]})
     grade, deb = debate_view.decide(dp, rating(s["upside"], s["rr"], dcf_up, cfg))   # 규칙 등급 → 가상 애널리스트 5인 토론으로 조율(2026-11-03 마스터 지시)
+    if s["upside"] < 0 and grade in ("Strong Buy", "Buy"):   # 업사이드가 음수면 Buy·Strong Buy를 주지 않는다 — 토론 조율로 올라가도 Neutral에서 멈춘다(마스터 지시 2026-12-07)
+        grade, deb = "Neutral", {**deb, "final": "Neutral", "capped": True}
     v = d.setdefault("verdict", {})
     alpha = v.get("insight") if v.get("insight") is not None else v.get("alpha")
     cur = sym(dp)
     v.update({"rating": grade, "rule_rating": deb["rule"], "upside": round(s["upside"], 4), "downside": round(s["downside"], 4), "rr": round(s["rr"], 3), "price": s["price"], "bear": s["bear"], "bull": s["bull"], "dcf_up": round(dcf_up, 4) if dcf_up is not None else None, "dcf_status": dq["status"], "dcf_flags": dq["flags"] + dq["warns"], "target": pt["target"], "target_text": price_fmt(cur, pt["target"], s["price"]), "narrative_warns": nw, "target_place": pt["place"], "target_reach": round(pt["reach"], 3),
-              "weighted_upside": round(s["weighted_up"], 4), "upside_basis": f"목표주가 {cur}{pt['target']:,.0f}"})
+              "weighted_upside": round(s["weighted_up"], 4), "upside_basis": f"목표주가 {price_fmt(cur, pt['target'], s['price'])}"})
     v.pop("confidence", None)
     m_short = {"label_short": sel["label"], "current": sel["now"][0], "peer_p50": sel["peer_p50"], "basis": sel["basis"]}
     d["tiles"] = dashboard(dp, s, m_short, alpha, grade, r["mcap"], r["unit"], entity)
@@ -726,7 +745,7 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
         print(f"[구루 점검 경고] {w}")
     d["sources"] = list(dict.fromkeys((d.get("sources") or []) + guru_sec.pop("_sources")))
     out.append(guru_sec)
-    out += [moat_section(dp), leader_view.report_section(dp, r, money), {"h2": "약세 논리 및 셀온 조건", "blocks": bear_blocks}, {"h2": "어닝콜 변화", "blocks": earnings_blocks(esec)}] + [x for x in [sync_view.section(dp), pq_view.section(dp)] if x] + [val] + [x for x in [entry_view.section(flow.load_ohlcv(entity), pt["target"])] if x] + [debate_view.section(dp, deb)]   # 매수 위치(일봉, 2026-11-03)   # 거시 지표 싱크로율(2026-11-03 마스터 지시)
+    out += [moat_section(dp), leader_view.report_section(dp, r, money), {"h2": "약세 논리 및 셀온 조건", "blocks": bear_blocks}, {"h2": "어닝콜 변화", "blocks": earnings_blocks(esec)}] + [x for x in [sync_view.section(dp), pq_view.section(dp)] if x] + [val] + [x for x in [entry_view.section(flow.load_ohlcv(entity), pt["target"], (dp or {}).get("currency_symbol") or "$")] if x] + [debate_view.section(dp, deb)]   # 매수 위치(일봉, 2026-11-03)   # 거시 지표 싱크로율(2026-11-03 마스터 지시)
     d["support"] = next((f"{cur}{v:,.2f} {t}" for c in price if c["title"] == "일봉" for t, v in (c.get("levels") or [])[:1]), "")   # 수급은 한눈에 보기 그림만(마스터 지시 2026-11-01)
     import social_view   # 커뮤니티 내러티브(Quantral, 2026-11-07 마스터 지시) — 그래프는 아래에서 한눈에 보기로 옮긴다
     out += [x for x in [social_view.section(dp, entity)] if x]

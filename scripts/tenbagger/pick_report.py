@@ -35,8 +35,9 @@ MIN_RR = 1.0        # 손익비 1.0 미만도 다루지 않는다(마스터 지�
 try:
     _BUY = yaml.safe_load((ROOT / "config" / "tenbagger.yaml").read_text(encoding="utf-8"))["rating"]["buy"]
     MIN_UPSIDE, MIN_RR = float(_BUY["upside"]), float(_BUY["rr"])   # 지금 0.15·1.5
+    MIN_RR = min(MIN_RR, 1.0)   # 마스터 지시 2026-12-07 "Buy 등급·알파 5.0 이상 기준에 손익비 1.0 이상을 추가하라" — 관문 손익비는 1.0(Buy 업사이드 문턱은 등급 규칙 그대로)
 except (OSError, KeyError, TypeError, ValueError):
-    MIN_UPSIDE, MIN_RR = 0.15, 1.5
+    MIN_UPSIDE, MIN_RR = 0.15, 1.0
 UPSIDE_DAYS = 120    # 등급 원장의 지난 업사이드를 이 기간까지 믿는다(그 뒤 종가로 다시 환산)
 REPEAT_MIN_DAYS = 7    # 주중 매시간 회차에서 후보가 바닥났을 때만 — 이보다 짧으면 같은 내용 반복이다
 
@@ -285,7 +286,7 @@ def report_low(eid, why):
         nm, tk = u.get("name") or eid, u.get("ticker") or ""
         line = notify.company_line([eid]) if hasattr(notify, "company_line") else ""
         parts = ["Chiip Analysis — 업사이드 미달로 건너뜀", nm + (f"({tk})" if tk else ""), line or "",
-                 f"사유: {why}", f"기준: 목표주가 업사이드 +{MIN_UPSIDE:.0%} 이상·손익비 {MIN_RR} 이상만 리포트(14일 뒤 다시 후보)"]
+                 f"사유: {why}", f"기준: Buy 등급(목표주가 업사이드 +{MIN_UPSIDE:.0%} 이상)·알파 5.0 이상·손익비 {MIN_RR} 이상만 리포트(14일 뒤 다시 후보)"]
         txt = "\n".join(x for x in parts if x)
         notify.send(txt, level="P2")
     except Exception as e:   # 보고 실패가 회차를 멈추지 않게
