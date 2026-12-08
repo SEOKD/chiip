@@ -13,7 +13,8 @@ Buy Signal·Sell Signal이 나오는 Price Level을 파악하고 TradingView 종
 알림: Buy = 가격이 신호 가격을 아래로 지나갈 때(cross_down), Sell = 위로 지나갈 때(cross_up). 신호 가격이 change_min 이상 바뀌면 옛 알림을 멈추고 새로 만든다.
 사용: py scripts/tenbagger/price_levels.py --symbols                 # TradingView 배치에 넣을 심볼
       py scripts/tenbagger/price_levels.py --compute <배치 JSON>      # 신호 가격 + 알림 작업 계획(create·stop) → knowledge/models/tenbagger/price_levels.json
-      py scripts/tenbagger/price_levels.py --record <결과 JSON>       # 만든 알림 id 기록 {"TICK": {"buy": id, "sell": id}, "stopped": [id…]}
+      py scripts/tenbagger/price_levels.py --targets                 # 목표주가 알림 계획(create·stop) — 리포트 90일 안, 종목당 1개(2026-12-09)
+      py scripts/tenbagger/price_levels.py --record <결과 JSON>       # 만든 알림 기록 {"TICK": {"buy": [id, 가격], "target": [id, 가격, 리포트 날짜]}}
 """
 import csv
 import json
@@ -149,12 +150,44 @@ def compute(batch_path):
     return out, plan
 
 
+def target_plan(max_age_days=None):
+    """목표주가 알림 계획(마스터 지시 2026-12-09 "TradingView 요금제를 Pro로 올렸다 … Analysis 리포트로 다룬 종목의 목표주가를 트레이딩뷰 Alert에 반영하라").
+    종목마다 최신 리포트 목표가 1개 — 가격이 목표가를 어느 쪽으로든 지나가면(cross) 알린다. 목표가가 바뀌었거나 만료가 가까우면 옛 알림을 멈추고 새로 만든다"""
+    _, pl = cfg()
+    age = max_age_days or pl.get("target_max_age_days", 90)
+    st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    reps, syms = reports(), symbols()
+    cut = (datetime.now(KST) - timedelta(days=age)).date().isoformat()
+    fresh_at = (datetime.now(KST) - timedelta(days=pl.get("refresh_days", 25))).isoformat()
+    plan = {"create": [], "stop": []}
+    for tk, sym in syms.items():
+        r = reps[tk]
+        tgt = r.get("target")
+        if not tgt or str(r.get("date")) < cut:
+            continue
+        tgt = round(float(tgt), 2)
+        old = (st.get(tk) or {}).get("target") or {}
+        if old.get("price") and abs(tgt / old["price"] - 1) < 1e-6 and old.get("report") == r.get("date") and (old.get("at") or "") > fresh_at:
+            continue
+        if old.get("id"):
+            plan["stop"].append(old["id"])
+        u = cur(sym)
+        plan["create"].append({"ticker": tk, "side": "target", "symbol": sym, "price": tgt, "condition": "cross", "resolution": "1D", "report": str(r.get("date")),
+                               "name": f"Chiip 목표주가 {tk} {u}{tgt:,}",
+                               "message": f"[Chiip] {tk} Analysis 목표주가 {u}{tgt:,} 도달 — 리포트 {r.get('date')} 규칙 등급 {r.get('grade')}. {DISCLAIMER}"})
+    return plan
+
+
 def record(path):
     """{"TICK": {"buy": [id, price], "sell": [id, price]}, …} — 만든 알림을 기록"""
     st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     for t, v in json.loads(Path(path).read_text(encoding="utf-8")).items():
-        for side, (aid, price) in v.items():
-            st.setdefault(t, {})[side] = {"id": aid, "price": price, "at": datetime.now(KST).isoformat(timespec="seconds")}
+        for side, val in v.items():
+            aid, price = val[0], val[1]
+            row = {"id": aid, "price": price, "at": datetime.now(KST).isoformat(timespec="seconds")}
+            if len(val) > 2:
+                row["report"] = val[2]   # 목표주가 알림은 리포트 날짜도 남긴다(같은 리포트면 다시 만들지 않는다)
+            st.setdefault(t, {})[side] = row
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(st)
 
@@ -168,6 +201,8 @@ def main(argv):
         for t, lv in out.items():
             print(f"{t} {lv['price']}: Buy {lv['buy']['price']}({lv['buy']['basis']}) · Sell {lv['sell']['price']}({lv['sell']['basis']}) · 밸류 Buy {lv['val_buy']}/Sell {lv['val_sell']}")
         print(f"알림 계획: 새로 {len(plan['create'])} · 멈춤 {len(plan['stop'])}")
+    elif "--targets" in argv:
+        print(json.dumps(target_plan(), ensure_ascii=False, indent=1))
     elif "--record" in argv:
         print(record(argv[argv.index("--record") + 1]), "종목 기록")
 
