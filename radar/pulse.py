@@ -34,6 +34,12 @@ LAST_PEEK = []        # 마지막 peek의 원본 목록(상태를 바꾸지 않�
 DELIVER_MAX = 10      # 한 회차에 보내는 소식 상한 — 접한 소식이 10건이면 10건 모두(2026-11-03 마스터 지시)
 TOP = {"해외 법인": 6, "무역 비중": 4, "데이터센터 접속": 4, "WSJ 주요": 6, "닛케이 주요": 6, "전력 정책": 6, "SemiAnalysis": 2, "리서치 기관": 4, "발굴 채널": 5, "섹터 확장": 4, "시의성 뉴스": 6, "포지션": 1, "주가 급변": 6, "SPAC": 6, "실적": 5, "속보 판단": 10, "텔레그램": 12, "IR 질의응답": 4, "IR 자료": 6, "소비재": 6, "숏 리포트": 8, "신규 상장": 8, "파이낸싱": 12, "방위": 8, "원자력·위성": 6, "공시": 15, "보도자료": 15, "논문": 12, "정부": 8}   # 유형별 상한 — 공시가 많은 날 논문이 밀려나지 않게
 EARNINGS_MAX = 5      # 같은 회차에 겹친 실적 발표는 유형 상한과 별개로 5건까지 넘긴다(2026-11-03 마스터 지시)
+# 적극성 5배(2026-12-08 마스터 지시 "더 적극적으로 찾도록 하라. 적극성을 5배 올려라") — 회차당 발송 상한·유형별 상한·실적 상한을 5배로.
+# 옛 값은 위에 그대로 두고 여기서 곱한다(되돌릴 때 AGGR = 1)
+AGGR = 5
+DELIVER_MAX = DELIVER_MAX * AGGR
+EARNINGS_MAX = EARNINGS_MAX * AGGR
+TOP = {k: v * AGGR for k, v in TOP.items()}
 EARNINGS_RE = re.compile(r"earnings|quarterly results|(first|second|third|fourth|1st|2nd|3rd|4th)[- ]quarter|fiscal (year|20\d\d)|\bQ[1-4]\b|決算|業績|실적|財報|營收", re.I)
 PAPER_FEEDS = {"src-arxiv-cset": "https://rss.arxiv.org/rss/cs.ET", "src-arxiv-appph": "https://rss.arxiv.org/rss/physics.app-ph"}
 PAPER_EVERY_H = 6      # arXiv는 하루 한 번 갱신·robots Crawl-delay 15 — 6시간마다면 충분
