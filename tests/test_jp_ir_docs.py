@@ -113,3 +113,24 @@ class TestPoll(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NonResultMaterial(unittest.TestCase):
+    """2026-12-09 교세라 오경보 재발 방지 — IR Day·경영 전략 자료로는 Q&A를 기다리지도, 미게재 경보를 내지도 않는다"""
+    KY = "https://www.kyocera.co.jp/ir/library/pdf/ir-day/FY27_BusinessStrategy.pdf"
+
+    def test_classify(self):
+        self.assertFalse(d.is_results_material({"url": self.KY, "title": "", "period": d.period_of("", self.KY)}))
+        self.assertFalse(d.is_results_material({"url": "https://x.jp/ir/chuki.pdf", "title": "中期経営計画説明会資料", "period": "FY2026Q2"}))
+        self.assertFalse(d.is_results_material({"url": "https://x.jp/ir/p.pdf", "title": "説明会資料", "period": None}))
+        self.assertTrue(d.is_results_material({"url": "https://www.kyocera.co.jp/ir/library/pdf/presentation/FY27_2Q_p.pdf", "title": "", "period": "FY2026Q2"}))
+
+    def test_no_expect_and_no_alarm(self):
+        cs = {}
+        d._expect(cs, {"kind": "presentation", "url": self.KY, "title": "", "period": None}, [{"kind": "transcript", "period": "FY2026Q1"}], date(2026, 11, 26), set(), {}, "jp-kyocera")
+        self.assertNotIn("expect", cs)
+        cs = {"expect": {"period": None, "material": self.KY, "found": "2026-11-26", "due": ["2026-12-01", "2026-12-07"]}}   # 옛 대기 건이 남아 있어도
+        items = []
+        d._fallback(cs, "jp-kyocera", date(2026, 12, 8), items, "京セラ", "6971", "Kyocera", [])
+        self.assertEqual(items, [])
+        self.assertNotIn("expect", cs)

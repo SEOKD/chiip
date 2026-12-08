@@ -406,7 +406,7 @@ def _expect(cs, d, docs, today, holidays, st, cid):
         return
     if d["kind"] != "presentation" or ex:
         return
-    if NONRESULT_RE.search(_z(f"{d.get('title') or ''} {urllib.parse.unquote(d['url'])}")):
+    if not is_results_material(d):
         return   # IR Day·경영 전략·중기 계획 자료는 결산 설명회가 아니다 — Q&A를 기다리지 않는다(2026-12-09 교세라 FY27_BusinessStrategy.pdf 오경보)
     publishes_qa = any(x["kind"] in QA_KINDS for x in docs)
     has_now = any(x["kind"] in QA_KINDS and d["period"] and x["period"] == d["period"] for x in docs)
@@ -415,9 +415,19 @@ def _expect(cs, d, docs, today, holidays, st, cid):
                         "due": [jp_ir_qa.add_bdays(today, n, holidays).isoformat() for n in jp_ir_qa.RECHECK_BDAYS]}
 
 
+def is_results_material(d):
+    """결산 설명회 자료인가 — IR Day·경영 전략·중기 계획 자료가 아니고 분기·통기 결산 기간(FY2026Q2 등)을 읽을 수 있어야 한다.
+    2026-12-09 교세라 FY27_BusinessStrategy.pdf(IR Day)를 결산 자료로 보고 Q&A를 기다려 '미게재' 오경보 — 마스터 지시 "두 번 다시 실수가 없게"."""
+    hay = _z(f"{d.get('title') or ''} {urllib.parse.unquote(d.get('url') or '')}")
+    return not NONRESULT_RE.search(hay) and bool(re.match(r"FY20\d\dQ[1-4]$", d.get("period") or ""))
+
+
 def _fallback(cs, cid, today, items, label, code, en, docs):
     ex = cs.get("expect")
     if not ex:
+        return
+    if not is_results_material({"url": ex.get("material") or "", "period": ex.get("period")}):
+        cs.pop("expect", None)   # 경보 직전 한 번 더 — 결산 자료가 아니면 기다림 자체를 버린다
         return
     if any(x["kind"] in QA_KINDS and ex.get("period") and x["period"] == ex["period"] for x in docs):
         cs.pop("expect", None)   # 다른 경로(jp_ir_qa)로 이미 올라옴
