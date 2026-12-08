@@ -2,7 +2,7 @@
  "id": "us-axti",
  "name": "AXT, Inc.",
  "ticker": "AXTI",
- "as_of": "2026-11-08",
+ "as_of": "2026-12-08",
  "unit": "B$",
  "industry": "semiconductor",
  "region_mix": {
@@ -11,12 +11,12 @@
  "tax": 0.21,
  "region_note": "생산은 전량 중국(베이징 Tongmei·원재료 합작사), 매출의 40~60%가 중국(2Q 콜). 엔진의 국가위험 표에 중국(CN)이 없어 US로 두었다 — 중국 국가위험·수출 허가 위험은 WACC에 들어가지 않았고 판단 시나리오·킬 조건으로 다룬다",
  "profile": {
-  "price": 38.88,
-  "shares_basic": 0.065573,
-  "shares_date": "2026-08-03",
+  "price": 33.72,
+  "shares_basic": 0.065722351,
+  "shares_date": "2026-11-04",
   "cash": 0.825894,
   "debt": 0.073676,
-  "source": "가격 = 2026-11-06 정규장 종가 $38.88(TradingView 일봉·Fiscal.ai 동일) · 주식 수 65,573,212(2Q 10-Q 표지 2026-08-03 — 3Q 10-Q는 11/8 현재 미제출) · 현금 = 9/30 현금 526.7 + 단기투자 27.3 + 장기투자 272.0 = $825.9M(3Q 콜 CFO, 회사가 '현금·투자'로 묶어 보고. 제한 현금은 2Q 말 $33.1M로 별도 — 중국 은행 차입 담보) · 차입 = 9/30 단기차입 $72.5M + 리스 $1.2M(3Q 8-K 보도자료)"
+  "source": "가격 = 2026-12-07 종가 $33.72(TradingView) · 주식 수 65,722,351(3Q 10-Q 표지 2026-11-04, SEC XBRL dei) · 현금 = 9/30 현금 526.7 + 단기투자 27.3 + 장기투자 272.0 = $825.9M(3Q 콜 CFO, 회사가 '현금·투자'로 묶어 보고. 제한 현금은 2Q 말 $33.1M로 별도 — 중국 은행 차입 담보) · 차입 = 9/30 단기차입 $72.5M + 리스 $1.2M(3Q 8-K 보도자료)"
  },
  "dilution": {
   "potential_total": 0.000527,
@@ -24,7 +24,7 @@
   "rsu": null,
   "warrants": null,
   "converts_shares": 0.0,
-  "date": "2026-08-03",
+  "date": "2026-11-04",
   "source": "4Q 가이던스 희석 주식 약 66.1백만 주(3Q 콜 CFO) − 표지 기본 주식 65.573백만 = 약 0.53백만 주(옵션·RSU 추정). SEC XBRL 반희석 증권은 컨테이너에서 SEC 접속 불가로 미조회 — 날짜는 기본 주식 수 기준일에 맞춤"
  },
  "financials": {
@@ -1135,12 +1135,12 @@
   "ev_ebitda": 89.63,
   "growth": 0.891,
   "note": "Fwd 배수 = Fiscal.ai 자체 Forward(다음 4개 분기 추정, 10/30 — 가격은 미완성 일봉 $51.91 기준이라 종가 $51.72로는 약 0.4% 낮다). EV/매출·EV/EBITDA = Fiscal.ai daily ratios 2026-10-30(TTM GAAP)",
-  "pe_fwd": 12.19,
-  "ev_ebitda_fwd": 8.9,
-  "pe_fwd2": 9.12,
-  "ev_ebitda_fwd2": 4.36,
-  "pe_fwd3": 6.18,
-  "ev_ebitda_fwd3": 2.84
+  "pe_fwd": 10.57,
+  "ev_ebitda_fwd": 7.5,
+  "pe_fwd2": 7.91,
+  "ev_ebitda_fwd2": 3.68,
+  "pe_fwd3": 5.36,
+  "ev_ebitda_fwd3": 2.4
  },
  "peers_basis": "ttm",
  "peers_source": "Fiscal.ai company_peers는 IQE(LSE)·Sumitomo Electric(JP)·WOLF 등을 직접 경쟁으로 꼽지만 선행 추정이 없거나 사업이 섞여, AXT의 InP 기판을 사서 레이저·트랜시버를 만드는 광부품 가치사슬(COHR·LITE·AAOI·FN·MTSI)로 비교 — 매출·이익률·성장 = Fiscal.ai 추정 표의 최근 4분기 실적 합(TTM), EV/매출·EV/EBITDA·PBR = daily ratios 2026-10-30, 선행 배수 = forward_multiples",
@@ -1154,14 +1154,36 @@
    "ev_sales": 5.96,
    "ev_ebitda": 29.86,
    "growth": 0.225,
-   "pe_fwd": 19.89,
-   "ev_ebitda_fwd": 15.1,
-   "pe_fwd2": 13.79,
-   "ev_ebitda_fwd2": 10.57,
-   "pe_fwd3": 11.37,
-   "ev_ebitda_fwd3": 8.71,
-   "ntm_ebit_margin": 0.2531,
-   "ntm_growth": 0.5074
+   "pe_fwd": 20.42,
+   "ev_ebitda_fwd": 16.74,
+   "pe_fwd2": 14.28,
+   "ev_ebitda_fwd2": 11.74,
+   "pe_fwd3": 11.02,
+   "ev_ebitda_fwd3": 9.12,
+   "ntm_ebit_margin": 0.2632,
+   "ntm_growth": 0.5214,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 31.94,
+     "ev_ebitda_fwd": 20.74
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 34.97,
+     "ev_ebitda_fwd": 23.34
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 48.92,
+     "ev_ebitda_fwd": 30.78
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 27.81,
+     "ev_ebitda_fwd": 17.96
+    }
+   ]
   },
   {
    "ticker": "LITE",
@@ -1172,14 +1194,14 @@
    "ev_sales": 24.81,
    "ev_ebitda": 94.42,
    "growth": 0.832,
-   "pe_fwd": 17.08,
-   "ev_ebitda_fwd": 13,
-   "pe_fwd2": 12.5,
-   "ev_ebitda_fwd2": 9.24,
-   "pe_fwd3": 9.93,
-   "ev_ebitda_fwd3": 7.43,
-   "ntm_ebit_margin": 0.4827,
-   "ntm_growth": 1.1287,
+   "pe_fwd": 16.98,
+   "ev_ebitda_fwd": 14.71,
+   "pe_fwd2": 12.99,
+   "ev_ebitda_fwd2": 10.81,
+   "pe_fwd3": 9.92,
+   "ev_ebitda_fwd3": 8.45,
+   "ntm_ebit_margin": 0.4897,
+   "ntm_growth": 1.1875,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1212,12 +1234,12 @@
    "ev_sales": 9.15,
    "ev_ebitda": null,
    "growth": 0.618,
-   "pe_fwd": 14.64,
-   "ev_ebitda_fwd": 10.16,
-   "pe_fwd2": 7.73,
-   "ev_ebitda_fwd2": 4.64,
-   "pe_fwd3": 5.59,
-   "ev_ebitda_fwd3": 3.2,
+   "pe_fwd": 10.35,
+   "ev_ebitda_fwd": 6.97,
+   "pe_fwd2": 5.46,
+   "ev_ebitda_fwd2": 3.18,
+   "pe_fwd3": 3.95,
+   "ev_ebitda_fwd3": 2.2,
    "ntm_ebit_margin": 0.1404,
    "ntm_growth": 2.2287,
    "hist_q": [
@@ -1252,12 +1274,12 @@
    "ev_sales": 2.29,
    "ev_ebitda": 20.01,
    "growth": 0.357,
-   "pe_fwd": 16.98,
-   "ev_ebitda_fwd": 13.99,
-   "pe_fwd2": 14.43,
-   "ev_ebitda_fwd2": 11.91,
-   "pe_fwd3": 12.61,
-   "ev_ebitda_fwd3": 10.43,
+   "pe_fwd": 16.23,
+   "ev_ebitda_fwd": 13.33,
+   "pe_fwd2": 13.79,
+   "ev_ebitda_fwd2": 11.35,
+   "pe_fwd3": 12.06,
+   "ev_ebitda_fwd3": 9.94,
    "ntm_ebit_margin": 0.1092,
    "ntm_growth": 0.3431,
    "hist_q": [
@@ -1292,12 +1314,12 @@
    "ev_sales": 14.8,
    "ev_ebitda": 62.62,
    "growth": 0.284,
-   "pe_fwd": 21.27,
-   "ev_ebitda_fwd": 20.72,
-   "pe_fwd2": 15.98,
-   "ev_ebitda_fwd2": 14.8,
-   "pe_fwd3": 13.61,
-   "ev_ebitda_fwd3": 11.94,
+   "pe_fwd": 22.18,
+   "ev_ebitda_fwd": 21.75,
+   "pe_fwd2": 16.67,
+   "ev_ebitda_fwd2": 15.54,
+   "pe_fwd3": 14.2,
+   "ev_ebitda_fwd3": 12.54,
    "ntm_ebit_margin": 0.4128,
    "ntm_growth": 0.4869,
    "hist_q": [
@@ -1486,12 +1508,20 @@
   ],
   "pe_fwd": [
    {
+    "date": "2024-07-31",
+    "value": 218.4
+   },
+   {
     "date": "2024-09-30",
     "value": 22.69
    },
    {
     "date": "2024-10-31",
     "value": 24.19
+   },
+   {
+    "date": "2026-02-27",
+    "value": 2842.36
    },
    {
     "date": "2026-03-31",
@@ -1524,9 +1554,29 @@
    {
     "date": "2026-10-30",
     "value": 29.71
+   },
+   {
+    "date": "2026-11-30",
+    "value": 16.75
    }
   ],
   "ev_ebitda_fwd": [
+   {
+    "date": "2024-05-31",
+    "value": 319.91
+   },
+   {
+    "date": "2024-06-28",
+    "value": 285.82
+   },
+   {
+    "date": "2024-07-31",
+    "value": 57.3
+   },
+   {
+    "date": "2024-08-30",
+    "value": 67.06
+   },
    {
     "date": "2024-09-30",
     "value": 21.03
@@ -1534,6 +1584,10 @@
    {
     "date": "2024-10-31",
     "value": 22.31
+   },
+   {
+    "date": "2024-11-29",
+    "value": 87.27
    },
    {
     "date": "2024-12-31",
@@ -1602,10 +1656,34 @@
    {
     "date": "2026-10-30",
     "value": 14.38
+   },
+   {
+    "date": "2026-11-30",
+    "value": 8.93
    }
   ]
  },
  "events": [
+  {
+   "date": "2026-11-25",
+   "tag": "11월 종가 저점권, 업종 매도",
+   "kind": "market"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "AI 하드웨어 업종 급락(−12.3%)",
+   "kind": "market"
+  },
+  {
+   "date": "2026-11-12",
+   "tag": "3Q26 10-Q 제출",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-11",
+   "tag": "광 업종 반등(+19.5%)",
+   "kind": "market"
+  },
   {
    "date": "2026-07-08",
    "tag": "Tongmei 상하이 STAR 상장 철회·홍콩 상장 전환(8-K)",
@@ -1658,19 +1736,19 @@
   "Fiscal.ai 회사 페이지: https://fiscal.ai/company/NasdaqGS-AXTI"
  ],
  "raw": {
-  "retrieved_at": "2026-11-08T13:20+09:00",
+  "retrieved_at": "2026-12-01T07:30:00+09:00",
   "shares_cover_implied": 0.065573,
   "fiscal_profile": {
    "companyKey": "NASDAQ_AXTI",
    "terminalUrl": "https://fiscal.ai/company/NasdaqGS-AXTI",
-   "price": 38.88,
-   "market_cap": 2.549486,
+   "price": 33.72,
+   "market_cap": 2.4948,
    "total_cash": 0.825894,
    "total_debt": 0.073676,
-   "shares_outstanding": 0.065573,
+   "shares_outstanding": 0.065722351,
    "ev_sales": 17.53,
    "ev_ebitda": 89.63,
-   "as_of": "2026-10-30",
+   "as_of": "2026-11-30",
    "balance_date": "2026-09-30",
    "note": "Fiscal.ai fundamentals 2026-11-08 조회(시총 = calculated_market_cap)",
    "price_date": "2026-11-06",
@@ -1866,10 +1944,10 @@
   }
  },
  "forward": {
-  "as_of": "2026-11-06",
+  "as_of": "2026-12-07",
   "ntm": {
    "eps": 3.1899999999999995,
-   "ebitda": 245889014,
+   "ebitda": 246304277,
    "ebit": 235869000,
    "revenue": 496977000,
    "rev_ttm": 170964000
@@ -1877,12 +1955,12 @@
   "horizons": {
    "2": {
     "eps": 4.263325000000001,
-    "ebitda": 501611690,
+    "ebitda": 501822719,
     "ext": 0
    },
    "3": {
     "eps": 6.289371901408452,
-    "ebitda": 769306610,
+    "ebitda": 769584541.5,
     "ext": 3
    }
   },
@@ -1894,12 +1972,7 @@
    "pe_fwd": "fiscal",
    "ev_ebitda_fwd": "fiscal"
   },
-  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history; 2026-02 이전 P/E는 EPS 적자·분모 극소라 뺐다). COHR은 이번 회차 Fiscal 키 조회 실패로 동종에서 뺐다. Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
- },
- "scenario_probs": {
-  "bear": 0.3,
-  "base": 0.5,
-  "bull": 0.2
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
  },
  "scenario_probs_why": "어닝콜 톤 '상향' 규칙(약세 20·기본 50·강세 30)에서 약세를 30%로 올리고 강세를 20%로 낮춤 — 생산 전량 중국·수출 허가·중국 신규 진입(공급 과잉)이 하방 꼬리를 키운다(자체추론)",
  "revision_events": [
@@ -2127,7 +2200,7 @@
     },
     "drives": "multiple",
     "quant": "3Q 후 주가 −15%(10/30), EV/매출 5/29 70.5배 → 17.5배, 공개 숏(The Bear Cave)",
-    "status": "확산",
+    "status": "강화",
     "falsifier": "2027년 상반기에도 리드타임 9개월+·가격 인상 유지",
     "source": "3Q 콜 Q&A·Fiscal.ai fund_letters"
    },
@@ -2142,7 +2215,7 @@
     },
     "drives": "multiple",
     "quant": "AXT 지분 약 85.5% → 73.4%(최대 투자 시), 사모 단가로 본 Tongmei 투자 전 가치 약 $2.43B(Chiip 계산)",
-    "status": "신규",
+    "status": "강화",
     "falsifier": "12월 최소 금액 마감 실패, 또는 홍콩 IPO 일정 지연",
     "source": "8-K 2026-10-28·3Q 콜"
    }
@@ -2151,10 +2224,10 @@
    "summary": "AXT의 기업가치는 **InP 기판 캐파 × 장당 가격 × 이익률 − Tongmei 외부 지분** 으로 정해진다. 숫자는 이야기를 따라왔다 — 3Q 매출 $73.4M(+162% YoY), 비GAAP 총이익률 56.1%, 잔고 $500M 이상, 4Q 가이던스 약 $90M. 그런데 주가는 실적 전 10/28 종가 $64.38에서 11/6 $38.88로 **−40%** 다. 회사 고유 악재는 없었다. 11/2 고객 Lumentum의 Marvell 합병 발표 뒤 광부품 업종이 함께 무너졌다(같은 주 LITE −37%·AAOI −30%). 시장의 질문은 '부족이 얼마나 큰가'에서 '부족이 언제 끝나고, 중국 공장의 이익 중 AXT 주주 몫은 얼마인가'로 옮겨 갔다.",
    "value_story": "매출은 지금 수요가 아니라 캐파가 정한다 — 전 고객이 할당(allocation)이고 리드타임이 9개월을 넘는다. 회사는 InP 캐파를 2025년 말의 2.75~3배(2026년 말)로 늘렸고 2027년에 다시 2배를 목표로 한다. 이익률은 대구경(3 → 4 → 6인치)·저결함 믹스와 가격이 정한다. 멀티플은 이 부족이 몇 년 가느냐와 중국 생산 위험에 대한 판단이다. 마지막으로 이익의 일부는 AXT 주주 것이 아니다 — 사업 실체 Tongmei의 외부 지분이 약 14.5%에서 최대 26.6%로 늘어난다.",
    "premium": {
-    "multiple": "프리미엄은 거의 사라졌다. Fwd 1Y P/E는 12.2배로 광부품 동종 중앙(LITE 17.1·FN 17.0·AAOI 14.6·MTSI 21.3배) 17.1배보다 29% 싸다. 다만 분모가 높은 쪽 추정(향후 4개 분기 EPS $3.19)이고, 낮은 쪽(3명 컨센서스 $2.27)이면 17.1배로 동종과 같다. 4Q 높은 쪽 추정 $0.70은 회사 가이던스 $0.57~0.59보다 높다.",
+    "multiple": "프리미엄은 사라졌다. 12/7 종가 기준 Fwd 1Y P/E는 10.6배로 광부품 동종 중앙 17.0배보다 38% 싸다. 분모가 높은 쪽 추정(향후 4개 분기 EPS $3.19)이고, 낮은 쪽(3명 컨센서스 $2.27)으로도 14.9배로 동종보다 12% 낮다. 4Q 높은 쪽 추정 $0.70은 회사 가이던스 $0.57~0.59보다 높다.",
     "eps": "EPS에는 기대가 크게 들어갔다. FY2027 EPS 컨센서스는 $2.47~$3.55로, 1월 추정 $0.39(2명)의 6.3~9.1배다. 향후 4개 분기 EPS의 70%가 2027년 1~3분기에서 나온다 — 2027년 캐파 2배와 60%대 총이익률이 제때 와야 하는 숫자다."
    },
-   "why_excited": "열광은 세 단계였다. 첫째, 2025년 하반기 AI 광 연결에서 InP 부족이 드러나며 주가가 $2대에서 $16까지 올랐다. 둘째, 2026년 2~5월 실적이 매 분기 추정을 넘고 4월 유상증자 약 $632M로 증설 자금이 생기자 5/22 종가 $140.83(장중 고점은 5/26 $143.16)에 닿았다. 셋째, 두 번 식었다. 6월 이사 장내 매도와 7월 Tongmei 상하이 상장 철회 뒤 7/29 종가 $36.97까지 빠졌다가 2Q 흑자 전환으로 반등했다. 그리고 10월 말부터 다시 식었다 — 3Q 서프라이즈 다음 날 −9.6%(10/29 $60.88 → 10/30 $55.06), 11/2 Marvell–Lumentum 합병 발표 뒤 업종 동반 하락으로 11/5 $36.72. 시장은 실적보다 업종 위험 회피와 공급 과잉·중국 위험을 먼저 본다.",
+   "why_excited": "열광은 세 단계였다. 첫째, 2025년 하반기 AI 광 연결에서 InP 부족이 드러나며 주가가 $2대에서 $16까지 올랐다. 둘째, 2026년 2~5월 실적이 매 분기 추정을 넘고 4월 유상증자 약 $632M로 증설 자금이 생기자 5/22 종가 $140.83(장중 고점은 5/26 $143.16)에 닿았다. 셋째, 두 번 식었다. 6월 이사 장내 매도와 7월 Tongmei 상하이 상장 철회 뒤 7/29 종가 $36.97까지 빠졌다가 2Q 흑자 전환으로 반등했다. 그리고 10월 말부터 다시 식었다 — 3Q 서프라이즈 다음 날 −9.6%(10/29 $60.88 → 10/30 $55.06), 11/2 Marvell–Lumentum 합병 발표 뒤 업종 동반 하락으로 11/5 $36.72. 시장은 실적보다 업종 위험 회피와 공급 과잉·중국 위험을 먼저 본다. 리포트 뒤 11월에도 업종 급락이 두 번 더 왔다(11/20 −12.3%, 11/24 −16.9%). 12/4~12/7 이틀 동안 다시 18.5% 빠져 12/7 종가 $33.72는 1년 전의 2.65배, 종가 고점보다 76% 낮다 — 그사이 회사 공시는 13G 1건이었다.",
    "lenses": [
     {
      "lens": "구조적 체질 변화",
@@ -2844,8 +2917,8 @@
   ]
  },
  "next_event": {
-  "date": "2026-11-09",
-  "tag": "3Q26 10-Q 제출 기한(분기 말 후 40일, 예상) — 구매 약정·고객 집중·RPO 확인"
+  "date": "2027-02-18",
+  "tag": "4Q26 실적(날짜 미공지 — 전년 2/19 기준 추정)"
  },
  "main_metric": "eps",
  "main_metric_why": "회사가 비GAAP EPS로 가이던스를 낸다",
@@ -2885,31 +2958,34 @@
   "DSO": "매출채권 회수 일수"
  },
  "names": [
-  "Lumentum",
-  "Coherent",
-  "Casela",
-  "Marvell",
-  "Nomura",
+  "AXT",
+  "Applied Optoelectronics",
   "B. Riley",
-  "Wedbush",
+  "CCTC",
+  "Casela",
+  "Coherent",
   "Craig-Hallum",
-  "Needham",
-  "Northland",
-  "Sumitomo",
-  "JX",
+  "Eoptolink",
+  "Fabrinet",
   "Freiberger",
+  "Geode",
+  "JP",
+  "JPMorgan",
+  "JP모건",
+  "JX",
+  "Lumentum",
+  "MACOM",
+  "Marvell",
+  "Maytree",
+  "Needham",
+  "Nomura",
+  "Northland",
+  "SOXX",
+  "Sumitomo",
   "Umicore",
   "Vital Materials",
-  "CCTC",
-  "Yunnan Germanium",
-  "Applied Optoelectronics",
-  "Fabrinet",
-  "MACOM",
-  "Eoptolink",
-  "Geode",
-  "Maytree",
-  "AXT",
-  "SOXX"
+  "Wedbush",
+  "Yunnan Germanium"
  ],
  "moat": {
   "summary": "해자는 저결함 대구경 InP를 키우는 결정 성장 기술과 원재료 수직계열화다. 다만 둘 다 중국 생산이라는 같은 지붕 아래 있어, 수출 허가가 해자를 우회하는 약점이다.",
@@ -3437,17 +3513,17 @@
    {
     "period": "FY2027",
     "capex": 0.1,
-    "rev": 0.5,
-    "kind": "가이던스"
+    "rev": 0.53,
+    "kind": "컨센서스"
    },
    {
     "period": "FY2028",
     "capex": 0.15,
-    "rev": 0.594,
+    "rev": 0.76,
     "kind": "컨센서스"
    }
   ],
-  "capex_source": "TTM·1H26 = 10-Q 현금흐름표 유형자산 취득 · FY2027 = 회사 계획 약 $100M(추정치 원천의 'guidance') · FY2028 = 컨센서스 $150M. 매출은 컨센서스 낮은 쪽",
+  "capex_source": "TTM·1H26 = 10-Q 현금흐름표 유형자산 취득 · FY2027 = 회사 계획 약 $100M(추정치 원천의 'guidance') · FY2028 = 컨센서스 $150M. 매출은 컨센서스 낮은 쪽 · 매출은 그해 컨센서스(FY2027 $530M·FY2028 $760M)로 맞췄다(2026-12-01)",
   "facilities": {
    "count": 7,
    "count_basis": "FY2025 10-K Item 2 Properties — 7개 시설, 합계 1,295,314 sq ft(2026-03-17 기준). 생산 6곳·본사 1곳",
@@ -3567,6 +3643,24 @@
     "why": "3Q 선수금 $43.5M 장기공급계약 체결 — 10% 초과 고객의 이름은 공시되지 않아 가설이다"
    },
    {
+    "name": "Coherent",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "InP 기판",
+    "source": "3Q 콜·회사 발표(선수금 공급 계약)",
+    "why": "선수금을 낸 공급 계약 상대로 공개됐다 — 매출 몫은 공시되지 않았다"
+   },
+   {
+    "name": "Casela",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "InP 기판",
+    "source": "3Q 콜·회사 발표(선수금 공급 계약)",
+    "why": "선수금을 낸 공급 계약 상대로 공개됐다 — 매출 몫은 공시되지 않았다"
+   },
+   {
     "name": "나머지 상위 4개 고객",
     "share": [
      0.17,
@@ -3668,6 +3762,28 @@
     "segment": "기판(InP·GaAs·Ge)",
     "why": "같은 사이클의 가격"
    }
+  ],
+  "products": [
+   {
+    "name": "InP·GaAs·Ge 기판",
+    "segment": "기판(InP·GaAs·Ge)",
+    "hs": "381800",
+    "share": 0.85,
+    "inputs": [
+     "doped_wafer"
+    ],
+    "basis": "전자용 도핑 화합물 웨이퍼"
+   },
+   {
+    "name": "갈륨·인듐 등 원재료",
+    "segment": "원재료(연결 합작사)",
+    "hs": "811292",
+    "share": 0.15,
+    "inputs": [
+     "indium"
+    ],
+    "basis": "갈륨·인듐 가공 전"
+   }
   ]
  },
  "leaders": {
@@ -3763,7 +3879,7 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "thesis": "InP 부족이 2027년까지 이어지는데 Fwd 1Y P/E가 12.2배다",
+    "thesis": "InP 부족이 2027년까지 이어지는데 Fwd 1Y P/E가 10.6배다",
     "evidence": [
      "3Q 매출 $73.4M(+162% YoY)·총이익률 56.1%",
      "잔고 $500M+ · 리드타임 9개월 이상",
@@ -3773,11 +3889,11 @@
    },
    {
     "seat": "Buy",
-    "thesis": "하락은 업종 동반이고 회사 숫자는 가이던스를 넘고 있다",
+    "thesis": "12/4~12/7 −18.5%는 업종 매도이고 회사 숫자·발언은 바뀌지 않았다",
     "evidence": [
-     "10/28 → 11/6 −40%, 같은 주 LITE −37%·AAOI −30%",
-     "4Q 가이던스 약 $90M(허가 보유분만)",
-     "Nomura 개시 Buy(11/4)"
+     "12/4~12/7 회사 공시는 13G 1건뿐",
+     "12/2 UBS 콘퍼런스: 광 연결 확장으로 InP 수요 큰 폭 증가·수출 허가 전망 유지",
+     "4Q 가이던스 약 $90M(허가 보유분만)"
     ],
     "falsifier": "4Q 매출이 $85M 아래"
    },
@@ -3786,8 +3902,8 @@
     "thesis": "싸 보이는지는 어느 추정을 쓰느냐에 달렸다",
     "evidence": [
      "다음 4개 분기 EPS $2.27(3명) vs $3.19 — 40% 차이",
-     "4Q 높은 쪽 추정 $0.70 > 가이던스 $0.57~0.59",
-     "DCF 기본 ≈ 시가총액"
+     "낮은 쪽 추정 기준 14.9배 vs 동종 중앙 17.0배",
+     "연 변동성 158% — 업사이드 +16%는 한 주 등락 안"
     ],
     "falsifier": "두 추정이 4Q 실적 뒤 $3 근처로 수렴"
    },
@@ -3818,15 +3934,15 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "총이익률 56%, 잔고 $500M+ 회사가 12배다"
+      "text": "총이익률 56%, 잔고 $500M+ 회사가 10.6배다"
      },
      {
       "seat": "Buy",
-      "text": "−40%는 업종 매도이고 회사 공시는 없었다"
+      "text": "이틀 −18.5% 동안 회사 공시는 13G 하나였다"
      },
      {
       "seat": "Neutral",
-      "text": "12배는 높은 쪽 추정 기준이다. 낮은 쪽이면 17배로 동종과 같다"
+      "text": "10.6배는 높은 쪽 추정 기준이고 낮은 쪽이면 14.9배다"
      },
      {
       "seat": "Sell",
@@ -3843,8 +3959,8 @@
     "remarks": [
      {
       "seat": "Buy",
-      "to": "Sell",
-      "text": "회사는 장기계약 고객도 2~3배 증량을 요청했다고 답했다"
+      "to": "Neutral",
+      "text": "낮은 쪽 14.9배도 동종 중앙 17.0배보다 12% 낮다 — 12/1의 '동종과 같다'는 이제 맞지 않는다"
      },
      {
       "seat": "Sell",
@@ -3892,8 +4008,8 @@
      },
      {
       "seat": "Neutral",
-      "text": "Neutral로 둔다",
-      "moved": "Neutral"
+      "text": "Buy로 옮긴다 — 낮은 쪽 추정으로도 동종보다 싸고 DCF 기본이 시가총액 위(+8%)로 올라왔다",
+      "moved": "Buy"
      },
      {
       "seat": "Sell",
@@ -3909,16 +4025,859 @@
    }
   ],
   "final": {
-   "rating": "Neutral",
+   "rating": "Buy",
    "votes": {
     "Strong Buy": "Buy",
     "Buy": "Buy",
-    "Neutral": "Neutral",
+    "Neutral": "Buy",
     "Sell": "Neutral",
     "Strong Sell": "Sell"
    },
-   "reason": "Buy 쪽의 '동종보다 싸다'는 높은 쪽 추정($3.19)에서만 성립하고, 낮은 쪽($2.27)이면 배수가 동종과 같다는 Neutral의 반박이 살아남았다. DCF 기본이 시가총액과 거의 같고 Tongmei 외부 지분 확대가 아직 빠져 있어, 가를 자료(3Q 10-Q·4Q 총이익률) 전에는 한 방향으로 기울 근거가 약하다",
-   "dissent": "Sell 자리 — 2027년 공급 과잉과 Tongmei 희석은 4Q 실적과 사모 마감 전까지 가를 수 없다"
+   "reason": "12/1 토론을 Neutral로 묶은 반박('낮은 쪽 추정이면 동종과 같은 배수', 'DCF 기본 ≈ 시가총액')이 12/7 종가 $33.72에서는 성립하지 않는다 — 낮은 쪽 추정 14.9배 vs 동종 중앙 17.0배, DCF 기본 +8%. 이 변화는 회사 숫자가 아니라 가격(−11%)에서 왔고 그사이 부정적 공시는 없었다",
+   "dissent": "Sell 자리 — 2027년 공급 과잉·Tongmei 희석·중국 수출 허가는 4Q 실적과 사모 마감 전까지 가를 수 없고, 연 변동성 158%에서 업사이드 +16%는 얇다"
+  }
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2011-12-31",
+   "1년 전(미공시)"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     66.143
+    ],
+    "accum": [
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   31.861
+  ],
+  "intangibles": [],
+  "dep_annual": [
+   {
+    "year": 2011,
+    "dep": 3.41,
+    "amort": 0.0
+   },
+   {
+    "year": 2010,
+    "dep": 2.916,
+    "amort": 0.0
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "da": 2.296,
+    "ppe_net": 166.459,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 2.243,
+    "ppe_net": 159.721,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 2.223,
+    "ppe_net": 159.035,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 2.26,
+    "ppe_net": 159.714,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 2.306,
+    "ppe_net": 159.283,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 2.319,
+    "ppe_net": 161.86,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 2.435,
+    "ppe_net": 164.622,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 2.506,
+    "ppe_net": 174.924,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 2.608,
+    "ppe_net": 194.37,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기). 분기 유형자산 총액이 없어 순액 기준",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    170.964,
+    90.39
+   ],
+   "ebit": [
+    33.432,
+    -24.308
+   ],
+   "acq_amort": [
+    0.0,
+    0.0
+   ],
+   "tax_rate": 0.21,
+   "lease_liab": [
+    2.048,
+    2.149,
+    2.481
+   ],
+   "lease_rate": 0.046,
+   "impairment_cum": 0.0,
+   "capital": {
+    "nwc": [
+     -30.285,
+     94.689,
+     103.982
+    ],
+    "ppe": [
+     194.37,
+     159.283,
+     166.459
+    ],
+    "rou": [
+     2.138,
+     2.103,
+     2.451
+    ],
+    "other": [
+     -18.129,
+     15.799,
+     10.214
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-12-31",
+    "rev": 26.795,
+    "ebit": -1.001,
+    "cogs": 18.199,
+    "capex": -0.3,
+    "da": 2.069,
+    "amort": null,
+    "bal": {
+     "ar": 29.252,
+     "inv": 89.629,
+     "prepaid": 13.977,
+     "ap": 10.084,
+     "accrued": 18.164,
+     "deferred_rev": 0.338,
+     "ppe": 161.017,
+     "rou": 1.761,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 17.953
+    },
+    "lease": 1.807
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-03-31",
+    "rev": 19.405,
+    "ebit": -4.437,
+    "cogs": 14.295,
+    "capex": 3.616,
+    "da": 2.118,
+    "amort": null,
+    "bal": {
+     "ar": 21.345,
+     "inv": 91.678,
+     "prepaid": 12.07,
+     "ap": 6.766,
+     "accrued": 13.201,
+     "deferred_rev": 1.115,
+     "ppe": 162.524,
+     "rou": 1.659,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 19.574
+    },
+    "lease": 1.687
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-06-30",
+    "rev": 18.595,
+    "ebit": -6.845,
+    "cogs": 16.88,
+    "capex": 3.176,
+    "da": 2.125,
+    "amort": null,
+    "bal": {
+     "ar": 19.857,
+     "inv": 87.063,
+     "prepaid": 10.576,
+     "ap": 4.692,
+     "accrued": 16.949,
+     "deferred_rev": 0.183,
+     "ppe": 158.672,
+     "rou": 1.473,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 15.548
+    },
+    "lease": 1.484
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-30",
+    "rev": 17.366,
+    "ebit": -6.727,
+    "cogs": 15.5,
+    "capex": 4.386,
+    "da": 2.181,
+    "amort": null,
+    "bal": {
+     "ar": 18.883,
+     "inv": 86.383,
+     "prepaid": 11.474,
+     "ap": 6.369,
+     "accrued": 15.52,
+     "deferred_rev": 0.563,
+     "ppe": 158.773,
+     "rou": 2.878,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 16.222
+    },
+    "lease": 2.88
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-31",
+    "rev": 20.429,
+    "ebit": -3.56,
+    "cogs": 15.802,
+    "capex": -0.703,
+    "da": 2.298,
+    "amort": null,
+    "bal": {
+     "ar": 19.256,
+     "inv": 86.503,
+     "prepaid": 12.643,
+     "ap": 9.617,
+     "accrued": 19.019,
+     "deferred_rev": 0.305,
+     "ppe": 166.348,
+     "rou": 2.799,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 13.251
+    },
+    "lease": 2.809
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-31",
+    "rev": 22.688,
+    "ebit": -3.347,
+    "cogs": 16.594,
+    "capex": 4.392,
+    "da": 2.192,
+    "amort": null,
+    "bal": {
+     "ar": 25.058,
+     "inv": 85.943,
+     "prepaid": 11.474,
+     "ap": 10.262,
+     "accrued": 12.697,
+     "deferred_rev": 0.535,
+     "ppe": 163.122,
+     "rou": 2.657,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 9.788
+    },
+    "lease": 2.674
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "rev": 27.923,
+    "ebit": -1.885,
+    "cogs": 20.271,
+    "capex": 0.271,
+    "da": 2.248,
+    "amort": null,
+    "bal": {
+     "ar": 27.163,
+     "inv": 85.774,
+     "prepaid": 11.187,
+     "ap": 11.655,
+     "accrued": 12.268,
+     "deferred_rev": 1.106,
+     "ppe": 161.332,
+     "rou": 2.531,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 8.584
+    },
+    "lease": 2.554
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "rev": 23.645,
+    "ebit": -3.406,
+    "cogs": 17.963,
+    "capex": 0.941,
+    "da": 2.296,
+    "amort": null,
+    "bal": {
+     "ar": 27.97,
+     "inv": 86.109,
+     "prepaid": 14.991,
+     "ap": 12.78,
+     "accrued": 11.941,
+     "deferred_rev": 0.367,
+     "ppe": 166.459,
+     "rou": 2.451,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 10.214
+    },
+    "lease": 2.481
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 25.105,
+    "ebit": -6.165,
+    "cogs": 20.697,
+    "capex": 0.167,
+    "da": 2.243,
+    "amort": null,
+    "bal": {
+     "ar": 25.64,
+     "inv": 85.077,
+     "prepaid": 13.744,
+     "ap": 12.356,
+     "accrued": 14.556,
+     "deferred_rev": 1.59,
+     "ppe": 159.721,
+     "rou": 2.479,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 10.589
+    },
+    "lease": 2.513
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "rev": 19.356,
+    "ebit": -10.275,
+    "cogs": 20.597,
+    "capex": 0.51,
+    "da": 2.223,
+    "amort": null,
+    "bal": {
+     "ar": 22.863,
+     "inv": 80.409,
+     "prepaid": 8.075,
+     "ap": 11.106,
+     "accrued": 11.63,
+     "deferred_rev": 0.193,
+     "ppe": 159.035,
+     "rou": 2.353,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 12.364
+    },
+    "lease": 2.387
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "rev": 17.974,
+    "ebit": -6.745,
+    "cogs": 16.541,
+    "capex": 0.279,
+    "da": 2.26,
+    "amort": null,
+    "bal": {
+     "ar": 22.794,
+     "inv": 80.063,
+     "prepaid": 6.996,
+     "ap": 11.242,
+     "accrued": 12.372,
+     "deferred_rev": 0.331,
+     "ppe": 159.714,
+     "rou": 2.233,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 14.98
+    },
+    "lease": 2.264
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "rev": 27.955,
+    "ebit": -1.123,
+    "cogs": 21.731,
+    "capex": 2.175,
+    "da": 2.306,
+    "amort": null,
+    "bal": {
+     "ar": 33.837,
+     "inv": 77.656,
+     "prepaid": 7.052,
+     "ap": 10.848,
+     "accrued": 12.502,
+     "deferred_rev": 0.506,
+     "ppe": 159.283,
+     "rou": 2.103,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 15.799
+    },
+    "lease": 2.149
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 23.041,
+    "ebit": -3.833,
+    "cogs": 18.215,
+    "capex": 3.031,
+    "da": 2.319,
+    "amort": null,
+    "bal": {
+     "ar": 26.849,
+     "inv": 81.651,
+     "prepaid": 9.69,
+     "ap": 12.947,
+     "accrued": 14.798,
+     "deferred_rev": 0.103,
+     "ppe": 161.86,
+     "rou": 1.982,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 16.215
+    },
+    "lease": 2.02
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "rev": 26.924,
+    "ebit": -1.585,
+    "cogs": 18.946,
+    "capex": 1.372,
+    "da": 2.435,
+    "amort": null,
+    "bal": {
+     "ar": 32.016,
+     "inv": 90.168,
+     "prepaid": 8.347,
+     "ap": 16.141,
+     "accrued": 12.864,
+     "deferred_rev": 0.894,
+     "ppe": 164.622,
+     "rou": 1.854,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 15.9
+    },
+    "lease": 1.902
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "rev": 47.589,
+    "ebit": 10.423,
+    "cogs": 26.223,
+    "capex": 7.226,
+    "da": 2.506,
+    "amort": null,
+    "bal": {
+     "ar": 36.675,
+     "inv": 96.322,
+     "prepaid": 15.558,
+     "ap": 14.373,
+     "accrued": 27.052,
+     "deferred_rev": 12.078,
+     "ppe": 174.924,
+     "rou": 1.766,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 4.577
+    },
+    "lease": 1.797
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "rev": 73.41,
+    "ebit": 28.427,
+    "cogs": 32.315,
+    "capex": 13.981,
+    "da": 2.608,
+    "amort": null,
+    "bal": {
+     "ar": 39.685,
+     "inv": 103.658,
+     "prepaid": 27.334,
+     "ap": 18.043,
+     "accrued": 100.407,
+     "deferred_rev": 82.512,
+     "ppe": 194.37,
+     "rou": 2.138,
+     "goodwill": null,
+     "intangibles": null,
+     "other": -18.129
+    },
+    "lease": 2.048
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2009,
+     1.569
+    ],
+    [
+     2010,
+     2.339
+    ],
+    [
+     2011,
+     2.473
+    ],
+    [
+     2012,
+     3.468
+    ],
+    [
+     2013,
+     3.424
+    ],
+    [
+     2014,
+     4.144
+    ],
+    [
+     2015,
+     5.664
+    ],
+    [
+     2016,
+     5.85
+    ],
+    [
+     2017,
+     4.827
+    ],
+    [
+     2018,
+     5.897
+    ],
+    [
+     2019,
+     5.834
+    ],
+    [
+     2020,
+     7.135
+    ],
+    [
+     2021,
+     10.328
+    ],
+    [
+     2022,
+     13.913
+    ],
+    [
+     2023,
+     12.081
+    ],
+    [
+     2024,
+     14.543
+    ],
+    [
+     2025,
+     9.049
+    ]
+   ],
+   "sga": [
+    [
+     2009,
+     13.389
+    ],
+    [
+     2010,
+     13.972
+    ],
+    [
+     2011,
+     14.836
+    ],
+    [
+     2012,
+     15.419
+    ],
+    [
+     2013,
+     16.066
+    ],
+    [
+     2014,
+     14.97
+    ],
+    [
+     2015,
+     16.064
+    ],
+    [
+     2016,
+     13.88
+    ],
+    [
+     2017,
+     17.009
+    ],
+    [
+     2018,
+     19.003
+    ],
+    [
+     2019,
+     19.305
+    ],
+    [
+     2020,
+     19.2
+    ],
+    [
+     2021,
+     24.189
+    ],
+    [
+     2022,
+     25.654
+    ],
+    [
+     2023,
+     22.806
+    ],
+    [
+     2024,
+     24.096
+    ],
+    [
+     2025,
+     24.169
+    ]
+   ]
+  },
+  "missing": [
+   "영업권",
+   "무형자산",
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "1051627",
+  "as_of": "2026-12-01",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926010661/axti20250625_def14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-03-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm"
+  },
+  "form4_12m": {
+   "filings": 38,
+   "read": 38,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 42,
+   "sell_usd": 74873250,
+   "sell_planned_n": 0
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "매출 컨센서스 FY2026 $245M → FY2028 $760M은 연 76%(계산)로 5년 2배 기준을 크게 넘는다. 반대 근거 — 중국 신규 진입·증설로 2027~28 공급 과잉이 오면 장당 가격이 먼저 꺾인다",
+    "evidence": "3Q26 실적 보도자료 8-K(2026-10-29) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001051627&type=8-K"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "TTM ROIC 11.5%(계산)가 자본비용 11.6%와 같은 수준이다 — TTM에 적자 분기가 섞여 있다. 반대 근거 — 3Q 비GAAP 영업이익률 40.2%·총이익률 56.1%로 최근 분기 수익성은 높다. 다만 해자가 기술보다 공급 부족에서 오면 증설과 함께 사라진다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "현금·투자 $825.9M(4월 유상증자)로 InP 캐파를 2025년 말 대비 2.75~3배로 늘리고 2027년 다시 2배를 목표로 한다. 반대 근거 — 증설 재원 일부가 Tongmei 외부 사모(최대 $545M)라 AXT 주주 몫이 줄어든다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "12개월 Form 4 매도 42건 $74.9M(사전 계획 0건), 장내 매수 0건이다. 반대 근거 — 주가가 1년 새 3배 넘게 오른 구간의 차익 실현일 수 있다",
+    "evidence": "Form 4(SEC) — people_pack 2026-12-01"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "2년 뒤(5~8번째 분기) EPS 추정 $4.26이 다음 12개월 $3.19보다 34% 높다(계산). 잔고가 $100M 이상에서 $500M 이상으로 커졌다. 반대 근거 — 추정 범위가 넓다(FY2027 EPS $2.3~4.8)",
+    "evidence": "3Q26 실적 보도자료 8-K(2026-10-29) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001051627&type=8-K"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배(시가총액 약 $12.5B)는 순이익 약 $600M 이상이 필요해 FY2028 컨센서스(EPS $4.99 × 6,570만 주 ≈ $330M)의 약 2배다 — 5배 경로는 열려 있지 않다. 반대 근거 — 2배는 FY2028 컨센서스에 동종 중앙 배수를 곱하면 닿는다",
+    "evidence": "3Q26 실적 보도자료 8-K(2026-10-29) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001051627&type=8-K"
+   }
+  },
+  "lynch": {
+   "class": "고성장",
+   "why": "매출 +162%·흑자 전환(3Q) — 다만 공급 부족에 기댄 순환 성장 성격이 강하다"
+  },
+  "dissent": {
+   "view": "people",
+   "why": "주가가 70% 넘게 빠지는 동안에도 내부자 장내 매수가 없었다 — 경영진이 지금 값을 싸다고 보는지 행동으로는 확인되지 않는다"
+  },
+  "hold": {
+   "kpis": [
+    "InP 분기 매출과 장당 가격",
+    "비GAAP 총이익률 55~60% 유지",
+    "중국 수출 허가 보유 물량 비중"
+   ],
+   "rule": "가격만 빠지고 잔고 $500M·총이익률 55% 이상이 유지되면 투자 논리는 유지된다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "InP 부족이 숫자로 나왔다",
+    "claim": "AI 광 연결용 InP 기판이 부족해 3Q 매출 +162%, 총이익률 56%를 냈고 잔고는 $500M을 넘었다",
+    "evidence": "3Q 매출 $73.4M(InP $54.3M), 4Q 가이던스 약 $90M, Lumentum 선수금 $43.5M",
+    "variant": "시장은 업종 매도와 공급 과잉 우려로 Fwd 1Y P/E 10.6배까지 깎았지만, 잔고는 2027년까지 차 있다고 회사가 말했다",
+    "proof": "4Q 매출 $90M·총이익률 60% 근처",
+    "source": "3Q26 실적 보도자료 8-K(2026-10-29) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001051627&type=8-K"
+   },
+   {
+    "title": "캐파 3배, 2027년 다시 2배",
+    "claim": "InP 캐파를 2026년 말 2025년 말의 2.75~3배로 앞당기고 2027년 다시 2배를 목표로 한다",
+    "evidence": "3Q 콜 캐파 발언, 현금·투자 $825.9M",
+    "variant": "증설을 공급 과잉의 씨앗으로만 보지만 장기 계약·선수금이 물량을 받친다",
+    "proof": "6인치 매출 시작·2027 1Q 매출 $117M(컨센서스) 근처",
+    "source": "3Q26 어닝콜(2026-10-29)"
+   },
+   {
+    "title": "순현금이 시가총액의 34%",
+    "claim": "시가총액 약 $2.22B에 순현금 약 $0.75B라 사업 가치는 약 $1.47B다",
+    "evidence": "현금·투자 $825.9M − 차입 $73.7M(3Q)",
+    "variant": "Tongmei 외부 지분과 중국 위험을 감안해도 사업 가치는 FY2027 컨센서스 순이익의 약 6배다(계산)",
+    "proof": "Tongmei 사모 마감 조건과 AXT 지분율",
+    "source": "https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-10-29",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q26 실적 — 잔고 $500M 이상",
+    "reaction": "−5.4%"
+   },
+   {
+    "date": "2026-11-02",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "Marvell–Lumentum 합병 발표 뒤 광 업종 매도",
+    "reaction": "−12.5%"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "AI 하드웨어 업종 급락",
+    "reaction": "−22.8%"
+   },
+   {
+    "date": "2026-11-20",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "업종 급락",
+    "reaction": "−12.3%"
+   },
+   {
+    "date": "2026-12(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "Tongmei 외부 사모 마감",
+    "check": "최종 금액·AXT 지분율(73.4% 근처)",
+    "then": "금액이 커지면 주주 몫 희석 → 약세 쪽"
+   },
+   {
+    "date": "2027-02-18(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·1Q27 가이던스",
+    "check": "4Q 매출 $90M 이상, 비GAAP 총이익률 58% 이상, 1Q 가이던스 $100M 이상",
+    "then": "넘으면 기본~강세, 못 미치면 약세"
+   }
+  ],
+  "trade": {
+   "watch": "11월 저점대($30~32)는 업종 급락이 두 번 만든 자리다",
+   "confirm": "4Q 매출 $90M 이상과 총이익률 58% 이상",
+   "invalid": "4Q 매출이 $80M 아래거나 InP 장당 가격 하락 발언",
+   "trim": "목표주가 부근은 Fwd 1Y P/E가 동종 중앙(17배)에 다가가는 자리다",
+   "style": "11월에만 하루 ±12% 넘는 날이 다섯 번 — 업종 뉴스에 크게 흔들린다"
   }
  }
 }
