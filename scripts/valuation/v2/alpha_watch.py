@@ -231,13 +231,24 @@ def priority(x, alpha, now, c=None):
     return round(s, 2)
 
 
+RUN_N, NEW_SLOTS = 25, 10   # chiip-valuation-queue 한 회차 처리 수·그중 신규 발굴 몫
+
+
 def ordered(now=None, c=None):
     """대기열을 우선순위 순으로 — chiip-valuation-queue가 이 순서로 처리한다(`--queue-order`)"""
     import score as alpha_mod
     _, rows = alpha_mod.load_latest()
     alpha = {k: v.get("total") for k, v in rows.items()}
     now = now or common.now_kst()
-    return sorted(load_queue(), key=lambda x: -priority(x, alpha, now, c))
+    q = sorted(load_queue(), key=lambda x: -priority(x, alpha, now, c))
+    # 신규 발굴 예약 자리(마스터 지시 2026-12-08 "유입 넓혀") — 한 회차 25종목 중 16~25번째 10자리는 '신규 발굴' 몫.
+    # 사건 항목(SEC 공시 174건 등)에 밀려 하루 20종목 할당이 이틀에 1종목만 알파를 받았다(12/7~12/8)
+    new = [x for x in q if str(x.get("reason") or "").startswith("신규 발굴")][:NEW_SLOTS]
+    if not new:
+        return q
+    ids = {id(x) for x in new}
+    rest = [x for x in q if id(x) not in ids]
+    return rest[:RUN_N - NEW_SLOTS] + new + rest[RUN_N - NEW_SLOTS:]
 
 
 def prune(c, today):

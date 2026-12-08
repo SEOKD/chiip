@@ -299,6 +299,43 @@ def block(eid, why):
     BLOCKED.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+MOVE_MIN = 0.15   # 재작성 허용 — 지난 리포트 가격 대비 종가 변화(2026-12-08)
+
+
+def moved(eid, ticker):
+    """지난 리포트(등급 원장) 가격 대비 지금 종가 변화율 — ±MOVE_MIN 이상이면 그 값, 아니면 None(새 사건 없음)"""
+    led = ROOT / "knowledge" / "models" / "tenbagger" / "rating_ledger.csv"
+    pf = ROOT / "knowledge" / "models" / "valuation" / "prices" / f"{eid}.csv"
+    if not led.exists() or not pf.exists():
+        return None
+    px0 = None
+    with led.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            if r.get("ticker") == ticker and r.get("price"):
+                px0 = float(r["price"])
+    rows = [x for x in pf.read_text(encoding="utf-8").splitlines()[1:] if x.strip()]
+    try:
+        px = float(rows[-1].split(",")[1])
+    except (IndexError, ValueError):
+        return None
+    if not px0 or px <= 0:
+        return None
+    ch = px / px0 - 1
+    return ch if abs(ch) >= MOVE_MIN else None
+
+
+def new_unscored(today, n=10):
+    """신규 발굴 장부(radar/daily_new.py)에 올랐는데 아직 알파가 없는 종목 — 최근 할당부터 n개"""
+    log = ROOT / "knowledge" / "models" / "discovery" / "daily_new.csv"
+    al = ROOT / "knowledge" / "models" / "alpha" / "latest.json"
+    if not log.exists():
+        return []
+    rows = (json.loads(al.read_text(encoding="utf-8")).get("rows") or {}) if al.exists() else {}
+    with log.open(encoding="utf-8", newline="") as f:
+        ids = [r["id"] for r in csv.DictReader(f) if r.get("id")]
+    return [i for i in reversed(ids) if i not in rows][:n]
+
+
 def pick(today=None):
     today = today or date.today()
     done = recent(today) | blocked_ids()   # 막힌 종목은 다음 후보로(2026-11-18)
@@ -359,9 +396,12 @@ def pick(today=None):
             if False and v["total"] < th and k not in done and uni[k]["ticker"] not in done:   # 알파 5.0 미만은 고르지 않는다(2026-11-30) — 코드 삭제 금지라 끈다
                 return {"id": k, "name": v.get("name") or uni[k].get("name"), "ticker": uni[k]["ticker"], "reason": f"알파 {v['total']}(5.0 이상 후보 소진)"}
         soon = recent(today, REPEAT_MIN_DAYS) | blocked_ids() | low_upside(today, uni)   # 막힌 종목·원장 업사이드 +10% 미만도 재작성에서 뺀다(2026-12-01 — AXTI·WDC가 관문 미달인데 다시 뽑혔다)
-        for k, v in scored:
-            if v["total"] >= th and k not in soon and uni[k]["ticker"] not in soon:
-                return {"id": k, "name": v.get("name") or uni[k].get("name"), "ticker": uni[k]["ticker"], "reason": f"알파 {v['total']}(후보 소진, {REPEAT_MIN_DAYS}일 지난 재작성)"}
+        for k, v in scored:   # 재작성은 지난 리포트 뒤 새 사건(주가 ±15%)이 있을 때만(마스터 지시 2026-12-08 "왤케 한 번 다뤘던 종목만 리포트로 쓰나?" → "유입 넓혀")
+            if v["total"] >= th and k not in soon and uni[k]["ticker"] not in soon and moved(k, uni[k]["ticker"]):
+                return {"id": k, "name": v.get("name") or uni[k].get("name"), "ticker": uni[k]["ticker"], "reason": f"알파 {v['total']}(후보 소진, 지난 리포트 뒤 주가 {moved(k, uni[k]['ticker']):+.0%} — 재작성)"}
+    new = new_unscored(today)
+    if new:   # 후보가 없으면 같은 종목을 되풀이하지 않고 신규 발굴 종목에 알파를 먼저 매긴다 — 지시문 docs/tasks/chiip-tenbagger-report.md '후보 소진'
+        return {"id": None, "action": "score_new", "ids": new, "reason": f"후보 소진 — 신규 발굴 {len(new)}종목 알파 산정 후 다시 고른다"}
     return {"id": None, "reason": f"후보 없음(알파 5.0 이상·업사이드 관문 통과 후보 소진 — 시장 전체 스크리너로)"}
 
 

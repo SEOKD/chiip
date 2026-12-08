@@ -98,10 +98,20 @@ def candidates(today):
     g = ROOT / "knowledge" / "models" / "universe" / "global.csv"   # ③ 명부 순환(미국, 날짜 시드)
     if g.exists():
         with g.open(encoding="utf-8", newline="") as fh:
-            us = [(r["id"], r["name"] or r["code"]) for r in csv.DictReader(fh) if r["market"] == "us" and r.get("name")]
+            us = [(r["id"], r["name"] or r["code"]) for r in csv.DictReader(fh) if r["market"] == "us" and r.get("name") and not _shell(r)]
         random.Random(today.toordinal()).shuffle(us)
         out += [(i, n, "글로벌 명부 순환(미국)") for i, n in us]
     return out
+
+
+_SHELL = ("ACQUISITION", " TRUST", " FUND", "WARRANT", " UNITS", " ETF", "PREFERRED", " NOTES", "CAPITAL CORP")
+
+
+def _shell(r):
+    """명부 순환에서 뺄 것 — 기업 인수 목적 회사(SPAC)·신탁·펀드·워런트·우선주·채권형(2026-12-08: 순환 표본에 이런 이름이 섞여 알파 산정 몫을 낭비)"""
+    n = f" {str(r.get('name') or '').upper()}"
+    c = str(r.get("code") or "").upper()
+    return any(s in n for s in _SHELL) or "-" in c or "." in c or (len(c) == 5 and c[-1] in "UWR")   # 5자 끝 U·W·R = SPAC 유닛·워런트·권리
 
 
 _TK = None
