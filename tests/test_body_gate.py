@@ -193,3 +193,19 @@ class RoundupGate(unittest.TestCase):
         for t in ["Nvidia to invest $5B in Intel - Reuters", "Sandisk headlines record quarter", "SK hynix raises HBM prices"]:
             self.assertFalse(g.is_roundup({"doc_type": "기사", "title": t}), t)
         self.assertFalse(g.is_roundup({"doc_type": "공시", "title": "Weekly news roundup"}))
+
+
+class QuotePageGate(unittest.TestCase):
+    """시세·종목 정보 페이지는 새 정보가 아니다(마스터 지시 2026-12-09, 코후 Business Insider)."""
+
+    def test_quote_pages_dropped(self):
+        from radar.pollers.gate import is_quote_page
+        for t in ["Cohu(COHU)｜코후(COHU) 주가 및 데이터 - Business Insider",
+                  "COHU Stock Price, News & Quote", "Cohu Stock Price Today"]:
+            self.assertTrue(is_quote_page({"title": t}), t)
+
+    def test_real_news_kept(self):
+        from radar.pollers.gate import is_quote_page
+        for t in ["Cohu raises guidance as HBM test demand jumps", "삼성전자 주가 급등",
+                  "Why Cohu stock price jumped 20% today", "Sandisk headlines record quarter"]:
+            self.assertFalse(is_quote_page({"title": t}), t)

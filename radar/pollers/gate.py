@@ -142,6 +142,17 @@ def is_roundup(item):
     return item.get("doc_type") == "기사" and bool(ROUNDUP.search(item.get("title") or ""))
 
 
+# 시세·종목 정보 페이지(Business Insider '주가 및 데이터', Yahoo 'Stock Price, News, Quote' 등) — 새 정보가 아니다(마스터 지시 2026-12-09)
+QUOTE_PAGE = re.compile(
+    r"주가\s*(?:및|와|&)\s*(?:데이터|정보|차트|시세|뉴스)|주가\s*(?:정보|시세|차트)\s*$|실시간\s*(?:주가|시세)|"
+    r"\bstock\s+(?:price|quote|chart)s?\s*(?:,|&|and|\||-|$)|\bshare\s+price\s*(?:&|and|\||-|$)|\bstock\s+(?:price\s+)?(?:today|history|forecast)\b|"
+    r"\bquote\s*(?:&|and)\s*(?:history|news)|\bprice\s*(?:&|and)\s*(?:data|news)\b|株価・|株価チャート|股價走勢|股價資訊", re.I)
+
+
+def is_quote_page(item):
+    return bool(QUOTE_PAGE.search(item.get("title") or ""))
+
+
 def keep(item, focus):
     if item.get("sec_always"):   # SEC 상시 감시(config/sec_always.yaml) — 포커스와 무관(2026-11-10 앤트로픽 S-1/A)
         return True
@@ -149,7 +160,7 @@ def keep(item, focus):
                                  "src-tw-hk-ir-docs", "src-tw-hk-ir-qa", "src-fiscal-ir-docs",
                                  "src-tw-revenue-surge", "src-cn-hk-disclosure", "src-yt-ir", "src-gpu-rental", "src-trendforce-pr", "src-price-move", "src-keyperson-gn", "src-semianalysis-jobs", "src-alphavantage", "src-job-boards", "src-partner-trace", "src-gamma-blog", "src-kr-foreign-hiring", "src-deal-watch", "src-tickertrends", "src-consumer-market", "src-ppi-release", "src-cpi-release", "src-kr-exports", "src-consumer-macro"):   # 대만 월매출 급증·중국·홍콩 공시는 수집기가 이미 좁혔다(엔티티 없는 지도 밖 후보, 2026-11-09)   # 대만·홍콩 IR·Fiscal IR 문서(2026-11-08 AT&S 점검)   # 숏 운용사 원문·일본 IR 질의응답은 포커스와 무관하게 저장(2026-10-29)
         return True
-    if not news_allowed(item) or is_roundup(item):
+    if not news_allowed(item) or is_roundup(item) or is_quote_page(item):
         return False
     ents = item.get("entities_matched") or []
     if item.get("doc_type") in ("규제·정책", "학회·협회"):
