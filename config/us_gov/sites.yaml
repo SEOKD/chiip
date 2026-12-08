@@ -12,7 +12,7 @@
   jurisdictions: {state: TX, county: Travis County, city: Austin, school_district: "", appraisal_district: "", utilities: []}
   state_agencies: [환경청(TCEQ), 감사관실, 전력 계통·규제(ERCOT·PUC)]
   meeting_platforms:
-    - {platform: legistar, client: austintexas, body: "Austin City Council 등", verified: "2026-10-28 Web API 응답 확인"}
+    - {platform: legistar, client: austintexas, body: "Austin City Council 등", verified: "2026-10-28 Web API 응답 확인", blocked: "2026-12-08 webapi.legistar.com 전 클라이언트 403 Access Denied(엣지 차단) — 토큰 없이 접근 불가, 우회하지 않는다. 마스터가 Granicus/오스틴 시에 API 토큰을 받으면 token 칸에 넣고 blocked를 지운다"}
   watch_radius_km: 30
 - site_id: us-skhynix-westlafayette
   company: co-skhynix

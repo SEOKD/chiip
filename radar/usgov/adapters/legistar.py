@@ -20,15 +20,19 @@ def run():
     sites = common.load_yaml("config/us_gov/sites.yaml") or []
     lex = lexicon()
     since = (common.now_kst() - timedelta(days=7)).strftime("%Y-%m-%d")
-    cands = []
+    cands, skipped = [], []
     for s in sites:
         for mp in s.get("meeting_platforms") or []:
             if mp.get("platform") != "legistar":
                 continue
+            if mp.get("blocked") and not mp.get("token"):   # 2026-12-08 Web API 403 — 토큰 받기 전까지 호출하지 않는다(차단 우회 금지)
+                skipped.append(mp["client"])
+                continue
             base = API.format(client=mp["client"])
-            events = json.loads(common.http_get(f"{base}/events", {"$filter": f"EventDate ge datetime'{since}'"}))
+            tok = {"token": common.load_env().get(mp["token"])} if mp.get("token") else {}
+            events = json.loads(common.http_get(f"{base}/events", {"$filter": f"EventDate ge datetime'{since}'", **tok}))
             for ev in events:
-                items = json.loads(common.http_get(f"{base}/events/{ev['EventId']}/eventitems"))
+                items = json.loads(common.http_get(f"{base}/events/{ev['EventId']}/eventitems", tok or None))
                 for it in items:
                     title = it.get("EventItemTitle") or ""
                     names = [eid for eid, info in lex.items() if any(n.lower() in title.lower() for n in info["names"])]
@@ -47,7 +51,7 @@ def run():
         str(c.get("published_at") or ""), "규제·정책", "en", c["original_title"][:200],
         extra={"policy_level": "지방", "codename": c["match_text"]}) for c in cands])
     common.record_health(SOURCE_ID, True)
-    print(f"Legistar: 역방향 후보 신규 {n}")
+    print(f"Legistar: 역방향 후보 신규 {n}" + (f" · 토큰 대기로 건너뜀 {', '.join(skipped)}" if skipped else ""))
     return len(cands), len(radar)
 
 
