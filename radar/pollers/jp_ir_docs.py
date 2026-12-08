@@ -47,6 +47,7 @@ KINDS = [  # 앞에서부터 — 'Q&A 書き起こし'는 전문, '動画配信(
 ]
 KIND_KO = {"transcript": "결산설명회 전문", "qa": "결산설명회 질의응답", "presentation": "결산설명회 자료(PT)", "tanshin": "결산 단신", "supplement": "결산 보충 자료"}
 QA_KINDS, MAT_KINDS = ("transcript", "qa"), ("presentation", "tanshin", "supplement")
+NONRESULT_RE = re.compile(r"ir[-_ ]?day|business[-_ ]?strategy|strategy|経営方針|経営戦略|中期経営計画|事業戦略|事業説明会|IR\s*Day|investor\s*day|medium[-_ ]term", re.I)
 DOC_RE = re.compile(r"\.(pdf|ashx|pptx?)(\?|$)|PDF", re.I)
 CTX_RE = re.compile(r"決算|説明会|四半期|中間|通期|年度|月期|FY|Q[1-4]|[1-4]Q\d|results|earnings|briefing|presentation|法說|法人說明|說明會|簡報|季|業績|业绩|財報|财报|transcript", re.I)
 EXCLUDE_RE = re.compile(r"よくある|株主総会|招集|統合報告|有価証券報告|コーポレート・ガバナンス|個人投資家|ESG|サステナ|English|英語版", re.I)
@@ -405,6 +406,8 @@ def _expect(cs, d, docs, today, holidays, st, cid):
         return
     if d["kind"] != "presentation" or ex:
         return
+    if NONRESULT_RE.search(_z(f"{d.get('title') or ''} {urllib.parse.unquote(d['url'])}")):
+        return   # IR Day·경영 전략·중기 계획 자료는 결산 설명회가 아니다 — Q&A를 기다리지 않는다(2026-12-09 교세라 FY27_BusinessStrategy.pdf 오경보)
     publishes_qa = any(x["kind"] in QA_KINDS for x in docs)
     has_now = any(x["kind"] in QA_KINDS and d["period"] and x["period"] == d["period"] for x in docs)
     if publishes_qa and not has_now:
