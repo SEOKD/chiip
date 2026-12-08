@@ -1,0 +1,2729 @@
+{
+ "id": "us-genc",
+ "name": "Gencor Industries",
+ "ticker": "GENC",
+ "unit": "B$",
+ "as_of": "2026-12-08",
+ "industry": "machinery",
+ "industry_why": "아스팔트 플랜트·포장기·연소 설비를 만드는 도로 건설 장비 회사 — 엔진 업종 machinery",
+ "region_mix": {
+  "US": 1.0
+ },
+ "region_why": "본사·생산 3곳·상장·보고 통화가 모두 미국이고 매출 대부분이 미국 도로 건설 업체다(FY2025 10-K). 해외 매출 비중은 미공시",
+ "tax": 0.21,
+ "main_metric": "ebitda",
+ "main_metric_why": "시가총액의 65%가 순현금($164M)이고 순이익의 약 3분의 1이 유가증권 이자·평가이익이라 P/E는 영업 가치를 흐린다. 동종 기계 회사 비교도 순현금을 뺀 EV/EBITDA로 맞춘다",
+ "price_source": "TradingView 실측 일봉 2026-12-07 종가 $17.25(Easyconomics 개요 $17.25와 일치)",
+ "profile": {
+  "price": 17.25,
+  "shares_basic": 0.014657702,
+  "shares_date": "2026-08-07",
+  "cash": 0.164169,
+  "debt": 6.3e-05,
+  "source": "가격 = 2026-12-07 종가 $17.25(TradingView 일봉). 주식 수 = 보통주 12,338,845 + Class B 2,318,857 = 14,657,702주(3Q FY26 10-Q 표지, 2026-08-07). 현금 = 2026-06-30 현금 $26.258M + 유가증권 $137.911M = $164.169M(10-Q). 차입 $63K(Fiscal.ai 재무상태표) — 금융 차입 없음",
+  "share_class_note": "Class B는 보통주와 같은 경제적 권리, 이사회 75% 선임권(FY2025 10-K)"
+ },
+ "dilution": {
+  "rsu": 0,
+  "options": 0,
+  "date": "2026-08-07",
+  "source": "FY2025 10-K·3Q FY26 10-Q — 희석 EPS = 기본 EPS($0.39), 주식 보상 잔액 미공시(미확인) — 0으로 둔다"
+ },
+ "financials": {
+  "rev_ttm": 0.110012,
+  "ebit_ttm": 0.012916,
+  "invested_capital": 0.060663,
+  "capex_ttm": 0.0023,
+  "da_ttm": 0.0021,
+  "sbc_ttm": 0.0,
+  "rev_growth_ttm": -0.028,
+  "basis": "GAAP",
+  "acq_ttm": 0.0,
+  "rnd_ttm": 0.002725,
+  "note": "TTM = 4Q FY25(2025-09) + 1~3Q FY26. 매출 18.831 + 23.577 + 33.799 + 33.805 = $110.0M(전년 TTM 20.921+31.416+38.204+26.986 = $117.5M → 기간 차이로 −6.4%; FY25 매출 $115.4M 대비 −4.7%). 영업이익 −0.223 + 3.101 + 4.236 + 5.802 = $12.9M. 감가상각 약 $2.1M·설비투자 약 $2.3M(FY26 추정치 기준 — 분기 공시 합 미확인). 연구개발 FY25 $2.76M. 투하자본 = 자기자본 $224.8M + 차입 $0.06M − 현금·유가증권 $164.2M = $60.7M(2026-06-30)"
+ },
+ "sbc_pct_rev": 0.0,
+ "sbc_why": "주식 보상 비용 미미(손익계산서 별도 항목 없음)",
+ "guidance": {
+  "items": [
+   "회사는 매출·이익 가이던스를 내지 않는다"
+  ],
+  "source": "FY2025 10-K·실적 보도자료 — 가이던스 없음",
+  "next": {
+   "period": "4Q FY26(2026-09 분기)",
+   "rev": null,
+   "rev_cons": 24.5,
+   "eps": null,
+   "eps_cons": 0.17,
+   "unit": "$M",
+   "basis": "회사 가이던스 없음. 컨센서스 매출 $24.5M·EPS $0.17"
+  }
+ },
+ "next_event": {
+  "date": "2026-12-09",
+  "tag": "FY2026(9월 결산) 실적·10-K(추정 — 전년 12/9 발표, 회사 미공지)"
+ },
+ "raw": {
+  "retrieved_at": "2026-12-08T20:30+09:00",
+  "fiscal_profile": {
+   "price": 17.25,
+   "market_cap": 0.252845,
+   "as_of": "2026-12-07",
+   "total_cash": 0.164169,
+   "total_debt": 6.3e-05,
+   "source": "Fiscal.ai company_profile(marketCapUsd $252,845,360)·company_estimates 재무상태표 2026-06-30 — 2026-12-08 조회",
+   "terminalUrl": "https://fiscal.ai/company/NYSEAM-GENC",
+   "balance_date": "2026-06-30"
+  },
+  "easyconomics_profile": {
+   "price": 17.25,
+   "market_cap": 0.252845,
+   "total_cash": 0.164169,
+   "total_debt": 6.3e-05,
+   "forward_pe": 20.29,
+   "eps_forward": 0.85,
+   "target_mean": 21,
+   "shares_outstanding": 0.012339,
+   "source": "Easyconomics company_profile(yfinance) 2026-12-08 조회 — 주식 수는 보통주만(Class B 2.32M주 빠짐)"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025Q3": 0.018831,
+    "2025Q4": 0.023577,
+    "2026Q1": 0.033799,
+    "2026Q2": 0.033805
+   },
+   "op_income": {
+    "2025Q3": -0.000223,
+    "2025Q4": 0.003101,
+    "2026Q1": 0.004236,
+    "2026Q2": 0.005802
+   },
+   "note": "달력 분기(회계 4Q FY25~3Q FY26). 10-Q·10-K·실적 보도자료"
+  },
+  "balance_2026_06_30": {
+   "cash": 0.026258,
+   "st_investments": 0.137911,
+   "debt": 6.3e-05,
+   "equity": 0.224769,
+   "note": "3Q FY26 10-Q 재무상태표"
+  },
+  "shares_cover_implied": 0.014657702,
+  "sec": {
+   "cik": "64472",
+   "10k": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+   "10q": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm",
+   "ex991_fy25": "https://www.sec.gov/Archives/edgar/data/64472/000119312525311910/d61859dex991.htm",
+   "ex991_q2": "https://www.sec.gov/Archives/edgar/data/64472/000119312526271068/d117149dex991.htm"
+  },
+  "backlog": {
+   "2026-06-30": 0.0792,
+   "2025-06-30": 0.0262,
+   "2025-12-01": 0.0236,
+   "2024-12-01": 0.0562,
+   "2026-03-31": 0.0605,
+   "source": "10-Q·10-K·실적 보도자료"
+  },
+  "rev_basis": "GAAP",
+  "margin_basis": "gaap",
+  "estimates_sales_m": {
+   "2026Q1": 23.577,
+   "2026Q2": 33.799,
+   "2026Q3": 33.805,
+   "2026Q4": 24.519,
+   "2027Q1": 26.5,
+   "2027Q2": 35.0,
+   "2027Q3": 32.5,
+   "2027Q4": 27.0
+  },
+  "estimates_note": "회계 분기 기준(9월 결산): FY2026 Q1 = 2025-12 분기 … Q4 = 2026-09 분기. Q1~Q3은 실적, Q4부터 Fiscal.ai 추정",
+  "r20261031_check": "R-20261031-01 점검(2026-12-08): ③ 10% 초과 고객 — FY25 없음·FY24 1곳 11.3%(10-K) ④ 정부 지원·전략 계약 — 8-K 목록에 없음. ① 구매 약정 ② 제한 현금 — 10-K 해당 절을 이번 회차에 열지 못해 미대조(재무상태표 현금은 10-Q로 대조)"
+ },
+ "sources": [
+  "3Q FY26 10-Q(2026-08-10) https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm",
+  "FY2025 10-K(2025-12-09) https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+  "FY2025 실적 보도자료 8-K EX-99.1(2025-12-09) https://www.sec.gov/Archives/edgar/data/64472/000119312525311910/d61859dex991.htm",
+  "2Q FY26 실적 보도자료 8-K EX-99.1(2026-06-15) https://www.sec.gov/Archives/edgar/data/64472/000119312526271068/d117149dex991.htm",
+  "8-K 지배권 변경(2026-05-07) https://www.sec.gov/Archives/edgar/data/64472/000119312526212435/d143818d8k.htm",
+  "8-K CFO 은퇴(2026-05-20) https://www.sec.gov/Archives/edgar/data/64472/000119312526232121/d77849d8k.htm",
+  "8-K NYSE 지연 제출 통지(2026-06-01) https://www.sec.gov/Archives/edgar/data/64472/000119312526251421/d135716dex991.htm",
+  "8-K 임시 CFO(2026-06-04) https://www.sec.gov/Archives/edgar/data/64472/000119312526257347/d247656d8k.htm",
+  "8-K 신임 이사(2026-11-24) https://www.sec.gov/Archives/edgar/data/64472/000119312526475633/d127593d8k.htm",
+  "CRS R48845 고속도로 프로그램 재승인(2026) https://www.congress.gov/crs-product/R48845",
+  "Holland & Knight — BUILD America 250 Act 요약(2026-05) https://www.hklaw.com/en/insights/publications/2026/05/build-america-250-act-house-surface-transportation-reauthorization"
+ ],
+ "consensus": {
+  "rev": {
+   "FY2026": 0.1157,
+   "FY2027": 0.121,
+   "FY2028": 0.126
+  },
+  "rev_low": {
+   "FY2026": 0.108628,
+   "FY2027": 0.106,
+   "FY2028": 0.107
+  },
+  "rev_high": {
+   "FY2026": 0.127184,
+   "FY2027": 0.136,
+   "FY2028": 0.146
+  },
+  "ebit_margin": {
+   "FY2026": 0.1305,
+   "FY2027": 0.1306
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "eps": {
+   "FY2026": 1.046,
+   "FY2027": 1.057,
+   "FY2028": 1.119
+  },
+  "eps_low": {
+   "FY2026": 0.938,
+   "FY2027": 0.798,
+   "FY2028": 0.778
+  },
+  "eps_high": {
+   "FY2026": 1.219,
+   "FY2027": 1.317,
+   "FY2028": 1.453
+  },
+  "n_analysts": 2,
+  "quarters_est": {
+   "2026Q3": 0.024519,
+   "2026Q4": 0.0265,
+   "2027Q1": 0.035,
+   "2027Q2": 0.0325,
+   "2027Q3": 0.027
+  },
+  "quarters_act": {
+   "2025Q3": 0.018831,
+   "2025Q4": 0.023577,
+   "2026Q1": 0.033799,
+   "2026Q2": 0.033805
+  },
+  "eps_quarters_est": {
+   "2026Q3": 0.166,
+   "2026Q4": 0.237,
+   "2027Q1": 0.321,
+   "2027Q2": 0.3,
+   "2027Q3": 0.199
+  },
+  "ratings": {
+   "strong_buy": 1,
+   "buy": 0,
+   "hold": 1,
+   "sell": 0,
+   "strong_sell": 0,
+   "as_of": "2026-12-08",
+   "target_mean": 21,
+   "target_median": 21,
+   "target_high": 21,
+   "target_low": 21,
+   "n_targets": 1,
+   "source": "애널리스트 의견 분포·목표가(Fiscal.ai company_analyst_ratings, 2명·목표가 1명). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+  },
+  "source": "Fiscal.ai 자체 추정(agentic consensus, 회계연도 9월 결산) 1순위 — 2026-12-08 조회. 애널리스트 추정 이력 없음(커버리지 2명)",
+  "note": "FY = 9월 결산. FY2026(2026-09) 실적은 아직 발표 전. 영업이익률 = EBIT ÷ 매출(FY2026 $15.1M, FY2027 $15.8M). 순이익에 유가증권 이자·평가이익이 들어 있어 EPS가 영업이익보다 크다",
+  "surprise": [
+   {
+    "period": "2025Q3",
+    "report_date": "2025-09-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 18.831,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2025-12-09"
+   },
+   {
+    "period": "2025Q3",
+    "report_date": "2025-09-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.131,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2025-12-09"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 23.577,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-02-06"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.23,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-02-06"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 33.799,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-06-12"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.26,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-06-12"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 33.805,
+    "est": 36.519,
+    "est_src": "yfinance",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-08-10"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.39,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-08-10"
+   }
+  ]
+ },
+ "multiples_now": {
+  "pe_fwd": 16.84,
+  "ev_ebitda_fwd": 5.22,
+  "pe_fwd2": 15.12,
+  "ev_ebitda_fwd2": 4.67,
+  "pe_fwd3": 14.7,
+  "ev_ebitda_fwd3": 4.51
+ },
+ "forward": {
+  "as_of": "2026-12-07",
+  "ntm": {
+   "eps": 1.0241500000000001,
+   "ebitda": 17008000,
+   "ebit": 14961000,
+   "revenue": 118519000,
+   "rev_ttm": 110012000
+  },
+  "horizons": {
+   "2": {
+    "eps": 1.1409799999999999,
+    "ebitda": 19004084,
+    "ext": 0
+   },
+   "3": {
+    "eps": 1.1735277072552581,
+    "ebitda": 19682251.91011236,
+    "ext": 3
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "fiscal",
+   "ev_ebitda_fwd": "fiscal"
+  },
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-09-30",
+    "value": 13.67
+   },
+   {
+    "date": "2025-12-31",
+    "value": 12.46
+   },
+   {
+    "date": "2026-03-31",
+    "value": 17.05
+   },
+   {
+    "date": "2026-06-30",
+    "value": 14.77
+   }
+  ],
+  "pe_ttm_source": "Fiscal.ai company_ratios LTM ratio_price_to_earnings(분기말 가격 ÷ 최근 4개 분기 GAAP EPS)"
+ },
+ "peers": [
+  {
+   "ticker": "ASTE",
+   "name": "Astec Industries",
+   "rev": 1.5574,
+   "ebit_margin": 0.0315,
+   "mcap": 0.8411,
+   "pb": 1.24,
+   "debt": 0.3748,
+   "cash": 0.0659,
+   "ev_sales": 0.74,
+   "growth": 0.1378,
+   "pe_fwd": 10.22,
+   "ev_ebitda_fwd": 8.44,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 13.13,
+     "ev_ebitda_fwd": 8.2,
+     "pe_ttm": 25.79
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 13.6,
+     "ev_ebitda_fwd": 8.59,
+     "pe_ttm": 48.07
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 15.61,
+     "ev_ebitda_fwd": 9.5,
+     "pe_ttm": 71.99
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 10.11,
+     "ev_ebitda_fwd": 6.79,
+     "pe_ttm": 80.48
+    }
+   ],
+   "pe_fwd2": 8.85,
+   "ev_ebitda_fwd2": 7.73,
+   "pe_fwd3": 7.55,
+   "ev_ebitda_fwd3": 6.94,
+   "ntm_ebit_margin": 0.0835,
+   "ntm_growth": 0.0686
+  },
+  {
+   "ticker": "MTW",
+   "name": "Manitowoc",
+   "rev": 2.3804,
+   "ebit_margin": 0.0362,
+   "mcap": 0.8615,
+   "pb": 1.21,
+   "debt": 0.5251,
+   "cash": 0.0647,
+   "ev_sales": 0.56,
+   "growth": 0.1021,
+   "pe_fwd": 15.96,
+   "ev_ebitda_fwd": 7.39,
+   "pe_fwd2": 12.16,
+   "ev_ebitda_fwd2": 6.63,
+   "pe_fwd3": 9.22,
+   "ev_ebitda_fwd3": 5.76,
+   "ntm_ebit_margin": 0.0523,
+   "ntm_growth": 0.0426,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 59.95
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 58.25
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 25.25
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 30.23
+    }
+   ]
+  },
+  {
+   "ticker": "ALG",
+   "name": "Alamo Group",
+   "rev": 1.6447,
+   "ebit_margin": 0.0693,
+   "mcap": 1.8121,
+   "pb": 1.53,
+   "debt": 0.2323,
+   "cash": 0.2306,
+   "ev_sales": 1.1,
+   "growth": 0.0181,
+   "pe_fwd": 15.36,
+   "ev_ebitda_fwd": 8,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 15.37,
+     "ev_ebitda_fwd": 8.25,
+     "pe_ttm": 19.54
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 15.17,
+     "ev_ebitda_fwd": 7.78,
+     "pe_ttm": 19.73
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 14.37,
+     "ev_ebitda_fwd": 8.04,
+     "pe_ttm": 19.72
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 13.33,
+     "ev_ebitda_fwd": 7.53,
+     "pe_ttm": 24.15
+    }
+   ],
+   "pe_fwd2": 12.79,
+   "ev_ebitda_fwd2": 7.13,
+   "pe_fwd3": 11.32,
+   "ev_ebitda_fwd3": 6.68,
+   "ntm_ebit_margin": 0.1034,
+   "ntm_growth": 0.0494
+  },
+  {
+   "ticker": "MLR",
+   "name": "Miller Industries",
+   "rev": 0.805,
+   "ebit_margin": 0.032,
+   "mcap": 0.5088,
+   "pb": 1.21,
+   "debt": 0.0056,
+   "cash": 0.0604,
+   "ev_sales": 0.56,
+   "growth": -0.042,
+   "pe_fwd": 17.12,
+   "ev_ebitda_fwd": 8.34,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 18.97,
+     "ev_ebitda_fwd": null,
+     "pe_ttm": 18.87
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 19.27,
+     "ev_ebitda_fwd": null,
+     "pe_ttm": 33.99
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 21,
+     "ev_ebitda_fwd": null,
+     "pe_ttm": 41.25
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 20.46,
+     "ev_ebitda_fwd": null,
+     "pe_ttm": 35.07
+    }
+   ],
+   "pe_fwd2": 12.83,
+   "ev_ebitda_fwd2": 6.54,
+   "pe_fwd3": 9.6,
+   "ev_ebitda_fwd3": 5.14,
+   "ntm_ebit_margin": 0.0397,
+   "ntm_growth": 0.1988
+  },
+  {
+   "ticker": "TEX",
+   "name": "Terex",
+   "rev": 7.487,
+   "ebit_margin": 0.0568,
+   "mcap": 6.6204,
+   "pb": 1.34,
+   "debt": 2.578,
+   "cash": 0.407,
+   "ev_sales": 1.17,
+   "growth": 0.401,
+   "pe_fwd": 10.91,
+   "ev_ebitda_fwd": 8.8,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 9.81,
+     "ev_ebitda_fwd": 7.46,
+     "pe_ttm": 16.03
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 11.65,
+     "ev_ebitda_fwd": 8.35,
+     "pe_ttm": 28.28
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 13.34,
+     "ev_ebitda_fwd": 9.63,
+     "pe_ttm": 36.93
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 9.32,
+     "ev_ebitda_fwd": 7.32,
+     "pe_ttm": 26.57
+    }
+   ],
+   "pe_fwd2": 9.84,
+   "ev_ebitda_fwd2": 8.17,
+   "pe_fwd3": 8.82,
+   "ev_ebitda_fwd3": 7.58,
+   "ntm_ebit_margin": 0.1085,
+   "ntm_growth": 0.1354
+  }
+ ],
+ "peers_basis": "ntm",
+ "peers_source": "ntm 동종 = 미국 상장 건설·특수 기계 5곳: Astec Industries(아스팔트 플랜트·포장기 — 직접 경쟁, 가장 가까운 사업), Alamo Group(도로변 유지·인프라 장비), Terex·Manitowoc(건설·크레인 장비), Miller Industries(특수 차량 장비). 비상장 경쟁사(Ammann·Wirtgen 계열 등)는 비교에서 뺐다. 매출·이익률·차입·현금 = Fiscal.ai 최근 4개 분기(2026-09 분기까지, 회사 GAAP EBIT), 선행 배수 = Fiscal.ai Forward(다음 4개 분기)",
+ "assets": {
+  "as_of": "2Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-09-30",
+   "2024-09-30"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     47.424,
+     45.648
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   36.345,
+   34.176
+  ],
+  "intangibles": [],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 2.356,
+    "amort": 0.0
+   },
+   {
+    "year": 2024,
+    "dep": 2.602,
+    "amort": 0.0
+   }
+  ],
+  "quarters": [
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "da": 0.643,
+    "ppe_net": 12.038,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "da": 0.631,
+    "ppe_net": 11.472,
+    "ppe_gross": 45.648
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 0.622,
+    "ppe_net": 11.169,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 0.584,
+    "ppe_net": 10.726,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 0.576,
+    "ppe_net": 10.641,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 0.574,
+    "ppe_net": 11.079,
+    "ppe_gross": 47.424
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 0.542,
+    "ppe_net": 11.51,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 0.529,
+    "ppe_net": 11.154,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 0.482,
+    "ppe_net": 11.22,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 2Q26",
+    "TTM 2Q25"
+   ],
+   "rev": [
+    110.012,
+    117.527
+   ],
+   "ebit": [
+    12.916,
+    15.48
+   ],
+   "acq_amort": [
+    0.0,
+    0.0
+   ],
+   "tax_rate": 0.21,
+   "lease_liab": [
+    0.063,
+    0.432,
+    0.42
+   ],
+   "lease_rate": null,
+   "impairment_cum": 0.0,
+   "capital": {
+    "nwc": [
+     43.8,
+     51.652,
+     59.509
+    ],
+    "ppe": [
+     11.22,
+     10.641,
+     12.038
+    ],
+    "other": [
+     0.116,
+     0.485,
+     0.473
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "3Q22",
+    "end": "2022-09-30",
+    "rev": 23.072,
+    "ebit": 1.15,
+    "cogs": 18.104,
+    "capex": 2.332,
+    "da": 0.76,
+    "amort": null,
+    "bal": {
+     "ar": 2.996,
+     "inv": 55.815,
+     "prepaid": 3.72,
+     "ap": 4.251,
+     "accrued": 1.885,
+     "deferred_rev": 5.864,
+     "ppe": 13.491,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.45
+    },
+    "lease": 0.396
+   },
+   {
+    "q": "4Q22",
+    "end": "2022-12-31",
+    "rev": 25.825,
+    "ebit": 2.119,
+    "cogs": 20.01,
+    "capex": 0.705,
+    "da": 0.705,
+    "amort": null,
+    "bal": {
+     "ar": 4.659,
+     "inv": 59.315,
+     "prepaid": 3.72,
+     "ap": 4.385,
+     "accrued": 1.878,
+     "deferred_rev": 8.387,
+     "ppe": 13.334,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.346
+    },
+    "lease": 0.293
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-03-31",
+    "rev": 30.501,
+    "ebit": 5.161,
+    "cogs": 21.404,
+    "capex": 0.469,
+    "da": 0.689,
+    "amort": null,
+    "bal": {
+     "ar": 7.178,
+     "inv": 63.803,
+     "prepaid": null,
+     "ap": 4.507,
+     "accrued": 2.157,
+     "deferred_rev": 12.323,
+     "ppe": 13.114,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.594
+    },
+    "lease": 0.541
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-06-30",
+    "rev": 27.877,
+    "ebit": 3.453,
+    "cogs": 20.365,
+    "capex": 0.552,
+    "da": 0.697,
+    "amort": null,
+    "bal": {
+     "ar": 3.477,
+     "inv": 66.791,
+     "prepaid": null,
+     "ap": 3.4,
+     "accrued": 1.976,
+     "deferred_rev": 5.834,
+     "ppe": 12.969,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.488
+    },
+    "lease": 0.436
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-30",
+    "rev": 20.871,
+    "ebit": 2.692,
+    "cogs": 14.258,
+    "capex": 1.02,
+    "da": 0.743,
+    "amort": null,
+    "bal": {
+     "ar": 2.467,
+     "inv": 71.527,
+     "prepaid": null,
+     "ap": 3.269,
+     "accrued": 3.753,
+     "deferred_rev": 6.815,
+     "ppe": 13.246,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.381
+    },
+    "lease": 0.328
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-31",
+    "rev": 26.018,
+    "ebit": 3.383,
+    "cogs": 18.484,
+    "capex": 0.366,
+    "da": 0.665,
+    "amort": null,
+    "bal": {
+     "ar": 4.028,
+     "inv": 72.209,
+     "prepaid": null,
+     "ap": 3.709,
+     "accrued": 3.103,
+     "deferred_rev": 12.702,
+     "ppe": 12.947,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.288
+    },
+    "lease": 0.235
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-31",
+    "rev": 40.676,
+    "ebit": 7.072,
+    "cogs": 28.354,
+    "capex": 0.012,
+    "da": 0.663,
+    "amort": null,
+    "bal": {
+     "ar": 5.758,
+     "inv": 63.732,
+     "prepaid": null,
+     "ap": 2.944,
+     "accrued": 2.513,
+     "deferred_rev": 7.945,
+     "ppe": 12.296,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.562
+    },
+    "lease": 0.509
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "rev": 25.551,
+    "ebit": 1.993,
+    "cogs": 19.444,
+    "capex": 0.385,
+    "da": 0.643,
+    "amort": null,
+    "bal": {
+     "ar": 2.923,
+     "inv": 63.232,
+     "prepaid": null,
+     "ap": 2.346,
+     "accrued": 1.74,
+     "deferred_rev": 2.56,
+     "ppe": 12.038,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.473
+    },
+    "lease": 0.42
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "rev": 20.921,
+    "ebit": 1.239,
+    "cogs": 15.557,
+    "capex": 0.077,
+    "da": 0.631,
+    "amort": null,
+    "bal": {
+     "ar": 1.98,
+     "inv": 63.762,
+     "prepaid": 2.352,
+     "ap": 2.001,
+     "accrued": 3.255,
+     "deferred_rev": 0.0,
+     "ppe": 11.472,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.383
+    },
+    "lease": 0.33
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 31.416,
+    "ebit": 4.624,
+    "cogs": 22.748,
+    "capex": 0.319,
+    "da": 0.622,
+    "amort": null,
+    "bal": {
+     "ar": 3.596,
+     "inv": 59.668,
+     "prepaid": 2.352,
+     "ap": 3.72,
+     "accrued": 3.136,
+     "deferred_rev": 2.157,
+     "ppe": 11.169,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.294
+    },
+    "lease": 0.241
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "rev": 38.204,
+    "ebit": 6.48,
+    "cogs": 26.851,
+    "capex": 0.141,
+    "da": 0.584,
+    "amort": null,
+    "bal": {
+     "ar": 5.155,
+     "inv": 55.092,
+     "prepaid": 2.352,
+     "ap": 3.552,
+     "accrued": 3.676,
+     "deferred_rev": 2.796,
+     "ppe": 10.726,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.575
+    },
+    "lease": 0.522
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "rev": 26.986,
+    "ebit": 3.137,
+    "cogs": 19.843,
+    "capex": 0.491,
+    "da": 0.576,
+    "amort": null,
+    "bal": {
+     "ar": 3.157,
+     "inv": 52.872,
+     "prepaid": 1.106,
+     "ap": 2.539,
+     "accrued": 2.944,
+     "deferred_rev": 2.796,
+     "ppe": 10.641,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.485
+    },
+    "lease": 0.432
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "rev": 18.831,
+    "ebit": -0.223,
+    "cogs": 14.282,
+    "capex": 1.012,
+    "da": 0.574,
+    "amort": null,
+    "bal": {
+     "ar": 3.13,
+     "inv": 53.503,
+     "prepaid": 1.399,
+     "ap": 1.842,
+     "accrued": 2.741,
+     "deferred_rev": 0.0,
+     "ppe": 11.079,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.392
+    },
+    "lease": 0.339
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 23.577,
+    "ebit": 3.101,
+    "cogs": 16.822,
+    "capex": 0.973,
+    "da": 0.542,
+    "amort": null,
+    "bal": {
+     "ar": 3.498,
+     "inv": 53.249,
+     "prepaid": 2.919,
+     "ap": 1.991,
+     "accrued": 3.286,
+     "deferred_rev": 0.0,
+     "ppe": 11.51,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.301
+    },
+    "lease": 0.248
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "rev": 33.799,
+    "ebit": 4.236,
+    "cogs": 23.091,
+    "capex": 0.179,
+    "da": 0.529,
+    "amort": null,
+    "bal": {
+     "ar": 3.932,
+     "inv": 51.071,
+     "prepaid": 3.167,
+     "ap": 4.834,
+     "accrued": 2.282,
+     "deferred_rev": 1.233,
+     "ppe": 11.154,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.209
+    },
+    "lease": 0.156
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "rev": 33.805,
+    "ebit": 5.802,
+    "cogs": 24.371,
+    "capex": 0.546,
+    "da": 0.482,
+    "amort": null,
+    "bal": {
+     "ar": 2.795,
+     "inv": 46.985,
+     "prepaid": 2.562,
+     "ap": 3.607,
+     "accrued": 2.11,
+     "deferred_rev": 2.825,
+     "ppe": 11.22,
+     "rou": null,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.116
+    },
+    "lease": 0.063
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2010,
+     2.7
+    ],
+    [
+     2011,
+     2.211
+    ],
+    [
+     2012,
+     2.339
+    ],
+    [
+     2013,
+     1.713
+    ],
+    [
+     2014,
+     1.422
+    ],
+    [
+     2015,
+     1.422
+    ],
+    [
+     2016,
+     1.567
+    ],
+    [
+     2017,
+     2.147
+    ],
+    [
+     2018,
+     2.915
+    ],
+    [
+     2019,
+     3.295
+    ],
+    [
+     2020,
+     3.061
+    ],
+    [
+     2021,
+     4.278
+    ],
+    [
+     2022,
+     4.325
+    ],
+    [
+     2023,
+     3.458
+    ],
+    [
+     2024,
+     3.313
+    ],
+    [
+     2025,
+     2.758
+    ]
+   ],
+   "sga": [
+    [
+     2010,
+     9.5
+    ],
+    [
+     2011,
+     8.946
+    ],
+    [
+     2012,
+     9.298
+    ],
+    [
+     2013,
+     6.712
+    ],
+    [
+     2014,
+     6.427
+    ],
+    [
+     2015,
+     6.878
+    ],
+    [
+     2016,
+     8.142
+    ],
+    [
+     2017,
+     8.776
+    ],
+    [
+     2018,
+     9.991
+    ],
+    [
+     2019,
+     9.647
+    ],
+    [
+     2020,
+     10.356
+    ],
+    [
+     2021,
+     13.199
+    ],
+    [
+     2022,
+     12.052
+    ],
+    [
+     2023,
+     12.154
+    ],
+    [
+     2024,
+     14.327
+    ],
+    [
+     2025,
+     14.937
+    ]
+   ]
+  },
+  "missing": [
+   "리스 사용권자산",
+   "영업권",
+   "무형자산",
+   "리스 가중평균 할인율",
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "64472",
+  "as_of": "2026-12-08",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-01-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/64472/000119312526026856/d69068ddef14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2025-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+  },
+  "form4_12m": {
+   "filings": 1,
+   "read": 1,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 0,
+   "sell_usd": 0,
+   "sell_planned_n": 0
+  }
+ },
+ "multiple_view": {
+  "adj": -0.1,
+  "why": "동종은 차입이 있는 중대형 장비사인데 이 회사는 시가총액 $0.25B·애널리스트 2명·하루 거래 약 $0.6M으로 유동성이 얇고, 내부통제 중대한 취약점·CFO 공석(임시 CFO)·분기 보고 지연 이력이 있다. 이 거버넌스·유동성 할인으로 10% 낮춘다. 순현금은 EV에서 이미 빠졌으므로 다시 더하지 않는다"
+ },
+ "target_view": {
+  "adj": 0.0,
+  "why": "요인에 안 잡히는 판단 없음"
+ },
+ "scenario_probs": null,
+ "scenario_probs_why": "조정 없음 — 계산값을 그대로 쓴다",
+ "recurring": {
+  "share": 0.234,
+  "kind": "부품·애프터마켓(설치된 플랜트·포장기의 교체 부품)",
+  "base": "설치 대수 미공시(미확인)",
+  "base_growth": null,
+  "retention": null,
+  "years_to_recurring": 0,
+  "source": "FY2025 10-K 매출 분해 — 부품·구성품 $27.0M ÷ 매출 $115.4M = 23.4%(FY24 $26.5M, 23.4%) https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+ },
+ "backlog": {
+  "conversion_months": 8.6,
+  "book_to_bill": 1.48,
+  "rpo_growth": 2.02,
+  "revenue_growth": -0.064,
+  "top_customer_share": 0.1,
+  "source": "수주잔고 2026-06-30 $79.2M(전년 $26.2M, +202%) — 3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm · 전환 기간 = $79.2M ÷ TTM 월평균 매출 $9.17M = 8.6개월(계산) · B/B = 최근 4개 분기 수주(매출 + 잔고 변화, 계산) $163M ÷ 매출 $110M = 1.48 · 최대 고객 10% 미만(FY25 10-K)"
+ },
+ "weakest": "수주잔고가 3배가 됐지만 그 수요의 뒤에 있는 연방 도로 예산법(IIJA)이 9/30에 만료돼 12/11까지 임시 연장 중이다. 새 5년 법안은 하원 위원회만 통과했다 — 연장이 끊기거나 늦어지면 주 정부 발주가 미뤄져 내년 주문 시즌(10~2월)이 약해진다",
+ "call": {
+  "date": "2026-08-10",
+  "prev_date": "2026-06-12",
+  "tone": null,
+  "tone_score": null,
+  "tone_delta": null,
+  "guidance_direction": null,
+  "source": "콜 원천 없음(①②③ 확인) — 회사는 어닝콜을 열지 않는다. 3Q FY26 10-Q(2026-08-10)와 2Q FY26 실적 보도자료(2026-06-12) 대조. 3Q는 보도자료 없이 10-Q만 냈다. 톤은 수주잔고·매출 방향으로만 판정 — 실적 레이더 기록이 없어 톤은 판정하지 않는다(미확인)",
+  "script": {
+   "kind": "없음",
+   "source": "콜 원천 없음 — 10-Q·실적 보도자료",
+   "date": "2026-08-10"
+  },
+  "kpis": [
+   "3Q FY26 매출 $33.8M(+25%), 매출총이익률 27.9%(전년 26.5%), 영업이익 $5.8M(+85%), EPS $0.39(전년 $0.26)",
+   "9개월 매출 $91.2M(−5.6%) — 1·2Q 주문 지연",
+   "수주잔고 $79.2M(6/30, 전년 $26.2M) — 3/31 $60.5M에서 다시 늘었다",
+   "현금·유가증권 $164.2M, 차입 없음"
+  ],
+  "guidance_change": "가이던스 없음(회사가 내지 않는다)",
+  "new": [
+   "수주잔고가 2분기 연속 크게 늘었다 — 3/31 $60.5M → 6/30 $79.2M",
+   "3Q 유효세율 21%"
+  ],
+  "gone": [
+   "2Q 보도자료의 '시즌 출발이 느리다'는 표현이 3Q 10-Q에는 없다"
+  ],
+  "analyst_focus": [
+   "어닝콜·질의응답 없음"
+  ],
+  "risks": [
+   "IIJA 만료(2026-09-30) — 10-Q 위험 요인",
+   "관세 대상국에서 사들이는 부품 원가와 전가 여부 불확실",
+   "탄소강 가격 변동",
+   "내부통제 중대한 취약점(FY25 10-K)"
+  ],
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "수주잔고",
+    "label": "잔고 $79M",
+    "prior": "3/31 $60.5M(전년 $27.8M)",
+    "latest": "6/30 $79.2M(전년 $26.2M)",
+    "driver": "growth_start",
+    "shift": 0.04,
+    "confidence": 1.0,
+    "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "매출총이익률",
+    "label": "GPM 27.9%",
+    "prior": "2Q 31.7%(전년 29.7%)",
+    "latest": "3Q 27.9%(전년 26.5%)",
+    "driver": "margin_m0",
+    "shift": 0.0,
+    "confidence": 1.0,
+    "source": "2Q 보도자료 https://www.sec.gov/Archives/edgar/data/64472/000119312526271068/d117149dex991.htm · 3Q 10-Q"
+   },
+   {
+    "id": "F3",
+    "kind": "부정",
+    "item": "9개월 매출",
+    "label": "9개월 −5.6%",
+    "prior": "6개월 $57.4M(−17.6%)",
+    "latest": "9개월 $91.2M(−5.6%)",
+    "driver": "rev0",
+    "shift": -0.01,
+    "confidence": 1.0,
+    "source": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   }
+  ]
+ },
+ "events": [
+  {
+   "date": "2026-06-12",
+   "tag": "2Q FY26 실적(보도자료, 10-Q 늦게 제출)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-06-15",
+   "tag": "NYSE 기한 준수 회복 통지 수령",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-08-10",
+   "tag": "3Q FY26 10-Q — 수주잔고 $79.2M, 당일 +10.6%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-11",
+   "tag": "10-Q 다음 날 +8.1%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-17",
+   "tag": "+11.1% 거래량 24만 주 — 원인 미확인",
+   "kind": "other"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "신임 이사 선임 8-K(감사위원회)",
+   "kind": "8-K"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2025-12-09",
+   "kind": "실적",
+   "tag": "FY25 실적 — 잔고 $23.6M로 급감",
+   "q": "3Q25",
+   "session": "before",
+   "note": "8-K 장 시작 전 — 당일 −1.8%"
+  },
+  {
+   "date": "2026-02-06",
+   "kind": "실적",
+   "tag": "1Q FY26 실적",
+   "q": "4Q25",
+   "session": "before",
+   "note": "8-K — 당일 +12.2%"
+  },
+  {
+   "date": "2026-06-12",
+   "kind": "실적",
+   "tag": "2Q FY26 — 잔고 $60.5M",
+   "q": "1Q26",
+   "session": "after",
+   "note": "10-Q 지연 제출 — 다음 거래일 −0.9%"
+  },
+  {
+   "date": "2026-08-10",
+   "kind": "실적",
+   "tag": "3Q FY26 — 잔고 $79.2M",
+   "q": "2Q26",
+   "session": "before",
+   "note": "10-Q — 당일 +10.6%"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "내러티브",
+   "tag": "IIJA 만료·12/11까지 임시 연장",
+   "note": "CRS R48845"
+  }
+ ],
+ "social": {
+  "as_of": "2026-12-08",
+  "summary": "Quantral 7일·24시간 추적 언급 없음, 월간 요약도 없다. 공개 텔레그램 채널·딘스티커 언급도 없다.",
+  "few": true,
+  "narratives": [],
+  "turn": "추적 언급 없음",
+  "views": []
+ },
+ "narrative": {
+  "as_of": "2026-12-08",
+  "stage": "태동",
+  "crowding": "낮음 — 커버리지 2명, 커뮤니티 언급 없음",
+  "summary": "시장은 이 회사를 '현금이 시가총액의 3분의 2인 소형 도로 장비주'로만 본다. 바뀐 것은 수주잔고다 — 1년 만에 $26M에서 $79M이 됐다. 이 잔고가 FY2027 매출로 바뀌는지, 그리고 연방 도로 예산법이 끊기지 않고 이어지는지가 배수를 정한다.",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "애널리스트",
+      "2명(강력 매수 1·보유 1)"
+     ],
+     [
+      "목표가",
+      "$21(1명)"
+     ]
+    ],
+    "read": "커버리지가 거의 없어 컨센서스는 모델 추정에 가깝다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "약 63%(Easyconomics)"
+     ],
+     [
+      "내부자",
+      "Elliott 계열 보통주 14.5%·Class B 95.5%"
+     ]
+    ],
+    "read": "지배주주가 이사회 75%를 뽑는 구조 — 행동주의·인수 시나리오가 막혀 있다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "추적 언급 없음"
+     ],
+     [
+      "텔레그램 채널",
+      "언급 없음"
+     ]
+    ],
+    "read": "리테일 관심 없음 — 발견 전 단계"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도",
+      "실적 보도자료 재배포 위주"
+     ]
+    ],
+    "read": "해석 기사 없음"
+   }
+  },
+  "factors": [
+   {
+    "name": "수주잔고 3배",
+    "thesis": "6/30 잔고 $79.2M는 전년의 3배 — FY2027 상반기 매출이 컨센서스($35M·$32.5M 분기)보다 높을 수 있다",
+    "inputs": "10-Q 잔고, B/B 1.48(계산)",
+    "who": {
+     "sell": "약",
+     "buy": "약",
+     "retail": "없음"
+    },
+    "drives": "revision",
+    "quant": "잔고 ÷ 월매출 = 8.6개월",
+    "status": "강화",
+    "falsifier": "FY26 10-K의 12/1 잔고가 전년($23.6M) 수준으로 돌아감",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   {
+    "name": "순현금 = 시총의 65%",
+    "thesis": "주당 현금 약 $11.2 — 영업 가치는 주당 $6 남짓에 거래된다",
+    "inputs": "현금·유가증권 $164.2M, 차입 없음",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "없음"
+    },
+    "drives": "multiple",
+    "quant": "Fwd 1Y EV/EBITDA 5.2배 vs 동종 중앙 8.3배",
+    "status": "유지",
+    "falsifier": "현금을 낮은 수익률 인수에 쓰거나 계속 묵혀 둠",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   {
+    "name": "연방 도로 예산 재승인",
+    "thesis": "IIJA 후속 5년 법안(BUILD America 250 Act, 하원안 약 $580B·고속도로 보장 예산 +7%)이 통과하면 주 정부 발주 불확실성이 걷힌다",
+    "inputs": "CRS R48845, 하원 위원회 보고(2026-05)",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "없음"
+    },
+    "drives": "both",
+    "quant": "CRS 추정 연간 보장 고속도로 예산 +7%",
+    "status": "강화",
+    "falsifier": "12/11 이후 연장이 끊기거나 단기 연장만 반복",
+    "source": "https://www.congress.gov/crs-product/R48845"
+   },
+   {
+    "name": "거버넌스 할인(반대 내러티브)",
+    "thesis": "내부통제 중대한 취약점, 감사인 교체, 2Q 10-Q 지연, CFO 은퇴·임시 CFO — 숫자의 신뢰도와 자본 배분 의사결정에 할인이 붙는다",
+    "inputs": "FY25 10-K Item 9A, 8-K 2026-01·05·06",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "없음"
+    },
+    "drives": "multiple",
+    "quant": "배수 −10% 조정",
+    "status": "유지",
+    "falsifier": "FY26 10-K에서 취약점 해소·정식 CFO 선임",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526251421/d135716dex991.htm"
+   }
+  ],
+  "lead": {
+   "summary": "Gencor는 미국 도로 포장용 아스팔트 플랜트와 포장기를 만든다. 주가 $17.25 중 약 $11.2가 현금·유가증권이라 시장이 영업에 매기는 값은 주당 $6 남짓, 다음 4개 분기 EBITDA의 약 5배다. 그런데 6월 말 수주잔고는 $79.2M으로 1년 전 $26.2M의 3배다. 연방 도로 예산법이 12/11까지 임시 연장돼 있고 같은 주에 FY2026 실적이 나올 차례다.",
+   "value_story": "가치는 ① 현금 $164M(주당 $11.2) ② 플랜트·포장기 영업의 정상 EBITDA $15~20M에 붙는 배수 두 갈래다. 영업 가치는 수주잔고 → 다음 해 매출, 그리고 주 정부 도로 예산이 끊기지 않는지로 정해진다.",
+   "premium": {
+    "multiple": "Fwd 1Y EV/EBITDA 5.2배로 동종 5곳 중앙 8.3배보다 37% 낮다. P/E(16.8배)는 유가증권 이자수익이 섞여 높아 보인다",
+    "eps": "FY2027 EPS 컨센서스 $1.06은 FY2026 $1.05와 거의 같다 — 잔고 3배가 추정에 아직 반영되지 않았다"
+   },
+   "why_excited": "8월 10-Q에서 잔고 $79.2M이 나오자 이틀에 +19%, 8/17 $20까지 올랐다. 그 뒤 9월 IIJA 만료를 앞두고 $17대로 되돌아왔다 — 연장은 됐지만 새 법안이 확정되지 않아 열기가 식었다.",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "대형 설비(진행 기준)",
+     "what": "아스팔트 혼합 플랜트(H&B·Bituma, 드럼·배치 방식) 등 수주 제작 설비",
+     "use": "도로 포장용 아스팔트를 생산하는 업체·골재 회사",
+     "money": "건당 수주 후 제작 진행률로 매출 인식",
+     "rev_share": 0.442,
+     "rev_share_prev": 0.405,
+     "mix_basis": "FY25 vs FY24 매출 분해(10-K)",
+     "name_en": "hot-mix asphalt plant",
+     "what_en": "a stationary plant that dries aggregate in a rotary drum and mixes it with liquid asphalt",
+     "bom": [
+      {
+       "item": "회전 건조 드럼(강판)",
+       "part_en": "rotary dryer drum",
+       "status": "확인",
+       "supplier": "자체 제작(탄소강 매입)",
+       "source": "FY2025 10-K — 탄소강이 주 원재료"
+      },
+      {
+       "item": "버너·연소 장치",
+       "part_en": "burner",
+       "status": "확인",
+       "supplier": "자체(General Combustion)",
+       "source": "FY2025 10-K 제품 설명"
+      },
+      {
+       "item": "백하우스 집진기",
+       "part_en": "baghouse dust collector",
+       "status": "확인",
+       "supplier": "자체(섬유 여과 시스템)",
+       "source": "FY2025 10-K 제품 설명"
+      },
+      {
+       "item": "저장 사일로",
+       "part_en": "storage silo",
+       "status": "확인",
+       "supplier": "자체",
+       "source": "FY2025 10-K 제품 설명"
+      },
+      {
+       "item": "콜드 피드 빈",
+       "part_en": "cold feed bins",
+       "status": "확인",
+       "supplier": "자체",
+       "source": "FY2025 10-K 제품 설명"
+      },
+      {
+       "item": "제어실",
+       "part_en": "control house",
+       "status": "확인",
+       "supplier": "미공개",
+       "source": "FY2025 10-K 제품 설명"
+      }
+     ]
+    },
+    {
+     "kind": "제품",
+     "name": "설비(인도 시점)",
+     "what": "Blaw-Knox 아스팔트 포장기, 연소 시스템, 열매체 히터(Hy-Way·Beverley), 소형 설비",
+     "use": "포장 시공 업체, 산업용 열 공급",
+     "money": "인도 시점 매출",
+     "rev_share": 0.266,
+     "rev_share_prev": 0.307,
+     "mix_basis": "FY25 vs FY24 매출 분해(10-K)",
+     "name_en": "asphalt paver",
+     "what_en": "a tracked machine that lays and pre-compacts hot asphalt mat on the road"
+    },
+    {
+     "kind": "서비스",
+     "name": "부품·애프터마켓",
+     "what": "설치된 플랜트·포장기의 교체 부품·구성품",
+     "use": "기존 고객",
+     "money": "부품 판매(반복 매출)",
+     "rev_share": 0.234,
+     "rev_share_prev": 0.234,
+     "mix_basis": "FY25 vs FY24 매출 분해(10-K)"
+    },
+    {
+     "kind": "기타",
+     "name": "운송·기타",
+     "what": "설비 운송비 청구 등",
+     "use": "설비 고객",
+     "money": "운송비 전가",
+     "rev_share": 0.058,
+     "rev_share_prev": 0.054,
+     "mix_basis": "FY25 vs FY24 매출 분해(10-K)"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "해당 없음 — 사업 구성은 10년 동안 같다. 매출의 23%가 부품이라는 구조도 그대로",
+     "evidence": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+     "drives": "",
+     "status": "",
+     "falsifier": ""
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "진행 기준 대형 플랜트 비중이 40.5% → 44.2%로 늘었다. 3Q 매출총이익률 27.9%로 전년보다 1.4%p 높다",
+     "evidence": "FY2025 10-K · 3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm",
+     "drives": "revision",
+     "status": "초기",
+     "falsifier": "FY26 매출총이익률이 FY25 27.5% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "해당 없음 — 역류 드럼 믹스 등 성숙 기술. 연구개발 FY25 $2.76M(−17%)",
+     "evidence": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+     "drives": "",
+     "status": "",
+     "falsifier": ""
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(납기 미공시 — 회사는 주문에서 출하까지 기간을 밝히지 않는다. 잔고 ÷ 월매출 8.6개월(전년 말 약 3.5개월)은 수주 적체 지표라 납기로 쓰지 않는다)",
+     "evidence": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm",
+     "drives": "",
+     "status": "",
+     "falsifier": ""
+    },
+    {
+     "lens": "M&A",
+     "change": "해당 없음 — 최근 3년 인수 없음(2020 Blaw-Knox 포장기 자산 인수가 마지막)",
+     "evidence": "FY2025 10-K https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+     "drives": "",
+     "status": "",
+     "falsifier": ""
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "고객(아스팔트 생산·도로 시공 업체)의 설비 투자(CAPEX)다. 그 업체들의 일감은 주 교통국 도로 공사이고, 주 예산의 큰 몫이 연방 고속도로 신탁기금이다",
+     "evidence": "FY2025 10-K 위험 요인(IIJA $110B 고속도로) https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+     "drives": "both",
+     "status": "진행 중",
+     "falsifier": "주 교통국 발주 감소",
+     "budgets": [
+      {
+       "business": "아스팔트 플랜트·포장기",
+       "budget": "CAPEX",
+       "line": "시공·아스팔트 생산 업체 장비 투자",
+       "share": 0.71,
+       "driver": "주 정부 도로 공사 발주(연방 고속도로 예산)",
+       "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+      },
+      {
+       "business": "부품",
+       "budget": "OPEX",
+       "line": "설비 유지보수비",
+       "share": 0.23,
+       "driver": "플랜트 가동률(아스팔트 생산량)",
+       "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "연방 고속도로 예산 — IIJA($110B 도로·교량)가 2026-09-30 만료, 12/11까지 임시 연장. 후속 5년 법안 H.R. 8870(BUILD America 250 Act, 약 $580B, FY2027~2031)",
+     "evidence": "https://www.congress.gov/crs-product/R48845 · https://www.hklaw.com/en/insights/publications/2026/05/build-america-250-act-house-surface-transportation-reauthorization",
+     "drives": "both",
+     "status": "하원 위원회 보고(2026-05), 본회의 미통과",
+     "falsifier": "12/11 이후 연장 공백·삭감",
+     "house": {
+      "level": 4,
+      "why": "교통·인프라 위원회가 H.R. 8870을 수정 후 보고(2026-05) — 세입위원회 재원 절 미완"
+     },
+     "senate": {
+      "level": 2,
+      "why": "상원 법안 본문·위원회 통과 확인 못 함(미확인) — 임시 연장 법은 통과"
+     }
+    },
+    "orders": {
+     "change": "해당 없음 — 도로 장비에 직접 닿는 행정명령 확인 못 함. 철강 관세는 원가 쪽(마진 구조)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm",
+     "drives": "",
+     "status": "",
+     "falsifier": "",
+     "house": {
+      "level": 1,
+      "why": "논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "논의 없음"
+     }
+    },
+    "laws": {
+     "change": "고속도로 신탁기금 재원(유류세) 보강이 재승인의 쟁점 — 세입위원회 절 미완",
+     "evidence": "https://www.hklaw.com/en/insights/publications/2026/05/build-america-250-act-house-surface-transportation-reauthorization",
+     "drives": "both",
+     "status": "발의 단계",
+     "falsifier": "재원 미합의로 단기 연장 반복"
+    }
+   }
+  }
+ },
+ "moat": {
+  "summary": "해자는 크지 않다. 미국 아스팔트 플랜트 시장이 소수 회사에 모여 있고 설치된 플랜트가 부품 매출(23%)을 만든다는 점, 그리고 차입 없는 현금이 불황에도 생산을 유지하게 한다는 점 정도다.",
+  "items": [
+   {
+    "kind": "설치 기반과 부품 매출",
+    "verdict": "보통",
+    "claim": "자기 플랜트·포장기에 맞는 교체 부품은 원제조사에서 사는 경우가 많다",
+    "evidence": "FY2025 10-K 매출 분해 — 부품·구성품 $27.0M(23.4%), FY24 $26.5M https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+    "quant": "부품 매출 2년 연속 매출의 23.4%",
+    "falsifier": "부품 매출 비중 20% 아래"
+   },
+   {
+    "kind": "과점 시장 지위",
+    "verdict": "약함",
+    "claim": "10-K는 업계가 소수 회사에 집중돼 있다고 쓴다 — 다만 경쟁 심화로 FY25 4Q 이익률이 깎였다",
+    "evidence": "FY2025 10-K 경쟁 절 · FY25 실적 보도자료(경쟁 심화 언급) https://www.sec.gov/Archives/edgar/data/64472/000119312525311910/d61859dex991.htm",
+    "quant": "점유율 미공시(미확인)",
+    "falsifier": "매출총이익률 25% 아래로 2개 분기"
+   },
+   {
+    "kind": "무차입 재무",
+    "verdict": "보통",
+    "claim": "현금·유가증권 $164M, 차입 0 — 경기 저점에도 감원·가격 인하 압박 없이 버틴다",
+    "evidence": "3Q FY26 10-Q https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm",
+    "quant": "현금 ÷ 시가총액 65%",
+    "falsifier": "현금 감소가 영업 적자에서 나옴"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-06-30",
+  "basis": "GAAP — 10-Q 손익계산서",
+  "summary": "3Q FY26 매출총이익률 27.9%(전년 26.5%), 영업이익률 17.2%(전년 11.6%). 매출이 25% 늘며 판관비가 줄어 영업 레버리지가 컸다. 매출원가 세부(강재·부품·인건비)는 회사가 공시하지 않아 아래 원가 몫은 추정이다.",
+  "periods": [
+   {
+    "period": "3Q FY25",
+    "rev": 0.026986,
+    "cogs": 0.019843,
+    "rd": 0.000741,
+    "sga": 0.003265,
+    "other": 0.0
+   },
+   {
+    "period": "3Q FY26",
+    "rev": 0.033805,
+    "cogs": 0.024371,
+    "rd": 0.00068,
+    "sga": 0.002952,
+    "other": 0.0
+   }
+  ],
+  "periods_note": "단위 $B. 달력 분기 2025-06·2026-06",
+  "costs": [
+   {
+    "name": "탄소강",
+    "stage": "매출원가",
+    "pct_rev": 0.2,
+    "prior_pct": 0.21,
+    "fixed": 0.0,
+    "driver": "강판·형강 가격 × 사용량",
+    "basis": "추정",
+    "input": "hot_rolled_steel",
+    "source": "FY2025 10-K — 탄소강이 주 원재료, 금액 미공시 https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+   },
+   {
+    "name": "구매 부품(모터·전장·엔진 등)",
+    "stage": "매출원가",
+    "pct_rev": 0.25,
+    "prior_pct": 0.25,
+    "fixed": 0.0,
+    "driver": "부품 단가·관세",
+    "basis": "추정",
+    "input": "diesel_engine",
+    "source": "3Q FY26 10-Q — 관세 대상국 부품 매입 언급 https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   {
+    "name": "직접 인건비·제조 간접비",
+    "stage": "매출원가",
+    "pct_rev": 0.2,
+    "prior_pct": 0.21,
+    "fixed": 0.6,
+    "driver": "인원 318명·공장 3곳 가동률",
+    "basis": "추정",
+    "source": "FY2025 10-K 인원 https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+   },
+   {
+    "name": "운송",
+    "stage": "매출원가",
+    "pct_rev": 0.05,
+    "prior_pct": 0.05,
+    "fixed": 0.0,
+    "driver": "운송비 청구와 같은 크기(전가)",
+    "basis": "추정",
+    "source": "FY2025 10-K 운송 매출 $5.6M https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+   },
+   {
+    "name": "기타",
+    "stage": "매출원가",
+    "pct_rev": 0.021,
+    "prior_pct": 0.025,
+    "fixed": 0.5,
+    "driver": "보증·기타",
+    "basis": "추정",
+    "source": "매출원가 합 72.1%(전년 73.5%)에서 위 항목을 뺀 나머지"
+   },
+   {
+    "name": "판매·일반관리비",
+    "stage": "판관비",
+    "pct_rev": 0.0873,
+    "prior_pct": 0.121,
+    "fixed": 0.7,
+    "driver": "인건비·전시회 비용(2Q FY26 전시회 $3.5M)",
+    "basis": "공시",
+    "source": "3Q FY26 10-Q 손익계산서 https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   {
+    "name": "제품 개발",
+    "stage": "연구개발",
+    "pct_rev": 0.0201,
+    "prior_pct": 0.0275,
+    "fixed": 0.9,
+    "driver": "엔지니어 인원",
+    "basis": "공시",
+    "source": "3Q FY26 10-Q 손익계산서 https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   }
+  ],
+  "products": [
+   {
+    "name": "대형 설비(진행 기준)",
+    "rev_share": 0.442,
+    "rev_share_prev": 0.405,
+    "mix_basis": "FY25 vs FY24(10-K)",
+    "gpm": 0.26,
+    "gpm_basis": "사업별 원가 미공시 — 전사 27.5%보다 약간 낮다고 둔 추정",
+    "bom": [
+     {
+      "item": "탄소강",
+      "share": [
+       0.25,
+       0.35
+      ],
+      "basis": "추정",
+      "input": "hot_rolled_steel",
+      "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+      "pass_through": "미확인",
+      "why": "드럼·사일로·구조물"
+     },
+     {
+      "item": "구매 부품(모터·전장·엔진 등)",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "input": "diesel_engine",
+      "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm",
+      "pass_through": "미확인",
+      "why": "모터·감속기·제어반"
+     },
+     {
+      "item": "직접 인건비·제조 간접비",
+      "share": [
+       0.25,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+      "pass_through": "미확인",
+      "why": "용접·조립"
+     }
+    ]
+   },
+   {
+    "name": "부품·애프터마켓",
+    "rev_share": 0.234,
+    "rev_share_prev": 0.234,
+    "mix_basis": "FY25 vs FY24(10-K)",
+    "gpm": 0.35,
+    "gpm_basis": "부품은 이익률이 높다는 회사 설명(Fiscal.ai 개요) — 수치 미공시라 추정",
+    "bom": [
+     {
+      "item": "탄소강",
+      "share": [
+       0.15,
+       0.3
+      ],
+      "basis": "추정",
+      "input": "hot_rolled_steel",
+      "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+      "pass_through": "미확인",
+      "why": "마모 부품"
+     },
+     {
+      "item": "구매 부품(모터·전장·엔진 등)",
+      "share": [
+       0.2,
+       0.35
+      ],
+      "basis": "추정",
+      "input": "diesel_engine",
+      "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+      "pass_through": "미확인",
+      "why": "교체 전장품"
+     },
+     {
+      "item": "직접 인건비·제조 간접비",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+      "pass_through": "미확인",
+      "why": "가공"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-06-30",
+  "summary": "막힐 투입물은 거의 없다. 탄소강은 여러 공급사에서 사고, 버너·집진기는 자체 생산이다. 위험은 수급보다 가격(강재·관세 부품)이다.",
+  "links": [
+   {
+    "item": "탄소강",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "여러 공급사(미공개)",
+      "role": "강판·형강",
+      "share": "미확인",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+     }
+    ],
+    "qualified": 4,
+    "capacity": "여유",
+    "capacity_basis": "10-K — 다수 공급사에서 조달",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": null,
+    "region": "미확인",
+    "region_basis": "매입처 국가 미공시",
+    "secured": "복수구매",
+    "why": "플랜트 구조물의 주 원재료 — 10-K는 '여러 공급사'에서 산다고 쓴다(4곳 이상으로 둠)",
+    "relief": "해당 없음",
+    "input": "hot_rolled_steel",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+   },
+   {
+    "item": "구매 부품(모터·전장·엔진 등)",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공개",
+      "role": "관세 대상국 일부 포함",
+      "share": "미확인",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "10-Q — 일부 부품을 관세 대상국에서 산다",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": null,
+    "region": "미확인",
+    "secured": "미확인",
+    "why": "포장기·플랜트 구동부",
+    "relief": "미확인",
+    "input": "diesel_engine",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   {
+    "item": "버너·연소 장치",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "자체(General Combustion)",
+      "role": "내부 생산",
+      "share": "1.0",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "여유",
+    "capacity_basis": "자체 생산 — 외부 판매도 한다",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "해당 없음",
+    "top_share": "미확인",
+    "region_share": 1.0,
+    "region": "미국",
+    "secured": "내재화",
+    "why": "플랜트 핵심 부품을 내재화",
+    "relief": "해당 없음",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-06-30",
+  "unit": "공장 면적(sq ft)",
+  "summary": "공장 3곳(아이오와 마켓·플로리다 올랜도 자가, 펜실베이니아 체임버스버그 임차), 합계 약 45.5만 sq ft. 명목 캐파·가동률은 공시하지 않는다. 설비투자는 매출의 2% 안팎이고 증설 계획이 없다.",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "미공시 — 잔고 3배를 증설 없이 소화하는 중",
+   "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+  },
+  "plans": [],
+  "capex": [
+   {
+    "period": "FY2026",
+    "capex": 0.0023,
+    "rev": 0.1157,
+    "kind": "컨센서스"
+   },
+   {
+    "period": "FY2027",
+    "capex": 0.0025,
+    "rev": 0.121,
+    "kind": "컨센서스"
+   },
+   {
+    "period": "FY2028",
+    "capex": 0.0025,
+    "rev": 0.126,
+    "kind": "컨센서스"
+   }
+  ],
+  "capex_note": "FY2024·2025 현금흐름표 설비투자는 대조하지 못했다(미확인). FY2026~2028은 컨센서스",
+  "facilities": {
+   "count": 3,
+   "count_basis": "FY2025 10-K Item 2 Properties",
+   "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+   "items": [
+    {
+     "name": "마켓 공장",
+     "location": "미국 아이오와 마켓",
+     "owned": "소유",
+     "use": "사무·제조(72에이커)",
+     "area": {
+      "value": 137000,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "미공시 — 단체협약 적용 사업장",
+     "status": "가동"
+    },
+    {
+     "name": "올랜도 본사·공장",
+     "location": "미국 플로리다 올랜도",
+     "owned": "소유",
+     "use": "본사·제조(27에이커)",
+     "area": {
+      "value": 215000,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "미공시",
+     "status": "가동"
+    },
+    {
+     "name": "체임버스버그 공장",
+     "location": "미국 펜실베이니아 체임버스버그",
+     "owned": "임차",
+     "use": "사무·제조(7.4에이커)",
+     "area": {
+      "value": 103000,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "미공시",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "공장 3곳은 일반 제조 건물이라 위성 판독으로 캐파를 읽을 근거가 없다(증설 계획도 없음)"
+ },
+ "customers": {
+  "as_of": "2025-09-30",
+  "period": "FY2025",
+  "summary": "FY2025에 매출의 10%를 넘는 고객은 없었다(FY24에는 한 곳이 11.3%). 고객은 아스팔트 생산·도로 시공 업체이고 딜러·대리점을 통해서도 판다. 고객별 몫은 공시되지 않는다. 나머지 약 90%는 여러 시공·아스팔트 생산 업체로 나뉜다(고객별 몫 미공시).",
+  "items": [
+   {
+    "name": "최대 고객(미공개)",
+    "alias": "one customer",
+    "share": 0.1,
+    "prior": 0.113,
+    "basis": "공시",
+    "buys": "플랜트·포장기",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm",
+    "why": "FY25 10% 미만(상한으로 표시), FY24 11.3%"
+   }
+  ],
+  "regions": {
+   "source": "지역별 매출 미공시(미확인)"
+  }
+ },
+ "pipeline": {
+  "as_of": "2026-06-30",
+  "reported_backlog": 0.0792,
+  "backlog_label": "수주잔고",
+  "summary": "개별 수주는 공시하지 않는다. 잔고 $79.2M(6/30)은 1년 전 $26.2M의 3배이고, 월매출 대비 8.6개월치다.",
+  "items": [
+   {
+    "name": "수주잔고(전체)",
+    "short": "잔고 $79.2M",
+    "status": "확정",
+    "total": 0.0792,
+    "progress": "미확인",
+    "progress_basis": "건별 진척 미공시",
+    "margin": 0.275,
+    "margin_kind": "매출총이익",
+    "margin_basis": "FY25 전사 매출총이익률 27.5%로 둔 추정",
+    "start": "2026-07",
+    "end": "2027-06",
+    "blockers": [
+     "주 정부 도로 발주 지연",
+     "강재·부품 가격"
+    ],
+    "included_in": "수주잔고",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-08",
+  "summary": "Marc G. Elliott이 의장·사장·CEO다. 2026-05-01 가족 지주 유한회사의 관리권을 넘겨받아 보통주 14.5%·Class B 95.5%의 의결권을 지배할 수 있게 됐다 — Class B가 이사회 75%를 뽑는다. CFO는 2026-06 은퇴했고 임시 CFO(월 $32,500 컨설턴트)가 맡고 있다.",
+  "people": [
+   {
+    "name": "Marc G. Elliott",
+    "role": "의장·사장·CEO",
+    "since": "미확인",
+    "profile": "창업 가문. 2026-05 가족 지주 유한회사 관리인이 돼 보통주 1,787,844주(14.5%)·Class B 2,214,757주(95.5%)를 지배할 수 있다(8-K)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526212435/d143818d8k.htm"
+   },
+   {
+    "name": "Raymond Cole",
+    "role": "임시 CFO(2026-06-01~)",
+    "since": "2026-06",
+    "profile": "컨설턴트, 월 $32,500 수임 계약(8-K)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526257347/d247656d8k.htm"
+   },
+   {
+    "name": "Eduardo Fernandez",
+    "role": "이사·감사위원(2026-11-19~)",
+    "since": "2026-11",
+    "profile": "공석 보충 선임(8-K)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526475633/d127593d8k.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "창업 가문 지배 — Class B로 이사회 75%를 뽑는다. 매출을 만드는 외부 사업·정계 연결은 공개 자료에서 확인 못 함",
+    "strength": 0,
+    "exposure": "미확인",
+    "basis": "위임장·8-K에 고객·정부 연결 기재 없음",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312526212435/d143818d8k.htm"
+   }
+  ],
+  "holders": "Elliott 가족 계열 보통주 14.5%·Class B 95.5%(2026-05 8-K). 기관 보유 약 63%(Easyconomics)",
+  "board": "신임 이사 1명 감사위원회 합류(2026-11) — 내부통제 취약점 대응과의 연결은 회사 설명 없음(미확인)"
+ },
+ "ma": {
+  "none": "최근 3년 인수·합병 없음(마지막은 2020년 Blaw-Knox 포장기 자산)"
+ },
+ "sync": {
+  "none": "분기 매출은 수주 시점·진행률에 좌우돼 무역·PPI 지표와 같은 분기에 움직일 이유가 약하다. 원가 쪽 열연 강판 PPI는 마진 구조에 연결했다"
+ },
+ "pq": {
+  "none": "설비 대수·평균 단가를 공시하지 않는다"
+ },
+ "pricing": null,
+ "sector_kpis": {
+  "none": "섹터 판단 틀 미분류(sector_data 해당 없음)"
+ },
+ "midterm": {
+  "sub": "construction_machinery",
+  "exposure": {
+   "infra_grid": 1.0,
+   "tariff_codify": 0.3
+  },
+  "etf": "AMEX:PAVE",
+  "why": "매출이 연방 고속도로 예산에 기대는 주 정부 도로 공사에 달려 있다 — 인프라 채널 노출 1.0, 관세 부품 매입으로 관세 채널 0.3"
+ },
+ "photos": [],
+ "terms": {
+  "IIJA": "2021년 인프라 투자·일자리법 — 5년 도로·교량 예산",
+  "BUILD America 250 Act": "하원의 2027~2031년 육상 교통 재승인 법안",
+  "H.R. 8870": "BUILD America 250 Act 법안 번호",
+  "CRS": "미국 의회조사국",
+  "H&B": "Gencor의 아스팔트 플랜트 브랜드",
+  "Bituma": "Gencor의 아스팔트 플랜트 브랜드",
+  "Blaw-Knox": "Gencor의 아스팔트 포장기 브랜드",
+  "General Combustion": "Gencor의 산업용 버너·연소 장치 사업",
+  "Hy-Way": "Gencor의 열매체 히터 브랜드",
+  "Beverley": "Gencor의 열매체 히터 브랜드",
+  "Class B": "이사회 75%를 뽑는 지배주주 주식",
+  "ICFR": "재무보고 내부통제",
+  "PAVE": "미국 인프라 개발 ETF",
+  "BUILD": "하원 육상 교통 재승인 법안(BUILD America 250 Act) 이름의 일부",
+  "JP": "일본",
+  "RPO": "잔여 이행 의무 — 계약했지만 아직 매출로 잡지 않은 금액"
+ },
+ "names": [
+  "Gencor",
+  "GENC",
+  "Astec Industries",
+  "ASTE",
+  "Terex",
+  "TEX",
+  "Manitowoc",
+  "MTW",
+  "Alamo Group",
+  "ALG",
+  "Miller Industries",
+  "MLR",
+  "Volvo",
+  "Volvo CE",
+  "Marc G. Elliott",
+  "Marc Elliott",
+  "Elliott",
+  "E.J. Elliott",
+  "Raymond Cole",
+  "Eric Mellen",
+  "Eduardo Fernandez",
+  "Holland & Knight",
+  "Quantral",
+  "Easyconomics",
+  "TradingView",
+  "SEC",
+  "NYSE",
+  "NYSE American"
+ ],
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "10년 매출이 $80M대~$115M대를 오가며 연 4% 안팎으로 자랐다 — 5년 2배 경로는 도로 예산 사이클 하나로는 어렵다. 반대 근거: 잔고 3배는 FY2027 매출을 끌어올릴 수 있다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM 영업이익 $12.9M ÷ 영업 투하자본 $60.7M = 세전 약 21%로 자본비용보다 높다. 반대 근거: 현금을 넣으면 자기자본이익률은 6.9%에 그친다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "설비투자는 매출의 2%, 배당·자사주도 없이 현금이 쌓이기만 한다 — 번 돈을 높은 수익률에 다시 넣지 못한다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "내부통제 중대한 취약점(FY25 10-K), 2Q 10-Q 지연 제출(NYSE 통지), CFO 은퇴 뒤 임시 CFO. 지배주주가 이사회를 쥐고 있어 소수 주주 견제가 약하다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312526251421/d135716dex991.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "잔고가 $26.2M → $79.2M으로 바뀌었다 — 방향은 위다. 반대 근거: 9개월 매출은 아직 −5.6%",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   "mispricing": {
+    "verdict": "pass",
+    "why": "주가의 65%가 현금이고 Fwd 1Y EV/EBITDA 5.2배는 동종 중앙 8.3배보다 37% 낮다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   }
+  },
+  "dissent": {
+   "view": "people",
+   "why": "현금을 쌓아 두기만 하는 지배주주 구조라 싸다는 사실이 수년째 해소되지 않았다(2018~2023 주가 $9~16)"
+  },
+  "hold": {
+   "kpis": [
+    "분기 수주잔고(전년 대비)",
+    "매출총이익률 27% 이상",
+    "도로 예산 재승인 단계",
+    "현금 사용처(배당·자사주·인수)"
+   ],
+   "rule": "잔고가 2개 분기 연속 전년 아래로 내려가거나, 내부통제 취약점이 FY26 10-K에도 남으면 투자 논리를 다시 본다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "잔고 3배인데 영업 가치는 EBITDA 5배 — 현금이 바닥을 받친다",
+    "evidence": [
+     "잔고 $79.2M(전년 $26.2M)",
+     "Fwd 1Y EV/EBITDA 5.2배 vs 동종 8.3배",
+     "현금 주당 약 $11.2"
+    ],
+    "falsifier": "FY26 10-K의 12/1 잔고가 $40M 아래"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "도로 예산은 끊긴 적이 없다 — 연장이 반복돼도 발주는 이어진다",
+    "evidence": [
+     "IIJA 12/11까지 연장",
+     "하원안 고속도로 보장 예산 +7%(CRS)",
+     "3Q 영업이익 +85%"
+    ],
+    "falsifier": "연장 공백으로 1Q FY27 수주 감소"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "싸지만 싼 이유가 있다 — 지배주주와 내부통제",
+    "evidence": [
+     "Class B가 이사회 75% 선임",
+     "중대한 취약점",
+     "임시 CFO"
+    ],
+    "falsifier": "정식 CFO 선임·취약점 해소"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "FY27 EPS 컨센서스가 FY26과 같다 — 성장이 없다",
+    "evidence": [
+     "FY2027 EPS $1.06 vs FY2026 $1.05",
+     "9개월 매출 −5.6%",
+     "경쟁 심화 언급(FY25)"
+    ],
+    "falsifier": "FY27 1Q 매출 +20% 이상"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "도로 예산이 끊기면 잔고는 취소·연기로 녹는다",
+    "evidence": [
+     "IIJA 만료",
+     "재원(유류세) 미합의",
+     "소형주 유동성"
+    ],
+    "falsifier": "5년 재승인 법 통과"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "잔고가 1년에 $26M에서 $79M이 됐다. 그런데 시장은 영업을 EBITDA의 5배로만 본다."
+     },
+     {
+      "seat": "Buy",
+      "text": "도로 예산은 12/11까지 이어졌고 하원안은 고속도로 보장 예산을 7% 늘린다."
+     },
+     {
+      "seat": "Neutral",
+      "text": "싼 건 맞다. 다만 지배주주가 현금을 쓰지 않고 내부통제도 취약하다."
+     },
+     {
+      "seat": "Sell",
+      "text": "컨센서스가 FY27 EPS를 FY26과 같게 본다. 성장 근거가 없다."
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "연방 예산이 끊기면 주 정부 발주가 멈춘다. 잔고는 그때 녹는다."
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "컨센서스는 애널리스트 2명 수준이다. 잔고 3배가 아직 숫자에 없다는 뜻이다.",
+      "to": "Sell"
+     },
+     {
+      "seat": "Buy",
+      "text": "지난 재승인 때도 단기 연장이 여러 번 있었지만 발주가 멈추지 않았다.",
+      "to": "Strong Sell"
+     },
+     {
+      "seat": "Neutral",
+      "text": "그래도 10-Q를 늦게 낸 회사다. 숫자 신뢰도 할인은 정당하다.",
+      "to": "Strong Buy"
+     },
+     {
+      "seat": "Sell",
+      "text": "9개월 매출은 아직 −5.6%다. 잔고가 매출이 된 증거는 3Q 한 분기뿐이다.",
+      "to": "Strong Buy"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "이번 법안은 재원 절이 비어 있다. 단기 연장이 길어질 수 있다.",
+      "to": "Buy"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "현금 $164M이 하방을 막는다. 영업 가치가 0이어도 주당 $11이다.",
+      "to": "Strong Sell"
+     },
+     {
+      "seat": "Buy",
+      "text": "3Q 영업이익률이 17%로 올랐다 — 매출이 늘면 레버리지가 크다.",
+      "to": "Sell"
+     },
+     {
+      "seat": "Neutral",
+      "text": "현금이 하방이라는 말은 그 현금이 주주에게 돌아올 때만 맞다.",
+      "to": "Strong Buy"
+     },
+     {
+      "seat": "Sell",
+      "text": "경쟁 심화로 4Q FY25에 영업 적자가 났다. 이익률은 다시 꺾일 수 있다.",
+      "to": "Buy"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "거래가 얇아 나쁜 소식에 갭 하락이 크다.",
+      "to": "Strong Buy"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "FY26 10-K 잔고가 확인되면 배수 할인이 줄어든다."
+     },
+     {
+      "seat": "Buy",
+      "text": "예산 연장은 이어진다. 잔고 소화를 본다."
+     },
+     {
+      "seat": "Neutral",
+      "text": "CFO·내부통제가 정리되면 판단을 올린다."
+     },
+     {
+      "seat": "Sell",
+      "text": "FY27 1Q 매출을 보고 판단한다."
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "12/11 이후 연장 공백 여부가 먼저다."
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "잔고와 순현금이 하방·상방을 모두 설명하지만 거버넌스·예산 불확실성으로 한 단계 아래를 택한다",
+   "dissent": "Strong Sell — 도로 예산 공백 위험"
+  }
+ },
+ "ladder": {
+  "exit": {
+   "ev_ebitda": 8,
+   "ebitda_margin": 0.15,
+   "net_margin": 0.12,
+   "opm": 0.13,
+   "basis": "출구 EV/EBITDA 8배는 동종 5곳 중앙 8.3배 아래. EBITDA 이익률 15%·영업이익률 13%는 FY2026·2027 컨센서스(EBITDA $17.2~17.8M ÷ 매출 $116~121M), 순이익률 12%는 이자수익 제외 근사"
+  },
+  "base": {
+   "eps": 1.02,
+   "opm": 0.117,
+   "ebitda_margin": 0.137,
+   "basis": "최근 4개 분기 GAAP EPS 합(0.13 + 0.24 + 0.26 + 0.39), 영업이익률 TTM $12.9M ÷ $110.0M"
+  },
+  "refs": [
+   {
+    "label": "FY2027 매출 컨센서스($B)",
+    "value": 0.121
+   },
+   {
+    "label": "수주잔고 2026-06($B)",
+    "value": 0.0792
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "순현금이 그대로면 EBITDA가 지금의 약 2.6배(약 $45M)여야 한다 — 매출 약 $300M·EBITDA 이익률 15%",
+    "outlook": "사상 최대 매출이 FY2024 $113M이라 도로 예산 사이클 하나로는 닿기 어렵다"
+   },
+   "3": {
+    "verdict": "경로 미확인",
+    "path": "EBITDA 약 $75M",
+    "outlook": "인수나 새 사업 없이는 근거 없음"
+   },
+   "5": {
+    "verdict": "닫힘",
+    "path": "EBITDA 약 $135M",
+    "outlook": "근거 없음"
+   },
+   "10": {
+    "verdict": "닫힘",
+    "path": "EBITDA 약 $290M",
+    "outlook": "근거 없음"
+   }
+  },
+  "summary": "2배부터 사상 최대 매출의 2.5배가 필요하다 — 이 종목의 상방은 배수 정상화와 현금 활용이지 10배 성장이 아니다"
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "잔고가 숫자보다 먼저다",
+    "claim": "잔고 $79.2M — 컨센서스 FY2027 매출 $121M은 잔고 증가를 거의 반영하지 않았다",
+    "evidence": "10-Q 잔고, FY27 EPS 컨센서스 $1.06(FY26 $1.05)",
+    "variant": "제 판단으로 FY2027 상반기(12·3월 분기) 매출은 컨센서스 $61.5M보다 높을 가능성이 크다 — 단 12/1 잔고가 확인돼야 한다",
+    "proof": "FY26 10-K의 12/1 잔고",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   {
+    "title": "현금은 하방, 거버넌스는 상한",
+    "claim": "주당 현금 $11.2",
+    "evidence": "현금·유가증권 $164.2M",
+    "variant": "현금이 주주에게 돌아오는 신호(배당·자사주)가 없으면 배수 할인은 남는다",
+    "proof": "FY26 10-K 자본 배분 언급",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   },
+   {
+    "title": "강재 원가가 마진을 시험한다",
+    "claim": "열연 강판 PPI 전년비 +32.9%(2026-10, 미국 업종 대용)",
+    "evidence": "매출원가의 큰 몫이 탄소강(10-K) — 3Q 매출총이익률 27.9%",
+    "variant": "잔고의 상당 부분이 원가 상승 전 가격으로 받은 주문이면 FY2027 마진이 컨센서스(EBIT 13%)보다 낮을 수 있다 — 회사는 전가 여부를 모른다고 썼다",
+    "proof": "FY2026 4Q·FY2027 1Q 매출총이익률 27% 유지 여부",
+    "source": "https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-06-12",
+    "status": "완료",
+    "kind": "확인",
+    "event": "2Q FY26 잔고 $60.5M",
+    "reaction": "다음 거래일 −0.9%"
+   },
+   {
+    "date": "2026-08-10",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q FY26 잔고 $79.2M",
+    "reaction": "당일 +10.6%, 이틀 +19%"
+   },
+   {
+    "date": "2026-09-30",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "IIJA 만료·12/11까지 임시 연장",
+    "reaction": "9월 −8%"
+   },
+   {
+    "date": "2026-12 둘째 주(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY2026 실적·10-K",
+    "check": "12/1 잔고 $60M 이상, 4Q 매출총이익률 27% 이상, 내부통제 결론",
+    "then": "잔고 유지면 배수 할인 축소, 전년 수준 회귀면 약세 시나리오"
+   },
+   {
+    "date": "2026-12-11",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "연방 도로 예산 임시 연장 기한",
+    "check": "재연장 기간(수개월 이상) 또는 5년 재승인 통과",
+    "then": "공백이면 1Q FY27 주문 시즌 약화"
+   }
+  ],
+  "trade": {
+   "watch": "FY26 10-K 잔고",
+   "confirm": "12/1 잔고 $60M 이상",
+   "invalid": "잔고 전년 수준 회귀",
+   "trim": "해당 없음",
+   "style": "사건 확인형"
+  }
+ }
+}

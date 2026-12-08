@@ -1,0 +1,101 @@
+auto: true
+id: us-genc
+name: Gencor Industries
+ticker: GENC
+unit: B$
+unit_usd: 1000000000.0
+industry: machinery
+region_mix:
+  US: 1.0
+tax: 0.21
+horizon: 10
+as_of: '2026-12-08'
+market:
+  date: '2026-12-08'
+  price: 17.25
+  shares: 0.014658
+  net_debt: -0.164106
+  source: 가격 = 2026-12-07 종가 $17.25(TradingView 일봉). 주식 수 = 보통주 12,338,845 + Class
+    B 2,318,857 = 14,657,702주(3Q FY26 10-Q 표지, 2026-08-07). 현금 = 2026-06-30 현금 $26.258M
+    + 유가증권 $137.911M = $164.169M(10-Q). 차입 $63K(Fiscal.ai 재무상태표) — 금융 차입 없음
+rev0: 0.1157
+ic0: 0.060663
+scenarios:
+  base:
+    prob: 0.15
+    growth:
+      start: 0.0458
+      end: 0.035
+      decay: 0.585
+    margin:
+      m0: 0.1305
+      target: 0.1306
+      year_target: 2
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.1306
+    s2c: 1.813
+  bull:
+    prob: 0.45
+    growth:
+      start: 0.1755
+      end: 0.04
+      decay: 0.635
+    margin:
+      m0: 0.1305
+      target: 0.1506
+      year_target: 2
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.1306
+    s2c: 2.085
+  bear:
+    prob: 0.4
+    growth:
+      start: -0.0838
+      end: 0.030000000000000002
+      decay: 0.485
+    margin:
+      m0: 0.1305
+      target: 0.1106
+      year_target: 2
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.1306
+    s2c: 1.541
+mc:
+  sigma_growth: 0.0648
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 0.1157
+  growth: 컨센서스 1년차 4.6%, 2년차 4.1%
+  margin: 1년차 컨센서스 13.1% 고정 → 목표 13%(2년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.813
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -8.4%~17.5%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.15, ''bull'': 0.45} — 다음 해 매출 성장 분포로 계산
+    — 약세 -1.9% 아래·강세 +11.1% 위 확률. 내부 관점(컨센서스 +4.6%, σ 34.5%: 범위 25.9% ÷ d2(2) × 1.5)
+    70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: '완전 희석 = 기본 0.014657702(2026-08-07) + 옵션·RSU·워런트·전환 0.0000 — FY2025 10-K·3Q
+    FY26 10-Q — 희석 EPS = 기본 EPS($0.39), 주식 보상 잔액 '
+notes:
+- 자동 생성(build_drivers) 2026-12-08 — 데이터 묶음 2026-12-08
+- '어닝콜 위험: IIJA 만료(2026-09-30) — 10-Q 위험 요인'
+- '어닝콜 위험: 관세 대상국에서 사들이는 부품 원가와 전가 여부 불확실'
+- '어닝콜 위험: 탄소강 가격 변동'
+evidence:
+- 3Q FY26 10-Q(2026-08-10) https://www.sec.gov/Archives/edgar/data/64472/000119312526341429/d159207d10q.htm
+- FY2025 10-K(2025-12-09) https://www.sec.gov/Archives/edgar/data/64472/000119312525312742/d65222d10k.htm
+- FY2025 실적 보도자료 8-K EX-99.1(2025-12-09) https://www.sec.gov/Archives/edgar/data/64472/000119312525311910/d61859dex991.htm
+- 2Q FY26 실적 보도자료 8-K EX-99.1(2026-06-15) https://www.sec.gov/Archives/edgar/data/64472/000119312526271068/d117149dex991.htm
+- 8-K 지배권 변경(2026-05-07) https://www.sec.gov/Archives/edgar/data/64472/000119312526212435/d143818d8k.htm
+- 8-K CFO 은퇴(2026-05-20) https://www.sec.gov/Archives/edgar/data/64472/000119312526232121/d77849d8k.htm
+- 8-K NYSE 지연 제출 통지(2026-06-01) https://www.sec.gov/Archives/edgar/data/64472/000119312526251421/d135716dex991.htm
+- 8-K 임시 CFO(2026-06-04) https://www.sec.gov/Archives/edgar/data/64472/000119312526257347/d247656d8k.htm
+- 8-K 신임 이사(2026-11-24) https://www.sec.gov/Archives/edgar/data/64472/000119312526475633/d127593d8k.htm
+- CRS R48845 고속도로 프로그램 재승인(2026) https://www.congress.gov/crs-product/R48845
+- Holland & Knight — BUILD America 250 Act 요약(2026-05) https://www.hklaw.com/en/insights/publications/2026/05/build-america-250-act-house-surface-transportation-reauthorization
