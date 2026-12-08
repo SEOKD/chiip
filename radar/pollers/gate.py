@@ -129,6 +129,19 @@ def news_allowed(item):
     return pub.strip().lower() in _CACHE["allowed"]
 
 
+# 여러 소식을 묶은 브리프·주간 정리 기사(마스터 지시 2026-12-09 "이렇게 여러 소식을 묶은 브리프 같은 기사는 가져오지 마라" —
+# 로이터 '기술 주간 뉴스: SpaceX와 Tesla 합병 무산, 엔비디아 기한 놓쳐'). 기사(doc_type 기사)에만 — 공시·IR·정책은 그대로.
+ROUNDUP = re.compile(
+    r"주간\s*뉴스|주간\s*정리|주간\s*브리핑|뉴스\s*브리핑|모닝\s*브리핑|이번\s*주\s*(?:뉴스|이슈)|주요\s*뉴스|오늘의\s*(?:뉴스|헤드라인)|뉴스\s*(?:요약|모음|종합)|"
+    r"\bweek(?:ly)?\s+(?:in\s+review|news|roundup|recap|wrap)|\bthis\s+week\s+in\b|\b(?:news|morning|daily|evening|market|tech|weekly)\s+(?:roundup|round-up|digest|briefing|wrap|recap)|"
+    r"\bmorning\s+bid\b|\bthings\s+to\s+know\b|\bwhat\s+to\s+know\b|\btop\s+stories\b|\b(?:top|today'?s|morning|tech|key)\s+headlines\b|^headlines\b|\bstocks?\s+to\s+watch\b|\bbiggest\s+(?:stories|movers)\b|"
+    r"\bnewsletter\b|\bin\s+brief\b|\bthe\s+download\b|,\s*and\s+more\b|週間ニュース|今週の|ニュースまとめ|週報|新聞摘要|本週", re.I)
+
+
+def is_roundup(item):
+    return item.get("doc_type") == "기사" and bool(ROUNDUP.search(item.get("title") or ""))
+
+
 def keep(item, focus):
     if item.get("sec_always"):   # SEC 상시 감시(config/sec_always.yaml) — 포커스와 무관(2026-11-10 앤트로픽 S-1/A)
         return True
@@ -136,7 +149,7 @@ def keep(item, focus):
                                  "src-tw-hk-ir-docs", "src-tw-hk-ir-qa", "src-fiscal-ir-docs",
                                  "src-tw-revenue-surge", "src-cn-hk-disclosure", "src-yt-ir", "src-gpu-rental", "src-trendforce-pr", "src-price-move", "src-keyperson-gn", "src-semianalysis-jobs", "src-alphavantage", "src-job-boards", "src-partner-trace", "src-gamma-blog", "src-kr-foreign-hiring", "src-deal-watch", "src-tickertrends", "src-consumer-market", "src-ppi-release", "src-cpi-release", "src-kr-exports", "src-consumer-macro"):   # 대만 월매출 급증·중국·홍콩 공시는 수집기가 이미 좁혔다(엔티티 없는 지도 밖 후보, 2026-11-09)   # 대만·홍콩 IR·Fiscal IR 문서(2026-11-08 AT&S 점검)   # 숏 운용사 원문·일본 IR 질의응답은 포커스와 무관하게 저장(2026-10-29)
         return True
-    if not news_allowed(item):
+    if not news_allowed(item) or is_roundup(item):
         return False
     ents = item.get("entities_matched") or []
     if item.get("doc_type") in ("규제·정책", "학회·협회"):
@@ -235,7 +248,7 @@ def _dates_in(text):
     out = []
     for y, m, d in re.findall(r"(20\d\d)[/._-](\d{1,2})[/._-](\d{1,2})(?!\d)", text):
         out.append((int(y), int(m), int(d)))
-    for mon, d, y in re.findall(r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2}),?\s+(20\d\d)", text, re.I):
+    for mon, d, y in re.findall(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2}),?\s+(20\d\d)", text, re.I):
         out.append((int(y), MONTHS.index(mon.lower()[:3]) + 1, int(d)))
     for y, m, d in re.findall(r"(20\d\d)\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일", text):
         out.append((int(y), int(m), int(d)))

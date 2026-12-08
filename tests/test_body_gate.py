@@ -182,3 +182,14 @@ class TestSelfWordsFeed(unittest.TestCase):
         import notify
         self.assertEqual(notify.feed_tidy("미국 회사(2026-11-10 3Q 8-K를 자기 말로)"), "미국 회사(2026-11-10 3Q 8-K)")
         self.assertEqual(notify.feed_tidy("회사(회사 개요를 자기 말로, 10-K 미대조)"), "회사(회사 개요, 10-K 미대조)")
+
+
+class RoundupGate(unittest.TestCase):
+    """여러 소식을 묶은 브리프·주간 정리 기사는 가져오지 않는다(마스터 지시 2026-12-09)"""
+    def test_roundup(self):
+        from pollers import gate as g
+        for t in ["기술 주간 뉴스: SpaceX와 Tesla 합병 무산, 엔비디아 기한 놓쳐 - Reuters", "Tech weekly roundup: Nvidia", "Morning Bid: markets wait", "Five things to know before markets open"]:
+            self.assertTrue(g.is_roundup({"doc_type": "기사", "title": t}), t)
+        for t in ["Nvidia to invest $5B in Intel - Reuters", "Sandisk headlines record quarter", "SK hynix raises HBM prices"]:
+            self.assertFalse(g.is_roundup({"doc_type": "기사", "title": t}), t)
+        self.assertFalse(g.is_roundup({"doc_type": "공시", "title": "Weekly news roundup"}))
