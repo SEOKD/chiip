@@ -175,6 +175,11 @@ def target_plan(max_age_days=None):
         plan["create"].append({"ticker": tk, "side": "target", "symbol": sym, "price": tgt, "condition": "cross", "resolution": "1D", "report": str(r.get("date")),
                                "name": f"Chiip 목표주가 {tk} {u}{tgt:,}",
                                "message": f"[Chiip] {tk} Analysis 목표주가 {u}{tgt:,} 도달 — 리포트 {r.get('date')} 규칙 등급 {r.get('grade')}. {DISCLAIMER}"})
+    # 한 회차 상한 — TradingView MCP 하루 호출 한도(2026-12-09: 142개를 한 번에 만들다 21개에서 한도 경고). 최신 리포트부터, 나머지는 다음 회차가 이어 만든다
+    plan["create"].sort(key=lambda x: x["report"], reverse=True)
+    n = pl.get("target_per_run", 15)
+    plan["backlog"] = max(0, len(plan["create"]) - n)
+    plan["create"] = plan["create"][:n]
     return plan
 
 
