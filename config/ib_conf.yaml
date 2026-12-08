@@ -16,7 +16,7 @@ check_steps: [[48, 60], [120, 240], [null, 1440]]   # 48시간 안 1시간마다
 check_per_round: 20         # 한 회차 Easyconomics 조회 종목 수(종목당 1회 호출) — 8 → 20(2026-12-06, 대기 140건에 SNOW 사흘 미조회)
 summarize_per_round: 2      # 한 회차 정리(피드) 건수 — 어닝콜 전사와 같은 상한
 fiscal_recheck_days: 7
-# 주최 IB(제목에 이 이름이 있어야 'IB 콘퍼런스'). 회사 자체 행사(Investor Day·AGM)·업계 전시(re:Invent·CES)는 뺀다.
+# 주최 IB(제목에 이 이름이 있어야 'IB 콘퍼런스'). 업계 전시(re:Invent·CES)는 뺀다. 회사 자체 IR 행사는 아래 company_events(2026-12-09)로 따로 잡는다.
 hosts:
   Goldman Sachs: "Goldman Sachs"
   Morgan Stanley: "Morgan Stanley"
@@ -67,5 +67,8 @@ hosts:
   Melius: "Melius"
   Seaport: "Seaport"
   Nasdaq: "Nasdaq .*Investor Conference"
+# 회사 자체 IR 행사(마스터 지시 2026-12-09 "12/10 IBM Quantum Day — 이런 기업 자체의 어닝콜 외 인베스터 데이도 팔로업하라").
+# Fiscal events_calendar의 investor_day·company_update_call은 전부, conference·수집함 제목은 이 정규식이 맞으면 '회사 IR 행사'로 같은 전사 추적·피드를 탄다.
+company_events: "Investor Day|Investor Event|Analyst Day|Analyst and Investor|Capital Markets Day|CMD 20|Strategy Day|Technology Day|Tech Day|AI Day|Quantum Day|Innovation Day|Investor Update|Business Review|IR[- ]Day|事業説明会|経営説明会|中期経営計画説明会|投資者日|投資人日|인베스터 데이"
 # 미국 상장 거래소(Fiscal 키 머리) — Easyconomics 전사 경로
 us_exchanges: [NASDAQ, NYSE, AMEX, NYSEAMERICAN, BATS, ARCA, OTC]

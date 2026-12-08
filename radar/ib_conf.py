@@ -136,7 +136,7 @@ def cal_code(now=None):
     today = (now or common.now_kst()).date()
     pat = "|".join(f"(?:{p})" for p in (c.get("hosts") or {}).values())
     return (TPL.read_text(encoding="utf-8").replace("__START__", (today - timedelta(days=c.get("calendar_back_days", 3))).isoformat())
-            .replace("__END__", (today + timedelta(days=c.get("calendar_ahead_days", 28))).isoformat()).replace("__HOSTS__", json.dumps(pat)))
+            .replace("__END__", (today + timedelta(days=c.get("calendar_ahead_days", 28))).isoformat()).replace("__HOSTS__", json.dumps(pat)).replace("__OWN__", json.dumps(c.get("company_events") or "(?!)")))
 
 
 def _utc(d, utc):
@@ -145,9 +145,18 @@ def _utc(d, utc):
     return datetime.fromisoformat(d).replace(tzinfo=UTC) + timedelta(hours=22)   # 시각 미정이면 그날 미국 장 마감 무렵
 
 
-def add_event(st, key, name, d, utc, title, src, ids=None, c=None, sector=None):
+OWN_HOST = "회사 IR 행사"
+
+
+def own_event(title, c=None):
+    """회사 자체 IR 행사(Investor Day·Capital Markets Day·Quantum Day 등) — 마스터 지시 2026-12-09"""
+    pat = (c or cfg()).get("company_events")
+    return bool(pat and re.search(pat, title or "", re.I))
+
+
+def add_event(st, key, name, d, utc, title, src, ids=None, c=None, sector=None, own=False):
     c = c or cfg()
-    host = host_of(title, c)
+    host = host_of(title, c) or (OWN_HOST if own or own_event(title, c) else None)
     if not host or not d:
         return None
     cname = conf_name(title, name or "")
@@ -179,7 +188,8 @@ def cal_put(path, now=None):
     n = 0
     for row in doc.get("events") or []:
         r = dict(zip(cols, row)) if isinstance(row, list) else row
-        if add_event(st, r["key"], r.get("name"), str(r.get("date") or "")[:10], r.get("utc"), r.get("title"), "fiscal", ids, c, r.get("sector")):
+        if add_event(st, r["key"], r.get("name"), str(r.get("date") or "")[:10], r.get("utc"), r.get("title"), "fiscal", ids, c, r.get("sector"),
+                     own=r.get("type") in ("investor_day", "company_update_call")):
             n += 1
     n_in = scan_inbox(st, ids, c, now)
     st["cal_at"] = now.isoformat()
@@ -203,7 +213,7 @@ def scan_inbox(st, ids, c, now, days=4):
             except Exception:
                 continue
             title = re.sub(r"^\[IR\]\s*\w+:\s*", "", str(it.get("title") or ""))
-            if not INBOX_PAT.search(title) or not host_of(title, c):
+            if not ((INBOX_PAT.search(title) and host_of(title, c)) or own_event(title, c)):
                 continue
             tk = it.get("ticker") or (re.search(r"\(([A-Z]{1,5})\)", title) or [None, None])[1]
             ent = [e for e in re.findall(r"'([\w\-.]+)'", str(it.get("entities_matched") or "")) if e in rev]
