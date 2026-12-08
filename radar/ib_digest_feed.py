@@ -134,8 +134,37 @@ def message(picks, rows=None):
     return "\n".join(L)
 
 
-def check(picks, rows=None):
+READ_MIN = 90   # 읽기 기록 유효 시간(분)
+
+
+def mark_read(i):
+    """--read: 이 PDF 한 건을 처음부터 끝까지 연다(본문 전체 출력, 이미지 PDF는 페이지 PNG 목록) — 읽은 시각을 남긴다
+    (2026-12-08 마스터 지시 "IB Report 페이지에 pdf를 읽을 때 하나씩 읽고 다뤄서 텔레그램 피드로 제공하라")"""
+    f = common.ROOT / "radar" / "inbox" / "notion_files" / f"{i}.txt"
+    t = f.read_text(encoding="utf-8", errors="ignore") if f.exists() else ""
+    out = t
+    if len(t.strip()) < 300:   # 이미지 PDF
+        import channel_check_feed
+        out = "이미지 PDF — 아래 페이지 PNG를 모두 그림으로 읽는다" + chr(10) + chr(10).join(channel_check_feed.pages(i))
+    st = common.load_state(STATE, {})
+    st.setdefault("read", {})[i] = common.iso(common.now_kst())
+    common.save_state(STATE, st)
+    return out
+
+
+def _read_ok(i):
+    at = (common.load_state(STATE, {}).get("read") or {}).get(i)
+    if not at:
+        return False
+    from datetime import datetime
+    return (common.now_kst() - datetime.fromisoformat(at)).total_seconds() <= READ_MIN * 60
+
+
+def check(picks, rows=None, need_read=True):
     bad = []
+    for p in picks:   # 한 건씩 읽고 다룬다 — 이 PDF를 --read로 열지 않았으면 쓰지 않는다(2026-12-08)
+        if need_read and p.get("id") and not _read_ok(p["id"]):
+            bad.append(f"{p['id']}: 먼저 `--read {p['id']}`로 이 PDF 전체를 읽는다(한 건씩, {READ_MIN}분 안)")
     if len(picks) != MAX_PICK:
         bad.append(f"한 통에 리포트 {len(picks)}건 — {MAX_PICK}건만(2026-11-12 마스터 지시)")
     for p in picks:
@@ -218,6 +247,9 @@ def main(argv):
         bad = check(json.loads(Path(argv[1]).read_text(encoding="utf-8")))
         print("통과" if not bad else "고칠 것: " + " · ".join(bad))
         return 1 if bad else 0
+    if argv[:1] == ["--read"]:   # 한 건 전체 읽기(2026-12-08)
+        print(mark_read(argv[1]))
+        return 0
     if argv[:1] == ["--pages"]:   # 이미지 PDF 페이지 PNG(git 제외 폴더)
         import channel_check_feed
         print("\n".join(channel_check_feed.pages(argv[1])))

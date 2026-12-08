@@ -29,7 +29,8 @@ class TestFeed(unittest.TestCase):
         rows = [row("n1", "Micron_Upgrade_to_OW.pdf", "co-micron")]
         ok = [{"id": "n1", "title": "JPM - Semis - Micron Upgrade to OW", "date": "2026-11-08", "why": "등급 상향", "conclusion": "c", "claims": ["a", "b", "c"], "numbers": ["1", "2"],
                "logic": "l", "gap": "g", "weak": "w", "next": "n"}]
-        self.assertEqual(F.check(ok, rows), [])
+        self.assertTrue(F.check(ok, rows))                                         # --read 없이 쓰면 거절(2026-12-08)
+        self.assertEqual(F.check(ok, rows, need_read=False), [])
         self.assertTrue(F.check(ok * 2, rows))                                     # 2건 이상 거절
         self.assertTrue(F.check([{**ok[0], "claims": ["a", "b"]}], rows))           # 주장 3개 미만
         self.assertTrue(F.check([{**ok[0], "weak": ""}], rows))                     # 약한 고리 없음
