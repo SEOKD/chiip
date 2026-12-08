@@ -47,5 +47,29 @@ class TestCatchup(unittest.TestCase):
         self.assertEqual(slot.isoformat()[:16], "2026-11-06T09:00")
 
 
+    def test_analysis_judged_skip_counts_as_output(self):   # Proviser 2026-12-06: 업사이드 미달 건너뜀만 낸 회차는 누락이 아니다
+        import json, tempfile
+        from datetime import datetime
+        slot = datetime(2026, 12, 6, 12, 0, tzinfo=c.KST)
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "20261206.jsonl"
+            f.write_text(json.dumps({"at": "2026-12-06T12:15:38+09:00", "level": "P2", "text": "Chiip Analysis — 업사이드 미달로 건너뜀 / EnerSys"}, ensure_ascii=False), encoding="utf-8")
+            self.assertTrue(c.analysis_skipped(slot, Path(d)))
+            self.assertFalse(c.analysis_skipped(datetime(2026, 12, 6, 18, 0, tzinfo=c.KST), Path(d)))   # 다른 회차의 알림은 세지 않는다
+
+
+class FutureNow(unittest.TestCase):
+    """입력 시각이 미래(KST에 Z를 붙임)면 오지 않은 회차를 누락으로 보지 않는다(2026-12-09 Flow 05:45 오경보)."""
+
+    def test_future_now_clamped(self):
+        from datetime import datetime, timedelta
+        real = datetime.now(c.KST)
+        fut = (real + timedelta(hours=9)).replace(tzinfo=None).isoformat() + "Z"
+        last = (real - timedelta(minutes=1)).isoformat()
+        t = task("f", "* * * * *", [{"started_at": last, "status": "succeeded"}])
+        r = c.judge({"now": fut, "tasks": [t]}, {})
+        self.assertEqual([x["taskId"] for x in r["rerun"]], [])
+
+
 if __name__ == "__main__":
     unittest.main()

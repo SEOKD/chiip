@@ -79,6 +79,28 @@ def _dt(s):
 LIMIT_RE = re.compile(r"한도|limit|rate.?limit|quota|냉각", re.I)   # 외부 호출 한도로 못 한 회차(재실행해도 같은 결과)
 
 
+SKIP_RE = re.compile(r"Chiip Analysis\s*[—-]\s*업사이드 미달로 건너뜀")
+
+
+def analysis_skipped(slot, sent_dir=None):
+    """그 회차가 후보를 관문에서 판정해 '업사이드 미달로 건너뜀'을 보냈으면 산출물이 있는 회차다 — 리포트 0건은 설계된 결과
+    (Proviser 2026-12-06: 12:00 회차가 EnerSys·Marvell·Reddit 3건을 건너뜀 알림으로 판정했는데 '산출물 없음 — 재실행 거부' 알림이 나갔다)"""
+    sent_dir = sent_dir or ROOT / "radar" / "state" / "sent"
+    days = {(slot + timedelta(hours=h)).strftime("%Y%m%d") for h in (0, 3)}
+    for d in days:
+        f = sent_dir / f"{d}.jsonl"
+        if not f.exists():
+            continue
+        for line in f.read_text(encoding="utf-8").splitlines():
+            try:
+                m = json.loads(line)
+            except ValueError:
+                continue
+            if SKIP_RE.search(str(m.get("text", ""))[:80]) and m.get("at") and slot <= _dt(m["at"]) <= slot + timedelta(hours=3):
+                return True
+    return False
+
+
 def produced(tid, slot, now):
     """실행이 '성공'이어도 산출물이 없으면 누락이다(2026-11-18: Analysis 13·18·22시가 ASML 관문에서 멈추고도 '성공', TradingView 동기화도 한도로 못 했는데 '성공' — Catchup이 '18개 정상'으로 넘겼다).
     True = 산출물 있음 · False = 없음 · None = 판정 대상 아님/아직 이르다"""
@@ -92,7 +114,7 @@ def produced(tid, slot, now):
                 continue
             if at and slot <= _dt(at) <= slot + timedelta(hours=3):
                 return True
-        return False
+        return analysis_skipped(slot)
     if tid == "chiip-tv-sync":   # 와치리스트 스냅숏이 그 회차 뒤에 새로 쓰였어야 한다
         f = ROOT / "radar" / "state" / "tv_watchlists.json"
         if now - slot < timedelta(minutes=40):
@@ -108,7 +130,12 @@ NEXT_ROUND = {"chiip-pulse", "chiip-pulse-weekend", "chiip-tenbagger"}
 
 def judge(doc, state=None):
     state = state if state is not None else (json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {})
-    now = _dt(doc["now"]) if doc.get("now") else datetime.now(KST)
+    real = datetime.now(KST)
+    now = _dt(doc["now"]) if doc.get("now") else real
+    # 입력 시각이 실제보다 미래면(KST 시각에 'Z'를 붙여 9시간 앞서는 등) 아직 오지 않은 회차를 '누락'으로 본다 —
+    # 2026-12-09 03:32 KST에 Flow 05:45 회차를 누락으로 알렸다. 미래 시각은 실제 시각으로 고친다.
+    if not doc.get("_test_now") and now > real + timedelta(minutes=5):
+        now = real
     out = {"rerun": [], "ok": 0, "waiting": [], "skipped": [], "stale": []}
     seen = state.setdefault("_first_seen", {})
     for t in doc.get("tasks") or []:
