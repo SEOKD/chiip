@@ -874,6 +874,10 @@ def fetch_telegram(st):
     st.setdefault("tg_start", mark or now)
     if not mark:   # 처음 켤 때는 지금 이후 글만
         return []
+    # 텔레그램 채널 글은 피드 원천이 아니다(마스터 지시 2026-12-08 "메리츠증권 텔레그램 채널을 팔로우하되 이를 정리해 텔레그램 피드로 제공하지는 마라. 다른 채널도 마찬가지다. 정보를 수집해 리포트 작성과 알파 산정에 참고하는 데만 써라").
+    # 수집(radar/inbox/tg_channels/*.jsonl)은 계속하고, 리포트·알파는 데이터 허브(gather.py tg_channels)로 읽는다. Pulse 회차를 열지도, 모델에 넘기지도 않는다
+    st.pop("tg_other", None)
+    return []
     cfg, out, other = tg.config(), [], st.setdefault("tg_other", [])
     wrap = re.compile(cfg["skip_market_wrap"]) if cfg.get("skip_market_wrap") else None
     for r in tg.dedupe(tg.since(mark)):

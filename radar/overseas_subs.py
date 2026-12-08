@@ -117,7 +117,7 @@ def scan(since, st=None, cfg=None, feeds=True):
     st = st if st is not None else {}
     match = matcher(cfg)
     seen_urls = set(st.get("urls") or [])
-    gens = [_inbox(since), _telegram(since), _dticker(since)] + ([_feeds(cfg, st)] if feeds else [])
+    gens = [_inbox(since)] + ([_feeds(cfg, st)] if feeds else [])   # 텔레그램 채널·딘스티커 글은 피드 재료로 쓰지 않는다(2026-12-08 마스터 지시 — 리포트·알파 참고용만)
     out = []
     for g in gens:
         try:
