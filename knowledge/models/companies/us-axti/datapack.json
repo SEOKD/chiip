@@ -1742,7 +1742,7 @@
    "companyKey": "NASDAQ_AXTI",
    "terminalUrl": "https://fiscal.ai/company/NasdaqGS-AXTI",
    "price": 33.72,
-   "market_cap": 2.4948,
+   "market_cap": 2.2162,
    "total_cash": 0.825894,
    "total_debt": 0.073676,
    "shares_outstanding": 0.065722351,
@@ -1752,7 +1752,8 @@
    "balance_date": "2026-09-30",
    "note": "Fiscal.ai fundamentals 2026-11-08 조회(시총 = calculated_market_cap)",
    "price_date": "2026-11-06",
-   "ev_sales_ttm": 12.53
+   "ev_sales_ttm": 12.53,
+   "market_cap_note": "2026-12-07 종가 $33.72 × 3Q 10-Q 표지 주식 65,722,351주(계산) — 11/30 스냅숏 $2.49B에서 가격만 갱신"
   },
   "quarters_gaap": {
    "rev": {
