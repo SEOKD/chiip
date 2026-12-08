@@ -11,6 +11,7 @@ master_themes: ["OCP 2026", "해양시추"]   # Stocks 안의 테마 페이지 �
 # 레이더 테마(마스터 지시 2026-10-28 "데이터센터 전력 관련주도 레이더 망에"): 이 목록의 종목은 포커스 점수와 무관하게
 # 뉴스(9개 매체)·공시·보도자료를 추적하고 알파 점수·핵심 루프 대상이 된다(radar/pollers/gate.py extra_focus)
 radar_themes:
+  humanoid_robot: [hk-9880, hk-2590, hk-2432, us-xpev, hk-2050, hk-0425, hk-2498, hk-0179, hk-9660, hk-3952, hk-9615, tw-2049, tw-bizlink, tw-3023, tw-4585, jp-6324, jp-6594, jp-6479, jp-6506, jp-6954, kr-108490, kr-012330, kr-204320, kr-005380, co-nvidia, co-siemens, eu-schaeffler, us-aglt, us-tsla]   # JPM 휴머노이드 비교표(2026-12-08 마스터 지시, 본토 A주 제외)
   dc_power: [us-d, us-ida, us-por, us-gva, us-wec, co-gevernova, co-bloom, co-innio, co-siemensenergy, co-caterpillar, co-cummins, co-wartsila, co-rollsroyce, co-mhi, co-doosanenerbility, co-oklo, co-nuscale,
              co-vistra, co-constellation, co-talen, co-nrg, co-nextera, co-enchantedrock, co-voltagrid, co-solaris, co-liberty, co-generac, co-crusoe, co-ftai, co-propetro, co-atlasenergy, co-babcock,
              co-eaton, co-hubbell, co-nvent, co-powell, co-siemens, co-schneider, co-abb, co-legrand, co-hitachi, co-melco, co-hdhyundaielec, co-lselectric, co-hyosunghi, co-sanil, co-vertiv,
@@ -20,6 +21,34 @@ radar_themes:
 # discovery = 발굴 후보·커버리지·텐배거 시드, tradingview = config/tradingview_symbols.csv 대응 종목. 비우면 확장 끔
 watch_expand: [discovery, global]   # 2026-12-01 마스터 지시 — TradingView 원천을 빼고 글로벌 전 종목 명부(scripts/discovery/universe.py)로
 extra:
+  # 휴머노이드 로봇 비교표(JPM, 2026-12-01 가격) 종목 Pulse 팔로업 — 2026-12-08 마스터 지시 "여기 나오는 종목들도 Pulse를 통해 팔로업하라.
+  # 내가 투자할 수 없는 중국 본토(심천, 상해 등) 종목은 팔로업하지 마라. 홍콩에 상장된 중국 주식은 해도 된다" → 본토 A주 12종목(Unitree·Estun·Leader Drive·
+  # Sanhua A·Ningbo Tuopu·Zhongda Leader·Shuanghuan·Ningbo Joyson·Hengli Hydraulic·Wolong Electric·Orbbec·Zhaowei) 제외. NVIDIA·Siemens·BizLink·Agility는 이미 감시 중.
+  - {id: hk-9880, name: "UBTech Robotics", code: 9880.HK, region: HK, sub: robotics, aliases: ["UBTech", "UBTECH", "優必選", "유비테크"]}
+  - {id: hk-2590, name: "Geek+ (Geekplus)", code: 2590.HK, region: HK, sub: robotics, aliases: ["Geekplus", "Geek+", "極智嘉", "긱플러스"]}
+  - {id: hk-2432, name: "Dobot Robotics", code: 2432.HK, region: HK, sub: robotics, aliases: ["Dobot", "越疆", "도봇"]}
+  - {id: us-xpev, name: "XPeng", code: XPEV.US, region: US, sub: robotics, aliases: ["XPeng", "Xpeng", "小鵬", "샤오펑", "9868.HK"]}
+  - {id: hk-2050, name: "Zhejiang Sanhua Intelligent Controls(H주)", code: 2050.HK, region: HK, sub: robotics, aliases: ["Sanhua Intelligent", "Sanhua", "三花智控", "싼화"]}
+  - {id: hk-0425, name: "Minth Group", code: 0425.HK, region: HK, sub: robotics, aliases: ["Minth", "敏實", "민스그룹"]}
+  - {id: hk-2498, name: "RoboSense", code: 2498.HK, region: HK, sub: robotics, aliases: ["RoboSense", "Robosense", "速騰聚創", "로보센스"]}
+  - {id: hk-0179, name: "Johnson Electric", code: 0179.HK, region: HK, sub: robotics, aliases: ["Johnson Electric", "德昌電機", "존슨일렉트릭"]}
+  - {id: hk-9660, name: "Horizon Robotics", code: 9660.HK, region: HK, sub: robotics, aliases: ["Horizon Robotics", "地平線", "호라이즌로보틱스"]}
+  - {id: hk-3952, name: "Laifual Drive", code: 3952.HK, region: HK, sub: robotics, aliases: ["Laifual", "來福諧波"]}
+  - {id: hk-9615, name: "Mech-Mind Robotics", code: 9615.HK, region: HK, sub: robotics, aliases: ["Mech-Mind", "Mech Mind", "梅卡曼德", "메크마인드"]}
+  - {id: tw-2049, name: "하이윈(HIWIN)", code: 2049.TW, region: TW, sub: robotics, aliases: ["HIWIN", "Hiwin", "上銀", "하이윈"]}
+  - {id: tw-3023, name: "신본(SINBON)", code: 3023.TW, region: TW, sub: robotics, aliases: ["SINBON", "Sinbon", "信邦", "신본"]}
+  - {id: tw-4585, name: "테크맨 로봇(Techman Robot)", code: 4585.TW, region: TW, sub: robotics, aliases: ["Techman Robot", "TM Robot", "達明", "테크맨"]}
+  - {id: jp-6324, name: "Harmonic Drive Systems", code: 6324.T, region: JP, sub: robotics, aliases: ["Harmonic Drive", "ハーモニック・ドライブ", "하모닉드라이브"]}
+  - {id: jp-6594, name: "Nidec", code: 6594.T, region: JP, sub: robotics, aliases: ["Nidec", "ニデック", "니덱"]}
+  - {id: jp-6479, name: "MinebeaMitsumi", code: 6479.T, region: JP, sub: robotics, aliases: ["MinebeaMitsumi", "Minebea", "ミネベアミツミ", "미네베아미쓰미"]}
+  - {id: jp-6506, name: "Yaskawa Electric", code: 6506.T, region: JP, sub: robotics, aliases: ["Yaskawa", "安川電機", "야스카와"]}
+  - {id: jp-6954, name: "Fanuc", code: 6954.T, region: JP, sub: robotics, aliases: ["Fanuc", "FANUC", "ファナック", "화낙"]}
+  - {id: kr-108490, name: 로보티즈, code: 108490.KQ, region: KR, sub: robotics, aliases: ["로보티즈", "Robotis", "ROBOTIS"]}
+  - {id: kr-012330, name: 현대모비스, code: 012330.KO, region: KR, sub: robotics, aliases: ["현대모비스", "Hyundai Mobis"]}
+  - {id: kr-204320, name: HL만도, code: 204320.KO, region: KR, sub: robotics, aliases: ["HL만도", "HL Mando"]}
+  - {id: kr-005380, name: 현대차, code: 005380.KO, region: KR, sub: robotics, aliases: ["현대차", "현대자동차", "Hyundai Motor"]}
+  - {id: eu-schaeffler, name: "Schaeffler", code: SHA0.DE, region: EU, sub: robotics, aliases: ["Schaeffler", "셰플러"]}
+  - {id: us-tsla, name: "Tesla", code: TSLA.US, region: US, sub: robotics, aliases: ["Tesla", "테슬라", "Optimus"]}
   # HPE 4Q FY26 실적(8-K 2026-11-23) 누락 수정 — 유니버스에 없고 SIC 3570이 전체 스캐너에서 빠져 있었다(마스터 지시 2026-11-28)
   - {id: us-hpe, name: Hewlett Packard Enterprise, code: HPE.US, region: US, sub: ai_server, aliases: ["Hewlett Packard Enterprise", "Hewlett-Packard Enterprise", "HPE"]}
   # 마스터 Stocks (AI 밸류체인 밖일 수 있음)

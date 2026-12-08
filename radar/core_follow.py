@@ -23,6 +23,7 @@ from pollers import common  # noqa: E402
 ROOT = common.ROOT
 OUT = ROOT / "knowledge" / "models" / "discovery" / "core_follow.json"
 TOP_N = 5
+MAINLAND = ("cn-", "sh-", "sz-")   # 상해·심천 상장 id 앞머리 — 홍콩(hk-)은 허용
 ALPHA_PER_DAY = 10
 
 
@@ -48,7 +49,7 @@ def build():
     ent = {}
 
     def add(i, src, name=None):
-        if not i:
+        if not i or str(i).startswith(MAINLAND):   # 중국 본토 A주는 팔로업하지 않는다(2026-12-08 마스터 지시 "내가 투자할 수 없는 중국 본토(심천, 상해 등) 종목은 팔로업하지 마라. 홍콩 상장 중국 주식은 해도 된다")
             return
         e = ent.setdefault(i, {"id": i, "name": name or i, "src": []})
         if src not in e["src"]:
