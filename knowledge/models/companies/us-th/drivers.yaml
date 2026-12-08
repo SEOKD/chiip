@@ -1,0 +1,93 @@
+auto: true
+id: us-th
+name: Target Hospitality
+ticker: TH
+unit: B$
+unit_usd: 1000000000.0
+industry: industrial_distribution
+region_mix:
+  US: 1.0
+tax: 0.25
+horizon: 10
+as_of: '2026-12-09'
+market:
+  date: '2026-12-09'
+  price: 12.13
+  shares: 0.097931
+  net_debt: 0.219633
+  source: 가격 = 2026-12-08 종가 $12.13. 주식 수 97,931,334주(3Q26 10-Q 표지 2026-11-05, SEC
+    XBRL dei — 3Q 자사주 $30M 매입 반영). 현금 $3.4M·ABL 차입 $223M(2026-09-30, 3Q26 실적 보도자료·10-Q).
+    리스 부채 $13.2M은 leases로 따로
+rev0: 0.44
+ic0: 0.565244
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.6364
+      end: 0.035
+      decay: 0.3
+    margin:
+      m0: 0.0
+      target: 0.22
+      year_target: 3
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.18
+      - 0.22
+    s2c: 0.667
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.9091
+      end: 0.04
+      decay: 0.35
+    margin:
+      m0: 0.0
+      target: 0.3
+      year_target: 3
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.18
+      - 0.22
+    s2c: 0.767
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.3409
+      end: 0.030000000000000002
+      decay: 0.3
+    margin:
+      m0: 0.0
+      target: 0.14
+      year_target: 3
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.18
+      - 0.22
+    s2c: 0.567
+mc:
+  sigma_growth: 0.12
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [0.435, 0.445] (3Q26 실적 보도자료(8-K EX-99.1, 2026-11-09))
+  growth: 컨센서스 1년차 63.6%, 2년차 13.9%
+  margin: 1~2년차 컨센서스 18.0%, 22.0% 고정 → 목표 22%(3년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.667
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 34.1%~90.9%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.3, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +48.9% 아래·강세 +77.3% 위 확률. 내부 관점(컨센서스 +63.6%, σ 31.5%: 범위 56.8% ÷ d2(7) ×
+    1.5) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: 완전 희석 = 기본 0.097931334(2026-11-05) + 옵션·RSU·워런트·전환 0.0000 — 3Q26 순손실이라 희석
+    가중 주식 = 기본 주식(99.9M). 미행사 RSU·옵션 수는 10-Q 주석 확인
+notes:
+- 자동 생성(build_drivers) 2026-12-09 — 데이터 묶음 2026-12-09
+evidence:
+- https://www.sec.gov/Archives/edgar/data/1712189/000110465926124138/th-ex99d1.htm
+- https://www.sec.gov/Archives/edgar/data/1712189/000110465926124355/th-20260930x10q.htm
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001712189&type=8-K
