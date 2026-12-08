@@ -303,6 +303,7 @@ def put(path, now=None):
     now = now or datetime.now(UTC)
     doc = json.loads(Path(path).read_text(encoding="utf-8"))
     st, c = common.load_state(STATE, {}), cfg()
+    roll(st, now, c)   # 2026-12-08 마스터 지적(웰스파고 TMT 12-07 누락) — 롤이 저장되지 않아 행사 뒤에도 'scheduled'로 남아 전사를 못 맞췄다
     found = []
     for tk, resp in doc.items():
         st.setdefault("checked", {})[tk] = now.isoformat()
@@ -360,6 +361,7 @@ def due(now=None, st=None):
     st = st if st is not None else common.load_state(STATE, {})
     c = cfg()
     roll(st, now, c)
+    common.save_state(STATE, st)   # 롤 결과를 남긴다(예정 → 대기)
     cal_old = not st.get("cal_at") or datetime.fromisoformat(st["cal_at"]) + timedelta(hours=c.get("calendar_every_h", 20)) <= now
     chk, summ = to_check(st, now, c), to_summarize(st)
     fis = not st.get("fiscal_at") or datetime.fromisoformat(st["fiscal_at"]) + timedelta(days=c.get("fiscal_recheck_days", 7)) <= now

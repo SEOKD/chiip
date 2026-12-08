@@ -12,7 +12,7 @@ calendar_back_days: 3
 calendar_ahead_days: 28
 calendar_every_h: 20        # 일정 갱신 간격(모델 회차가 --cal-code를 돈다)
 wait_days: 14               # 콘퍼런스 뒤 전사를 기다리는 기간
-check_steps: [[48, 180], [120, 480], [null, 1440]]   # 행사 뒤 경과 시간(시간) 이하이면 확인 간격(분)
+check_steps: [[48, 60], [120, 240], [null, 1440]]   # 48시간 안 1시간마다(2026-12-08 웰스파고 TMT 누락 뒤 180→60분)   # 행사 뒤 경과 시간(시간) 이하이면 확인 간격(분)
 check_per_round: 20         # 한 회차 Easyconomics 조회 종목 수(종목당 1회 호출) — 8 → 20(2026-12-06, 대기 140건에 SNOW 사흘 미조회)
 summarize_per_round: 2      # 한 회차 정리(피드) 건수 — 어닝콜 전사와 같은 상한
 fiscal_recheck_days: 7
