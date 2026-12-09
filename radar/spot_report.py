@@ -10,7 +10,7 @@
         아래 = DDR5 16Gb 칩 현물(DRAMeXchange — 공개 텔레그램 채널 merITz_tech의 일별 변화율을 이어 붙인 값, radar/memory_spot.py)
   NAND  위 = 512Gb TLC 웨이퍼 현물(TrendForce 공개 'Wafer Spot' 표 — radar/trendforce_spot.py)
         아래 = MLC 64Gb 현물(DRAMeXchange — 같은 채널, radar/memory_spot.py)
-Badonions 채널 값·그림은 쓰지 않는다(레퍼런스). 보고 시점: 두 지표 중 하나라도 새 값이 오면 그 종류(DRAM·NAND) 그림 1통.
+Badonions 채널 값·그림은 쓰지 않는다(레퍼런스). 보고 시점(2026-12-09 마스터 지시): 매주 월요일 13~18시(KST)에 두 지표 중 하나라도 새 값이 오면 그 종류(DRAM·NAND) 그림 1통, 주 1회.
   TrendForce는 주 1회(모듈)·수시(웨이퍼), DRAMeXchange 쪽은 평일 아침 채널 글 — 그래서 평일 하루 1통씩이 보통이다.
 저장: radar/inbox/spot_report/(git 제외), 개인 봇으로만(TrendForce 약관 — 기존 승인 조건).
 사용: py radar/spot_report.py --chart dram|nand
@@ -250,19 +250,19 @@ def status():
             k = keys(kind)
             sent = (st.get(kind) or {})
             upd = [n for n, lab in (("tf", "TrendForce"), ("dx", "DRAMeXchange")) if k[n] and k[n] != sent.get(n)]
-            # 매주 월요일 주간 보고(2026-12-08 마스터 지시 "매주 월요일마다 업데이트해. 그때 DRAMeXchange에 수치가 업데이트된다. NAND와 DRAM 모두"):
-            # 이번 주(월요일 기준) DRAM·NAND 보고를 아직 안 보냈으면, 값이 바뀐 회차에 보내고 — 월요일 17시(KST)까지 안 바뀌면 그때 '변동 없음'으로라도 보낸다.
-            # 월요일을 놓치면(PC 꺼짐 등) 그 주 안 첫 회차가 보낸다
+            # 보고는 매주 월요일 13~18시(KST)에, 그 구간에 수치가 새로 올라왔을 때 주 1회만(2026-12-09 마스터 지시
+            # "DRAM이랑 NAND 현물가 추이는 매주 월요일 오후 13시~18시 사이 수치가 업데이트되면 그때 그래프를 제공하라").
+            # 평일 매일 값이 바뀌어도(채널 일별 값) 그 밖의 시간에는 보내지 않는다. 구간 안에 갱신이 없으면 그 주는 보내지 않는다.
             week = (now.date() - timedelta(days=now.weekday())).isoformat()
-            weekly_due = sent.get("week") != week and (now.weekday() > 0 or now.hour >= 17)
-            if not upd and weekly_due:
-                upd = ["weekly"]
+            in_window = now.weekday() == 0 and 13 <= now.hour < 18
+            if not (in_window and sent.get("week") != week):
+                upd = []
             if not upd:
                 out[kind] = {"due": False}
                 continue
             png, summ = chart(kind)
             out[kind] = {"due": True, "png": str(png), "summary": summ, "updated": [SPEC[kind]["src_up"] if n == "tf" else SPEC[kind]["src_dn"] for n in upd if n != "weekly"],
-                         "weekly_no_change": upd == ["weekly"]}
+                         "weekly_no_change": False}
         except (Exception, SystemExit) as e:
             out[kind] = {"due": False, "error": f"{type(e).__name__}: {str(e)[:120]}"}
     out["dx_check"] = {"at": now.isoformat(timespec="minutes"), "monday_window": monday, "error": dx_err}
