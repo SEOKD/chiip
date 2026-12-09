@@ -7,7 +7,7 @@
 약관: DRAMeXchange는 TrendForce 사이트다 — 이용약관이 서면 동의 없는 크롤러 수집·복제를 금지한다.
   마스터 결정(2026-11-19 "켜라(개인 봇 한정)", radar/trendforce_spot.py와 같은 조건): 수치는 git 제외 폴더(radar/inbox/trendforce_spot/rows.csv)에만,
   그림은 마스터 개인 텔레그램으로만. 노션·리포트·공개 산출물·커밋에 쓰지 않는다.
-갱신 판정: 표마다 'Last Update' 시각을 상태에 적어 두고, 바뀐 표만 그림 1장(그 표의 품목 전부) + 캡션 1통.
+보고 시점: 매주 월요일 13~18시(KST) 갱신 때 주 1회만(2026-12-10 마스터 지시). 갱신 판정: 표마다 'Last Update' 시각을 상태에 적어 두고, 바뀐 표만 그림 1장(그 표의 품목 전부) + 캡션 1통.
 그림: 지난 365일, y축은 기간 최저~최고에 맞춰 좁힌다(0에서 시작하지 않는다 — 변화를 크게 보이게, 마스터 지시).
 run(): run_hourly 60분(모델 없음).
 사용: py radar/dx_spot.py            # 읽고 바뀐 표만 보내기(run)
@@ -299,8 +299,15 @@ def run(send=True):
         if seen.get(k) is None and not st.get("primed"):
             seen[k] = when   # 첫 실행은 기준선만(이미 나간 값 재발송 방지)
             continue
-        out = chart(k) if k in SEND else None
+        # 보내는 것은 매주 월요일 13~18시(KST) 갱신 때 주 1회만(2026-12-09·10 마스터 지시 "위 피드는 매주 월요일에 지표가 업데이트될 때만 보내라니까?"
+        # — 12/10에 12/07 웨이퍼 표가 나갔다). 그 밖의 갱신은 값만 합치고 보내지 않는다
+        now = common.now_kst()
+        week = (now.date() - timedelta(days=now.weekday())).isoformat()
+        sw = st.setdefault("sent_week", {})
+        ok_window = now.weekday() == 0 and 13 <= now.hour < 18 and sw.get(k) != week
+        out = chart(k) if k in SEND and ok_window else None
         if out and send:
+            sw[k] = week
             notify.send_photo(out[0], caption(k, out[1]), level="P2")
         seen[k] = when
         sent.append(k)
