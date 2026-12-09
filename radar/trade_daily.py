@@ -2,7 +2,7 @@
 
 "매일 아침 특정 재화 품목에 대한 수출입 데이터 추이를 가져와라. 한국에서 미국이든, 미국에서 한국이든, 한국에서 일본이든 국가는 시장 관심사에 따라 임의로 정해라."
   원천  us = USITC DataWeb API(radar/usitc_dataweb.py monthly — 미국 수입·수출 월간 나라별), jp = 일본 무역통계(trade_hs.sqlite, 천 엔)
-  고르기 새 달 통계가 나온 품목 > 최근 2일 Chiip 발송 글에 keywords가 많이 나온 품목 > 가장 오래 안 보낸 품목(결정론 — 모델 없음)
+  고르기 새 달 통계가 나온 품목만 보낸다(2026-12-09 — 없으면 그날은 안 보냄). 여럿이면 최근 2일 Chiip 발송 글에 keywords가 많이 나온 품목 > 가장 오래 안 보낸 품목(결정론 — 모델 없음)
   보내기 그래프 1장(나라 금액·전체 대비 비중) + 최근 6개월 표. 마스터 개인 봇으로만. 하루 1회(window 시간대의 첫 실행)
   저장  knowledge/models/trade_daily/<key>.csv(월·나라 값·전체 값·수량), 상태 radar/state/trade_daily.json
 월간 통관 통계다 — 매일 값이 바뀌지 않는다. 그래서 품목을 날마다 바꿔 본다. 나라·품목 합계이지 회사 매출이 아니다(금지표: 산업 성장 → 기업 이익).
@@ -214,6 +214,19 @@ def memory_line():
     return ("참고 — 한국산 대미 통관(USITC DataWeb, 월간): " + " · ".join(parts) + ". 통관 단가는 제품 구성에 따라 움직여 현물가와 직접 비교하지 않는다") if parts else ""
 
 
+def ranked(c, st, now=None):
+    """품목 확인 순서 — 관심 낱말 많은 순, 같으면 오래 안 본 순"""
+    now = now or datetime.now(KST)
+    sent = st.get("sent") or {}
+    cand = []
+    for i, it in enumerate(c["items"]):
+        s_ = sent.get(it["key"]) or {}
+        gap = (now.date() - date.fromisoformat(s_["date"])).days if s_.get("date") else 999
+        b = buzz(it, now=now)
+        cand.append((-b, -gap, i, it, f"최근 이틀 Chiip 발송 글에 관련 낱말 {b}회" if b else "순번(가장 오래 안 본 품목)"))
+    return [(x[3], x[4]) for x in sorted(cand, key=lambda x: x[:3])]
+
+
 def refresh_memory(c, today, skip=None):
     """메모리 참조 품목은 주 1회 갱신(월간 통계 — 매일 부를 필요 없다)"""
     st = state()
@@ -237,18 +250,32 @@ def run(force=False, key=None, dry=False, now=None):
     today = now.date().isoformat()
     if not force and (st.get("last") == today or not (c["window"][0] <= now.hour < c["window"][1])):
         return {"skipped": "오늘 보냈거나 발송 시간대 밖"}, 0
-    it, why = pick(c, st, now, key)
-    try:
-        rows = fetch(it, c, now.date())
-    except Exception as e:
-        common.record_health(SOURCE_ID, False, f"{it['key']}: {type(e).__name__} {str(e)[:60]}")
-        return {"error": f"{it['key']}: {type(e).__name__}"}, 0
-    if len(rows) < 6:
-        common.record_health(SOURCE_ID, False, f"{it['key']}: 시계열 {len(rows)}개월")
-        return {"error": f"{it['key']}: 시계열 부족"}, 0
-    old = load(it["key"])
-    if old and sorted(rows)[-1] > sorted(old)[-1]:
-        why = f"새 달 통계({sorted(rows)[-1]}) 발표"
+    # 새 달 통계가 나온 품목만 보낸다(마스터 지시 2026-12-09 "이것도 데이터가 업데이트될 때만 보내라" — 같은 2026-09 표를 품목만 바꿔 매일 보냈다).
+    # 우선순위(관심 > 오래 안 본 순)대로 확인해, 지난번 보낸 달보다 새 달이 있는 첫 품목만 보낸다. 없으면 조용히 끝낸다.
+    order = [pick(c, st, now, key)] if key else ranked(c, st, now)
+    it = rows = None
+    for cand, why in order:
+        try:
+            r = fetch(cand, c, now.date())
+        except Exception as e:
+            common.record_health(SOURCE_ID, False, f"{cand['key']}: {type(e).__name__} {str(e)[:60]}")
+            continue
+        if len(r) < 6:
+            continue
+        latest = sorted(r)[-1]
+        prev = ((st.get("sent") or {}).get(cand["key"]) or {}).get("month") or ""
+        save(cand["key"], r)
+        if key or force or latest > prev:
+            it, rows = cand, r
+            why = f"새 달 통계({latest}) 발표" if latest > prev else why
+            break
+    if it is None:
+        if not dry:
+            st["last"] = today   # 오늘은 확인했다 — 새 달이 없으면 보내지 않는다
+            STATE.parent.mkdir(parents=True, exist_ok=True)
+            STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+        common.record_health(SOURCE_ID, True, None)
+        return {"skipped": "새 달 통계 없음 — 보내지 않음"}, 0
     save(it["key"], rows)
     refresh_memory(c, now.date(), skip=it["key"])
     cap = caption(it, rows, why, c)
