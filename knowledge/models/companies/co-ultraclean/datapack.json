@@ -2,7 +2,7 @@
  "id": "co-ultraclean",
  "name": "Ultra Clean Holdings",
  "ticker": "UCTT",
- "as_of": "2026-11-09",
+ "as_of": "2026-12-11",
  "unit": "B$",
  "industry": "semicap",
  "region_mix": {
@@ -10,12 +10,12 @@
  },
  "tax": 0.21,
  "profile": {
-  "price": 41.13,
+  "price": 32.91,
   "shares_basic": 0.04796,
   "shares_date": "2026-10-21",
   "cash": 0.44,
   "debt": 0.8101,
-  "source": "가격 = TradingView NASDAQ:UCTT 2026-11-06 종가(Fiscal.ai company_profile·Easyconomics 동일 $41.13) · 주식 수 47,960,159(Fiscal.ai shares_outstanding 2026-10-21, 10-Q 표지 — 10월 첫째 주 ATM 220만 주 포함) · 차입 = 10-Q 2026-09-25 장기차입 635.1 + 리스 22.3 + 152.7백만$ · 현금 = 9/25 현금 270.9 + 10월 ATM 순조달 169.1(3Q 콜 CFO) = 440.0백만$(형식상 추정 — 주식 수와 같은 날짜 기준으로 맞춤)"
+  "source": "가격 = Fiscal.ai 일봉 2026-12-10 종가 $32.91(TradingView 일일 한도 소진으로 대체, 12/10 반도체 장비 급락일) · 주식 수 47,960,159(Fiscal.ai shares_outstanding 2026-10-21, 10-Q 표지 — 10월 첫째 주 ATM 220만 주 포함) · 차입 = 10-Q 2026-09-25 장기차입 635.1 + 리스 22.3 + 152.7백만$ · 현금 = 9/25 현금 270.9 + 10월 ATM 순조달 169.1(3Q 콜 CFO) = 440.0백만$(형식상 추정 — 주식 수와 같은 날짜 기준으로 맞춤)"
  },
  "dilution": {
   "potential_total": 0.00094,
@@ -929,17 +929,17 @@
   "ratings": {
    "strong_buy": 5,
    "buy": 1,
-   "hold": 1,
+   "hold": 2,
    "sell": 0,
    "strong_sell": 0,
-   "as_of": "2026-11-05",
+   "as_of": "2026-12-09",
    "source": "fiscal",
-   "target_mean": 106.71,
+   "target_mean": 94.75,
    "target_high": 150,
-   "target_low": 55,
-   "target_median": 107,
-   "n_targets": 7,
-   "note": "Fiscal.ai company_analyst_ratings 2026-11-05(목표가)·2026-10-21(의견). Data provided by Zacks Investment Research, Inc., www.zacksdata.com. yfinance(Easyconomics) 목표가 평균 $112.83·범위 $80~150·6명 매수"
+   "target_low": 41,
+   "target_median": 103.5,
+   "n_targets": 8,
+   "note": "Fiscal.ai company_analyst_ratings 2026-12-09(목표가)·2026-11-13(의견). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
   },
   "eps_quarters_est": {
    "2026Q4": 1.3,
@@ -1128,16 +1128,16 @@
   ]
  },
  "multiples_now": {
-  "pe_fwd": 7.35,
+  "pe_fwd": 5.89,
   "ev_ebitda": 17.78,
   "ev_sales": 1.33,
   "growth": 0.158,
-  "note": "선행 P/E = $49.71 ÷ 선행 4분기 조정 EPS 5.59. Fiscal.ai Forward 배수 2026-10-30. Fwd 2Y·3Y는 2026-10-30 재계산",
-  "ev_ebitda_fwd": 6.95,
-  "pe_fwd2": 5.96,
-  "ev_ebitda_fwd2": 5.66,
-  "pe_fwd3": 4.61,
-  "ev_ebitda_fwd3": 4.49
+  "note": "선행 P/E = $32.91(12/10 종가) ÷ 선행 4개 분기 조정 EPS $5.59(Fiscal.ai Forward 배수 2026-12-10 5.89배). Fwd 2Y·3Y = 2026-12-10 재계산",
+  "ev_ebitda_fwd": 5.89,
+  "pe_fwd2": 4.77,
+  "ev_ebitda_fwd2": 4.8,
+  "pe_fwd3": 3.7,
+  "ev_ebitda_fwd3": 3.81
  },
  "peers_basis": "ttm",
  "peers_source": "Fiscal.ai company_peers(ICHR 직접 경쟁, MKSI 사업모델) + 반도체 서브시스템·부품 동종(AEIS·ENTG·KLIC) — 매출·이익률·성장 = Fiscal.ai 추정 표의 최근 4분기 실적 합(TTM), EV/매출·EV/EBITDA = daily ratios 2026-10-29",
@@ -1153,14 +1153,14 @@
    "ev_sales": 1.47,
    "ev_ebitda": 178.6,
    "growth": 0.091,
-   "pe_fwd": 9.71,
-   "ev_ebitda_fwd": 6.74,
+   "pe_fwd": 7.71,
+   "ev_ebitda_fwd": 5.28,
    "ntm_ebit_margin": 0.101,
    "ntm_growth": 0.3889,
-   "pe_fwd2": 7.06,
-   "ev_ebitda_fwd2": 5.02,
-   "pe_fwd3": 5.88,
-   "ev_ebitda_fwd3": 4.25,
+   "pe_fwd2": 5.61,
+   "ev_ebitda_fwd2": 3.94,
+   "pe_fwd3": 4.67,
+   "ev_ebitda_fwd3": 3.33,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1195,14 +1195,14 @@
    "ev_sales": 4.18,
    "ev_ebitda": 17.77,
    "growth": 0.163,
-   "pe_fwd": 9.12,
-   "ev_ebitda_fwd": 8.39,
+   "pe_fwd": 9.06,
+   "ev_ebitda_fwd": 8.35,
    "ntm_ebit_margin": 0.2869,
    "ntm_growth": 0.3447,
-   "pe_fwd2": 7.38,
-   "ev_ebitda_fwd2": 6.94,
-   "pe_fwd3": 5.68,
-   "ev_ebitda_fwd3": 5.59,
+   "pe_fwd2": 7.33,
+   "ev_ebitda_fwd2": 6.91,
+   "pe_fwd3": 5.64,
+   "ev_ebitda_fwd3": 5.56,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1237,14 +1237,14 @@
    "ev_sales": 4.71,
    "ev_ebitda": 28.94,
    "growth": 0.246,
-   "pe_fwd": 10.99,
-   "ev_ebitda_fwd": 10.23,
+   "pe_fwd": 11.51,
+   "ev_ebitda_fwd": 10.72,
    "ntm_ebit_margin": 0.2658,
    "ntm_growth": 0.3876,
-   "pe_fwd2": 8.76,
-   "ev_ebitda_fwd2": 8.32,
-   "pe_fwd3": 7.4,
-   "ev_ebitda_fwd3": 7.17,
+   "pe_fwd2": 9.18,
+   "ev_ebitda_fwd2": 8.72,
+   "pe_fwd3": 7.75,
+   "ev_ebitda_fwd3": 7.51,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1279,14 +1279,14 @@
    "ev_sales": 7.79,
    "ev_ebitda": 27.95,
    "growth": 0.094,
-   "pe_fwd": 23.31,
-   "ev_ebitda_fwd": 18.28,
-   "ntm_ebit_margin": 0.2784,
-   "ntm_growth": 0.1772,
-   "pe_fwd2": 20.46,
-   "ev_ebitda_fwd2": 16.64,
-   "pe_fwd3": 17.44,
-   "ev_ebitda_fwd3": 14.62,
+   "pe_fwd": 23.88,
+   "ev_ebitda_fwd": 18.71,
+   "ntm_ebit_margin": 0.2789,
+   "ntm_growth": 0.1871,
+   "pe_fwd2": 20.66,
+   "ev_ebitda_fwd2": 17.01,
+   "pe_fwd3": 17.34,
+   "ev_ebitda_fwd3": 14.88,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1321,14 +1321,14 @@
    "ev_sales": 3.88,
    "ev_ebitda": 26.08,
    "growth": 0.444,
-   "pe_fwd": 11.19,
-   "ev_ebitda_fwd": 7.82,
-   "ntm_ebit_margin": 0.2323,
-   "ntm_growth": 0.5944,
+   "pe_fwd": 8.12,
+   "ev_ebitda_fwd": 5.69,
+   "ntm_ebit_margin": 0.2767,
+   "ntm_growth": 0.3991,
    "pe_fwd2": null,
-   "ev_ebitda_fwd2": 8.99,
+   "ev_ebitda_fwd2": 7.18,
    "pe_fwd3": null,
-   "ev_ebitda_fwd3": 10.34,
+   "ev_ebitda_fwd3": 7.03,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -1347,7 +1347,7 @@
     },
     {
      "date": "2026-09-30",
-     "pe_fwd": 19.64,
+     "pe_fwd": 17.9,
      "ev_ebitda_fwd": null
     }
    ]
@@ -1445,10 +1445,6 @@
    }
   ],
   "pe_fwd": [
-   {
-    "date": "2023-11-30",
-    "value": 10.13
-   },
    {
     "date": "2023-12-29",
     "value": 16.74
@@ -1588,6 +1584,10 @@
    {
     "date": "2026-10-30",
     "value": 8.56
+   },
+   {
+    "date": "2026-11-30",
+    "value": 6.63
    }
   ],
   "ev_ebitda_fwd": [
@@ -1722,6 +1722,10 @@
    {
     "date": "2026-10-30",
     "value": 6.68
+   },
+   {
+    "date": "2026-11-30",
+    "value": 5.49
    }
   ]
  },
@@ -1770,6 +1774,36 @@
    "date": "2026-11-06",
    "tag": "반도체 업종 반등, UCTT +10.6%",
    "kind": "sector"
+  },
+  {
+   "date": "2026-11-09",
+   "tag": "업종 반등(+11.6%)",
+   "kind": "market"
+  },
+  {
+   "date": "2026-11-10",
+   "tag": "최고회계책임자 교체 8-K(내부 승진)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "AI 하드웨어 업종 급락(−13.0%)",
+   "kind": "market"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "반도체 장비 업종 동반 하락(−12.4%)",
+   "kind": "market"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "UCTT −8.6% — 회사 공시 없음, 원인 미확인",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "반도체 장비 업종 급락(AMAT −8.9%·LRCX −7.2%), UCTT −7.7% — 회사 공시 없음",
+   "kind": "sector"
   }
  ],
  "sources": [
@@ -1784,21 +1818,23 @@
   "2026-11-02 재발행: Fiscal.ai 시세·Forward 배수·추정·의견(10/30), Easyconomics earnings_summary_dates·company_profile, SEC 10-Q·10-K·DEF 14A·8-K 원문. Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
  ],
  "raw": {
-  "retrieved_at": "2026-11-09T06:40:00+09:00",
+  "retrieved_at": "2026-12-10T06:30:00+09:00",
   "shares_cover_implied": 0.04796,
   "fiscal_profile": {
    "companyKey": "NASDAQ_UCTT",
    "terminalUrl": "https://fiscal.ai/company/NasdaqGS-UCTT",
-   "price": 41.13,
-   "market_cap": 1.9726,
+   "price": 32.91,
+   "market_cap": 1.578364,
    "total_cash": 0.2709,
    "total_debt": 0.8101,
    "shares_outstanding": 0.04796,
    "ev_sales": 1.06,
    "ev_ebitda": 14.23,
-   "as_of": "2026-11-06",
+   "as_of": "2026-12-10",
    "balance_date": "2026-09-25",
-   "note": "시총 = 2026-11-06 종가 $41.13 × 표지 주식 47,960,159(Easyconomics market_cap 1,972,601,472$와 일치). 현금·차입 = 표준화 재무상태표 2026-09-25(장기차입 635.1 + 유동 리스 22.3 + 리스 152.7)"
+   "note": "시총 = 2026-11-06 종가 $41.13 × 표지 주식 47,960,159(Easyconomics market_cap 1,972,601,472$와 일치). 현금·차입 = 표준화 재무상태표 2026-09-25(장기차입 635.1 + 유동 리스 22.3 + 리스 152.7)",
+   "price_date": "2026-12-09",
+   "market_cap_source": "Fiscal.ai calculated_market_cap 2026-12-09 $1,710,738,872 (조회 2026-12-10 06:30 KST)"
   },
   "quarters_gaap": {
    "rev": {
@@ -1973,14 +2009,14 @@
     "metrics": [
      [
       "애널리스트 의견(Zacks)",
-      "7명 — 강력 매수 5·매수 1·보유 1·매도 0",
-      "의견은 강세 일색이나 매출 추정 제출은 2명(8/6 이후 미갱신)",
+      "8명 — 강력 매수 5·매수 1·보유 2·매도 0",
+      "의견은 강세 우위이나 보유가 1명에서 2명으로 늘었다(11/13)",
       "Fiscal.ai analyst_ratings — Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
      ],
      [
       "목표가 평균·범위(Zacks)",
-      "$110.3 ($80~$150, 7명)",
-      "10/30 종가 $49.71 대비 평균 +122% — IB 기대의 증거(Chiip 목표가 아님), 범위가 약 2배로 분산 큼",
+      "$94.75 ($41~$150, 8명, 12/9)",
+      "12/10 종가 $32.91 대비 평균 +188% — IB 기대의 증거(목표가 결론 아님). 하단이 $55에서 $41로 내려가 범위가 3.7배로 더 벌어졌다",
       "같은 곳"
      ],
      [
@@ -2074,9 +2110,10 @@
     },
     "drives": "both",
     "quant": "3Q 매출 +48.8% YoY·4Q 가이던스 중간값 +9.4% QoQ, 메모리 비중 34%",
-    "status": "강화",
+    "status": "약화",
     "falsifier": "대형 장비사(AMAT·LRCX) 2027 WFE 전망 하향(2027-01~02 실적)",
-    "source": "3Q 콜·co-ultraclean.md"
+    "source": "3Q 콜·co-ultraclean.md",
+    "status_why": "회사·대형 장비사는 2027 WFE $200B 이상을 유지하지만 시장의 믿음은 약해졌다 — 11/5·11/20·11/24·12/10 업종 급락 때마다 장비주 배수가 줄었다(12/10 Fwd 1Y P/E 5.9배)"
    },
    {
     "name": "이익률 레버리지(가동률·고부가 NPI)",
@@ -2119,7 +2156,7 @@
     },
     "drives": "multiple",
     "quant": "Fwd 1Y P/E 2/23 44.8배 → 10/30 8.9배, 같은 기간 선행 EPS 추정은 상향",
-    "status": "확산",
+    "status": "강화",
     "falsifier": "장비 업종 배수 회복과 함께 UCTT Fwd 1Y P/E 12배 회복",
     "source": "Fiscal.ai daily ratios·co-ultraclean.md"
    },
@@ -2140,13 +2177,13 @@
    }
   ],
   "lead": {
-   "summary": "UCTT의 기업가치는 **WFE(반도체 장비 투자) × 점유 약 2% × 이익률** 세 숫자로 정해진다. 주가는 1/2 $27.32에서 6/30 종가 고점 $142.59로 5.2배 올랐고, 11/6 $41.13으로 고점 대비 −71%다. 이익 추정은 내려가지 않았다 — CY2027 EPS 컨센서스는 $5.85~$6.63으로 3Q 실적 뒤 그대로다. **빠진 것은 멀티플이다.** 11/5 중간선거 결과 뒤 AI 트레이드가 무너지며 반도체 지수가 하루 −12% 빠졌고, UCTT도 그날 −15.5%였다. 회사 소식은 없었다.",
+   "summary": "UCTT의 기업가치는 **WFE(반도체 장비 투자) × 점유 약 2% × 이익률** 세 숫자로 정해진다. 주가는 1/2 $27.32에서 6/30 종가 고점 $142.59로 5.2배 올랐고, 12/10 종가 $32.91로 고점 대비 −77%다. 이익 추정은 내려가지 않았다 — CY2027 EPS 컨센서스는 $5.85~$6.63으로 3Q 실적 뒤 그대로다. **빠진 것은 멀티플이다.** 11/5 중간선거 결과 뒤 AI 트레이드가 무너지며 반도체 지수가 하루 −12% 빠졌고, UCTT도 그날 −15.5%였다. 회사 소식은 없었다.",
    "value_story": "매출 = WFE × 점유 약 2%(회사 환산 $5B ÷ $250B). 이익 = 매출 × 이익률이고, 총이익률은 3Q 17.3%에서 매출 $4B 시 20%가 목표다. 멀티플은 사이클이 몇 년 가느냐에 대한 시장의 판단이다. UCTT는 고객 설계대로 만드는 비중이 커서 기술 희소성 프리미엄이 작다. 그래서 배수는 업종 사이클과 함께 움직이고, EPS는 가동률과 함께 움직인다.",
    "premium": {
-    "multiple": "지금은 프리미엄이 아니라 할인이다. Fwd 1Y P/E 7.3배는 동종 중앙값 11.0배보다 33% 낮고, 2/23 고점 44.8배에서 내려왔다. 동종도 같은 주에 배수가 크게 줄었는데(MKSI 9.1배·ICHR 9.7배), UCTT는 그 아래다. 고점 프리미엄은 'WFE 다년 사이클 + 외주 확대'가 만들었고, 7월 이후 장비 업종 디레이팅·증설 자금 조달·11/5 AI 트레이드 붕괴가 지웠다.",
+    "multiple": "지금은 프리미엄이 아니라 할인이다. Fwd 1Y P/E 5.9배(12/10)는 동종 중앙값 9.1배보다 35% 낮고, 6월 말 40배에서 내려왔다. 동종도 배수가 크게 줄었는데(MKSI 9.1배·ICHR 7.7배), UCTT는 그 아래다. 고점 프리미엄은 'WFE 다년 사이클 + 외주 확대'가 만들었고, 7월 이후 장비 업종 디레이팅·증설 자금 조달·11/5 AI 트레이드 붕괴가 지웠다.",
     "eps": "EPS에는 기대가 남아 있다. CY2027 EPS 컨센서스 $5.85~$6.63은 1년 전 $2.05의 약 3배이고 11/5 급락 뒤에도 내려가지 않았다. 일부는 사업이 아니라 재무 구조에서 왔다 — 분기 이자비용이 1년 새 $9.9M에서 $1.5M로 줄었다(전환사채 0% 쿠폰 차환)."
    },
-   "why_excited": "열광의 정점은 6월이었다. 첫째, 규모가 커졌다. 회사가 인용한 고객의 2026년 WFE 전망은 4월 $140~145B였고, 10월 Lam은 2026년 약 $155B, 2027년 $200B 초과를 제시했다. 둘째, 레버리지다. 회사는 매출 $4B에서 총이익률 20%를 목표로 말했고, 상승기에 고객이 서브시스템을 외주로 넘긴다고 설명했다. 셋째, 가시성이다. 2Q 콜에서 경영진은 고객이 예측 기간을 늘려 주고 있다고 말했다. 넷째, 리비전이다. CY2027 EPS 추정이 2월에 2배가 됐고 8월에 다시 34% 올랐다. 식은 이유도 같은 곳에 있다. 7월에 장비 업종이 AI 트레이드 재평가로 급락했고, 8/14 ATM 등록, 10/5 UBS의 증설 사유 목표가 하향, 10/21 Lam 전망 실망이 이어졌다.",
+   "why_excited": "열광의 정점은 6월이었다. 첫째, 규모가 커졌다. 회사가 인용한 고객의 2026년 WFE 전망은 4월 $140~145B였고, 10월 Lam은 2026년 약 $155B, 2027년 $200B 초과를 제시했다. 둘째, 레버리지다. 회사는 매출 $4B에서 총이익률 20%를 목표로 말했고, 상승기에 고객이 서브시스템을 외주로 넘긴다고 설명했다. 셋째, 가시성이다. 2Q 콜에서 경영진은 고객이 예측 기간을 늘려 주고 있다고 말했다. 넷째, 리비전이다. CY2027 EPS 추정이 2월에 2배가 됐고 8월에 다시 34% 올랐다. 식은 이유도 같은 곳에 있다. 7월에 장비 업종이 AI 트레이드 재평가로 급락했고, 8/14 ATM 등록, 10/5 UBS의 증설 사유 목표가 하향, 10/21 Lam 전망 실망이 이어졌다. 11월에는 11/20·11/24 업종 급락이 두 번 더 왔고 11/30 종가 $38.54는 11/6보다 6% 낮고, 12/4(−8.6%, 원인 미확인)와 12/10 장비주 급락일(−7.7%)을 지나 12/10 종가는 $32.91이다. 12월에도 12/4(−8.6%, 원인 미확인)와 12/10 장비주 급락일(−7.7%)이 이어져 12/10 종가는 $32.91이다. 그사이 회사 공시는 최고회계책임자 내부 교체(8-K 11/10)뿐이다.",
    "lenses": [
     {
      "lens": "구조적 체질 변화",
@@ -2193,7 +2230,7 @@
      "drives": "both",
      "status": "강화",
      "change": "돈은 하이퍼스케일러 → 메모리·파운드리 → 장비사 → UCTT로 내려온다. TSMC는 2026년 CAPEX를 $52~56B에서 7월 $60~64B로 올렸고, Lam은 WFE를 2026년 약 $155B, 2027년 $200B 초과로 제시했다. UCTT는 3Q 매출의 61.1%가 Lam(38.8%)과 AMAT(22.3%)에서 나와 이 경로의 마지막 고리에 있다.",
-     "evidence": "3Q 매출 +48.8% YoY, 4Q 가이던스 $800~860M, 재고 구매 약정 $1,111M. Lam 수치는 예비 전망이다.",
+     "evidence": "3Q 매출 +48.8% YoY, 4Q 가이던스 $800~860M, 재고 구매 약정 $1.11B. Lam 수치는 예비 전망이다.",
      "falsifier": "Lam·AMAT가 2027 WFE를 낮추거나 하이퍼스케일러 CAPEX 둔화가 확인되면 경로 전체가 꺾인다."
     }
    ],
@@ -2478,7 +2515,7 @@
    "2": {
     "verdict": "조건부 열림",
     "path": "새 고객이나 새 시장 없이 닿는 길이다. 회사 환산 점유 2.0%를 지키면 WFE 약 $238B에서 매출 $4.76B가 나온다. 회사 캐파 $4B(2027년 상반기)와 다음 단계 $5B 안에 있고, FY2028 컨센서스 매출은 $4.5B다. 필요 순이익은 약 $357M으로, 희석 주식 48.9백만 주 기준 EPS 약 $7.3이다. FY2027 EPS 컨센서스 $5.85~$6.63보다 10~25% 높다.",
-    "outlook": "펀더멘털은 이 단계를 지지하지만 현금이 관건이다. 비GAAP 총이익률은 3Q 17.3%이고 매출 $4B에서 20%가 목표다. 이자비용은 분기 $9.9M에서 $1.5M로 줄었다. 걸림돌은 세 가지다. 재고 구매 약정이 12월 말 $443.6M에서 9월 말 $1,111M으로 늘었고, ATM 잔량이 $193.2M이며, 영업현금은 3분기 연속 음수다. 시가총액 2배면 주가가 전환가 $84.75와 capped call 상한 $104.07을 모두 넘지만, 상한 효과로 추가 희석은 작다(Chiip 계산 약 1% 미만)."
+    "outlook": "펀더멘털은 이 단계를 지지하지만 현금이 관건이다. 비GAAP 총이익률은 3Q 17.3%이고 매출 $4B에서 20%가 목표다. 이자비용은 분기 $9.9M에서 $1.5M로 줄었다. 걸림돌은 세 가지다. 재고 구매 약정이 12월 말 $443.6M에서 9월 말 $1.11B으로 늘었고, ATM 잔량이 $193.2M이며, 영업현금은 3분기 연속 음수다. 시가총액 2배면 주가가 전환가 $84.75와 capped call 상한 $104.07을 모두 넘지만, 상한 효과로 추가 희석은 작다(Chiip 계산 약 1% 미만)."
    },
    "3": {
     "verdict": "조건부",
@@ -2499,7 +2536,7 @@
   "summary": "2배는 기존 사업 안에 있고, 3배부터는 WFE 성장이 아니라 사업 구조가 바뀌어야 한다."
  },
  "forward": {
-  "as_of": "2026-11-06",
+  "as_of": "2026-12-10",
   "ntm": {
    "eps": 5.59269,
    "ebitda": 403141257,
@@ -2556,7 +2593,7 @@
     "kind": "규모와 상승기 캐파",
     "verdict": "약함",
     "claim": "상승기에 물량을 받아낼 캐파가 곧 점유율이다. 다만 고객 약정 없이 지은 캐파라 사이클이 꺾이면 해자가 아니라 고정비다.",
-    "evidence": "회사는 2027년 상반기 연 $4B 캐파를 제시했다. 동종 Ichor TTM 매출은 $1.0B다. 재고 구매 약정 $1,111M은 구속력 없는 고객 예측을 근거로 잡혀 있다.",
+    "evidence": "회사는 2027년 상반기 연 $4B 캐파를 제시했다. 동종 Ichor TTM 매출은 $1.0B다. 재고 구매 약정 $1.11B은 구속력 없는 고객 예측을 근거로 잡혀 있다.",
     "quant": "TTM 매출 $2.44B vs Ichor $1.01B",
     "falsifier": "경쟁사 증설이 겹쳐 매출 $850M 분기에도 총이익률이 17%를 밑돈다"
    }
@@ -2698,7 +2735,7 @@
     "speed": "1H27 목표, 이후 $5B 이상 단계적",
     "blockers": [
      "고객 장기 약정 없음",
-     "재고 구매 약정 $1,111M",
+     "재고 구매 약정 $1.11B",
      "ATM 희석"
     ],
     "source": "3Q 콜·10-Q"
@@ -3768,11 +3805,6 @@
  },
  "main_metric": "eps",
  "main_metric_why": "회사가 조정 EPS로 가이던스를 내고, 다음 4개 분기 EBITDA 중 감가상각 비중이 12%뿐이다",
- "scenario_probs": {
-  "bear": 0.3,
-  "base": 0.5,
-  "bull": 0.2
- },
  "scenario_probs_why": "어닝콜 톤 '상향' 규칙(약세 20·기본 50·강세 30)에서 약세를 30%로 올리고 강세를 20%로 낮춤 — 11/5 업종 급락(SOX −12%, 2020년 이후 최악)과 VIX 28 국면, 고객 장기 약정 없는 캐파 선행, ATM 잔여 $193M 희석 가능성(자체추론)",
  "social": {
   "as_of": "2026-11-09",
@@ -3869,7 +3901,7 @@
     "seat": "Buy",
     "thesis": "업종 매도가 회사 숫자를 앞질렀다 — 목표주가까지 업사이드가 하방보다 크다",
     "evidence": [
-     "DCF 내재가치(기본) 시가총액의 약 1.8배",
+     "DCF 내재가치(기본) 시가총액의 약 2배",
      "11/5 하락일 회사 공시 없음",
      "제품 부문 총이익률 15.6%(전년 14.5%)"
     ],
@@ -3879,7 +3911,7 @@
     "seat": "Neutral",
     "thesis": "싸 보이지만 이익의 근거가 구속력 없는 고객 예측이다 — 4Q 현금 전환을 보고 판단해도 늦지 않다",
     "evidence": [
-     "재고 구매 약정 $1,111M(10-Q)",
+     "재고 구매 약정 $1.11B(10-Q)",
      "10-K: 의미 있는 수주잔고 없음",
      "영업현금 3분기 연속 음수"
     ],
@@ -3916,11 +3948,11 @@
      },
      {
       "seat": "Buy",
-      "text": "DCF 기본값이 시가총액의 약 1.8배이고 컨센서스 목표가 중앙 $107과의 거리도 크다. 하방 시나리오를 넣어도 기대값이 지금 가격 위다."
+      "text": "DCF 기본값이 시가총액의 약 2배이고 컨센서스 목표가 중앙 $103.5와의 거리도 크다. 하방 시나리오를 넣어도 기대값이 지금 가격 위다."
      },
      {
       "seat": "Neutral",
-      "text": "재고 구매 약정 $1,111M은 고객 예측 위에 있고, 10-K는 그 예측이 구속력이 없다고 적었다. 4Q 현금 흐름이 먼저다."
+      "text": "재고 구매 약정 $1.11B은 고객 예측 위에 있고, 10-K는 그 예측이 구속력이 없다고 적었다. 4Q 현금 흐름이 먼저다."
      },
      {
       "seat": "Sell",
@@ -3948,7 +3980,7 @@
      {
       "seat": "Neutral",
       "to": "Buy",
-      "text": "DCF 1.8배는 목표 영업이익률 10%를 깔고 있다. 3Q 비GAAP 9.0%에서 1%p만 비어도 값이 크게 준다."
+      "text": "DCF 약 2배는 목표 영업이익률 10%를 깔고 있다. 3Q 비GAAP 9.0%에서 1%p만 비어도 값이 크게 준다."
      },
      {
       "seat": "Strong Sell",
@@ -4024,6 +4056,805 @@
    },
    "reason": "이익 추정이 유지된 채 배수가 업종과 함께 동종보다 더 줄었다는 반박이 살아남았다. Sell 쪽의 '표본 1명 EPS'와 'ATM 희석'은 확률을 낮추는 근거로 남았다.",
    "dissent": "고객 두 곳 61%와 구속력 없는 예측 위의 재고 약정 — 하강기에 가장 먼저 맞는다."
+  }
+ },
+ "assets": {
+  "as_of": "4Q23",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2016-12-30",
+   "2015-12-25"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     52.683,
+     45.881
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   33.825,
+   28.614
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     85.248,
+     85.248
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 47.9,
+    "amort": 28.1
+   },
+   {
+    "year": 2024,
+    "dep": 45.7,
+    "amort": 30.4
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-27",
+    "da": 11.4,
+    "ppe_net": 327.7,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-27",
+    "da": 11.6,
+    "ppe_net": 325.9,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-28",
+    "da": 11.7,
+    "ppe_net": 328.6,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-27",
+    "da": 11.7,
+    "ppe_net": 336.7,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-26",
+    "da": 12.1,
+    "ppe_net": 329.1,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-26",
+    "da": 12.4,
+    "ppe_net": 324.6,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-27",
+    "da": 12.3,
+    "ppe_net": 319.4,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-26",
+    "da": 12.5,
+    "ppe_net": 323.7,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-25",
+    "da": 12.7,
+    "ppe_net": 344.4,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기). 분기 유형자산 총액이 없어 순액 기준",
+  "roic": {
+   "periods": [
+    "TTM 4Q23",
+    "TTM 4Q22"
+   ],
+   "rev": [
+    1734.5,
+    2374.2
+   ],
+   "ebit": [
+    35.2,
+    120.3
+   ],
+   "acq_amort": [
+    28.1,
+    30.4
+   ],
+   "tax_rate": 0.21,
+   "lease_liab": [
+    161.1,
+    97.4,
+    83.2
+   ],
+   "lease_rate": 0.073,
+   "impairment_cum": 151.1,
+   "capital": {
+    "nwc": [
+     393.3,
+     486.5,
+     337.7
+    ],
+    "ppe": [
+     328.3,
+     279.6,
+     242.3
+    ],
+    "rou": [
+     151.7,
+     99.0,
+     83.4
+    ],
+    "goodwill": [
+     265.2,
+     248.8,
+     270.0
+    ],
+    "intangibles": [
+     215.3,
+     187.9,
+     245.7
+    ],
+    "other": [
+     -26.4,
+     1.6,
+     -3.6
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "1Q20",
+    "end": "2020-03-27",
+    "rev": 320.9,
+    "ebit": 22.6,
+    "cogs": 255.2,
+    "capex": 6.7,
+    "da": 6.4,
+    "amort": 4.9,
+    "bal": {
+     "ar": 113.2,
+     "inv": 187.0,
+     "prepaid": 19.6,
+     "ap": 129.3,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 143.4,
+     "rou": 35.6,
+     "goodwill": 171.1,
+     "intangibles": 175.4,
+     "other": -14.2
+    },
+    "lease": 42.2
+   },
+   {
+    "q": "2Q20",
+    "end": "2020-06-26",
+    "rev": 344.8,
+    "ebit": 30.8,
+    "cogs": 270.9,
+    "capex": 10.3,
+    "da": 6.2,
+    "amort": 4.9,
+    "bal": {
+     "ar": 138.9,
+     "inv": 193.8,
+     "prepaid": 18.7,
+     "ap": 140.1,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 148.1,
+     "rou": 38.9,
+     "goodwill": 171.1,
+     "intangibles": 170.4,
+     "other": -14.0
+    },
+    "lease": 45.5
+   },
+   {
+    "q": "3Q20",
+    "end": "2020-09-25",
+    "rev": 363.3,
+    "ebit": 34.9,
+    "cogs": 288.7,
+    "capex": 9.5,
+    "da": 6.2,
+    "amort": 4.9,
+    "bal": {
+     "ar": 145.5,
+     "inv": 175.3,
+     "prepaid": 17.2,
+     "ap": 111.4,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 150.5,
+     "rou": 38.1,
+     "goodwill": 171.1,
+     "intangibles": 165.5,
+     "other": -12.3
+    },
+    "lease": 43.3
+   },
+   {
+    "q": "4Q20",
+    "end": "2020-12-25",
+    "rev": 369.6,
+    "ebit": 33.1,
+    "cogs": 292.0,
+    "capex": 9.9,
+    "da": 6.2,
+    "amort": 5.0,
+    "bal": {
+     "ar": 145.5,
+     "inv": 180.4,
+     "prepaid": 18.9,
+     "ap": 121.3,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 159.2,
+     "rou": 37.8,
+     "goodwill": 171.1,
+     "intangibles": 160.5,
+     "other": -18.5
+    },
+    "lease": 42.8
+   },
+   {
+    "q": "1Q21",
+    "end": "2021-03-26",
+    "rev": 417.6,
+    "ebit": 40.4,
+    "cogs": 330.7,
+    "capex": 6.5,
+    "da": 6.5,
+    "amort": 4.9,
+    "bal": {
+     "ar": 168.0,
+     "inv": 189.2,
+     "prepaid": 14.7,
+     "ap": 164.9,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 157.3,
+     "rou": 41.7,
+     "goodwill": 171.1,
+     "intangibles": 155.6,
+     "other": -17.2
+    },
+    "lease": 46.3
+   },
+   {
+    "q": "2Q21",
+    "end": "2021-06-25",
+    "rev": 515.2,
+    "ebit": 31.9,
+    "cogs": 415.3,
+    "capex": 16.2,
+    "da": 8.6,
+    "amort": 9.5,
+    "bal": {
+     "ar": 210.4,
+     "inv": 302.0,
+     "prepaid": 35.5,
+     "ap": 231.0,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 218.3,
+     "rou": 69.8,
+     "goodwill": 257.2,
+     "intangibles": 270.5,
+     "other": -21.8
+    },
+    "lease": 70.3
+   },
+   {
+    "q": "3Q21",
+    "end": "2021-09-24",
+    "rev": 553.7,
+    "ebit": 50.6,
+    "cogs": 439.6,
+    "capex": 20.0,
+    "da": 8.9,
+    "amort": 9.5,
+    "bal": {
+     "ar": 232.5,
+     "inv": 324.6,
+     "prepaid": 38.6,
+     "ap": 271.3,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 227.9,
+     "rou": 87.0,
+     "goodwill": 263.6,
+     "intangibles": 261.0,
+     "other": -5.0
+    },
+    "lease": 87.7
+   },
+   {
+    "q": "4Q21",
+    "end": "2021-12-31",
+    "rev": 615.1,
+    "ebit": 62.8,
+    "cogs": 486.0,
+    "capex": 16.6,
+    "da": 10.1,
+    "amort": 9.5,
+    "bal": {
+     "ar": 250.1,
+     "inv": 379.2,
+     "prepaid": 41.3,
+     "ap": 332.9,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 242.3,
+     "rou": 83.4,
+     "goodwill": 270.0,
+     "intangibles": 245.7,
+     "other": -3.6
+    },
+    "lease": 83.2
+   },
+   {
+    "q": "2Q22",
+    "end": "2022-04-01",
+    "rev": 564.1,
+    "ebit": 45.7,
+    "cogs": 450.4,
+    "capex": 28.4,
+    "da": 9.8,
+    "amort": 8.1,
+    "bal": {
+     "ar": 279.3,
+     "inv": 440.3,
+     "prepaid": 36.1,
+     "ap": 288.1,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 250.1,
+     "rou": 86.8,
+     "goodwill": 268.5,
+     "intangibles": 237.6,
+     "other": -3.9
+    },
+    "lease": 86.1
+   },
+   {
+    "q": "3Q22",
+    "end": "2022-07-01",
+    "rev": 608.7,
+    "ebit": -5.5,
+    "cogs": 490.3,
+    "capex": 18.1,
+    "da": 10.2,
+    "amort": 7.7,
+    "bal": {
+     "ar": 243.8,
+     "inv": 405.1,
+     "prepaid": 41.5,
+     "ap": 259.4,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 248.6,
+     "rou": 79.2,
+     "goodwill": 250.7,
+     "intangibles": 207.4,
+     "other": -2.8
+    },
+    "lease": 77.5
+   },
+   {
+    "q": "3Q22",
+    "end": "2022-09-30",
+    "rev": 635.0,
+    "ebit": 36.3,
+    "cogs": 510.6,
+    "capex": 21.4,
+    "da": 9.7,
+    "amort": 7.0,
+    "bal": {
+     "ar": 236.0,
+     "inv": 405.1,
+     "prepaid": 41.5,
+     "ap": 271.3,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 242.3,
+     "rou": 87.2,
+     "goodwill": 248.8,
+     "intangibles": 194.8,
+     "other": -3.9
+    },
+    "lease": 85.1
+   },
+   {
+    "q": "4Q22",
+    "end": "2022-12-30",
+    "rev": 566.4,
+    "ebit": 43.8,
+    "cogs": 458.0,
+    "capex": 32.2,
+    "da": 8.7,
+    "amort": 30.0,
+    "bal": {
+     "ar": 253.7,
+     "inv": 443.9,
+     "prepaid": 42.4,
+     "ap": 253.5,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 279.6,
+     "rou": 99.0,
+     "goodwill": 248.8,
+     "intangibles": 187.9,
+     "other": 1.6
+    },
+    "lease": 97.4
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-03-31",
+    "rev": 433.3,
+    "ebit": 12.4,
+    "cogs": 360.3,
+    "capex": 27.3,
+    "da": 8.9,
+    "amort": 5.8,
+    "bal": {
+     "ar": 190.3,
+     "inv": 433.0,
+     "prepaid": 35.8,
+     "ap": 196.0,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 289.9,
+     "rou": 114.8,
+     "goodwill": 248.8,
+     "intangibles": 182.0,
+     "other": 3.3
+    },
+    "lease": 113.0
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-06-30",
+    "rev": 421.5,
+    "ebit": 12.6,
+    "cogs": 353.4,
+    "capex": 19.7,
+    "da": 9.3,
+    "amort": 5.5,
+    "bal": {
+     "ar": 178.6,
+     "inv": 378.3,
+     "prepaid": 37.2,
+     "ap": 183.5,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 306.5,
+     "rou": 128.3,
+     "goodwill": 248.8,
+     "intangibles": 176.5,
+     "other": 2.0
+    },
+    "lease": 132.1
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-29",
+    "rev": 435.0,
+    "ebit": 5.7,
+    "cogs": 369.8,
+    "capex": 12.2,
+    "da": 9.7,
+    "amort": 5.5,
+    "bal": {
+     "ar": 170.5,
+     "inv": 378.3,
+     "prepaid": 35.0,
+     "ap": 187.5,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 308.9,
+     "rou": 144.5,
+     "goodwill": 248.8,
+     "intangibles": 170.9,
+     "other": 0.9
+    },
+    "lease": 147.5
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-29",
+    "rev": 444.7,
+    "ebit": 4.5,
+    "cogs": 373.7,
+    "capex": 16.6,
+    "da": 9.7,
+    "amort": 7.2,
+    "bal": {
+     "ar": 180.8,
+     "inv": 374.5,
+     "prepaid": 30.9,
+     "ap": 192.9,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 328.3,
+     "rou": 151.7,
+     "goodwill": 265.2,
+     "intangibles": 215.3,
+     "other": -26.4
+    },
+    "lease": 161.1
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2010,
+     3.212
+    ],
+    [
+     2010,
+     5.487
+    ],
+    [
+     2011,
+     5.556
+    ],
+    [
+     2012,
+     5.121
+    ],
+    [
+     2013,
+     5.543
+    ],
+    [
+     2014,
+     7.067
+    ],
+    [
+     2015,
+     9.578
+    ],
+    [
+     2016,
+     9.9
+    ],
+    [
+     2017,
+     11.7
+    ],
+    [
+     2018,
+     13.3
+    ],
+    [
+     2019,
+     14.6
+    ],
+    [
+     2020,
+     14.8
+    ],
+    [
+     2021,
+     24.5
+    ],
+    [
+     2022,
+     28.5
+    ],
+    [
+     2023,
+     28.3
+    ],
+    [
+     2024,
+     28.3
+    ],
+    [
+     2025,
+     32.0
+    ]
+   ],
+   "sga": []
+  },
+  "missing": [
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "1275014",
+  "as_of": "2026-12-01",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-04-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000114036126016813/ny20064711x1_def14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026010744/uctt-20251226.htm"
+  },
+  "form4_12m": {
+   "filings": 43,
+   "read": 40,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 85,
+   "sell_usd": 11327407,
+   "sell_planned_n": 75
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "회사는 캐파를 연 $4B(1H27)에서 $5B 이상으로 단계적으로 늘리고 2027 WFE를 $200B 이상으로 본다. 매출 컨센서스 다음 12개월 약 $3.6B는 TTM $2.44B보다 48% 많다(계산). 반대 근거 — WFE가 꺾이면 매출이 같은 폭으로 꺾인다",
+    "evidence": "3Q26 실적 보도자료 8-K(2026-10-27) https://www.sec.gov/Archives/edgar/data/1275014/000162828026067578/uctt-20261027.htm"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "3Q GAAP 총이익률 17.3%, 비GAAP 영업이익률 9.0%로 외주 제조 성격이라 가격 결정력이 약하다. 반대 근거 — 상위 2고객(61%)의 공정 장비 하위 시스템 인증이 이어지는 동안은 물량이 묶인다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1275014/000162828026067880/uctt-20260925.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "3Q 영업현금흐름 −$42.3M이고 재고 $723.3M으로 쌓였으며 10월 ATM으로 220만 주를 팔았다 — 성장을 주주 희석과 차입으로 메운다. 반대 근거 — 4Q 매출이 늘면 재고가 매출로 바뀐다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1275014/000162828026067880/uctt-20260925.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "12개월 Form 4 매도 85건 $11.3M(사전 계획 75건), 장내 매수 0건이다. 반대 근거 — 매도 대부분이 사전 계획이다",
+    "evidence": "Form 4(SEC) — people_pack 2026-12-01"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "2년 뒤(5~8번째 분기) EPS 추정 $6.90이 다음 12개월 $5.59보다 23% 높다(계산). 4Q 매출 가이던스를 $800~860M으로 다시 올렸다. 반대 근거 — 애널리스트 수가 적어(8명) 추정 폭이 넓다",
+    "evidence": "3Q26 실적 보도자료 8-K(2026-10-27) https://www.sec.gov/Archives/edgar/data/1275014/000162828026067578/uctt-20261027.htm"
+   },
+   "mispricing": {
+    "verdict": "pass",
+    "why": "Fwd 1Y P/E 5.9배(12/10)로 동종 중앙값 9.1배보다 35% 낮고 자기 36개월 월말 범위(6.6~40배)의 바닥 아래다. 2배는 다음 12개월 EPS $5.59에 배수 약 12배를 주는 거리다. 반대 근거 — 5배(시가총액 약 $7.9B)는 WFE 사이클 한 번으로는 닿기 어렵다",
+    "evidence": "knowledge/models/companies/co-ultraclean/datapack.json multiples_now"
+   }
+  },
+  "lynch": {
+   "class": "경기순환",
+   "why": "반도체 장비 투자(WFE)에 매출이 그대로 따라가는 하위 시스템 외주 제조사 — 사이클 저점의 배수에 사야 하는 유형"
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "영업현금 음수와 ATM 희석이 이어지면 싼 배수는 함정이다 — 4Q 영업현금이 플러스로 돌아야 가려진다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 영업현금흐름 부호",
+    "재고 ÷ 매출(일수)",
+    "Lam·AMAT 2027 WFE 발언"
+   ],
+   "rule": "가격만 빠지고 4Q 매출 $800M 이상·영업현금 플러스가 나오면 투자 논리는 유지된다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익 추정은 그대로, 배수만 반토막",
+    "claim": "3Q 뒤 다음 12개월 EPS 추정은 그대로인데 Fwd 1Y P/E가 5.9배로 내려와 동종보다 35% 싸다",
+    "evidence": "다음 4개 분기 EPS 추정 $5.59, 동종 중앙 9.1배(12/10), 6/30 종가 고점 $142.59 → 12/10 $32.91",
+    "variant": "시장은 2027 WFE 정점을 넣었지만 회사와 대형 장비사는 2027 WFE $200B 이상을 말한다",
+    "proof": "4Q 매출 $800M 이상",
+    "source": "3Q26 실적 보도자료 8-K(2026-10-27) https://www.sec.gov/Archives/edgar/data/1275014/000162828026067578/uctt-20261027.htm"
+   },
+   {
+    "title": "4Q 가이던스 다시 상향",
+    "claim": "3Q 가이던스 상단을 넘긴 뒤 4Q를 $800~860M으로 올렸고 신규 제품 8건을 따냈다",
+    "evidence": "3Q 매출 $759.0M, 4Q 중간값 +9.4% QoQ, NPI 8건",
+    "variant": "주가는 가이던스 상향을 무시하고 업종을 따라 움직였다",
+    "proof": "4Q 실적·1Q27 가이던스",
+    "source": "3Q26 실적 보도자료 8-K(2026-10-27) https://www.sec.gov/Archives/edgar/data/1275014/000162828026067578/uctt-20261027.htm"
+   },
+   {
+    "title": "영업현금이 할인의 정당성을 가른다",
+    "claim": "재고 $723.3M·영업현금 −$42.3M이 할인 근거다 — 4Q에 현금이 돌면 할인 이유가 사라진다",
+    "evidence": "3Q 10-Q 재고·현금흐름, 10월 ATM 220만 주",
+    "variant": "시장은 재고를 수요 둔화의 증거로 읽지만 회사는 램프 준비라고 했다",
+    "proof": "4Q 영업현금 플러스, 재고 일수 하락",
+    "source": "https://www.sec.gov/Archives/edgar/data/1275014/000162828026067880/uctt-20260925.htm"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-10-28",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q26 실적(10/27 장 마감 뒤)·4Q 가이던스 상향",
+    "reaction": "+8.5%"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "중간선거 뒤 반도체 급락",
+    "reaction": "−15.5%"
+   },
+   {
+    "date": "2026-11-20",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "AI 하드웨어 업종 급락",
+    "reaction": "−13.0%"
+   },
+   {
+    "date": "2026-11-24",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "반도체 장비 업종 하락",
+    "reaction": "−12.4%"
+   },
+   {
+    "date": "2027-01 말(예상)",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "Lam·AMAT 실적과 2027 WFE 발언",
+    "check": "2027 WFE $200B 이상 유지",
+    "then": "유지면 기본~강세, 하향이면 약세"
+   },
+   {
+    "date": "2027-02-23(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·1Q27 가이던스",
+    "check": "매출 $800M 이상, 영업현금 플러스, 총이익률 17.5% 이상",
+    "then": "넘으면 기본~강세, 영업현금 음수면 약세"
+   }
+  ],
+  "trade": {
+   "watch": "11월 저점대($35~37)는 업종 급락이 세 번 만든 자리다",
+   "confirm": "4Q 매출 $800M 이상과 영업현금 플러스",
+   "invalid": "4Q 매출이 $780M 아래거나 추가 ATM 매도",
+   "trim": "목표주가 부근은 Fwd 1Y P/E가 동종 중앙(9배대)으로 돌아가는 자리다",
+   "style": "11월에만 하루 ±10% 넘는 날이 다섯 번 — 업종 뉴스에 크게 흔들린다"
   }
  }
 }
