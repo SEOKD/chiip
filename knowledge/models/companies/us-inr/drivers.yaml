@@ -1,0 +1,96 @@
+auto: true
+id: us-inr
+name: Infinity Natural Resources
+ticker: INR
+unit: B$
+unit_usd: 1000000000.0
+industry: oil_gas_ep
+region_mix:
+  US: 1.0
+tax: 0.21
+horizon: 10
+as_of: '2026-12-10'
+market:
+  date: '2026-12-10'
+  price: 12.09
+  shares: 0.064886
+  net_debt: 0.851397
+  source: 가격 = 12/9 종가 $12.09(TradingView 실측 일봉). 주식 = 63,422,258주 — 12/1 Up-C 해소로
+    옛 Class A 20.16M주와 운영회사 유닛 43.26M개가 하나의 Class A가 됐다(8-K12B 2026-12-01). 현금 $26.2M.
+    차입성 부채 $877.6M = 7.625% 2031 선순위 노트 장부가 $538.8M + 시리즈 A 전환 우선주 장부가 $336.5M(보통주보다
+    앞선 청구권이라 차입에 더했다, 전환가 $21.39가 주가보다 77% 높다) + 운용리스 $2.3M(9/30 10-Q)
+rev0: 0.70545
+ic0: 1.945893
+scenarios:
+  base:
+    prob: 0.15
+    growth:
+      start: 0.1485
+      end: 0.035
+      decay: 0.7
+    margin:
+      m0: 0.4069
+      target: 0.3947
+      year_target: 2
+      lr: 0.25
+      lam: 0.35
+      anchors:
+      - 0.3947
+    s2c: 0.5
+  bull:
+    prob: 0.4
+    growth:
+      start: 0.1607
+      end: 0.04
+      decay: 0.75
+    margin:
+      m0: 0.4069
+      target: 0.4147
+      year_target: 2
+      lr: 0.25
+      lam: 0.25
+      anchors:
+      - 0.3947
+    s2c: 0.575
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.1363
+      end: 0.030000000000000002
+      decay: 0.6
+    margin:
+      m0: 0.4069
+      target: 0.3747
+      year_target: 2
+      lr: 0.25
+      lam: 0.5
+      anchors:
+      - 0.3947
+    s2c: 0.425
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.6967, 0.7142] (3Q26 보도자료(2026-11-09): FY2026 생산 355~375 MMcfe/d(345~375에서
+    하단 상향, ''상단 쪽''), 개발 설비투자 $450~475M(450~500에서 상단 인하). 매출 가이던스는 없어 rev_fy0는 1~3Q
+    실적 $523.5M + 4Q 평균 ±5%로 잡았다 https://www.sec.gov/Archives/edgar/data/2029118/000202911826000127/inr3q26earningsrelease1.htm)'
+  growth: 컨센서스 1년차 14.8%
+  margin: 1년차 컨센서스 39.5% 고정 → 목표 39%(2년차, 덮어쓰기) → 장기 수렴 25%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.5
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 13.6%~16.1%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.15, ''bull'': 0.4} — 다음 해 매출 성장 분포로 계산
+    — 약세 +14.2% 아래·강세 +15.5% 위 확률. 내부 관점(컨센서스 +14.8%, σ 3.0%: 범위 2.4% ÷ d2(4) × 1.5)
+    70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  overrides: 규칙의 장기 수렴 영업이익률 15%는 E&P에 낮다 — INR TTM 42.1%, 같은 규모 동종 GPOR 44%·REPX
+    46%·SD 38%(손상을 뺀 값). 감가상각·감모가 매출의 약 26%이고 상품 가격이 중간 사이클(WTI $65·HH $3.4 — 2025
+    말 SEC 기준 가격)일 때 25%를 장기값으로 둔다(판단)
+  shares: '완전 희석 = 기본 0.063422258(2026-12-01) + 옵션·RSU·워런트·전환 0.0015 — 3Q26 10-Q Note
+    13: 미가득 RSU 744,903주·PSU 719,023주(목표, 0~300%)'
+notes:
+- 자동 생성(build_drivers) 2026-12-10 — 데이터 묶음 2026-12-10
+- '어닝콜 위험: 서비스 비용 인플레이션(디젤·철강·프랙) — 효율로 상쇄 가정'
+- '어닝콜 위험: 4Q26 생산이 TIL 후반 집중으로 컨센서스 대비 약할 가능성'
+- '어닝콜 위험: 2027 가스 가격 약세 시 Deep Utica·가스 개발 지연(데이터센터 수요 시점 2028로 이연 가능성 언급)'
+evidence: []
