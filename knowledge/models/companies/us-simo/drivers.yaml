@@ -1,0 +1,111 @@
+auto: true
+id: us-simo
+name: Silicon Motion Technology
+ticker: SIMO
+unit: B$
+unit_usd: 1000000000.0
+industry: semiconductor
+region_mix:
+  TW: 1.0
+tax: 0.2
+horizon: 10
+as_of: '2026-12-10'
+market:
+  date: '2026-12-10'
+  price: 155.48
+  shares: 0.034135
+  net_debt: 0.280588
+  source: 가격 = 2026-12-09 종가 $155.48 · ADS 33,907,750개(1 ADS = 보통주 4주, Fiscal.ai company_shares_outstanding
+    2026-06-30 — 3Q 6-K는 기말 주식 수를 표지에 싣지 않는다) · 현금 $845.9M(제한 현금 $103.9M 제외) · 차입
+    = 2031년 만기 0% 전환사채 장부가 $1,126.5M(원금 $1,150M, 2026-08-13 발행) — 3Q26 6-K EX-99.1
+    재무상태표(2026-09-30). 은행 단기차입 $59.2M은 3Q에 상환
+rev0: 1.955322
+ic0: 1.411345
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.4267
+      end: 0.03
+      decay: 0.56
+    margin:
+      m0: 0.262
+      target: 0.2966
+      year_target: 2
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.2966
+    s2c: 1.156
+  bull:
+    prob: 0.2
+    growth:
+      start: 0.5611
+      end: 0.034999999999999996
+      decay: 0.6100000000000001
+    margin:
+      m0: 0.262
+      target: 0.3166
+      year_target: 2
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.2966
+    s2c: 1.329
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.3977
+      end: 0.024999999999999998
+      decay: 0.4600000000000001
+    margin:
+      m0: 0.262
+      target: 0.2766
+      year_target: 2
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.2966
+    s2c: 0.983
+mc:
+  sigma_growth: 0.0409
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [1.941322, 1.969322] (3Q26 실적 보도자료(6-K EX-99.1, 2026-10-29) https://www.sec.gov/Archives/edgar/data/1329394/000119312526436478/d135156dex991.htm
+    · 3Q26 어닝콜(2026-10-28) · UBS 글로벌 기술·AI 콘퍼런스(2026-11-30))
+  growth: 컨센서스 1년차 42.7%, 2년차 25.2%
+  margin: 1년차 컨센서스 29.7% 고정 → 목표 30%(2년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.156
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 39.8%~56.1%
+  probs: '근거 계산 {''bear'': 0.6, ''base'': 0.2, ''bull'': 0.2} → 모델 조정 {''bear'': 0.5,
+    ''base'': 0.3, ''bull'': 0.2}(계산된 약세 확률 60%는 2027년 성장률 분포를 약세 +41.2% 아래로 자르는데,
+    회사가 말한 ''최소 +40%''가 그 경계에 붙어 있어 회사 발언대로만 가도 약세로 분류된다. 경영진이 2027년 물량의 50% 이상이 보인다고
+    말했고(UBS 11-30) 3개 분기 연속 가이던스 상단을 넘었다 — 약세를 10%p 낮추고 기본에 더한다. 외부 관점(같은 규모 기업 중앙
+    +5%) 가중은 그대로 둔다) — 다음 해 매출 성장 분포로 계산 — 약세 +41.2% 아래·강세 +49.4% 위 확률. 내부 관점(컨센서스
+    +42.7%, σ 9.7%: 범위 16.3% ÷ d2(6) × 1.5) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값
+    +5.0%) 30%'
+  shares: '완전 희석 = 기본 0.03390775(2026-06-30) + 옵션·RSU·워런트·전환 0.0002 — 3Q26 희석 ADS
+    34,135천 개 − 기본 약 33,908천 개 = RSU 약 227천 개(계산, 6- · 전환사채 판정: 0% 전환사채 2031 외가격(전환가
+    380.5 > 가격 155.48) — 차입'
+notes:
+- 자동 생성(build_drivers) 2026-12-10 — 데이터 묶음 2026-12-10
+- '어닝콜 위험: 솔루션 매출 확대로 NAND 가격·재고 노출이 커졌다 — 재고 $870.9M, 3Q 영업현금흐름 −$256.1M'
+- '어닝콜 위험: PC·스마트폰 출하 감소와 사양 하향(eMMC·UFS 3Q −10~15% QoQ)'
+- '어닝콜 위험: 웨이퍼·기판·NAND·시험 캐파 모두 부족(경영진)'
+evidence:
+- Silicon Motion 3Q26 실적 보도자료(6-K EX-99.1, 2026-10-29) https://www.sec.gov/Archives/edgar/data/1329394/000119312526436478/d135156dex991.htm
+- Silicon Motion FY2025 연차보고서(20-F, 2026-04-30) https://www.sec.gov/Archives/edgar/data/1329394/000119312526197184/d17718d20f.htm
+- Silicon Motion 본사 이전 6-K(2026-11-24) https://www.sec.gov/Archives/edgar/data/1329394/000119312526473064/d154283d6k.htm
+- Silicon Motion 전환사채 발행 6-K(2026-08-10·08-14) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001329394&type=6-K
+- Silicon Motion 3Q26·2Q26 어닝콜(2026-10-28·2026-07-29) — Fiscal.ai 전문·Easyconomics
+  실적 정리
+- UBS 글로벌 기술·AI 콘퍼런스 발표(2026-11-30) — Easyconomics IR 전문
+- NVIDIA MGX 생태계 참여 발표(Business Wire, 2026-11-30)
+- Fiscal.ai 표준화 재무·선행 배수·동종 6사(2026-12-10 조회) https://fiscal.ai/company/NasdaqGS-SIMO
+- TradingView 일봉·월봉(NASDAQ:SIMO, 2026-12-09 종가)
+- 노션 IB 자료 요지 — JPMorgan 아시아 기술 전략(2026-11-27), Wedbush 아침 회의 자료(2026-12-07), Morgan
+  Stanley 중국 본토 전략(2026-12-03) — 라이선스 자료 요지, 외부 공유 금지
+- 컨센서스·목표가·의견 — Data provided by Zacks Investment Research, Inc., www.zacksdata.com(Fiscal.ai
+  경유) · Easyconomics · yfinance(Easyconomics 제공분)
