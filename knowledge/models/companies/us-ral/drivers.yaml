@@ -1,0 +1,106 @@
+auto: true
+id: us-ral
+name: Ralliant
+ticker: RAL
+unit: B$
+unit_usd: 1000000000.0
+industry: electronics
+region_mix:
+  US: 0.53
+  EU: 0.12
+  ROW: 0.35
+tax: 0.21
+horizon: 10
+as_of: '2026-12-11'
+market:
+  date: '2026-12-11'
+  price: 69.94
+  shares: 0.11298
+  net_debt: 0.7829
+  source: 가격 = 2026-12-10 종가 $69.94(TradingView NYSE:RAL). 주식 수 = 10-Q 표지 2026-10-30
+    기준 110,880,272주. 현금 = $365.8M, 차입 = 장기부채 $1,148.7M(3Q26 10-Q 재무상태표, 2026-10-02).
+    운용 리스 부채는 기타 장기부채($371.6M)에 섞여 있어 별도 미대조(미확인)
+rev0: 2.35
+ic0: 2.3995
+scenarios:
+  base:
+    prob: 0.35
+    growth:
+      start: 0.0979
+      end: 0.035
+      decay: 0.553
+    margin:
+      m0: 0.165
+      target: 0.19
+      year_target: 3
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.18
+      - 0.19
+    s2c: 1.5
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.1532
+      end: 0.04
+      decay: 0.6030000000000001
+    margin:
+      m0: 0.165
+      target: 0.21
+      year_target: 3
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.18
+      - 0.19
+    s2c: 1.725
+  bear:
+    prob: 0.35
+    growth:
+      start: 0.034
+      end: 0.030000000000000002
+      decay: 0.45300000000000007
+    margin:
+      m0: 0.165
+      target: 0.17
+      year_target: 3
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.18
+      - 0.19
+    s2c: 1.275
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [2.34, 2.36] (3Q26 실적 발표·어닝콜(2026-11-04))
+  growth: 컨센서스 1년차 9.8%, 2년차 7.0%
+  margin: 1~2년차 컨센서스 18.0%, 19.0% 고정 → 목표 19%(3년차) → 장기 수렴 15%
+  s2c: 재무 재구성 증분 매출/투하자본 1.5
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 3.4%~15.3%
+  probs: '근거 계산 {''bear'': 0.35, ''base'': 0.35, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +6.6% 아래·강세 +12.6% 위 확률. 내부 관점(컨센서스 +9.8%, σ 5.8%: 범위 11.9% ÷ d2(11) × 1.5)
+    70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: 규칙의 장기 이익률 15%는 업종 평균값이다. 회사 마진 틀(T&M 조정 EBITDA 10%대 중반~20%대 초반, S&SS
+    20%대 후반)에서 D&A 약 5%와 본사 비용을 빼면 GAAP EBIT 18~20%가 사이클 평균이다(2Q 콜 Investor Day 틀).
+    동종 EBIT 이익률 중앙 약 20%(Keysight 24%·AMETEK 26%·Teledyne 20%·Fortive 20%)도 같은 범위
+  shares: 완전 희석 = 기본 0.11088(2026-10-30) + 옵션·RSU·워런트·전환 0.0021 — 4Q26 가이던스의 가중평균
+    희석 주식 수 약 1.13억 주 − 기본 1.109억 주 = 약 2.1M주를 옵
+notes:
+- 자동 생성(build_drivers) 2026-12-11 — 데이터 묶음 2026-12-11
+- '어닝콜 위험: 관세 환급 $14M(2026)이 2027에 반복되지 않음 — 증분 마진 둔화'
+- '어닝콜 위험: 방산 장기 계약 마진은 S&SS 평균보다 낮음(최종 구조 미확정)'
+- '어닝콜 위험: T&M은 90~120일 단기 주문 사이클 — 2027 지속성 미확인'
+evidence:
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2041385&type=10-Q
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2041385&type=8-K
+- https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2041385&type=10-K
+- https://investors.ralliant.com/
+- Fiscal.ai MCP 2026-12-11 — 표준화 손익(분기 11)·재무상태표·현금흐름·세그먼트·추정·Forward 배수·13F·내부자 거래
+- TradingView NYSE:RAL 일봉 369(2025-06-25 분사 상장 이후 전체)·Fiscal 월봉 19
+- Easyconomics 실적 정리 3Q26(2026-11-04)·2Q26(2026-07-30) 어닝콜 요약·실적 변화 레이더
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
