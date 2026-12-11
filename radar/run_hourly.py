@@ -30,6 +30,7 @@ JOBS = [  # (job id, module, interval_min)
     ("src-trade-share", "trade_share", 1440),  # 미국 수입 HTS 10단위 나라별 비중(Census, 2026-11-21 마스터 지시)
     ("key-expiry", "key_expiry", 1440),  # API 키·토큰 만료 알림(2026-11-22 마스터 지시)
     ("trade-daily", "trade_daily", 30),  # Chiip Trade — 매일 아침 07~10시 품목 하나 수출입 추이(DataWeb·일본 무역통계, 하루 1회는 모듈이 지킨다, 2026-11-21 마스터 지시)
+    ("src-hf-hub", "pollers.hf_hub", 1440),  # Hugging Face Hub 조직별 30일 다운로드(대체 데이터, Proviser 6-5 연결 2026-12-09)
     ("src-peeringdb", "pollers.peeringdb", 1440),  # PeeringDB 데이터센터·상호접속 시계열(표적 익명 질의 하루 1회, 2026-11-20 마스터 지시, ADR-049)  # SPAC 감지·생애 단계 장부(SIC 6770 EDGAR 검색 + S2~S4 후속 추적, 2026-11-04 마스터 지시 1단계)
     ("src-weekly-movers", "markets.weekly_movers", 30),  # EODHD 주간 상승률 — 모듈이 토 06~09시·주 1회만 실제 실행
     ("src-valuation", "markets.valuation_data", 30),  # 밸류에이션 수집·계산 — 모듈이 05~06시·15:45~17시에만 실제 실행
@@ -53,7 +54,7 @@ JOBS = [  # (job id, module, interval_min)
     ("daily-new", "daily_new", 60),  # 신규 발굴 할당 하루 20종목(알파 이력 없는 종목만, 08시 이후 첫 회차 1번) → v2_queue 알파 산정(2026-12-07 마스터 지시)
     ("core-follow", "core_follow", 180),  # 핵심 팔로우 명단(발굴·섹터 대표·대형·알파 산정) 알파 순 + 섹터 대표 미산정 하루 10개 알파 대기열(2026-12-07 마스터 지시)
     ("industry-follow", "industry_follow", 180),  # 산업 리포트 종목 → 실적 팔로우 명부(2026-12-06 마스터 지시, datapack이 새로울 때만 1~2분)
-    ("notion-library", "notion_library", 30),  # 노션 첨부 색인·본문 추출, NOTION_TOKEN 경로(모델 없음, 2026-11-04 마스터 지시)
+    ("notion-library", "notion_library", 10),  # 30→10분(2026-12-11 마스터 지시 "IB Report pdf 업로드와 피드 출고 시간의 차이가 너무 크다")  # 노션 첨부 색인·본문 추출, NOTION_TOKEN 경로(모델 없음, 2026-11-04 마스터 지시)
     ("trade-ppi", "trade_ppi", 1440),
     ("ppi-release", "ppi_release", 10),  # BLS PPI 발표일(calendar.csv)에만 발표 10분 뒤~3시간 BLS만 묻고 새 달·개정을 반영, inbox 한 건(모델 없음, 마스터 지시 2026-11-13)
     ("cpi-release", "cpi_release", 10),  # BLS CPI 발표일에만 발표 10분 뒤~3시간(모델 없음, 마스터 지시 2026-11-13)
