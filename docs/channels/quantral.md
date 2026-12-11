@@ -1,6 +1,6 @@
 # Chiip Quantral 운영 규칙
 
-- **Chiip Quantral**(2026-11-12 마스터 지시 "일요일 아침마다 Reddit, X, Substack에서 언급 수가 가장 많은 종목을 상위 순으로 순위를 매겨 어떤 내러티브로 리테일 투자자들의 관심을 얻고 있는지 분석하는 리포트. Weekly Review와 별개다"): 예약 작업 `chiip-quantral`(매주 일요일 08:00 KST). Weekly Review와 섞지 않는다.
+- **Chiip Quantral**(2026-11-12 마스터 지시 "일요일 아침마다 Reddit, X, Substack에서 언급 수가 가장 많은 종목을 상위 순으로 순위를 매겨 어떤 내러티브로 리테일 투자자들의 관심을 얻고 있는지 분석하는 리포트. Weekly Review와 별개다"): 예약 작업 `chiip-quantral`(매주 토요일 09:00 KST — 2026-12-11 마스터 지시로 일요일 08:00에서 변경). Weekly Review와 섞지 않는다.
 - **수집:** Quantral MCP만 쓴다.
   - `get_stories(week=<토요일 날짜>)`로 그 주(월~일, UTC) 이야기 전부를 받는다.
   - 이야기 게시 수 합 상위 25개 종목은 `get_company_signals(ticker)`로 최근 언급 표본을 받는다. 파일에는 `sourceType`·`detectedAt`만 남긴다.
