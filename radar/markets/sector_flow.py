@@ -157,37 +157,49 @@ def cftc_line():
 
 
 def render(sess, et, r, cmp_, stk, c):
-    """텔레그램 양식(2026-12-06 마스터 지시 — 제목 날짜만, ✅결론, 📉/📈 지수 줄마다, ■ 절 머리, 항목 사이 빈 줄, 거래량 배수·CFTC·꼬리 문구 뺌)"""
-    pc = lambda v: f"{v:+.2f}%"
+    """텔레그램 양식 — 2026-12-12 마스터 지시 "더 직관적이고 깔끔하고 간결하게": 지수·교차 자산은 한 줄, 유입·유출은 이름+티커+소수 1자리,
+    로테이션 축은 숫자 대신 '쏠린 쪽'만 강한 순으로 한 줄(중립 축은 뺀다). 전: 2026-12-06 양식(축마다 줄·소수 2자리)"""
+    pc = lambda v: f"{v:+.1f}%".replace("-", "−")
     kst = et.astimezone(KST)
-    L = [f"미국 {sess} 섹터 로테이션 · {kst:%m/%d}", "", "✅{해석}", ""]
-    for lab, v in (("S&P500(SPY)", r["spy"]), ("나스닥100", r["cross"].get("NASDAQ:QQQ")), ("동일가중", r["cross"].get("AMEX:RSP"))):
-        if v is not None:
-            L.append(f"{'📉' if v < 0 else '📈'}{lab} {pc(v)}")
-    # 거래량 원천이 없으면 ±5% 넘는 값에 단일 거래소 표시 — Proviser R-20261205-01(2026-12-05)
+    L = [f"🔄 미국 {sess} 섹터 로테이션 · {kst:%m/%d}", "", "✅{해석}", ""]
+    idx = [(lab, v) for lab, v in (("S&P500", r["spy"]), ("나스닥100", r["cross"].get("NASDAQ:QQQ")), ("동일가중", r["cross"].get("AMEX:RSP"))) if v is not None]
+    if idx:
+        L.append(" · ".join(f"{lab} {v:+.2f}%".replace("-", "−") for lab, v in idx))   # 지수는 소수 2자리(+0.04%가 +0.0%로 뭉개지지 않게)
+    # 거래량 원천이 없으면 ±5% 넘는 값에 단일 거래소 표시 — Proviser R-20261205-01(2026-12-05). 줄 끝 '*' + 맨 아래 한 줄
     has_rv = any(r["rv"].get(s) is not None for s in list(r["top"]) + list(r["bottom"]))
+    star = []
     def row(s):
-        return f"• {name(s, c)} {pc(r['change'][s])}" + (" · 단일 거래소 가격, 통합 종가 확인 전" if not has_rv and abs(r["change"][s]) > 5 else "")
+        t = s.split(":")[-1]
+        mark = ""
+        if not has_rv and abs(r["change"][s]) > 5:
+            mark = "*"
+            star.append(s)
+        return f"{c['names'].get(s, t)} {t} {pc(r['change'][s])}{mark}"
     def sec(title, items):
-        L.extend(["", title, ""] + items)
-    sec("■돈이 들어간 곳(SPY 대비 초과)", [row(s) for s in r["top"]])
-    sec("■돈이 빠진 곳", [row(s) for s in r["bottom"]])
-    sec("■로테이션 축", [f"• {a['name']}: {a['value']:+.2f} → {a['lean']}" for a in r["axes"]])
+        L.extend(["", title] + items)
+    sec("📈 유입 (SPY 대비)", [row(s) for s in r["top"]])
+    sec("📉 유출", [row(s) for s in r["bottom"]])
+    lean = [a for a in sorted(r["axes"], key=lambda a: -abs(a["value"])) if a["lean"] != "중립"]
+    if lean:
+        sec("🧭 쏠린 쪽 (강한 순)", [" · ".join(a["lean"] for a in lean)])
     if cmp_:
         it = []
         for k, lab in (("held", "유지"), ("flipped", "반전"), ("new", "새 유입")):
             if cmp_[k]:
-                it.append(f"• {lab}: " + ", ".join(name(s, c) for s in cmp_[k]))
+                it.append(f"{lab}: " + ", ".join(c["names"].get(s, s.split(":")[-1]) for s in cmp_[k]))
         if cmp_["axes_turned"]:
-            it.append("• 방향이 바뀐 축: " + ", ".join(cmp_["axes_turned"]))
+            it.append("방향 바뀐 축: " + ", ".join(cmp_["axes_turned"]))
         if it:
-            sec("■장초 대비", it)
+            sec("↔️ 장초 대비", it)
     if stk:
-        sec("■로테이션", [f"* {name(s, c)} {k}거래일 연속 유입 상위" for s, k in stk.items()])
+        sec("🔁 연속 유입", [", ".join(f"{c['names'].get(s, s.split(':')[-1])} {k}일" for s, k in stk.items())])
     x = r["cross"]
-    parts = [f"* {c['names'].get(s, s)} {pc(x[s])}" for s in ("NASDAQ:TLT", "AMEX:HYG", "AMEX:UUP", "AMEX:GLD", "CBOE:VIX") if s in x]
+    short = {"NASDAQ:TLT": "장기국채", "AMEX:HYG": "하이일드", "AMEX:UUP": "달러", "AMEX:GLD": "금", "CBOE:VIX": "VIX"}
+    parts = [f"{short[s]} {pc(x[s])}" for s in short if s in x]
     if parts:
-        sec("■교차 자산", parts)
+        sec("🌐 교차 자산", [" · ".join(parts)])
+    if star:
+        L.extend(["", "* 단일 거래소 가격, 통합 종가 확인 전"])
     return "\n".join(L)
 
 

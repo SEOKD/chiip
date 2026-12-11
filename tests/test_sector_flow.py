@@ -43,8 +43,8 @@ class TestFlow(unittest.TestCase):
         t = F.render("장마감", datetime(2026, 12, 4, 20, 51, tzinfo=timezone.utc), r, None, None, c)
         t = t if isinstance(t, str) else t.get("text", "")
         self.assertNotIn("1.0배", t)
-        self.assertIn("■돈이 들어간 곳(SPY 대비 초과)", t)   # 2026-12-06 양식
-        self.assertTrue(t.startswith("미국 장마감 섹터 로테이션 · 12/05"))
+        self.assertIn("📈 유입 (SPY 대비)", t)   # 2026-12-12 양식
+        self.assertTrue(t.startswith("🔄 미국 장마감 섹터 로테이션 · 12/05"))
         self.assertIn("단일 거래소 가격", t)
 
     def test_open_close_compare(self):
