@@ -4,7 +4,7 @@
 운영 규칙: `docs/channels/industry.md`. **Industry Indepth 작업(chiip-industry-weekly, 매일 07:00)이 회차를 연다**(2026-11-08 마스터 지시, 그전엔 Pulse) — `py radar/industry_quarter.py`(status)의 `due`.
 
 ## phase: collect — 시즌 중 하루 한 번
-1. `py radar/industry_quarter.py --plan <산업>`을 `industries`의 산업마다(한 회차에 최대 3개) 돌린다.
+1. `py radar/industry_quarter.py --plan <산업>`을 `industries`의 산업마다(한 회차에 최대 9개 — 2026-12-11 마스터 지시 '3배', 이전 3개) 돌린다.
    - Fiscal 묶음 본문(scripts/fiscal/templates/quarter_batch.js)은 execute_code로 차례로(묶음 안 동시 6호출 이하) → 출력을 파일로 → `py radar/industry_quarter.py --put <산업> <파일>`.
    - `tradingview` 목록(한국·일본·대만 등)은 `mcp-tv-get-financial-history`(fq)를 한 종목씩(동시 호출 금지) → `[{id, currency, period_end, labels, series}]`(series = revenue·gross_profit의 [{value}], 오래된 순, 마지막 분기 끝 날짜를 period_end) → `--put-tv <산업> <파일>`.
 2. 아시아 종목의 가이던스·재고가 비면 `py radar/industry_quarter.py --broker <산업>` — 국내 증권사 리포트를 인용한 기사 제목(Google News 한국판)만 나온다.
@@ -13,7 +13,7 @@
    - 요지 없이 숫자를 지어내지 않는다. 한국 상장사는 수치 가이던스를 내지 않는 게 보통이라 "회사 수치 가이던스 없음(국내 관행)"을 먼저 적는다. 2차 인용 C등급.
 3. `py radar/industry_quarter.py --collected` — 그날 수집 표시.
 
-## phase: write — `ready` 산업마다(한 회차에 1개)
+## phase: write — `ready` 산업마다(한 회차에 3개 — 2026-12-11 마스터 지시 '3배', 이전 1개)
 1. 장부 확인: `py -c "import sys;sys.path.insert(0,'scripts/industry');sys.path.insert(0,'radar');import quarter_frame as Q;print(Q.member_rows('<분기>','<산업>'))"`. 숫자는 장부 계산값만 쓴다.
 1-0. **분기 혼합 점검(2026-11-12 회차에서 발견)**: 장부 `period`는 `sync_view.qlabel`(끝 달 기준)이라 7월 말·8월 초에 끝나는 회계 분기(NVIDIA·Broadcom·Marvell 등)를 3분기로 적는다. 석 달 중 두 달이 든 분기(`industry_segments.cal_quarter`)로는 2분기다. 회원 끝 날짜를 Fiscal.ai로 확인하고, 달력 분기가 다른 회원이 산업 매출의 20%를 넘으면 쓰지 않는다. `--done` 없이 마스터 결정을 기다린다(다른 세대의 분기를 한 결산에 합치지 않는다).
 1-1. **세그먼트 장부(겸업 회사는 사업부만 — 마스터 지시 2026-11-08, ADR-020)**: 산업이 `config/industry_segments.yaml` industry_pools에 있으면
