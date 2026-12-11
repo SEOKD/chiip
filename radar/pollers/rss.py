@@ -61,7 +61,9 @@ GNEWS_CAP = 95   # Google News RSS는 한 쿼리 최대 100건 — 이 이상이
 
 
 FOCUS7_WINDOW = "6h"        # 15분마다 도는 회차는 최근 6시간만 묻는다(포화 줄이기) — when:은 시간 단위도 먹는다(2026-10-29 시험)
-FOCUS7_SWEEP_H = 3           # 3시간마다 한 번은 when:1d로 빠진 것 쓸어 담기
+FOCUS7_SWEEP_H = 12          # 12시간마다 한 번은 when:1d로 빠진 것 쓸어 담기(2026-12-11: 3시간이면 한 바퀴(85묶음 ≈ 3시간)가 끝나자마자 다시 1d로 돌아가
+                             #  평소 6h 창을 한 번도 못 썼다 — 감지 지연 중앙값 167분, 3시간 넘은 기사 47%. BBC NHS–Palantir 누락 점검, 마스터 지시)
+FOCUS7_WORKERS = 1           # 동시 질의 수. 2026-12-11 4개 동시 시험에서 Google News가 429(요청 과다)로 막았다 — 1(순차) 유지. 늘리려면 다시 시험한다
 FOCUS7_BUDGET_S = 480        # 한 회차에 @focus7 쿼리에 쓰는 시간 상한(초) — run_poll 원천별 한도 12분 안에서 끝내고, 못 한 묶음은 다음 회차가 이어 받는다
                              # (2026-11-13 점검: 감시 종목이 늘어 묶음 36개·요청 76회 → 11-09 이후 182회 연속 12분 초과로 회차 전체가 버려졌다)
 
@@ -172,14 +174,37 @@ def poll_source(src):
         urls = rest + [urls[i] for i in order]
     import time as _time
     t0, done7 = _time.monotonic(), 0
-    for url, entity in urls:
-        if url == "@focus7" and _time.monotonic() - t0 > FOCUS7_BUDGET_S:
-            stats["deferred"] = stats.get("deferred", 0) + 1   # 시간 상한 — 다음 회차로
-            continue
+    pre = {}   # @focus7 묶음은 FOCUS7_WORKERS개씩 동시에 받아 둔다(순서·시간 상한은 그대로)
+    if f7:
+        from concurrent.futures import ThreadPoolExecutor
+        jobs = [(i, ent) for i, (u, ent) in enumerate(urls) if u == "@focus7"]
+
+        def _one(ent):
+            st1 = {}
+            try:
+                return focus7_entries(ent, stats=st1, window=window), st1, None
+            except Exception as exc:
+                return None, st1, exc
+        with ThreadPoolExecutor(max_workers=FOCUS7_WORKERS) as ex:
+            for k in range(0, len(jobs), FOCUS7_WORKERS):
+                if _time.monotonic() - t0 > FOCUS7_BUDGET_S:
+                    stats["deferred"] = stats.get("deferred", 0) + len(jobs) - k   # 시간 상한 — 다음 회차로
+                    break
+                wave = jobs[k:k + FOCUS7_WORKERS]
+                for (i, _), res in zip(wave, ex.map(lambda j: _one(j[1]), wave)):
+                    pre[i] = res
+                    for key, v in res[1].items():
+                        stats[key] = stats.get(key, 0) + v
+    for idx, (url, entity) in enumerate(urls):
+        if url == "@focus7" and idx not in pre:
+            continue   # 시간 상한으로 못 받은 묶음(deferred에 셌다)
         try:
             if url == "@focus7":
                 done7 += 1
-                entries, entity = focus7_entries(entity, stats=stats, window=window), None
+                entries, _st, err = pre[idx]
+                entity = None
+                if err:
+                    raise err
             else:
                 entries = parse_feed(common.http_get(url))
         except Exception as exc:  # 피드 여럿 중 하나가 죽어도 나머지는 받는다
@@ -212,6 +237,8 @@ def poll_source(src):
                 src.get("language", "ko"), common.strip_tags(e["desc"]), extra=extra)
             if entity and entity not in it["entities_matched"]:
                 it["entities_matched"].append(entity)
+            if src.get("require_entity") and not it["entities_matched"]:   # 일반 매체 직접 RSS — 감시 기업이 잡힌 글만(2026-12-11 src-bbc-business, 포커스 관문이 열려 있어 생활·영국 경제 기사가 섞인다)
+                continue
             items.append(it)
     if stats:
         st = common.load_state("focus7_stats", {})

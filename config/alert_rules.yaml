@@ -67,6 +67,7 @@ telegram_filter:
     - "Wall Street Journal"
     - "WSJ"
     - "The Information"
+    - "BBC News"                 # 2026-12-11 마스터 지시 — BBC 공식 RSS(src-bbc-business). NHS–Palantir 계약 비용 3.5배(NAO) 보도 누락 뒤
     - "日本経済新聞"              # 2026-11-19 마스터 지시 — 닛케이 산업·상장기업 기사(src-nikkei-main·src-nikkei-asia)
     - "Nikkei Asia"
     - "Business Insider"

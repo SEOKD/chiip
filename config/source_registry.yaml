@@ -868,6 +868,49 @@
   verified: true
   enabled: true
 
+- id: src-bbc-business
+  name: BBC News 비즈니스·기술 공식 RSS(직접 피드)
+  category: F-뉴스
+  module: rss
+  method: rss
+  # 마스터 지시 2026-12-11 "이런 중요한 내용을 빨리 가져올 수 있도록 파이프라인 전반을 점검하라" — BBC 'NHS–Palantir 계약 비용 3.5배(NAO 보고서)'를
+  # 놓쳤다: 9개 매체 Google News 경로(src-news7-focus)는 BBC 도메인을 보지 않고, 영국 감사원(NAO) 원천도 없었다. 기사 피드는 매체 직접 RSS가 색인보다 빠르다.
+  feed_urls: ["https://feeds.bbci.co.uk/news/business/rss.xml", "https://feeds.bbci.co.uk/news/technology/rss.xml"]
+  publisher: "BBC News"
+  require_entity: true   # 감시 기업 이름이 잡힌 글만(포커스 관문이 열려 있어 생활·영국 경제 기사를 거른다)
+  endpoint_doc: "https://www.bbc.co.uk/news/10628494"
+  auth: none
+  scope: [글로벌]
+  interval_min: 10
+  max_age_days: 2
+  run_on: local
+  language: en
+  doc_type: 기사
+  terms_note: "BBC 공식 RSS(제목·요약·링크만, 본문 저장 안 함). feeds.bbci.co.uk robots.txt는 /news/*rss.xml을 막지 않는다(2026-12-11 확인). 감시·포커스 종목이 잡힌 글만 gate.keep이 남긴다"
+  reliability_default: 2차
+  verified: true
+  enabled: true
+
+- id: src-uk-nao
+  name: 영국 감사원(National Audit Office) 공식 피드 — 정부 계약·조달·기술 사업 감사
+  category: L-정부
+  module: rss
+  method: rss
+  feed_urls: ["https://www.nao.org.uk/feed/?post_type=report", "https://www.nao.org.uk/press-releases/feed/"]   # 사이트 /feed/는 기관 소식뿐 — 보고서·보도자료 유형 피드(2026-12-11 확인: FDP 보고서 12/11 00:01 UTC, BBC보다 약 14시간 앞)
+  include_regex: "contract|procure|supplier|technology|digital|data|\\bAI\\b|artificial intelligence|cloud|software|IT system|defen[cs]e|nuclear|energy|grid|semiconductor|telecom|broadband|Palantir|Microsoft|Amazon|Google|Oracle|IBM|Fujitsu|BAE|Rolls-Royce|Capita|Serco"
+  endpoint_doc: "https://www.nao.org.uk/"
+  auth: none
+  scope: [글로벌]
+  interval_min: 30
+  max_age_days: 3
+  run_on: local
+  language: en
+  doc_type: 규제·정책
+  terms_note: "NAO 공식 Atom 피드. robots.txt 'User-agent: * Disallow:'(전부 허용, 2026-12-11 확인). 감사 보고서는 언론 보도보다 1차 — 상장사 정부 계약 비용·범위 변화의 원천(마스터 지시 2026-12-11 Palantir NHS 건)"
+  reliability_default: 1차
+  verified: true
+  enabled: true
+
 - id: src-wsj-main
   name: WSJ 주요 기사 — 종목·산업 관련 (Google News 색인, 섹션별)
   category: F-뉴스
