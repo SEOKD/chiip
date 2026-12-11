@@ -14,6 +14,6 @@ components:
 # 내러티브 렌즈(마스터 지시 2026-10-28 "알파 점수는 세미애널리시스의 내러티브 논리를 100% 답습"): knowledge/narratives/lens_semianalysis.md
 # L1 바텀업 공급망 숫자 · L2 결속 병목과 이동 · L3 TCO 승자 · L4 서류·물건 검증 · L5 통념을 숫자로 반박 · L6 코디자인(모델→HW TAM) · L7 경제성·자금 회의
 # + 크라우딩: SA가 이미 공개적으로 민 논지는 gap −1. 판단 이유(reason)에 'SA L2:' 처럼 적용한 원리를 붙인다. 공개 자료만(유료 본문 금지)
-lens: semianalysis
+lens: ib_composite   # 2026-12-11 마스터 지시: 글로벌 IB 하우스 + SemiAnalysis 종합 모델(knowledge/narratives/lens_ib_composite.md, 이유에 IB1~IB5). 옛 판단의 SA L1~L7은 그대로 둔다
 stale_days: 14          # 점수가 이보다 오래되면 '미산정'으로 본다
 fail_closed: true       # 점수가 없거나 오래된 종목의 실적 일정은 보내지 않는다(정보 과잉 방지 — 마스터 지시). 메시지에 미산정 건수만 표시

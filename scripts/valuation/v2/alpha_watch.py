@@ -304,7 +304,8 @@ JUDG = ROOT / "knowledge" / "models" / "alpha" / "judgments"
 COMP_KO = {"upside": "상방 여지", "gap": "기대 괴리", "bottleneck": "병목 노출", "asymmetry": "비대칭", "attention": "관심 급증", "edge_struct": "구조적 우위"}
 # 판단 이유·근거 문구 → 원인 분류(처음 맞는 것). 마스터 지시 2026-11-15 — 컨센서스·IB 커버리지·실적·보도자료·모델 변화를 밝힌다
 CAUSES = [("Fiscal.ai 컨센서스·주가 스냅숏 갱신", r"규칙 보조|snapshots/\S*fiscal"),
-          ("판단 틀 변경(SemiAnalysis 렌즈)", r"SA L\d"),
+          ("판단 틀 변경(IB 종합 렌즈)", r"\bIB\d"),   # 2026-12-11 마스터 지시 — 글로벌 IB 하우스·SA 종합
+          ("판단 틀 변경(SemiAnalysis 렌즈, 2026-12-11 이전)", r"SA L\d"),
           ("IB 커버리지", r"목표가 (상향|하향|변경)|커버리지 개시|분석 개시|Overweight|Neutral 개시|Outperform|Underweight|ib_actions"),
           ("실적", r"8-K|EX-99|10-Q|가이던스|어닝콜|EPS 서프라이즈|분기 실적"),
           ("보도자료", r"보도자료|Business Wire|PR Newswire|GlobeNewswire"),
