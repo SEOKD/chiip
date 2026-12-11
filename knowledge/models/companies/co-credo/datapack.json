@@ -2,7 +2,7 @@
  "id": "co-credo",
  "name": "Credo",
  "ticker": "CRDO",
- "as_of": "2026-12-05",
+ "as_of": "2026-12-11",
  "unit": "B$",
  "quarters_hist": {
   "source": "Fiscal.ai company_financials_standardized(~2026-08-01) + 2Q FY27 8-K EX-99.1 손익(2026-10-31, Fiscal.ai 주간 한도로 SEC 원문)",
@@ -2075,16 +2075,16 @@
    ]
   },
   "ratings": {
-   "strong_buy": 16,
+   "strong_buy": 15,
    "buy": 1,
-   "hold": 2,
+   "hold": 1,
    "sell": 0,
-   "strong_sell": 0,
-   "as_of": "2026-11-25",
-   "source": "fiscal(company_analyst_ratings, Zacks) 11/25 — 2Q 실적 전 분포. 12/4 yfinance는 22명 중 매수 21·중립 1(Strong Buy 구분 없음), 목표가 평균 $214.34($125~310)",
-   "target_mean": 214.34,
-   "target_high": 310,
-   "target_low": 125
+   "strong_sell": 1,
+   "as_of": "2026-12-10",
+   "source": "fiscal(company_analyst_ratings, Zacks) — 의견 분포 12/7, 목표가 12/10(17명). 12/5 판은 11/25 분포(16·1·2·0·0)와 yfinance 목표가 평균 $214.34",
+   "target_mean": 195.23,
+   "target_high": 300,
+   "target_low": 87
   },
   "rev": {
    "FY2027": 2.503,
@@ -2153,8 +2153,8 @@
   "target_high": 310,
   "price_window": {
    "from": 226.19,
-   "to": 102.25,
-   "note": "1Q FY27 콜 전날 8/31 종가 → 12/4 종가. 분기 EPS 추정 이력은 11/17까지다 — 2Q 콜(12/1) 뒤 분기별 추정은 원천 한도로 미확인"
+   "to": 86.78,
+   "note": "1Q FY27 콜 전날 8/31 종가 → 12/10 종가. 분기 EPS 추정 이력은 11/17까지다 — 2Q 콜(12/1) 뒤 분기별 추정은 원천 한도로 미확인"
   },
   "revisions": {
    "from_date": "2026-08-31",
@@ -2194,7 +2194,7 @@
     }
    ]
   },
-  "note": "12/5 갱신 — Fiscal.ai 주간 한도로 대체 원천. 연간 매출·EPS = AlphaVantage(12/5 조회, 실적 발표 전 마지막 갱신): FY27 매출 $2.503B(19명, $2.47~2.58B)·EPS $6.31(20명, $5.98~6.64), FY28 매출 $3.879B($3.59~4.41B)·EPS $9.71($8.69~11.31). 발표 뒤 yfinance FY28 EPS $9.92, 목표가 평균 $214.34(22명, $125~310). FY29와 영업이익률은 Fiscal 12/1 값(발표 전). 3Q FY27 분기 = 회사 가이던스 중간값 $650M, EPS $1.61은 발표 전 컨센서스(가이던스 내포 약 $1.67 — 계산: 매출 $650M × 66% − 영업비용 $102.5M + 이자수익 약 $7.5M, 2억 주). 분기는 calendar 표기(2027Q1 = 1/30 마감 3Q FY27). 12/1 Fiscal 추정(FY27 $2.579B·FY28 $4.0B·3Q $730M)은 3Q 가이던스 $650M과 맞지 않아 쓰지 않는다. Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+  "note": "12/5 갱신 — Fiscal.ai 주간 한도로 대체 원천. 연간 매출·EPS = AlphaVantage(12/5 조회, 실적 발표 전 마지막 갱신): FY27 매출 $2.503B(19명, $2.47~2.58B)·EPS $6.31(20명, $5.98~6.64), FY28 매출 $3.879B($3.59~4.41B)·EPS $9.71($8.69~11.31). 발표 뒤 yfinance FY28 EPS $9.92, 목표가 평균 $214.34(22명, $125~310). FY29와 영업이익률은 Fiscal 12/1 값(발표 전). 3Q FY27 분기 = 회사 가이던스 중간값 $650M, EPS $1.61은 발표 전 컨센서스(가이던스 내포 약 $1.67 — 계산: 매출 $650M × 66% − 영업비용 $102.5M + 이자수익 약 $7.5M, 2억 주). 분기는 calendar 표기(2027Q1 = 1/30 마감 3Q FY27). 12/1 Fiscal 추정(FY27 $2.579B·FY28 $4.0B·3Q $730M)은 3Q 가이던스 $650M과 맞지 않아 쓰지 않는다. Data provided by Zacks Investment Research, Inc., www.zacksdata.com · 12/11: AlphaVantage FY27 EPS $6.33(19명, 7일 전 $6.31)·FY28 $9.92(20명, 7일 전 $9.71), 3Q FY27 $1.61·4Q FY27 $2.16(17명) — 발표 뒤 추정은 내려가지 않았다",
   "rev_range_note": "FY2027 범위는 가이던스(rev0)와 같은 해라 뺐다 — 1년차 범위는 FY2028 $3.59~4.41B",
   "revision_breadth": {
    "as_of": "2026-12-01",
@@ -3580,15 +3580,15 @@
   }
  },
  "multiples_now": {
-  "pe_fwd": 12.32,
-  "ev_ebitda_fwd": 15.17,
-  "pe_fwd2": 9.78,
-  "ev_ebitda_fwd2": 11.92,
-  "pe_fwd3": 7.26,
-  "ev_ebitda_fwd3": 8.52
+  "pe_fwd": 10.46,
+  "ev_ebitda_fwd": 12.77,
+  "pe_fwd2": 8.3,
+  "ev_ebitda_fwd2": 10.03,
+  "pe_fwd3": 6.16,
+  "ev_ebitda_fwd3": 7.17
  },
  "forward": {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-10",
   "ntm": {
    "eps": 8.3,
    "ebitda": 1680000000,
@@ -3925,12 +3925,12 @@
  "main_metric": "eps",
  "main_metric_why": "회사가 조정(Non-GAAP) 이익률·순이익으로 실적을 설명하고 감가상각이 선행 EBITDA의 5% 안팎이라 P/E가 기준이다",
  "profile": {
-  "price": 102.25,
+  "price": 86.78,
   "shares_basic": 0.188862,
   "shares_date": "2026-10-31",
   "cash": 0.8726,
   "debt": 0.0194,
-  "source": "가격 = 12/4 종가(Easyconomics·yfinance 실측 일봉 — TradingView 일일 한도). 주식 = 2Q FY27 10-Q 자본변동표 10/31 발행 주식 188,862천 주(표지 11/24 189,091,968주). 현금 = 현금 $548.9M + 단기투자 $323.7M. 차입 없음 — 비유동 운용 리스 $19.4M만 차입으로 둔다"
+  "source": "가격 = 12/10 종가(TradingView 실측 일봉 760개, 12/11 22:25 KST 조회). 주식 = 2Q FY27 10-Q 자본변동표 10/31 발행 주식 188,862천 주(표지 11/24 189,091,968주). 현금 = 현금 $548.9M + 단기투자 $323.7M. 차입 없음 — 비유동 운용 리스 $19.4M만 차입으로 둔다"
  },
  "dilution": {
   "potential_total": 0.012,
@@ -3956,7 +3956,7 @@
  "sbc_pct_rev": 0.157,
  "sbc_why": "조정 이익률은 SBC를 뺀 값이다. TTM SBC $235.2M ÷ 매출 $1.591B = 14.8%를 다시 차감한다(1Q FY27 단독 18.4%)",
  "peers_basis": "ttm",
- "peers_source": "Fiscal.ai 표준 재무제표(최근 4개 분기)·calculated_market_cap·Forward 배수(11/3~4). 동종 = 고속 연결·광 부품 6곳(Astera Labs·Marvell·Broadcom·Coherent·Lumentum·MACOM) · 12/5: Fiscal.ai 주간 한도로 동종 선행 배수는 11/30 Fiscal 값에 11/30 → 12/4 종가 변화율을 곱한 환산값(대체 원천, Marvell은 시가총액 변화율 근사 — 12/1 실적 뒤 추정 변경 미반영). 시가총액은 yfinance 12/4",
+ "peers_source": "Fiscal.ai 표준 재무제표(최근 4개 분기)·calculated_market_cap·Forward 배수(11/3~4). 동종 = 고속 연결·광 부품 6곳(Astera Labs·Marvell·Broadcom·Coherent·Lumentum·MACOM) · 12/11: 동종 Fwd 1Y P/E·EV/EBITDA는 Fiscal.ai company_ratios 최신값(12/10 종가 기준), Fwd 2Y·3Y는 1Y 변화율로 환산, 시가총액은 12/4 → 12/11 Fiscal 최신 가격 변화율로 환산. 대상(Credo) 배수는 12/5 판 다음 4개 분기 EPS $8.30을 그대로 두고 가격만 12/10 종가로 바꿔 계산(Fiscal 자체 Forward 10.9배는 자체 추정 $7.95 기준 — AlphaVantage 12/11 FY28 EPS $9.92(20명, 7일 전 $9.71)로 컨센서스가 내려가지 않아 $8.30 유지)",
  "multiple_view": {
   "adj": -0.1,
   "why": "2Q에 최종 고객 한 곳이 매출의 51%가 됐고(직전 분기 1위 33%), 그 고객을 뺀 매출은 전 분기보다 약 24% 줄었다(계산). PO 판매라 발주를 쉽게 바꿀 수 있다. 12/1 판단 조정 −5%(상위 4곳 84%)에서 집중이 더 심해져 −10%로 둔다 — 이익률·규모는 펀더멘털 단계가 이미 재므로 넣지 않았다"
@@ -4237,7 +4237,7 @@
    "key": "NASDAQ_ALAB",
    "rev": 1.5562,
    "ebit_margin": 0.2552,
-   "mcap": 35.206,
+   "mcap": 31.775,
    "pb": 19.0,
    "debt": 0.0,
    "cash": 1.3782,
@@ -4245,12 +4245,12 @@
    "growth": 1.152,
    "goodwill": 0.0916,
    "intangibles": 0.0,
-   "pe_fwd": 28.54,
-   "ev_ebitda_fwd": 29.47,
-   "pe_fwd2": 24.82,
-   "ev_ebitda_fwd2": 24.83,
-   "pe_fwd3": 19.28,
-   "ev_ebitda_fwd3": 18.72,
+   "pe_fwd": 25.77,
+   "ev_ebitda_fwd": 26.39,
+   "pe_fwd2": 22.41,
+   "ev_ebitda_fwd2": 22.23,
+   "pe_fwd3": 17.41,
+   "ev_ebitda_fwd3": 16.76,
    "ntm_ebit_margin": 0.4419,
    "ntm_growth": 1.127,
    "hist_q": [
@@ -4282,7 +4282,7 @@
    "key": "NASDAQ_MRVL",
    "rev": 9.4503,
    "ebit_margin": 0.1652,
-   "mcap": 136.716,
+   "mcap": 131.325,
    "pb": 7.99,
    "debt": 4.9629,
    "cash": 3.9328,
@@ -4290,12 +4290,12 @@
    "growth": 0.306,
    "goodwill": 13.8739,
    "intangibles": 2.3466,
-   "pe_fwd": 22.91,
-   "ev_ebitda_fwd": 22.92,
-   "pe_fwd2": 14.33,
-   "ev_ebitda_fwd2": 14.29,
-   "pe_fwd3": 9.66,
-   "ev_ebitda_fwd3": 9.63,
+   "pe_fwd": 18.53,
+   "ev_ebitda_fwd": 17.94,
+   "pe_fwd2": 11.59,
+   "ev_ebitda_fwd2": 11.19,
+   "pe_fwd3": 7.81,
+   "ev_ebitda_fwd3": 7.54,
    "ntm_ebit_margin": 0.3925,
    "ntm_growth": 0.6659,
    "hist_q": [
@@ -4327,7 +4327,7 @@
    "key": "NASDAQ_AVGO",
    "rev": 89.104,
    "ebit_margin": 0.4805,
-   "mcap": 1514.1,
+   "mcap": 1560.738,
    "pb": 15.65,
    "debt": 59.419,
    "cash": 23.975,
@@ -4335,12 +4335,12 @@
    "growth": 0.487,
    "goodwill": 97.801,
    "intangibles": 26.325,
-   "pe_fwd": 18.23,
-   "ev_ebitda_fwd": 16.15,
-   "pe_fwd2": 11.47,
-   "ev_ebitda_fwd2": 10.22,
-   "pe_fwd3": 7.43,
-   "ev_ebitda_fwd3": 6.64,
+   "pe_fwd": 16.55,
+   "ev_ebitda_fwd": 14.52,
+   "pe_fwd2": 10.41,
+   "ev_ebitda_fwd2": 9.19,
+   "pe_fwd3": 6.75,
+   "ev_ebitda_fwd3": 5.97,
    "ntm_ebit_margin": 0.6613,
    "ntm_growth": 0.7656,
    "hist_q": [
@@ -4372,7 +4372,7 @@
    "key": "NYSE_COHR",
    "rev": 7.1182,
    "ebit_margin": 0.1261,
-   "mcap": 48.117,
+   "mcap": 47.28,
    "pb": 3.61,
    "debt": 3.4691,
    "cash": 1.987,
@@ -4380,12 +4380,12 @@
    "growth": 0.225,
    "goodwill": 4.3756,
    "intangibles": 2.8845,
-   "pe_fwd": 20.88,
-   "ev_ebitda_fwd": 17.1,
-   "pe_fwd2": 14.61,
-   "ev_ebitda_fwd2": 11.98,
-   "pe_fwd3": 11.28,
-   "ev_ebitda_fwd3": 9.31,
+   "pe_fwd": 20.52,
+   "ev_ebitda_fwd": 16.81,
+   "pe_fwd2": 14.36,
+   "ev_ebitda_fwd2": 11.78,
+   "pe_fwd3": 11.09,
+   "ev_ebitda_fwd3": 9.15,
    "ntm_ebit_margin": 0.2632,
    "ntm_growth": 0.5214,
    "hist_q": [
@@ -4417,7 +4417,7 @@
    "key": "NASDAQ_LITE",
    "rev": 3.7428,
    "ebit_margin": 0.2346,
-   "mcap": 52.404,
+   "mcap": 50.234,
    "pb": 12.78,
    "debt": 1.4164,
    "cash": 1.9796,
@@ -4425,12 +4425,12 @@
    "growth": 1.032,
    "goodwill": 1.0699,
    "intangibles": 0.2941,
-   "pe_fwd": 18.14,
-   "ev_ebitda_fwd": 15.6,
-   "pe_fwd2": 13.72,
-   "ev_ebitda_fwd2": 11.59,
-   "pe_fwd3": 10.59,
-   "ev_ebitda_fwd3": 9.02,
+   "pe_fwd": 17.03,
+   "ev_ebitda_fwd": 14.75,
+   "pe_fwd2": 12.88,
+   "ev_ebitda_fwd2": 10.96,
+   "pe_fwd3": 9.94,
+   "ev_ebitda_fwd3": 8.53,
    "ntm_ebit_margin": 0.4952,
    "ntm_growth": 1.179,
    "hist_q": [
@@ -4462,7 +4462,7 @@
    "key": "NASDAQ_MTSI",
    "rev": 1.164,
    "ebit_margin": 0.1811,
-   "mcap": 17.381,
+   "mcap": 16.89,
    "pb": 11.5,
    "debt": 0.407,
    "cash": 0.663,
@@ -4470,12 +4470,12 @@
    "growth": 0.284,
    "goodwill": 0.3354,
    "intangibles": 0.0615,
-   "pe_fwd": 22.82,
-   "ev_ebitda_fwd": 22.39,
-   "pe_fwd2": 17.15,
-   "ev_ebitda_fwd2": 16.0,
-   "pe_fwd3": 14.6,
-   "ev_ebitda_fwd3": 12.9,
+   "pe_fwd": 22.17,
+   "ev_ebitda_fwd": 21.74,
+   "pe_fwd2": 16.66,
+   "ev_ebitda_fwd2": 15.54,
+   "pe_fwd3": 14.18,
+   "ev_ebitda_fwd3": 12.53,
    "ntm_ebit_margin": 0.4128,
    "ntm_growth": 0.4869,
    "hist_q": [
@@ -5370,6 +5370,16 @@
    "date": "2026-12-04",
    "tag": "−10.0% — 기술주 동반 약세(ALAB −7.4%·AVGO −7.8%·COHR −9.5%)",
    "kind": "sector"
+  },
+  {
+   "date": "2026-12-07",
+   "tag": "−7.1% — 회사 공시 없음, AI 연결주 동반 약세(원인 미확인)",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "−7.9%(종가 $86.78) — 회사 공시 없음, 원인 미확인",
+   "kind": "sector"
   }
  ],
  "revision_events": [
@@ -5420,17 +5430,17 @@
   }
  ],
  "raw": {
-  "retrieved_at": "2026-12-05T13:30:00+09:00",
+  "retrieved_at": "2026-12-11T22:30:00+09:00",
   "fiscal_profile": {
    "companyKey": "NASDAQ_CRDO",
-   "price": 102.25,
-   "market_cap": 19.3347,
+   "price": 86.78,
+   "market_cap": 16.4094,
    "total_cash": 0.8726,
    "total_debt": 0.0194,
    "shares_outstanding": 0.189092,
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-10",
    "balance_date": "2026-10-31",
-   "note": "대체 원천 — Fiscal.ai 주간 한도(12/5)로 Easyconomics company_profile(yfinance): 12/4 종가 $102.25, 시가총액 $19.33B = 종가 × 10-Q 표지 189,091,968주(11/24). 현금·단기투자와 비유동 운용 리스 $19.4M은 2Q FY27 8-K 재무상태표(10/31). 차입 없음"
+   "note": "12/11 갱신 — 가격 = TradingView 12/10 종가 $86.78, 시가총액 $16.41B = 종가 × 10-Q 표지 189,091,968주(11/24). 현금·단기투자와 비유동 운용 리스 $19.4M은 2Q FY27 8-K 재무상태표(10/31). 차입 없음. 12/5 판은 Easyconomics company_profile(yfinance) 12/4 종가 $102.25"
   },
   "quarters_gaap": {
    "rev": {
@@ -5543,26 +5553,26 @@
   "as_of": "2026-12-05",
   "stage": "과밀",
   "crowding": "높음",
-  "summary": "AI 클러스터의 구리 연결(AEC)을 사실상 처음 만든 팹리스가 광과 메모리 연결까지 넓힌다는 이야기다. 주가는 6/22 종가 $302.52에서 12/4 $102.25로 −66%다. 같은 기간 이익 추정은 올랐다 — FY27 EPS 컨센서스는 $5.24(6/8)에서 $6.31로 +20%다. 이익이 아니라 배수가 줄었다. Fwd 1Y P/E는 6월 말 45배에서 12.3배다",
+  "summary": "AI 클러스터의 구리 연결(AEC)을 사실상 처음 만든 팹리스가 광과 메모리 연결까지 넓힌다는 이야기다. 주가는 6/22 종가 $302.52에서 12/10 $86.78로 −71%다. 같은 기간 이익 추정은 올랐다 — FY27 EPS 컨센서스는 $5.24(6/8)에서 $6.33으로 +21%다. 이익이 아니라 배수가 줄었다. Fwd 1Y P/E는 6월 말 45배에서 10.5배다",
   "layers": {
    "sell_side": {
     "metrics": [
      [
       "의견 분포",
-      "매수 21 · 중립 1 · 매도 0(12/4, 22명)",
+      "Strong Buy 15 · Buy 1 · Neutral 1 · Strong Sell 1(12/7, 18명)",
       "실적 전 11/25에는 19명 중 Strong Buy 16 · Buy 1 · Neutral 2",
-      "12/4"
+      "12/7"
      ],
      [
       "목표가 평균",
-      "$214.3(범위 $125~310)",
-      "현재가 대비 +110%",
-      "12/4"
+      "$195.23(17명, 12/10)",
+      "현재가 대비 +125%",
+      "12/10"
      ],
      [
       "목표가 평균 변화",
-      "$261.4(11/25) → $214.3(12/4)",
-      "실적 뒤 −18%",
+      "$261.4(11/25) → $195.2(12/10)",
+      "실적 뒤 −25%",
       "컨센서스"
      ],
      [
@@ -5725,10 +5735,10 @@
    }
   ],
   "lead": {
-   "summary": "Credo는 AI 데이터센터에서 GPU·스위치를 잇는 능동형 구리 케이블(AEC)과 연결 칩을 설계하는 팹리스다. 2Q FY27 매출은 $540.2M으로 1년 전의 두 배였고 FY27 +85% 초과 가이던스를 지켰는데, 주가는 6월 고점 대비 −66%다. 시장이 깎는 것은 이익이 아니라 그 이익의 지속성이다 — 한 고객이 매출의 51%이고, 광 램프가 매출총이익률을 누르기 시작했다",
-   "value_story": "Fwd 1Y P/E 12.3배로 동종 6곳 중앙값 21.9배보다 약 44% 낮다. 다음 4개 분기 EPS 컨센서스는 $8.30이다. 배수를 다시 올릴 열쇠는 둘이다 — 1위 고객이 앞당긴 발주 뒤에도 AEC가 이어지는지, 그리고 ZF 광·OmniConnect가 집중을 풀어 주는지다. 둘 중 하나가 빠지면 4Q에 필요한 약 $800M(계산)이 흔들리고 이익 추정도 내려간다",
+   "summary": "Credo는 AI 데이터센터에서 GPU·스위치를 잇는 능동형 구리 케이블(AEC)과 연결 칩을 설계하는 팹리스다. 2Q FY27 매출은 $540.2M으로 1년 전의 두 배였고 FY27 +85% 초과 가이던스를 지켰는데, 주가는 6월 고점 대비 −71%다. 시장이 깎는 것은 이익이 아니라 그 이익의 지속성이다 — 한 고객이 매출의 51%이고, 광 램프가 매출총이익률을 누르기 시작했다",
+   "value_story": "Fwd 1Y P/E 10.5배로 동종 6곳 중앙값 19.5배보다 약 46% 낮다. 다음 4개 분기 EPS 컨센서스는 $8.30이다. 배수를 다시 올릴 열쇠는 둘이다 — 1위 고객이 앞당긴 발주 뒤에도 AEC가 이어지는지, 그리고 ZF 광·OmniConnect가 집중을 풀어 주는지다. 둘 중 하나가 빠지면 4Q에 필요한 약 $800M(계산)이 흔들리고 이익 추정도 내려간다",
    "premium": {
-    "multiple": "Fwd 1Y P/E 12.3배, 동종 중앙값 21.9배보다 약 44% 낮다. Astera Labs(28.5배)·Marvell(22.9배)·MACOM(22.8배)·Coherent(20.9배)·Broadcom(18.2배)·Lumentum(18.1배) 모두보다 싸다. 자기 과거 3년 월말 범위(16.3~99.5배)의 바닥 아래다. 동종 배수는 11/30 값에 주가 변화율을 곱한 환산값이다",
+    "multiple": "Fwd 1Y P/E 10.5배, 동종 중앙값 19.5배보다 약 46% 낮다. Astera Labs(25.8배)·MACOM(22.2배)·Coherent(20.5배)·Marvell(18.5배)·Lumentum(17.0배)·Broadcom(16.6배) 모두보다 싸다. 자기 과거 3년 월말 범위(16.3~99.5배)의 바닥 아래다. 동종 배수는 12/10 종가 기준 최신값이다",
     "eps": "FY27 EPS 컨센서스는 6/8 $5.24 → $6.31(+20%), FY28은 $7.36 → $9.71(+32%)이다. 2Q 실적 뒤 FY28 EPS는 $9.92까지 올라온 값도 있다(원천이 달라 방향만 본다). 2Q 콜 뒤 분기별 수정은 확인하지 못했다"
    },
    "why_excited": "2024년 말 $20대에서 2026년 6월 $302까지 올랐다. AEC가 AI 클러스터의 기본 연결이 되며 8개 분기 연속 세 자릿수 성장을 냈고, DustPhotonics 인수로 '구리부터 광까지'라는 이야기가 붙었다. 식은 이유는 네 가지다 — 9/1 실적의 매출 상회 폭이 작아 다음 날 −20%, 10~11월 AI 설비투자 축소 우려에 따른 업종 매도, 11/2 Marvell의 Lumentum 인수 보도, 그리고 12/1 실적에서 드러난 한 고객 51% 집중과 매출총이익률 가이던스 하향이다",
@@ -5859,9 +5869,9 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "thesis": "다음 4개 분기 EPS $8.30에 Fwd 1Y P/E 12.3배다. 동종 중앙값의 절반 가까이고 자기 3년 범위 바닥 아래다",
+    "thesis": "다음 4개 분기 EPS $8.30에 Fwd 1Y P/E 10.5배다. 동종 중앙값의 절반 남짓이고 자기 3년 범위 바닥 아래다",
     "evidence": [
-     "Fwd 1Y P/E 12.3배 vs 동종 중앙값 21.9배",
+     "Fwd 1Y P/E 10.5배 vs 동종 중앙값 19.5배",
      "FY27 +85% 초과 유지, 2Q 조정 영업이익률 48.6%",
      "OmniConnect FY28 연환산 $1B 목표"
     ],
@@ -5883,7 +5893,7 @@
     "evidence": [
      "1위 고객을 뺀 매출 전 분기 대비 약 −24%(계산)",
      "4Q 필요 매출 약 $800M(계산)",
-     "목표주가 $112, 업사이드 +10%"
+     "Fwd 1Y P/E 10.5배 — 동종 최저 16.6배 아래지만 1위 고객 몫이 51%"
     ],
     "falsifier": "3Q 10-Q에서 1위 고객 외 매출이 전 분기보다 늘어난다"
    },
@@ -5914,7 +5924,7 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "EPS $8.30에 12.3배다. 동종 중앙값 21.9배면 $181, 동종 최저 18.1배만 줘도 $150이다"
+      "text": "EPS $8.30에 10.5배다. 동종 중앙값 19.5배면 $162, 동종 최저 16.6배만 줘도 $138이다"
      },
      {
       "seat": "Buy",
@@ -5985,7 +5995,7 @@
      {
       "seat": "Sell",
       "to": "Strong Buy",
-      "text": "동종 최저인 Lumentum·Broadcom은 한 고객이 절반이 아니다. 같은 잣대로 12배를 싸다고 할 수 없다"
+      "text": "동종 최저인 Lumentum·Broadcom은 한 고객이 절반이 아니다. 같은 잣대로 10.5배를 싸다고 할 수 없다"
      },
      {
       "seat": "Strong Sell",
@@ -5999,42 +6009,41 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "배수 바닥 논리는 남는다. 한 고객 51%를 인정해 한 단계 내린다",
+      "text": "배수 바닥 논리는 더 강해졌다 — 12/5 뒤 회사 공시 없이 15% 더 빠졌다. 다만 한 고객 51%를 인정해 한 단계 내린다",
       "moved": "Buy"
      },
      {
       "seat": "Buy",
-      "text": "목표주가 $112는 현재가보다 10% 높을 뿐이다. 4Q 가이던스 확인 전까지 가운데로 옮긴다",
-      "moved": "Neutral"
+      "text": "12/5엔 업사이드가 10%라 가운데로 옮겼지만, 추정은 그대로인데 가격만 15% 내려 같은 위험에 더 큰 보상이다. Buy에 남는다"
      },
      {
       "seat": "Neutral",
-      "text": "3월 4Q 가이던스와 10-Q 고객 표 전까지 가운데에 둔다"
+      "text": "3월 4Q 가이던스와 10-Q 고객 표 전까지 가운데에 둔다. 가격이 내려간 것은 고객 문제를 풀지 않는다"
      },
      {
       "seat": "Sell",
-      "text": "이익률과 2위 고객 감소는 남지만 3Q 가이던스가 +20%이고 배수가 동종 최저 아래라 한 단계 올린다",
+      "text": "이익률과 2위 고객 감소는 남지만 추정이 내려가지 않았고 배수가 동종 최저보다 35% 넘게 낮아 한 단계 올린다",
       "moved": "Neutral"
      },
      {
       "seat": "Strong Sell",
-      "text": "집중은 더 심해졌다. Sell 쪽에 남는다",
+      "text": "집중은 여전하다. Sell 쪽에 남는다",
       "moved": "Sell"
      }
     ]
    }
   ],
   "final": {
-   "rating": "Neutral",
+   "rating": "Buy",
    "votes": {
     "Strong Buy": "Buy",
-    "Buy": "Neutral",
+    "Buy": "Buy",
     "Neutral": "Neutral",
     "Sell": "Neutral",
     "Strong Sell": "Sell"
    },
-   "reason": "배수가 동종의 절반이라는 반박은 살아남았지만, 그 이익의 절반이 한 고객의 앞당긴 주문에서 나왔다는 반박도 살아남았다. 3Q 가이던스 +20%가 약세 쪽을 막고, 4Q 약 $800M과 1위 고객 뒤 발주가 확인 전이라 강세 쪽도 막힌다. 규칙 등급(Neutral)에서 옮길 근거가 부족하다",
-   "dissent": "Strong Buy 자리: FY28 EPS 컨센서스 $9.71에 동종 최저 18배만 줘도 $175다. 3월 콜이 4Q를 확인하면 배수와 이익이 함께 오른다"
+   "reason": "12/5 판(Neutral)과 달라진 것은 가격이다 — 회사 공시 없이 −15%였고 컨센서스 EPS는 내려가지 않았다(FY28 $9.71 → $9.92). 같은 고객 위험에 보상이 커졌다는 반박이 살아남았다. 그러나 1위 고객 51%와 4Q 약 $800M은 3월 전에 확인되지 않아 Strong Buy 쪽 근거는 부족하다. 규칙 등급(Buy)에서 옮기지 않는다",
+   "dissent": "Strong Sell 자리: 조정 EPS에서 빠진 주식 보상이 매출의 18.9%이고 GAAP 영업이익률은 26.7%다. 한 고객이 발주를 줄이면 이익과 배수가 함께 내려간다"
   }
  },
  "overrides": {
@@ -6165,7 +6174,7 @@
     "ppe_gross": 247.483
    }
   ],
-  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기). 3Q26·4Q26 분기 감가 표 값은 인수 무형자산 상각($11.6M·$14.55M)을 뺀 유형 몫이고, 추정 모형에는 상각을 더해 넣은 뒤 최신 분기 상각 $14.6M을 앞으로 적용했다",
   "roic": {
    "periods": [
     "TTM 4Q26",
@@ -6180,8 +6189,8 @@
     199.52
    ],
    "acq_amort": [
-    0.4,
-    0.0
+    26.4,
+    0.4
    ],
    "tax_rate": 0.12,
    "lease_liab": [
@@ -6234,7 +6243,7 @@
     "cogs": 22.283,
     "capex": 6.89,
     "da": 2.3,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 43.168,
      "inv": 50.315,
@@ -6258,7 +6267,7 @@
     "cogs": 13.503,
     "capex": 3.898,
     "da": 2.981,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 49.541,
      "inv": 46.023,
@@ -6282,7 +6291,7 @@
     "cogs": 14.305,
     "capex": 5.312,
     "da": 2.95,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 27.967,
      "inv": 40.793,
@@ -6306,7 +6315,7 @@
     "cogs": 17.918,
     "capex": 2.045,
     "da": 3.7,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 32.723,
      "inv": 35.761,
@@ -6330,7 +6339,7 @@
     "cogs": 20.5,
     "capex": 5.1,
     "da": 3.4,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 44.76,
      "inv": 31.507,
@@ -6354,7 +6363,7 @@
     "cogs": 20.816,
     "capex": 3.195,
     "da": 3.686,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 59.662,
      "inv": 25.907,
@@ -6378,7 +6387,7 @@
     "cogs": 22.431,
     "capex": 5.863,
     "da": 4.233,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 71.859,
      "inv": 31.557,
@@ -6402,7 +6411,7 @@
     "cogs": 26.522,
     "capex": 21.948,
     "da": 5.0,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 81.776,
      "inv": 36.313,
@@ -6426,7 +6435,7 @@
     "cogs": 49.076,
     "capex": 4.595,
     "da": 5.1,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 157.133,
      "inv": 53.231,
@@ -6450,7 +6459,7 @@
     "cogs": 55.837,
     "capex": 3.655,
     "da": 7.657,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 162.144,
      "inv": 90.029,
@@ -6522,7 +6531,7 @@
     "cogs": 128.144,
     "capex": 26.514,
     "da": 6.7,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 243.213,
      "inv": 207.958,
@@ -6546,7 +6555,7 @@
     "cogs": 138.936,
     "capex": 4.773,
     "da": 15.854,
-    "amort": null,
+    "amort": 0.1,
     "bal": {
      "ar": 233.377,
      "inv": 250.831,
@@ -6569,7 +6578,7 @@
     "ebit": 120.7,
     "cogs": 169.923,
     "capex": 7.282,
-    "da": 8.606,
+    "da": 20.206,
     "amort": 11.6,
     "bal": {
      "ar": 288.798,
@@ -6593,7 +6602,7 @@
     "ebit": 144.082,
     "cogs": 195.171,
     "capex": 30.902,
-    "da": 11.3,
+    "da": 25.9,
     "amort": 14.6,
     "bal": {
      "ar": 385.877,
@@ -6681,7 +6690,7 @@
  "people_pack": {
   "route": "sec",
   "cik": "1807794",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-11",
   "proxy": {
    "form": "DEF 14A",
    "date": "2026-08-25",
@@ -6693,7 +6702,7 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm"
   },
   "form4_12m": {
-   "filings": 109,
+   "filings": 107,
    "read": 40,
    "buy_n": 0,
    "buy_usd": 0,
@@ -6733,7 +6742,7 @@
    },
    "mispricing": {
     "verdict": "pass",
-    "why": "Fwd 1Y P/E 12.3배로 동종 6곳 중앙값 21.9배보다 낮고, 5년 3배에 필요한 연 24.6%는 컨센서스 이익 경로 안에 있다. 10배(연 58.5%)는 희소 사건이라 경로로 보지 않는다",
+    "why": "Fwd 1Y P/E 10.5배로 동종 6곳 중앙값 19.5배보다 낮고, 5년 3배에 필요한 연 24.6%는 컨센서스 이익 경로 안에 있다. 10배(연 58.5%)는 희소 사건이라 경로로 보지 않는다",
     "evidence": "knowledge/models/companies/co-credo/datapack.json (multiples_now·peers·consensus, 2026-12-04)"
    }
   },
@@ -6755,8 +6764,8 @@
   "points": [
    {
     "title": "이익은 올랐는데 배수는 동종의 절반",
-    "claim": "FY27 EPS 컨센서스는 6월 $5.24에서 $6.31로 올랐고 주가는 6/22 고점 대비 −66%다",
-    "evidence": "Fwd 1Y P/E 12.3배 vs 동종 6곳 중앙값 21.9배, 2Q 조정 영업이익률 48.6%",
+    "claim": "FY27 EPS 컨센서스는 6월 $5.24에서 $6.33으로 올랐고 주가는 6/22 고점 대비 −71%다",
+    "evidence": "Fwd 1Y P/E 10.5배 vs 동종 6곳 중앙값 19.5배, 2Q 조정 영업이익률 48.6%",
     "variant": "시장은 조정 이익을 깎아서 본다 — 한 고객 51%와 SBC(매출의 18.9%) 때문이다. 제 판단은 할인의 방향은 맞지만 44%는 1위 고객 발주가 한 분기 만에 꺾인다는 가정에 가깝다는 것이다",
     "proof": "3Q 매출 $645~655M 달성과 4Q 가이던스 약 $800M 이상(계산)",
     "source": "2Q FY27 실적 보도자료 8-K EX-99.1 https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm"
@@ -6812,7 +6821,7 @@
     "status": "완료",
     "kind": "소멸",
     "event": "2Q FY27 실적 — 매출·EPS 상회, 매출총이익률 가이던스 하향·한 고객 51%",
-    "reaction": "다음 날 −3.4%, 12/4까지 −12.6%"
+    "reaction": "다음 날 −3.4%, 12/4까지 −12.6%, 12/10까지 −25.8%"
    },
    {
     "date": "2026-12-04",
