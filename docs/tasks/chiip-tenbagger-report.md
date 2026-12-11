@@ -10,6 +10,14 @@
 
 ## 지시문
 
+**회차 흐름 = 20종목 발굴 → 2종목 리포트(2026-12-11 마스터 지시 "Analysis 태스크 한 번 가동할 때 20개의 종목을 발굴하고 그 중 알파 점수와 업사이드 %가 가장 높으면서 구매등급이 Buy 이상인 종목을 두 개 정해 리포트를 써라. 두 개 종목 가운데 하나 이상은 반드시 신규 종목이어야 한다. 발굴하는 20개 종목 가운데 신규 종목 비중이 80% 이상(16개 이상)이어야 한다") — 아래 단일 종목 `pick_report.py` 흐름보다 우선한다. 마스터 요청 대기열(`pick_report.py`가 '마스터 요청 대기열'을 내면)은 그 종목을 먼저 쓰고 나머지 자리를 이 흐름으로 채운다.**
+1. `py scripts/tenbagger/pick_report.py --slate` → 20종목(신규 = Analysis를 한 번도 안 쓴 종목 16개 이상, 기존은 알파 5.0 이상·지난 리포트 뒤 주가 ±15%만 최대 4개). `ok`가 false면 모자란 이유를 회차 보고에 적고 있는 후보로 진행한다. 결과는 `outputs/tenbagger/reports/slates/<오늘>.json`.
+2. 알파가 없는 종목은 `docs/tasks/chiip-valuation-queue.md` 2번 '알파 산정' 절차로 매기고(`judgments/<오늘>.csv` → `py scripts/alpha/score.py --finalize`) `--slate-set <id> alpha=<점수>`로 적는다.
+3. 알파 5.0 이상 종목만 사전 업사이드를 잰다 — TradingView `get_symbol_data`(또는 Easyconomics `company_profile`)의 애널리스트 평균 목표가 업사이드와 선정 ÷ 현재 배수 추정 중 낮은 값 → `--slate-set <id> upside=<소수> note=<근거>`. 5.0 미만은 업사이드를 재지 않는다.
+4. `py scripts/tenbagger/pick_report.py --choose` → 알파·업사이드 백분위 평균 순위의 상위 2종목(신규 1개 이상 보장). 각각 전체 리포트를 쓴다(`v2_to_report --merge`가 IB식 등급 Buy 미만이면 멈추고 14일 건너뜀으로 기록).
+5. 멈추면 `--choose`를 다시 돌려 다음 순위로 채운다(이미 `--done`한 종목·막힌 종목은 빠진다, 신규 1개 이상 조건 유지). 후보가 다 떨어지면 그 회차는 쓴 만큼만 보고한다 — 같은 종목 되풀이 금지.
+6. 회차 보고(텔레그램 1통): 20종목 명단(신규 표시·알파·사전 업사이드), 고른 2종목과 이유, 탈락 사유.
+
 **후보 소진 — 같은 종목 되풀이 금지(2026-12-08 마스터 지시 "왤케 한 번 다뤘던 종목만 리포트로 쓰나?" → "유입 넓혀"):** 알파 5.0 이상 126종목이 30일 작성·14일 건너뜀·관문으로 모두 빠져 '7일 지난 재작성'이 TTMI를 5번 썼다. 이제 재작성은 지난 리포트 가격 대비 종가가 ±15% 이상 움직였을 때만 한다(`pick_report.moved`). 그래도 후보가 없으면 `pick_report.py`가 `{"id": null, "action": "score_new", "ids": [...]}`를 낸다 — 이때 그 신규 발굴 종목들(최대 10개)에 `docs/tasks/chiip-valuation-queue.md` 2번 '알파 산정' 절차로 알파를 매기고(`knowledge/models/alpha/judgments/<오늘>.csv` → `py scripts/alpha/score.py --finalize`, 처리한 대기열 항목은 지운다) `pick_report.py`를 다시 돌린다. 5.0 이상이 나오면 그 종목으로 리포트를 쓰고, 없으면 그 회차는 쓰지 않는다(같은 종목 되풀이 금지). Valuation Queue는 한 회차 25종목 중 10자리를 신규 발굴 몫으로 비워 둔다(`alpha_watch.ordered`).
 
 **커넥터 사전 점검(맨 먼저, 2026-11-29 마스터 지시 — Fiscal.ai가 끊긴 채 Analysis 12·18시가 0건으로 지나감):** `mcp__ccd_connectors__session_connectors_status`로 Fiscal.ai·TradingView·Easyconomics 상태를 본다. `failed`면 `mcp__ccd_connectors__reconnect_session_connector`로 다시 붙이고 다음 턴에 상태를 다시 본다. `needs_auth`이거나 목록에 아예 없으면 고칠 수 없는 장애다 — 곧바로 `py radar/self_heal.py --report fiscal "needs_auth: 커넥터 목록에 없음 — <회차>"`(개인 텔레그램 즉시 1통, 하루 한 번)를 남기고, 그 커넥터가 꼭 필요한 일만 미루고 나머지(시세·자료 수집)는 그대로 한다.

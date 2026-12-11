@@ -17,7 +17,7 @@
 import csv
 import json
 import sys
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 import yaml
@@ -405,6 +405,140 @@ def pick(today=None):
     return {"id": None, "reason": f"후보 없음(알파 5.0 이상·업사이드 관문 통과 후보 소진 — 시장 전체 스크리너로)"}
 
 
+# ---------- 회차 슬레이트(마스터 지시 2026-12-11) ----------
+# "Analysis 태스크 한 번 가동할 때 20개의 종목을 발굴하고 그 중 알파 점수와 업사이드 %가 가장 높으면서 구매등급이 Buy 이상인 종목을 두 개 정해 리포트를 써라.
+#  두 개 종목 가운데 하나 이상은 반드시 신규 종목이어야 한다. 발굴하는 20개 종목 가운데 신규 종목 비중이 80% 이상(16개 이상)이어야 한다."
+# 신규 = Analysis 리포트를 한 번도 쓰지 않은 종목(log.csv 전체 id·티커에 없음).
+SLATE_N, SLATE_NEW_MIN, SLATE_PICK = 20, 16, 2
+SLATE_DIR = ROOT / "outputs" / "tenbagger" / "reports" / "slates"
+
+
+def _slate_path(today=None):
+    return SLATE_DIR / f"{(today or date.today()).isoformat()}.json"
+
+
+def slate_load(today=None):
+    p = _slate_path(today)
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
+def slate_save(s, today=None):
+    SLATE_DIR.mkdir(parents=True, exist_ok=True)
+    _slate_path(today).write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def build_slate(today=None):
+    """20종목(신규 16개 이상) — 신규: 리포트 없는 알파 5.0 이상 → Pulse P0·P1 미산정 → 신규 발굴 장부 미산정 → 발굴 원천·명부 순환.
+    기존(최대 4개): 알파 5.0 이상 리포트 종목 중 지난 리포트 뒤 주가 ±15%. 같은 날 앞 회차 슬레이트에 있던 종목은 다시 넣지 않는다"""
+    today = today or date.today()
+    uni = _universe()
+    ever = ever_reported()
+    prev = slate_load(today) or {"runs": []}
+    used = {c["id"] for r in prev["runs"] for c in r["cands"]}
+    skip = recent(today) | blocked_ids() | used
+    al = ROOT / "knowledge" / "models" / "alpha" / "latest.json"
+    d = json.loads(al.read_text(encoding="utf-8")) if al.exists() else {}
+    rows, th = d.get("rows") or {}, float(d.get("threshold", 5.0))
+    tk = lambda k: str((uni.get(k) or {}).get("ticker") or "")
+    try:
+        sys.path.insert(0, str(ROOT / "radar"))
+        import daily_new as dn
+        ticker_of = dn.ticker
+    except Exception:
+        dn, ticker_of = None, (lambda i: i)
+    seen_tk = set()
+
+    def ok(k):
+        t = ticker_of(k)
+        if k in skip or tk(k) in skip or t in seen_tk or kr_no_script(k, uni) or k.startswith("cn-"):   # 중국 본토 A주 제외(마스터 메모)
+            return False
+        seen_tk.add(t)
+        return True
+
+    def is_new(k):
+        return k not in ever and tk(k).upper() not in ever
+
+    new, old = [], []
+    hits = pulse_hits(today)
+    a = sorted(((k, v) for k, v in rows.items() if (v.get("total") or 0) >= th and is_new(k)), key=lambda kv: (-hits.get(kv[0], 0), -(kv[1].get("total") or 0)))
+    src = [(k, "신규 — 알파 %.1f, 첫 Analysis" % (v.get("total") or 0)) for k, v in a]
+    src += [(k, f"신규 — Pulse 최근 {PULSE_DAYS}일 P0·P1 {n}건, 알파 미산정") for k, n in sorted(hits.items(), key=lambda kn: -kn[1]) if k not in rows]
+    src += [(k, "신규 — 신규 발굴 장부, 알파 미산정") for k in new_unscored(today, 200)]
+    if dn:
+        src += [(i, f"신규 — {why}") for i, _, why in dn.candidates(today)]
+    for k, why in src:
+        if len(new) >= SLATE_N:
+            break
+        if is_new(k) and not (k in rows and (rows[k].get("total") or 0) < th) and ok(k):   # 이미 매겨 5.0 미만인 종목은 자리를 차지하지 않는다
+            new.append({"id": k, "ticker": tk(k) or None, "name": (rows.get(k) or {}).get("name") or (uni.get(k) or {}).get("name") or k, "new": True,
+                        "alpha": (rows.get(k) or {}).get("total"), "why": why})
+    soon = recent(today, REPEAT_MIN_DAYS) | low_upside(today, uni)
+    for k, v in sorted(rows.items(), key=lambda kv: -(kv[1].get("total") or 0)):
+        if len(old) >= SLATE_N - SLATE_NEW_MIN:
+            break
+        if (v.get("total") or 0) >= th and not is_new(k) and k not in soon and tk(k) not in soon and moved(k, tk(k)) and ok(k):
+            old.append({"id": k, "ticker": tk(k), "name": v.get("name") or k, "new": False, "alpha": v.get("total"),
+                        "why": f"기존 — 알파 {v.get('total')}, 지난 리포트 뒤 주가 {moved(k, tk(k)):+.0%}"})
+    cands = old + new[:SLATE_N - len(old)]
+    n_new = sum(c["new"] for c in cands)
+    run = {"at": datetime.now().isoformat(timespec="minutes"), "cands": cands, "n_new": n_new, "ok": len(cands) >= SLATE_N and n_new >= SLATE_NEW_MIN}
+    prev["runs"].append(run)
+    slate_save(prev, today)
+    return run
+
+
+def slate_set(eid, alpha=None, upside=None, note="", today=None):
+    """회차 슬레이트 종목에 알파·사전 업사이드(애널리스트 목표가 또는 선정 ÷ 현재 배수 추정)를 적는다"""
+    s = slate_load(today)
+    if not s or not s["runs"]:
+        raise SystemExit("오늘 슬레이트가 없다 — 먼저 --slate")
+    for c in s["runs"][-1]["cands"]:
+        if c["id"] == eid or (c.get("ticker") or "").upper() == eid.upper():
+            if alpha is not None:
+                c["alpha"] = float(alpha)
+            if upside is not None:
+                c["upside_est"] = float(upside)
+            if note:
+                c["note"] = note
+            slate_save(s, today)
+            return c
+    raise SystemExit(f"{eid}는 이번 회차 슬레이트에 없다")
+
+
+def _pct_rank(xs):
+    o = sorted(xs)
+    return [(o.index(x) + 0.5 * (o.count(x) - 1)) / max(len(o) - 1, 1) for x in xs]
+
+
+def slate_choose(today=None):
+    """알파 5.0 이상·사전 업사이드 0 초과 후보를 알파·업사이드 백분위 평균으로 순위 → 리포트 2종목(신규 1개 이상).
+    이미 쓰거나(--done) 막힌(--blocked — IB식 등급 Buy 미만 포함) 종목은 빼고 다음 순위로 채운다"""
+    s = slate_load(today)
+    if not s or not s["runs"]:
+        raise SystemExit("오늘 슬레이트가 없다 — 먼저 --slate")
+    run = s["runs"][-1]
+    gone = blocked_ids() | {r for r in recent(today or date.today(), 1)}
+    el = [c for c in run["cands"] if (c.get("alpha") or 0) >= 5.0 and (c.get("upside_est") or 0) > 0 and c["id"] not in gone]
+    wait = [c["id"] for c in run["cands"] if c.get("alpha") is None or c.get("upside_est") is None]
+    if not el:
+        return {"pick": [], "ranked": [], "unfilled": wait, "reason": "알파 5.0 이상·업사이드 양수 후보 없음" + (f" — 알파·업사이드 미기입 {len(wait)}종목" if wait else "")}
+    ra, ru = _pct_rank([c["alpha"] for c in el]), _pct_rank([c["upside_est"] for c in el])
+    for c, x, y in zip(el, ra, ru):
+        c["rank_score"] = round((x + y) / 2, 3)
+    el.sort(key=lambda c: (-c["rank_score"], -c["alpha"], -c["upside_est"]))
+    done_today = [c for c in run["cands"] if c["id"] in recent(today or date.today(), 1)]
+    need = SLATE_PICK - len(done_today)
+    pick = el[:max(need, 0)]
+    have_new = any(c["new"] for c in pick + done_today)
+    if need > 0 and not have_new:
+        nw = next((c for c in el if c["new"]), None)
+        if nw:
+            pick = pick[:-1] + [nw]
+    slate_save(s, today)
+    return {"pick": pick, "ranked": [{k: c.get(k) for k in ("id", "ticker", "new", "alpha", "upside_est", "rank_score")} for c in el],
+            "unfilled": wait, "done": [c["id"] for c in done_today]}
+
+
 def done(eid, ticker, html_path, view, today=None):
     LOG.parent.mkdir(parents=True, exist_ok=True)
     new = not LOG.exists()
@@ -428,6 +562,16 @@ def main(argv):
         d = json.loads(BLOCKED.read_text(encoding="utf-8")) if BLOCKED.exists() else {}
         d.pop(argv[1], None)
         BLOCKED.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+        return 0
+    if argv and argv[0] == "--slate":   # 회차 20종목 발굴(신규 16개 이상, 2026-12-11)
+        print(json.dumps(build_slate(), ensure_ascii=False, indent=1))
+        return 0
+    if argv and argv[0] == "--slate-set":   # --slate-set <id> alpha=6.1 upside=0.22 note=…
+        kv = dict(x.split("=", 1) for x in argv[2:])
+        print(json.dumps(slate_set(argv[1], kv.get("alpha"), kv.get("upside"), kv.get("note", "")), ensure_ascii=False))
+        return 0
+    if argv and argv[0] == "--choose":   # 알파·업사이드 순위 → 리포트 2종목(신규 1개 이상)
+        print(json.dumps(slate_choose(), ensure_ascii=False, indent=1))
         return 0
     if argv and argv[0] == "--done":
         done(*argv[1:5])
