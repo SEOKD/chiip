@@ -2,7 +2,7 @@
  "id": "co-sterling",
  "name": "Sterling Infrastructure",
  "ticker": "STRL",
- "as_of": "2026-12-01",
+ "as_of": "2026-12-12",
  "unit": "B$",
  "industry": "electrical_equipment",
  "region_mix": {
@@ -12,12 +12,12 @@
  "main_metric": "eps",
  "main_metric_why": "회사가 조정 EPS를 연간 가이던스 첫 지표로 내고, 감가상각이 EBITDA의 10% 남짓이라 EPS가 이익을 대표한다",
  "profile": {
-  "price": 281.88,
+  "price": 286.42,
   "shares_basic": 0.030503,
   "shares_date": "2026-10-27",
   "cash": 0.2169,
   "debt": 0.1658,
-  "source": "가격 = 11/30 종가 $281.88(TradingView). 주식 = 3Q 10-Q 표지 30,502,537주(10/27). 현금 = 3Q 말 $216.9M, 이 중 $200.1M은 연결 공동도급(JV) 현금이고 회사가 바로 쓸 수 있는 현금은 $16.8M이다. 차입 = 리볼버 $95.0M + 기타 $0.1M + 리스 $70.5M"
+  "source": "가격 = 12/11 종가 $286.42(Finnhub 시세·Easyconomics 대조 — 12/12 TradingView·Fiscal.ai 한도로 대체 원천). 주식 = 3Q 10-Q 표지 30,502,537주(10/27). 현금 = 3Q 말 $216.9M, 이 중 $200.1M은 연결 공동도급(JV) 현금이고 회사가 바로 쓸 수 있는 현금은 $16.8M이다. 차입 = 리볼버 $95.0M + 기타 $0.1M + 리스 $70.5M"
  },
  "dilution": {
   "potential_total": 0.00046,
@@ -4073,6 +4073,26 @@
    "date": "2026-11-25",
    "tag": "장중 52주 저점 $236.00",
    "kind": "sector"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "+10.8%(281.88 → 312.41) — 업종 반등, 회사 공시 없음",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "−7.2%(325.08 → 301.53) — 원인 미확인",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-12-11",
+   "tag": "+4.3%(274.62 → 286.42) — 원인 미확인",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-12-12",
+   "tag": "SemiAnalysis 데이터센터 인력 보고서 — STRL을 숙련공 확보 시공사 수혜로 지목",
+   "kind": "narrative"
   }
  ],
  "revision_events": [
@@ -4121,6 +4141,12 @@
    "kind": "내러티브",
    "tag": "시공 업종 이틀 동반 급락",
    "source": "TradingView 일봉 대조(STRL·FIX·EME·PWR·PRIM·DY·IESC·AGX, 11/3 → 11/5) · https://www.marketbeat.com/instant-alerts/price-sterling-infrastructure-nasdaq-strl-stock-falls-144-time-to-sell-2026-11-04/"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "내러티브",
+   "tag": "SemiAnalysis, 인력난 수혜 시공사로 지목",
+   "source": "SemiAnalysis 'Is the US Running Out of People to Build Datacenters?' 2026-12-12 · https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
   }
  ],
  "terms": {
@@ -4161,7 +4187,12 @@
   "KR": "한국",
   "US": "미국",
   "UK": "영국",
-  "HP": "경기 순환에서 장기 추세를 걸러내는 통계 필터(호드릭·프레스콧 필터)"
+  "HP": "경기 순환에서 장기 추세를 걸러내는 통계 필터(호드릭·프레스콧 필터)",
+  "MEP": "기계·전기·배관 설비 공사",
+  "MW": "메가와트, 데이터센터 전력 용량 단위",
+  "IT": "서버·네트워크 등 전산 장비(IT 전력용량 = 서버에 공급하는 전력)",
+  "DSX": "Nvidia의 데이터센터 설계·배치 묶음 이름",
+  "POD": "공장에서 미리 조립해 옮기는 데이터센터 단위 모듈"
  },
  "moat": {
   "summary": "기술 해자가 아니라 실행 해자다. 대형 부지를 자기 장비와 인력으로 빨리 끝내는 능력이 다음 단계 수주로 이어진다. 다만 진입 장벽은 사람과 장비라 경쟁사도 시간이 지나면 따라온다.",
@@ -5052,6 +5083,21 @@
     "source": "3Q 보도자료"
    },
    {
+    "name": "현장 인력난 → 시공사 가격결정력",
+    "thesis": "AI 데이터센터는 MW당 현장 작업이 기존보다 약 49% 많고 전기 작업이 40%다. 2028년 말 건설 인력 수요 정점에서 숙련공을 확보한 시공사가 단가를 올리고 인건비를 발주처에 넘긴다(SemiAnalysis 추정)",
+    "inputs": "이익률·수주",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "SemiAnalysis: 3월 보고서 뒤 STRL·FIX·EME 평균 수주잔고 약 +60%, 영업이익률 약 +1.7%p, STRL은 텍사스에서 주당 약 80명 전기공 채용. 회사 공시 대조: STRL 서명 잔고는 2Q $4.3B → 3Q $4.14B로 줄었고 가이던스 EBITDA률은 22.2% → 20.8%(전기 공사 CEC 믹스)",
+    "status": "강화",
+    "falsifier": "4Q(2027년 2월) E-Infra·CEC 이익률이 3Q보다 낮고 서명 잔고가 $4.14B 아래",
+    "source": "SemiAnalysis 2026-12-12(유료 뉴스레터 — 정리본 기준 자기 말 요약), 3Q26 보도자료·콜"
+   },
+   {
     "name": "전기 공사 확장(CEC)",
     "thesis": "부지 다음 공정인 전기까지 맡아 고객당 매출을 키운다",
     "inputs": "매출 성장, 이익률",
@@ -5125,11 +5171,26 @@
     "status": "강화",
     "falsifier": "업종이 반등할 때 STRL이 따라 오른다",
     "source": "Fiscal 시세 비교"
+   },
+   {
+    "name": "반대: 모듈화가 현장 전기 작업을 공장으로 옮긴다",
+    "thesis": "일체형 모듈은 현장 기계·전기·배관 작업을 최대 63% 줄이고, 신규 용량 중 그 비중이 2026년 6% → 2028년 19% → 2030년 31%로 오른다(SemiAnalysis 가속 시나리오). STRL의 부지 조성은 모듈화 대상이 아니지만 CEC 현장 전기 작업은 일부 대체된다",
+    "inputs": "매출 성장·이익률",
+    "who": {
+     "sell": "약",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "MEP 현장 작업 −18%(부분 모듈) ~ −63%(일체형). 공장으로 옮긴 1시간당 공장 작업 약 0.7시간",
+    "status": "강화",
+    "falsifier": "고객 캠퍼스 다음 단계에서 CEC 현장 전기 스코프가 줄지 않는다",
+    "source": "SemiAnalysis 2026-12-12"
    }
   ],
   "lead": {
    "summary": "Sterling은 데이터센터·반도체 공장이 들어설 땅을 다지고 전기를 까는 미국 시공 회사다. AI 데이터센터 첫 삽 이야기로 1년 반 새 10배 가까이 올랐다가 6월 고점 대비 72% 내려왔다. 이익은 그사이 계속 올랐다",
-   "value_story": "기업가치는 대형 캠퍼스의 다음 단계가 실제 서명 수주로 넘어오느냐로 정해진다. 서명 잔고 $4.14B와 미서명 $2.0B는 2027 매출 컨센서스 $5.6~6.1B의 대부분을 덮지만, 3Q에 잔고가 처음 줄었다. 지금 가격은 Fwd 1Y P/E 10.5배로 동종 중앙값 약 14.6배보다 28% 낮다",
+   "value_story": "기업가치는 대형 캠퍼스의 다음 단계가 실제 서명 수주로 넘어오느냐로 정해진다. 서명 잔고 $4.14B와 미서명 $2.0B는 2027 매출 컨센서스 $5.6~6.1B의 대부분을 덮지만, 3Q에 잔고가 처음 줄었다. 지금 가격은 Fwd 1Y P/E 10.5배로 동종 중앙값 약 14.6배보다 27% 낮다",
    "premium": {
     "multiple": "Fwd 1Y P/E 10.5배로 동종 6곳 중앙값 약 14.6배보다 낮다(EME 16.2·FIX 18.1·GVA 13.1·PRIM 12.0·ROAD 23.6·DY 9.8). 2026년 5월에는 46배였다",
     "eps": "FY2026 조정 EPS 가이던스는 연초 콜 전 추정 $12.2에서 $21.8로 올랐다. FY2027 EPS 컨센서스는 11월에도 $25.8 → $26.6으로 올랐다 — 이익 프리미엄은 숫자로 나왔고 배수가 그것을 지웠다"
@@ -5295,19 +5356,24 @@
   "TradingView NASDAQ:STRL 일봉(2026-12-01 조회)",
   "업종 동반 급락 보도(MarketBeat 2026-11-04) https://www.marketbeat.com/instant-alerts/price-sterling-infrastructure-nasdaq-strl-stock-falls-144-time-to-sell-2026-11-04/",
   "52주 신저가 보도(MarketBeat 2026-11-25) https://www.marketbeat.com/instant-alerts/price-sterling-infrastructure-nasdaq-strl-sets-new-12-month-low-heres-what-happened-2026-11-25/",
-  "Trefis(2026-11-18) https://www.trefis.com/stock/strl/articles/626154/sterling-infrastructure-stock-is-down-35-time-to-buy/2026-11-18"
+  "Trefis(2026-11-18) https://www.trefis.com/stock/strl/articles/626154/sterling-infrastructure-stock-is-down-35-time-to-buy/2026-11-18",
+  {
+   "label": "SemiAnalysis, Is the US Running Out of People to Build Datacenters? (2026-12-12, 유료 뉴스레터 — 마스터 제공 정리본 기준 요약)",
+   "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
+  }
  ],
  "raw": {
   "retrieved_at": "2026-11-03T13:30:00+09:00",
   "fiscal_profile": {
    "companyKey": "NASDAQ_STRL",
-   "price": 281.88,
-   "market_cap": 8.598,
+   "price": 286.42,
+   "market_cap": 8.7365,
    "total_cash": 0.2169,
    "total_debt": 0.1658,
    "shares_outstanding": 0.030503,
-   "as_of": "2026-11-30",
-   "balance_date": "2026-09-30"
+   "as_of": "2026-12-11",
+   "balance_date": "2026-09-30",
+   "note": "12/12 Fiscal.ai 주간 한도 초과 — 가격·시총은 Easyconomics company_profile(yfinance 출처, 12/11 종가 $286.42·시총 $8.7365B)로 대체, 현금·차입·주식 수는 11/30 Fiscal.ai 값 그대로"
   },
   "quarters_gaap": {
    "rev": {
@@ -5374,16 +5440,27 @@
   "non_gaap_ebit_ttm_m": 873.6,
   "note": "조정 EBIT TTM = 130.4+158.2+251.8+332.9. 7/18(토) 시가 0 행은 원천 오류라 뺐다",
   "shares_cover_implied": 0.030503,
-  "fiscal_profile_note": "2026-12-01 갱신 — 가격은 TradingView 11/30 종가, 시가총액 = 가격 × 10-Q 표지 주식(계산). 현금·차입은 9/30 재무상태표 그대로(새 분기 보고서 없음)"
+  "fiscal_profile_note": "2026-12-01 갱신 — 가격은 TradingView 11/30 종가, 시가총액 = 가격 × 10-Q 표지 주식(계산). 현금·차입은 9/30 재무상태표 그대로(새 분기 보고서 없음)",
+  "fiscal_profile_20261130": {
+   "companyKey": "NASDAQ_STRL",
+   "price": 281.88,
+   "market_cap": 8.598,
+   "total_cash": 0.2169,
+   "total_debt": 0.1658,
+   "shares_outstanding": 0.030503,
+   "as_of": "2026-11-30",
+   "balance_date": "2026-09-30"
+  },
+  "queried_at": "2026-12-12T18:40:00+09:00"
  },
  "narrative_sources_note": "radar/narrative_sources.py 11/3: 애널리스트 제목 16·업종 제목 13, 커뮤니티 0",
  "multiples_now": {
-  "pe_fwd": 10.53,
-  "ev_ebitda_fwd": 7.75,
-  "pe_fwd2": 8.97,
-  "ev_ebitda_fwd2": 6.59,
-  "pe_fwd3": 7.63,
-  "ev_ebitda_fwd3": 5.64
+  "pe_fwd": 10.7,
+  "ev_ebitda_fwd": 7.87,
+  "pe_fwd2": 9.11,
+  "ev_ebitda_fwd2": 6.7,
+  "pe_fwd3": 7.75,
+  "ev_ebitda_fwd3": 5.73
  },
  "forward": {
   "as_of": "2026-11-30",
@@ -6552,7 +6629,7 @@
    },
    "mispricing": {
     "verdict": "pass",
-    "why": "Fwd 1Y P/E 10.5배로 동종 중앙값 약 14.6배보다 28% 낮다 — 이익 추정은 오르는데 배수가 업종 동반 매도로 내렸다. 5년 5배는 연 38% 성장이 필요해 희소하다",
+    "why": "Fwd 1Y P/E 10.5배로 동종 중앙값 약 14.6배보다 27% 낮다 — 이익 추정은 오르는데 배수가 업종 동반 매도로 내렸다. 5년 5배는 연 38% 성장이 필요해 희소하다",
     "evidence": "knowledge/models/companies/co-sterling/datapack.json multiples_now·peers(Fwd 1Y P/E 10.5배 vs 동종 6곳) · TradingView 일봉 동종 대조(11/3 → 11/5)"
    }
   },
@@ -6647,7 +6724,7 @@
   "panel": [
    {
     "seat": "Strong Buy",
-    "thesis": "이익 추정은 오르는데 배수는 동종보다 28% 낮다 — 11월 급락은 업종 매도였다",
+    "thesis": "이익 추정은 오르는데 배수는 동종보다 27% 낮다 — 11월 급락은 업종 매도였다",
     "evidence": [
      "Fwd 1Y P/E 10.5배 vs 동종 중앙값 약 14.6배",
      "FY2027 EPS 추정 30일 상향 7건·하향 0건"
@@ -6697,7 +6774,7 @@
     "remarks": [
      {
       "seat": "Strong Buy",
-      "text": "11월 FY2027 EPS 추정은 오르기만 했다. 배수 10.5배는 동종 중앙값보다 28% 낮다"
+      "text": "11월 FY2027 EPS 추정은 오르기만 했다. 배수 10.5배는 동종 중앙값보다 27% 낮다"
      },
      {
       "seat": "Buy",
@@ -6834,6 +6911,11 @@
   "Seeking Alpha",
   "Quantral",
   "Stone Ridge",
-  "CEC"
- ]
+  "CEC",
+  "SemiAnalysis",
+  "Nvidia",
+  "Vertiv",
+  "OneCore"
+ ],
+ "multiples_now_note": "12/12: Fiscal.ai 주간 한도 초과로 Forward 배수를 다시 받지 못해 12/1 값(다음 4개 분기 추정 기준)에 가격 비율 1.0161(281.88→286.42)를 곱했다. 추정 변경은 반영되지 않음 — Easyconomics 선행 EPS(FY2027) $27.90 기준 Fwd P/E 10.3배와 대조"
 }

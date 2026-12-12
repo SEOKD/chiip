@@ -9,15 +9,15 @@ region_mix:
   US: 1.0
 tax: 0.245
 horizon: 10
-as_of: '2026-12-01'
+as_of: '2026-12-12'
 market:
-  date: '2026-12-01'
-  price: 281.88
+  date: '2026-12-12'
+  price: 286.42
   shares: 0.030963
   net_debt: -0.0511
-  source: 가격 = 11/30 종가 $281.88(TradingView). 주식 = 3Q 10-Q 표지 30,502,537주(10/27).
-    현금 = 3Q 말 $216.9M, 이 중 $200.1M은 연결 공동도급(JV) 현금이고 회사가 바로 쓸 수 있는 현금은 $16.8M이다. 차입
-    = 리볼버 $95.0M + 기타 $0.1M + 리스 $70.5M
+  source: 가격 = 12/11 종가 $286.42(Finnhub 시세·Easyconomics 대조 — 12/12 TradingView·Fiscal.ai
+    한도로 대체 원천). 주식 = 3Q 10-Q 표지 30,502,537주(10/27). 현금 = 3Q 말 $216.9M, 이 중 $200.1M은
+    연결 공동도급(JV) 현금이고 회사가 바로 쓸 수 있는 현금은 $16.8M이다. 차입 = 리볼버 $95.0M + 기타 $0.1M + 리스 $70.5M
 rev0: 4.68
 ic0: 1.5038
 scenarios:
@@ -93,7 +93,7 @@ provenance:
   shares: 완전 희석 = 기본 0.030503(2026-10-27) + 옵션·RSU·워런트·전환 0.0005 — 3Q 희석 가중 주식 31.071M
     − 기본 30.609M = 0.462M(RSU·PSU). 전환사채·워런트
 notes:
-- 자동 생성(build_drivers) 2026-12-01 — 데이터 묶음 2026-12-01
+- 자동 생성(build_drivers) 2026-12-12 — 데이터 묶음 2026-12-12
 - '어닝콜 위험: 4Q 날씨·휴일 계절성'
 - '어닝콜 위험: CEC 비중 확대로 이익률 희석'
 - '어닝콜 위험: 비핵심 사업 정리(2027 말까지 CEC 이익률 −160bp)'
@@ -110,3 +110,6 @@ evidence:
 - 업종 동반 급락 보도(MarketBeat 2026-11-04) https://www.marketbeat.com/instant-alerts/price-sterling-infrastructure-nasdaq-strl-stock-falls-144-time-to-sell-2026-11-04/
 - 52주 신저가 보도(MarketBeat 2026-11-25) https://www.marketbeat.com/instant-alerts/price-sterling-infrastructure-nasdaq-strl-sets-new-12-month-low-heres-what-happened-2026-11-25/
 - Trefis(2026-11-18) https://www.trefis.com/stock/strl/articles/626154/sterling-infrastructure-stock-is-down-35-time-to-buy/2026-11-18
+- label: SemiAnalysis, Is the US Running Out of People to Build Datacenters? (2026-12-12,
+    유료 뉴스레터 — 마스터 제공 정리본 기준 요약)
+  url: https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to
