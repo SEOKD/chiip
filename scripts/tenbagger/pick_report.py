@@ -410,6 +410,7 @@ def pick(today=None):
 #  두 개 종목 가운데 하나 이상은 반드시 신규 종목이어야 한다. 발굴하는 20개 종목 가운데 신규 종목 비중이 80% 이상(16개 이상)이어야 한다."
 # 신규 = Analysis 리포트를 한 번도 쓰지 않은 종목(log.csv 전체 id·티커에 없음).
 SLATE_N, SLATE_NEW_MIN, SLATE_PICK = 30, 24, 2   # 2026-12-12 마스터 지시 "30개의 종목을 발굴 … 신규 종목 비중이 80% 이상(24개 이상)" (12-11의 20·16에서)
+SLATE_US_MIN = 20   # 2026-12-12 마스터 지시 "발굴하는 30개 종목 가운데 미국주식이 20개 이상이어야 한다"
 SLATE_DIR = ROOT / "outputs" / "tenbagger" / "reports" / "slates"
 
 
@@ -428,7 +429,7 @@ def slate_save(s, today=None):
 
 
 def build_slate(today=None):
-    """30종목(신규 24개 이상) — 신규: 리포트 없는 알파 5.0 이상 → Pulse P0·P1 미산정 → 신규 발굴 장부 미산정 → 발굴 원천·명부 순환.
+    """30종목(신규 24개 이상·미국 20개 이상) — 신규: 리포트 없는 알파 5.0 이상 → Pulse P0·P1 미산정 → 신규 발굴 장부 미산정 → 발굴 원천·명부 순환.
     기존(최대 6개): 알파 5.0 이상 리포트 종목 중 지난 리포트 뒤 주가 ±15%. 같은 날 앞 회차 슬레이트에 있던 종목은 다시 넣지 않는다"""
     today = today or date.today()
     uni = _universe()
@@ -458,6 +459,10 @@ def build_slate(today=None):
     def is_new(k):
         return k not in ever and tk(k).upper() not in ever
 
+    def is_us(k):
+        m = (uni.get(k) or {}).get("market")
+        return str(ticker_of(k)).startswith("us:") or m == "us" or (not m and k.startswith("us-"))
+
     new, old = [], []
     hits = pulse_hits(today)
     a = sorted(((k, v) for k, v in rows.items() if (v.get("total") or 0) >= th and is_new(k)), key=lambda kv: (-hits.get(kv[0], 0), -(kv[1].get("total") or 0)))
@@ -466,22 +471,31 @@ def build_slate(today=None):
     src += [(k, "신규 — 신규 발굴 장부, 알파 미산정") for k in new_unscored(today, 200)]
     if dn:
         src += [(i, f"신규 — {why}") for i, _, why in dn.candidates(today)]
-    for k, why in src:
-        if len(new) >= SLATE_N:
+    for k, why in src:   # 미국 20개 이상을 맞출 수 있게 미국·비미국을 각각 넉넉히 모은 뒤 고른다
+        if sum(c["us"] for c in new) >= SLATE_N and sum(not c["us"] for c in new) >= SLATE_N - SLATE_US_MIN:
             break
         if is_new(k) and not (k in rows and (rows[k].get("total") or 0) < th) and ok(k):   # 이미 매겨 5.0 미만인 종목은 자리를 차지하지 않는다
             new.append({"id": k, "ticker": tk(k) or None, "name": (rows.get(k) or {}).get("name") or (uni.get(k) or {}).get("name") or k, "new": True,
-                        "alpha": (rows.get(k) or {}).get("total"), "why": why})
+                        "alpha": (rows.get(k) or {}).get("total"), "why": why, "us": is_us(k)})
     soon = recent(today, REPEAT_MIN_DAYS) | low_upside(today, uni)
     for k, v in sorted(rows.items(), key=lambda kv: -(kv[1].get("total") or 0)):
         if len(old) >= SLATE_N - SLATE_NEW_MIN:
             break
         if (v.get("total") or 0) >= th and not is_new(k) and k not in soon and tk(k) not in soon and moved(k, tk(k)) and ok(k):
-            old.append({"id": k, "ticker": tk(k), "name": v.get("name") or k, "new": False, "alpha": v.get("total"),
+            old.append({"id": k, "ticker": tk(k), "name": v.get("name") or k, "new": False, "alpha": v.get("total"), "us": is_us(k),
                         "why": f"기존 — 알파 {v.get('total')}, 지난 리포트 뒤 주가 {moved(k, tk(k)):+.0%}"})
-    cands = old + new[:SLATE_N - len(old)]
-    n_new = sum(c["new"] for c in cands)
-    run = {"at": datetime.now().isoformat(timespec="minutes"), "cands": cands, "n_new": n_new, "ok": len(cands) >= SLATE_N and n_new >= SLATE_NEW_MIN}
+    cands, room = list(old), SLATE_N - SLATE_US_MIN - sum(not c["us"] for c in old)   # 비미국 자리 = 30 − 20 − 기존 몫 비미국
+    for c in new:   # 원천 우선순위는 지키되 비미국은 남은 자리까지만
+        if len(cands) >= SLATE_N:
+            break
+        if not c["us"]:
+            if room <= 0:
+                continue
+            room -= 1
+        cands.append(c)
+    n_new, n_us = sum(c["new"] for c in cands), sum(c["us"] for c in cands)
+    run = {"at": datetime.now().isoformat(timespec="minutes"), "cands": cands, "n_new": n_new, "n_us": n_us,
+           "ok": len(cands) >= SLATE_N and n_new >= SLATE_NEW_MIN and n_us >= SLATE_US_MIN}
     prev["runs"].append(run)
     slate_save(prev, today)
     return run
@@ -563,7 +577,7 @@ def main(argv):
         d.pop(argv[1], None)
         BLOCKED.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
         return 0
-    if argv and argv[0] == "--slate":   # 회차 30종목 발굴(신규 24개 이상, 2026-12-12)
+    if argv and argv[0] == "--slate":   # 회차 30종목 발굴(신규 24개 이상·미국 20개 이상, 2026-12-12)
         print(json.dumps(build_slate(), ensure_ascii=False, indent=1))
         return 0
     if argv and argv[0] == "--slate-set":   # --slate-set <id> alpha=6.1 upside=0.22 note=…
