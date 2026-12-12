@@ -409,7 +409,7 @@ def pick(today=None):
 # "Analysis 태스크 한 번 가동할 때 20개의 종목을 발굴하고 그 중 알파 점수와 업사이드 %가 가장 높으면서 구매등급이 Buy 이상인 종목을 두 개 정해 리포트를 써라.
 #  두 개 종목 가운데 하나 이상은 반드시 신규 종목이어야 한다. 발굴하는 20개 종목 가운데 신규 종목 비중이 80% 이상(16개 이상)이어야 한다."
 # 신규 = Analysis 리포트를 한 번도 쓰지 않은 종목(log.csv 전체 id·티커에 없음).
-SLATE_N, SLATE_NEW_MIN, SLATE_PICK = 20, 16, 2
+SLATE_N, SLATE_NEW_MIN, SLATE_PICK = 30, 24, 2   # 2026-12-12 마스터 지시 "30개의 종목을 발굴 … 신규 종목 비중이 80% 이상(24개 이상)" (12-11의 20·16에서)
 SLATE_DIR = ROOT / "outputs" / "tenbagger" / "reports" / "slates"
 
 
@@ -428,8 +428,8 @@ def slate_save(s, today=None):
 
 
 def build_slate(today=None):
-    """20종목(신규 16개 이상) — 신규: 리포트 없는 알파 5.0 이상 → Pulse P0·P1 미산정 → 신규 발굴 장부 미산정 → 발굴 원천·명부 순환.
-    기존(최대 4개): 알파 5.0 이상 리포트 종목 중 지난 리포트 뒤 주가 ±15%. 같은 날 앞 회차 슬레이트에 있던 종목은 다시 넣지 않는다"""
+    """30종목(신규 24개 이상) — 신규: 리포트 없는 알파 5.0 이상 → Pulse P0·P1 미산정 → 신규 발굴 장부 미산정 → 발굴 원천·명부 순환.
+    기존(최대 6개): 알파 5.0 이상 리포트 종목 중 지난 리포트 뒤 주가 ±15%. 같은 날 앞 회차 슬레이트에 있던 종목은 다시 넣지 않는다"""
     today = today or date.today()
     uni = _universe()
     ever = ever_reported()
@@ -563,7 +563,7 @@ def main(argv):
         d.pop(argv[1], None)
         BLOCKED.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
         return 0
-    if argv and argv[0] == "--slate":   # 회차 20종목 발굴(신규 16개 이상, 2026-12-11)
+    if argv and argv[0] == "--slate":   # 회차 30종목 발굴(신규 24개 이상, 2026-12-12)
         print(json.dumps(build_slate(), ensure_ascii=False, indent=1))
         return 0
     if argv and argv[0] == "--slate-set":   # --slate-set <id> alpha=6.1 upside=0.22 note=…
