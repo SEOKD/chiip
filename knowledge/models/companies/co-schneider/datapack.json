@@ -14,17 +14,16 @@
  "tax": 0.24,
  "profile": {
   "price": 226.0,
-  "shares_basic": 0.5628,
-  "shares_date": "2026-06-30",
-  "cash": 4.518,
-  "debt": 20.809,
-  "share_class_note": "yfinance 주식 587.6M은 자사주를 포함한 발행 주식 수 — 밸류에이션은 조정 EPS 분모(1H26 조정 순이익 €2,696M ÷ €4.79 = 약 562.8M, 계산)를 쓴다",
-  "source": "가격 = 유로넥스트 파리 12/11 종가 €226.00(Easyconomics·yfinance, stockanalysis 일치). 주식 수 562.8M = 1H26 조정 순이익 ÷ 조정 EPS(계산). 현금 €4.518B·차입 €20.809B(리스 포함 추정)는 yfinance 최근 재무상태표 — 회사 발표 순차입 €15.36B(2026-06-30)와 리스 몫만큼 다르다. PTC 인수 자금으로 10월 €6B·11월 $10B 채권을 발행했지만 인수 종결(2027년 3분기 예정) 전까지는 현금과 차입이 같이 늘어 순차입은 그대로다 — 인수가 $22.6B는 이 밸류에이션에 넣지 않았다(아래 ma·overrides)"
+  "shares_basic": 0.5876,
+  "shares_date": "2026-12-11",
+  "cash": 25.618,
+  "debt": 35.909,
+  "source": "가격 = 유로넥스트 파리 12/11 종가 €226.00(Easyconomics·yfinance, stockanalysis 일치). 주식 수 587.6M = yfinance 발행 주식 — 10/19 유상증자 약 2,500만 주(€6.0B, 주당 €240)를 반영한 값(1H26 조정 EPS 분모 562.8M + 신주, 계산 일치). 현금·차입은 6/30 재무상태표(yfinance 현금 €4.518B·차입 €20.809B, 리스 포함 추정)에 PTC 인수 자금 조달을 더한 추정: 증자 €6.0B(현금만), 10월 회사채 €6.0B·11/17 $10B(약 €9.1B) 채권(현금과 차입이 함께 늘어 순차입 중립) → 현금 약 €25.6B·차입 약 €35.9B, 순차입 약 €10.3B. PTC 인수 대금 지급(2027년 3분기 예정) 뒤 순차입은 약 €30B로 는다 — 인수는 이 밸류에이션에 넣지 않았다(아래 ma·overrides)"
  },
  "dilution": {
   "potential_total": 0.0,
-  "date": "2026-06-30",
-  "source": "주식 수가 이미 조정 EPS(희석) 분모 기준. 2026~2030 자사주 최대 €3.5B(2025-12 자본시장의 날) — 주식 수 감소는 반영하지 않았다"
+  "date": "2026-12-11",
+  "source": "10/19 증자 신주 약 2,500만 주 반영 뒤 발행 주식 587.6M. 회사는 PTC 인수로 2027~2028 자사주 매입을 멈춘다(11/4 리포트 묶음, 보도)"
  },
  "financials": {
   "rev_ttm": 42.042,
@@ -382,15 +381,6 @@
    },
    "note": "반기 공시 회사 — 분기 손익 없음. 2H25 = FY25 − 1H25(계산), 2H25 EBITA는 추정"
   },
-  "balance_20260630": {
-   "net_debt": 15.36,
-   "net_debt_prior": 13.721,
-   "source": "1H26 실적 자료 — 순차입 €15,360M(2025-12-31 €13,721M), 배당 약 €2.4B 지급 뒤",
-   "cash": 4.518,
-   "debt_lt": 20.809,
-   "equity": 25.6,
-   "equity_note": "자기자본은 PBR 5.195배 역산(yfinance, 추정) — 1H26 재무상태표 미대조"
-  },
   "h1_2026": {
    "rev": 21226,
    "gross_profit": 9014,
@@ -463,7 +453,24 @@
    "source": "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal"
   },
   "ohlcv_note": "일봉 = Easyconomics(yfinance) 2025-12-11~2026-12-11 실제 고가·저가 256봉. TradingView 10분 냉각·Fiscal.ai 한도로 월봉은 TradingView에서 따로 받았다(가능할 때)",
-  "shares_cover_implied": 0.5876
+  "shares_cover_implied": 0.5876,
+  "balance_20261130": {
+   "cash": 25.618,
+   "debt_lt": 35.909,
+   "note": "추정 — 6/30 재무상태표 + 증자 €6.0B + 채권 €6.0B·$10B(€9.1B). 실제 11/30 재무상태표는 FY26 실적에서 확인",
+   "source": "https://app.notion.com/p/40eb5d1e099881f4bb76db5a4e74ff82 (11/4 리포트의 증자·회사채 보도 요지) · https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-shares-fall-21-in-three-months-weighed-down-by-the-ptc-acquisition/30036.html",
+   "equity": 31.6,
+   "equity_note": "자기자본 = 6/30 약 €25.6B(PBR 역산, 추정) + 증자 €6.0B"
+  },
+  "h1_balance_20260630": {
+   "net_debt": 15.36,
+   "net_debt_prior": 13.721,
+   "source": "1H26 실적 자료 — 순차입 €15,360M(2025-12-31 €13,721M), 배당 약 €2.4B 지급 뒤",
+   "cash": 4.518,
+   "debt_lt": 20.809,
+   "equity": 25.6,
+   "equity_note": "자기자본은 PBR 5.195배 역산(yfinance, 추정) — 1H26 재무상태표 미대조"
+  }
  },
  "quarters_hist": {
   "source": "회사 반기 실적(반기 공시)",
@@ -492,11 +499,11 @@
  },
  "multiples_now": {
   "pe_fwd": 17.95,
-  "ev_ebitda_fwd": 12.37,
+  "ev_ebitda_fwd": 12.34,
   "pe_fwd2": 15.21,
-  "ev_ebitda_fwd2": 10.95,
+  "ev_ebitda_fwd2": 10.92,
   "pe_fwd3": 13.22,
-  "ev_ebitda_fwd3": 9.76
+  "ev_ebitda_fwd3": 9.73
  },
  "forward": {
   "as_of": "2026-12-11",
@@ -652,6 +659,11 @@
    "kind": "M&A"
   },
   {
+   "date": "2026-10-20",
+   "tag": "€6.0B 유상증자(10/19, 주당 €240) 다음 날 −3.3%",
+   "kind": "자본"
+  },
+  {
    "date": "2026-10-16",
    "tag": "3Q26 매출 +17% 유기·가이던스 상향 −1.8%",
    "kind": "earnings"
@@ -762,16 +774,16 @@
     "target_ebitda": 1.0,
     "target_ni": 0.73,
     "financing": {
-     "cash": 5.5,
-     "debt": 14.6,
-     "rate": 0.038,
-     "new_shares": 0
+     "cash": 0.0,
+     "debt": 14.1,
+     "rate": 0.043,
+     "new_shares": 0.025
     },
     "integration_cost": 0.0,
     "synergies": [],
     "status": "발표 — 종결 전(2027년 3분기까지 예정, '종결' 날짜는 예정일)",
     "source": "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal",
-    "note": "인수가 $22.6B ≈ €20.1B(발표 환율). 연 매출 약 €2.4B·조정 EBITA 이익률 약 40%(회사 설명, 11/4 리포트 묶음). 대상 순이익 0.73은 조정 EBITA €0.96B × (1 − 24%) 근사(PTC 자체 차입 제외, 계산). 차입 = €6B + $10B(≈€9.1B) 채권 ≈ €14.6B(나머지 현금 가정), 금리 3.8%는 추정. 회사는 시너지 수치를 내지 않아 시너지는 0으로 둔다 통합 비용 미공시 — 0으로 둔다"
+    "note": "인수가 $22.6B ≈ €20.1B(지분 기준, EV $23.7B — 발표 환율). 연 매출 약 €2.4B·조정 EBITA 이익률 약 40%(회사 설명), 2026 회계연도 조정 EBIT $1.25B. 대상 순이익 0.73은 조정 EBITA €0.96B × (1 − 24%) 근사(계산). 조달 = 신주 €6.0B(주당 €240, 약 2,500만 주 = +4.4%) + 차입 약 €14.1B(평균 쿠폰 약 4.3%, 보도). 2027~2028 자사주 중단. 회사는 첫 해 조정 EPS 한 자릿수 초반 증가(인수 가격 배분 전)라고 설명했고, 시너지 수치(비용 €250M·매출 약 €800M, 11/4 리포트 묶음)는 이 모델에 넣지 않았다. 통합 비용 미공시 — 0"
    }
   ],
   "acquirer": {
@@ -1835,7 +1847,7 @@
      {
       "seat": "Neutral",
       "to": "Strong Buy",
-      "text": "21%는 PTC 이자·상각을 빼기 전 컨센서스다. 종결 뒤 EPS는 낮아질 수 있다."
+      "text": "21%는 PTC 이자·신주를 넣기 전 컨센서스다. 종결 뒤 EPS는 낮아질 수 있다."
      },
      {
       "seat": "Sell",
@@ -1855,7 +1867,7 @@
      {
       "seat": "Strong Buy",
       "to": "Neutral",
-      "text": "PTC 인수가는 시가총액의 16%다. 이익 성장 전체를 덮지 못한다."
+      "text": "PTC 인수가는 시가총액의 15%다. 이익 성장 전체를 덮지 못한다."
      },
      {
       "seat": "Buy",
@@ -1924,7 +1936,7 @@
     "title": "EPS +21%가 2년, 배수는 18배",
     "claim": "FY26·FY27 EPS 컨센서스가 각각 +21%인데 Fwd 1Y P/E는 17.9배로 2025년 말 24.3배에서 내려왔다",
     "evidence": "S&P Global 컨센서스(2026-12-03)·일봉",
-    "variant": "시장은 PTC 희석을 이익 성장보다 크게 보지만, 인수가는 시가총액의 약 16%다",
+    "variant": "시장은 PTC 희석을 이익 성장보다 크게 보지만, 인수가는 시가총액의 약 15%다",
     "proof": "FY26 실적의 2027 가이던스(2027-02 추정)",
     "source": "https://stockanalysis.com/quote/epa/SU/forecast/"
    },
