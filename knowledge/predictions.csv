@@ -63,3 +63,4 @@ P-20261205-INWQ2,2026-12-05,weekly-pqc-qkd-2026-W49,CNSA 2.0 신규 국가안보
 P-20261205-INWQ3,2026-12-05,weekly-pqc-qkd-2026-W49,SEALSQ FY26 실적 — QS7001 PQC 칩 매출이 아직 의미 있게 잡히지 않는다,"QS7001·QVault 매출, FY26 매출($27~36M 가이던스 대비)",,2027-03-31,0.65,Industry Weekly,,,,Chiip,industry_weekly
 P-20261205-INWQ4,2026-12-05,weekly-pqc-qkd-2026-W49,국정원 최종 '암호 안전성 기준' — 중요시스템 2031 확정,최종 기준 기한·대상 범위,,2027-06-30,0.6,Industry Weekly,,,,Chiip,industry_weekly
 P-20261206-SILC,2026-12-06,us-silc,Silicom의 4Q26 매출이 회사 가이던스 중간값 $27.5M 이상이다,회사 4Q26 실적 발표(6-K) 매출,27500000,2027-02-28,0.55,기저 0.5 + 최근 4개 분기 모두 컨센서스 상회·가이던스 2회 상향 +0.1 − 재고 증가(수요 선반영 가능성) −0.05,,,,Chiip,outputs/tenbagger/reports/20261206_SILC.json
+P-20261212-LGN-fy27,2026-12-12,tb-us-lgn,Legence가 4Q26 실적 발표에서 FY27 조정 EBITDA 가이던스 하단 $690M 이상을 유지한다,FY27 조정 EBITDA 가이던스 하단($M),690,2027-03-31,0.75,"FY26 가이던스 세 차례 상향, 3Q 수행 마진을 FY27에 넣지 않았다는 설명(3Q26 콜), 잔고+수주 $5.90B",,,,치입,outputs/tenbagger/reports/20261212_LGN.html
