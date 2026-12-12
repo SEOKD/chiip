@@ -104,3 +104,8 @@ time,stem,ticker,step,status,detail
 2026-12-12T19:54:50+09:00,20261212_FIX,FIX,artifact,ok,https://claude.ai/artifact/LEmzWTLZU5o6bwQrXUkeZi
 2026-12-12T19:55:05+09:00,20261212_FIX,FIX,notion,ok,https://app.notion.com/p/419b5d1e09988172bcf8f8bd4635e075
 2026-12-12T19:55:06+09:00,20261212_FIX,FIX,telegram,ok,노션 포함
+2026-12-12T19:55:05+09:00,20261212_STRL,STRL,github_prune,ok,outputs/tenbagger/reports/20261201_STRL.html outputs/tenbagger/reports/20261201_STRL.json outputs/tenbagger/reports/20261201_STRL.md outputs/tenbagger/reports/charts/20261201_STRL_1.svg outputs/tenbagger/reports/charts/20261201_STRL_10.svg outputs/tenbagger/reports/charts/20261201_STRL_11.svg output
+2026-12-12T19:55:05+09:00,20261212_STRL,STRL,github,ok,https://github.com/SEOKD/chiip/blob/e7a635693acd/outputs/tenbagger/reports/20261212_STRL.md
+2026-12-12T19:55:37+09:00,20261212_STRL,STRL,artifact,ok,https://claude.ai/artifact/PJPS3kYgS7EXV2F3zcQ9SA
+2026-12-12T19:55:52+09:00,20261212_STRL,STRL,notion,ok,https://app.notion.com/p/40db5d1e099881b68d43d03efd0a653e
+2026-12-12T19:55:57+09:00,20261212_STRL,STRL,telegram,ok,노션 포함

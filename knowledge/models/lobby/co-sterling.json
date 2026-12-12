@@ -1,0 +1,62 @@
+{
+ "company": "co-sterling",
+ "names": [
+  "Sterling Infrastructure"
+ ],
+ "as_of": "2026-12-12",
+ "lda": {
+  "status": "키 없음",
+  "rows": []
+ },
+ "sec": {
+  "status": "ok",
+  "rows": [
+   {
+    "form": "DEF 14A",
+    "filer": "CROWN HOLDINGS, INC.  (CCK)  (CIK 0001219601)",
+    "date": "2025-03-24",
+    "id": "0002039852-25-000064:crowndef14a.htm"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "CROWN HOLDINGS, INC.  (CCK)  (CIK 0001219601)",
+    "date": "2024-03-25",
+    "id": "0000950159-24-000119:crowndef14a.htm"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "CALIFORNIA WATER SERVICE GROUP  (CWT)  (CIK 0001035201)",
+    "date": "2024-04-17",
+    "id": "0001104659-24-048344:tm242615-d2_def14a.htm"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "CALIFORNIA WATER SERVICE GROUP  (CWT)  (CIK 0001035201)",
+    "date": "2025-04-16",
+    "id": "0001104659-25-035518:tm2429363-2_def14a.htm"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "CALIFORNIA WATER SERVICE GROUP  (CWT)  (CIK 0001035201)",
+    "date": "2026-04-08",
+    "id": "0001104659-26-040708:tm261351-2_def14a.htm"
+   },
+   {
+    "form": "10-K",
+    "filer": "Everus Construction Group, Inc.  (ECG)  (CIK 0002015845)",
+    "date": "2026-02-25",
+    "id": "0002015845-26-000010:q42025-20251231.htm"
+   }
+  ]
+ },
+ "news": {
+  "status": "ok",
+  "rows": [
+   {
+    "title": "Why Sterling Infrastructure (STRL) Stock Is Down Today - Quiver Quantitative",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONmVPUXYyN1dRLVZfajh0aGdVNUl6QXhqQkxHbGp2NW5aZUx6QVBya0JTMmtmTlloRl9HRllfQXhReU9yMlNYTDdnV3NaOHlOR0E5STlza28tY1BLRTB1T0R2dG1mM2lyRG1fTEY1YjJSVkVweDc0Q2hkNmpfdVVvYUlTOUFKVnJid3EzWm1BRlpVWnNOQVE?oc=5"
+   }
+  ]
+ },
+ "verdict": "미확인"
+}

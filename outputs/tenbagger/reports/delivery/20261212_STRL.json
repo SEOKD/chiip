@@ -1,0 +1,28 @@
+{
+ "stem": "20261212_STRL",
+ "date": "2026-12-12",
+ "ticker": "STRL",
+ "company": "Sterling Infrastructure",
+ "github": {
+  "md": "https://github.com/SEOKD/chiip/blob/e7a635693acd/outputs/tenbagger/reports/20261212_STRL.md",
+  "html": "https://github.com/SEOKD/chiip/blob/e7a635693acd/outputs/tenbagger/reports/20261212_STRL.html",
+  "commit": "e7a635693acd0ec73b7ebd87ccc7bcab74a0758a",
+  "at": "2026-12-12T19:55:05+09:00"
+ },
+ "artifact": {
+  "status": "ok",
+  "url": "https://claude.ai/artifact/PJPS3kYgS7EXV2F3zcQ9SA",
+  "at": "2026-12-12T19:55:37+09:00"
+ },
+ "notion": {
+  "status": "ok",
+  "page": "https://app.notion.com/p/40db5d1e099881b68d43d03efd0a653e",
+  "stock_page": "https://app.notion.com/p/40db5d1e099881099d67c882c139cdd5",
+  "at": "2026-12-12T19:55:52+09:00"
+ },
+ "telegram": {
+  "sent": true,
+  "notion_ok": true,
+  "at": "2026-12-12T19:55:57+09:00"
+ }
+}
