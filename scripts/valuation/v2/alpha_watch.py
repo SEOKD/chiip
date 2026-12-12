@@ -401,9 +401,17 @@ def narrative_core(eid, today=None, stale_days=30):
     return f"내러티브: {text}{stale}"
 
 
-def coverage_lines(eid, n=3):
-    """IB 목표가·의견 변경 최근 n건(knowledge/models/estimates/ib_actions.csv)"""
+def coverage_lines(eid, n=3, name=None):
+    """IB 목표가·의견 변경 최근 n건(knowledge/models/estimates/ib_actions.csv).
+    장부에 최근 90일 기록이 없으면 웹 기사 제목(investing.com·MarketScreener·finanzen 등, Google News 색인)으로 먼저 채운다
+    (2026-12-12 마스터 지시 "'최근 기록 없음' 대신 최근 커버리지를 반드시 찾아 명시하라")"""
     import ib_actions
+    if name and "unittest" not in sys.modules:   # 시험은 네트워크를 타지 않는다
+        try:
+            import coverage_fetch
+            coverage_fetch.fill(eid, name)
+        except Exception:
+            pass
     rows = ib_actions.recent(eid, n)
     if not rows:
         return ["최근 커버리지: 기록 없음 — 다음 동인·내러티브 회차가 IB 장부를 채운다"]
@@ -466,8 +474,8 @@ def message(r, name, alpha_total, reasons, update_note=None, refs=None, alpha_ro
     L += ["", f"▶ 내러티브 : {nar}"]   # ▶ 절마다 빈 줄 하나(2026-11-14 마스터 지시 2차)
     if recent:
         L += ["", f"▶ 최근 실적 : {recent}"]
-    cov = coverage_lines(eid)
-    L += [""] + (["▶ 커버리지 : 최근 기록 없음"] if len(cov) == 1 else ["▶ 커버리지 :"] + [x.replace("· ", "* ", 1) for x in cov[1:]])
+    cov = coverage_lines(eid, name=name)
+    L += [""] + (["▶ 커버리지 : 최근 90일 IB 목표가·의견 변경 보도 못 찾음(장부·웹 제목 검색)"] if len(cov) == 1 else ["▶ 커버리지 :"] + [x.replace("· ", "* ", 1) for x in cov[1:]])
     if refresh_note:
         L += ["", f"▶ {refresh_note}"]
     # 끝의 '투자자문 아님'·** 표기 제외(2026-11-12 마스터 지시 — 텔레그램은 일반 글이라 **가 그대로 보인다)
