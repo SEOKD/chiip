@@ -446,8 +446,8 @@ def pick(today=None):
 # "Analysis 태스크 한 번 가동할 때 20개의 종목을 발굴하고 그 중 알파 점수와 업사이드 %가 가장 높으면서 구매등급이 Buy 이상인 종목을 두 개 정해 리포트를 써라.
 #  두 개 종목 가운데 하나 이상은 반드시 신규 종목이어야 한다. 발굴하는 20개 종목 가운데 신규 종목 비중이 80% 이상(16개 이상)이어야 한다."
 # 신규 = Analysis 리포트를 한 번도 쓰지 않은 종목(log.csv 전체 id·티커에 없음).
-SLATE_N, SLATE_NEW_MIN, SLATE_PICK = 30, 24, 2   # 2026-12-12 마스터 지시 "30개의 종목을 발굴 … 신규 종목 비중이 80% 이상(24개 이상)" (12-11의 20·16에서)
-SLATE_US_MIN = 20   # 2026-12-12 마스터 지시 "발굴하는 30개 종목 가운데 미국주식이 20개 이상이어야 한다"
+SLATE_N, SLATE_NEW_MIN, SLATE_PICK = 50, 40, 2   # 2026-12-12 마스터 재지시 "50개의 종목을 발굴 … 신규 종목 비중이 80% 이상(40개 이상)" (같은 날 30·24, 12-11의 20·16에서)
+SLATE_US_MIN = 20   # 2026-12-12 마스터 지시 "발굴하는 30개 종목 가운데 미국주식이 20개 이상이어야 한다" — 50종목으로 늘린 뒤에도 20개 하한 그대로(새 지시 없음)
 SLATE_DIR = ROOT / "outputs" / "tenbagger" / "reports" / "slates"
 
 
@@ -466,8 +466,8 @@ def slate_save(s, today=None):
 
 
 def build_slate(today=None):
-    """30종목(신규 24개 이상·미국 20개 이상) — 신규: 리포트 없는 알파 5.0 이상 → Pulse P0·P1 미산정 → 신규 발굴 장부 미산정 → 발굴 원천·명부 순환.
-    기존(최대 6개): 알파 5.0 이상 리포트 종목 중 지난 리포트 뒤 주가 ±15%. 같은 날 앞 회차 슬레이트에 있던 종목은 다시 넣지 않는다"""
+    """50종목(신규 40개 이상·미국 20개 이상) — 신규: 리포트 없는 알파 5.0 이상 → Pulse P0·P1 미산정 → 신규 발굴 장부 미산정 → 발굴 원천·명부 순환.
+    기존(최대 10개): 알파 5.0 이상 리포트 종목 중 지난 리포트 뒤 주가 ±15%. 같은 날 앞 회차 슬레이트에 있던 종목은 다시 넣지 않는다"""
     today = today or date.today()
     uni = _universe()
     ever = ever_reported()
@@ -529,7 +529,7 @@ def build_slate(today=None):
         if (v.get("total") or 0) >= th and not is_new(k) and k not in soon and tk(k) not in soon and moved(k, tk(k)) and ok(k):
             old.append({"id": k, "ticker": tk(k), "name": v.get("name") or k, "new": False, "alpha": v.get("total"), "us": is_us(k),
                         "why": f"기존 — 알파 {v.get('total')}, 지난 리포트 뒤 주가 {moved(k, tk(k)):+.0%}"})
-    cands, room = list(old), SLATE_N - SLATE_US_MIN - sum(not c["us"] for c in old)   # 비미국 자리 = 30 − 20 − 기존 몫 비미국
+    cands, room = list(old), SLATE_N - SLATE_US_MIN - sum(not c["us"] for c in old)   # 비미국 자리 = 50 − 20 − 기존 몫 비미국
     for c in new:   # 원천 우선순위는 지키되 비미국은 남은 자리까지만
         if len(cands) >= SLATE_N:
             break
@@ -629,7 +629,7 @@ def main(argv):
         d.pop(argv[1], None)
         BLOCKED.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
         return 0
-    if argv and argv[0] == "--slate":   # 회차 30종목 발굴(신규 24개 이상·미국 20개 이상, 2026-12-12)
+    if argv and argv[0] == "--slate":   # 회차 50종목 발굴(신규 40개 이상·미국 20개 이상, 2026-12-12)
         print(json.dumps(build_slate(), ensure_ascii=False, indent=1))
         return 0
     if argv and argv[0] == "--slate-set":   # --slate-set <id> alpha=6.1 upside=0.22 note=…
