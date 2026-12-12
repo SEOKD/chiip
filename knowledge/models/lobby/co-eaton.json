@@ -1,0 +1,160 @@
+{
+ "company": "co-eaton",
+ "names": [
+  "Eaton"
+ ],
+ "as_of": "2026-12-12",
+ "lda": {
+  "status": "키 없음",
+  "rows": []
+ },
+ "sec": {
+  "status": "ok",
+  "rows": [
+   {
+    "form": "DEF 14A",
+    "filer": "CHEVRON CORP  (CVX)  (CIK 0000093410)",
+    "date": "2012-04-12",
+    "id": "0001193125-12-160701:d304761ddef14a.htm"
+   },
+   {
+    "form": "10-K",
+    "filer": "Bally's Corp  (BALY)  (CIK 0001747079)",
+    "date": "2021-03-10",
+    "id": "0001747079-21-000071:ex1042empagreement-marccri.htm"
+   },
+   {
+    "form": "8-K",
+    "filer": "AIMS WORLDWIDE INC  (CIK 0001094363)",
+    "date": "2006-08-17",
+    "id": "0001078782-06-000759:aims8k081706.htm"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "CHEVRON CORP  (CVX)  (CIK 0000093410)",
+    "date": "2013-04-11",
+    "id": "0001308179-13-000196:lchevron_def14a.htm"
+   },
+   {
+    "form": "8-K",
+    "filer": "AIMS WORLDWIDE INC  (CIK 0001094363)",
+    "date": "2007-05-04",
+    "id": "0001078782-07-000447:aims8k050307exh1007.htm"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "BlackRock Inc.  (BLK)  (CIK 0001364742)",
+    "date": "2019-04-12",
+    "id": "0001193125-19-104809:d632173ddef14a.htm"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "MORGAN STANLEY  (MS, MS-PA, MS-PE, MS-PF, MS-PI, MS-PK, MS-PL, MS-PO, MS-PP, MS-PQ, MSTLW)  (CIK 0000895421)",
+    "date": "2024-04-05",
+    "id": "0001140361-24-018302:ny20020759x1_courtesy.pdf"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "Uber Technologies, Inc  (UBER)  (CIK 0001543151)",
+    "date": "2022-03-28",
+    "id": "0001552781-22-000289:e22079_uber-def14a.htm"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "Uber Technologies, Inc  (UBER)  (CIK 0001543151)",
+    "date": "2021-03-29",
+    "id": "0001552781-21-000157:e21146_uber-courtesy.pdf"
+   },
+   {
+    "form": "DEF 14A",
+    "filer": "Uber Technologies, Inc  (UBER)  (CIK 0001543151)",
+    "date": "2021-03-29",
+    "id": "0001552781-21-000157:e21146_uber-def14a.htm"
+   }
+  ]
+ },
+ "news": {
+  "status": "ok",
+  "rows": [
+   {
+    "title": "Ridgeline Advocacy Group: Lobbying Firm Profile - OpenSecrets",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcWctZjJLaXZ0cWI4Z3pJTWlRNkdLQjhWV2x1TjROallZMGlQcmwtblI2N1REQ0Vid0VLYUx1R0tLbUlHNi1MY1ZYNXVvRXJNOEJlTktGaTd4ZWlXZ29vYnJRbklJb3preEpVZmVqbGVhZUFVZlVOX0VybXAzX3JCSXpyWXFfeTFVbDh6X3dtYTNveV9GY0N3?oc=5"
+   },
+   {
+    "title": "Insurance executives warn that Newsom plan to shift utility wildfire liability would raise premiums - Los Angeles Times",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2lCam9LajRaTmtpNU1TZ3UxdW5fbkxhUjI4N2tfNi1IVktpOTZNX0lIb3RKUXlfQ0tnLU5DNWdZZjR6c2FjNi1fenhmSjUxQWFqcm85djVHVEZYMG1ZTGd5eUE2TUNNZm13N0FMT3RpeHBFT2sxaFg2TDJLZGZFYlltOHJsd0hNd1NGQ3h0MVV2a2NTZWM1UnM1QlV1SlV5Qkh6QUhQQy1jQQ?oc=5"
+   },
+   {
+    "title": "THE DISINFORMATION ECHO CHAMBER - Consumer Watchdog",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSUtJZ25Wa1FpdFlwSlVNU1Iyc21sWnhFQmFVUDNNX1p2cVoyTlEwZFZQLTlDcWplLTAxNFRTb09SaGE1bEpTWWdlQ21pTF9sRkQ0Q2tvVlBLMlFpM21QU0pnbF8taDBzckVCWkFvYzFEN1FOUmlLOG1NeEYzaTFXeVVyTW9tS09Ic1ZES2FJeWQwSG1YUjlKM1RXWExpcExzMDl3QVhVdkZybnRmdHg4aElwS2FKSVZzMVBqM0tnSnI5UjdJazEyUC1qc0xsNEtXNXQ5N01jZkpXSkVhTmN6ckZLc3ZTa3BNcF9ucUVObGd2UQ?oc=5"
+   },
+   {
+    "title": "‘Compromise’ state wildfire bill pleases victims but falls short of full structural reform - Los Angeles Daily News",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWnFQTkZuWTN4WTNTUTNpT0lnS0FnRTljai0wOGF1b0Y2dVF4MFZuZU9TVlg1V2pfd2ROUG5QSGpEQUlLOWQtR1FWNDlvVGtieGhNNjdFOUxJakxPUHlmMEVYUWdSQnFaNWc5QkxKZzlVM3Y1bkVMdFd1WXA5encwZ283VWJxTEtudkNjbjliY0pLV1hUa2ttLUdZeXN1QUdiUFA3Tk9nM0ZRc2hCU1JlbDhIbGl5N2V6YlVHRlFoRkZnYnR5WWdfZzhEZ1FHbjZPaC04c1lRMUgxazJ1R2V4TGh1VzhfRFNQR2xxTmFCbGFBMTEzNGFta0xVbUZBSVk?oc=5"
+   },
+   {
+    "title": "Newsom makes last-minute push to help California utilities facing wildfire bills - CalMatters",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxON1dMbEt6Q0FHYnRCMkpOckd3SXVpTGpLakRwdjNiV0RSX3VweS0tUjBMQldZa3NEZHlzbU5DcTF5MjdGdG1zUjFsQUQtbEsxa3I3S2VUYnNoRk41Q2ExUXdJSnZrVUhtSTE2LTIza2Q5MHF6ak1lTGhWNXQxeUN5R3F6T3YzOW54Z0E?oc=5"
+   },
+   {
+    "title": "Freestyle World Hires Lobbyist as Tariff Refund Deadline Approaches - Legis1",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZWThiSC01MzhyYWRBdjBnRWF0a0g1YVlRTUdiaTBWYU9STmhSbF9lMk45NVE0THJlblllRTRqTzVjUmNpWldVMzRSTGpzV042VW95cWlvWVI0S19WTzVuZzBXc1l5Q2VXRlFUa2RYVGx5QU40V3Z3Z29n?oc=5"
+   },
+   {
+    "title": "Wildfire Survivors Push Back Against Newsom-Led Utility Bailout - The American Prospect",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaDJPYVdKLWRxUU0yWlJfb3VJaDlLT1p0R2cxckhPME94WV9WMTc3aVg2WWxRcGNzNkpMcDdKYjFqR1NMT2w2UXBZT2xxU3BHbUEyOWhzWlVjZ2o5SE5fVnVkLXpzZnhuUlZtdFo5S0swb0pVelpYa01pR2xPOTV5MENNbjFlSGJFZUVGSF9YeGZ3b3BQTFdSa1R0UjQ?oc=5"
+   },
+   {
+    "title": "Top 10 Taiwan Lobbying Registrants in the US 2026 - Everything-PR",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iNm8zVUh4S1ZDWWFqeUV2ZTVxNUVBZjhmQjg0VVU4czQ1ZWRUS3dNN01zcUJHMG1fb3N0YkF4XzJTRDVzZk91UWdGa2NKU1h2dXZBZXZ0T0dHTG5aSHFqZnVaX1g?oc=5"
+   }
+  ]
+ },
+ "house": {
+  "status": "ok",
+  "source": "Easyconomics house_ld",
+  "as_of": "2026-12-06",
+  "rows": [
+   {
+    "year": 2026,
+    "quarter": 1,
+    "total_usd": 400000.0,
+    "self_reported": 280000.0,
+    "outside_income": 120000.0,
+    "issues": [
+     "BUD 4",
+     "DEF 3",
+     "ENG 3",
+     "TRD 2"
+    ]
+   },
+   {
+    "year": 2026,
+    "quarter": 2,
+    "total_usd": 580000.0,
+    "self_reported": 340000.0,
+    "outside_income": 240000.0,
+    "issues": [
+     "BUD 4",
+     "ENG 3",
+     "DEF 3",
+     "TRD 2"
+    ]
+   },
+   {
+    "year": 2026,
+    "quarter": 3,
+    "total_usd": 400000.0,
+    "self_reported": 220000.0,
+    "outside_income": 180000.0,
+    "issues": [
+     "BUD 4",
+     "ENG 3",
+     "DEF 3",
+     "TRD 3"
+    ]
+   }
+  ]
+ },
+ "verdict": "로비 지출 있음(하원 LD 분기 집계)"
+}

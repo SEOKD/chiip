@@ -1,0 +1,28 @@
+{
+ "stem": "20261212_ETN",
+ "date": "2026-12-12",
+ "ticker": "ETN",
+ "company": "Eaton",
+ "github": {
+  "md": "https://github.com/SEOKD/chiip/blob/6240f4289d08/outputs/tenbagger/reports/20261212_ETN.md",
+  "html": "https://github.com/SEOKD/chiip/blob/6240f4289d08/outputs/tenbagger/reports/20261212_ETN.html",
+  "commit": "6240f4289d08630ebf83b37ef7b79ee1d1c5ac4f",
+  "at": "2026-12-12T20:11:33+09:00"
+ },
+ "artifact": {
+  "status": "ok",
+  "url": "https://claude.ai/artifact/Q7RZ9HVRkmtrJjtbAYcmSY",
+  "at": "2026-12-12T20:11:52+09:00"
+ },
+ "notion": {
+  "status": "ok",
+  "page": "434b5d1e-0998-8134-b672-e2a851f38d28",
+  "stock_page": "434b5d1e-0998-81f2-ad3f-fa67eb2379b7",
+  "at": "2026-12-12T20:12:35+09:00"
+ },
+ "telegram": {
+  "sent": true,
+  "notion_ok": true,
+  "at": "2026-12-12T20:12:36+09:00"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "file": "product_1.jpg",
+ "kind": "product",
+ "name": "Electrical Americas",
+ "prompt": "Row of grey steel medium-voltage switchgear cabinets, a pad-mounted three-phase transformer and a large UPS cabinet in an electrical room. Generic unbranded product render of a Eaton low and medium voltage switchgear lineup and UPS in a data center electrical room, plain white background, isometric projection, neutral grayscale with a single accent color #2563EB, soft shadows, clean technical illustration style. No text, no letters, no numbers, no logos, no people. Not photorealistic.",
+ "prompt_ko": "Electrical Americas — 제품·서비스 개념도",
+ "model": "gemini-3.1-flash-image",
+ "size": "1K",
+ "made_at": "2026-12-12T20:09+09:00",
+ "usd": 0.067,
+ "batch": false,
+ "hash": "4e564d2c68814340",
+ "bom_as_of": null,
+ "bytes": 109542,
+ "convert": "Pillow 없음 — 원본 형식 저장(webp 변환·축소 안 함)",
+ "scope": "company",
+ "view": null,
+ "source": "Gemini API",
+ "check": {
+  "items": [
+   [
+    "메타·해시",
+    1
+   ],
+   [
+    "고정 캡션",
+    1
+   ],
+   [
+    "용량",
+    1
+   ],
+   [
+    "눈 검수(로고·글자·인물·사진 연출)",
+    1
+   ]
+  ],
+  "result": "pass",
+  "pending_visual": false
+ },
+ "approved": null,
+ "attempt": 1,
+ "prompt_extra": "",
+ "visual": {
+  "ok": true,
+  "reason": "",
+  "parts": null,
+  "order_ok": null,
+  "by": "Gemini 비전 자동 검수",
+  "note": "The image is an isometric 3D render of electrical equipment cabinets and a transformer."
+ },
+ "callouts": [
+  {
+   "no": 3,
+   "x": 0.34,
+   "y": 0.41
+  },
+  {
+   "no": 4,
+   "x": 0.83,
+   "y": 0.67
+  }
+ ],
+ "located_by": "gemini-3.5-flash"
+}
