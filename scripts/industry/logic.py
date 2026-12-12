@@ -183,8 +183,8 @@ def sections(dp, kind, actual=None, c=None):
     ch = L.get("chain") or []
     wk = weakest(ch)
     out["bottom"] = [{"type": "hl", "text": bl.get("call", "")}] + ([{"type": "p", "text": f"지난 판단 대비 {bl.get('vs_prior')}. {bl.get('changed', '')}"}] if bl.get("changed") else []) \
-        + ([{"type": "table", "title": "인과 사슬 — 고리마다 증거 유형(가장 약한 고리가 결론의 강도를 정한다)", "headers": ["#", "고리", "증거 유형", "근거"],
-             "rows": [[str(i), x.get("step", ""), x.get("type", ""), x.get("ref", "")] for i, x in enumerate(ch, 1)]},
+        + ([{"type": "table", "title": "인과 사슬 — 고리마다 증거 유형(가장 약한 고리가 결론의 강도를 정한다)", "headers": ["#", "고리", "증거 유형"],   # 근거 열 제외(2026-12-12 마스터 지시) — ref는 datapack에만 남긴다
+             "rows": [[str(i), x.get("step", ""), x.get("type", "")] for i, x in enumerate(ch, 1)]},
             {"type": "p", "text": f"가장 약한 고리: {wk['step']}({wk['type']}). 이 고리가 확인되면 결론의 확신도가 오른다."}] if ch else [])
     ds = L.get("debates") or []
     if ds:
