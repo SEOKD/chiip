@@ -27,7 +27,7 @@ TIMEOUT_S = 70 * 60
 MODEL = "sonnet"
 
 PROMPT = """Chiip IB Digest 작업자다. 노션 IB Report에 마스터가 올린 산업·기업 PDF를 아래 순서대로 한 건씩 끝까지 처리해 개인 텔레그램 피드로 보낸다.
-절차·양식은 docs/tasks/chiip-pulse.md 2-6(12-05·12-08·12-11 개정)과 같다. 한 건마다:
+명령은 Bash 도구로 `py radar/ib_digest_feed.py ...` 형태 그대로 실행한다(cd·파이프·리다이렉트 없이). 절차·양식은 docs/tasks/chiip-pulse.md 2-6(12-05·12-08·12-11 개정)과 같다. 한 건마다:
 1) `py radar/ib_digest_feed.py --read <id>` 출력 전체를 읽는다(출력이 PNG 경로 목록이면 이미지 PDF — Read로 페이지 그림을 결론·요약·핵심 표가 있는 쪽까지 모두 본다).
 2) 해석본 JSON을 radar/inbox/ib_picks/<id>.json 에 쓴다 — 원소 1개 배열 [{{id,title,date,why,conclusion,claims(3~6),numbers(2~6),logic,gap,weak,next}}].
    title='증권사 - 회사/업종(티커) - 리포트 제목(한국어)', date=PDF 본문에 적힌 발행일 YYYY-MM-DD. 전부 자기 말(한국어)로 — 원문 문장 복제 금지(라이선스).
@@ -77,7 +77,7 @@ def worker():
         if not exe:
             raise RuntimeError("claude CLI 없음")
         cmd = [exe, "-p", PROMPT.format(items=_items(rows)), "--model", MODEL, "--output-format", "json",
-               "--allowedTools", "Read,Glob,Grep,Write,Edit,Bash(py radar/ib_digest_feed.py*)",
+               "--allowedTools", "Read,Glob,Grep,Write,Edit,Bash(py radar/ib_digest_feed.py:*),Bash(py radar/*),PowerShell(py radar/ib_digest_feed.py:*),PowerShell(py radar/*)",
                "--permission-mode", "dontAsk", "--permission-prompts", "none"]
         flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
         proc = subprocess.run(cmd, cwd=common.ROOT, capture_output=True, text=True, encoding="utf-8",
@@ -89,6 +89,8 @@ def worker():
         common.record_health(SOURCE_ID, ok, "" if ok else str(out.get("result", proc.stderr))[:200])
         st = common.load_state("ib_digest_worker", {})
         st["last_done"] = common.iso(common.now_kst())
+        st["last_result"] = str(out.get("result") or proc.stderr or proc.stdout)[-600:]
+        st["last_turns"] = out.get("num_turns")
         common.save_state("ib_digest_worker", st)
     finally:
         try:
