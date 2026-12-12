@@ -95,24 +95,24 @@ def footnotes(d):
 
 DEB_CSS = """<style>
 .deb{display:grid;gap:14px;margin:10px 0 18px}
-.dc{border:1px solid #2a3140;border-radius:12px;padding:14px 16px;background:#141922;color:#e8ecf3}
+.dc{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg);color:var(--fg)}
 .dc .hd{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
 .dc .qq{font-size:16px;font-weight:700;line-height:1.45}
 .dc .pp{flex:none;text-align:center;min-width:74px}
-.dc .pp b{display:block;font-size:22px;color:#7aa2ff}
-.dc .pp i{display:block;height:6px;border-radius:3px;background:#2a3140;margin-top:4px;overflow:hidden}
-.dc .pp i span{display:block;height:100%;background:#7aa2ff}
-.dc .pp small{font-size:11px;color:#8a94a6}
+.dc .pp b{display:block;font-size:22px;color:var(--c)}
+.dc .pp i{display:block;height:6px;border-radius:3px;background:var(--line);margin-top:4px;overflow:hidden}
+.dc .pp i span{display:block;height:100%;background:var(--c)}
+.dc .pp small{font-size:11px;color:var(--mut)}
 .dc .vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .dc .side{border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.6}
-.dc .mk{background:#1b2130;border-left:3px solid #8a94a6}
-.dc .me{background:#16223a;border-left:3px solid #7aa2ff}
-.dc .lb{font-size:11px;letter-spacing:.04em;color:#8a94a6;margin-bottom:4px}
-.dc .num{font-size:13px;font-weight:700;margin-top:6px;color:#e8ecf3}
-.dc .why{margin-top:10px;font-size:13.5px;line-height:1.6;padding:8px 12px;border-radius:8px;background:#1a1f2b}
+.dc .mk{background:var(--card);border-left:3px solid var(--mut)}
+.dc .me{background:color-mix(in srgb,var(--c) 9%,var(--bg));border-left:3px solid var(--c)}
+.dc .lb{font-size:11px;letter-spacing:.04em;color:var(--mut);margin-bottom:4px}
+.dc .num{font-size:13px;font-weight:700;margin-top:6px;color:var(--fg)}
+.dc .why{margin-top:10px;font-size:13.5px;line-height:1.6;padding:8px 12px;border-radius:8px;background:var(--card)}
 .dc .sg{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px}
-.dc .sg span{border:1px solid #2f3a50;border-radius:999px;padding:3px 10px;background:#111620}
-.dc .sg .dt{border-color:#7aa2ff;color:#7aa2ff;font-weight:700}
+.dc .sg span{border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:var(--card)}
+.dc .sg .dt{border-color:var(--c);color:var(--c);font-weight:700}
 @media(max-width:640px){.dc .vs{grid-template-columns:1fr}}
 </style>"""
 
@@ -180,10 +180,13 @@ def render(d):
     figs = [c for c in d.get("gallery") or [] if rh.CHARTS.get(c.get("kind"))]
     if figs:
         parts.append("<h2>한눈에 보기</h2><div class=\"gal\">" + "".join(f"<div>{rh.block({'type': 'chart', 'chart': c})}</div>" for c in figs) + "</div>")
-    names = [str(s.get("h2")) for s in d.get("sections") or []]
-    parts.append('<nav class="toc">' + "".join(f'<a href="#s{i}">{t(n)}</a>' for i, n in enumerate(names)) + "</nav>")
+    # Chiip Desk 패널 양식(2026-12-12 마스터 지시 — 절마다 역할 색·번호·'한 줄'·Exhibit 번호, desk_layout.py)
+    import desk_layout as DL
+    parts.insert(1, DL.CSS)
+    parts.append(DL.toc(d.get("sections") or [], t))
+    ctr = [1]
     for i, s in enumerate(d.get("sections") or []):
-        parts.append(f"<section id=\"s{i}\"><h2>{t(s.get('h2'))}</h2>" + "".join(_block(b, notes) for b in s.get("blocks") or []) + "</section>")
+        parts.append(DL.panel(i, s, lambda b: _block(b, notes), t, ctr))
     if notes:
         parts.append('<div class="foot" style="font-size:11px;line-height:1.5"><b>각주</b><br>'
                      + "<br>".join(f"{str(i).translate(SUP)} {t(n)}" for i, n in enumerate(notes, 1)) + "</div>")
