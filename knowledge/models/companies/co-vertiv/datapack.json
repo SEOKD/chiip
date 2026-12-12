@@ -9,15 +9,15 @@
  },
  "tax": 0.21,
  "unit": "B$",
- "as_of": "2026-11-16",
- "price_source": "TradingView 2026-11-13 종가",
+ "as_of": "2026-12-12",
+ "price_source": "2026-12-11 종가 $172.29 — Easyconomics(yfinance) 일봉·Finnhub 시세(2026-12-12 조회, TradingView 일일 한도·Fiscal.ai 주간 한도)",
  "profile": {
-  "price": 202.07,
+  "price": 172.29,
   "shares_basic": 0.385027873,
   "shares_date": "2026-09-30",
   "cash": 3.7117,
   "debt": 3.2682,
-  "source": "가격 = 2026-11-13 TradingView 종가 $202.07(yfinance 일치). 주식 수 385,027,873주(3Q26 10-Q 2026-09-30, 희석 증권과 같은 날짜). 현금 $3,512.9M + 단기투자 $198.8M = $3,711.7M. 차입 = 장기차입 $2,925.1M + 유동성 장기차입 $3.4M + 리스 부채 $339.7M = $3,268.2M(10-Q 2026-09-30, Fiscal.ai 표준화)"
+  "source": "가격 = 2026-12-11 종가 $172.29(Easyconomics(yfinance)·Finnhub 일치 — TradingView·Fiscal.ai 한도로 대체 원천). 주식 수 385,027,873주(3Q26 10-Q 2026-09-30, 희석 증권과 같은 날짜). 현금 $3,512.9M + 단기투자 $198.8M = $3,711.7M. 차입 = 장기차입 $2,925.1M + 유동성 장기차입 $3.4M + 리스 부채 $339.7M = $3,268.2M(10-Q 2026-09-30, Fiscal.ai 표준화)"
  },
  "dilution": {
   "potential_total": 0.00765,
@@ -39,7 +39,7 @@
  "main_metric": "eps",
  "main_metric_why": "회사가 조정 EPS·조정 영업이익을 가이던스 기준으로 쓰고, 감가상각이 EBITDA의 약 10%로 작다",
  "peers_basis": "ntm",
- "peers_source": "ntm 동종 = 미국 상장 전력·열관리 장비 5곳: Eaton(배전·UPS), nVent(인클로저·액체 냉각), Hubbell(전기 부품), Modine(데이터센터 냉각), Powell(배전반). Fiscal.ai forward 배수(company_ratios latest, 2026-11-16). Schneider Electric은 미국 상장이 없어 뺐다",
+ "peers_source": "ntm 동종 = 미국 상장 전력·열관리 장비 5곳: Eaton(배전·UPS), nVent(인클로저·액체 냉각), Hubbell(전기 부품), Modine(데이터센터 냉각), Powell(배전반). Fiscal.ai forward 배수(company_ratios latest, 2026-11-16). Schneider Electric은 미국 상장이 없어 뺐다 | 2026-12-12: 동종 배수는 11/16 Fiscal 값을 12/11 종가 비율로 환산(Fiscal.ai 주간 한도). Modine은 11/13 $135.66 → 12/11 $253으로 +87% — 원인 미확인, 배수가 크게 올라감",
  "quarters_hist": {
   "source": "Fiscal.ai company_financials_standardized",
   "key": "NYSE_VRT",
@@ -1830,12 +1830,13 @@
   }
  },
  "multiples_now": {
-  "pe_fwd": 20.66,
-  "ev_ebitda_fwd": 14.42,
-  "pe_fwd2": 16.78,
-  "ev_ebitda_fwd2": 11.81,
-  "pe_fwd3": 13.32,
-  "ev_ebitda_fwd3": 9.4
+  "pe_fwd": 17.62,
+  "ev_ebitda_fwd": 12.27,
+  "pe_fwd2": 14.31,
+  "ev_ebitda_fwd2": 10.05,
+  "pe_fwd3": 11.36,
+  "ev_ebitda_fwd3": 8.0,
+  "note": "2026-12-11 종가 기준 — 11/16 Fiscal 선행 배수를 가격(P/E)·EV(EV/EBITDA) 비율로 환산, 선행 추정(다음 4개 분기 EPS $9.26)은 11/16 값 유지(12/12 Fiscal.ai 한도). yfinance forward P/E 17.4배와 대조 일치"
  },
  "forward": {
   "as_of": "2026-11-16",
@@ -2013,6 +2014,10 @@
    {
     "date": "2026-10-30",
     "value": 25.81
+   },
+   {
+    "date": "2026-11-30",
+    "value": 20.28
    }
   ],
   "ev_ebitda_fwd": [
@@ -2147,6 +2152,10 @@
    {
     "date": "2026-10-30",
     "value": 18.97
+   },
+   {
+    "date": "2026-11-30",
+    "value": 14.06
    }
   ]
  },
@@ -2157,16 +2166,16 @@
    "key": "NYSE_ETN",
    "rev": 31.984,
    "ebit_margin": 0.1732,
-   "mcap": 132.346,
+   "mcap": 120.123,
    "pb": 6.3,
    "debt": 20.106,
    "cash": 0.818,
-   "ev_sales": 4.74,
+   "ev_sales": 4.36,
    "growth": 0.2009,
    "goodwill": 20.298,
    "intangibles": 12.264,
-   "pe_fwd": 20.68,
-   "ev_ebitda_fwd": 15.62,
+   "pe_fwd": 18.77,
+   "ev_ebitda_fwd": 14.36,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -2189,12 +2198,13 @@
      "ev_ebitda_fwd": 21.33
     }
    ],
-   "pe_fwd2": 18.6,
-   "ev_ebitda_fwd2": 13.88,
-   "pe_fwd3": 16.34,
-   "ev_ebitda_fwd3": 12.39,
+   "pe_fwd2": 16.88,
+   "ev_ebitda_fwd2": 12.76,
+   "pe_fwd3": 14.83,
+   "ev_ebitda_fwd3": 11.39,
    "ntm_ebit_margin": 0.2087,
-   "ntm_growth": 0.1834
+   "ntm_growth": 0.1834,
+   "price_note": "2026-11-13 $352.97 → 2026-12-11 $320.37(Finnhub) 비율로 11/16 배수 환산"
   },
   {
    "name": "nVent",
@@ -2202,16 +2212,16 @@
    "key": "NYSE_NVT",
    "rev": 5.295,
    "ebit_margin": 0.1781,
-   "mcap": 17.76,
+   "mcap": 17.11,
    "pb": 4.32,
    "debt": 2.181,
    "cash": 1.122,
-   "ev_sales": 3.55,
+   "ev_sales": 3.43,
    "growth": 0.4795,
    "goodwill": 2.676,
    "intangibles": 1.757,
-   "pe_fwd": 17.16,
-   "ev_ebitda_fwd": 11.81,
+   "pe_fwd": 16.53,
+   "ev_ebitda_fwd": 11.4,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -2234,12 +2244,13 @@
      "ev_ebitda_fwd": 16.59
     }
    ],
-   "pe_fwd2": 13.47,
-   "ev_ebitda_fwd2": 9.77,
-   "pe_fwd3": 11.62,
-   "ev_ebitda_fwd3": 8.63,
+   "pe_fwd2": 12.98,
+   "ev_ebitda_fwd2": 9.43,
+   "pe_fwd3": 11.19,
+   "ev_ebitda_fwd3": 8.33,
    "ntm_ebit_margin": 0.2155,
-   "ntm_growth": 0.3225
+   "ntm_growth": 0.3225,
+   "price_note": "2026-11-13 $114.69 → 2026-12-11 $110.49(Finnhub) 비율로 11/16 배수 환산"
   },
   {
    "name": "Powell",
@@ -2247,16 +2258,16 @@
    "key": "NASDAQ_POWL",
    "rev": 1.158,
    "ebit_margin": 0.1969,
-   "mcap": 4.972,
+   "mcap": 5.186,
    "pb": 6.58,
    "debt": 0,
    "cash": 0.634,
-   "ev_sales": 3.75,
+   "ev_sales": 3.93,
    "growth": 0.0712,
    "goodwill": 0.006,
    "intangibles": 0.005,
-   "pe_fwd": 21.33,
-   "ev_ebitda_fwd": 14.69,
+   "pe_fwd": 22.25,
+   "ev_ebitda_fwd": 15.41,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -2279,12 +2290,13 @@
      "ev_ebitda_fwd": 20.05
     }
    ],
-   "pe_fwd2": 18.59,
-   "ev_ebitda_fwd2": 12.7,
-   "pe_fwd3": 16.42,
-   "ev_ebitda_fwd3": 11.27,
+   "pe_fwd2": 19.39,
+   "ev_ebitda_fwd2": 13.33,
+   "pe_fwd3": 17.13,
+   "ev_ebitda_fwd3": 11.83,
    "ntm_ebit_margin": 0.2064,
-   "ntm_growth": 0.203
+   "ntm_growth": 0.203,
+   "price_note": "2026-11-13 $142.64 → 2026-12-11 $148.78(Finnhub) 비율로 11/16 배수 환산"
   },
   {
    "name": "Hubbell",
@@ -2292,16 +2304,16 @@
    "key": "NYSE_HUBB",
    "rev": 6.594,
    "ebit_margin": 0.2022,
-   "mcap": 22.534,
+   "mcap": 22.145,
    "pb": 5.47,
    "debt": 5.12,
    "cash": 0.355,
-   "ev_sales": 4.14,
+   "ev_sales": 4.08,
    "growth": 0.1597,
    "goodwill": 4.368,
    "intangibles": 3.143,
-   "pe_fwd": 19.06,
-   "ev_ebitda_fwd": 14.43,
+   "pe_fwd": 18.73,
+   "ev_ebitda_fwd": 14.22,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -2324,12 +2336,13 @@
      "ev_ebitda_fwd": 15.24
     }
    ],
-   "pe_fwd2": 17.09,
-   "ev_ebitda_fwd2": 13.38,
-   "pe_fwd3": 15.79,
-   "ev_ebitda_fwd3": 12.58,
+   "pe_fwd2": 16.8,
+   "ev_ebitda_fwd2": 13.19,
+   "pe_fwd3": 15.52,
+   "ev_ebitda_fwd3": 12.4,
    "ntm_ebit_margin": 0.2318,
-   "ntm_growth": 0.148
+   "ntm_growth": 0.148,
+   "price_note": "2026-11-13 $436.98 → 2026-12-11 $429.44(Finnhub) 비율로 11/16 배수 환산"
   },
   {
    "name": "Modine",
@@ -2337,16 +2350,16 @@
    "key": "NYSE_MOD",
    "rev": 3.628,
    "ebit_margin": 0.1009,
-   "mcap": 7.088,
+   "mcap": 13.219,
    "pb": 5.72,
    "debt": 0.724,
    "cash": 0.151,
-   "ev_sales": 2.11,
+   "ev_sales": 3.8,
    "growth": 0.3507,
    "goodwill": 0.29,
    "intangibles": 0.185,
-   "pe_fwd": 15.5,
-   "ev_ebitda_fwd": 12.52,
+   "pe_fwd": 28.91,
+   "ev_ebitda_fwd": 22.54,
    "hist_q": [
     {
      "date": "2025-12-31",
@@ -2369,12 +2382,13 @@
      "ev_ebitda_fwd": 13.4
     }
    ],
-   "pe_fwd2": 11.49,
-   "ev_ebitda_fwd2": 8.32,
-   "pe_fwd3": 8.42,
-   "ev_ebitda_fwd3": 6.24,
+   "pe_fwd2": 21.43,
+   "ev_ebitda_fwd2": 14.98,
+   "pe_fwd3": 15.7,
+   "ev_ebitda_fwd3": 11.23,
    "ntm_ebit_margin": 0.159,
-   "ntm_growth": -0.0392
+   "ntm_growth": -0.0392,
+   "price_note": "2026-11-13 $135.66 → 2026-12-11 $253.0(Finnhub) 비율로 11/16 배수 환산"
   }
  ],
  "assets": {
@@ -3203,14 +3217,14 @@
   "fiscal_profile": {
    "companyKey": "NYSE_VRT",
    "terminalUrl": "https://fiscal.ai/company/NYSE-VRT",
-   "price": 202.07,
-   "market_cap": 77.81,
+   "price": 172.29,
+   "market_cap": 66.34,
    "total_cash": 3.7117,
    "total_debt": 2.9285,
    "shares_outstanding": 0.385027873,
-   "as_of": "2026-11-13",
+   "as_of": "2026-12-11",
    "balance_date": "2026-09-30",
-   "note": "시총 = 385.03M주 × $202.07 = $77.8B(yfinance market_cap $77.81B 일치)"
+   "note": "시총 = 385.03M주 × $172.29 = $66.3B(yfinance market_cap $66.34B 일치). 12/12 Fiscal.ai 주간 한도라 배수는 11/16 Fiscal 값을 가격 비율로 환산"
   },
   "quarters_gaap": {
    "rev": {
@@ -3525,6 +3539,31 @@
    "date": "2026-11-13",
    "tag": "연간 배당 60% 인상($0.25 → $0.40), 고밀도 원격 전력반 출시",
    "kind": "8-K"
+  },
+  {
+   "date": "2026-11-16",
+   "tag": "ATLAS 시험 센터 공개 — 실리콘 전 AI 인프라 검증(보도자료)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-17",
+   "tag": "800V DC 전원 구조 확대 발표(보도자료)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-19",
+   "tag": "Solenis와 액체 냉각 유체 관리 제휴(보도자료)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "UAE 전력 장비 생산 캐파 확대(보도자료)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-12-12",
+   "tag": "SemiAnalysis '데이터센터 지을 사람' 보고서 — 모듈화가 인력난 해법(업계 보고서)",
+   "kind": "sector"
   }
  ],
  "revision_events": [
@@ -3568,6 +3607,12 @@
    "kind": "내러티브",
    "tag": "AI 트레이드 되돌림 업종 급락",
    "source": "https://www.tradingview.com/news/DJN_DN20261105016432:0-the-unwinding-of-the-ai-trade-is-taking-these-stocks-down-with-it-the-most-barrons-com/"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "내러티브",
+   "tag": "SemiAnalysis: 일체형 모듈 비중 2026 6%→2030 31% 전망",
+   "source": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
   }
  ],
  "segments_hist": {
@@ -4237,7 +4282,7 @@
     "why": "고객의 자금 조달 속도가 발주 위험"
    },
    {
-    "name": "통신·산업·상업",
+    "name": "통신사·산업 설비 운영사",
     "alias": "comms/industrial",
     "share": "미확인",
     "prior": "미확인",
@@ -4252,7 +4297,7 @@
   "as_of": "2025-12-31",
   "reported_backlog": 15.0,
   "backlog_label": "수주잔고",
-  "summary": "건별 수주는 공개하지 않는다. 마지막 공시 잔고는 2025-12-31 $15.0B(전년 $7.2B)이고, 2026년에는 잔고·주문 금액을 밝히지 않는다 — 3Q 주문 증가율(+100% 이상)과 선수금 $4.12B만 공개됐다.",
+  "summary": "건별 수주는 공개하지 않는다. 마지막 공시 잔고는 2025-12-31 $15.0B(전년 $7.2B)이고, 2026년에는 잔고·주문 금액을 밝히지 않는다 — 3Q 주문 증가율(+100% 이상)과 선수금 $4.12B만 공개됐다. 고객 선수금(이연 매출) $4.12B(2026-09-30, 10-Q)는 이 잔고 안에 들어 있어 따로 더하지 않는다.",
   "items": [
    {
     "name": "회사 전체 수주잔고",
@@ -4271,22 +4316,6 @@
     "source": "Fiscal.ai KPI(4Q25 잔고)·3Q 콜",
     "start": "2025-12",
     "end": "2027-06"
-   },
-   {
-    "name": "고객 선수금(이연 매출)",
-    "status": "확정",
-    "total": 4.12,
-    "progress": "미확인",
-    "margin": "미확인",
-    "margin_kind": "매출총이익률",
-    "margin_basis": "-",
-    "speed": "대부분 12개월 안 인식(유동 부채 분류)",
-    "blockers": [
-     "고객 일정 변경"
-    ],
-    "source": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm",
-    "start": "2026-09",
-    "end": "2027-09"
    }
   ]
  },
@@ -4501,7 +4530,9 @@
   "MOSFET": "전력 스위칭용 트랜지스터",
   "RPO": "잔여 이행 의무, 계약 잔고 중 아직 매출로 잡지 않은 몫",
   "JP": "일본",
-  "XDU": "Vertiv의 액체 냉각 CDU 제품 이름"
+  "XDU": "Vertiv의 액체 냉각 CDU 제품 이름",
+  "MEP": "기계·전기·배관 설비 공사",
+  "UAE": "아랍에미리트"
  },
  "names": [
   "Vertiv",
@@ -4547,7 +4578,13 @@
   "TradingView",
   "GLJ",
   "GS",
-  "JP Morgan"
+  "JP Morgan",
+  "FIX",
+  "Comfort Systems",
+  "SemiAnalysis",
+  "Solenis",
+  "STRL",
+  "EME"
  ],
  "multiple_view": {
   "adj": 0.0,
@@ -4773,9 +4810,9 @@
   "points": [
    {
     "title": "주문 두 배, 배수 절반",
-    "claim": "수요 지표는 1년 중 가장 강한데 Fwd P/E는 5월 고점 이후 절반 아래로 내려왔다",
+    "claim": "수요 지표는 1년 중 가장 강한데 Fwd P/E는 4월 말 48배에서 3분의 1 수준으로 내려왔다",
     "evidence": "3Q 주문 전년 대비 100% 이상, FY26 가이던스 매출 $14.65B·조정 EPS 약 $7.15(+70%), FY27 EPS 컨센서스 8/1 $8.88 → 11/12 $9.70",
-    "variant": "시장은 11월 업종 매도에서 배수만 봤다 — Fwd 1Y P/E 20.7배는 동종 중앙 19.1배와 8% 차이뿐이고, FY27 EPS 성장(+36%)은 동종보다 높다",
+    "variant": "시장은 11~12월 업종 매도에서 배수만 봤다 — Fwd 1Y P/E 17.6배는 동종 중앙 18.8배보다 낮아졌고, FY27 EPS 성장(+36%)은 동종보다 높다",
     "proof": "4Q26 실적에서 매출 약 $4.47B·OPM 25.8% 달성과 2027 가이던스 성장률",
     "source": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
    },
@@ -4788,12 +4825,12 @@
     "source": "https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
    },
    {
-    "title": "전력·냉각 묶음이 800V DC로 넘어간다",
-    "claim": "랙 전력이 800V 직류·중전압으로 바뀌는 다음 세대에서 UPS·배전·CDU를 묶어 파는 공급사가 유리하다",
-    "evidence": "11/12 중전압 UPS 공개(출하 2027 중반), 11/4 Infineon 3년 Si·SiC 공급 계약, 서비스 매출 3Q +41%",
-    "variant": "컨센서스 FY28 매출 성장은 +20%로 FY27 +33%보다 낮다 — 800V 전환이 2028년에 교체 수요를 만들면 추정이 낮다",
-    "proof": "2027년 800V DC 첫 대형 설치의 공급사 발표",
-    "source": "https://www.tradingview.com/news/prnewswire:c678035a577b0:0-vertiv-introduces-medium-voltage-power-system-to-help-ai-data-centers-connect-to-the-grid-faster-and-free-indoor-space-for-compute/"
+    "title": "데이터센터가 공장에서 만들어진다",
+    "claim": "부지에 전기·기계 숙련공이 모자라 전력·냉각을 공장에서 미리 조립한 모듈로 옮기는 흐름이 시작됐다 — OneCore는 전력·냉각·IT를 한 블록으로 묶은 제품이다",
+    "evidence": "SemiAnalysis(12/12) 추정: 일체형 모듈은 MEP 현장 작업 −63%, 신규 IT 전력 중 비중 2026 6% → 2030 31%(가속 시나리오). OneCore 출시 보도자료(2025-08-05) 5~50MW 블록, 11/12 중전압 전력 시스템·11/17 800V DC 확대",
+    "variant": "컨센서스 FY28 매출 성장은 +20%로 FY27 +33%보다 낮다 — 모듈 비중이 2028년 19%로 오르면 통합 납품사의 몫이 추정보다 클 수 있다. 다만 같은 몫을 Schneider·Eaton·Comfort Systems도 노린다",
+    "proof": "4Q 실적·10-K에서 통합 모듈(Integrated Modular) 매출·주문을 따로 밝히는지, OneCore 대형 수주 발표",
+    "source": "https://www.prnewswire.com/news-releases/vertiv-announces-vertiv-onecore-to-accelerate-deployment-of-scalable-prefabricated-infrastructure-for-ai-hpc-and-high-density-5-mw-data-centers-302522036.html"
    }
   ],
   "momentum": [
@@ -4833,6 +4870,20 @@
     "reaction": "이틀 −25%(11/3 $235.97 → 11/5 $176.73, 계산)"
    },
    {
+    "date": "2026-12-07",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "AI 인프라 업종 재차 매도(회사 사건 없음)",
+    "reaction": "하루 −8.8%(12/4 $191.54 → 12/7 $174.77, 계산)"
+   },
+   {
+    "date": "2026-12-12",
+    "status": "완료",
+    "kind": "생성",
+    "event": "SemiAnalysis 인력 보고서 — 데이터센터 공장 모듈화가 인력난 해법",
+    "reaction": "12/12 장 전 발표 — 반응은 다음 거래일 확인"
+   },
+   {
     "date": "2027-02 중순(예상)",
     "status": "예정",
     "kind": "확인",
@@ -4858,18 +4909,18 @@
    }
   ],
   "trade": {
-   "watch": "차트 지지 구간이 약세 시나리오 가격과 겹치는 곳 — 11/5 종가 저점 $176.73 부근",
+   "watch": "차트 지지 구간이 약세 시나리오 가격과 겹치는 곳 — 11/20 종가 저점 $166.24 부근",
    "confirm": "4Q 매출 $4.47B 이상과 2027 유기 성장 가이던스 25% 이상(2027년 2월)",
-   "invalid": "이연 매출이 2개 분기 연속 감소하거나 11/5 종가 저점 $176.73 이탈",
+   "invalid": "이연 매출이 2개 분기 연속 감소하거나 11/20 종가 저점 $166.24 이탈",
    "trim": "목표주가 근처에서는 주문 공시 여부와 재고 증가 속도를 다시 본다",
    "style": "실적 당일 ±17~25% 움직임이 반복됐다(2/11 +24.5%, 7/29 −17.3%, 10/28 +16.5%) — 이벤트 직전 추격을 경계한다"
   }
  },
  "narrative": {
-  "as_of": "2026-11-16",
+  "as_of": "2026-12-12",
   "stage": "컨센서스",
   "crowding": "보통(공매도 유통 주식의 2.9%, Quantral 7일 Strong 78, 기관 보유 82%)",
-  "summary": "'AI 데이터센터 전력·냉각 대표주'라는 이야기는 3분기 주문 +100%로 다시 증명됐지만, 시장은 그 이야기에 붙였던 배수를 걷어 냈다(5/14 종가 고점 $376.23 대비 −46%). 지금 가격은 주문이 이익이 되는 속도와 AI CAPEX 사이클의 위치를 묻는다.",
+  "summary": "'AI 데이터센터 전력·냉각 대표주'라는 이야기는 3분기 주문 +100%로 다시 증명됐지만, 시장은 그 이야기에 붙였던 배수를 걷어 냈다(5/14 종가 고점 $376.23 대비 −54%). 새로 붙을 수 있는 이야기는 '데이터센터의 제조업화' — 숙련공이 모자란 부지 대신 공장에서 전력·냉각을 미리 조립하는 흐름이다. 다만 그 몫을 Vertiv가 얼마나 가져가는지는 아직 회사 숫자로 확인되지 않는다.",
   "layers": {
    "sell_side": {
     "metrics": [
@@ -4968,7 +5019,8 @@
      ]
     ],
     "read": "언론은 회사보다 업종(AI 트레이드 되돌림·선거 뒤 데이터센터 반발)을 말한다."
-   }
+   },
+   "press": []
   },
   "factors": [
    {
@@ -4985,6 +5037,21 @@
     "status": "강화",
     "falsifier": "2027 가이던스 유기 성장 20% 미만",
     "source": "3Q 콜"
+   },
+   {
+    "name": "데이터센터 제조업화(모듈화)",
+    "thesis": "전기·기계 숙련공이 부지에 모자라 전력·냉각을 공장에서 미리 조립한 모듈로 옮기면, 모듈을 통합·검증해 납품하는 회사의 몫이 커진다",
+    "inputs": "매출 성장·배수",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "SemiAnalysis 추정(12/12): 일체형 모듈은 MEP 현장 작업 −63%, 신규 IT 전력 중 비중 2026 6%→2028 19%→2030 31%(가속 시나리오), AI 데이터센터 인프라비 MW당 $15.0M 중 증가분의 37%가 인력 비용. Vertiv OneCore는 공장 조립 전력·냉각·IT 일체 블록(출시 보도자료 5~50MW, 제품 페이지 10~250MW)",
+    "status": "강화",
+    "falsifier": "4Q 실적·2027 가이던스에서 통합 모듈(Integrated Modular) 매출·주문을 따로 밝히지 않거나 비중이 늘지 않음 — 모듈 수요를 FIX·Schneider·Eaton이 나눠 가짐",
+    "source": "SemiAnalysis 2026-12-12(유료 — 요지만), Vertiv OneCore 보도자료 2025-08-05·제품 페이지"
    },
    {
     "name": "마진 체질 변화",
@@ -5063,13 +5130,13 @@
    }
   ],
   "lead": {
-   "summary": "Vertiv의 기업가치는 **두 배로 늘어난 주문이 얼마나 빨리 25% 마진의 매출로 바뀌느냐**로 정해진다. 이익 추정은 3분기 실적 뒤 더 올랐는데 주가는 실적 발표일 종가보다 17% 낮다 — AI 전력 업종 배수가 깎인 몫이다.",
+   "summary": "Vertiv의 기업가치는 **두 배로 늘어난 주문이 얼마나 빨리 25% 마진의 매출로 바뀌느냐**, 그리고 **데이터센터 건설이 공장 조립 모듈로 옮겨갈 때 그 몫을 누가 가져가느냐**로 정해진다. 이익 추정은 3분기 실적 뒤 그대로인데 주가는 실적 발표일 종가보다 29% 낮다 — AI 전력 업종 배수가 깎인 몫이다.",
    "value_story": "이 회사는 데이터센터의 전력(UPS·배전·버스웨이)과 냉각(공랭·액체 냉각·칠러)을 설계·제작하고 설치 뒤 유지보수까지 맡는다. 매출의 69%가 미주이고 81%가 제품, 19%가 서비스다. 성장 속도는 공장 출하 캐파가, 배수는 AI CAPEX 사이클에 대한 믿음이 정한다.",
    "premium": {
-    "multiple": "Fwd 1Y P/E 20.7배로 동종 중앙값(Eaton·nVent·Hubbell·Modine·Powell) 19.1배보다 약 8% 높다. 4월 말 48배에서 절반 아래로 내려왔다.",
+    "multiple": "Fwd 1Y P/E 17.6배로 동종 중앙값(Eaton·nVent·Hubbell·Powell·Modine) 18.8배보다 약 6% 낮다. 4월 말 48배에서 3분의 1 수준으로 내려왔다.",
     "eps": "다음 4개 분기 EPS 컨센서스 $9.26은 TTM 조정 EPS $6.26보다 48% 많다. FY27 EPS는 8/1 $8.88 → 11/12 $9.70으로 +9%."
    },
-   "why_excited": "2026년 초 투자자들은 잔고가 1년 새 두 배($15.0B)가 된 데 열광했다 — 2/11 하루 +24.5%, Fwd 1Y P/E는 4월 말 48배까지 올랐다. 식은 이유는 두 번이다: 7월 2Q 공급 차질로 매출이 컨센서스에 못 미쳐 하루 −17%, 11월 초 AI 트레이드 되돌림과 JPMorgan의 'AI CAPEX 후반부' 신중론으로 업종째 급락. 3분기 주문 +100%는 회사 숫자가 식은 것이 아님을 보여 줬지만, 주문 금액을 공시하지 않아 시장은 확인하지 못한다.",
+   "why_excited": "2026년 초 투자자들은 잔고가 1년 새 두 배($15.0B)가 된 데 열광했다 — 2/11 하루 +24.5%, Fwd 1Y P/E는 4월 말 48배까지 올랐다. 식은 이유는 두 번이다: 7월 2Q 공급 차질로 매출이 컨센서스에 못 미쳐 하루 −17%, 11월 초 AI 트레이드 되돌림과 JPMorgan의 'AI CAPEX 후반부' 신중론으로 업종째 급락. 3분기 주문 +100%는 회사 숫자가 식은 것이 아님을 보여 줬지만, 주문 금액을 공시하지 않아 시장은 확인하지 못한다. 12월 들어서는 12/7 하루 −8.8%를 포함해 다시 밀려 12/11 $172.29로 52주 고점 대비 −55%다(원인은 업종 동반으로 보이나 회사 사건은 확인되지 않음). 12/12 SemiAnalysis는 미국 데이터센터 건설 인력이 2028년까지는 전국 단위로 충분하지만 부지 지역에 모자라고, 그 해법이 전력·냉각의 공장 모듈화라고 분석했다 — Vertiv OneCore가 바로 그 제품군이다.",
    "lenses": [
     {
      "lens": "구조적 체질 변화",
@@ -5288,6 +5355,81 @@
      "falsifier": "-"
     }
    }
+  }
+ },
+ "sources": [
+  "SemiAnalysis, 'Is the US Running Out of People to Build Datacenters?' 2026-12-12 https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to — 유료 뉴스레터, 마스터가 붙인 한국어 정리본 요지만(문장 복제 없음). VRT를 '모듈화 수혜'로 꼽은 표는 정리본 작성자의 추가 해석이고 SemiAnalysis가 직접 지목한 단기 수혜는 STRL·FIX·EME"
+ ],
+ "sources_semianalysis": "SemiAnalysis, 'Is the US Running Out of People to Build Datacenters?' 2026-12-12 https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to — 유료 뉴스레터, 마스터가 붙인 한국어 정리본 요지만(문장 복제 없음). VRT를 '모듈화 수혜'로 꼽은 표는 정리본 작성자의 추가 해석이고 SemiAnalysis가 직접 지목한 단기 수혜는 STRL·FIX·EME",
+ "people_pack": {
+  "route": "sec",
+  "cik": "1674101",
+  "as_of": "2026-12-12",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000119312526174898/d18663ddef14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-02-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm"
+  },
+  "form4_12m": {
+   "filings": 89,
+   "read": 40,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 9,
+   "sell_usd": 6937609,
+   "sell_planned_n": 9
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "컨센서스 매출 경로 FY2026→FY2028이 연 26.4%로 5년 2배 기준(연 14.9%)을 넘고(계산), 3Q 주문이 전년 대비 100% 넘게 늘었다. 반대 근거 — 2026년 잔고 금액을 공시하지 않아 경로를 1차 자료로 다 확인할 수 없다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "ROIC 41.3%(계산)가 자본비용을 크게 넘고 조정 OPM이 25%로 Eaton·nVent·Hubbell보다 높다 — 전력·냉각·서비스를 한 묶음으로 설계·시험하는 범위가 숫자로 보인다. 반대 근거 — 투하자본이 선수금 $4.12B로 작아진 몫이 있다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1674101/000162828026067893/vrt-20260930.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "재투자율 4.7%(계산)로 설비투자가 감가상각을 크게 넘지 않고, 증설은 고객 선수금과 인수(Great Lakes·PurgeRite 등)로 메운다. 재투자로 성장하는 구조라고 보기 어렵다 — 반대 근거는 UAE·미주 공장 증설 발표(12/8)다",
+    "evidence": "3Q26 10-Q · UAE 캐파 확대 보도자료(2026-12-08)"
+   },
+   "people": {
+    "verdict": "unknown",
+    "why": "최근 12개월 Form 4 장내 매수 0건·매도 9건 $6.9M(모두 사전 계획 매도)로 한쪽으로 기울 재료가 약하다",
+    "evidence": "Form 4(people_pack) · 위임장 2026-04-24"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "2년 뒤 EPS가 다음 12개월보다 23.1% 높고(계산) FY27 EPS 추정이 8월 뒤 9% 올랐다. SemiAnalysis(12/12)가 짚은 데이터센터 공장 모듈화는 OneCore 같은 일체형 제품의 몫을 키우는 방향이다. 반대 근거 — 유동성 국면이 긴축 쪽이다",
+    "evidence": "3Q26 실적 보도자료(8-K 2026-10-28) · Vertiv OneCore 보도자료(2025-08-05)"
+   },
+   "mispricing": {
+    "verdict": "unknown",
+    "why": "Fwd 1Y P/E 17.6배로 동종 중앙값보다 조금 낮아졌다 — 2027 성장 가이던스가 25% 이상이면 싸고, 20% 아래면 지금 배수도 낮지 않다. 2월 4Q 실적이 가린다",
+    "evidence": "이 리포트의 멀티플·DCF 계산"
+   }
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "성장 자금을 자기 설비투자보다 고객 선수금에 기대 — 선수금이 줄면 캐파 증설과 현금흐름이 함께 꺾인다"
+  },
+  "hold": {
+   "kpis": [
+    "이연 매출(고객 선수금) $4B 이상",
+    "조정 OPM 23% 이상",
+    "통합 모듈 매출·주문 공시 여부"
+   ],
+   "rule": "가격만 빠지고 선수금과 조정 OPM이 유지되면 투자 논리는 유지 — 선수금이 2개 분기 연속 줄거나 OPM이 23% 아래면 다시 본다"
   }
  }
 }
