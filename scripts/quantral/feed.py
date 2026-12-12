@@ -11,11 +11,12 @@
 순위는 <주차>_data.json(결정론 순위) 상위 10. 한글명·내러티브는 모델 몫으로 <주차>_report.json의 "feed" 블록에 쓴다:
   "feed": {"names": {"NVDA": "엔비디아", ...},
            "narratives": [{"title": "조롱거리가 된 엔비디아", "body": "… 강세 쪽에서는 … 약세 쪽에서는 …"}, ...]}
-관문: 상위 10 한글명 전부, 내러티브 3~5개, 제목 ≤24자, 본문 ≤400자, 본문마다 '강세'와 '약세'가 모두 있어야 한다.
+관문: 상위 10 한글명 전부, 내러티브 2~3개, 제목 ≤24자, 본문 ≤230자, 본문마다 '강세'와 '약세', 전체 ≤1,024자(텔레그램 캡션 한도).
+2026-12-12 마스터 지시 "HTML 파일과 관심종목 & 내러티브 글을 텔레그램 피드 한 개에 같이 보내라" — 글은 HTML 파일의 캡션.
 내러티브는 읽은 글(report.json themes·notes)에 있는 논지만 자기 말로 — 직접 인용·작성자 이름 금지, 수치는 커뮤니티 주장.
 
 사용: py scripts/quantral/feed.py <YYYY-Www>          # 미리보기
-      py scripts/quantral/feed.py <YYYY-Www> --send   # 마스터 개인 봇으로 1통(그 뒤 HTML 파일은 제목 캡션만 붙여 따로)
+      py scripts/quantral/feed.py <YYYY-Www> --send   # HTML 파일 + 이 글을 캡션으로, 마스터 개인 봇 1통
 """
 import json
 import sys
@@ -32,14 +33,14 @@ def gate(rows, feed):
     names = feed.get("names") or {}
     errs += [f"한글명 없음: {r['ticker']}" for r in rows if not names.get(r["ticker"])]
     nar = feed.get("narratives") or []
-    if not 3 <= len(nar) <= 5:
-        errs.append(f"내러티브 {len(nar)}개 — 3~5개")
+    if not 2 <= len(nar) <= 3:
+        errs.append(f"내러티브 {len(nar)}개 — 2~3개")
     for i, n in enumerate(nar, 1):
         t, b = n.get("title", ""), n.get("body", "")
         if not t or len(t) > 24:
             errs.append(f"내러티브 {i} 제목 {len(t)}자 — 1~24자")
-        if not b or len(b) > 400:
-            errs.append(f"내러티브 {i} 본문 {len(b)}자 — 1~400자")
+        if not b or len(b) > 230:
+            errs.append(f"내러티브 {i} 본문 {len(b)}자 — 1~230자")
         if "강세" not in b or "약세" not in b:
             errs.append(f"내러티브 {i} 본문에 강세·약세 양쪽이 없다")
     return errs
@@ -58,7 +59,10 @@ def build(week):
     lines += ["", "➡️내러티브"]
     for n in feed["narratives"]:
         lines += ["", n["title"], n["body"]]
-    return "\n".join(lines)
+    text = "\n".join(lines)
+    if len(text) > 1024:
+        raise SystemExit(f"[Quantral 피드 관문] 전체 {len(text)}자 — 캡션 한도 1,024자")
+    return text
 
 
 def main(argv):
@@ -71,7 +75,7 @@ def main(argv):
     if "--send" in argv:
         sys.path.insert(0, str(ROOT / "radar"))
         import notify
-        print("발송:", notify.send(text, level="REPORT"))
+        print("발송:", notify.send_document(str(OUT / f"{argv[0]}.html"), caption=text, level="REPORT"))
     return 0
 
 
