@@ -321,12 +321,9 @@ def slate_guard(eid, why, today=None):
     전체 리포트의 IB식 등급(v2_to_report 관문)이 한다. 사전 업사이드가 틀렸으면 --slate-set <id> upside=<값>으로 고치고 --choose"""
     if "사전 관문" not in why:
         return None
-    s = slate_load(today)
-    picked = {canon(x) for r in (s or {}).get("runs") or [] for x in r.get("picked") or []}
-    if canon(eid) in picked:
-        return (f"{eid}는 오늘 슬레이트 선정 종목 — 사전 관문으로 막지 않는다. 전체 리포트를 쓰고 v2_to_report 등급 관문에 맡기거나, "
-                f"사전 업사이드를 고치려면 --slate-set {eid} upside=<소수> note=<근거> 뒤 --choose")
-    return None
+    # 옛 사전 관문(Fwd 배수가 동종 중앙의 1.3배 이내)은 폐지(2026-12-12 마스터 지시 "옛 사전 관문 … 제외하라") — 어떤 종목도 이 사유로 막지 않는다
+    return (f"사전 관문은 폐지됐다 — {eid}는 전체 리포트를 쓰고 v2_to_report 등급 관문(업사이드 0% 이상·알파 5.0·IB식 Buy 이상)에 맡긴다. "
+            f"슬레이트 사전 업사이드가 틀렸으면 --slate-set {eid} upside=<소수> note=<근거> 뒤 --choose")
 
 
 def block(eid, why):
@@ -573,7 +570,7 @@ def _pct_rank(xs):
 
 
 def slate_choose(today=None):
-    """알파 5.0 이상·사전 업사이드 0 초과 후보를 알파·업사이드 백분위 평균으로 순위 → 리포트 2종목(신규 1개 이상).
+    """알파 5.0 이상·사전 업사이드 0% 이상 후보를 알파·업사이드 백분위 평균으로 순위 → 리포트 2종목(신규 1개 이상).
     이미 쓰거나(--done) 막힌(--blocked — IB식 등급 Buy 미만 포함) 종목은 빼고 다음 순위로 채운다"""
     s = slate_load(today)
     if not s or not s["runs"]:
@@ -581,7 +578,7 @@ def slate_choose(today=None):
     run = s["runs"][-1]
     gone = blocked_ids() | {r for r in recent(today or date.today(), 1)}
     gone |= {canon(x) for x in gone}   # ADR id로 막힌 종목은 본주 id로도 빠진다(2026-12-12)
-    el = [c for c in run["cands"] if (c.get("alpha") or 0) >= 5.0 and (c.get("upside_est") or 0) > 0 and c["id"] not in gone]
+    el = [c for c in run["cands"] if (c.get("alpha") or 0) >= 5.0 and c.get("upside_est") is not None and c["upside_est"] >= 0 and c["id"] not in gone]   # 업사이드 0% 이상(2026-12-12 마스터 지시)
     wait = [c["id"] for c in run["cands"] if c.get("alpha") is None or c.get("upside_est") is None]
     if not el:
         return {"pick": [], "ranked": [], "unfilled": wait, "reason": "알파 5.0 이상·업사이드 양수 후보 없음" + (f" — 알파·업사이드 미기입 {len(wait)}종목" if wait else "")}
