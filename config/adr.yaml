@@ -1,0 +1,7 @@
+# 미국 ADR 우선(2026-12-12 마스터 지시 "ASX, TSM, SKHY처럼 ADR 종목은 본주보다 ADR 중심으로 봐라(미국 증시가 중심)")
+# scripts/tenbagger/pick_report.py adr_map()이 읽는다. 기본 명단은 config/valuation.yaml에서 region이 US가 아니고 sec_ticker가 있는 종목이고,
+# 여기서는 ADR 1주가 본주 몇 주인지(ratio)와 추가 종목만 적는다. ratio를 모르면 null — 본주 자료를 ADR로 옮길 때 ratio 없이 환산하지 않는다(미확인).
+adr:
+  co-ase: {ticker: ASX, ratio: 2, source: "12/12 Analysis 사전 점검에서 정정한 ADS 1주=보통주 2주 — 20-F 표지로 다시 확인할 것"}
+  co-tsmc: {ticker: TSM, ratio: 5, source: "TSMC 20-F — ADS 1주=보통주 5주"}
+  co-skhynix: {ticker: SKHY, ratio: null, source: "Nasdaq ADR(CIK 2120882) — 비율은 F-6·20-F로 확인 전 미확인"}

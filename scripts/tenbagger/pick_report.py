@@ -126,7 +126,33 @@ def _universe():
             for r in v.get("rows") or []:
                 cid = "us-" + "".join(ch for ch in str(r.get("ticker", "")).lower() if ch.isalnum())
                 out.setdefault(cid, {"id": cid, "name": r.get("name"), "ticker": r.get("ticker"), "market": "us"})
+    for k, v in adr_map().items():   # ADR 우선 — 리포트 티커·시장은 미국 ADR, 본주 코드는 local_code로만(2026-12-12)
+        if k in out:
+            out[k] = {**out[k], "local_code": out[k].get("ticker"), "ticker": v["ticker"], "market": "us", "adr_ratio": v.get("ratio")}
     return out
+
+
+def adr_map():
+    """비미국 본주 id → 미국 ADR 정보(2026-12-12 마스터 지시 "ADR 종목은 본주보다 ADR 중심으로 봐라(미국 증시가 중심)").
+    기본 = config/valuation.yaml에서 region이 US가 아니고 sec_ticker가 있는 종목, config/adr.yaml이 비율·추가 종목을 덧붙인다"""
+    m = {}
+    d = yaml.safe_load((ROOT / "config" / "valuation.yaml").read_text(encoding="utf-8")) or {}
+    for u in (d.get("universe") or []) + (d.get("extra") or []):
+        if u.get("sec_ticker") and str(u.get("region") or "").upper() != "US":
+            m[u["id"]] = {"ticker": str(u["sec_ticker"]).upper(), "ratio": None}
+    a = ROOT / "config" / "adr.yaml"
+    for k, v in ((yaml.safe_load(a.read_text(encoding="utf-8")) or {}).get("adr") or {} if a.exists() else {}).items():
+        m[k] = {**m.get(k, {}), **v, "ticker": str(v.get("ticker") or m.get(k, {}).get("ticker")).upper()}
+    return m
+
+
+def canon(eid, _m=None):
+    """같은 회사의 ADR id(us-asx)와 본주 id(co-ase)를 본주 id 하나로 — 중복·건너뜀·작성 기록을 한 회사로 센다"""
+    m = adr_map() if _m is None else _m
+    for k, v in m.items():
+        if eid == k or eid == "us-" + v["ticker"].lower() or str(eid).upper() == v["ticker"]:
+            return k
+    return eid
 
 
 def ever_reported():
@@ -289,6 +315,20 @@ def report_low(eid, why):
         print(f"[미달 보고 실패] {type(e).__name__}: {e}")
 
 
+def slate_guard(eid, why, today=None):
+    """슬레이트에서 고른 종목은 '업사이드 사전 관문'으로 막지 않는다(2026-12-12 — LGN·ASX가 --choose로 뽑힌 뒤 옛 사전 관문
+    '선정 ÷ 현재 1.3~1.4배'로 다시 걸러져 리포트 0건). 사전 업사이드는 --slate-set에서 한 번만 재고, 뽑힌 뒤의 판정은
+    전체 리포트의 IB식 등급(v2_to_report 관문)이 한다. 사전 업사이드가 틀렸으면 --slate-set <id> upside=<값>으로 고치고 --choose"""
+    if "사전 관문" not in why:
+        return None
+    s = slate_load(today)
+    picked = {canon(x) for r in (s or {}).get("runs") or [] for x in r.get("picked") or []}
+    if canon(eid) in picked:
+        return (f"{eid}는 오늘 슬레이트 선정 종목 — 사전 관문으로 막지 않는다. 전체 리포트를 쓰고 v2_to_report 등급 관문에 맡기거나, "
+                f"사전 업사이드를 고치려면 --slate-set {eid} upside=<소수> note=<근거> 뒤 --choose")
+    return None
+
+
 def block(eid, why):
     from datetime import datetime
     why = _fix(why)
@@ -436,10 +476,16 @@ def build_slate(today=None):
     ever = ever_reported()
     prev = slate_load(today) or {"runs": []}
     used = {c["id"] for r in prev["runs"] for c in r["cands"]}
-    skip = recent(today) | blocked_ids() | used
+    am = adr_map()
+    skip = {canon(x, am) for x in recent(today) | blocked_ids() | used} | recent(today) | blocked_ids() | used
     al = ROOT / "knowledge" / "models" / "alpha" / "latest.json"
     d = json.loads(al.read_text(encoding="utf-8")) if al.exists() else {}
     rows, th = d.get("rows") or {}, float(d.get("threshold", 5.0))
+    for k, v in am.items():   # ADR id(us-asx)의 알파는 본주 id(co-ase)로 모은다 — 둘 다 있으면 최신 산정일 쪽
+        u = "us-" + v["ticker"].lower()
+        if u in rows:
+            a_, b_ = rows.pop(u), rows.get(k)
+            rows[k] = a_ if not b_ or str(a_.get("date") or a_.get("as_of") or "") >= str(b_.get("date") or b_.get("as_of") or "") else b_
     tk = lambda k: str((uni.get(k) or {}).get("ticker") or "")
     try:
         sys.path.insert(0, str(ROOT / "radar"))
@@ -457,7 +503,8 @@ def build_slate(today=None):
         return True
 
     def is_new(k):
-        return k not in ever and tk(k).upper() not in ever
+        al_ = {k, canon(k, am)} | ({"us-" + am[canon(k, am)]["ticker"].lower(), am[canon(k, am)]["ticker"]} if canon(k, am) in am else set())
+        return not (al_ & ever) and tk(k).upper() not in ever and not any(x.upper() in ever for x in al_)
 
     def is_us(k):
         m = (uni.get(k) or {}).get("market")
@@ -471,6 +518,7 @@ def build_slate(today=None):
     src += [(k, "신규 — 신규 발굴 장부, 알파 미산정") for k in new_unscored(today, 200)]
     if dn:
         src += [(i, f"신규 — {why}") for i, _, why in dn.candidates(today)]
+    src = [(canon(k, am), why) for k, why in src]
     for k, why in src:   # 미국 20개 이상을 맞출 수 있게 미국·비미국을 각각 넉넉히 모은 뒤 고른다
         if sum(c["us"] for c in new) >= SLATE_N and sum(not c["us"] for c in new) >= SLATE_N - SLATE_US_MIN:
             break
@@ -532,6 +580,7 @@ def slate_choose(today=None):
         raise SystemExit("오늘 슬레이트가 없다 — 먼저 --slate")
     run = s["runs"][-1]
     gone = blocked_ids() | {r for r in recent(today or date.today(), 1)}
+    gone |= {canon(x) for x in gone}   # ADR id로 막힌 종목은 본주 id로도 빠진다(2026-12-12)
     el = [c for c in run["cands"] if (c.get("alpha") or 0) >= 5.0 and (c.get("upside_est") or 0) > 0 and c["id"] not in gone]
     wait = [c["id"] for c in run["cands"] if c.get("alpha") is None or c.get("upside_est") is None]
     if not el:
@@ -548,6 +597,7 @@ def slate_choose(today=None):
         nw = next((c for c in el if c["new"]), None)
         if nw:
             pick = pick[:-1] + [nw]
+    run["picked"] = sorted(set(run.get("picked") or []) | {c["id"] for c in pick})
     slate_save(s, today)
     return {"pick": pick, "ranked": [{k: c.get(k) for k in ("id", "ticker", "new", "alpha", "upside_est", "rank_score")} for c in el],
             "unfilled": wait, "done": [c["id"] for c in done_today]}
@@ -569,6 +619,11 @@ def done(eid, ticker, html_path, view, today=None):
 def main(argv):
     sys.stdout.reconfigure(encoding="utf-8")
     if argv and argv[0] == "--blocked":
+        g = None if "--force" in argv else slate_guard(argv[1], " ".join(argv[2:]))
+        if g:
+            print(f"[텐배거 리포트] 막지 않음 — {g}")
+            return 2
+        argv = [x for x in argv if x != "--force"]
         block(argv[1], argv[2] if len(argv) > 2 else "막힘")
         print(f"[텐배거 리포트] {argv[1]} {_hours(' '.join(argv[2:]))}시간 건너뜀 — 다시 고르면 다음 후보")
         return 0
