@@ -1,0 +1,28 @@
+{
+ "stem": "20261212_EME",
+ "date": "2026-12-12",
+ "ticker": "EME",
+ "company": "EMCOR Group",
+ "github": {
+  "md": "https://github.com/SEOKD/chiip/blob/b298bae82273/outputs/tenbagger/reports/20261212_EME.md",
+  "html": "https://github.com/SEOKD/chiip/blob/b298bae82273/outputs/tenbagger/reports/20261212_EME.html",
+  "commit": "b298bae82273ed5f2e5cf35f1bb6f04db1bf69c5",
+  "at": "2026-12-12T19:53:14+09:00"
+ },
+ "artifact": {
+  "status": "ok",
+  "url": "https://claude.ai/artifact/H3kbRrmYwr4bgUhXKWDK19",
+  "at": "2026-12-12T19:53:38+09:00"
+ },
+ "notion": {
+  "status": "ok",
+  "page": "https://app.notion.com/p/427b5d1e09988166b820f1039527517f",
+  "stock_page": "https://app.notion.com/p/427b5d1e0998811abf99f94e64a1a92c",
+  "at": "2026-12-12T19:53:52+09:00"
+ },
+ "telegram": {
+  "sent": true,
+  "notion_ok": true,
+  "at": "2026-12-12T19:53:54+09:00"
+ }
+}
