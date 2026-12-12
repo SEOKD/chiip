@@ -1326,11 +1326,23 @@ def render3(d):
     figs = figures(d, images=True)
     if figs or d.get("gallery_photos"):   # 사진도 한눈에 보기에(2026-11-07)
         parts.append("<h2>한눈에 보기</h2><div class=\"gal\">" + "".join(f"<div>{block(b)}</div>" for _, b in figs) + "".join(f"<div>{block(b)}</div>" for b in d.get("gallery_photos") or []) + "</div>")
-    names = [str(s.get("h2")) for s in d.get("sections") or []]
-    parts.append('<nav class="toc">' + "".join(f'<a href="#s{i}">{t(n)}</a>' for i, n in enumerate(names)) + "</nav>")
-    for i, s in enumerate(d.get("sections") or []):
-        # 한눈에 보기 다음 세부 설명은 절마다 접어 둔다(마스터 지시 2026-11-08) — 제목을 누르거나 위 목차를 누르면 펼쳐진다
-        parts.append(f"<section id=\"s{i}\"><details class=\"sec\"><summary><h2>{t(s.get('h2'))}</h2></summary>" + "".join(block(b) for b in s.get("blocks") or []) + "</details></section>")
+    # 세부 설명 = Chiip Desk 패널(2026-12-12 마스터 지시 "한 눈에 보기 아래 세부 설명 구간의 양식 전반을 더 세분화된 대시보드로") — 역할 색·번호·한 줄·EXHIBIT,
+    # 글 많은 표는 행 카드, PC·모바일(아이폰 15 프로) 배치 분리, 본문 데이터 원천 이름은 각주로. 접힘(2026-11-08)은 패널 단위로 유지
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "industry"))
+    import desk_layout as DL
+    notes = []
+    secs = json.loads(json.dumps(d.get("sections") or [], ensure_ascii=False))
+    tmp = {"sections": secs}
+    DL.scrub_sources(tmp, notes)
+    secs = tmp["sections"]
+    parts.insert(1, DL.CSS)
+    parts.append(DL.toc(secs, t, DL.TB_ROLES))
+    ctr = [1]
+    for i, s in enumerate(secs):
+        parts.append(DL.panel(i, s, block, t, ctr, roles=DL.TB_ROLES, fold=True))
+    if notes:
+        parts.append('<div class="foot" style="font-size:11px;line-height:1.5"><b>각주</b><br>'
+                     + "<br>".join(f"{str(k).translate(DL._SUP)} {t(n)}" for k, n in enumerate(notes, 1)) + "</div>")
     src = "; ".join(t(x) for x in d.get("sources") or [])
     parts.append(f'<div class="foot">출처: {src or "미기재"}<br>{DISCLAIMER3}</div></div>{FIT_JS}</body></html>')
     return money_units(fx_units(chiip_name("".join(parts).replace("치입 판단", "Chiip View").replace("Chiip 판단", "Chiip View"))))

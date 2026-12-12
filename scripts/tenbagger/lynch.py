@@ -251,6 +251,23 @@ def summary_item(dp):
     return {"q": "피터 린치라면 어느 분류인가?", "a": a, "auto": True}
 
 
+def box(dp):
+    """구루 기준 묶음 안의 한 칸(2026-12-12 마스터 지시 "피터 린치 분류를 먼저 설명하지 말고 총 기준에 포함시켜 한 번에 처리하라").
+    여섯 관점과 같은 설명 박스 모양 — 꼬리표는 분류 이름(통과·미달 개수에는 넣지 않는다: 판정이 아니라 기대치 틀)."""
+    x = from_datapack(dp)
+    r = classify(x)
+    if r["cat"] == "미확인":
+        return {"title": "피터 린치 분류", "tag": "분류 보류", "lines": [["이유", " ".join(r["why"])]]}, None
+    e = r["expect"]
+    lines = [["질문", "크기와 이야기 유형으로 보면 어떤 주식이고, 기대 수익은 얼마인가"],
+             ["분류", f"{r['cat']}({r['en']}) · {r['size']} — 기대 {e['return']}, 하방 {e['down']}, 위험 {e['risk']}"
+                     + (" · 10배 경로가 있는 분류" if r["tenbagger"] else " · 10배 경로가 없는 분류")],
+             ["근거", " · ".join(r["why"])], ["반대 근거", " · ".join(r["against"]) or "없음"],
+             ["계산한 숫자", f"PEG {_x(r['peg'], '.2f')} · 린치 비율 {_x(r['lynch_ratio'], '.2f')}"],
+             ["점검", " · ".join(r["check"]) + f" · 팔 때(점검 조건): {r['sell']}"]]
+    return {"title": "피터 린치 분류", "tag": r["cat"], "lines": lines}, r["cat"]
+
+
 def section(dp):
     x = from_datapack(dp)
     r = classify(x)

@@ -93,64 +93,7 @@ def footnotes(d):
     return notes
 
 
-# 데이터 원천(파이프라인) 이름은 본문에 쓰지 않는다(2026-12-12 마스터 지시 "TradingView, Easyconomics 같은 출처는 본문에서 빼라")
-DATA_SRC = re.compile(r"TradingView|트레이딩뷰|Easyconomics|이지코노믹스|yfinance|Fiscal\.ai|Fiscal|피스컬|Zacks|Quantral|FINRA 집계", re.I)
-_SENT = re.compile(r"(?<=[다음함요])[.]\s+|(?<=[.!?])\s+(?=[가-힣A-Z])")
-
-
-def _paren_spans(s):
-    out, st = [], []
-    for i, ch in enumerate(s):
-        if ch == "(":
-            st.append(i)
-        elif ch == ")" and st:
-            a = st.pop()
-            if not st:
-                out.append((a, i + 1))
-    return out
-
-
-def scrub_sources(d, notes):
-    """본문 글(문단·강조·목록·표 칸·요약·View·논쟁 카드·논리 지도)에서 데이터 원천 이름을 뺀다.
-    괄호 안이면 괄호째 각주로, 괄호 밖 문장이면 그 문장을 각주로 옮긴다(운영 메모 — '한도 소진'·'막힘' 같은 수집 사정도 본문에서 빠진다)."""
-    def note(x):
-        x = x.strip(" ·,—-")
-        if x and x not in notes:
-            notes.append(x)
-        return str(notes.index(x) + 1).translate(SUP) if x else ""
-
-    def clean(s):
-        if isinstance(s, str):   # 가정·판단 문장 속 '야후파이낸스 집계'는 문장을 지우지 않고 일반어로
-            s = re.sub(r"(야후\s?파이낸스|Yahoo\s?Finance|yfinance)\s*집계", "공개 컨센서스 집계", s, flags=re.I)
-        if not isinstance(s, str) or not DATA_SRC.search(s):
-            return s
-        for a, b in reversed(_paren_spans(s)):
-            if DATA_SRC.search(s[a:b]):
-                s = s[:a].rstrip() + note(s[a + 1:b - 1]) + s[b:]
-        if not DATA_SRC.search(s):
-            return s
-        parts = _SENT.split(s)
-        keep, marks = [], ""
-        for p in parts:
-            if DATA_SRC.search(p):
-                marks += note(p)
-            else:
-                keep.append(p)
-        body = ". ".join(x.rstrip(". ") for x in keep if x.strip())
-        if body and not body.endswith((".", "다", "음", "함")):
-            body += "."
-        return (body + marks) if body else (marks and "—" + marks)
-
-    def walk(o):
-        if isinstance(o, dict):
-            return {k: (o[k] if k in ("type", "kind", "src") else walk(o[k])) for k in o}
-        if isinstance(o, list):
-            return [walk(x) for x in o]
-        return clean(o)
-
-    for key in ("sections", "summary", "verdict", "tiles", "logic_map"):
-        if d.get(key):
-            d[key] = walk(d[key])
+from desk_layout import scrub_sources, DATA_SRC  # noqa: E402,F401 — 본문 출처명 제외(2026-12-12), 텐배거 렌더러와 공유
 
 
 DEB_CSS = """<style>

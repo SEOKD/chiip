@@ -31,7 +31,7 @@ import playbook  # noqa: E402
 
 GATE_FROM = "2026-11-23"   # 이 날짜 리포트부터 datapack guru 필수(2026-11-22 마스터 "넣어라" — 진행 중인 당일 회차는 멈추지 않게 하루 뒤부터)
 H2 = "구루 교차 점검"
-Q = "구루들은 어떻게 보는가 — 피터 린치 분류와 여섯 관점"
+Q = "구루들은 어떻게 보는가 — 일곱 기준(여섯 관점 + 피터 린치 분류)"
 ORDER = ("runway", "moat_returns", "reinvestment", "people", "change", "mispricing")
 KO = {"pass": "통과", "fail": "미달", "unknown": "판정 보류"}   # '미확인' 표현 금지(마스터 지시 2026-11-28)
 UNKNOWN = "자료 없음"   # 계산 숫자가 빈 칸
@@ -111,15 +111,16 @@ def summary_item(dp, entity=None, wacc=None, c=None, liq=None):
     c, a, liq = _materials(dp, entity, c, liq)
     g = (dp or {}).get("guru")
     num = numbers(a, liq, wacc, (g or {}).get("horizon_years"), (dp or {}).get("people_pack"))
-    ly = lynch.summary_item(dp or {})["a"]
-    ly = "**피터 린치 분류:** " + ly + " "
+    # 린치 분류를 앞에 따로 풀지 않고 기준 묶음 한 줄 안에 넣는다(2026-12-12 마스터 지시 "피터 린치 분류를 먼저 설명하지 말고 총 기준에 포함시켜 한 번에 처리하라")
+    cat = lynch.box(dp or {})[1]
+    ly = f" · 린치 분류 {cat}" if cat else " · 린치 분류 보류"
     if not isinstance(g, dict):
-        return {"q": Q, "a": ly + f"여섯 관점 판정 전 — 계산한 숫자만 싣는다. {num['runway']} · {num['moat_returns']} · {num['change']}.", "auto": True}
+        return {"q": Q, "a": f"여섯 관점 판정 전{ly} — 계산한 숫자만 싣는다. {num['runway']} · {num['moat_returns']} · {num['change']}.", "auto": True}
     n = _counts(g)
     ds = g.get("dissent") or {}
     weak = (c["views"].get(ds.get("view")) or {}).get("name")
     hz = g.get("horizon_years")
-    txt = ly + f"**통과 {n['pass']} · 미달 {n['fail']}**(여섯 관점). "
+    txt = f"**통과 {n['pass']} · 미달 {n['fail']}**(여섯 관점){ly}. "
     if weak:
         txt += f"가장 약한 관점은 {weak} — {str(ds.get('why') or '').rstrip('.')}. "
     if isinstance(hz, (int, float)) and hz > 0:
@@ -145,21 +146,21 @@ def section(dp, entity=None, wacc=None, c=None, liq=None):
         src += urls
         boxes.append({"title": v["name"], "tag": KO.get(x.get("verdict"), KO["unknown"]),
                       "lines": [["질문", v["ask"]], ["이유", str(x.get("why") or ("판정 재료 없음" if not has else ""))], ["계산한 숫자", num[k]], ["근거", ev]]})
+    lbox, lcat = lynch.box(dp or {})
+    boxes.append(lbox)   # 일곱째 기준 — 따로 소절을 두지 않는다(2026-12-12 마스터 지시)
     B = []
     if has:
         n = _counts(g)
         ds = g.get("dissent") or {}
         weak = (c["views"].get(ds.get("view")) or {}).get("name")
-        B.append({"type": "hl", "text": f"**여섯 관점 중 통과 {n['pass']} · 미달 {n['fail']}.** "
+        B.append({"type": "hl", "text": f"**여섯 관점 중 통과 {n['pass']} · 미달 {n['fail']}" + (f" · 린치 분류 {lcat}" if lcat else "") + ".** "
                                         + (f"가장 약한 관점은 {weak} — {str(ds.get('why') or '').rstrip('.')}." if weak else "")})
     else:
         B.append({"type": "p", "text": "여섯 관점 판정은 아직 없다(판정 재료 없음). 아래 숫자는 계산값이다."})
     if has:
         B.append({"type": "p", "text": "판정은 자체추론이고 숫자는 계산값이다."})
     B.append({"type": "boxes", "items": boxes})
-    # 피터 린치 분류 — 구루 절 안 소절(마스터 지시 2026-11-27). 분류는 통과·미달 개수에 넣지 않는다(판정이 아니라 기대치 틀)
-    ls = lynch.section(dp or {})
-    B += [{"type": "h3", "text": "피터 린치 분류 — 크기·이야기 유형·기대 수익"}] + ls["blocks"]
+    # 피터 린치 분류는 위 기준 박스 묶음의 일곱째 칸(2026-12-12 — 이전 2026-11-27엔 이 자리 소절). 통과·미달 개수에는 넣지 않는다
     bad = conflicts(g, a, wacc)
     if bad:
         B.append({"type": "ul", "items": [f"숫자와 판정이 어긋난다: {x}" for x in bad]})

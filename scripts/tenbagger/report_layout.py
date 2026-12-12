@@ -664,6 +664,12 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
     elif str(d.get("date") or "") >= guru_view.GATE_FROM:
         raise SystemExit("구루 교차 점검 재료가 없다(마스터 지시 2026-11-22) — datapack guru에 여섯 관점 판정·가장 약한 관점·투자 논리 지표를 쓴다"
                          f"(scripts/tenbagger/guru_view.py 맨 위, 숫자는 py scripts/tenbagger/playbook.py {entity})")
+    # 미확인 추적 관문(2026-12-12 마스터 지시 "미확인 요소는 반드시 찾을 수 있도록 하라") — Industry와 같은 규칙: datapack의 미확인마다 unknown_hunt(원천 3곳 이상)
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "industry"))
+    import logic as _ilg
+    _ub = _ilg.unknown_gate(dict(dp or {}, date=d.get("date")), {"unknown_hunt_from": "2026-12-13"})
+    if _ub:
+        raise SystemExit("[미확인 추적] " + " / ".join(_ub) + " — 찾으면 datapack을 고치고, 3곳 넘게 찾아도 없을 때만 unknown_hunt[{item, tried, found: \"없음\"}]로 남긴다")
     guru_wacc = (r.get("coc") or {}).get("wacc")
     auto.append(guru_view.summary_item(dp, entity, guru_wacc))
     d["summary"] = auto + keep

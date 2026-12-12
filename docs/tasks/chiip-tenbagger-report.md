@@ -208,3 +208,5 @@ git 커밋·푸시는 하지 않는다(예외: publish_tenbagger.py·publish_rep
 **로비 내역(2026-11-03 마스터 지시):** 미국 상장 종목은 먼저 Easyconomics `insider_and_politics`(section lobbying, ticker)를 받아 파일로 저장하고 `py radar/usgov/lobby_watch.py --put-house <회사 id> <티커> <파일>`로 넣는다(2026-11-08 — lda.gov가 한국 접속을 막아 하원 LD 분기 집계로 대신한다. 분기 지출·전 분기 대비·쟁점 코드까지이고 로비 회사·법안명은 없다). 이어서 종목마다 `py radar/usgov/lobby_watch.py <회사 id> "<공시상 회사명>" [자회사·별칭]`을 돌리고 `knowledge/models/lobby/<회사 id>.json`을 읽어, 경영진 또는 약세 논리에 쓸 내용이 있을 때만 쓴다. verdict가 '미확인'이면 로비가 없다고 쓰지 않는다. SEC 검색 결과와 언론 제목은 단서이므로 원문을 확인한다.
 
 - **데이터 허브**(2026-11-11 마스터 지시): 판단 전에 종목은 `py scripts/tenbagger/gather.py <회사 id> --reuse`, 시장·산업은 `py scripts/tenbagger/gather.py --market --reuse`로 모든 파이프라인 출력을 먼저 본다(`docs/channels/data.md` 데이터 허브). 판단을 바꾸는 줄만 근거로 쓴다.
+
+- **미확인 추적**(2026-12-12 마스터 지시 "미확인 요소는 반드시 찾을 수 있도록 하라"): datapack을 다 쓴 뒤 '미확인'이 남으면 하나마다 원천 3곳 이상(10-K·10-Q·8-K·거래소 공시·IR, 주가·재무 데이터, 뉴스·외신·현지어 언론, 노션 IB 자료)을 찾아본다. 찾으면 고치고, 끝내 없을 때만 datapack `unknown_hunt[{item, tried[3곳 이상], found: "없음"}]`를 남긴다 — report_layout이 기록 없는 미확인을 멈춘다(2026-12-13 리포트부터). 데이터 원천 이름은 본문에 쓰지 않는다(렌더가 각주로).
