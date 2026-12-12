@@ -1,0 +1,28 @@
+{
+ "stem": "20261212_FIX",
+ "date": "2026-12-12",
+ "ticker": "FIX",
+ "company": "Comfort Systems USA",
+ "github": {
+  "md": "https://github.com/SEOKD/chiip/blob/e69a7f9d5eed/outputs/tenbagger/reports/20261212_FIX.md",
+  "html": "https://github.com/SEOKD/chiip/blob/e69a7f9d5eed/outputs/tenbagger/reports/20261212_FIX.html",
+  "commit": "e69a7f9d5eedcff26afaf683009e660f0bbcf853",
+  "at": "2026-12-12T19:54:31+09:00"
+ },
+ "artifact": {
+  "status": "ok",
+  "url": "https://claude.ai/artifact/LEmzWTLZU5o6bwQrXUkeZi",
+  "at": "2026-12-12T19:54:50+09:00"
+ },
+ "notion": {
+  "status": "ok",
+  "page": "https://app.notion.com/p/419b5d1e09988172bcf8f8bd4635e075",
+  "stock_page": "https://app.notion.com/p/419b5d1e0998815ea7e0dfd9ff041a71",
+  "at": "2026-12-12T19:55:05+09:00"
+ },
+ "telegram": {
+  "sent": true,
+  "notion_ok": true,
+  "at": "2026-12-12T19:55:06+09:00"
+ }
+}

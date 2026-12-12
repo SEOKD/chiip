@@ -31,3 +31,4 @@ date,ticker,rating,rule_rating,price,upside,rr,dcf_up,vol,hyst,volz,ex3,ex6,ex12
 2026-12-12,LGN,Buy,Strong Buy,33.31,0.441,53.74,0.2864,0.8055,Strong Buy,Buy,,,,0.045,0.479
 2026-12-12,ASX,Sell,Strong Sell,31.2,-0.4135,-0.166,-0.5383,0.713,Strong Sell,Sell,,,,0.04,-0.497
 2026-12-12,EME,Neutral,Sell,639.48,-0.0961,0.321,-0.0748,0.4468,Neutral,Neutral,,,,0.11,-0.21
+2026-12-12,FIX,Neutral,Sell,1098.47,-0.0842,1.601,-0.3158,0.6332,Neutral,Neutral,,,,0.11,-0.257
