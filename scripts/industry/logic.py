@@ -150,6 +150,40 @@ def gate(dp, kind, c=None):
     bad += [f"금지 표현 '{w}'" for w in c["banned"] if w in text]
     if any(w in text for w in c["needs_expectations"]) and not L.get("expectations"):
         bad.append("'간과·과소평가' 류 표현은 가격 내포 기대 근거가 있어야 쓴다")
+    bad += unknown_gate(dp, c)
+    return bad
+
+
+def _unknown_strings(o, out):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k not in ("sources", "unknown_hunt"):
+                _unknown_strings(v, out)
+    elif isinstance(o, list):
+        for v in o:
+            _unknown_strings(v, out)
+    elif isinstance(o, str) and "미확인" in o and o not in out:
+        out.append(o)
+    return out
+
+
+def unknown_gate(dp, c=None):
+    """미확인 추적 관문(2026-12-12 마스터 지시 "미확인 요소는 반드시 찾을 수 있도록 하라").
+    datapack에 '미확인'이 남아 있으면, 미확인 하나마다 unknown_hunt[{item, tried[원천 3곳 이상], found}] 기록이 있어야 통과한다.
+    찾았으면 본문을 그 값으로 고쳐 '미확인'을 지우고, 3곳 넘게 찾아도 없을 때만 미확인으로 남긴다(빈칸을 그럴듯하게 채우지 않는다)."""
+    c = c or cfg()
+    if str(dp.get("date") or "") < c.get("unknown_hunt_from", "9999"):
+        return []
+    left = _unknown_strings(dp, [])
+    if not left:
+        return []
+    hunt = dp.get("unknown_hunt") or []
+    weak = [h.get("item", "?") for h in hunt if len({str(x).strip() for x in h.get("tried") or [] if str(x).strip()}) < 3]
+    bad = []
+    if len(hunt) < len(left):
+        bad.append(f"미확인 {len(left)}곳 중 추적 기록 {len(hunt)}건 — unknown_hunt[{{item, tried(원천 3곳 이상), found}}]로 하나씩 찾아본다. 예: '{left[len(hunt)][:60]}'")
+    if weak:
+        bad.append(f"미확인 추적이 3곳 미만인 항목: {', '.join(str(w)[:30] for w in weak[:5])}")
     return bad
 
 
