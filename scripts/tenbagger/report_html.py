@@ -76,7 +76,21 @@ FIT_JS = ("<script>(function(){"
           "document.addEventListener('click',function(e){var r=e.target.closest&&e.target.closest('svg rect');if(!r||r.closest('.lp,.ck'))return;var ti=r.querySelector('title');if(!ti)return;"
           "var sv=r.ownerSVGElement,box=sv.previousElementSibling;if(!box||!box.classList.contains('cinfo')){box=document.createElement('div');box.className='cinfo';sv.parentNode.insertBefore(box,sv)}"
           "box.textContent=ti.textContent;sv.querySelectorAll('rect.on').forEach(function(x){x.classList.remove('on')});r.classList.add('on')})})();</script>")
-CSS = """.idot{width:16px;height:16px;margin:-8px 0 0 -8px;border:1.5px solid;border-radius:50%;background:var(--bg);font-size:10px;font-weight:700;line-height:13px;text-align:center;opacity:.92}
+# 그래프가 화면에 들어올 때 그려지는 효과(마스터 지시 2026-12-12) — 선(path·polyline)은 왼쪽부터 그어지고, 막대(rect)는 축에서 자라고, 점·글자는 뒤따라 나타난다.
+# 배경·추정 구간처럼 큰 사각형과 축·격자(line)는 움직이지 않는다. 접힌 패널은 펼쳐서 보일 때 그려진다. 동작 줄이기 설정이면 끈다.
+ANIM_JS = ("<script>(function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;"
+           "function prep(s){var v=s.viewBox.baseVal,W=v.width||1,H=v.height||1;"
+           "s.querySelectorAll('path,polyline').forEach(function(e){var st=getComputedStyle(e);if(st.stroke==='none'||(st.fill!=='none'&&st.fill!=='rgba(0, 0, 0, 0)'))return;var L=0;try{L=e.getTotalLength()}catch(x){}if(!L)return;e.style.strokeDasharray=L;e.style.strokeDashoffset=L;e.dataset.an='l'});"
+           "s.querySelectorAll('rect').forEach(function(r){var w=+r.getAttribute('width')||0,h=+r.getAttribute('height')||0;if(!w||!h||w>=0.6*W||h>=0.6*H)return;r.style.transformBox='fill-box';r.style.transformOrigin=h>=w?'50% 100%':'0 50%';r.style.transform=h>=w?'scaleY(0)':'scaleX(0)';r.dataset.an='r'});"
+           "s.querySelectorAll('circle,text').forEach(function(c){c.style.opacity=0;c.dataset.an='f'});s.dataset.prep=1}"
+           "function play(s){var i=0;s.querySelectorAll('[data-an]').forEach(function(e){var k=e.dataset.an;if(k==='l'){e.style.transition='stroke-dashoffset 1.1s ease-out';e.style.strokeDashoffset=0}"
+           "else if(k==='r'){e.style.transition='transform .7s cubic-bezier(.2,.8,.2,1) '+Math.min(i++*25,500)+'ms';e.style.transform='none'}else{e.style.transition='opacity .5s ease .6s';e.style.opacity=1}})}"
+           "var io=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;var s=en.target;io.unobserve(s);requestAnimationFrame(function(){play(s)})})},{threshold:.25});"
+           "function arm(){document.querySelectorAll('.card svg[viewBox],.gal svg[viewBox]').forEach(function(s){if(s.dataset.prep)return;var r=s.getBoundingClientRect();if(r.width&&r.top<innerHeight&&r.bottom>0&&document.readyState==='complete'&&s.dataset.seen)return;prep(s);io.observe(s)})}"
+           "if(document.readyState==='complete')arm();else window.addEventListener('load',arm);"
+           "document.addEventListener('toggle',function(e){if(e.target.open)setTimeout(arm,30)},true)})();</script>")
+FIT_JS = FIT_JS + ANIM_JS   # Analysis·Industry 렌더가 모두 FIT_JS를 붙인다
+CSS = """.ctt{display:block;font-size:15px;margin-bottom:2px}.cdesc{font-size:12.5px;line-height:1.55;color:var(--mut);margin-top:4px;padding-left:8px;border-left:2px solid var(--line)}.idot{width:16px;height:16px;margin:-8px 0 0 -8px;border:1.5px solid;border-radius:50%;background:var(--bg);font-size:10px;font-weight:700;line-height:13px;text-align:center;opacity:.92}
 .ilab{font-size:12.5px;line-height:1.35;font-weight:500;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.ilist{display:none;margin:8px 0 0;padding-left:0;list-style:none;font-size:14px}.ilist li{margin:2px 0}
 @media (max-width:640px){.iwrap{padding:0!important}.iwrap .ilab,.iwrap .ilines{display:none}.ilist{display:block}}
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap');
@@ -947,6 +961,63 @@ def figures(d, images=False):
     return out
 
 
+TITLE_MAX = 24   # 그래프 제목 글자 수 — 넘는 설명은 그래프 아래로(2026-12-12)
+
+
+def _top(s, sep):
+    """괄호 밖에서 처음 나오는 sep의 위치(없으면 -1)"""
+    d = 0
+    for i in range(len(s)):
+        d += {"(": 1, ")": -1}.get(s[i], 0)
+        if d <= 0 and s.startswith(sep, i):
+            return i
+    return -1
+
+
+def _lift_paren(head):
+    """제목 첫 괄호 덩어리(중첩·짝 안 맞음 허용)를 떼어 (남은 제목, 괄호 속)"""
+    i = head.find("(")
+    if i < 2:
+        return head, ""
+    d, j = 0, len(head)
+    for k in range(i, len(head)):
+        d += {"(": 1, ")": -1}.get(head[k], 0)
+        if d == 0:
+            j = k
+            break
+    inner = head[i + 1:j]
+    rest = head[j + 1:].strip(" ,·")
+    return head[:i].strip(), inner + (" · " + rest if rest else "")
+
+
+def split_title(title):
+    """그래프 제목 → (짧은 제목, 아래 설명 줄들). 괄호 밖 ' — ' 앞이 제목이고 뒤는 ' · ' 단위로 그래프 아래 줄.
+    제목이 여전히 길면 괄호 속을 아래로 내리고, 그래도 길면 괄호 밖 ' · ' 앞까지만 제목으로 둔다."""
+    s = str(title or "").strip()
+    if not s:
+        return "", []
+    head, rest = s, ""
+    k = _top(s, " — ")
+    if k >= 0:
+        head, rest = s[:k].strip(), s[k + 3:].strip()
+    if len(head) > TITLE_MAX and "(" in head:
+        head, inner = _lift_paren(head)
+        rest = inner + (" · " + rest if rest else "")
+    k = _top(head, " · ")
+    if len(head) > TITLE_MAX and k > 0:
+        rest = head[k + 3:] + (" · " + rest if rest else "")
+        head = head[:k]
+    lines, cur, d = [], "", 0
+    for ch in rest:   # 괄호 밖 ' · '에서만 줄을 나눈다
+        d += {"(": 1, ")": -1}.get(ch, 0)
+        cur += ch
+        if d <= 0 and cur.endswith(" · "):
+            lines.append(cur[:-3])
+            cur = ""
+    lines.append(cur)
+    return head.strip(), [x.strip(" ·") for x in lines if x.strip(" ·")]
+
+
 def under_lines(c):
     """그래프 아래 설명 — 부가 설명을 넣지 않는 규칙의 예외 둘뿐: 그림 5의 사건 번호(kind revision)와 몬테카를로 해석(conclusion). 마스터 지시 2026-10-30. HTML·마크다운·노션이 같은 줄을 쓴다"""
     if c.get("conclusion"):
@@ -1014,7 +1085,9 @@ def block(b):
         if not fn:
             return ""
         legend = "".join(f'<div class="sm mut">{t(x)}</div>' for x in under_lines(c))
-        return f'<div class="card"><b>{t(c.get("title"))}</b>{fn(c)}{legend}</div>'
+        head, desc = split_title(c.get("title"))
+        note = "".join(f'<div class="cdesc">{t(x)}</div>' for x in desc)
+        return f'<div class="card"><b class="ctt">{t(head)}</b>{fn(c)}{legend}{note}</div>'
     return ""
 
 
