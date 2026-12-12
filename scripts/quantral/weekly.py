@@ -30,10 +30,11 @@ DISCLAIMER = "커뮤니티 관심 집계(Quantral)이지 사실·추천이 아�
 
 
 def target_week(today=None):
-    """일요일 아침 실행 → 막 끝난 월~일(오늘이 일요일이면 지난 월요일~어제 토요일까지 + 오늘 아침분은 같은 주)"""
+    """토요일 아침 실행(2026-12-11 일정 변경) → 이번 주 월~토 아침. 토·일 실행은 이번 주, 평일 실행은 직전 주
+    (12/12 토요일 회차가 이미 낸 W49를 다시 잡은 버그 수정)"""
     today = today or date.today()
     monday = today - timedelta(days=today.weekday())
-    if today.weekday() != 6:   # 일요일이 아니면 직전 주
+    if today.weekday() < 5:   # 평일이면 직전 주
         monday -= timedelta(days=7)
     y, w, _ = monday.isocalendar()
     return monday, f"{y}-W{w:02d}"
@@ -78,11 +79,14 @@ def build(stories, signals, week, monday):
             "n_stories": len(stories.get("stories") or []), "n_companies": len(rows)}
 
 
-def put(stories_path, signals_path, week):
+def put(stories_path, signals_path, week, force=False):
     monday = date.fromisocalendar(int(week[:4]), int(week[6:]), 1)
     d = build(json.loads(Path(stories_path).read_text(encoding="utf-8")),
               json.loads(Path(signals_path).read_text(encoding="utf-8")) if signals_path != "-" else {}, week, monday)
     OUT.mkdir(parents=True, exist_ok=True)
+    f = OUT / f"{week}_data.json"
+    if f.exists() and json.loads(f.read_text(encoding="utf-8")).get("reads") and not force:
+        raise SystemExit(f"{f.name}에 근거 글 읽기 기록이 있다 — 덮어쓰려면 --force(이미 발행한 주차일 수 있다)")
     (OUT / f"{week}_data.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     return d
 
@@ -268,7 +272,7 @@ def main(argv):
         m, w = target_week()
         print(w, m.isoformat(), (m + timedelta(days=5)).isoformat())   # 주차 · 월요일 · get_stories에 넘길 날짜(토요일)
     elif argv[:1] == ["--put"]:
-        d = put(argv[1], argv[2], argv[3])
+        d = put(argv[1], argv[2], argv[3], force="--force" in argv)
         for r in d["rows"]:
             print(r["rank"], r["ticker"], r["score"], r["posts"], r["rxs_share"], r["mix"])
     elif argv[:1] == ["--reads"]:
