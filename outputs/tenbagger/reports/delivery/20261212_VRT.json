@@ -1,0 +1,28 @@
+{
+ "stem": "20261212_VRT",
+ "date": "2026-12-12",
+ "ticker": "VRT",
+ "company": "Vertiv",
+ "github": {
+  "md": "https://github.com/SEOKD/chiip/blob/6594adf781ec/outputs/tenbagger/reports/20261212_VRT.md",
+  "html": "https://github.com/SEOKD/chiip/blob/6594adf781ec/outputs/tenbagger/reports/20261212_VRT.html",
+  "commit": "6594adf781ec33c5a4988847839d1c7899c69821",
+  "at": "2026-12-12T19:58:17+09:00"
+ },
+ "artifact": {
+  "status": "ok",
+  "url": "https://claude.ai/artifact/N7CKFnFxTdJCnCXjmntre6",
+  "at": "2026-12-12T19:58:46+09:00"
+ },
+ "notion": {
+  "status": "ok",
+  "page": "https://app.notion.com/p/41ab5d1e099881d69938c6856d8bbbd4",
+  "stock_page": "https://app.notion.com/p/41ab5d1e099881db91dfd31a8c110137",
+  "at": "2026-12-12T19:59:01+09:00"
+ },
+ "telegram": {
+  "sent": true,
+  "notion_ok": true,
+  "at": "2026-12-12T19:59:02+09:00"
+ }
+}
