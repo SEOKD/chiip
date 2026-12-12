@@ -93,6 +93,58 @@ def footnotes(d):
     return notes
 
 
+DEB_CSS = """<style>
+.deb{display:grid;gap:14px;margin:10px 0 18px}
+.dc{border:1px solid #2a3140;border-radius:12px;padding:14px 16px;background:#141922;color:#e8ecf3}
+.dc .hd{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.dc .qq{font-size:16px;font-weight:700;line-height:1.45}
+.dc .pp{flex:none;text-align:center;min-width:74px}
+.dc .pp b{display:block;font-size:22px;color:#7aa2ff}
+.dc .pp i{display:block;height:6px;border-radius:3px;background:#2a3140;margin-top:4px;overflow:hidden}
+.dc .pp i span{display:block;height:100%;background:#7aa2ff}
+.dc .pp small{font-size:11px;color:#8a94a6}
+.dc .vs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dc .side{border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.6}
+.dc .mk{background:#1b2130;border-left:3px solid #8a94a6}
+.dc .me{background:#16223a;border-left:3px solid #7aa2ff}
+.dc .lb{font-size:11px;letter-spacing:.04em;color:#8a94a6;margin-bottom:4px}
+.dc .num{font-size:13px;font-weight:700;margin-top:6px;color:#e8ecf3}
+.dc .why{margin-top:10px;font-size:13.5px;line-height:1.6;padding:8px 12px;border-radius:8px;background:#1a1f2b}
+.dc .sg{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px}
+.dc .sg span{border:1px solid #2f3a50;border-radius:999px;padding:3px 10px;background:#111620}
+.dc .sg .dt{border-color:#7aa2ff;color:#7aa2ff;font-weight:700}
+@media(max-width:640px){.dc .vs{grid-template-columns:1fr}}
+</style>"""
+
+
+def debate_cards(b, notes):
+    """핵심 논쟁 대시보드 — 논쟁 1건 = 카드 1장: 질문·제 확률 게이지 → 시장 견해 | 제 견해 → 왜 다른가 → 판가름 신호 칩(날짜·지표·문턱).
+    시장 견해 출처는 카드에 쓰지 않고 맨 아래 각주로(2026-12-06 표 출처 규칙과 같다)."""
+    t = rh.t
+    out = [DEB_CSS, f'<h3>{t(b.get("title", "핵심 논쟁"))}</h3><div class="deb">']
+    for x in b.get("items") or []:
+        mark = ""
+        if x.get("src"):
+            notes.append(x["src"])
+            mark = str(len(notes)).translate(SUP)
+        p = max(0.0, min(1.0, float(x.get("p") or 0)))
+        out.append(
+            f'<div class="dc"><div class="hd"><div class="qq">{t(x["q"])}</div>'
+            f'<div class="pp"><small>제 확률</small><b>{p:.0%}</b><i><span style="width:{p * 100:.0f}%"></span></i></div></div>'
+            f'<div class="vs"><div class="side mk"><div class="lb">시장 견해</div>{t(x["market"])}{mark}'
+            + (f'<div class="num">{t(x["market_num"])}</div>' if x.get("market_num") else "") + "</div>"
+            f'<div class="side me"><div class="lb">제 견해</div>{t(x["mine"])}'
+            + (f'<div class="num">{t(x["mine_num"])}</div>' if x.get("mine_num") else "") + "</div></div>"
+            f'<div class="why"><span class="lb">왜 다른가 </span>{t(x["why"])}</div>'
+            f'<div class="sg"><span class="lb" style="border:0;background:none;padding:0">판가름 신호</span>'
+            f'<span class="dt">{t(x["date"])}</span><span>{t(x["metric"])}</span><span>{t(x["threshold"])}</span></div></div>')
+    return "".join(out) + "</div>"
+
+
+def _block(b, notes):
+    return debate_cards(b, notes) if b.get("type") == "debates" else rh.block(b)
+
+
 def render(d):
     d = json.loads(json.dumps(d, ensure_ascii=False))
     notes = footnotes(d)
@@ -131,7 +183,7 @@ def render(d):
     names = [str(s.get("h2")) for s in d.get("sections") or []]
     parts.append('<nav class="toc">' + "".join(f'<a href="#s{i}">{t(n)}</a>' for i, n in enumerate(names)) + "</nav>")
     for i, s in enumerate(d.get("sections") or []):
-        parts.append(f"<section id=\"s{i}\"><h2>{t(s.get('h2'))}</h2>" + "".join(rh.block(b) for b in s.get("blocks") or []) + "</section>")
+        parts.append(f"<section id=\"s{i}\"><h2>{t(s.get('h2'))}</h2>" + "".join(_block(b, notes) for b in s.get("blocks") or []) + "</section>")
     if notes:
         parts.append('<div class="foot" style="font-size:11px;line-height:1.5"><b>각주</b><br>'
                      + "<br>".join(f"{str(i).translate(SUP)} {t(n)}" for i, n in enumerate(notes, 1)) + "</div>")

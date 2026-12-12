@@ -188,10 +188,11 @@ def sections(dp, kind, actual=None, c=None):
             {"type": "p", "text": f"가장 약한 고리: {wk['step']}({wk['type']}). 이 고리가 확인되면 결론의 확신도가 오른다."}] if ch else [])
     ds = L.get("debates") or []
     if ds:
-        out["debates"] = [{"type": "table", "title": "핵심 논쟁 — 시장 견해 vs Chiip, 무엇이 판가름하나", "headers": ["논쟁", "시장 견해(출처)", "Chiip 견해", "왜 다른가", "판가름 신호(날짜·지표·문턱)", "Chiip 확률"],
-                           "rows": [[d["q"], f"{d['consensus']['view']}" + (f" [{d['consensus']['number']}]" if d["consensus"].get("number") else "") + f" ({d['consensus']['source']})",
-                                     d["chiip"]["view"] + (f" [{d['chiip']['number']}]" if d["chiip"].get("number") else ""), d["why_differ"],
-                                     f"{d['signpost']['date']} · {d['signpost']['metric']} · {d['signpost']['threshold']}", f"{float(d['p']):.0%}"] for d in ds]}]
+        # 표 대신 논쟁 카드 대시보드(2026-12-12 마스터 지시 "하나의 표에 넣지 말고 대시보드로 나누어서 직관적으로 읽히게") — industry_html.debate_cards
+        out["debates"] = [{"type": "debates", "title": "핵심 논쟁 — 시장 견해 vs 제 견해, 무엇이 판가름하나",
+                           "items": [{"q": d["q"], "market": d["consensus"]["view"], "market_num": d["consensus"].get("number", ""), "src": d["consensus"].get("source", ""),
+                                      "mine": d["chiip"]["view"], "mine_num": d["chiip"].get("number", ""), "why": d["why_differ"],
+                                      "date": d["signpost"]["date"], "metric": d["signpost"]["metric"], "threshold": d["signpost"]["threshold"], "p": float(d["p"])} for d in ds]}]
     dr = bridge(L.get("drivers") or [], actual)
     if dr:
         rows = [[x.get("name", x.get("pool", "")), f"{(x.get('volume') or {}).get('name', '')} {pct((x.get('volume') or {}).get('chg'))}",
