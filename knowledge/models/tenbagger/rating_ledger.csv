@@ -29,3 +29,4 @@ date,ticker,rating,rule_rating,price,upside,rr,dcf_up,vol,hyst,volz,ex3,ex6,ex12
 2026-12-05,IMAX,Sell,Strong Sell,50.16,-0.3022,0.026,-0.6871,0.4284,Strong Sell,Sell,,,,0.015
 2026-12-06,SILC,Sell,Strong Sell,40.97,-0.7706,-0.622,-0.3239,0.9932,Strong Sell,Strong Sell,,,,0.015
 2026-12-12,LGN,Buy,Strong Buy,33.31,0.441,53.74,0.2864,0.8055,Strong Buy,Buy,,,,0.045,0.479
+2026-12-12,ASX,Sell,Strong Sell,31.2,-0.4135,-0.166,-0.5383,0.713,Strong Sell,Sell,,,,0.04,-0.497

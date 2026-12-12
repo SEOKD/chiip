@@ -90,3 +90,7 @@ time,stem,ticker,step,status,detail
 2026-12-12T16:46:39+09:00,20261212_LGN,LGN,artifact,ok,https://claude.ai/artifact/XZYfNBhkWqB4VsVZmccJpU
 2026-12-12T16:47:25+09:00,20261212_LGN,LGN,notion,ok,https://www.notion.so/434b5d1e0998817a8ca5edc7851f75e8
 2026-12-12T16:47:35+09:00,20261212_LGN,LGN,telegram,ok,노션 포함
+2026-12-12T16:46:19+09:00,20261212_ASX,ASX,github,ok,https://github.com/SEOKD/chiip/blob/dd1639048bc4/outputs/tenbagger/reports/20261212_ASX.md
+2026-12-12T16:46:37+09:00,20261212_ASX,ASX,artifact,ok,https://claude.ai/artifact/3cUVEZYuPkjnyMvo2YTcVW
+2026-12-12T16:47:22+09:00,20261212_ASX,ASX,notion,ok,https://app.notion.com/p/434b5d1e09988139842ec940d4c3ae4f
+2026-12-12T16:47:24+09:00,20261212_ASX,ASX,telegram,ok,노션 포함
