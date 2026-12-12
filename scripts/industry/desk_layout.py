@@ -139,7 +139,10 @@ def _key_read(blocks, t):
             if len(x) <= KR_MAX:
                 return t(x)
             f = _first_sentence(x)
-            return t(f if len(f) <= KR_MAX + 30 else f[:KR_MAX] + "…")
+            f = f if len(f) <= KR_MAX + 30 else f[:KR_MAX] + "…"
+            if f.count("**") % 2:   # 첫 문장만 자르면 굵게 표시(**)가 짝을 잃는다 — 2026-12-12 HALO 커뮤니티 패널
+                f = f.replace("**", "")
+            return t(f)
     for b in blocks:
         if b.get("type") == "p" and b.get("text"):
             s = re.split(r"(?<=[다음함])\. ", str(b["text"]), maxsplit=1)[0]
