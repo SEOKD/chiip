@@ -118,3 +118,10 @@ time,stem,ticker,step,status,detail
 2026-12-12T20:11:52+09:00,20261212_ETN,ETN,artifact,ok,https://claude.ai/artifact/Q7RZ9HVRkmtrJjtbAYcmSY
 2026-12-12T20:12:35+09:00,20261212_ETN,ETN,notion,ok,434b5d1e-0998-8134-b672-e2a851f38d28
 2026-12-12T20:12:36+09:00,20261212_ETN,ETN,telegram,ok,노션 포함
+2026-12-12T20:13:10+09:00,20261212_SU,SU,github_prune,ok,outputs/tenbagger/reports/20261104_SU.html outputs/tenbagger/reports/20261104_SU.json outputs/tenbagger/reports/20261104_SU.md outputs/tenbagger/reports/charts/20261104_SU_1.svg outputs/tenbagger/reports/charts/20261104_SU_10.svg outputs/tenbagger/reports/charts/20261104_SU_2.svg outputs/tenbagger/r
+2026-12-12T20:13:10+09:00,20261212_SU,SU,github,ok,https://github.com/SEOKD/chiip/blob/df124d01e1fc/outputs/tenbagger/reports/20261212_SU.md
+2026-12-12T20:13:36+09:00,20261212_SU,SU,artifact,ok,https://claude.ai/artifact/1CNNqqkn7WDkxsmUcuQiBQ
+2026-12-12T20:15:55+09:00,20261212_SU,SU,github,ok,https://github.com/SEOKD/chiip/blob/7d973ecfa619/outputs/tenbagger/reports/20261212_SU.md
+2026-12-12T20:16:10+09:00,20261212_SU,SU,artifact,ok,https://claude.ai/artifact/1CNNqqkn7WDkxsmUcuQiBQ
+2026-12-12T20:16:39+09:00,20261212_SU,SU,notion,ok,https://app.notion.com/p/40eb5d1e099881f4bb76db5a4e74ff82
+2026-12-12T20:16:56+09:00,20261212_SU,SU,telegram,ok,노션 포함

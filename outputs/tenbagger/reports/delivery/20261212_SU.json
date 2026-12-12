@@ -1,0 +1,28 @@
+{
+ "stem": "20261212_SU",
+ "date": "2026-12-12",
+ "ticker": "SU",
+ "company": "Schneider Electric",
+ "github": {
+  "md": "https://github.com/SEOKD/chiip/blob/7d973ecfa619/outputs/tenbagger/reports/20261212_SU.md",
+  "html": "https://github.com/SEOKD/chiip/blob/7d973ecfa619/outputs/tenbagger/reports/20261212_SU.html",
+  "commit": "7d973ecfa619c010f95e843ad3f3a26c479a1dc8",
+  "at": "2026-12-12T20:15:55+09:00"
+ },
+ "artifact": {
+  "status": "ok",
+  "url": "https://claude.ai/artifact/1CNNqqkn7WDkxsmUcuQiBQ",
+  "at": "2026-12-12T20:16:10+09:00"
+ },
+ "notion": {
+  "status": "ok",
+  "page": "https://app.notion.com/p/40eb5d1e099881f4bb76db5a4e74ff82",
+  "stock_page": "https://app.notion.com/p/40eb5d1e099881298d46ccf4580b83ef",
+  "at": "2026-12-12T20:16:39+09:00"
+ },
+ "telegram": {
+  "sent": true,
+  "notion_ok": true,
+  "at": "2026-12-12T20:16:56+09:00"
+ }
+}
