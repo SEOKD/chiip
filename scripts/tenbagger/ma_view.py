@@ -89,6 +89,12 @@ def section(dp, r=0.09):
     B, cols = [], {"원가": "c", "매출": "d", "설비투자": "e", "세금": "a"}
     for d in ma["deals"]:
         m = deal_model(d, acq, r)
+        if not d.get("synergies"):   # 금액 시너지가 없으면 '0.00B'로 쓰지 않는다(2026-12-12 HALO 리포트 '한 줄'에 $0.00B)
+            head = f"**{d['target']} 인수({d['closed']}, {_m(d['price'], unit)}): 회사가 금액으로 밝힌 시너지가 없어 숫자로 재지 않았다.**"
+            if m["eps"]:
+                head += f" EPS 효과(대상 순이익·이자·희석만)는 {m['years'][0]}년 {_p(m['eps'][0])}에서 {m['years'][-1]}년 {_p(m['eps'][-1])}."
+            B.append({"type": "hl", "text": head})
+            continue
         head = f"**{d['target']} 인수({d['closed']}, {_m(d['price'], unit)}): 시너지가 다 나면 연 {_m(m['full'], unit)}(확률 가중 이익 기여)"
         if m["multiple"]:
             head += f", 인수 배수 EV/EBITDA {m['multiple']:.1f}배 → 시너지 반영 {m['multiple_syn']:.1f}배"
