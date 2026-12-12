@@ -1,0 +1,111 @@
+auto: true
+id: co-schneider
+name: Schneider Electric
+ticker: SU
+unit: BEUR
+unit_usd: 1097300000.0
+industry: electrical_equipment
+region_mix:
+  US: 0.35
+  EU: 0.25
+  other: 0.4
+tax: 0.24
+horizon: 10
+as_of: '2026-12-12'
+market:
+  date: '2026-12-12'
+  price: 226.0
+  shares: 0.5628
+  net_debt: 16.291
+  source: 가격 = 유로넥스트 파리 12/11 종가 €226.00(Easyconomics·yfinance, stockanalysis 일치).
+    주식 수 562.8M = 1H26 조정 순이익 ÷ 조정 EPS(계산). 현금 €4.518B·차입 €20.809B(리스 포함 추정)는 yfinance
+    최근 재무상태표 — 회사 발표 순차입 €15.36B(2026-06-30)와 리스 몫만큼 다르다. PTC 인수 자금으로 10월 €6B·11월
+    $10B 채권을 발행했지만 인수 종결(2027년 3분기 예정) 전까지는 현금과 차입이 같이 늘어 순차입은 그대로다 — 인수가 $22.6B는
+    이 밸류에이션에 넣지 않았다(아래 ma·overrides)
+rev0: 45.3
+ic0: 41.9
+scenarios:
+  base:
+    prob: 0.35
+    growth:
+      start: 0.1201
+      end: 0.03
+      decay: 0.796
+    margin:
+      m0: 0.186
+      target: 0.197
+      year_target: 3
+      lr: 0.19
+      lam: 0.35
+      anchors:
+      - 0.191
+      - 0.197
+    s2c: 1.003
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.1589
+      end: 0.034999999999999996
+      decay: 0.8460000000000001
+    margin:
+      m0: 0.186
+      target: 0.217
+      year_target: 3
+      lr: 0.19
+      lam: 0.25
+      anchors:
+      - 0.191
+      - 0.197
+    s2c: 1.153
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.0706
+      end: 0.024999999999999998
+      decay: 0.6960000000000001
+    margin:
+      m0: 0.186
+      target: 0.177
+      year_target: 3
+      lr: 0.19
+      lam: 0.5
+      anchors:
+      - 0.191
+      - 0.197
+    s2c: 0.853
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [44.9, 45.7] (3Q26 매출 발표(2026-10-16) — 2026 유기 매출 성장 12~14%(7월
+    10~13%에서 상향), 유기 조정 EBITA 성장 18~21%, 조정 EBITA 이익률 유기 +100~120bp)
+  growth: 컨센서스 1년차 12.0%, 2년차 10.2%
+  margin: 1~2년차 컨센서스 19.1%, 19.7% 고정 → 목표 20%(3년차, 덮어쓰기) → 장기 수렴 19%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.003
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 7.1%~15.9%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.35, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +9.5% 아래·강세 +14.0% 위 확률. 내부 관점(컨센서스 +12.0%, σ 3.5%: 범위 8.8% ÷ d2(21) × 1.5)
+    70% + 외부 관점(같은 규모 100~500억$ 실제 1년 성장, 중앙값 +3.4%) 30%'
+  overrides: '장기 수렴 이익률 19%(EBITA, 구조조정 차감): 2025 조정 EBITA 18.7%에 회사 2026~30 누적 +250bp
+    목표의 절반만 얹고 구조조정 약 0.8%p를 뺐다 — 기본값 15%는 지난 5년 이익률(17~19%)보다 낮다. PTC 인수($22.6B)는
+    종결 전이라 넣지 않았다'
+  shares: 완전 희석 = 기본 0.5628(2026-06-30) + 옵션·RSU·워런트·전환 0.0000 — 주식 수가 이미 조정 EPS(희석)
+    분모 기준. 2026~2030 자사주 최대 €3.5B(2025-12 자본
+notes:
+- 자동 생성(build_drivers) 2026-12-12 — 데이터 묶음 2026-12-12
+- '어닝콜 위험: PTC 인수가 소프트웨어 배수 하락기에 $22.6B — 자본비용 회수 5년'
+- '어닝콜 위험: 1H 매출총이익률 +10bp에 그침(원자재·관세·시스템 믹스)'
+- '어닝콜 위험: 미국 중간선거 뒤 데이터센터 인허가 지연과 냉각·전력 주문 공백 가능성(IB 점검)'
+evidence:
+- https://www.se.com/ww/en/assets/pdf/release-hy-results-2026
+- https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/
+- https://stockanalysis.com/quote/epa/SU/forecast/
+- https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal
+- https://www.aa.com.tr/en/energy/finance/schneider-electric-posts-record-2025-revenue-of-402b/54970
+- https://finance.yahoo.com/news/frances-schneider-electric-targets-7-104100185.html
+- https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-shares-fall-21-in-three-months-weighed-down-by-the-ptc-acquisition/30036.html
+- https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to (유료 뉴스레터
+  — 마스터가 준 한국어 정리본으로만 봤다, 2026-12-12)
+- https://t.me/js_Enews/289

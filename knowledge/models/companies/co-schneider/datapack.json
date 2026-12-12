@@ -1,0 +1,2101 @@
+{
+ "id": "co-schneider",
+ "name": "Schneider Electric",
+ "ticker": "SU",
+ "unit": "BEUR",
+ "currency_symbol": "€",
+ "unit_usd": 1097300000.0,
+ "industry": "electrical_equipment",
+ "region_mix": {
+  "US": 0.35,
+  "EU": 0.25,
+  "other": 0.4
+ },
+ "tax": 0.24,
+ "profile": {
+  "price": 226.0,
+  "shares_basic": 0.5628,
+  "shares_date": "2026-06-30",
+  "cash": 4.518,
+  "debt": 20.809,
+  "share_class_note": "yfinance 주식 587.6M은 자사주를 포함한 발행 주식 수 — 밸류에이션은 조정 EPS 분모(1H26 조정 순이익 €2,696M ÷ €4.79 = 약 562.8M, 계산)를 쓴다",
+  "source": "가격 = 유로넥스트 파리 12/11 종가 €226.00(Easyconomics·yfinance, stockanalysis 일치). 주식 수 562.8M = 1H26 조정 순이익 ÷ 조정 EPS(계산). 현금 €4.518B·차입 €20.809B(리스 포함 추정)는 yfinance 최근 재무상태표 — 회사 발표 순차입 €15.36B(2026-06-30)와 리스 몫만큼 다르다. PTC 인수 자금으로 10월 €6B·11월 $10B 채권을 발행했지만 인수 종결(2027년 3분기 예정) 전까지는 현금과 차입이 같이 늘어 순차입은 그대로다 — 인수가 $22.6B는 이 밸류에이션에 넣지 않았다(아래 ma·overrides)"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "date": "2026-06-30",
+  "source": "주식 수가 이미 조정 EPS(희석) 분모 기준. 2026~2030 자사주 최대 €3.5B(2025-12 자본시장의 날) — 주식 수 감소는 반영하지 않았다"
+ },
+ "financials": {
+  "rev_ttm": 42.042,
+  "ebit_ttm": 7.58,
+  "invested_capital": 41.9,
+  "capex_ttm": 1.4,
+  "da_ttm": 1.45,
+  "sbc_ttm": null,
+  "basis": "IFRS",
+  "note": "TTM = 2H25 + 1H26(반기 공시 회사). 매출 €42.042B = FY25 €40.152B − 1H25 €19.336B + 1H26 €21.226B(계산). 영업이익 칸은 EBITA(구조조정·기타 영업비용 차감, 인수 무형자산 상각 전) — 1H26 €3.819B(공시) + 2H25 약 €3.76B(조정 EBITA €4.010B − 구조조정·기타 약 €0.25B, 추정). 투하자본 = 자기자본 약 €25.6B(PBR 5.2배 역산, 추정) + 순차입 €16.3B. CAPEX는 1H26 순 CAPEX €669M(매출의 3.2%)의 연환산, 감가상각은 인수 무형자산 상각 제외 추정"
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 45.29,
+   "FY2027": 50.74,
+   "FY2028": 55.9
+  },
+  "rev_low": {
+   "FY2026": 44.4,
+   "FY2027": 48.5,
+   "FY2028": 52.5
+  },
+  "rev_high": {
+   "FY2026": 46.0,
+   "FY2027": 52.5,
+   "FY2028": 59.0
+  },
+  "ebit_margin": {
+   "FY2026": 0.185,
+   "FY2027": 0.191,
+   "FY2028": 0.197
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "n_analysts": 21,
+  "ebit_margin_note": "S&P Global 집계 영업이익 FY26 €8.73B(매출의 19.3%)를 회사 조정 EBITA로 보고 구조조정·기타 영업비용 약 0.8%p를 뺐다(추정). FY27·28은 회사 2026~30 누적 +250bp 목표(연 약 +50~60bp)로 연장(추정)",
+  "source": "S&P Global Market Intelligence·TipRanks(stockanalysis.com, 2026-12-03 갱신) — FY26 매출 €45.29B(범위 44.4~46.0)·EPS €10.41(9.90~11.01), FY27 매출 €50.74B·EPS €12.59, 애널리스트 21~23명. FY28과 FY27 범위는 유료 칸이라 3년 성장률(매출 +10.25%, EPS +19.3%, Chartmill)로 연장한 추정. Fiscal.ai는 주간 한도 초과로 이번 회차 못 씀",
+  "eps": {
+   "FY2026": 10.41,
+   "FY2027": 12.59,
+   "FY2028": 14.86
+  },
+  "eps_low": {
+   "FY2026": 9.9,
+   "FY2027": 11.6,
+   "FY2028": 13.2
+  },
+  "eps_high": {
+   "FY2026": 11.01,
+   "FY2027": 13.5,
+   "FY2028": 16.3
+  },
+  "ratings": {
+   "strong_buy": 15,
+   "buy": 4,
+   "hold": 4,
+   "sell": 0,
+   "strong_sell": 0
+  },
+  "ratings_note": "S&P Global 23명(2026-12) — 평균 목표주가 €318.22(최저 €240·중앙 €328.90·최고 €370). 12/3 J.P. Morgan Hold €310 → €240, 12/2 Bernstein Buy €340, 11/18 RBC Buy €320, 11/5 UBS Buy €350",
+  "target_mean": 318.22,
+  "surprise": [
+   {
+    "period": "2025H2",
+    "report_date": "2025-12-31",
+    "metric": "EBIT",
+    "unit": "€M",
+    "actual": 7520,
+    "est": 7480,
+    "est_src": "회사 집계 컨센서스 FY25 조정 EBITA(보도, 2026-02-26)",
+    "basis": "adjusted",
+    "earnings_date": "2026-02-26"
+   },
+   {
+    "period": "2026H1",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 21226,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-07-30"
+   },
+   {
+    "period": "2026H1",
+    "report_date": "2026-06-30",
+    "metric": "EBIT",
+    "unit": "€M",
+    "actual": 4093,
+    "est": null,
+    "basis": "adjusted",
+    "earnings_date": "2026-07-30"
+   },
+   {
+    "period": "2026H1",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "€",
+    "actual": 4.79,
+    "est": null,
+    "basis": "adjusted",
+    "earnings_date": "2026-07-30"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 11460,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-10-16"
+   }
+  ],
+  "surprise_note": "반기 회사라 분기 EPS가 없다. 1H26·3Q26 실적 전 컨센서스 수치는 1차로 확보하지 못했다(회사 집계 컨센서스 페이지 미대조)",
+  "price_window": {}
+ },
+ "guidance": {
+  "rev_fy0": [
+   44.9,
+   45.7
+  ],
+  "ebit_margin_fy0": 0.186,
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "source": "3Q26 매출 발표(2026-10-16) — 2026 유기 매출 성장 12~14%(7월 10~13%에서 상향), 유기 조정 EBITA 성장 18~21%, 조정 EBITA 이익률 유기 +100~120bp",
+  "note": "매출 범위 = FY25 €40.152B × 1.12~1.14 − 환율 €0.4~0.5B(1H 발표의 FY26 환율 영향 추정, 계산). 이익률 0.186은 조정 EBITA 이익률 약 19.4~19.8%(18.7% + 100~120bp, 환율 영향 거의 없음)에서 구조조정·기타 약 0.8%p를 뺀 근사(계산)",
+  "next": {
+   "period": "FY2026(2026-01~12)",
+   "rev": 45300,
+   "rev_range": [
+    44900,
+    45700
+   ],
+   "rev_cons": 45290,
+   "eps_cons": 10.41,
+   "unit": "€M",
+   "basis": "회사 가이던스(3Q26 발표): 유기 매출 +12~14%. 4Q 실적은 2027-02(추정)"
+  },
+  "long_term": "2026~2030 목표(2025-12-11 자본시장의 날): 유기 매출 연 7~10%, 조정 EBITA 이익률 유기 누적 +250bp, 현금 전환율 약 100%, ROCE 15~20%, 자사주 최대 €3.5B"
+ },
+ "call": {
+  "date": "2026-10-16",
+  "prev_date": "2026-07-30",
+  "tone": "up",
+  "guidance_direction": "raise",
+  "tone_delta": 0.5,
+  "kpis": {
+   "rev_q3_meur": 11460,
+   "rev_q3_org": 0.169,
+   "em_q3_org": 0.188,
+   "ia_q3_org": 0.081,
+   "na_q3_org": 0.199,
+   "rev_h1_meur": 21226,
+   "adj_ebita_h1_meur": 4093,
+   "adj_ebita_margin_h1": 0.193,
+   "fcf_h1_meur": 1631,
+   "net_debt_h1_meur": 15360,
+   "systems_q2_org": 0.28
+  },
+  "guidance_changes": [
+   "2026 유기 매출 성장: 2월 7~10% → 7월 10~13% → 10월 12~14%",
+   "2026 유기 조정 EBITA 성장: 2월 10~15% → 7월 14~19% → 10월 18~21%",
+   "2026 조정 EBITA 이익률 유기 개선: 2월 +50~80bp → 7월 +70~100bp → 10월 +100~120bp"
+  ],
+  "new_topics": [
+   "데이터센터 수요가 3분기에도 세 자릿수 성장(CFO, 최근 4개 분기 중 3개 분기 세 자릿수 수주 증가)",
+   "PTC 인수(2026-10-05 발표, $22.6B) — 산업 소프트웨어(설계·수명주기 관리)로 확장",
+   "중동 공급망 차질·인플레이션 위험 언급"
+  ],
+  "dropped_topics": [
+   "유럽 데이터센터 매출 감소(2Q) — 3Q 발표에서는 지역 성장 8.6%만 언급"
+  ],
+  "analyst_focus": [
+   "데이터센터 주문 지속성과 2027 성장",
+   "PTC 인수의 자본수익률(회사: 자본비용 회수까지 5년)",
+   "가격·관세 전가와 매출총이익률"
+  ],
+  "risks": [
+   "PTC 인수가 소프트웨어 배수 하락기에 $22.6B — 자본비용 회수 5년",
+   "1H 매출총이익률 +10bp에 그침(원자재·관세·시스템 믹스)",
+   "미국 중간선거 뒤 데이터센터 인허가 지연과 냉각·전력 주문 공백 가능성(IB 점검)"
+  ],
+  "deltas": [
+   {
+    "id": "D1",
+    "kind": "상향",
+    "item": "2026 유기 매출 가이던스",
+    "label": "+12~14%",
+    "prior": "+10~13%(7월)",
+    "latest": "+12~14%(10월)",
+    "driver": "growth",
+    "shift": 0.015,
+    "confidence": 0.7,
+    "source": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/"
+   },
+   {
+    "id": "D2",
+    "kind": "상향",
+    "item": "2026 유기 조정 EBITA 성장",
+    "label": "+18~21%",
+    "prior": "+14~19%(7월)",
+    "latest": "+18~21%(10월)",
+    "driver": "margin",
+    "shift": 0.003,
+    "confidence": 0.7,
+    "source": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/"
+   },
+   {
+    "id": "D3",
+    "kind": "신규",
+    "item": "PTC 인수",
+    "label": "$22.6B·2027년 3분기 종결 예정",
+    "prior": "없음",
+    "latest": "$22.6B 현금 인수, 채권 €6B·$10B 발행",
+    "driver": "capital",
+    "shift": 0.0,
+    "confidence": 0.5,
+    "source": "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal"
+   }
+  ],
+  "script": {
+   "kind": "보도 요약",
+   "source": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/",
+   "date": "2026-10-16",
+   "via": "web"
+  },
+  "source": "3Q26 매출 발표(2026-10-16, 보도) · 1H26 실적 발표(2026-07-30, 회사 자료 https://www.se.com/ww/en/assets/pdf/release-hy-results-2026)",
+  "guidance_note": "세 번째 상향. 반기 회사라 3Q는 매출만 낸다 — 이익률은 1H 기준"
+ },
+ "sources": [
+  "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026",
+  "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/",
+  "https://stockanalysis.com/quote/epa/SU/forecast/",
+  "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal",
+  "https://www.aa.com.tr/en/energy/finance/schneider-electric-posts-record-2025-revenue-of-402b/54970",
+  "https://finance.yahoo.com/news/frances-schneider-electric-targets-7-104100185.html",
+  "https://www.ideal-investisseur.fr/en/stock-news/schneider-electric-shares-fall-21-in-three-months-weighed-down-by-the-ptc-acquisition/30036.html",
+  "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to (유료 뉴스레터 — 마스터가 준 한국어 정리본으로만 봤다, 2026-12-12)",
+  "https://t.me/js_Enews/289"
+ ],
+ "weakest": "PTC 인수가 데이터센터 이익 성장의 몫을 자본비용 회수 5년짜리 소프트웨어에 쓴다는 의심 — 다음 확인: FY26 실적과 2027 가이던스(2027-02 추정)",
+ "as_of": "2026-12-12",
+ "scenario_probs": {},
+ "scenario_probs_why": "계산값 그대로 — 조정 이유 없음",
+ "peers": [
+  {
+   "name": "Eaton",
+   "ticker": "ETN",
+   "key": "NYSE_ETN",
+   "rev": 29.15,
+   "ebit_margin": 0.177,
+   "growth": 0.28,
+   "mcap": 113.4,
+   "pe_fwd": 19.46,
+   "ev_ebitda_fwd": null,
+   "ev_sales": 4.52,
+   "why": "전력 분배·UPS·데이터센터 전기실 — 사업 구성이 가장 가깝다"
+  },
+  {
+   "name": "Vertiv",
+   "ticker": "VRT",
+   "key": "NYSE_VRT",
+   "rev": 11.95,
+   "ebit_margin": 0.211,
+   "growth": 0.61,
+   "mcap": 60.5,
+   "pe_fwd": 17.38,
+   "ev_ebitda_fwd": null,
+   "ev_sales": 4.98,
+   "why": "데이터센터 전력·냉각·일체형 모듈 — 데이터센터 사업의 직접 경쟁사"
+  },
+  {
+   "name": "ABB",
+   "ticker": "ABBN",
+   "key": "SWX_ABBN",
+   "rev": 33.68,
+   "ebit_margin": 0.177,
+   "growth": 0.143,
+   "mcap": 131.0,
+   "pe_fwd": 22.46,
+   "ev_ebitda_fwd": null,
+   "ev_sales": 3.47,
+   "why": "전기화·자동화 — 사업부 구성(전기화 + 산업 자동화)이 같다"
+  },
+  {
+   "name": "Legrand",
+   "ticker": "LR",
+   "key": "XPAR_LR",
+   "rev": 10.84,
+   "ebit_margin": 0.191,
+   "growth": 0.333,
+   "mcap": 34.4,
+   "pe_fwd": 18.37,
+   "ev_ebitda_fwd": null,
+   "ev_sales": 3.69,
+   "why": "저압 배전·건물 전기·데이터센터 화이트 스페이스 — 프랑스 동종"
+  },
+  {
+   "name": "Hubbell",
+   "ticker": "HUBB",
+   "key": "NYSE_HUBB",
+   "rev": 6.01,
+   "ebit_margin": 0.201,
+   "growth": 0.246,
+   "mcap": 20.7,
+   "pe_fwd": 18.65,
+   "ev_ebitda_fwd": null,
+   "ev_sales": 4.11,
+   "why": "미국 배전·전력회사 부품"
+  },
+  {
+   "name": "Siemens",
+   "ticker": "SIE",
+   "key": "XETR_SIE",
+   "rev": 83.37,
+   "ebit_margin": 0.132,
+   "growth": 0.105,
+   "mcap": 198.8,
+   "pe_fwd": 19.49,
+   "ev_ebitda_fwd": null,
+   "ev_sales": 2.88,
+   "why": "스마트 인프라(배전·건물) + 디지털 인더스트리(자동화·산업 소프트웨어) — PTC 인수 뒤 구성이 더 비슷해진다"
+  }
+ ],
+ "peers_source": "Easyconomics(yfinance) 2026-12-11 — Fwd P/E = 다음 회계연도 EPS 기준(yfinance forward_pe), 성장은 최근 분기 전년비(yfinance revenue_growth), 이익률은 TTM 영업이익률. 달러 값은 €1 = $1.0973(11/20 ENR 묶음과 같은 환율)로 바꿨다. ABB 시총은 스위스 프랑(CHF 123B)을 €로 근사",
+ "peers_basis": "ntm",
+ "raw": {
+  "retrieved_at": "2026-12-12T19:40+09:00",
+  "source": "Easyconomics(yfinance)·회사 1H26 실적 자료·stockanalysis(S&P Global 컨센서스) — Fiscal.ai 주간 한도 초과",
+  "easyconomics_profile": {
+   "price": 226.0,
+   "market_cap": 132.805,
+   "total_cash": 4.518,
+   "total_debt": 20.809,
+   "shares_outstanding": 0.5876,
+   "forward_pe": 17.99,
+   "pe_ttm": 27.16,
+   "ev": 145.084,
+   "ev_ebitda_ttm": 17.03,
+   "rev_ttm": 42.042,
+   "op_margin_ttm": 0.179,
+   "as_of": "2026-12-11",
+   "balance_date": "2026-06-30",
+   "note": "yfinance — 주식 수는 자사주 포함 발행 주식"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025H2": 20.816,
+    "2026H1": 21.226
+   },
+   "op_income": {
+    "2025H2": 3.76,
+    "2026H1": 3.819
+   },
+   "note": "반기 공시 회사 — 분기 손익 없음. 2H25 = FY25 − 1H25(계산), 2H25 EBITA는 추정"
+  },
+  "balance_20260630": {
+   "net_debt": 15.36,
+   "net_debt_prior": 13.721,
+   "source": "1H26 실적 자료 — 순차입 €15,360M(2025-12-31 €13,721M), 배당 약 €2.4B 지급 뒤",
+   "cash": 4.518,
+   "debt_lt": 20.809,
+   "equity": 25.6,
+   "equity_note": "자기자본은 PBR 5.195배 역산(yfinance, 추정) — 1H26 재무상태표 미대조"
+  },
+  "h1_2026": {
+   "rev": 21226,
+   "gross_profit": 9014,
+   "sfc": 4921,
+   "adj_ebita": 4093,
+   "other_op": -147,
+   "restructuring": -127,
+   "ebita": 3819,
+   "ppa_amort": -206,
+   "net_fin": -286,
+   "tax": -799,
+   "net_income": 2488,
+   "adj_net_income": 2696,
+   "adj_eps": 4.79,
+   "ocf": 3755,
+   "net_capex": 669,
+   "fcf": 1631,
+   "em_rev": 17641,
+   "ia_rev": 3585,
+   "em_adj_ebita": 3957,
+   "ia_adj_ebita": 501,
+   "central": -365,
+   "unit": "€M",
+   "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026"
+  },
+  "h1_2025": {
+   "rev": 19336,
+   "gross_profit": 8202,
+   "adj_ebita": 3510,
+   "ebita": 3456,
+   "net_income": 1913,
+   "adj_eps": 3.97,
+   "fcf": 474
+  },
+  "fy2025": {
+   "rev": 40152,
+   "adj_ebita": 7520,
+   "adj_ebita_margin": 0.187,
+   "net_income": 4163,
+   "adj_net_income": 4830,
+   "adj_eps": 8.59,
+   "dividend": 4.2,
+   "source": "https://www.aa.com.tr/en/energy/finance/schneider-electric-posts-record-2025-revenue-of-402b/54970"
+  },
+  "q3_2026": {
+   "rev": 11460,
+   "org": 0.169,
+   "em_rev": 9615,
+   "em_org": 0.188,
+   "ia_rev": 1845,
+   "ia_org": 0.081,
+   "na_org": 0.199,
+   "eu_org": 0.086,
+   "cea_org": 0.261,
+   "source": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/"
+  },
+  "region_h1_2026_meur": {
+   "north_america": 8312,
+   "europe": 5305,
+   "china_east_asia": 3796,
+   "south_asia_intl": 3813
+  },
+  "ptc_deal": {
+   "price_usd_b": 22.6,
+   "price_eur_b": 20.1,
+   "announced": "2026-10-05",
+   "close": "2027년 3분기까지(PTC FY26 10-K)",
+   "financing": "€6B 채권(2026-10) + $10B 채권(2026-11-17 가격 결정)",
+   "return": "회사: 자본비용 수준 수익까지 5년",
+   "source": "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal"
+  },
+  "ohlcv_note": "일봉 = Easyconomics(yfinance) 2025-12-11~2026-12-11 실제 고가·저가 256봉. TradingView 10분 냉각·Fiscal.ai 한도로 월봉은 TradingView에서 따로 받았다(가능할 때)",
+  "shares_cover_implied": 0.5876
+ },
+ "quarters_hist": {
+  "source": "회사 반기 실적(반기 공시)",
+  "currency": "EUR",
+  "q": [
+   {
+    "period": "2025-06-30",
+    "rev": 19336000000,
+    "gp": 8202000000,
+    "op": 3456000000
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 20816000000,
+    "gp": 8698000000,
+    "op": 3760000000
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 21226000000,
+    "gp": 9014000000,
+    "op": 3819000000
+   }
+  ],
+  "note": "반기 행(분기 아님). 2H25 매출총이익 = FY25 €16.90B(stockanalysis) − 1H25(계산), 2H25 EBITA 추정"
+ },
+ "multiples_now": {
+  "pe_fwd": 17.95,
+  "ev_ebitda_fwd": 12.37,
+  "pe_fwd2": 15.21,
+  "ev_ebitda_fwd2": 10.95,
+  "pe_fwd3": 13.22,
+  "ev_ebitda_fwd3": 9.76
+ },
+ "forward": {
+  "as_of": "2026-12-11",
+  "ntm": {
+   "eps": 12.59,
+   "ebitda": 11600000000.0,
+   "ebit": 9691340000.0,
+   "revenue": 50740000000.0,
+   "rev_ttm": 42042000000.0
+  },
+  "horizons": {
+   "2": {
+    "eps": 14.86,
+    "ebitda": 13100000000.0,
+    "ext": 1
+   },
+   "3": {
+    "eps": 17.09,
+    "ebitda": 14700000000.0,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "consensus",
+   "ev_ebitda_fwd": "calc"
+  },
+  "source": "Fwd 1Y = FY27 컨센서스 EPS €12.59(S&P Global, 12월 기준 다음 12개월 ≈ FY27). Fwd 2Y·3Y EPS는 3년 EPS 성장 +19.3%를 FY28 +18%·FY29 +15%로 감속해 연장(추정, ext 표시). EBITDA = 조정 EBITA 추정 + 인수 상각 제외 감가상각 약 €1.3~1.5B(추정). Fiscal.ai 한도로 과거 Fwd 이력 없음"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [],
+  "pe_ttm_source": "이력 원천 막힘(Fiscal.ai 주간 한도) — stockanalysis 연말 Fwd P/E: 2021 26.5·2022 17.2·2023 21.6·2024 26.2·2025 24.3배",
+  "pe_fwd_annual": [
+   {
+    "date": "2021-12-31",
+    "value": 26.53
+   },
+   {
+    "date": "2022-12-31",
+    "value": 17.15
+   },
+   {
+    "date": "2023-12-31",
+    "value": 21.56
+   },
+   {
+    "date": "2024-12-31",
+    "value": 26.23
+   },
+   {
+    "date": "2025-12-31",
+    "value": 24.25
+   }
+  ]
+ },
+ "industry_why": "배전·UPS·냉각·자동화 장비와 산업 소프트웨어를 파는 전기 장비 회사",
+ "region_why": "1H26 지역 매출: 북미 39%(€8,312M), 유럽 25%(€5,305M), 중국·동아시아 18%, 남아시아·국제 18%(회사 자료, 계산). 북미 중 미국 몫은 미공시라 35%로 근사",
+ "main_metric": "eps",
+ "main_metric_why": "회사가 조정 EPS·조정 EBITA로 실적을 말하고, 애널리스트 목표가도 P/E로 낸다. 감가상각 비중이 작아 EV/EBITDA와 순서가 같다",
+ "multiple_view": {
+  "adj": 0.0,
+  "why": "Fwd 1Y P/E 17.9배는 동종 6곳 중앙(19.1배)보다 약 6% 낮다. 이익 성장(FY27 EPS +21%)은 동종 이상이지만, PTC 인수로 소프트웨어 몫이 커지고 자본수익률이 5년간 희석된다는 점이 할인 사유라 판단 조정은 0"
+ },
+ "next_event": {
+  "date": "2027-02-18",
+  "tag": "FY26 실적·2027 가이던스(날짜 추정 — Chartmill 예상일) — 데이터센터 주문 지속성, 2027 유기 성장·이익률, PTC 종결 일정"
+ },
+ "ronic_spread": 0.04,
+ "ronic_why": "배전·UPS의 설치 기반과 채널(전기 도매·패널 제작사) 장악 — 다만 PTC 인수가 증분 자본수익률을 낮춘다",
+ "terms": {
+  "조정 EBITA": "구조조정·기타 영업비용과 인수 무형자산 상각을 빼기 전 회사 기준 영업이익",
+  "유기 성장": "인수·매각·환율 효과를 뺀 성장률",
+  "UPS": "정전 때 전기를 끊김 없이 이어 주는 무정전 전원 장치",
+  "CDU": "액체 냉각에서 냉각수를 서버 랙으로 나눠 보내는 장치(냉각수 분배 장치)",
+  "프리팹": "공장에서 전기실·냉각 설비를 미리 조립해 현장에서는 연결만 하는 방식(prefabricated)",
+  "MEP": "기계·전기·배관 설비 공사",
+  "PLM": "제품 설계부터 생산·폐기까지 데이터를 관리하는 소프트웨어(제품 수명주기 관리)",
+  "AVEVA": "Schneider가 2023년 완전 인수한 산업 소프트웨어 회사",
+  "Motivair": "Schneider가 2024년 지분을 사들인 미국 액체 냉각 회사",
+  "ROCE": "투하자본이익률",
+  "CMD": "회사가 중기 목표를 설명하는 자본시장의 날 행사",
+  "SFC": "판매·관리·연구개발 등 지원 부문 비용",
+  "ARR": "연간 반복 매출",
+  "IFRS": "국제회계기준",
+  "EM": "에너지 관리 사업부",
+  "IA": "산업 자동화 사업부",
+  "NIMBY": "'우리 동네에는 안 된다'는 지역 반대",
+  "BTM": "전력망을 거치지 않고 데이터센터 옆에서 직접 전기를 만드는 자가 발전",
+  "RPO": "계약은 했지만 아직 매출로 잡지 않은 잔여 이행 의무",
+  "HP": "추세와 순환을 나누는 통계 필터(호드릭-프레스콧)",
+  "JP": "일본",
+  "EMEA": "유럽·중동·아프리카 지역 묶음",
+  "ADR": "미국 주식시장에서 거래되는 외국 주식 예탁증서",
+  "DSX": "엔비디아의 AI 데이터센터 참조 설계·배치 묶음 이름",
+  "ETAP": "Schneider의 전력 계통 설계 소프트웨어",
+  "RIB": "Schneider의 건설 관리 소프트웨어",
+  "IGBT": "큰 전류를 켜고 끄는 전력반도체",
+  "SiC": "고전압·고효율 전력반도체 소재(탄화규소)",
+  "IT": "정보기술",
+  "URD": "프랑스 상장사의 연차 등록 문서(Universal Registration Document)",
+  "BEUR": "10억 유로 단위",
+  "MW": "메가와트 — 데이터센터 IT 전력 용량 단위"
+ },
+ "names": [
+  "Schneider Electric",
+  "SU",
+  "SBGSY",
+  "슈나이더 일렉트릭",
+  "AVEVA",
+  "Motivair",
+  "PTC",
+  "Eaton",
+  "Vertiv",
+  "ABB",
+  "Legrand",
+  "Siemens",
+  "Hubbell",
+  "Olivier Blum",
+  "Jean-Pascal Tricoire",
+  "AIDASH",
+  "Cognite",
+  "STRL",
+  "Sterling Infrastructure",
+  "FIX",
+  "Comfort Systems USA",
+  "EME",
+  "EMCOR"
+ ],
+ "events": [
+  {
+   "date": "2026-02-26",
+   "tag": "FY25 실적 — 매출 €40.2B, 조정 EBITA €7.52B(컨센서스 소폭 상회) +3.0%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-07-30",
+   "tag": "1H26 실적·가이던스 상향 +10.8%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-09-14",
+   "tag": "원인 미특정 −6.5%",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-05",
+   "tag": "PTC $22.6B 인수 발표 −10.0%(2025-01 이후 최대 하루 낙폭)",
+   "kind": "M&A"
+  },
+  {
+   "date": "2026-10-16",
+   "tag": "3Q26 매출 +17% 유기·가이던스 상향 −1.8%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-22",
+   "tag": "원인 미특정 −5.4%",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "미국 중간선거 뒤 데이터센터 규제 우려 업종 동반 −1.6%(이틀 −5.0%)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-25",
+   "tag": "52주 최저 €216.65 −4.2% — UBS 반도체 데이터센터 추정 일괄 하향(11/23) 뒤 AI 연관주 약세(정황)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "J.P. Morgan 목표주가 €310 → €240(Hold) — 주가는 +2.1%",
+   "kind": "IB"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-26",
+   "kind": "실적",
+   "tag": "FY25 실적 — 2026 가이던스(유기 +7~10%)",
+   "q": "FY25",
+   "session": "before"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "실적",
+   "tag": "1H26 실적 — 가이던스 +10~13%로 상향",
+   "q": "1H26",
+   "session": "before"
+  },
+  {
+   "date": "2026-10-16",
+   "kind": "실적",
+   "tag": "3Q26 매출 — 가이던스 +12~14%로 상향",
+   "q": "3Q26",
+   "session": "before"
+  }
+ ],
+ "segments_hist": {
+  "source": "회사 실적 자료(반기·분기 매출)",
+  "segments": {
+   "에너지 관리": [
+    {
+     "period": "2026-06-30",
+     "rev": 17641000000
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 9615000000
+    }
+   ],
+   "산업 자동화": [
+    {
+     "period": "2026-06-30",
+     "rev": 3585000000
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 1845000000
+    }
+   ]
+  },
+  "note": "6/30 행은 1H 합계, 9/30 행은 3Q 단일 분기 — 기간이 다르다"
+ },
+ "pricing": [
+  {
+   "business": "에너지 관리",
+   "segment": "에너지 관리",
+   "index": "ppi:switchgear",
+   "company": {
+    "yoy": null,
+    "basis": "1H26 제품 가격 기여 +€280M(가격 인상), 원자재 −€330M, 관세 순 −€104M — 순가격 효과 −€154M(회사 자료)"
+   }
+  },
+  {
+   "business": "산업 자동화",
+   "segment": "산업 자동화",
+   "index": "ppi:motors_generators",
+   "company": {
+    "yoy": null,
+    "basis": "판매가 미공시 — 1H 매출총이익률이 소폭 내렸다고만 밝힘"
+   }
+  }
+ ],
+ "sync": {
+  "none": "반기 손익 공시 회사라 분기 손익 이력 8개를 확보하지 못했다(Fiscal.ai 주간 한도) — 지표 후보(미국 배전반 HS 853710·정지형 변환기 850440)는 sync_draft에 두고 다음 회차에 연결"
+ },
+ "pq": {
+  "none": "제품별 출하 대수·평균 판매가를 공시하지 않는다(가격 기여 금액만 공개) — 업종 PPI 대용"
+ },
+ "ma": {
+  "deals": [
+   {
+    "target": "PTC",
+    "closed": "2027-09-30",
+    "price": 20.1,
+    "target_rev": 2.4,
+    "target_ebitda": 1.0,
+    "target_ni": 0.73,
+    "financing": {
+     "cash": 5.5,
+     "debt": 14.6,
+     "rate": 0.038,
+     "new_shares": 0
+    },
+    "integration_cost": 0.0,
+    "synergies": [],
+    "status": "발표 — 종결 전(2027년 3분기까지 예정, '종결' 날짜는 예정일)",
+    "source": "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal",
+    "note": "인수가 $22.6B ≈ €20.1B(발표 환율). 연 매출 약 €2.4B·조정 EBITA 이익률 약 40%(회사 설명, 11/4 리포트 묶음). 대상 순이익 0.73은 조정 EBITA €0.96B × (1 − 24%) 근사(PTC 자체 차입 제외, 계산). 차입 = €6B + $10B(≈€9.1B) 채권 ≈ €14.6B(나머지 현금 가정), 금리 3.8%는 추정. 회사는 시너지 수치를 내지 않아 시너지는 0으로 둔다 통합 비용 미공시 — 0으로 둔다"
+   }
+  ],
+  "acquirer": {
+   "eps": 12.59,
+   "shares": 0.5628,
+   "tax": 0.24,
+   "year0": 2027
+  },
+  "note": "Motivair(2Q25 연결)·Cognite·AIDASH는 금액이 작거나 미공개라 모델에서 뺐다. 회사: PTC가 자본비용 수준 수익에 닿기까지 5년"
+ },
+ "midterm": {
+  "exposure": {
+   "infra_grid": 0.3,
+   "data_center": 0.25
+  },
+  "sub": "power_infra",
+  "etf": "NASDAQ:GRID",
+  "why": "북미 매출 39%, 데이터센터·네트워크 몫 약 24%(2024 말단 시장 기준, 회사 발표). 중간선거 뒤 지역 반대(NIMBY)로 신규 데이터센터 부지 결정이 늦어질 수 있다(IB 점검)"
+ },
+ "sector_kpis": {
+  "none": "AI 밸류체인(전력·냉각 병목) 틀로 본다 — 섹터 렌즈 해당 없음"
+ },
+ "recurring": {
+  "share": 0.18,
+  "kind": "소프트웨어(AVEVA·ETAP·RIB 구독)·디지털·현장 서비스",
+  "base": "2Q26 매출의 18%가 소프트웨어·서비스(소프트웨어·디지털 8%, 현장 서비스 10%), AVEVA ARR +11%(2026-06-30)",
+  "base_growth": 0.07,
+  "years_to_recurring": 0,
+  "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026 — 2Q26 사업 모델별 매출 비중"
+ },
+ "backlog": {
+  "conversion_months": null,
+  "coverage_next_fy": null,
+  "book_to_bill": null,
+  "rpo_growth": null,
+  "revenue_growth": 0.128,
+  "source": "수주잔고는 '사상 최대'라고만 밝히고 금액을 내지 않는다(1H26 CEO 발언) — 잔고 지표 미확인"
+ },
+ "customers": {
+  "as_of": "2026-06-30",
+  "period": "1H26",
+  "summary": "10%를 넘는 단일 고객은 공시하지 않는다. 말단 시장으로는 데이터센터·네트워크가 약 24%(2024)이고 그 가운데 하이퍼스케일러가 절반 조금 못 된다(전 CFO). 지역으로는 북미가 39%다 — 지역 행과 데이터센터(말단 시장) 행은 서로 겹친다",
+  "items": [
+   {
+    "name": "북미 고객(집계)",
+    "alias": "North America",
+    "share": 0.392,
+    "prior": 0.377,
+    "basis": "공시",
+    "buys": "데이터센터 프리팹 전기실·냉각·3상 UPS, 배전·스위치기어",
+    "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026",
+    "why": "1H26 €8,312M ÷ €21,226M, 1H25 €7,343M ÷ €19,336M(계산 — 1H25는 1H26 ÷ 1.132로 역산, 추정)"
+   },
+   {
+    "name": "유럽 고객(집계)",
+    "alias": "Europe",
+    "share": 0.25,
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "전력망 현대화, 건물, 산업 자동화(AVEVA)",
+    "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026",
+    "why": "1H26 €5,305M ÷ €21,226M(계산)"
+   },
+   {
+    "name": "데이터센터·네트워크(말단 시장)",
+    "alias": "Data center",
+    "share": 0.24,
+    "prior": "미확인",
+    "basis": "회사 발표",
+    "buys": "전기실·UPS·냉각·소프트웨어",
+    "source": "https://www.utilitydive.com/news/data-centers-remain-standout-industry-for-schneider-electric/813629",
+    "why": "2024 말단 시장 노출 24%, 순수 데이터센터 약 20% — 2026 몫은 미공시(더 커졌을 것으로 보지만 미확인)"
+   },
+   {
+    "name": "하이퍼스케일러(집계)",
+    "alias": "Hyperscalers",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "대형 AI 캠퍼스용 전력·냉각",
+    "source": "https://www.utilitydive.com/news/data-centers-remain-standout-industry-for-schneider-electric/813629",
+    "why": "순수 데이터센터 약 20% × 하이퍼스케일러 절반 조금 못 됨(전 CFO) ≈ 10%(2024, 계산) — 지역 행과 겹쳐 몫 칸은 비운다"
+   }
+  ]
+ },
+ "pipeline": {
+  "as_of": "2026-09-30",
+  "summary": "수주잔고 금액은 공시하지 않는다. 회사는 데이터센터 주문이 최근 4개 분기 중 3개 분기 세 자릿수로 늘었고 잔고가 사상 최대라고만 밝혔다. 다만 IB 점검은 4Q26~1Q27 냉각·전력 주문 공백 가능성을 지적한다",
+  "new_since": {
+   "label": "3Q26 데이터센터 주문",
+   "total": "미확인"
+  },
+  "items": [
+   {
+    "name": "그룹 수주잔고",
+    "kind": "backlog",
+    "status": "확정",
+    "total": "미확인",
+    "progress": "미확인",
+    "progress_basis": "잔고 금액 미공시 — '사상 최대'(1H26 CEO)",
+    "margin": 0.2,
+    "margin_kind": "조정 EBITA 이익률",
+    "margin_basis": "2026 가이던스 약 19.4~19.8%",
+    "start": "2026-10",
+    "end": "2028-12",
+    "speed": "미확인",
+    "blockers": [
+     "고객 데이터센터 인허가·전력 연결 지연",
+     "구리·은 원가"
+    ],
+    "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026"
+   },
+   {
+    "name": "데이터센터 주문",
+    "kind": "orders",
+    "status": "확정",
+    "total": "미확인",
+    "progress": "미확인",
+    "progress_basis": "증가율만 공개(세 자릿수) — 금액 미공시",
+    "margin": "미확인",
+    "margin_kind": "미확인",
+    "margin_basis": "사업별 이익률 미공시",
+    "start": "2026-01",
+    "end": "2027-12",
+    "speed": "프리팹 전기실·냉각·3상 UPS가 시스템 매출 +28%(2Q)를 이끌었다",
+    "blockers": [
+     "중간선거 뒤 부지 결정 지연(IB 점검)"
+    ],
+    "source": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/",
+    "no_sum": true,
+    "estimate": {
+     "method": "share_x_revenue",
+     "share": [
+      0.24,
+      0.28
+     ],
+     "revenue": "FY2027",
+     "basis": "데이터센터·네트워크 말단 시장 24%(2024, 회사 발표) — 세 자릿수 주문 증가로 2027 몫은 그 이상일 것으로 보아 상단 28%(추정)",
+     "source": "https://www.utilitydive.com/news/data-centers-remain-standout-industry-for-schneider-electric/813629"
+    }
+   },
+   {
+    "name": "PTC 인수",
+    "kind": "M&A",
+    "status": "조건부",
+    "total": 2.4,
+    "progress": "미확인",
+    "progress_basis": "종결 전",
+    "margin": 0.4,
+    "margin_kind": "조정 EBITA 이익률",
+    "margin_basis": "PTC 조정 EBITA 이익률 약 40%(회사 설명, 11/4 리포트 묶음)",
+    "start": "2027-07",
+    "end": "2027-09",
+    "speed": "2027년 3분기까지 종결 예정",
+    "blockers": [
+     "PTC 주주·규제 승인"
+    ],
+    "source": "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal",
+    "no_sum": true,
+    "note": "연 매출 약 €2.4B 편입(인수가 €20.1B)"
+   }
+  ]
+ },
+ "moat": {
+  "summary": "해자는 '배전·UPS·자동화 제품이 전 세계 전기 도매·패널 제작사 채널에 깔려 있고, 한번 깔린 설비는 같은 회사 부품·소프트웨어로 유지된다'는 데서 나온다. 데이터센터 대형 프로젝트에서는 Vertiv·Eaton과 가격 경쟁을 한다",
+  "items": [
+   {
+    "kind": "채널·설치 기반",
+    "verdict": "강함",
+    "claim": "저압 배전·차단기·UPS가 전기 도매상과 패널 제작사 표준으로 깔려 있다",
+    "evidence": "제품 매출이 그룹의 47%(2Q26), 제품 가격 인상분이 1H에 €280M 반영",
+    "quant": "에너지 관리 조정 EBITA 이익률 22.4%(1H26)",
+    "falsifier": "제품 가격 기여가 두 반기 연속 0 이하"
+   },
+   {
+    "kind": "데이터센터 일괄 공급(전력+냉각+소프트웨어)",
+    "verdict": "중간",
+    "claim": "전기실·UPS·냉각(Motivair)·운영 소프트웨어를 한 회사가 공장 조립 단위로 낸다 — 현장 인력난이 심할수록 유리하다",
+    "evidence": "2Q26 시스템 매출 +28%(프리팹·냉각·3상 UPS), SemiAnalysis: 일체형 모듈이 현장 MEP 작업을 최대 63% 줄인다(추정)",
+    "quant": "시스템 매출 비중 35%(2Q26)",
+    "falsifier": "Vertiv·Eaton 대비 데이터센터 성장률이 두 분기 연속 낮다"
+   },
+   {
+    "kind": "산업 소프트웨어",
+    "verdict": "중간",
+    "claim": "AVEVA·ETAP·RIB(+PTC)로 설계·운영 데이터를 묶는다",
+    "evidence": "AVEVA ARR +11%(2026-06-30)",
+    "quant": "소프트웨어·디지털 서비스 매출의 8%",
+    "falsifier": "AVEVA ARR 성장 한 자릿수 초반"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-06-30",
+  "basis": "IFRS(조정 EBITA는 회사 기준)",
+  "summary": "1H26 매출총이익률은 42.5%로 10bp만 올랐다. 가격 인상(+€280M)을 원자재(−€330M)·관세(−€104M)가 거의 상쇄했고 시스템(데이터센터 프리팹) 믹스가 깎았다. 이익률 개선(조정 EBITA 18.2% → 19.3%)은 지원 부문 비용 비율이 24.3%에서 23.2%로 내려간 영업 레버리지에서 나왔다",
+  "periods": [
+   {
+    "period": "1H25",
+    "rev": 19.336,
+    "cogs": 11.134,
+    "rd": null,
+    "sga": 4.692,
+    "other": 0.054
+   },
+   {
+    "period": "1H26",
+    "rev": 21.226,
+    "cogs": 12.212,
+    "rd": null,
+    "sga": 4.921,
+    "other": 0.274
+   }
+  ],
+  "costs": [
+   {
+    "name": "재료·구매 부품",
+    "stage": "매출원가",
+    "pct_rev": 0.4,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "구리·은·강판·전력반도체 단가",
+    "basis": "추정",
+    "source": "재료비 미공시 — 1H 원자재 영향 −€330M(회사 자료)"
+   },
+   {
+    "name": "기타 매출원가(제조 인건비·경비·물류)",
+    "stage": "매출원가",
+    "pct_rev": 0.1753,
+    "prior_pct": "미확인",
+    "fixed": 0.5,
+    "driver": "공장 인건비·가동률",
+    "basis": "추정",
+    "source": "매출원가 57.5%(공시) − 재료 추정분"
+   },
+   {
+    "name": "지원 부문 비용(판관·연구개발)",
+    "stage": "판관비",
+    "pct_rev": 0.232,
+    "prior_pct": 0.243,
+    "fixed": 0.6,
+    "driver": "인력·IT·연구개발",
+    "basis": "공시",
+    "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026"
+   },
+   {
+    "name": "기타 영업비용(구조조정 등)",
+    "stage": "기타",
+    "pct_rev": 0.0129,
+    "prior_pct": "미확인",
+    "fixed": "미확인",
+    "driver": "구조조정·자산 손상",
+    "basis": "공시",
+    "source": "1H26 기타 영업비용 −€147M·구조조정 −€127M(회사 자료)"
+   }
+  ],
+  "products": [
+   {
+    "name": "에너지 관리",
+    "rev_share": 0.83,
+    "gpm": 0.42,
+    "gpm_basis": "그룹 매출총이익률 대용 — 사업부별 총이익 미공시(사업부 조정 EBITA 이익률 22.4%)",
+    "bom": [
+     {
+      "item": "구리 도체·버스바",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "배전반·버스웨이·UPS 도체 — 비중 미공시. 1H26 원자재 영향 −€330M(구리·은, 회사 자료) — 전가율 0.85 = 1H 가격 인상 €280M ÷ 원자재 영향 €330M(계산)",
+      "pass_through": 0.85,
+      "why": "구리 가격",
+      "input": "copper"
+     },
+     {
+      "item": "전력반도체(IGBT·SiC)",
+      "share": [
+       0.05,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "UPS·인버터·드라이브 — 비중 미공시",
+      "pass_through": "미확인",
+      "why": "전력반도체 단가·공급",
+      "input": "discrete_semi"
+     },
+     {
+      "item": "계측·보호 장치",
+      "share": [
+       0.05,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "계량·보호 계전기 — 비중 미공시",
+      "pass_through": "미확인",
+      "why": "전자 부품 단가",
+      "input": "electrical_instruments"
+     },
+     {
+      "item": "강판·외함",
+      "share": [
+       0.05,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "배전반·모듈 외함 — 비중 미공시",
+      "pass_through": "미확인",
+      "why": "열연 강판 가격",
+      "input": "hot_rolled_steel"
+     }
+    ]
+   },
+   {
+    "name": "산업 자동화",
+    "rev_share": 0.17,
+    "gpm": 0.45,
+    "gpm_basis": "추정 — 사업부 조정 EBITA 이익률 14.0%",
+    "bom": [
+     {
+      "item": "전력반도체·제어 보드",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "드라이브·PLC — 비중 미공시",
+      "pass_through": "미확인",
+      "why": "반도체 단가",
+      "input": "discrete_semi"
+     },
+     {
+      "item": "계측·센서 부품",
+      "share": [
+       0.05,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "비중 미공시",
+      "pass_through": "미확인",
+      "why": "전자 부품 단가",
+      "input": "electrical_instruments"
+     },
+     {
+      "item": "구리 권선(모터·드라이브)",
+      "share": [
+       0.05,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "비중 미공시",
+      "pass_through": "미확인",
+      "why": "구리 가격",
+      "input": "copper"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-06-30",
+  "summary": "가장 약한 고리는 회사 공장이 아니라 고객 현장이다 — 데이터센터 부지의 전기 기술자·인허가·전력 연결이 늦으면 출하가 밀린다. 회사는 공장 조립(프리팹)과 냉각 캐파 증설로 대응한다. 원가 쪽은 구리·은 가격이 부담이다",
+  "links": [
+   {
+    "item": "고객 현장 시공 인력(전기·기계)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "현지 전기·기계 시공사(STRL·FIX·EME 등)",
+      "role": "설치·결선",
+      "status": "추정",
+      "source": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
+     }
+    ],
+    "qualified": 4,
+    "qualified_basis": "시공사 다수(지역 노조·대형 MEP 시공사) — 4곳 이상으로 본다",
+    "capacity": "빠듯",
+    "capacity_basis": "SemiAnalysis(2026-12-12): 2028년 말 전기 기술자 수요 16만 명 vs 투입 가능 26만 명 — 전국으로는 충분하나 버지니아 등 지역은 45% 외부 조달 필요(추정)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 0.95,
+    "region": "미국(현장)",
+    "secured": "현물",
+    "why": "현장 인력이 모자라면 회사 장비 출하·설치가 밀리지만, 공장 조립형 수요는 오히려 커진다",
+    "relief": "일체형 모듈 비중 2026 6% → 2028 19%(SemiAnalysis 가속 시나리오)",
+    "source": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
+   },
+   {
+    "item": "액체 냉각(CDU·대형 칠러)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Motivair(자회사)·이탈리아 Conselve 공장",
+      "role": "CDU·대형 칠러 생산",
+      "status": "보도",
+      "source": "https://t.me/js_Enews/289"
+     }
+    ],
+    "qualified": 1,
+    "qualified_basis": "내재화",
+    "capacity": "빠듯",
+    "capacity_basis": "증설 중 — Conselve CDU 캐파 2027-01부터 2배, 대형 칠러 2026년 말까지 +50%(보도) — 증설 전 규모 미공시",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 0.6,
+    "region": "이탈리아",
+    "secured": "내재화",
+    "why": "AI 랙 냉각 수요가 캐파보다 빠르다 — 지역 집중 60%는 Conselve 비중 추정(미공시)",
+    "relief": "증설 가동 시점 2027-01(계획)",
+    "source": "https://t.me/js_Enews/289"
+   },
+   {
+    "item": "구리·은",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "원자재 시장",
+      "role": "도체·접점",
+      "status": "추정",
+      "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026"
+     }
+    ],
+    "qualified": 4,
+    "qualified_basis": "범용 원자재 — 복수 구매",
+    "capacity": "균형",
+    "capacity_basis": "공급은 되나 가격이 원가를 깎는다 — 1H 원자재 영향 −€330M",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 0.1,
+    "region_share": 0.4,
+    "region": "칠레·페루 등",
+    "secured": "현물",
+    "why": "가격 전가가 늦으면 매출총이익률이 깎인다 — 1위 생산사 몫 약 10%·남미 집중 약 40%는 업계 통상(추정)",
+    "relief": "가격 인상(+€280M, 1H)",
+    "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-11-25",
+  "unit": "미확인(회사가 캐파 단위를 공시하지 않는다)",
+  "summary": "회사 전체 캐파는 공시하지 않는다. 확인된 증설은 이탈리아 Conselve의 CDU 2배(2027-01)·대형 칠러 +50%(2026년 말)와 미국 테네시 신규 배전 장비 공장이다",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "캐파·가동률 미공시",
+   "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026"
+  },
+  "plans": [
+   {
+    "name": "이탈리아 Conselve CDU 증설(2배)",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "2027-01",
+    "capex": "미확인",
+    "blocker": "미확인",
+    "source": "https://t.me/js_Enews/289",
+    "add_note": "증설 전 규모 미공시 — 2배라고만 보도",
+    "capex_note": "미공시"
+   },
+   {
+    "name": "이탈리아 대형 칠러 +50%",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "2026-12",
+    "capex": "미확인",
+    "blocker": "미확인",
+    "source": "https://t.me/js_Enews/289"
+   },
+   {
+    "name": "미국 테네시 배전 장비 신규 공장",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "현지 인력",
+    "source": "https://www.utilitydive.com/news/data-centers-remain-standout-industry-for-schneider-electric/813629"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2025",
+    "capex": 1.37,
+    "rev": 40.152,
+    "kind": "추정"
+   },
+   {
+    "period": "TTM 1H26",
+    "capex": 1.4,
+    "rev": 42.042,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 1.45,
+    "rev": 45.29,
+    "kind": "추정"
+   }
+  ],
+  "capex_source": "1H26 순 CAPEX €669M(매출의 3.2% — 유형 2.3%·무형 0.9%) 공시. FY25·FY26은 매출 × 약 3.2~3.4%(추정)",
+  "sites": [],
+  "sites_none": "시설 위성 판독 등록은 다음 회차",
+  "facilities": {
+   "count": 3,
+   "count_basis": "이번 회차에 공개 자료로 이름·위치를 확인한 시설만 센다 — 전체 공장 수는 연차 등록 문서(URD) 미대조라 실제는 훨씬 많다",
+   "source": "https://t.me/js_Enews/289",
+   "items": [
+    {
+     "name": "Conselve 공장",
+     "location": "이탈리아 Conselve",
+     "owned": "미확인",
+     "use": "CDU·대형 칠러(데이터센터 냉각)",
+     "status": "증설 중",
+     "capacity": "미확인",
+     "capacity_basis": "증설 전 규모 미공시 — CDU 2배(2027-01)·칠러 +50%(2026년 말)"
+    },
+    {
+     "name": "Motivair Buffalo",
+     "location": "미국 뉴욕주 버펄로",
+     "owned": "미확인",
+     "use": "액체 냉각(CDU·후면 도어)",
+     "status": "가동",
+     "capacity": "미확인",
+     "capacity_basis": "자회사 캐파 미공시"
+    },
+    {
+     "name": "테네시 배전 장비 공장",
+     "location": "미국 테네시",
+     "owned": "미확인",
+     "use": "데이터센터·에너지 인프라용 맞춤 배전 장비",
+     "status": "건설 중",
+     "capacity": "미확인",
+     "capacity_basis": "회사가 캐파 미공시"
+    }
+   ]
+  }
+ },
+ "leaders": {
+  "as_of": "2026-12-12",
+  "summary": "CEO Olivier Blum이 2024년 11월부터 회사를 이끈다. 이사회 의장은 전 CEO Jean-Pascal Tricoire다. CFO는 2026년 2월 교체 발표 뒤 Nathan Fast(1H26 콜 표기)다",
+  "people": [
+   {
+    "name": "Olivier Blum",
+    "role": "CEO",
+    "since": "2024-11",
+    "profile": "Schneider 내부 출신 — 에너지 관리 사업부장을 거쳐 CEO",
+    "business": "에너지 관리·데이터센터",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.gurufocus.com/stock/WBO:SU/transcripts/8990572"
+   },
+   {
+    "name": "Nathan Fast",
+    "role": "CFO",
+    "since": "2026",
+    "profile": "1H26 실적 콜 CFO 표기 — 전임 CFO 사임은 FY25 실적 때 발표",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.finanznachrichten.de/nachrichten-2026-02/67796536-schneider-electric-fy25-profit-down-sees-growth-in-fy26-cfo-to-resign-names-new-cfo-020.htm"
+   },
+   {
+    "name": "Jean-Pascal Tricoire",
+    "role": "이사회 의장",
+    "since": "2023",
+    "profile": "2003~2023 CEO",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "미확인"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "Nvidia 데이터센터 참조 설계 협력(보도) — 매출 몫 미공시",
+    "strength": 3,
+    "exposure": 0.0,
+    "basis": "노출 0으로 둔다",
+    "evidence": "보도"
+   },
+   {
+    "network": "비즈니스",
+    "link": "엔비디아와 AI 데이터센터 설계 협력(Omniverse DSX, 2026-10 발표)",
+    "strength": 2,
+    "exposure": 0.0,
+    "basis": "협력 매출 미공시",
+    "evidence": "2026-10-26 보도자료(11/4 리포트 묶음 인용)"
+   }
+  ]
+ },
+ "social": {
+  "none": "Quantral 미수록 — 레딧·X 관심 집계 없음(프랑스 상장, 미국 장외 ADR SBGSY만)"
+ },
+ "photos": [],
+ "ladder": {
+  "exit": {
+   "pe": 19,
+   "net_margin": 0.14,
+   "opm": 0.21,
+   "basis": "출구 P/E 19배는 동종 중앙(19.1배) 수준, 영업이익률은 회사 2030 목표(2025 18.7% + 250bp)에 근접"
+  },
+  "base": {
+   "eps": 9.41,
+   "opm": 0.18,
+   "basis": "최근 12개월 조정 EPS €9.41 = FY25 €8.59 − 1H25 €3.97 + 1H26 €4.79(계산)"
+  },
+  "refs": [
+   {
+    "label": "FY26 EPS 컨센서스",
+    "value": 10.41
+   },
+   {
+    "label": "FY27 EPS 컨센서스",
+    "value": 12.59
+   },
+   {
+    "label": "평균 목표주가",
+    "value": 318.22
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "2030년 조정 EPS가 약 €24(FY25의 2.8배)이고 P/E 19배를 지켜야 한다 — 데이터센터 성장 연 15% 이상과 PTC가 기대대로 수익을 내는 경우",
+    "outlook": "회사 목표(유기 7~10%)만으로는 2배 경로가 좁다"
+   }
+  },
+  "summary": "시가총액 약 €127B라 2배만 본다. 2배는 데이터센터 성장이 회사 중기 목표를 크게 넘는 경우에 열린다."
+ },
+ "people_pack": {
+  "route": "none",
+  "note": "자동 경로 없음(프랑스 상장) — 연차 등록 문서 경영진 절로 판정"
+ },
+ "overrides": {
+  "margin_base": {
+   "lr": 0.19
+  },
+  "why": "장기 수렴 이익률 19%(EBITA, 구조조정 차감): 2025 조정 EBITA 18.7%에 회사 2026~30 누적 +250bp 목표의 절반만 얹고 구조조정 약 0.8%p를 뺐다 — 기본값 15%는 지난 5년 이익률(17~19%)보다 낮다. PTC 인수($22.6B)는 종결 전이라 넣지 않았다"
+ },
+ "narrative": {
+  "as_of": "2026-12-12",
+  "stage": "컨센서스",
+  "crowding": "중간(23명 중 19명 매수, 평균 목표주가 €318 — S&P Global 집계)",
+  "summary": "데이터센터 전력·냉각 장비의 유럽 대표 종목이다. 8월 고점 €311 뒤 −27%로, 시장은 'PTC 인수로 데이터센터 이익 성장을 소프트웨어에 비싸게 쓴다'는 걱정과 '중간선거 뒤 데이터센터 주문 공백'을 함께 가격에 넣었다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "의견 분포",
+      "23명 — Strong Buy 15·Buy 4·Hold 4·Sell 0(2026-12)"
+     ],
+     [
+      "평균 목표주가",
+      "€318.22(최저 €240·최고 €370)"
+     ],
+     [
+      "FY27 EPS 컨센서스",
+      "€12.59(+21%)"
+     ],
+     [
+      "최근 변경",
+      "12/3 J.P. Morgan Hold €310 → €240, 12/2 Bernstein Buy €340, 11/5 UBS Buy €350"
+     ]
+    ],
+    "read": "다수 하우스는 데이터센터 성장으로 여전히 매수지만, 하향은 PTC 인수의 자본수익률을 문제 삼는다. IB 요지(마스터 노션, 라이선스): 한 하우스는 중간선거 뒤 4Q26~1Q27 냉각·전력 주문 공백을 '수요 소멸이 아닌 이연'으로 봤고, 다른 하우스는 개발사 일정 지연이 공장 조립형 전력·냉각 수요를 키운다고 봤다 — 기대의 증거로만 쓴다."
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "13F 보유",
+      "해당 없음(미국 장외 ADR만)"
+     ],
+     [
+      "기관 보유",
+      "약 49%(yfinance)"
+     ],
+     [
+      "자사주",
+      "2026~2030 최대 €3.5B"
+     ]
+    ],
+    "read": "PTC 발표 뒤 3개월에 −21%로, 대형 기관이 데이터센터 순수 노출을 Vertiv·Eaton 같은 미국 종목으로 옮겼다는 해석이 있지만 보유 변동 자료로는 확인하지 못했다."
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "미수록"
+     ],
+     [
+      "ApeWisdom",
+      "해당 없음"
+     ],
+     [
+      "국내 텔레그램 공개 채널",
+      "11/25 Conselve CDU 증설 소식"
+     ]
+    ],
+    "read": "미국 리테일 집계는 없다. 국내 채널은 냉각 캐파 증설을 데이터센터 수요 지속의 신호로 읽었다 — 시장 반응의 증거이지 사실이 아니다."
+   },
+   "media": {
+    "metrics": [
+     [
+      "PTC 발표",
+      "10/5 −10.0%"
+     ],
+     [
+      "업종 사건",
+      "11/4~5 −5.0%, 11/25 −4.2%"
+     ],
+     [
+      "고점 대비",
+      "8/12 종가 €311.00 → −27%"
+     ]
+    ],
+    "read": "유럽 언론은 하락의 이유로 PTC 인수 가격과 자본비용 회수 5년을 꼽았다. SemiAnalysis(12/12)는 현장 인력난이 공장 조립형 데이터센터를 앞당긴다고 봤다 — 정리본 작성자는 Schneider를 모듈화 수혜로 분류했다(SemiAnalysis 자체 지목 아님)."
+   }
+  },
+  "factors": [
+   {
+    "name": "데이터센터 전력·냉각 일괄 공급",
+    "thesis": "AI 랙 밀도가 올라 전기실·UPS·액체 냉각을 한 회사에서 공장 조립 단위로 사는 수요가 커진다",
+    "inputs": "성장·이익률",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "데이터센터 주문 최근 4개 분기 중 3개 분기 세 자릿수 증가, 2Q 시스템 매출 +28%",
+    "status": "유지",
+    "falsifier": "4Q26·1Q27 데이터센터 주문이 전년보다 줄고 2027 가이던스 유기 성장이 한 자릿수 초반",
+    "source": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/"
+   },
+   {
+    "name": "현장 인력난 → 공장 조립(모듈화)",
+    "thesis": "데이터센터 현장 전기 기술자가 지역적으로 모자라 MEP를 공장으로 옮긴다 — 프리팹 전기실·냉각 모듈 공급사가 부가가치를 가져간다",
+    "inputs": "성장·믹스",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "growth",
+    "quant": "SemiAnalysis 추정: 일체형 모듈이 현장 MEP 작업을 63% 줄이고, 신규 용량 중 일체형 비중 2026 6% → 2028 19%(가속 시나리오)",
+    "status": "유지",
+    "falsifier": "Schneider 시스템 매출 성장이 데이터센터 성장보다 두 분기 연속 느림",
+    "source": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to"
+   },
+   {
+    "name": "PTC 인수와 소프트웨어 재평가",
+    "thesis": "설계·수명주기 소프트웨어로 '설계-운영' 데이터를 묶어 소프트웨어 배수를 받는다 — 시장은 반대로 소프트웨어 배수 하락기의 비싼 인수로 본다",
+    "inputs": "배수·자본수익률",
+    "who": {
+     "sell": "약",
+     "buy": "약",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "$22.6B, 자본비용 회수 5년(회사), 발표일 −10%",
+    "status": "약화",
+    "falsifier": "종결 뒤 PTC 매출 성장 한 자릿수 후반 이상·시너지 수치 공개",
+    "source": "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal"
+   },
+   {
+    "name": "이익률 레버리지",
+    "thesis": "가격 인상과 지원 부문 비용 통제로 조정 EBITA 이익률이 2030년까지 누적 +250bp",
+    "inputs": "이익률",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "margin",
+    "quant": "1H26 조정 EBITA 이익률 18.2% → 19.3%, 2026 가이던스 유기 +100~120bp",
+    "status": "강화",
+    "falsifier": "매출총이익률이 두 반기 연속 하락하고 SFC 비율 개선이 멈춤",
+    "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026"
+   },
+   {
+    "name": "데이터센터 사이클 정점 우려",
+    "thesis": "2027~28 GW 증가 곡선이 평평해지면 장비 주문이 먼저 꺾인다",
+    "inputs": "성장 지속",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "IB 한 곳이 11/23 반도체 데이터센터 매출 추정을 2027 약 10%·2028 약 20% 낮춤(노션 요지)",
+    "status": "유지",
+    "falsifier": "하이퍼스케일러 2027 CAPEX 가이던스 상향",
+    "source": "노션 IB 요지(라이선스, 원문 비공개)"
+   }
+  ],
+  "lead": {
+   "summary": "Schneider Electric의 기업가치는 **데이터센터 전력·냉각 주문이 얼마나 오래 세 자릿수로 늘어나는가**와 **PTC 인수가 그 이익을 얼마나 희석하는가**에 달려 있다. 2026년 이익률은 18.7%에서 19%대 후반으로 오르고 있지만, 주가는 8월 고점보다 27% 낮다.",
+   "value_story": "매출의 83%가 에너지 관리(배전·UPS·냉각·건물 전기), 17%가 산업 자동화(AVEVA 소프트웨어 포함)다. 이익의 대부분은 에너지 관리(1H26 조정 EBITA €3.96B, 이익률 22.4%)에서 나온다. 사업 모델로는 제품 47%·시스템 35%·소프트웨어와 서비스 18%(2Q26)이고, 데이터센터 성장은 시스템(프리팹 전기실·냉각·3상 UPS)을 통해 들어온다.",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 17.9배로 동종 6곳 중앙(19.1배)보다 약 6% 낮다 — 2025년 말 24.3배에서 내려왔다",
+    "eps": "FY25 조정 EPS €8.59, FY26 컨센서스 €10.41(+21%), FY27 €12.59(+21%)"
+   },
+   "why_excited": "2026년 상반기 투자자들은 세 차례 가이던스 상향과 데이터센터 세 자릿수 주문에 열광해 주가를 8월 €311까지 올렸다. 10월 PTC $22.6B 인수 발표(−10%), 11월 미국 중간선거 뒤 데이터센터 인허가 우려와 반도체 업종의 데이터센터 추정 하향이 겹쳐 기대가 식었다.",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "데이터센터 전력 시스템",
+     "what": "프리팹 전기실(배전반·스위치기어·UPS를 공장에서 조립한 모듈), 3상 UPS",
+     "use": "하이퍼스케일러·코로케이션 AI 캠퍼스",
+     "money": "시스템 매출(그룹의 35%, 2Q26)의 주력 — 금액 미공시",
+     "name_en": "prefabricated data center power module",
+     "what_en": "a factory-assembled electrical room module with switchgear, UPS cabinets and busway inside a steel enclosure"
+    },
+    {
+     "kind": "제품",
+     "name": "액체 냉각(Motivair)",
+     "what": "CDU(냉각수 분배 장치)·후면 도어 열교환기·대형 칠러",
+     "use": "고밀도 AI 랙",
+     "money": "매출 미공시 — Conselve CDU 캐파 2배(2027-01)",
+     "name_en": "coolant distribution unit",
+     "what_en": "an industrial cabinet with pumps, heat exchanger and manifolds that circulates liquid coolant to server racks"
+    },
+    {
+     "kind": "제품",
+     "name": "저압 배전·차단기",
+     "what": "차단기, 배전반, 계량·보호 장치",
+     "use": "건물·산업·데이터센터 배전",
+     "money": "제품 매출(그룹의 47%)의 중심"
+    },
+    {
+     "kind": "소프트웨어",
+     "name": "산업 소프트웨어(AVEVA·ETAP·RIB, +PTC 예정)",
+     "what": "공정 운영·전력 설계·건설 관리 소프트웨어",
+     "use": "플랜트·전력회사·건설사",
+     "money": "소프트웨어·디지털 서비스 매출의 8%(2Q26), AVEVA ARR +11%"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "건물·산업 장비 회사 → 데이터센터 전력·냉각 일괄 공급사",
+     "evidence": "데이터센터·네트워크 말단 시장 24%(2024), 2026년 데이터센터 주문이 4개 분기 중 3개 분기 세 자릿수 증가",
+     "drives": "성장·배수",
+     "status": "진행 중",
+     "falsifier": "데이터센터 주문 증가율 한 자릿수"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "공장 조립 시스템·액체 냉각 비중 확대 — 매출총이익률은 제품보다 낮아 믹스가 이익률을 깎는다",
+     "evidence": "1H26 믹스 영향 −€148M, 시스템 매출 +28%(2Q)",
+     "drives": "이익률(혼재)",
+     "status": "진행 중",
+     "falsifier": "시스템 믹스 속 조정 EBITA 이익률 개선 중단"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "800V 직류 배전·고밀도 액체 냉각(CDU)·엔비디아 DSX 참조 설계 협력",
+     "evidence": "Motivair CDU 증설, 엔비디아 Omniverse DSX 협력 발표(2026-10)",
+     "drives": "점유율",
+     "status": "유지",
+     "falsifier": "Vertiv·Eaton이 800V·냉각 대형 수주를 먼저 가져감"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(회사·경쟁사 모두 납기 수치를 공시하지 않는다) — 대신 캐파 증설(Conselve CDU 2배 2027-01·칠러 +50% 2026년 말)과 고객 현장 속도(인력·인허가)를 본다",
+     "evidence": "Conselve CDU 2배(2027-01)·칠러 +50%(2026년 말), SemiAnalysis: 공기 3개월 단축에 피크 인력 +30%(추정)",
+     "drives": "성장 시점",
+     "status": "유지",
+     "falsifier": "납기 지연으로 4Q 매출 가이던스 미달"
+    },
+    {
+     "lens": "M&A",
+     "change": "PTC $22.6B(2027년 3분기 종결 예정), Motivair 완전 연결, Cognite·AIDASH 제안",
+     "evidence": "10/5 발표, 1H26 실적 자료",
+     "drives": "자본 배분·배수",
+     "status": "진행 중",
+     "falsifier": "PTC 종결 무산 또는 조건 악화"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "고객 설비투자(데이터센터·건물·전력망·공장)에서 나오고 소프트웨어·서비스는 운영 예산에서 나온다",
+     "evidence": "제품 47%·시스템 35%·소프트웨어와 서비스 18%(2Q26)",
+     "drives": "성장",
+     "status": "진행 중",
+     "falsifier": "하이퍼스케일러·전력회사 2027 CAPEX 축소",
+     "budgets": [
+      {
+       "business": "데이터센터 시스템",
+       "budget": "CAPEX",
+       "line": "하이퍼스케일러·코로케이션 데이터센터 투자",
+       "share": 0.24,
+       "driver": "AI 랙 밀도·신규 캠퍼스",
+       "evidence": "데이터센터·네트워크 말단 시장 24%(2024)"
+      },
+      {
+       "business": "건물·산업 제품",
+       "budget": "CAPEX",
+       "line": "비주거 건물·공장 전기 설비",
+       "share": 0.48,
+       "driver": "전기화·건설 경기",
+       "evidence": "제품 매출 47%(2Q26)"
+      },
+      {
+       "business": "전력망",
+       "budget": "CAPEX",
+       "line": "배전망 현대화",
+       "share": 0.1,
+       "driver": "전력망 투자",
+       "evidence": "추정 — 회사 미공시"
+      },
+      {
+       "business": "소프트웨어·서비스",
+       "budget": "OPEX",
+       "line": "운영·유지보수·구독",
+       "share": 0.18,
+       "driver": "설치 기반",
+       "evidence": "2Q26 매출의 18%"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "미국 연방 인허가 가속 법안 하원 통과(2026-12 초, 보도) — 에너지 프로젝트 환경 심사 단축",
+     "evidence": "노션 IB 요지 제목(보도) — 원문 미대조",
+     "drives": "미국 전력·데이터센터 인프라 착공",
+     "status": "발의",
+     "falsifier": "상원 미처리",
+     "house": {
+      "level": 2,
+      "why": "하원 통과(보도)"
+     },
+     "senate": {
+      "level": 1,
+      "why": "상원 미처리"
+     }
+    },
+    "orders": {
+     "change": "미국 중간선거 뒤 주·지방의 데이터센터 반대(NIMBY) 확대 — 신규 부지 결정 지연",
+     "evidence": "노션 IB 요지(중간선거 뒤 하이퍼스케일러 점검·NIMBY 분석)",
+     "drives": "4Q26~1Q27 냉각·전력 주문 공백 가능성",
+     "status": "정황",
+     "falsifier": "2027 상반기 신규 부지 발표 재개",
+     "house": {
+      "level": 1,
+      "why": "주·지방 사안"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "EU 전력망 패키지 — 인허가 부분 잠정 합의(2026-11-18), 정식 채택 전",
+     "evidence": "보도 — 원문 미대조",
+     "drives": "유럽 배전망 투자(에너지 관리)",
+     "status": "발의",
+     "falsifier": "최종 채택 무산"
+    }
+   }
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "이익이 2년 연속 21%씩 느는데 Fwd 1Y P/E 17.9배, 동종보다 싸다",
+    "evidence": [
+     "FY26 EPS +21%·FY27 +21%(컨센서스)",
+     "Fwd 1Y P/E 17.9배 vs 동종 중앙 19.1배",
+     "2026 가이던스 세 번 상향"
+    ],
+    "falsifier": "FY27 EPS 컨센서스가 €12 아래로"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "현장 인력난이 공장 조립형 전기실·냉각 수요를 키우고 Schneider는 그 일괄 공급사다",
+    "evidence": [
+     "2Q 시스템 매출 +28%",
+     "Conselve CDU 2배(2027-01)",
+     "SemiAnalysis: 일체형 모듈 비중 2028 19%(추정)"
+    ],
+    "falsifier": "시스템 성장 둔화"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "데이터센터는 좋지만 PTC가 5년간 자본수익률을 깎는다 — 종결 뒤 숫자를 보고 판단해야 한다",
+    "evidence": [
+     "$22.6B·자본비용 회수 5년",
+     "J.P. Morgan 목표주가 €240"
+    ],
+    "falsifier": "FY26 실적에서 PTC 시너지·이익 기여 수치 공개"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "4Q26~1Q27 데이터센터 주문 공백이 오면 가이던스 상향 흐름이 끊긴다",
+    "evidence": [
+     "IB 점검: 냉각·전력 주문 공백 가능(이연)",
+     "1H 매출총이익률 +10bp뿐"
+    ],
+    "falsifier": "FY26 실적의 4Q 데이터센터 주문 증가"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "사이클 정점에 소프트웨어를 사는 회사 — 배수가 2022년 17배까지 내려갈 수 있다",
+    "evidence": [
+     "2022년 말 Fwd P/E 17.2배",
+     "IB 한 곳의 데이터센터 추정 일괄 하향(11/23)"
+    ],
+    "falsifier": "하이퍼스케일러 2027 CAPEX 상향"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "EPS +21%가 2년 이어지는데 18배다."
+     },
+     {
+      "seat": "Buy",
+      "text": "인력난은 공장 조립 수요다. Schneider가 그 공장이다."
+     },
+     {
+      "seat": "Neutral",
+      "text": "PTC 숫자가 없다. 기다린다."
+     },
+     {
+      "seat": "Sell",
+      "text": "주문 공백 신호가 IB 점검에서 나왔다."
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "정점에 비싼 인수다."
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "2022년 17배 때 EPS 성장은 한 자릿수였다. 지금은 20%대다."
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "IB 점검도 '이연'이라 했고 착공한 프로젝트는 일정대로라 했다."
+     },
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "21%는 PTC 이자·상각을 빼기 전 컨센서스다. 종결 뒤 EPS는 낮아질 수 있다."
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "시스템 성장은 매출총이익률을 깎는다 — 1H 믹스 영향 −€148M."
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Neutral",
+      "text": "회사도 5년이라 했다. 그동안 ROCE는 내려간다."
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "PTC 인수가는 시가총액의 16%다. 이익 성장 전체를 덮지 못한다."
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "자사주 €3.5B와 이익률 +250bp 목표가 유지됐다."
+     },
+     {
+      "seat": "Neutral",
+      "to": "Sell",
+      "text": "주문 공백은 2월 실적 전에는 확인할 수 없다."
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "평균 목표주가 €318도 대부분 PTC 전 숫자다."
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "모듈화는 Vertiv·Eaton도 한다. 독점이 아니다."
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "Buy — 이익 성장 대비 싸다. 다만 소수 의견이다."
+     },
+     {
+      "seat": "Buy",
+      "text": "Buy."
+     },
+     {
+      "seat": "Neutral",
+      "text": "Neutral — PTC 희석 크기를 모른다."
+     },
+     {
+      "seat": "Sell",
+      "text": "Neutral — 주문 공백 확인 전."
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "Neutral — 하방은 2022년 배수."
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Neutral"
+   },
+   "reason": "이익 성장 대비 낮은 배수와 데이터센터 시스템 성장은 반박되지 않았다. 그러나 4Q 주문 공백과 PTC의 자본수익률 희석도 반박되지 않았고, 시나리오 가중 목표주가가 지금 가격 아래다 — 2월 실적 전에는 등급을 올릴 근거가 없다",
+   "dissent": "약세 측은 PTC 종결 뒤 EPS가 컨센서스보다 낮아지고 배수가 2022년 수준까지 내려갈 수 있다고 본다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "EPS +21%가 2년, 배수는 18배",
+    "claim": "FY26·FY27 EPS 컨센서스가 각각 +21%인데 Fwd 1Y P/E는 17.9배로 2025년 말 24.3배에서 내려왔다",
+    "evidence": "S&P Global 컨센서스(2026-12-03)·일봉",
+    "variant": "시장은 PTC 희석을 이익 성장보다 크게 보지만, 인수가는 시가총액의 약 16%다",
+    "proof": "FY26 실적의 2027 가이던스(2027-02 추정)",
+    "source": "https://stockanalysis.com/quote/epa/SU/forecast/"
+   },
+   {
+    "title": "현장 인력난이 공장 조립 수요로",
+    "claim": "2Q26 시스템 매출 +28%는 프리팹 전기실·냉각·3상 UPS가 이끌었다",
+    "evidence": "1H26 실적 자료",
+    "variant": "인력난을 데이터센터 지연 위험으로만 보지만 공장 조립형 공급사에는 수요다",
+    "proof": "시스템 매출 성장률과 Conselve 증설 가동(2027-01)",
+    "source": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026"
+   },
+   {
+    "title": "PTC — 소프트웨어 배수 하락기의 인수",
+    "claim": "$22.6B, 자본비용 회수 5년. 발표일 −10%, 3개월 −21%",
+    "evidence": "보도",
+    "variant": "약세 논리의 중심 — 종결(2027년 3분기) 전에는 숫자가 없다",
+    "proof": "종결 시점 PTC 실적과 시너지 공개",
+    "source": "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-02-26",
+    "status": "완료",
+    "kind": "생성",
+    "event": "FY25 실적 — 조정 EBITA 컨센서스 소폭 상회",
+    "reaction": "+3.0%"
+   },
+   {
+    "date": "2026-07-30",
+    "status": "완료",
+    "kind": "확인",
+    "event": "1H26 실적 — 가이던스 상향",
+    "reaction": "+10.8%"
+   },
+   {
+    "date": "2026-10-05",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "PTC 인수 발표",
+    "reaction": "−10.0%"
+   },
+   {
+    "date": "2026-10-16",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q 매출 +17%·가이던스 상향",
+    "reaction": "−1.8%"
+   },
+   {
+    "date": "2026-11-25",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "AI 연관주 약세 속 52주 최저",
+    "reaction": "−4.2%"
+   },
+   {
+    "date": "2027-02 중순(추정)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY26 실적·2027 가이던스(날짜 추정)",
+    "reaction": "—",
+    "check": "데이터센터 4Q 주문·2027 유기 성장 가이던스·PTC 종결 일정",
+    "then": "4Q 데이터센터 주문 증가·2027 유기 두 자릿수면 주문 공백 우려 해소 / 한 자릿수 초반이면 약세 시나리오"
+   },
+   {
+    "date": "2027년 3분기까지(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "PTC 인수 종결 — 규제·주주 승인",
+    "check": "종결 조건 변경 여부, 종결 시점 PTC 매출 성장·시너지 수치",
+    "then": "시너지·성장 수치가 나오면 자본수익률 우려 완화 / 조건 악화·지연이면 할인 지속"
+   }
+  ],
+  "trade": {
+   "watch": "일봉 지지 구간이 약세 시나리오 가격과 겹치는 곳",
+   "confirm": "FY26 실적에서 4Q 데이터센터 주문 증가와 2027 유기 성장 가이던스 두 자릿수",
+   "invalid": "2027 가이던스 유기 성장 7% 미만 또는 PTC 조건 악화",
+   "trim": "목표주가 근처에서 Fwd 1Y P/E가 동종 중앙을 넘어설 때",
+   "style": "최근 3개월 하루 4% 넘는 하락이 5번 — AI 데이터센터 테마와 함께 흔들린다"
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "unknown",
+    "why": "회사 목표는 유기 연 7~10%지만 데이터센터가 그보다 빠르다 — 5년 2배는 목표 상단을 넘어야 한다",
+    "evidence": "https://finance.yahoo.com/news/frances-schneider-electric-targets-7-104100185.html"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "배전·UPS 채널과 설치 기반, 에너지 관리 이익률 22.4%",
+    "evidence": "https://www.se.com/ww/en/assets/pdf/release-hy-results-2026"
+   },
+   "reinvestment": {
+    "verdict": "unknown",
+    "why": "증설은 작고(CAPEX 매출 3%대) 남는 현금을 PTC 인수에 쓴다 — 재투자 수익률은 5년간 낮다",
+    "evidence": "https://euronews.com/2026/10/05/schneider-electric-shares-plunge-on-record-226bn-ptc-deal"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "CEO 교체(2024-11) 뒤 가이던스를 세 번 올렸다",
+    "evidence": "https://www.utilitydive.com/news/schneider-electric-data-center-earnings/833358/"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "FY26·FY27 EPS가 각각 +21%로 추정된다",
+    "evidence": "https://stockanalysis.com/quote/epa/SU/forecast/"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "시가총액 €127B에서 5배 경로는 없다",
+    "evidence": "https://stockanalysis.com/quote/epa/SU/forecast/"
+   }
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "PTC가 자본수익률을 깎으면 복리 성장이 늦어진다"
+  },
+  "hold": {
+   "kpis": [
+    "데이터센터 주문 증가율(분기)",
+    "조정 EBITA 이익률",
+    "PTC 종결 뒤 소프트웨어 매출·ARR"
+   ],
+   "rule": "가격만 빠지고 세 지표가 살아 있으면 투자 논리는 유지된다"
+  }
+ },
+ "sync_draft": {
+  "why": "에너지 관리는 북미 데이터센터·건물 전기 설비 반입을 따라간다 — 북미 매출이 39%라 미국 수입 지표를 본다",
+  "products": [
+   {
+    "name": "에너지 관리",
+    "segment": "에너지 관리",
+    "hs": "853710",
+    "share": 0.83,
+    "inputs": [
+     "switchgear",
+     "copper"
+    ]
+   },
+   {
+    "name": "산업 자동화",
+    "segment": "산업 자동화",
+    "hs": "850440",
+    "share": 0.17,
+    "inputs": [
+     "discrete_semi"
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "미국 배전반·제어반 수입",
+    "source": "hs",
+    "reporter": "us",
+    "flow": "import",
+    "hs": "853710",
+    "segment": "에너지 관리",
+    "why": "1,000V 이하 배전·제어반 — 데이터센터 전기실·건물 배전"
+   },
+   {
+    "label": "미국 정지형 변환기(UPS 포함) 수입",
+    "source": "hs",
+    "reporter": "us",
+    "flow": "import",
+    "hs": "850440",
+    "segment": "에너지 관리",
+    "why": "UPS·인버터 — 데이터센터 무정전 전원"
+   }
+  ]
+ }
+}
