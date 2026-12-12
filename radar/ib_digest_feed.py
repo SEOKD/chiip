@@ -86,8 +86,10 @@ def candidates(rows=None, st=None, cfg=None):
             s += 0.5
         out.append({"id": r["id"], "name": r["name"], "broker": r.get("broker"), "doc_date": r.get("doc_date"), "entities": r["entities"],
                     "chars": int(r.get("chars") or 0), "prescore": s, "why": why, "text": f"radar/inbox/notion_files/{r['id']}.txt", "digest": r["status"] == "digest",
-                    "scanned": r["status"] == "image", "macro": is_macro(r["name"])})   # scanned = 이미지 PDF → --pages로 페이지를 그림으로 읽는다
-    return sorted(out, key=lambda x: -x["prescore"]), st
+                    "scanned": r["status"] == "image", "macro": is_macro(r["name"]), "added": r.get("added") or ""})   # scanned = 이미지 PDF → --pages로 페이지를 그림으로 읽는다
+    # 새로 올린 것부터(2026-12-12 마스터 지시 "IB Report pdf를 너무 늦게 읽는다") — 올린 날짜 최신순, 같은 날 안에서 점수순.
+    # 점수순만 쓰면 12/11에 올린 642건 뒤에 방금 올린 PDF가 줄을 섰다
+    return sorted(out, key=lambda x: (x["added"], x["prescore"]), reverse=True), st
 
 
 def status(now=None):
@@ -106,7 +108,16 @@ def status(now=None):
     cands = cands[:left]
     return {"due": bool(cands), "left_today": left, "n": len(cands), "skipped_macro": len(macro),
             "top": [{k: c[k] for k in ("id", "name", "broker", "doc_date", "entities", "prescore", "why", "text", "scanned")} for c in cands[:MAX_SEND]],
-            "max_send": min(MAX_SEND, left)}
+            "max_send": min(MAX_SEND, left), "worker_ok": _worker_ok()}
+
+
+def _worker_ok():
+    """전용 작업자(radar/ib_digest_worker.py)가 최근 30분 안에 돌았으면 Pulse 2-6은 건너뛴다(2026-12-12)"""
+    try:
+        import ib_digest_worker
+        return ib_digest_worker.recent(30)
+    except Exception:
+        return False
 
 
 def left_today(now=None):

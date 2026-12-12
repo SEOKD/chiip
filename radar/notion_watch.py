@@ -40,6 +40,7 @@ ROLES = {"insights": 1, "informations": 2}   # 역할 → 하위 페이지를 �
 SETTLE_MIN = 10
 WATCH_EVERY_MIN = 5
 DAILY_JOBS = 20            # 하루 헤드리스 작업 상한(비용 안전장치)
+IB_PAGES = {"40bb5d1e09988064ba1efd1d57bb67e3"}   # config/notion_library.yaml IB Report 페이지
 MODEL = {"insights": "opus", "informations": "sonnet", "stocks": "sonnet"}
 
 
@@ -206,6 +207,10 @@ def detect(tok, now=None, dry=False):
             if edited and now - datetime.fromisoformat(edited.replace("Z", "+00:00")) < timedelta(minutes=SETTLE_MIN):
                 continue      # 아직 쓰는 중일 수 있음 — 다음 회차에
             d = notion_state.decide(role, pid, title, edited, st)
+            if pid.replace("-", "") in IB_PAGES and d in ("NEW", "CHANGED"):   # IB Report PDF는 IB Digest 작업자만(2026-12-12 — 정보 해설로 한 번 더 나가던 중복)
+                if not dry:
+                    notion_state.baseline(role, pid, title, edited, st)
+                continue
             if d in ("NEW", "CHANGED") and (REF_ONLY.search(title or "") or REF_ONLY.search(parent or "")):
                 if not dry:   # 참조 자료 전용 — 해설·텔레그램 없음. 본문은 ref_ 파일로 남겨 notion_library --need가 기능에 내준다
                     INBOX.mkdir(parents=True, exist_ok=True)
