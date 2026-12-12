@@ -1,0 +1,2672 @@
+{
+ "id": "co-eaton",
+ "name": "Eaton",
+ "ticker": "ETN",
+ "as_of": "2026-12-12",
+ "unit": "B$",
+ "industry": "electrical_equipment",
+ "industry_why": "전력 관리(배전반·변압기·UPS·차단기)가 매출 약 70%, 항공 부품·차량 부품이 나머지",
+ "region_mix": {
+  "US": 0.68,
+  "EU": 0.17,
+  "APAC": 0.15
+ },
+ "region_why": "Electrical Americas 3Q26 매출 $4.2B·Electrical Global $2.7B, 항공·차량은 미국 중심(분기 실적 자료로 추정한 비중)",
+ "tax": 0.19,
+ "industry_note": "아일랜드 법인(더블린), 매출 대부분 미주. 2026년 Boyd Thermal(액체 냉각)·Fibrebond(모듈형 전력 건물)·Ultra PCS 인수, Mobility는 Dana에 매각 진행",
+ "profile": {
+  "price": 320.37,
+  "price_date": "2026-12-11",
+  "shares_basic": 0.3885,
+  "shares_date": "2026-09-30",
+  "cash": 0.818,
+  "debt": 20.922,
+  "source": "가격 = 2026-12-11 종가 $320.37(Finnhub·Easyconomics 시세 일치) · 주식 수 388.5M주(3Q26 10-Q 표지, SEC XBRL dei) · 현금 = 현금 $528M + 단기투자 $290M(3Q26 10-Q, SEC XBRL) · 차입 = 단기차입(CP) $1,594M + 유동성 장기차입 $710M + 장기차입 $17,802M + 비유동 운용리스 $816M(3Q26 10-Q·Fiscal.ai 표준화 재무상태표 2026-09-30). 유동 운용리스(약 $0.15B)는 넣지 않았다"
+ },
+ "dilution": {
+  "potential_total": 0.001,
+  "date": "2026-09-30",
+  "source": "3Q26 10-Q: 희석 가중 389.6M주 − 기본 388.6M주 = 약 1.0M주(옵션·RSU). 옵션 잔량 1.3M주(2025-12-31, 10-K)"
+ },
+ "leases": {
+  "liab": 0.816,
+  "rate": 0.047,
+  "in_debt": true,
+  "source": "3Q26 10-Q 비유동 운용리스 $816M(SEC XBRL), 가중평균 할인율 4.7%는 FY2025 10-K 값"
+ },
+ "financials": {
+  "rev_ttm": 31.984,
+  "ebit_ttm": 5.539,
+  "invested_capital": 41.08,
+  "capex_ttm": 1.113,
+  "da_ttm": 1.39,
+  "sbc_ttm": null,
+  "rev_growth_ttm": 0.2009,
+  "basis": "gaap",
+  "ebit_adj_ttm": null,
+  "eps_adj_ttm": 12.97,
+  "eps_gaap_ttm": 10.01,
+  "note": "TTM = 4Q25~3Q26 네 분기 합(GAAP). 매출 $7.055B+$7.451B+$8.531B+$8.947B. 영업이익 = 분기 매출 × 분기 영업이익률(Easyconomics 표준화 재무) 합. 투하자본 = 자기자본 $20.976B + 차입 $20.922B − 현금 $0.818B(영업권 $20.298B·무형 $12.264B 포함 — Boyd 인수로 2026-03 영업권 +$5.6B·무형 +$6.2B). CAPEX = 2025 연간 $919M − 9M25 $527M + 9M26 $721M. D&A = 2025 $1,006M − 9M25 $751M + 9M26 $1,135M(SEC XBRL 현금흐름표). 조정 EPS = 4Q25 $3.33 + 1Q26 $2.81 + 2Q26 $3.15 + 3Q26 $3.68. SBC는 XBRL 태그가 없어 미확인"
+ },
+ "guidance": {
+  "rev_fy0": null,
+  "rev_basis": "gaap",
+  "margin_basis": "segment",
+  "next": {
+   "period": "4Q26",
+   "eps": 4.1,
+   "eps_range": [
+    4.05,
+    4.15
+   ],
+   "eps_cons": 4.1,
+   "unit": "$M",
+   "basis": "회사 4Q26 가이던스: 유기적 성장 13~15%, 세그먼트 이익률 25.4~25.8%, 조정 EPS $4.05~4.15(중간 $4.10). 매출 금액 가이던스는 없다. 컨센서스 EPS $4.10(실적 요약 자료)"
+  },
+  "fy": {
+   "eps": [
+    13.7,
+    13.8
+   ],
+   "organic": [
+    0.13,
+    0.15
+   ],
+   "segment_margin": [
+    0.241,
+    0.245
+   ],
+   "boyd_rev": 1.9,
+   "prior": {
+    "eps": [
+     13.4,
+     13.6
+    ],
+    "organic": [
+     0.11,
+     0.13
+    ],
+    "note": "2Q26 콜(2026-07-31) — 3Q 콜에서 '중간값 $0.25 상향'으로 확인"
+   }
+  },
+  "long_term": "2027 숫자 가이던스 없음(2월 제시). 틀: 최종시장 성장 약 11% 이상, 회사 성장은 그 이상, 증분 이익률 2026년 약 23%보다 높게, Boyd 매출 약 $2.7B, Mobility 매각으로 2027 기여 약 $0.8B. 2026~2030 유기적 성장 연 6~9%·조정 EPS 연 12% 초과 목표(투자자 행사)",
+  "source": "3Q26 실적 발표(8-K 2026-11-03)·어닝콜(2026-11-03)"
+ },
+ "main_metric": "eps",
+ "main_metric_why": "회사가 분기·연간 가이던스를 조정 EPS로 주고(4Q26 $4.05~4.15, FY2026 $13.70~13.80) 선행 EPS가 흑자다. D&A는 EBITDA의 약 20%",
+ "next_event": {
+  "date": "2027-02-02",
+  "tag": "4Q26·FY2026 실적과 2027 가이던스(추정 — 전년 2월 3일 발표 기준, 회사 미발표)"
+ },
+ "sbc_pct_rev": 0.005,
+ "peers": [
+  {
+   "name": "Hubbell",
+   "ticker": "HUBB",
+   "key": "NYSE_HUBB",
+   "rev": 6.594,
+   "growth": 0.1597,
+   "ebit_margin": 0.2022,
+   "mcap": 22.534,
+   "pb": 5.47,
+   "debt": 5.12,
+   "cash": 0.355,
+   "ev_sales": 4.14,
+   "goodwill": 4.368,
+   "intangibles": 3.143,
+   "pe_fwd": 19.54,
+   "pe_fwd2": 17.52,
+   "pe_fwd3": 16.18,
+   "ev_ebitda_fwd": 14.73,
+   "ev_ebitda_fwd2": 13.66,
+   "ev_ebitda_fwd3": 12.84,
+   "ntm_growth": 0.148,
+   "ntm_ebit_margin": 0.2318,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 22.37,
+     "ev_ebitda_fwd": 15.29
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 24.17,
+     "ev_ebitda_fwd": 16.65
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 25.2,
+     "ev_ebitda_fwd": 18.05
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 20.31,
+     "ev_ebitda_fwd": 15.24
+    }
+   ],
+   "asof": "2026-12-08"
+  },
+  {
+   "name": "Vertiv",
+   "ticker": "VRT",
+   "key": "NYSE_VRT",
+   "rev": 13.1166,
+   "growth": 0.3527,
+   "ebit_margin": 0.2014,
+   "mcap": 77.809,
+   "pb": 14.14,
+   "debt": null,
+   "cash": 3.9105,
+   "ev_sales": null,
+   "goodwill": 2.2796,
+   "intangibles": 1.7361,
+   "pe_fwd": 18.9,
+   "pe_fwd2": 15.35,
+   "pe_fwd3": 12.18,
+   "ev_ebitda_fwd": 13.19,
+   "ev_ebitda_fwd2": 10.8,
+   "ev_ebitda_fwd3": 8.6,
+   "ntm_growth": 0.4274,
+   "ntm_ebit_margin": 0.2519,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 30.98,
+     "ev_ebitda_fwd": 22.02
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 37.62,
+     "ev_ebitda_fwd": 27.33
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 45.78,
+     "ev_ebitda_fwd": 33.2
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 28.74,
+     "ev_ebitda_fwd": 20.47
+    }
+   ],
+   "asof": "2026-12-08"
+  },
+  {
+   "name": "nVent",
+   "ticker": "NVT",
+   "key": "NYSE_NVT",
+   "rev": 5.295,
+   "growth": 0.4795,
+   "ebit_margin": 0.1781,
+   "mcap": 17.76,
+   "pb": 4.32,
+   "debt": 2.181,
+   "cash": 1.122,
+   "ev_sales": 3.55,
+   "goodwill": 2.676,
+   "intangibles": 1.757,
+   "pe_fwd": 17.07,
+   "pe_fwd2": 13.4,
+   "pe_fwd3": 11.56,
+   "ev_ebitda_fwd": 11.75,
+   "ev_ebitda_fwd2": 9.72,
+   "ev_ebitda_fwd3": 8.58,
+   "ntm_growth": 0.3225,
+   "ntm_ebit_margin": 0.2155,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 25.19,
+     "ev_ebitda_fwd": 16.52
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 27.19,
+     "ev_ebitda_fwd": 17.61
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 32.14,
+     "ev_ebitda_fwd": 20.73
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 25.17,
+     "ev_ebitda_fwd": 16.59
+    }
+   ],
+   "asof": "2026-12-08"
+  },
+  {
+   "name": "Schneider Electric",
+   "ticker": "SU",
+   "key": "XPAR_SU",
+   "rev": 42.04,
+   "growth": 0.142,
+   "ebit_margin": 0.199,
+   "mcap": 127.4,
+   "pb": null,
+   "debt": null,
+   "cash": null,
+   "ev_sales": null,
+   "goodwill": null,
+   "intangibles": null,
+   "pe_fwd": 21.11,
+   "pe_fwd2": 18.19,
+   "pe_fwd3": 16.83,
+   "ev_ebitda_fwd": 12.64,
+   "ev_ebitda_fwd2": 11.45,
+   "ev_ebitda_fwd3": 10.77,
+   "ntm_growth": 0.1423,
+   "ntm_ebit_margin": 0.1989,
+   "hist_q": [
+    {
+     "date": "2025-09-30",
+     "pe_ttm": 31.85
+    },
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 32.05
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 29.28
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 34.3
+    }
+   ],
+   "asof": "2026-11-22"
+  },
+  {
+   "name": "ABB",
+   "ticker": "ABBN",
+   "key": "XSWX_ABBN",
+   "rev": 33.68,
+   "growth": 0.125,
+   "ebit_margin": 0.22,
+   "mcap": 133.1,
+   "pb": null,
+   "debt": null,
+   "cash": null,
+   "ev_sales": null,
+   "goodwill": null,
+   "intangibles": null,
+   "pe_fwd": 22.51,
+   "pe_fwd2": 19.81,
+   "pe_fwd3": 17.68,
+   "ev_ebitda_fwd": 14.69,
+   "ev_ebitda_fwd2": 13.33,
+   "ev_ebitda_fwd3": 12.11,
+   "ntm_growth": 0.1249,
+   "ntm_ebit_margin": 0.2199,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 28.87
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 29.15
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 39.09
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 34.43
+    }
+   ],
+   "asof": "2026-11-22"
+  },
+  {
+   "name": "GE Vernova",
+   "ticker": "GEV",
+   "key": "NYSE_GEV",
+   "rev": 44.041,
+   "growth": 0.2197,
+   "ebit_margin": 0.0642,
+   "mcap": 194.62,
+   "pb": null,
+   "debt": 2.795,
+   "cash": 16.764,
+   "ev_sales": 4.1019,
+   "goodwill": 9.609,
+   "intangibles": 4.343,
+   "pe_fwd": 35.06,
+   "pe_fwd2": 28.13,
+   "pe_fwd3": 21.05,
+   "ev_ebitda_fwd": 22.75,
+   "ev_ebitda_fwd2": 18.92,
+   "ev_ebitda_fwd3": 14.36,
+   "ntm_growth": 0.2197,
+   "ntm_ebit_margin": 0.1302,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 48.26,
+     "ev_ebitda_fwd": null
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 55.21,
+     "ev_ebitda_fwd": null
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 56.73,
+     "ev_ebitda_fwd": 35.85
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 41.93,
+     "ev_ebitda_fwd": 25.78
+    }
+   ],
+   "asof": "2026-11-30"
+  }
+ ],
+ "peers_basis": "ntm",
+ "peers_source": "Fiscal.ai Forward 배수·표준화 재무(다른 종목 datapack에 저장된 같은 원천 스냅숏 재사용 — HUBB·VRT·NVT 2026-12-08, SU·ABBN 2026-11-22, GEV 2026-11-30). 이번 회차는 Fiscal.ai 주간 호출 한도가 차 새로 받지 못했다. 동종: 전력 관리·배전(SU·ABBN·HUBB), 데이터센터 전력·열관리(VRT·NVT), 전력망 장비(GEV). Siemens는 원천에 선행 배수가 없어 뺐다. Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+ "multiples_now": {
+  "pe_fwd": 19.45,
+  "ev_ebitda_fwd": 14.8,
+  "pe_fwd2": 17.49,
+  "ev_ebitda_fwd2": 13.15,
+  "pe_fwd3": 15.37,
+  "ev_ebitda_fwd3": 11.74
+ },
+ "forward": {
+  "as_of": "2026-12-11",
+  "ntm": {
+   "eps": 16.472,
+   "ebitda": 9765718243,
+   "ebit": 7899000000,
+   "revenue": 37851000000,
+   "rev_ttm": 31984000000
+  },
+  "horizons": {
+   "2": {
+    "eps": 18.31778,
+    "ebitda": 10991167805,
+    "ext": 0
+   },
+   "3": {
+    "eps": 20.842212530120477,
+    "ebitda": 12310791391.901344,
+    "ext": 3
+   }
+  },
+  "guided": {
+   "eps": true,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "fiscal",
+   "ev_ebitda_fwd": "fiscal"
+  },
+  "source": "Fiscal.ai Forward 추정(다음 4개 분기, 2026-11-24 스냅숏 — radar/state/gather/co-nvent/fiscal/forward_multiples.json의 NYSE_ETN 행) ÷ 2026-12-11 종가로 다시 계산. 과거 = 분기말 Fiscal.ai Forward 배수. 이번 회차 Fiscal.ai 주간 한도로 새로 받지 못함. Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+ },
+ "history": {
+  "pe_fwd": [
+   {
+    "date": "2025-12-31",
+    "value": 23.33
+   },
+   {
+    "date": "2026-03-31",
+    "value": 25.78
+   },
+   {
+    "date": "2026-06-30",
+    "value": 28.84
+   },
+   {
+    "date": "2026-09-30",
+    "value": 27.13
+   },
+   {
+    "date": "2026-11-24",
+    "value": 19.95
+   },
+   {
+    "date": "2026-12-11",
+    "value": 19.45
+   }
+  ],
+  "ev_ebitda_fwd": [
+   {
+    "date": "2025-12-31",
+    "value": 18.61
+   },
+   {
+    "date": "2026-03-31",
+    "value": 19.79
+   },
+   {
+    "date": "2026-06-30",
+    "value": 22.83
+   },
+   {
+    "date": "2026-09-30",
+    "value": 21.33
+   },
+   {
+    "date": "2026-11-24",
+    "value": 15.14
+   },
+   {
+    "date": "2026-12-11",
+    "value": 14.8
+   }
+  ]
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 34.15,
+   "FY2027": 37.85,
+   "FY2028": 42.6
+  },
+  "ebit_margin": {
+   "FY2026": 0.198,
+   "FY2027": 0.2087,
+   "FY2028": 0.215
+  },
+  "ebit_margin_adj": {
+   "FY2027": 0.2087
+  },
+  "eps": {
+   "FY2026": 13.75,
+   "FY2027": 16.47,
+   "FY2028": 18.32
+  },
+  "ebitda": {
+   "FY2027": 9.766,
+   "FY2028": 10.991
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "n_analysts": 34,
+  "note": "FY2027 EPS $16.47·매출 $37.85B·EBITDA $9.77B·조정 EBIT $7.90B와 FY2028 EPS $18.32·EBITDA $10.99B는 Fiscal.ai 추정 스냅숏(2026-11-24, 다음 4개 분기·그다음 4개 분기 — 연간 컨센서스 대용). FY2026 EPS = 회사 가이던스 중간 $13.75, 매출은 9M26 실적 $24.93B + 4Q 약 $9.2B(추정 — 4Q25 $7.06B × 유기적 1.14 + Boyd·Ultra PCS 인수 기여, 계산). FY2028 매출은 EBITDA 증가율(+12.5%)을 FY2027 매출에 곱한 추정. GAAP 영업이익률은 FY2026 9M 실적 16.6%와 조정 EBIT 차이(무형상각 약 $1.6B)를 빼서 잡은 추정. 애널리스트 수 34명(yfinance 의견 수). Data provided by Zacks Investment Research, Inc., www.zacksdata.com · 이익률 기준(2026-12-12 정정): DCF는 조정 EBIT 이익률(인수 무형자산 상각 등 비현금 제외 — FY2027 Fiscal.ai 추정 20.9%, FY2026 19.8%·FY2028 21.5%는 같은 경로의 추정)에서 SBC 0.5%(추정)를 뺀 값으로 잰다. Boyd 인수 뒤 무형 상각이 분기 약 $0.3B로 커져 GAAP 이익률로는 현금 이익이 연 약 $1.3B 낮게 잡힌다. GAAP 추정은 ebit_margin_gaap_est",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 3.33,
+    "est": 3.3147,
+    "est_src": "yfinance",
+    "basis": "adjusted",
+    "earnings_date": "2026-02-03"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 7055,
+    "est": 7089.1,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-02-03"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 2.81,
+    "est": 2.7301,
+    "est_src": "yfinance",
+    "basis": "adjusted",
+    "earnings_date": "2026-05-05"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 7451,
+    "est": 7143.7,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-05-05"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 3.15,
+    "est": 3.0722,
+    "est_src": "yfinance",
+    "basis": "adjusted",
+    "earnings_date": "2026-07-31"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 8531,
+    "est": 8155.4,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-07-31"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 3.68,
+    "est": 3.5446,
+    "est_src": "yfinance",
+    "basis": "adjusted",
+    "earnings_date": "2026-11-03"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 8947,
+    "est": 8530.1,
+    "est_src": "yfinance",
+    "basis": "gaap",
+    "earnings_date": "2026-11-03"
+   }
+  ],
+  "ratings": {
+   "strong_buy": 0,
+   "buy": 24,
+   "hold": 9,
+   "sell": 1,
+   "strong_sell": 0,
+   "as_of": "2026-12-11",
+   "target_mean": 465.67,
+   "target_high": 556,
+   "target_low": 375,
+   "n_targets": 34,
+   "source": "Easyconomics company_profile(yfinance) 2026-12-11 — 매수 24·보유 9·매도 1(강력 매수·강력 매도 구분 없음) — 강력 매수·강력 매도 칸은 원천에 없어 0으로 둠"
+  },
+  "quarters_est": {
+   "2026-12-31": 9.2
+  },
+  "eps_quarters_est": {
+   "2026-12-31": 4.1
+  },
+  "price_window": {
+   "from": 415.2,
+   "to": 320.37,
+   "from_date": "2026-07-31",
+   "to_date": "2026-12-11"
+  },
+  "ebit_margin_gaap_est": {
+   "FY2026": 0.175,
+   "FY2027": 0.187,
+   "FY2028": 0.195
+  }
+ },
+ "quarters_hist": {
+  "source": "Easyconomics 표준화 손익(분기, 매출·매출원가·영업이익률)·SEC XBRL — 2Q26·3Q26 매출원가는 매출총이익률(33.5%·34.7%)로 계산",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2023-12-31",
+    "rev": 5967000000.0,
+    "cogs": 3732000000.0,
+    "gp": 2235000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1078000000.0
+   },
+   {
+    "period": "2024-03-31",
+    "rev": 5943000000.0,
+    "cogs": 3725000000.0,
+    "gp": 2218000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1004000000.0
+   },
+   {
+    "period": "2024-06-30",
+    "rev": 6350000000.0,
+    "cogs": 3940000000.0,
+    "gp": 2410000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1193000000.0
+   },
+   {
+    "period": "2024-09-30",
+    "rev": 6345000000.0,
+    "cogs": 3899000000.0,
+    "gp": 2446000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1211000000.0
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 6240000000.0,
+    "cogs": 3811000000.0,
+    "gp": 2429000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1224000000.0
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 6377000000.0,
+    "cogs": 3930000000.0,
+    "gp": 2447000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1201000000.0
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 7028000000.0,
+    "cogs": 4431000000.0,
+    "gp": 2597000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1256000000.0
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 6988000000.0,
+    "cogs": 4313000000.0,
+    "gp": 2675000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1367000000.0
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 7055000000.0,
+    "cogs": 4457000000.0,
+    "gp": 2598000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1386000000.0
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 7451000000.0,
+    "cogs": 4799000000.0,
+    "gp": 2652000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1172000000.0
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 8531000000.0,
+    "cogs": 5676000000.0,
+    "gp": 2855000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1392000000.0
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 8947000000.0,
+    "cogs": 5842000000.0,
+    "gp": 3105000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 1589000000.0
+   }
+  ]
+ },
+ "events": [
+  {
+   "date": "2026-12-10",
+   "tag": "−4.9%(원인 미확인 — 같은 날 AI 전력 장비주 동반 약세, 정황)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "+6.3%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-24",
+   "tag": "−5.1%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-23",
+   "tag": "+8.0%(원인 미확인 — 같은 날 nVent +9.9%, 업종 반등 정황)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "−5.8%·거래량 478만 주(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "−7.4%·거래량 660만 주(원인 미확인 — 중간선거 직후 데이터센터 전력 장비주 동반 급락, 정황)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-04",
+   "tag": "−9.9%·거래량 604만 주(원인 미확인 — 같은 날 nVent −12.7%)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-03",
+   "tag": "3Q26 실적(장중 발표) — 가이던스 세 번째 상향·COL Group 인수 합의, 당일 +7.0%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-30",
+   "tag": "−6.0%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-22",
+   "tag": "−6.3%(원인 미확인 — 같은 날 nVent −12.6%)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-09-14",
+   "tag": "−7.6%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-08-12",
+   "tag": "52주 고가 $478.00",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-31",
+   "tag": "2Q26 실적 — 가이던스 두 번째 상향, 당일 +7.3%",
+   "kind": "earnings"
+  }
+ ],
+ "events_note": "등락률·거래량 = Polygon 일봉 종가 대비. 원인은 출처로 확인한 것만 — 확인 못 한 날은 '원인 미확인'",
+ "revision_events": [
+  {
+   "date": "2026-02-03",
+   "kind": "실적",
+   "tag": "4Q25 조정 EPS $3.33(추정 $3.31)·2026 가이던스 제시",
+   "q": "4Q25",
+   "session": "before"
+  },
+  {
+   "date": "2026-05-05",
+   "kind": "실적",
+   "tag": "1Q26 매출 $7.45B(+17%)·가이던스 상향",
+   "q": "1Q26",
+   "session": "before"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "실적",
+   "tag": "2Q26 가이던스 두 번째 상향, 당일 +7.3%",
+   "q": "2Q26",
+   "session": "before"
+  },
+  {
+   "date": "2026-11-03",
+   "kind": "실적",
+   "tag": "3Q26 가이던스 세 번째 상향(EPS $13.70~13.80), 당일 +7.0%",
+   "q": "3Q26",
+   "session": "intraday"
+  }
+ ],
+ "call": {
+  "date": "2026-11-03",
+  "prev_date": "2026-07-31",
+  "tone": "up",
+  "guidance_direction": "raise",
+  "source": "3Q26 어닝콜(2026-11-03)·3Q26 실적 보도자료(8-K 2026-11-03) — 전문 요약(Easyconomics 실적 정리)",
+  "script": {
+   "kind": "전문",
+   "source": "https://www.eaton.com/us/en-us/company/investor-relations.html",
+   "date": "2026-11-03",
+   "via": "company"
+  },
+  "kpis": [
+   "3Q 매출 $8.95B(+28%, 유기적 +19%)",
+   "조정 EPS $3.68(+20%), 가이던스 상단 +$0.12",
+   "세그먼트 이익률 25.3%(사상 최고)",
+   "Electrical Americas 매출 $4.2B·유기적 +22%·이익률 29.8%(전 분기 +230bp)·수주 $5B 초과",
+   "Electrical Global 매출 $2.7B(+58%, 유기적 +27%, Boyd 31%p)",
+   "전기 부문 백로그 $20B 초과(+46%)·12개월 수주 +43%",
+   "데이터센터 매출 +65%·12개월 수주 +100% 초과",
+   "Aerospace 백로그 $5.6B(+33%)",
+   "잉여현금흐름 $1.03B"
+  ],
+  "analyst_focus": [
+   "Wolfe — 800V 직류·고체 변압기 상용화 단계",
+   "Deutsche Bank — 데이터센터 밖 전기 시장 성장",
+   "Bank of America — 모듈형 데이터센터 역량과 차별점",
+   "Melius — 인수 전략·남은 제품 공백",
+   "Vertical Research — Boyd 증설·2027 성장",
+   "BNP Paribas — Electrical Global 성장 가속 배경",
+   "Wells Fargo — 4Q 증분 이익률·데이터센터 가격 정책",
+   "UBS — 3상 변압기 신공장이 2027 마진에 주는 영향",
+   "Citi — 항공 공급망",
+   "Evercore ISI — 2027 가격·원가와 증설 비효율",
+   "Bernstein — 유럽 데이터센터 점유율"
+  ],
+  "risks": [
+   "대형 3상 변압기 신공장(2027 상반기 가동) 초기 비효율",
+   "원자재 상승과 가격 전가 시차 — 3Q 가격·원가 차이는 플러스로 전환",
+   "항공 특정 공급사 차질",
+   "데이터센터 주문의 분기 변동",
+   "Boyd 통합과 유럽·아시아 증설 실행",
+   "AC→DC 전환 시점은 고객이 정한다",
+   "Mobility(Dana 매각) 종결 시점에 따라 2027 매출 약 $0.8B로 축소"
+  ],
+  "guidance_change": "FY2026 유기적 성장 11~13% → 13~15%, 조정 EPS 중간 $13.50 → $13.75(세 번째 상향), 세그먼트 이익률 24.1~24.5% 유지. 4Q26 조정 EPS $4.05~4.15",
+  "new": [
+   "회사 추적 데이터센터 발표 프로젝트 366GW(직전 307GW)",
+   "Boyd 2026 매출 $1.9B(세 번째 상향)·2027 약 $2.7B",
+   "1월 2일 전기 부문 일괄 가격 인상·대형 고객 2곳 10월 가격 타결",
+   "15kV·2MW 고체 변압기 UL 시험 통과·파일럿 10건",
+   "미주 모듈형 사업 2026 매출 $1B 도달, Fibrebond 아칸소 공장 2029 가동",
+   "COL Group(이탈리아 중전압 배전) 인수 합의",
+   "2027 틀 — 최종시장 약 11%, 증분 이익률 23%보다 높게",
+   "12개월 안 Boyd급 대형 인수 없음"
+  ],
+  "gone": [
+   "25개 증설 가운데 18개 완료 — '가장 가파른 램프는 지났다'로 증설 부담 문구 축소",
+   "Electrical Global 5년 성장 목표 5%(2027년에 갱신 예고)"
+  ],
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "FY2026 유기적 성장 가이던스",
+    "label": "유기적 13~15%",
+    "prior": "11~13%(2Q)",
+    "latest": "13~15%(3Q)",
+    "driver": "growth_start",
+    "shift": 0.02,
+    "confidence": 0.8,
+    "source": "실적 8-K(2026-11-03)"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "FY2026 조정 EPS 가이던스",
+    "label": "EPS $13.75",
+    "prior": "중간 $13.50(2Q)",
+    "latest": "$13.70~13.80(3Q)",
+    "driver": "margin_m0",
+    "shift": 0.003,
+    "confidence": 0.8,
+    "source": "실적 8-K(2026-11-03)"
+   },
+   {
+    "id": "F3",
+    "kind": "신규",
+    "item": "Boyd 2027 매출 약 $2.7B(+50%)",
+    "label": "Boyd $2.7B",
+    "prior": "$1.8B 전망(2026)",
+    "latest": "2026 $1.9B → 2027 약 $2.7B",
+    "driver": "growth_end",
+    "shift": 0.005,
+    "confidence": 0.5,
+    "source": "3Q26 어닝콜(2026-11-03)"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "1월 2일 일괄 가격 인상·대형 고객 가격 타결",
+    "label": "1월 가격 인상",
+    "prior": "언급 없음",
+    "latest": "전기 3개 부문 정가 인상, 대형 고객 2곳 타결",
+    "driver": "margin_target",
+    "shift": 0.003,
+    "confidence": 0.8,
+    "source": "3Q26 어닝콜(2026-11-03)"
+   },
+   {
+    "id": "F5",
+    "kind": "신규",
+    "item": "데이터센터 발표 프로젝트 366GW",
+    "label": "추적 366GW",
+    "prior": "307GW(2Q)",
+    "latest": "366GW — 설치 용량 약 50GW",
+    "driver": "growth_decay",
+    "shift": 0.005,
+    "confidence": 0.3,
+    "source": "3Q26 어닝콜(2026-11-03)"
+   },
+   {
+    "id": "F6",
+    "kind": "부정",
+    "item": "3상 변압기 신공장 2027 초기 비효율",
+    "label": "신공장 초기 비용",
+    "prior": "18개 증설 램프 부담(2Q)",
+    "latest": "6개 증설만 관리, 위스콘신 선채용으로 축소",
+    "driver": "margin_m0",
+    "shift": -0.002,
+    "confidence": 0.5,
+    "source": "3Q26 어닝콜(2026-11-03)"
+   },
+   {
+    "id": "F7",
+    "kind": "부정",
+    "item": "Mobility 매각 — 2027 매출 약 $0.8B로 축소",
+    "label": "Mobility 매각",
+    "prior": "분리 계획",
+    "latest": "Dana 종결 1분기 전후 가정",
+    "driver": "rev0",
+    "shift": -0.02,
+    "confidence": 0.8,
+    "source": "3Q26 어닝콜(2026-11-03)"
+   }
+  ]
+ },
+ "sources": [
+  "3Q26 10-Q(SEC, 2026-11-03) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551182&type=10-Q",
+  "3Q26 실적 발표·어닝콜(2026-11-03)",
+  "SEC XBRL companyfacts CIK 1551182",
+  "Fiscal.ai Forward 추정 스냅숏 2026-11-24",
+  "Easyconomics(yfinance) 회사 개요 2026-12-11",
+  "SemiAnalysis 'Is the US Running Out of People to Build Datacenters?'(2026-12-12, 유료 — 마스터 제공 정리본만)"
+ ],
+ "raw": {
+  "fetched": "2026-12-12 20:00 KST",
+  "fiscal_profile": {
+   "price": 320.37,
+   "market_cap": 124.46,
+   "total_cash": 0.818,
+   "total_debt": 20.922,
+   "balance_date": "2026-09-30"
+  },
+  "note": "Fiscal.ai 주간 한도(개인 플랜 10,000회)로 이번 회차에 새로 받지 못함 — 재무상태표는 SEC XBRL 3Q26 10-Q"
+ },
+ "narrative": {
+  "as_of": "2026-12-12",
+  "stage": "컨센서스",
+  "crowding": "중간",
+  "summary": "Eaton은 배전반·변압기·UPS·차단기를 직접 만들고 2026년 Boyd(액체 냉각)·Fibrebond(모듈형 전력 건물)를 더해 '전력망에서 칩까지'를 한 회사가 공급하는 구조가 됐다. 3Q26 매출 +28%, 전기 부문 백로그 $20B 초과(+46%)인데 주가는 8월 고점 $478에서 33% 내려왔다 — 시장은 실적보다 선거 뒤 데이터센터 착공 지연과 AI 투자 사이클의 고점을 먼저 본다.",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "애널리스트 의견",
+      "매수 24·보유 9·매도 1",
+      "34명",
+      "2026-12-11"
+     ],
+     [
+      "목표가",
+      "평균 $466(범위 $375~556)",
+      "지금 주가보다 45% 높다 — 급락 전 값이 섞여 있다",
+      "2026-12-11"
+     ],
+     [
+      "EPS 서프라이즈",
+      "8개 분기 연속 상회(3Q26 +3.8%)",
+      "매출은 3개 분기 연속 +4~5%",
+      "실적 이력"
+     ]
+    ],
+    "read": "추정은 가이던스를 따라 오르는데 주가는 내려왔다 — 이익이 아니라 배수를 다시 재는 국면이다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "내부자",
+      "최근 30일 내부자 4명이 5건 약 $0.82M 매수(1년 중 최다)",
+      "Quantral 집계 — Form 4 원문 미대조"
+     ],
+     [
+      "자사주",
+      "2026년 9개월 매입 $0 — Boyd 인수 자금 우선(2025년 $1.86B)",
+      "SEC XBRL"
+     ]
+    ],
+    "read": "주가가 $320 근처로 밀리자 내부자 매수가 1년 중 가장 많았다. 회사는 Boyd 인수로 차입이 늘어 올해 자사주를 사지 않았다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "7일 점수 68(Moderate), 24시간 언급 없음",
+      "2026-12-12"
+     ]
+    ],
+    "read": "리테일 화제는 적다 — 동종(Vertiv·nVent·GE Vernova)과 함께 'AI 전력 장비' 묶음으로 거론된다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "업계 보고서",
+      "SemiAnalysis 'Is the US Running Out of People to Build Datacenters?'(2026-12-12) — 모듈화가 현장 전기 인력 부족을 푼다는 분석",
+      "2026-12-12"
+     ]
+    ],
+    "read": "SemiAnalysis는 Eaton을 직접 수혜주로 지목하지 않았다 — 전기·기계 시공사(STRL·FIX·EME)를 지목했고, 모듈화 수혜에 Eaton을 넣은 것은 그 보고서를 정리한 쪽의 해석이다"
+   }
+  },
+  "factors": [
+   {
+    "name": "AI 데이터센터 전력 체인",
+    "thesis": "랙 전력 밀도가 올라가며 중전압 배전·변압기·UPS·액체 냉각 수요가 함께 커졌고, Eaton은 그 네 가지를 모두 만든다",
+    "inputs": "성장",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "데이터센터 매출 +65%·12개월 수주 +100% 초과, 회사 추적 발표 프로젝트 366GW(설치 약 50GW)",
+    "status": "유지",
+    "falsifier": "4Q26·1Q27 Electrical Americas 수주가 전년을 밑돌고 B/B가 1.0 아래로",
+    "source": "3Q26 어닝콜(2026-11-03)"
+   },
+   {
+    "name": "데이터센터의 공장 생산(모듈화)",
+    "thesis": "현장 전기 인력이 부족해 빅테크가 배전·냉각 설비를 공장에서 미리 조립해 들여온다 — 모듈 안의 변압기·스위치기어·UPS를 직접 만드는 회사가 부가가치를 가져간다",
+    "inputs": "믹스",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "미주 모듈형 매출 2026년 $1B(회사), Fibrebond 첫해 $375M → $600M. SemiAnalysis 추정: 일체형 모듈은 현장 MEP 작업을 63% 줄이고 신규 용량 중 비중이 2026년 6% → 2028년 19% → 2030년 31%(가속 시나리오)",
+    "status": "강화",
+    "falsifier": "모듈형 매출 성장이 전사 데이터센터 성장보다 느리게 확인되거나 Fibrebond 증설이 밀린다",
+    "source": "3Q26 어닝콜(2026-11-03) · SemiAnalysis 'Is the US Running Out of People to Build Datacenters?'(2026-12-12)"
+   },
+   {
+    "name": "가격 결정력과 마진 회복",
+    "thesis": "원자재 상승을 정가 인상과 대형 고객 재협상으로 넘기고, 증설 초기 비효율이 걷히며 Electrical Americas 마진이 다시 오른다",
+    "inputs": "마진",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "Electrical Americas 이익률 29.8%(전 분기 +230bp), 4Q 증분 이익률 30%대 후반~40% 전망, 1월 2일 일괄 가격 인상",
+    "status": "유지",
+    "falsifier": "1Q27 Electrical Americas 이익률이 28% 아래",
+    "source": "3Q26 어닝콜(2026-11-03)"
+   },
+   {
+    "name": "가이던스 연속 상향",
+    "thesis": "2026년 조정 EPS·유기적 성장 가이던스를 세 번 올렸다",
+    "inputs": "리비전",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "revision",
+    "quant": "FY2026 유기적 성장 11~13% → 13~15%, EPS 중간 $13.50 → $13.75",
+    "status": "유지",
+    "falsifier": "2월 2027 가이던스가 FY2027 EPS 컨센서스 $16.47을 밑돈다",
+    "source": "실적 8-K(2026-11-03)"
+   },
+   {
+    "name": "반대 — 선거 뒤 착공 지연과 AI 투자 고점",
+    "thesis": "중간선거 뒤 주 단위 데이터센터 규제·요금 보호 조건과 하이퍼스케일러 투자 증가율 둔화로 2027년 상반기 주문 공백이 생길 수 있다",
+    "inputs": "위험",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "11/4~11/5 이틀 −16.6%, 8월 고점 대비 −33%, Fwd 1Y P/E 19.5배로 지난 4개 분기 23~29배 아래",
+    "status": "강화",
+    "falsifier": "4Q 실적에서 데이터센터 수주 두 자릿수 성장과 2027 유기적 성장 가이던스 두 자릿수",
+    "source": "일봉·노션 자료(NH·JPMorgan 2026-11)"
+   },
+   {
+    "name": "반대 — 인수 차입과 비데이터센터 둔화",
+    "thesis": "$14B 인수로 차입이 $20.9B로 늘었고 2026년 자사주를 멈췄다. Mobility 매각·항공 공급망이 성장률을 깎는다",
+    "inputs": "위험",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "-"
+    },
+    "drives": "multiple",
+    "quant": "장기차입 $9.9B(2025-12) → $18.5B(2026-09), 영업권+무형 $32.6B",
+    "status": "유지",
+    "falsifier": "2027년 말 순차입/EBITDA 2배 아래와 자사주 재개",
+    "source": "SEC XBRL 3Q26 10-Q"
+   }
+  ],
+  "lead": {
+   "summary": "**Eaton은 데이터센터에 들어가는 전력 장비를 거의 다 직접 만드는 회사다.** 3Q26 매출 $8.95B(+28%, 유기적 +19%), 세그먼트 이익률 25.3%로 사상 최고였고, 전기 부문 백로그는 $20B를 넘어 1년 새 46% 늘었다. 그런데 주가는 8월 12일 고가 $478에서 $320로 33% 내려왔다 — Fwd 1Y P/E 19.5배로 지난 4개 분기말(23~29배)보다 낮고 동종 중앙(약 20배)과 비슷하다.",
+   "value_story": "Eaton의 값은 ① 전기 부문 백로그 $20B가 공장 증설(25개 중 18개 완료, 대형 3상 변압기 공장 2027 상반기)을 거쳐 매출로 바뀌는 속도 ② 1월 가격 인상과 증설 비효율 해소로 Electrical Americas 이익률 30%를 넘기는지 ③ Boyd(2027 약 $2.7B)·모듈형(2026 $1B)이 데이터센터 한 곳당 Eaton 몫을 얼마나 키우는지 ④ 선거 뒤 착공 지연이 2027년 주문을 비우는지로 정해진다.",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 19.5배 — 동종 6곳 중앙 약 20.3배와 비슷하고, 지난 4개 분기말 자기 배수 23.3~28.8배보다 낮다.",
+    "eps": "FY2026 EPS $13.75(가이던스 중간, +14%), FY2027 컨센서스 $16.47(+20%), FY2028 $18.32 — 8개 분기 연속 EPS가 추정을 넘었다."
+   },
+   "why_excited": "2025년 4월 Fibrebond 인수와 데이터센터 매출 35% 이상 성장이 9개 분기 이어지며 2026년 8월 $478까지 올랐다. 7/31·11/3 실적 날 각각 +7.3%·+7.0%였지만, 11/4~5 이틀 −16.6%(중간선거 직후 — 같은 날 nVent도 이틀 −24%. 데이터센터 규제 우려로 보이지만 회사·보도로 확인한 원인은 아니다, 정황)로 식었다. 노션 IB 자료는 새 주지사들이 영구 중단이 아니라 요금 보호 조건부 허용 쪽이라고 보고, '6개월 공포 거래' 뒤 가드레일이 정리되면 성장이 이어진다고 본다. 12/12 SemiAnalysis는 인력 부족이 2027~28년 데이터센터 증설을 꺾지 않고 오히려 공장 조립(모듈화)을 앞당긴다고 분석했다 — Eaton에는 유리한 방향이지만 Eaton을 직접 지목하지는 않았다.",
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "전기 부문(Americas+Global) 매출 비중이 FY2023 70% → FY2025 73% → 3Q26 약 77%로 커졌고, Mobility(차량)는 Dana에 팔아 2027년 기여가 약 $0.8B로 준다. 데이터센터와 상업용 항공이 매출의 약 3분의 1이다.",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+     "drives": "multiple",
+     "status": "진행 중",
+     "falsifier": "Mobility 매각이 무산되거나 전기 부문 비중이 75% 아래로"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "커지는 Electrical Americas(FY2025 세그먼트 이익률 29.9%)가 회사 평균(24.5%)보다 마진이 높다. 다만 Boyd가 들어간 Electrical Global은 21.1%로 낮다.",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+     "drives": "revision",
+     "status": "진행 중",
+     "falsifier": "Electrical Americas 이익률이 28% 아래로"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "800V 직류 배전에 필요한 고체 변압기(15kV·2MW, UL 시험 통과)·직류 차단기·전력 변환·액체 냉각을 모두 가졌다고 회사는 말한다. 파일럿 10건, 물량은 2027년.",
+     "evidence": "3Q26 어닝콜(2026-11-03)",
+     "drives": "multiple",
+     "status": "초기",
+     "falsifier": "2027년 안에 고체 변압기 물량 수주 발표가 없다"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(리드타임 수치 미공시 — 회사는 매출 +22% 동안 Electrical Americas 백로그가 33% 늘어 수요가 생산능력보다 앞서 있다고 말했고, 25개 증설 중 18개를 마쳤다)",
+     "evidence": "3Q26 어닝콜(2026-11-03)",
+     "drives": "revision",
+     "status": "진행 중",
+     "falsifier": "출하 지연으로 가이던스를 낮춘다"
+    },
+    {
+     "lens": "M&A",
+     "change": "지금까지 약 $14B를 인수에 썼다 — Fibrebond(2025-04, 모듈형 전력 건물)·Resilient Power(2025)·Boyd Thermal(2026, 액체 냉각)·Ultra PCS(항공). COL Group(이탈리아 중전압 배전) 인수 합의. 12개월 안 Boyd급 대형 인수는 없다고 했다.",
+     "evidence": "3Q26 어닝콜(2026-11-03)",
+     "drives": "both",
+     "status": "진행 중",
+     "falsifier": "Boyd 2027 매출이 $2.7B에 못 미치거나 영업권 손상"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "전기 부문 매출은 하이퍼스케일러·코로케이션의 데이터센터 CAPEX, 유틸리티 송배전 CAPEX, 공장·상업 건물 신축 예산에서 나온다. 항공은 항공기 OEM 생산과 항공사 정비(OPEX) 예산이다.",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+     "drives": "revision",
+     "status": "진행 중",
+     "falsifier": "하이퍼스케일러 2027 CAPEX 가이던스 하향",
+     "budgets": [
+      {
+       "business": "Electrical Americas",
+       "budget": "CAPEX",
+       "line": "데이터센터·상업 건물·공장 배전 설비, 유틸리티 투자",
+       "share": 0.48,
+       "driver": "AI 데이터센터 착공·리쇼어링",
+       "evidence": "10-K FY2025 세그먼트 매출"
+      },
+      {
+       "business": "Electrical Global",
+       "budget": "CAPEX",
+       "line": "유럽·아시아 데이터센터·유틸리티·기계 OEM 설비",
+       "share": 0.25,
+       "driver": "글로벌 하이퍼스케일러 확장",
+       "evidence": "10-K FY2025 세그먼트 매출"
+      },
+      {
+       "business": "Aerospace",
+       "budget": "혼합",
+       "line": "항공기 OEM 생산(CAPEX성)·항공사 정비(OPEX)·국방 조달",
+       "share": 0.15,
+       "driver": "상업 항공기 증산·국방 예산",
+       "evidence": "10-K FY2025 세그먼트 매출"
+      },
+      {
+       "business": "Vehicle·eMobility",
+       "budget": "CAPEX",
+       "line": "트럭·승용차 OEM 부품 구매",
+       "share": 0.11,
+       "driver": "차량 생산",
+       "evidence": "10-K FY2025 세그먼트 매출"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(정부 보조금 매출 공시 없음) — 유틸리티 송배전 투자는 주 요금 규제로 결정된다",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+     "drives": "",
+     "status": "",
+     "falsifier": "",
+     "house": {
+      "level": 1,
+      "why": "논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "논의 없음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음(행정명령과 직접 연결되는 매출 없음 — 관세는 원가 요인, 회사는 가격으로 전가)",
+     "evidence": "3Q26 어닝콜(2026-11-03)",
+     "drives": "",
+     "status": "",
+     "falsifier": "",
+     "house": {
+      "level": 1,
+      "why": "논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "논의 없음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음 — 데이터센터 규제는 주 단위 법안이고 연방 법안 연결은 미확인. 선거 뒤 텍사스·조지아·오하이오 새 주지사들은 조건부 보류를 말한다(노션 NH 자료)",
+     "evidence": "노션 자료실 US Data Center Bills Tracker",
+     "drives": "",
+     "status": "",
+     "falsifier": ""
+    }
+   },
+   "products": [
+    {
+     "kind": "제품",
+     "name": "Electrical Americas",
+     "what": "북미 중·저압 배전반·스위치기어·변압기·차단기·UPS·모듈형 전력 건물(Fibrebond)",
+     "use": "하이퍼스케일 데이터센터, 상업·기관 건물, 공장, 유틸리티",
+     "money": "FY2025 매출의 48%, 세그먼트 이익률 29.9%",
+     "rev_share": 0.484,
+     "name_en": "Eaton low and medium voltage switchgear lineup and UPS in a data center electrical room",
+     "what_en": "Row of grey steel medium-voltage switchgear cabinets, a pad-mounted three-phase transformer and a large UPS cabinet in an electrical room",
+     "bom": {
+      "as_of": "2026-12-12",
+      "items": [
+       {
+        "no": 1,
+        "part": "구리 버스바·권선",
+        "part_en": "copper busbar and transformer windings",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "미공시(복수 공급원)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+       },
+       {
+        "no": 2,
+        "part": "강판 함체",
+        "part_en": "steel enclosure cabinet",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "미공시(복수 공급원)",
+        "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+       },
+       {
+        "no": 3,
+        "part": "차단기·개폐 기구",
+        "part_en": "circuit breaker and switching mechanism",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "자체",
+        "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+       },
+       {
+        "no": 4,
+        "part": "전력 반도체·제어 보드(UPS)",
+        "part_en": "power semiconductor modules and control boards",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "미공시",
+        "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+       },
+       {
+        "no": 5,
+        "part": "변압기 철심(전기강판)",
+        "part_en": "transformer core of electrical steel",
+        "kind": "소재",
+        "confidence": "추정",
+        "supplier": "미공시",
+        "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+       },
+       {
+        "no": 6,
+        "part": "배터리 모듈(UPS)",
+        "part_en": "UPS battery modules",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "미공시",
+        "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "Electrical Global",
+     "what": "유럽·아시아 배전·UPS·전력 품질 장비와 Boyd 액체 냉각(냉각판·CDU)",
+     "use": "글로벌 데이터센터, 유틸리티, 기계 OEM",
+     "money": "FY2025 매출의 25%(3Q26 Boyd 편입 뒤 약 30%), 3Q26 이익률 21.1%",
+     "rev_share": 0.248,
+     "name_en": "Eaton UPS and Boyd liquid cooling cold plate assembly",
+     "what_en": "Large three-phase UPS cabinet next to copper cold plates and coolant manifolds for server liquid cooling",
+     "bom": {
+      "as_of": "2026-12-12",
+      "items": [
+       {
+        "no": 1,
+        "part": "구리 냉각판",
+        "part_en": "copper cold plate",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "자체(Boyd)",
+        "source": "3Q26 어닝콜(2026-11-03)"
+       },
+       {
+        "no": 2,
+        "part": "전력 반도체·제어 보드",
+        "part_en": "power semiconductor modules",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "미공시",
+        "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+       },
+       {
+        "no": 3,
+        "part": "강판 함체",
+        "part_en": "steel enclosure",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "미공시",
+        "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+       },
+       {
+        "no": 4,
+        "part": "구리 도체",
+        "part_en": "copper conductor",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "미공시",
+        "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "Aerospace",
+     "what": "항공기 연료·유압·공압 시스템, 공중급유 장비, 커넥터·필터(Ultra PCS 포함)",
+     "use": "상업·군용 항공기 OEM과 정비 시장",
+     "money": "FY2025 매출의 15%, 세그먼트 이익률 23.8%, 백로그 $5.6B",
+     "rev_share": 0.155,
+     "name_en": "Eaton aerospace hydraulic pump and fuel system components",
+     "what_en": "Aircraft engine-driven hydraulic pump, fuel pump and hose fittings on a workbench"
+    },
+    {
+     "kind": "제품",
+     "name": "Vehicle·eMobility",
+     "what": "트럭 변속기·클러치·밸브 구동, 전기차 전력 분배·퓨즈(매각 진행)",
+     "use": "상용차·승용차 OEM",
+     "money": "FY2025 매출의 11%",
+     "rev_share": 0.113,
+     "name_en": "Eaton heavy duty truck transmission",
+     "what_en": "Heavy-duty truck manual transmission and clutch assembly"
+    }
+   ]
+  }
+ },
+ "moat": {
+  "summary": "해자는 모듈 안에 들어가는 변압기·스위치기어·차단기·UPS를 직접 설계·제조하는 수직 통합과 북미 배전 채널의 설치 기반이다. 액체 냉각·직류 배전은 아직 경쟁이 열린 시장이라 보통 이하로 본다.",
+  "items": [
+   {
+    "kind": "전력 체인 수직 통합(모듈 안 핵심 장비 자체 제조)",
+    "verdict": "강함",
+    "claim": "모듈형 사업을 하는 다수는 조립업체지만 Eaton은 안에 들어가는 변압기·스위치기어·차단기·UPS를 직접 만든다 — 단일 공급·단일 보증·단일 시운전을 원하는 하이퍼스케일 고객에게 원가·납기·공급 안정성을 함께 준다",
+    "evidence": "3Q26 어닝콜(2026-11-03): 회사 설명 · Electrical Americas FY2025 세그먼트 이익률 29.9%(10-K), 3Q26 29.8%",
+    "quant": "Electrical Americas 이익률 29.9%(FY2025)",
+    "falsifier": "Electrical Americas 이익률이 동종(Schneider·ABB 전력 부문)보다 2개 분기 연속 낮다"
+   },
+   {
+    "kind": "북미 배전 채널과 설치 기반",
+    "verdict": "보통",
+    "claim": "전기 유통사·시공사·컨설팅 엔지니어가 사양으로 지정하는 UL 인증 제품군이 넓다 — 설치 기반이 교체·서비스 수요로 이어진다",
+    "evidence": "10-K FY2025: 제조 시설 약 201곳·36개국, 단일 고객 10% 초과 없음",
+    "quant": "미확인 — 서비스 매출 비중 미공시",
+    "falsifier": "해당 없음"
+   },
+   {
+    "kind": "생산능력 선점",
+    "verdict": "보통",
+    "claim": "공급 부족 시장에서 25개 증설을 먼저 돌려 백로그를 출하로 바꾸는 속도가 점유율을 정한다",
+    "evidence": "3Q26 어닝콜(2026-11-03): 25개 중 18개 완료, Electrical Americas 백로그 +33%·B/B 1.3",
+    "quant": "전기 부문 백로그 $20B 초과(+46%)",
+    "falsifier": "백로그가 2개 분기 연속 줄고 경쟁사 증설이 가격을 누른다"
+   },
+   {
+    "kind": "직류 배전·고체 변압기",
+    "verdict": "약함",
+    "claim": "800V 직류 전환에 필요한 네 요소(고체 변압기·직류 차단기·전력 변환·냉각)를 다 가졌다고 하지만 아직 파일럿이다",
+    "evidence": "3Q26 어닝콜(2026-11-03): 15kV·2MW UL 시험 통과, 파일럿 10건",
+    "quant": "미확인 — 매출 미발생",
+    "falsifier": "해당 없음"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "GAAP — 분기 손익(3개월)",
+  "summary": "3Q26 매출총이익률 34.7%(전년 38.3%). Boyd·Fibrebond 인수분 믹스, 원자재 상승, 증설 초기 비용이 깎았다. 판관비(무형자산 상각 포함) 비중이 내려 영업이익률은 17.8%(전년 19.6%)로 덜 떨어졌고, 회사 기준 세그먼트 이익률은 25.3%로 사상 최고다.",
+  "periods": [
+   {
+    "period": "3Q25",
+    "rev": 6988.0,
+    "cogs": 4313.0,
+    "rd": 200.0,
+    "sga": 1108.0,
+    "other": 0.0
+   },
+   {
+    "period": "3Q26",
+    "rev": 8947.0,
+    "cogs": 5842.0,
+    "rd": 238.0,
+    "sga": 1278.0,
+    "other": 0.0
+   }
+  ],
+  "periods_note": "단위 $M. 3Q26 연구개발·판관비는 SEC XBRL 분기 값, 3Q25 연구개발·판관비는 2025 연간 $797M·$4,311M에서 나눈 추정. 판관비에 무형자산 상각이 들어 있다",
+  "costs": [
+   {
+    "name": "구리(버스바·권선·도체)",
+    "stage": "매출원가",
+    "pct_rev": 0.08,
+    "prior_pct": 0.07,
+    "fixed": 0.0,
+    "driver": "구리 가격",
+    "basis": "추정",
+    "source": "10-K FY2025 원재료 — 몫은 추정",
+    "input": "copper"
+   },
+   {
+    "name": "강판·전기강판",
+    "stage": "매출원가",
+    "pct_rev": 0.07,
+    "prior_pct": 0.065,
+    "fixed": 0.0,
+    "driver": "강판 가격·관세",
+    "basis": "추정",
+    "source": "10-K FY2025 원재료 — 몫은 추정",
+    "input": "hot_rolled_steel"
+   },
+   {
+    "name": "알루미늄",
+    "stage": "매출원가",
+    "pct_rev": 0.02,
+    "prior_pct": 0.02,
+    "fixed": 0.0,
+    "driver": "알루미늄 가격",
+    "basis": "추정",
+    "source": "10-K FY2025 원재료 — 몫은 추정",
+    "input": "aluminum"
+   },
+   {
+    "name": "전력 반도체·전자 부품",
+    "stage": "매출원가",
+    "pct_rev": 0.1,
+    "prior_pct": 0.09,
+    "fixed": 0.0,
+    "driver": "부품 단가·공급",
+    "basis": "추정",
+    "source": "10-K FY2025 원재료 — 몫은 추정",
+    "input": "discrete_semi"
+   },
+   {
+    "name": "구매 부품(펌프·밸브·항공 부품)",
+    "stage": "매출원가",
+    "pct_rev": 0.14,
+    "prior_pct": 0.13,
+    "fixed": 0.0,
+    "driver": "공급사 단가",
+    "basis": "추정",
+    "source": "10-K FY2025 원재료 — 몫은 추정",
+    "input": "jet_engine_parts"
+   },
+   {
+    "name": "직접 인건비·제조 간접비",
+    "stage": "매출원가",
+    "pct_rev": 0.16,
+    "prior_pct": 0.15,
+    "fixed": 0.5,
+    "driver": "가동률·증설 초기 비용",
+    "basis": "추정",
+    "source": "3Q26 어닝콜(2026-11-03): 신공장 초기 비효율"
+   },
+   {
+    "name": "매출원가 감가상각",
+    "stage": "매출원가",
+    "pct_rev": 0.016,
+    "prior_pct": 0.017,
+    "fixed": 1.0,
+    "driver": "설비 투자",
+    "basis": "공시",
+    "source": "SEC XBRL: 3Q26 감가상각 $140M ÷ 매출 $8,947M(전액 매출원가로 가정)"
+   },
+   {
+    "name": "운송·관세·기타 매출원가",
+    "stage": "매출원가",
+    "pct_rev": 0.067,
+    "prior_pct": 0.0397,
+    "fixed": 0.3,
+    "driver": "관세·물류·인수 재고 평가",
+    "basis": "추정",
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551182&type=10-Q"
+   },
+   {
+    "name": "연구개발비",
+    "stage": "연구개발",
+    "pct_rev": 0.0266,
+    "prior_pct": 0.0286,
+    "fixed": 0.8,
+    "driver": "제품 개발 인력",
+    "basis": "공시",
+    "source": "SEC XBRL 3Q26 연구개발비 $238M"
+   },
+   {
+    "name": "판관비(무형자산 상각 포함)",
+    "stage": "판관비",
+    "pct_rev": 0.1428,
+    "prior_pct": 0.1586,
+    "fixed": 0.6,
+    "driver": "인력·인수 무형자산 상각",
+    "basis": "공시",
+    "source": "SEC XBRL 3Q26 판관비 $1,278M"
+   }
+  ],
+  "products": [
+   {
+    "name": "Electrical Americas",
+    "rev_share": 0.47,
+    "rev_share_prev": 0.48,
+    "mix_basis": "3Q26 약 $4.2B ÷ $8.95B, FY2025 $13.276B ÷ $27.448B(10-K)",
+    "gpm": 0.3,
+    "gpm_basis": "세그먼트 영업이익률 29.9%(FY2025, 10-K) — 매출총이익률 미공시라 영업이익률로 대용",
+    "bom": [
+     {
+      "item": "구리 버스바·권선",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "10-K 원재료",
+      "pass_through": 0.5,
+      "why": "변압기·배전반 원가 최대 소재 — 원자재 연동 조항이 일부 계약에 있다(콜) — 전가율 0.5는 '일부 계약에 원자재 연동 조항'을 반영한 추정",
+      "input": "copper"
+     },
+     {
+      "item": "강판 함체·전기강판",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "10-K 원재료",
+      "pass_through": 0.5,
+      "why": "함체·변압기 철심 — 전가율 0.5는 '일부 계약에 원자재 연동 조항'을 반영한 추정",
+      "input": "hot_rolled_steel"
+     },
+     {
+      "item": "전력 반도체·제어(UPS)",
+      "share": [
+       0.08,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "10-K 원재료",
+      "pass_through": "미확인",
+      "why": "UPS·전력 변환",
+      "input": "discrete_semi"
+     }
+    ]
+   },
+   {
+    "name": "Electrical Global",
+    "rev_share": 0.3,
+    "rev_share_prev": 0.25,
+    "mix_basis": "3Q26 약 $2.7B ÷ $8.95B, FY2025 $6.815B ÷ $27.448B",
+    "gpm": 0.21,
+    "gpm_basis": "3Q26 세그먼트 이익률 21.1%(콜) — 대용",
+    "bom": [
+     {
+      "item": "구리 냉각판·도체",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "10-K 원재료",
+      "pass_through": "미확인",
+      "why": "Boyd 냉각판·배전 도체",
+      "input": "copper"
+     },
+     {
+      "item": "전력 반도체·제어",
+      "share": [
+       0.1,
+       0.18
+      ],
+      "basis": "추정",
+      "source": "10-K 원재료",
+      "pass_through": "미확인",
+      "why": "UPS",
+      "input": "discrete_semi"
+     },
+     {
+      "item": "강판 함체",
+      "share": [
+       0.08,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "10-K 원재료",
+      "pass_through": "미확인",
+      "why": "함체",
+      "input": "hot_rolled_steel"
+     }
+    ]
+   },
+   {
+    "name": "Aerospace",
+    "rev_share": 0.13,
+    "rev_share_prev": 0.155,
+    "mix_basis": "FY2025 $4.249B ÷ $27.448B, 3Q26은 추정",
+    "gpm": 0.249,
+    "gpm_basis": "3Q26 세그먼트 이익률 24.9%(콜) — 대용",
+    "bom": [
+     {
+      "item": "특수 합금·가공 부품",
+      "share": [
+       0.15,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "3Q26 어닝콜(2026-11-03): 특정 공급사 원자재·가공 차질",
+      "pass_through": "미확인",
+      "why": "항공 부품 공급 병목",
+      "input": "jet_engine_parts"
+     },
+     {
+      "item": "전자 제어",
+      "share": [
+       0.05,
+       0.12
+      ],
+      "basis": "추정",
+      "source": "10-K 원재료",
+      "pass_through": "미확인",
+      "why": "연료·유압 제어",
+      "input": "electrical_instruments"
+     },
+     {
+      "item": "알루미늄",
+      "share": [
+       0.03,
+       0.08
+      ],
+      "basis": "추정",
+      "source": "10-K 원재료",
+      "pass_through": "미확인",
+      "why": "하우징",
+      "input": "aluminum"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-12",
+  "summary": "원재료·부품은 다수 공급사에서 사고 '평상시 조달 어려움이 없다'고 10-K는 적는다. 지금 병목은 부품이 아니라 Eaton 자신의 변압기·배전반 공장 증설 속도와, 항공 부문의 특정 공급사다.",
+  "links": [
+   {
+    "item": "구리 버스바·권선",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(복수 공급원)",
+      "role": "구리 도체",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+     }
+    ],
+    "qualified": 3,
+    "capacity": "균형",
+    "capacity_basis": "10-K: 원재료를 많은 공급사에서 산다·평상시 조달 어려움 없음. 공급사 수는 추정",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "장기계약",
+    "why": "변압기·배전반 원가 최대 소재 — 3Q 가격·원가 차이는 플러스로 돌아섰다",
+    "relief": "해당 없음",
+    "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+    "input": "copper"
+   },
+   {
+    "item": "전기강판·강판",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(복수 공급원)",
+      "role": "변압기 철심·함체",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+     }
+    ],
+    "qualified": 3,
+    "capacity": "균형",
+    "capacity_basis": "10-K 일반 문구. 공급사 수는 추정",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "장기계약",
+    "why": "변압기 철심 소재",
+    "relief": "해당 없음",
+    "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+    "input": "hot_rolled_steel"
+   },
+   {
+    "item": "전력 반도체(UPS·전력 변환)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "IGBT·SiC 모듈",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "미공시",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "미확인",
+    "why": "UPS·고체 변압기 핵심 부품",
+    "relief": "해당 없음",
+    "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+    "input": "discrete_semi"
+   },
+   {
+    "item": "변압기·배전반 생산 라인(자체)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "자체",
+      "role": "3상 변압기·스위치기어 조립",
+      "status": "회사 발표",
+      "source": "3Q26 어닝콜(2026-11-03)"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "매출 +22% 동안 Electrical Americas 백로그 +33% — 수요가 생산능력보다 앞선다(회사)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 1.0,
+    "region": "미국(신공장·위스콘신 교육 공장)",
+    "secured": "내재화",
+    "why": "출하 속도가 백로그의 매출 전환 속도를 정한다",
+    "relief": "증설 중 — 25개 중 18개 완료, 대형 3상 변압기 공장 2027 상반기 램프(회사 발표, 가동 확인 전)",
+    "source": "3Q26 어닝콜(2026-11-03)",
+    "input": "transformer"
+   },
+   {
+    "item": "항공 특수 원자재·가공",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(특정 공급사)",
+      "role": "항공 부품 소재·가공",
+      "status": "회사 발표",
+      "source": "3Q26 어닝콜(2026-11-03)"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "회사: 특정 공급사 원자재 차질, 고객 승인 없이 공급사 변경 불가",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "미확인",
+    "why": "항공 백로그 $5.6B의 출하를 막는다",
+    "relief": "공급사 지원·이원화·내재화 병행(회사)",
+    "source": "3Q26 어닝콜(2026-11-03)",
+    "input": "jet_engine_parts"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-09-30",
+  "unit": "제조 시설(곳)",
+  "summary": "10-K는 36개국 약 201곳에 제조 시설이 있다는 개수만 공시하고 시설별 생산능력은 밝히지 않는다. 증설은 북미 전기 부문 25개 프로젝트(18개 완료), 대형 3상 변압기 공장(2027 상반기 램프), Fibrebond 기존 공장 두 배·아칸소 신공장(2029)이다.",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "생산능력·가동률 미공시",
+   "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+  },
+  "plans": [
+   {
+    "name": "대형 3상 변압기 공장",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "2027-06",
+    "capex": "미확인",
+    "blocker": "숙련 인력 — 위스콘신 공장에서 선채용·교육 중",
+    "source": "3Q26 어닝콜(2026-11-03)"
+   },
+   {
+    "name": "Fibrebond 기존 공장 증설(두 배)",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "인력·설비 반입 · 회사 표현: 생산능력 2배(회사)",
+    "source": "3Q26 어닝콜(2026-11-03)"
+   },
+   {
+    "name": "Fibrebond 아칸소 신공장",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2029-01",
+    "capex": "미확인",
+    "blocker": "건설 기간 · 회사 표현: 생산능력 다시 2배(회사)",
+    "source": "3Q26 어닝콜(2026-11-03)"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2024",
+    "capex": 0.81,
+    "rev": 24.878,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2025",
+    "capex": 0.919,
+    "rev": 27.448,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 1.0,
+    "rev": 34.15,
+    "kind": "추정"
+   },
+   {
+    "period": "FY2027",
+    "capex": 1.1,
+    "rev": 37.85,
+    "kind": "추정"
+   }
+  ],
+  "capex_source": "FY2025 = SEC XBRL 현금흐름표 $919M, FY2024 = 10-K 약 $0.81B(근사), FY2026 = 9M26 $721M + 4Q 약 $0.28B(3Q 수준, 추정), FY2027 = 매출 대비 약 3% 가정(추정 — 회사 가이던스 없음)",
+  "sites_none": "10-K가 시설별 위치를 공시하지 않는다 — 소유 시설 좌표 미등록",
+  "facilities": {
+   "count": 201,
+   "count_basis": "10-K FY2025 Item 2: 약 201곳·36개국에 제조 시설. 2026년 인수(Boyd·Ultra PCS)와 신설 공장은 이 개수에 들어가기 전이다",
+   "source": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm",
+   "items": [
+    {
+     "name": "대형 3상 변압기 공장",
+     "location": "미확인(회사가 콜에서 위치를 밝히지 않음)",
+     "owned": "미확인",
+     "use": "데이터센터·유틸리티용 3상 변압기",
+     "capacity": "미확인",
+     "capacity_basis": "2027 상반기 램프 예정(회사)",
+     "status": "계획"
+    },
+    {
+     "name": "Eaton 위스콘신 변압기 공장",
+     "location": "미국 위스콘신",
+     "owned": "미확인",
+     "use": "변압기 생산·신공장 인력 교육",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 생산능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Fibrebond 아칸소 신공장",
+     "location": "미국 아칸소",
+     "owned": "미확인",
+     "use": "모듈형 전력 건물(전력 스키드·프리패브 전기실)",
+     "capacity": "미확인",
+     "capacity_basis": "2029년 가동 예정(회사)",
+     "status": "계획"
+    }
+   ]
+  }
+ },
+ "customers": {
+  "as_of": "2025-12-31",
+  "period": "FY2025",
+  "summary": "10-K: 2023~2025년 단일 고객이 매출의 10%를 넘은 적이 없다. 데이터센터 고객은 하이퍼스케일러·코로케이션이고(회사), 데이터센터·분산 IT와 상업용 항공이 매출의 약 3분의 1이다. 데이터센터·분산 IT와 상업용 항공 두 시장의 합계 매출 몫은 약 3분의 1이다(최종시장 묶음, 회사).",
+  "items": [
+   {
+    "name": "최대 단일 고객(이름 미공시)",
+    "alias": "No single customer represented greater than 10% of net sales",
+    "share": [
+     0.0,
+     0.1
+    ],
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "미공시",
+    "source": "10-K FY2025 사업부 정보 — 2023~2025년 단일 고객 10% 초과 없음",
+    "why": "상한만 공시 — 10% 미만"
+   },
+   {
+    "name": "하이퍼스케일러·코로케이션(이름 미공시)",
+    "alias": "hyperscale and colocation customers",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "회사 발표",
+    "buys": "배전반·변압기·UPS·모듈형 전력·액체 냉각",
+    "source": "3Q26 어닝콜(2026-11-03) — 개별 몫 미공시, 10-K FY2025: 단일 고객 10% 초과 없음(2023~2025)",
+    "why": "이름·몫 미공시 — 특정 회사로 옮기지 않는다"
+   }
+  ]
+ },
+ "pipeline": {
+  "as_of": "2026-09-30",
+  "reported_backlog": 25.6,
+  "backlog_label": "전기 부문 백로그 + 항공 백로그",
+  "summary": "전기 부문 백로그는 $20B를 넘어 1년 새 46% 늘었고 항공 백로그는 $5.6B(+33%)다. 건별 계약은 공시하지 않는다.",
+  "items": [
+   {
+    "name": "전기 부문 백로그",
+    "status": "확정",
+    "total": 20.0,
+    "progress": "미확인",
+    "margin": 0.264,
+    "margin_kind": "세그먼트 이익률",
+    "margin_basis": "3Q26 전기 부문 세그먼트 이익률 26.4%(대용)",
+    "speed": "약 9개월(계산 — $20B ÷ 3Q 전기 부문 월평균 매출 약 $2.3B)",
+    "blockers": [
+     "공장 증설 속도",
+     "고객 데이터센터 착공 일정"
+    ],
+    "source": "3Q26 어닝콜(2026-11-03)",
+    "start": "2026-10",
+    "end": "2027-12",
+    "progress_basis": "구매 주문 접수분 — 진척 미공시",
+    "note": "'$20B 초과'를 하한으로 적었다. Boyd 백로그 포함"
+   },
+   {
+    "name": "항공 백로그",
+    "status": "확정",
+    "total": 5.6,
+    "progress": "미확인",
+    "margin": 0.249,
+    "margin_kind": "세그먼트 이익률",
+    "margin_basis": "3Q26 항공 이익률(대용)",
+    "speed": "미확인",
+    "blockers": [
+     "특정 공급사 차질"
+    ],
+    "source": "3Q26 어닝콜(2026-11-03)",
+    "start": "2026-10",
+    "end": "2028-12",
+    "progress_basis": "미공시"
+   },
+   {
+    "name": "고체 변압기 파일럿",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "margin_kind": "미확인",
+    "margin_basis": "미공시",
+    "speed": "미확인",
+    "blockers": [
+     "고객의 직류 전환 시점"
+    ],
+    "source": "3Q26 어닝콜(2026-11-03)",
+    "start": "2026-10",
+    "end": "2027-12",
+    "note": "파일럿 10건 진행, 15kV 여러 건 2026년 출하 예정(회사)"
+   }
+  ]
+ },
+ "backlog": {
+  "conversion_months": 8.7,
+  "coverage_next_fy": 0.6,
+  "book_to_bill": 1.2,
+  "rpo_12m_share": null,
+  "rpo_growth": 0.46,
+  "revenue_growth": 0.28,
+  "cancel_rate": null,
+  "top_customer_share": null,
+  "source": "전기 부문 백로그 $20B 초과 ÷ 3Q 전기 부문 월평균 매출 약 $2.3B = 약 8.7개월(계산). 전기 부문 B/B 1.2(12개월, 회사). 커버리지 = (전기+항공 백로그 $25.6B) ÷ FY2027 매출 컨센서스 $37.85B 약 0.68 — 전부 2027 인식은 아니라 0.6으로 낮춰 적음(추정)"
+ },
+ "ma": {
+  "deals": [
+   {
+    "target": "Boyd Thermal",
+    "closed": "2026-03",
+    "price": 9.5,
+    "target_rev": 1.9,
+    "target_ebitda": null,
+    "financing": {
+     "cash": 0.5,
+     "debt": 9.0,
+     "rate": 0.05,
+     "new_shares": 0
+    },
+    "synergies": [
+     {
+      "type": "매출",
+      "name": "전력+냉각 묶음 판매",
+      "run_rate": 0.3,
+      "full_year": 2028,
+      "prob": 0.4,
+      "mechanism": "하이퍼스케일 고객에게 배전·UPS와 액체 냉각을 함께 판다 — 회사는 시너지 금액을 밝히지 않았다(추정)",
+      "margin": 0.2,
+      "source": "추정 — 3Q26 어닝콜(2026-11-03) 회사 설명"
+     }
+    ]
+   }
+  ],
+  "acquirer": {
+   "eps": 13.75,
+   "shares": 0.3896,
+   "tax": 0.19,
+   "year0": 2026
+  },
+  "note": "인수가 $9.5B는 2026-03 영업권(+$5.6B)·무형(+$6.2B) 증가와 장기차입 증가(+$8.7B)로 본 근사값(미확인 — 8-K 원문 미대조). Boyd 2026 매출 $1.9B(Eaton 장부 $1.6B), 2027 약 $2.7B(회사)"
+ },
+ "terms": {
+  "UPS": "무정전 전원 장치 — 정전 때 배터리로 전력을 이어 주는 장비",
+  "스위치기어": "전력 회로를 열고 닫아 보호하는 개폐 장치",
+  "3상 변압기": "세 가닥 교류 전력의 전압을 바꾸는 대형 변압기 — 데이터센터·공장 수전 설비",
+  "고체 변압기": "철심·권선 대신 전력 반도체로 전압을 바꾸는 변압기(SST) — 직류 배전에 쓴다",
+  "800V 직류": "서버 랙에 교류 대신 800볼트 직류를 바로 보내는 차세대 배전 방식",
+  "모듈형 전력": "변압기·배전반·UPS를 공장에서 건물형 함체에 미리 조립해 현장에 놓는 방식",
+  "CDU": "냉각수 분배 장치 — 서버 랙 액체 냉각 회로에 냉각수를 보내는 장비",
+  "냉각판": "칩 위에 붙여 냉각수로 열을 빼는 금속판",
+  "MEP": "기계·전기·배관 — 건물 설비 공사",
+  "B/B": "수주 ÷ 매출 — 1보다 크면 일감이 쌓인다",
+  "세그먼트 이익률": "Eaton이 쓰는 사업부 영업이익률(본사 비용·무형 상각 제외)",
+  "GW": "기가와트 — 데이터센터 전력 규모 단위",
+  "UL": "미국 안전 인증 기관",
+  "TÜV": "독일 시험·인증 기관",
+  "GIS": "가스 절연 개폐 장치",
+  "EEI": "미국 전력 회사 협회(Edison Electric Institute)",
+  "Fibrebond": "Eaton이 2025년 인수한 모듈형 전력 건물 회사",
+  "Boyd": "Eaton이 2026년 인수한 액체 냉각·열관리 회사",
+  "IGBT": "절연 게이트 양극성 트랜지스터 — 큰 전력을 켜고 끄는 전력 반도체",
+  "SiC": "탄화규소 — 고전압 전력 반도체 소재",
+  "IT": "정보기술 장비(서버·스토리지)",
+  "LD": "미국 하원 로비 공시 보고서",
+  "RPO": "잔여 이행 의무 — 계약했지만 아직 인식하지 않은 매출",
+  "XBRL": "SEC 공시의 기계 판독용 재무 데이터 형식"
+ },
+ "names": [
+  "Eaton",
+  "Boyd Thermal",
+  "Boyd",
+  "Fibrebond",
+  "Resilient Power",
+  "Ultra PCS",
+  "COL Group",
+  "Nordic E-Pod",
+  "Dana",
+  "Schneider Electric",
+  "ABB",
+  "Hubbell",
+  "Vertiv",
+  "nVent",
+  "GE Vernova",
+  "Siemens",
+  "Sterling Infrastructure",
+  "Comfort Systems USA",
+  "EMCOR",
+  "SemiAnalysis",
+  "NVIDIA",
+  "xAI",
+  "Wolfe",
+  "Deutsche Bank",
+  "Bank of America",
+  "Melius",
+  "Vertical Research",
+  "BNP Paribas",
+  "Wells Fargo",
+  "UBS",
+  "Citi",
+  "Evercore ISI",
+  "Bernstein",
+  "JPMorgan",
+  "NH투자증권",
+  "Barclays",
+  "Quantral",
+  "Aerospace",
+  "Americas",
+  "Electrical",
+  "Global",
+  "Vehicle",
+  "eMobility",
+  "COL",
+  "EME",
+  "FIX",
+  "STRL",
+  "JP",
+  "NH",
+  "PCS",
+  "Electrical Americas",
+  "Electrical Global"
+ ],
+ "multiple_view": {
+  "adj": -0.03,
+  "why": "선거 뒤 데이터센터 착공 지연 위험과 인수 차입 증가($20.9B), 2026년 자사주 중단을 반영해 조금 낮춘다 — 모듈화·가격 인상은 이미 컨센서스 EPS에 들어 있다"
+ },
+ "overrides": {
+  "margin_base": {
+   "lr": 0.19
+  },
+  "s2c": 2.0,
+  "why": "장기 수렴 이익률 15%(기본) → 19%: GAAP 영업이익률이 2023~2025년 16~20%였고 FY2027 조정 EBIT 추정 20.9% — 15%는 자기 역사보다 낮다(근거 중간) · 매출/투하자본 0.779 → 2.0: 장부 투하자본 $41.1B 중 영업권·무형이 $32.6B로 인수 가격을 반영할 뿐이다. 유기적 증분은 CAPEX가 매출의 약 3%(TTM $1.11B)이고 감가상각이 $0.5B 수준이라 증분 회전율이 훨씬 높다. 추가 소형 인수를 감안해 2.0을 쓴다(근거 중간)"
+ },
+ "scenario_probs_why": "조정 없음 — 계산 확률을 쓴다",
+ "weakest": "FY2027 EPS $16.47(+20%) 컨센서스는 전기 부문 백로그 $20B의 순조로운 출하, 1월 가격 인상 정착, 대형 변압기 신공장의 무난한 램프, Boyd $2.7B를 함께 가정한다 — 선거 뒤 착공 지연으로 2027년 상반기 데이터센터 주문이 비면 배수가 먼저 깎인다",
+ "pq": {
+  "none": "제품이 수만 개 품번이라 회사 ASP·출하량 공시가 없다 — 업종 PPI 대용으로 잰다"
+ },
+ "sync": {
+  "why": "Eaton 판매가는 배전반·변압기 가격 흐름을, 원가는 구리·강판을 따른다",
+  "indicators": [
+   {
+    "label": "미국 개폐기·배전반 PPI",
+    "source": "ppi",
+    "input": "switchgear",
+    "country": "us",
+    "segment": "Electrical Americas",
+    "why": "배전반 판매가(업종 대용)"
+   },
+   {
+    "label": "미국 변압기 PPI",
+    "source": "ppi",
+    "input": "transformer",
+    "country": "us",
+    "segment": "Electrical Americas",
+    "why": "변압기 판매가(업종 대용)"
+   },
+   {
+    "label": "미국 구리 PPI",
+    "source": "ppi",
+    "input": "copper",
+    "country": "us",
+    "segment": "Electrical Global",
+    "why": "도체·냉각판 원가"
+   }
+  ]
+ },
+ "pricing": [
+  {
+   "business": "북미 배전·변압기·UPS",
+   "segment": "Electrical Americas",
+   "index": "ppi:switchgear",
+   "company": {
+    "yoy": null,
+    "basis": "가격 기여 수치 미공시 — 1월 2일 일괄 인상 발표(회사)"
+   }
+  },
+  {
+   "business": "글로벌 배전·액체 냉각",
+   "segment": "Electrical Global",
+   "index": "ppi:switchgear",
+   "company": {
+    "yoy": null,
+    "basis": "가격 기여 수치 미공시"
+   }
+  }
+ ],
+ "ladder": {
+  "exit": {
+   "pe": 22,
+   "net_margin": 0.165,
+   "opm": 0.21,
+   "basis": "출구 Fwd P/E 22배는 지금 19.5배와 지난 4개 분기말 23~29배 사이. 순이익률 16.5%는 FY2027 컨센서스(EPS $16.47 × 3.896억 주 ÷ 매출 $37.85B 약 17%)에서 조금 낮춤, 영업이익률 21%는 FY2027 조정 EBIT 추정 20.9%"
+  },
+  "refs": [
+   {
+    "label": "FY2027 EPS 컨센서스($)",
+    "value": 16.47
+   },
+   {
+    "label": "FY2028 EPS 컨센서스($)",
+    "value": 18.32
+   },
+   {
+    "label": "FY2027 매출 컨센서스($B)",
+    "value": 37.85
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "시총 약 $249B — 출구 22배면 EPS 약 $29가 필요하다(FY2028 컨센서스 $18.32의 1.6배). 매출 약 $68B와 순이익률 16.5%",
+    "outlook": "회사 목표(조정 EPS 연 12% 초과)를 2026년 $13.75에서 이어 가면 2033년 무렵 — 데이터센터 투자 사이클이 꺾이지 않아야 한다"
+   }
+  },
+  "summary": "2배는 EPS가 연 12~15%로 7년 가까이 커져야 닿는 조건부 경로다. 시가총액이 $100B를 넘어 3배 이상 단계는 두지 않는다"
+ },
+ "social": {
+  "none": "Quantral 7일 점수 68(Moderate)·24시간 언급 없음 — 글 단위 반응은 이번 회차에 읽지 않았다(언급 적음)"
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "FY2026 가이던스를 세 번 올렸는데 Fwd P/E는 19.5배로 지난 4개 분기말 23~29배 아래다 — 데이터센터 전력 체인을 다 가진 회사가 동종 평균값에 있다",
+    "evidence": [
+     "3Q 매출 +28%·세그먼트 이익률 25.3%",
+     "전기 부문 백로그 $20B 초과(+46%)",
+     "Fwd 1Y P/E 19.5배(4개 분기말 23.3~28.8배)"
+    ],
+    "falsifier": "2월 2027 가이던스 EPS가 $16.47 미달"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "모듈 안 변압기·스위치기어·UPS를 직접 만들고 Fibrebond로 모듈까지 만든다 — 현장 인력 부족이 공장 생산을 앞당길수록 Eaton 몫이 커진다",
+    "evidence": [
+     "미주 모듈형 매출 2026 $1B",
+     "Fibrebond 첫해 $375M → $600M",
+     "SemiAnalysis: 일체형 모듈 MEP 현장 작업 −63%(추정)"
+    ],
+    "falsifier": "모듈형 성장이 데이터센터 전사 성장보다 느림"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "이익은 오르지만 배수는 동종 중앙(약 20배)과 비슷하다 — 2027 가이던스와 착공 흐름을 봐야 한다",
+    "evidence": [
+     "동종 6곳 Fwd P/E 중앙 약 20.3배",
+     "FY2027 EPS 컨센서스 +20%",
+     "4Q 가이던스 EPS $4.10 = 컨센서스"
+    ],
+    "falsifier": "1Q27 데이터센터 수주 두 자릿수 성장 유지"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "$14B 인수로 장기차입이 $9.9B에서 $18.5B로 늘었고 영업권·무형이 $32.6B다 — 자사주도 멈췄다",
+    "evidence": [
+     "장기차입 $18.5B(2026-09)",
+     "영업권 $20.3B·무형 $12.3B",
+     "2026 자사주 $0"
+    ],
+    "falsifier": "2027년 말 순차입/EBITDA 2배 아래"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "데이터센터와 상업 항공이 매출의 3분의 1이고 AI 투자 사이클이 꺾이면 전력 장비 주문이 먼저 빈다",
+    "evidence": [
+     "11/4~5 이틀 −16.6%",
+     "8월 고점 대비 −33%",
+     "발표 프로젝트 366GW는 착공이 아니다"
+    ],
+    "falsifier": "하이퍼스케일러 2027 CAPEX 가이던스 상향"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "가이던스는 세 번 올랐고 배수만 내려왔다."
+     },
+     {
+      "seat": "Buy",
+      "text": "인력 부족은 공장 생산을 앞당기고, 모듈 안 장비를 다 만드는 회사가 이긴다."
+     },
+     {
+      "seat": "Neutral",
+      "text": "동종과 비교하면 싸지 않다. 2월 가이던스가 먼저다."
+     },
+     {
+      "seat": "Sell",
+      "text": "인수로 키운 몸집이라 차입 부담을 같이 봐야 한다."
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "사이클 고점의 장비주는 주문이 먼저 꺾인다."
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "23~29배는 AI 과열 구간 값이다. 비교는 동종 중앙 약 20배여야 하고 거기서는 할인이 거의 없다."
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "데이터센터 외에도 유틸리티 수주 약 +20%, 기계 OEM +55%, 주거 +25% — 수요가 넓어지고 있다."
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "3Q 잉여현금흐름 $1.03B, 회사는 대형 인수를 멈춘다고 했다 — 차입은 줄어드는 쪽이다."
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "SemiAnalysis는 Eaton을 지목하지 않았다. 모듈 시장이 커져도 조립업체와 경쟁사가 함께 들어온다."
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "매출총이익률은 38.3%에서 34.7%로 내려갔다 — 인수 믹스와 증설 비용이 남아 있다."
+     },
+     {
+      "seat": "Neutral",
+      "to": "Strong Sell",
+      "text": "백로그 $20B는 약 9개월 매출이라 2027년 상반기 주문이 비어도 출하는 이어진다."
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "동종 대비 할인이 작다는 점을 받아들여 한 단계 낮춘다.",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "2월 가이던스 전에는 배수가 돌아올 계기가 없다 — 중립.",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Neutral",
+      "text": "자기 범위 바닥이지만 동종과 비슷하다 — 중립 유지.",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Sell",
+      "text": "현금흐름이 차입을 줄일 수 있다는 점은 인정 — 중립으로 옮긴다.",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "백로그 9개월은 인정하지만 사이클 위험은 남는다.",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Neutral",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "살아남은 반박은 '이익은 오르는데 배수만 내려왔다'와 '발표 프로젝트는 착공이 아니다'이다. 규칙 등급 Sell은 약세 확률 56%(이번 회차는 컨센서스 범위 자료가 없어 성장 분포를 넓게 잡았다)와 DCF −45%(WACC 10%)에서 나왔다. 기본 시나리오 $303은 지금보다 5% 낮을 뿐이고 배수는 자기 4개 분기말 범위 아래·동종 중앙과 비슷하다 — 할인도 과열도 아니라 2월 2027 가이던스 전에는 한쪽으로 기울 근거가 약해 한 칸 올린 Neutral로 조율한다.",
+   "dissent": "Strong Sell 쪽 — AI 투자 사이클이 꺾이면 전력 장비 주문이 먼저 빈다"
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "매출 경로 FY2026→FY2028 연 약 12%로 5년 2배(연 14.9%)에 조금 못 미친다. 회사 목표도 유기적 연 6~9%라 큰 회사의 성장 여지는 넓지만 빠르지 않다",
+    "evidence": "3Q26 어닝콜(2026-11-03)"
+   },
+   "moat_returns": {
+    "verdict": "unknown",
+    "why": "수직 통합 해자와 Electrical Americas 이익률 29.9%는 강하지만, $14B 인수 영업권 때문에 영업권 포함 ROIC 10.9%는 자본비용을 크게 넘지 못한다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+   },
+   "reinvestment": {
+    "verdict": "unknown",
+    "why": "CAPEX는 매출의 약 3%로 가볍고 성장 자본 대부분이 인수(Boyd·Fibrebond 등)로 나갔다 — Fibrebond는 첫해 매출 $375M→$600M로 기대를 넘었지만 Boyd 수익률은 검증 전",
+    "evidence": "3Q26 어닝콜(2026-11-03)"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "CEO가 25개 증설·인수 통합을 실행하며 가이던스를 세 번 올렸고, 주가 급락 뒤 최근 30일 내부자 4명이 약 $0.82M를 샀다(Quantral 집계, Form 4 원문 미대조)",
+    "evidence": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551182&type=4 · 3Q26 실적 8-K"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "AI 데이터센터의 전력 밀도 상승과 현장 인력 부족이 배전·냉각 설비의 공장 생산(모듈화)과 직류 배전 전환을 앞당기는 한가운데 있다",
+    "evidence": "3Q26 어닝콜(2026-11-03) · SemiAnalysis(2026-12-12)"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "Fwd 19.5배는 자기 범위보다 낮지만 동종 중앙과 비슷해 큰 오판으로 보기 어렵다 — 5년 2배도 EPS 연 15% 성장이 필요하다",
+    "evidence": "필요 EPS 계산 — 동종 6곳 Fwd P/E 중앙 약 20.3배"
+   }
+  },
+  "dissent": {
+   "view": "runway",
+   "why": "시가총액 $124B 회사라 데이터센터가 잘 돼도 전사 성장률은 10%대 초반 — 큰 배수의 여지는 작다"
+  },
+  "hold": {
+   "kpis": [
+    "Electrical Americas 수주·B/B",
+    "전기 부문 백로그",
+    "Electrical Americas 세그먼트 이익률"
+   ],
+   "rule": "가격만 빠지고 세 지표가 살아 있으면 투자 논리는 유지 — 지표·점검 틀이며 매매 지시가 아니다"
+  }
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "1551182",
+  "as_of": "2026-12-12",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-03-13",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000119312526105117/etn-20260312.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000007/etn-20251231.htm"
+  },
+  "form4_12m": {
+   "filings": 55,
+   "read": 40,
+   "buy_n": 9,
+   "buy_usd": 1302839,
+   "sell_n": 7,
+   "sell_usd": 18414513,
+   "sell_planned_n": 0
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익은 올랐고 배수만 깎였다",
+    "claim": "8월 고점 뒤 주가는 −33%인데 FY2026 EPS 가이던스는 세 번째로 올랐다",
+    "evidence": "FY2026 조정 EPS 가이던스 중간 $13.50 → $13.75, Fwd 1Y P/E 28.8배(6월 말) → 19.5배(12/11)",
+    "variant": "시장은 AI 투자 고점과 선거 뒤 착공 지연을 할인했다 — 이익 경로는 아직 꺾이지 않았다",
+    "proof": "4Q 조정 EPS $4.05~4.15 달성과 2월 2027 가이던스",
+    "source": "실적 8-K(2026-11-03)"
+   },
+   {
+    "title": "공장 증설이 백로그를 매출로 바꾸는 속도",
+    "claim": "매출 +22% 동안 Electrical Americas 백로그 +33% — 수요가 생산능력보다 앞서 있다",
+    "evidence": "25개 증설 중 18개 완료, 대형 3상 변압기 공장 2027 상반기, 전기 부문 백로그 $20B 초과",
+    "variant": "시장은 주문 둔화를 걱정하지만 지금 병목은 수요가 아니라 Eaton의 공장이다",
+    "proof": "1H27 출하 증가율과 Electrical Americas 이익률 30% 이상",
+    "source": "3Q26 어닝콜(2026-11-03)"
+   },
+   {
+    "title": "모듈화가 Eaton 몫을 키우는지",
+    "claim": "현장 전기 인력 부족이 배전·냉각 설비의 공장 조립을 앞당긴다 — Eaton은 모듈 안 장비와 모듈 자체를 다 만든다",
+    "evidence": "미주 모듈형 매출 2026 $1B, Fibrebond $375M → $600M. SemiAnalysis 추정: 일체형 모듈 비중 2026 6% → 2028 19%",
+    "variant": "SemiAnalysis는 시공사를 지목했지만, 공장 제작 비중이 커질수록 핵심 장비를 직접 만드는 쪽에 부가가치가 옮겨 간다",
+    "proof": "2027년 모듈형 매출 성장률 공시와 Fibrebond 증설 일정",
+    "source": "3Q26 어닝콜(2026-11-03) · SemiAnalysis(2026-12-12)"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-02-03",
+    "status": "완료",
+    "kind": "생성",
+    "event": "4Q25 실적·2026 가이던스 제시",
+    "reaction": "미확인"
+   },
+   {
+    "date": "2026-07-31",
+    "status": "완료",
+    "kind": "확인",
+    "event": "2Q26 가이던스 두 번째 상향",
+    "reaction": "+7.3%"
+   },
+   {
+    "date": "2026-08-12",
+    "status": "완료",
+    "kind": "확인",
+    "event": "52주 고가 $478",
+    "reaction": "고점"
+   },
+   {
+    "date": "2026-11-03",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q26 실적 — 가이던스 세 번째 상향·COL Group 인수 합의",
+    "reaction": "+7.0%"
+   },
+   {
+    "date": "2026-11-04",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "중간선거 직후 이틀 급락(데이터센터 규제 우려 — 정황, 원인 미확인)",
+    "reaction": "이틀 −16.6%"
+   },
+   {
+    "date": "2027-02(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적과 2027 가이던스",
+    "check": "2027 조정 EPS 가이던스 중간 $16.5 이상, 데이터센터 수주 두 자릿수",
+    "then": "충족이면 기본~강세, 미달이면 약세"
+   },
+   {
+    "date": "2027-01~02(예상)",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "하이퍼스케일러 2027 CAPEX 가이던스",
+    "check": "전년 대비 증가 유지",
+    "then": "전력 장비 수주 환경 유지"
+   }
+  ],
+  "trade": {
+   "watch": "11월 20일 종가 $311 근처는 선거 뒤 규제 공포가 가장 깊게 반영된 자리다",
+   "confirm": "2월 2027 가이던스가 컨센서스 이상이고 데이터센터 수주 두 자릿수 유지",
+   "invalid": "2027 가이던스 EPS $15.6 아래(컨센서스 −5%) 또는 Electrical Americas B/B 1.0 미만",
+   "trim": "목표주가 근처에서는 배수 정상화가 상당 부분 반영된다",
+   "style": "실적일·정책 뉴스일 하루 변동이 5~10%다 — 발표 직후 추격은 경계"
+  }
+ },
+ "leaders": {
+  "as_of": "2026-12-12",
+  "summary": "Paulo Ruiz가 CEO로 3Q26 콜을 이끌며 인수 $14B와 25개 증설을 실행했다. 최근 12개월 Form 4는 장내 매수 9건 $1.3M·매도 7건 $18.4M(사전 계획 0건)이고, 주가 급락 뒤 30일 동안 내부자 매수가 1년 중 가장 많았다. 경력·이사회 연결은 이번 회차에 위임장 원문을 대조하지 못해 미확인으로 둔다.",
+  "people": [
+   {
+    "name": "Paulo Ruiz",
+    "role": "CEO",
+    "since": "미확인",
+    "profile": "3Q26 콜에서 전략·인수·증설 질문에 답한 최고경영자 — 경력은 위임장(2026-03-13) 원문 미대조로 미확인",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551182&type=DEF+14A"
+   },
+   {
+    "name": "Dave Foster",
+    "role": "미확인(콜에서 가격·계획 답변)",
+    "since": "미확인",
+    "profile": "3Q26 콜에서 가격 협상·2027 계획 수립 일정을 설명 — 직책은 원문 미대조",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "3Q26 어닝콜(2026-11-03)"
+   }
+  ],
+  "value": [
+   {
+    "network": "정계",
+    "link": "하원 로비 공시 — 2026년 1~3분기 $0.40M·$0.58M·$0.40M(예산·에너지·국방·무역 이슈)",
+    "strength": 4,
+    "exposure": "미확인",
+    "basis": "하원 LD 분기 집계 — 연결이 닿는 매출은 산정하지 않음",
+    "evidence": "하원 로비 공시(LD-2) 집계"
+   }
+  ]
+ },
+ "sbc_note": "SEC XBRL에 주식보상 태그가 없어 추정 — 동종 nVent 0.71%, 대형 산업재 통상 0.3~0.6%"
+}

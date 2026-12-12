@@ -1,0 +1,107 @@
+auto: true
+id: co-eaton
+name: Eaton
+ticker: ETN
+unit: B$
+unit_usd: 1000000000.0
+industry: electrical_equipment
+region_mix:
+  US: 0.68
+  EU: 0.17
+  APAC: 0.15
+tax: 0.19
+horizon: 10
+as_of: '2026-12-12'
+market:
+  date: '2026-12-12'
+  price: 320.37
+  shares: 0.3895
+  net_debt: 20.104
+  source: 가격 = 2026-12-11 종가 $320.37(Finnhub·Easyconomics 시세 일치) · 주식 수 388.5M주(3Q26
+    10-Q 표지, SEC XBRL dei) · 현금 = 현금 $528M + 단기투자 $290M(3Q26 10-Q, SEC XBRL) · 차입
+    = 단기차입(CP) $1,594M + 유동성 장기차입 $710M + 장기차입 $17,802M + 비유동 운용리스 $816M(3Q26 10-Q·Fiscal.ai
+    표준화 재무상태표 2026-09-30). 유동 운용리스(약 $0.15B)는 넣지 않았다
+rev0: 34.15
+ic0: 41.08
+scenarios:
+  base:
+    prob: 0.15
+    growth:
+      start: 0.1083
+      end: 0.035
+      decay: 0.9
+    margin:
+      m0: 0.193
+      target: 0.21
+      year_target: 3
+      lr: 0.19
+      lam: 0.35
+      anchors:
+      - 0.2037
+      - 0.21
+    s2c: 2.0
+  bull:
+    prob: 0.35
+    growth:
+      start: 0.1517
+      end: 0.04
+      decay: 0.9
+    margin:
+      m0: 0.193
+      target: 0.23
+      year_target: 3
+      lr: 0.19
+      lam: 0.25
+      anchors:
+      - 0.2037
+      - 0.21
+    s2c: 2.3
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.065
+      end: 0.030000000000000002
+      decay: 0.8
+    margin:
+      m0: 0.193
+      target: 0.19
+      year_target: 3
+      lr: 0.19
+      lam: 0.5
+      anchors:
+      - 0.2037
+      - 0.21
+    s2c: 1.7
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 34.15
+  growth: 컨센서스 1년차 10.8%, 2년차 12.5%
+  margin: 1~2년차 컨센서스 20.4%, 21.0% 고정 → 목표 21%(3년차, 덮어쓰기) → 장기 수렴 19%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.779 → 덮어쓰기 2.0
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.15, ''bull'': 0.35} — 다음 해 매출 성장 분포로 계산
+    — 약세 +8.7% 아래·강세 +13.0% 위 확률. 내부 관점(컨센서스 +10.8%, σ 7.7%: 추정 범위 없음 — 5% + 0.25
+    × |성장률|) 70% + 외부 관점(같은 규모 100~500억$ 실제 1년 성장, 중앙값 +3.4%) 30%'
+  overrides: '장기 수렴 이익률 15%(기본) → 19%: GAAP 영업이익률이 2023~2025년 16~20%였고 FY2027 조정 EBIT
+    추정 20.9% — 15%는 자기 역사보다 낮다(근거 중간) · 매출/투하자본 0.779 → 2.0: 장부 투하자본 $41.1B 중 영업권·무형이
+    $32.6B로 인수 가격을 반영할 뿐이다. 유기적 증분은 CAPEX가 매출의 약 3%(TTM $1.11B)이고 감가상각이 $0.5B 수준이라
+    증분 회전율이 훨씬 높다. 추가 소형 인수를 감안해 2.0을 쓴다(근거 중간)'
+  shares: '완전 희석 = 기본 0.3885(2026-09-30) + 옵션·RSU·워런트·전환 0.0010 — 3Q26 10-Q: 희석 가중
+    389.6M주 − 기본 388.6M주 = 약 1.0M주(옵션·RSU). 옵션 '
+notes:
+- 자동 생성(build_drivers) 2026-12-12 — 데이터 묶음 2026-12-12
+- '어닝콜 위험: 대형 3상 변압기 신공장(2027 상반기 가동) 초기 비효율'
+- '어닝콜 위험: 원자재 상승과 가격 전가 시차 — 3Q 가격·원가 차이는 플러스로 전환'
+- '어닝콜 위험: 항공 특정 공급사 차질'
+evidence:
+- 3Q26 10-Q(SEC, 2026-11-03) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001551182&type=10-Q
+- 3Q26 실적 발표·어닝콜(2026-11-03)
+- SEC XBRL companyfacts CIK 1551182
+- Fiscal.ai Forward 추정 스냅숏 2026-11-24
+- Easyconomics(yfinance) 회사 개요 2026-12-11
+- SemiAnalysis 'Is the US Running Out of People to Build Datacenters?'(2026-12-12,
+  유료 — 마스터 제공 정리본만)
