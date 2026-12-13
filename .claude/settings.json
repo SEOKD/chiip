@@ -31,6 +31,16 @@
         ]
       },
       {
+        "matcher": "mcp__4056a804-908b-4b7a-b720-ace3a2bcabc9__.*|mcp__easyconomics__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/connector_budget.py\" pre",
+            "timeout": 10
+          }
+        ]
+      },
+      {
         "matcher": "Bash|PowerShell",
         "hooks": [
           {
@@ -77,6 +87,11 @@
           {
             "type": "command",
             "command": "py -3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/connector_watch.py\" post",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "py -3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/connector_budget.py\" post",
             "timeout": 10
           }
         ]

@@ -14,6 +14,8 @@
 
 ## 지시문
 
+**데이터 채널 다변화(2026-12-13 마스터 지시 "Fiscal.ai와 TradingView, Easyconomics는 호출에 제한이 있으니까 다양한 채널을 참조할 수 있도록", ADR-052):** Fiscal.ai·Easyconomics·TradingView를 부르기 전에 `py scripts/fiscal/source_router.py plan <항목> [시장]`으로 순서를 본다(항목: price_quote·ohlcv·fundamentals_line·financial_statements·estimates·surprise·ratings_targets·multiples_now·multiples_history·transcripts·earnings_calendar·profile_peers·segments_kpi·screener·news, `config/channel_map.yaml`). 미국 동종 비교·사전 업사이드·알파 재료는 `py radar/fund_free.py <티커> [--fund-line]`(Finnhub·FMP 무료 키, Fiscal 한도를 쓰지 않는다), 미국 재무는 SEC XBRL, 실적 일정은 `fund_free.py --calendar`. Fiscal은 리포트 대상의 추정·의견·지금 배수(속도선 안일 때)와 대체 없는 항목(과거 배수·추정 변경 이력·어닝콜 전문·세그먼트)에 쓴다. 훅(`.claude/hooks/connector_budget.py`)이 같은 호출을 공용 캐시 파일로 돌려보내거나 속도·한도로 거부하면 그 안내대로 대체 채널을 쓴다 — 되풀이하지 않는다. 사용량 `source_router.py budget`.
+
 **커넥터 사전 점검(맨 먼저, 2026-11-29 마스터 지시 — Fiscal.ai가 끊긴 채 Analysis 12·18시가 0건으로 지나감):** `mcp__ccd_connectors__session_connectors_status`로 Fiscal.ai·TradingView·Easyconomics 상태를 본다. `failed`면 `mcp__ccd_connectors__reconnect_session_connector`로 다시 붙이고 다음 턴에 상태를 다시 본다. `needs_auth`이거나 목록에 아예 없으면 고칠 수 없는 장애다 — 곧바로 `py radar/self_heal.py --report fiscal "needs_auth: 커넥터 목록에 없음 — <회차>"`(개인 텔레그램 즉시 1통, 하루 한 번)를 남기고, 그 커넥터가 꼭 필요한 일만 미루고 나머지(시세·자료 수집)는 그대로 한다.
 
 **노션 자료 참조(필수, 마스터 지시 2026-11-01):** `docs/channels/notion.md` '노션 자료실'대로 한다. 판단 건의 종목마다 `--need`를 돌려 이미 있는 요지를 읽는다. 5분 주기를 지키기 위해 색인 갱신과 새 요지 작성은 하지 않는다.

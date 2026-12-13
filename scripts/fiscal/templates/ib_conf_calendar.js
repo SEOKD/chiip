@@ -1,4 +1,5 @@
 async () => {
+  // nocache — 폴링 본보기: 공용 캐시(.claude/hooks/connector_budget.py)를 건너뛴다(같은 코드라도 새 결과가 필요, ADR-052)
   // IB 콘퍼런스 일정(마스터 지시 2026-12-04 "모든 IB Conference를 팔로업하라 … 어떤 IB Conference가 이뤄지고 있는지 해당 Conference의 스케줄").
   // `py radar/ib_conf.py --cal-code`가 시작·끝 날짜와 주최 정규식을 채운다. 출력 → 파일 → `py radar/ib_conf.py --cal-put <파일>`.
   // Fiscal.ai events_calendar(eventType=conference) — 전 세계 상장사. IB 주최 여부는 ib_conf.py가 제목으로 가른다.

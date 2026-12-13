@@ -1,0 +1,113 @@
+# 데이터 채널 지도·한도 예산 — 마스터 지시 2026-12-13 "Fiscal.ai와 TradingView, Easyconomics는 호출에 제한이 있으니까 다양한 채널을 참조할 수 있도록 구상하라" (ADR-052)
+# 읽는 곳: .claude/hooks/connector_budget.py(Fiscal·Easyconomics 장부·캐시·속도), scripts/fiscal/source_router.py plan(항목별 순서), radar/fund_free.py
+# 원칙: ① 한도 없는 무료 원천(SEC·거래소·회사 IR·키 API) → ② 한도 MCP는 남은 예산 비율 큰 쪽 → ③ Fiscal.ai는 대체가 없는 항목에 남긴다.
+# 2026-12-01~13 실측(세션 기록): Fiscal execute_code 1,594회·주간 10,000건 두 번 소진(12/5 07:07·12/12 18:11 KST, 3.9·4.4일)·일 3,000건 두 번,
+#   기능별 몫(정적 추정) Analysis 39%·Pulse 34%·Valuation Queue 13%·Portfolio 6% · Easyconomics 1,981회(6시간 안 같은 호출 14%, company_profile 628회),
+#   하루 약 500회 한도(12/5 520회) · TradingView 700회·한도 응답 149회(예산은 config/tv_budget.yaml).
+
+budgets:
+  fiscal:
+    weekly: 10000          # 개인 요금제 — 응답 원문 "10,000 requests per week, reset at Monday 00:00 UTC"
+    daily: 3000            # "3,000 requests per day, reset at midnight UTC"
+    calib: 1.3             # 정적 추정 → 실제 요청 배율(12/1~13 추정 15,809 vs 실제 약 2만). 한도 응답을 받으면 훅이 그때 추정치로 다시 맞춘다
+    share:                 # 주간 예산 몫(예약 작업 이름 앞부분) — 전체가 속도선 아래면 몫을 넘어도 막지 않는다(빌려 쓴다)
+      chiip-tenbagger-report: 0.40
+      chiip-pulse: 0.28
+      chiip-valuation-queue: 0.12
+      chiip-portfolio: 0.07
+      other: 0.13
+    deny_over: 1.25        # 전체 사용이 속도선(남은 예산 ÷ 남은 일수 누적)의 이 배를 넘고 그 작업도 제 몫 속도를 넘으면 막는다(사람 세션은 막지 않는다)
+  easyconomics:
+    daily: 480             # 관측 차단점 약 500회(12/5) 아래
+    deny_over: 1.0         # 하루 480회를 넘으면 사람 세션 외에는 막는다
+
+# 공용 응답 캐시(분) — 같은 도구·같은 인자는 이 시간 안에 다시 부르지 않고 radar/state/connector_cache/ 파일을 읽는다(TradingView tv_cache와 같은 방식)
+# Fiscal execute_code는 코드 본문이 같을 때만. 폴링 본보기(전문 게재·실적 일정 확인)는 코드에 'nocache'를 넣어 캐시를 건너뛴다
+cache_ttl_min:
+  fiscal:
+    execute_code: 120
+  easyconomics:
+    company_profile: 360
+    company_peers: 1440
+    company_financials_summary: 720
+    company_financial_statements: 720
+    company_ratios: 360
+    company_price_history: 360
+    company_ir_events: 180
+    company_ir_transcript: 1440
+    earnings_call_transcript: 1440
+    earnings_summary: 360
+    earnings_summary_dates: 360
+    screener_scan: 120
+    screener_filters: 1440
+    etf_list: 120
+    default: 60
+
+# 항목별 채널 순서 — kind: free(한도 없음·키 없음) · key(무료 키 API, 하루 상한은 radar/market_data.py가 지킨다) · mcp(한도 있음)
+# reserve: Fiscal.ai만 줄 수 있어 예산을 남겨 둘 항목
+# fiscal_first: 리포트 대상 종목의 핵심 숫자 — Fiscal.ai가 속도선 안이면 맨 앞(2026-11-01 "Fiscal.ai 1순위" 지시 유지), 넘으면 지도 순서(무료 먼저)
+items:
+  price_quote:
+    name: 시세(현재가)
+    order: [{key: market_data, cmd: "py radar/market_data.py quote <심볼…>"}, {mcp: tradingview, cmd: mcp-tv-get-symbol-data}, {mcp: easyconomics, cmd: company_profile}]
+  ohlcv:
+    name: 일봉
+    order: [{key: market_data, cmd: "py radar/market_data.py history <심볼> [일수]"}, {mcp: tradingview, cmd: mcp-tv-get-ohlcv}, {mcp: easyconomics, cmd: company_price_history}, {mcp: fiscal, cmd: prices.js}]
+  fundamentals_line:
+    name: 펀더멘털 한 줄(시총·EV/매출·TTM 매출·성장·영업이익률·선행 P/E·목표가·서프라이즈) — 동종 비교·사전 업사이드·알파 재료
+    markets: [us]
+    order: [{key: fund_free, cmd: "py radar/fund_free.py <티커> [--fund-line]"}, {mcp: easyconomics, cmd: company_profile}, {mcp: fiscal, cmd: fundamentals.js}]
+  financial_statements:
+    name: 재무제표(분기·연간)
+    order: [{free: sec_xbrl, markets: [us], cmd: "py radar/markets/sec_xbrl.py --ticker <티커>"}, {key: fund_free, markets: [us], cmd: "py radar/fund_free.py <티커>(FMP 열리는 대형주만 분기 손익)"},
+            {free: edinet, markets: [jp], cmd: radar/markets/edinet.py}, {mcp: fiscal, cmd: quarters.js}, {mcp: easyconomics, cmd: company_financial_statements}, {mcp: tradingview, cmd: mcp-tv-get-symbol-data}]
+  estimates:
+    name: 컨센서스 추정(분기·연간 EPS·매출)
+    fiscal_first: true
+    order: [{key: fund_free, markets: [us], cmd: "py radar/fund_free.py <티커>(연간 추정은 FMP 열리는 종목, 다음 분기 EPS·매출은 Finnhub 실적 일정)"},
+            {key: alphavantage, markets: [us], cmd: "py radar/alphavantage.py --about <티커>(하루 25회)"}, {mcp: easyconomics, cmd: earnings_summary_dates·company_profile},
+            {mcp: fiscal, cmd: company_estimates(consensus.js)}, {free: tradingview_jp, markets: [jp], cmd: radar/jp_consensus.py}]
+  surprise:
+    name: 지난 4개 분기 EPS 실적 vs 추정
+    fiscal_first: true
+    order: [{key: fund_free, markets: [us], cmd: "py radar/fund_free.py <티커>(Finnhub stock/earnings)"}, {mcp: easyconomics, cmd: earnings_summary_dates}, {mcp: fiscal, cmd: surprise.js}]
+  ratings_targets:
+    name: 의견 분포·평균 목표가·IB 목표가 변경
+    fiscal_first: true
+    order: [{key: fund_free, markets: [us], cmd: "py radar/fund_free.py <티커>(의견 분포 Finnhub, 목표가 FMP 열리는 종목)"},
+            {free: ib_ledger, cmd: "knowledge/models/estimates/ib_actions.csv + scripts/valuation/v2/coverage_fetch.py(보도 제목)"},
+            {mcp: easyconomics, cmd: company_profile·analyst_rating_changes}, {mcp: tradingview, cmd: mcp-tv-get-symbol-data}, {mcp: fiscal, cmd: consensus.js}]
+  multiples_now:
+    name: 지금 배수(선행 P/E·EV/EBITDA·EV/매출)
+    fiscal_first: true
+    order: [{key: fund_free, markets: [us], cmd: "py radar/fund_free.py <티커>(Finnhub forwardPE·evEbitdaTTM·evRevenueTTM)"},
+            {mcp: tradingview, cmd: mcp-tv-get-symbol-data(price_earnings_forward 등)}, {mcp: fiscal, cmd: company_ratios(forward_multiples.js)}]
+  multiples_history:
+    name: 과거 선행 배수 레인지·EPS 추정 변경 이력
+    reserve: true
+    order: [{mcp: fiscal, cmd: forward_multiples.js·eps_history.js}]
+  transcripts:
+    name: 어닝콜·콘퍼런스콜 전문·Q&A
+    reserve: true
+    order: [{free: company_ir, cmd: "py scripts/tenbagger/call_source.py <id>(회사 IR ⓪ — 일본·대만·홍콩·한국 수집기)"}, {mcp: fiscal, cmd: company_ir_events_transcript},
+            {mcp: easyconomics, cmd: company_ir_transcript·earnings_call_transcript}, {mcp: tradingview, cmd: mcp-tv-get-documents→get-document-view},
+            {key: alphavantage, cmd: "py radar/alphavantage.py --transcript <티커> <YYYYQn>"}, {free: telegram_fundeasy, cmd: "call_source.py <id> --search(2차 요약)"}]
+  earnings_calendar:
+    name: 실적 발표 일정
+    order: [{key: fund_free_calendar, markets: [us], cmd: "py radar/fund_free.py --calendar <시작> <끝> [티커…](Finnhub, 한 번 호출로 미국 전체·EPS·매출 추정)"},
+            {key: alphavantage, markets: [us], cmd: "py radar/alphavantage.py --calendar"}, {free: sec_8k, markets: [us], cmd: "SEC 8-K 항목 2.02 수집기(radar/pollers/sec_earnings_all.py)"},
+            {free: exchange_disclosure, markets: [jp, kr, tw], cmd: "TDnet 미러·DART·MOPS 수집기"}, {mcp: easyconomics, cmd: earnings_calendar}, {mcp: fiscal, cmd: calendar.js}]
+  profile_peers:
+    name: 기업 개요·동종 목록
+    order: [{free: config, cmd: "config/company_lines.yaml·company_profiles.yaml·industry_peers.yaml"}, {key: fund_free, markets: [us], cmd: "radar/fund_free.py(Finnhub profile2 산업)"},
+            {mcp: easyconomics, cmd: company_profile·company_peers}, {mcp: fiscal, cmd: company_profile·company_peers}]
+  segments_kpi:
+    name: 세그먼트 매출·KPI
+    reserve: true
+    order: [{free: sec_xbrl, markets: [us], cmd: "10-Q·10-K 세그먼트 주석(SEC 원문)"}, {mcp: fiscal, cmd: company_segments_and_kpis}]
+  screener:
+    name: 시장 스크리너
+    order: [{free: universe, cmd: "knowledge/models/universe/global.csv + radar/fund_free.py(Finnhub) 개별 확인"}, {mcp: easyconomics, cmd: screener_scan}, {mcp: tradingview, cmd: mcp-tv-run-screener}, {mcp: fiscal, cmd: industry_comps.js}]
+  news:
+    name: 뉴스·보도자료
+    order: [{free: radar_inbox, cmd: "radar/inbox(RSS·회사 뉴스룸·공시 수집기)"}, {mcp: easyconomics, cmd: company_news·market_news}, {mcp: tradingview, cmd: mcp-tv-get-news}, {mcp: fiscal, cmd: news.js}]

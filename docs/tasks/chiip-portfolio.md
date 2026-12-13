@@ -10,6 +10,8 @@
 
 ## 지시문
 
+**데이터 채널 다변화(2026-12-13 마스터 지시 "Fiscal.ai와 TradingView, Easyconomics는 호출에 제한이 있으니까 다양한 채널을 참조할 수 있도록", ADR-052):** Fiscal.ai·Easyconomics·TradingView를 부르기 전에 `py scripts/fiscal/source_router.py plan <항목> [시장]`으로 순서를 본다(항목: price_quote·ohlcv·fundamentals_line·financial_statements·estimates·surprise·ratings_targets·multiples_now·multiples_history·transcripts·earnings_calendar·profile_peers·segments_kpi·screener·news, `config/channel_map.yaml`). 미국 동종 비교·사전 업사이드·알파 재료는 `py radar/fund_free.py <티커> [--fund-line]`(Finnhub·FMP 무료 키, Fiscal 한도를 쓰지 않는다), 미국 재무는 SEC XBRL, 실적 일정은 `fund_free.py --calendar`. Fiscal은 리포트 대상의 추정·의견·지금 배수(속도선 안일 때)와 대체 없는 항목(과거 배수·추정 변경 이력·어닝콜 전문·세그먼트)에 쓴다. 훅(`.claude/hooks/connector_budget.py`)이 같은 호출을 공용 캐시 파일로 돌려보내거나 속도·한도로 거부하면 그 안내대로 대체 채널을 쓴다 — 되풀이하지 않는다. 사용량 `source_router.py budget`.
+
 공개 텔레그램 채널(2026-11-01 마스터 지시): 보유 종목은 `py radar/pollers/tg_channels.py --about <이름 티커>`를 참조한다(`docs/channels/telegram.md`).
 
 **노션 자료 참조(필수, 마스터 지시 2026-11-01):** `docs/channels/notion.md` '노션 자료실'대로 한다. 그날 첫 회차에 색인을 갱신하고(Exclusive Source 페이지 `--sync` 포함), 새 자료가 있는 보유 종목은 요지를 쓴다. 새 자료 판정 때 `--need`로 요지와 게시글을 참조한다. 보유 종목 IB 의견은 '제목 기준, 미대조'보다 요지를 먼저 본다.

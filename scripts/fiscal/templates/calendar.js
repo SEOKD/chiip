@@ -1,4 +1,5 @@
 async () => {
+  // nocache — 폴링 본보기: 공용 캐시(.claude/hooks/connector_budget.py)를 건너뛴다(같은 코드라도 새 결과가 필요, ADR-052)
   // 실적 일정(과거·예정) — 감시 목록만. `py radar/markets/earnings_calendar.py --fiscal-code`가 __US__·__KEYS__·__START__·__END__를 채워 준다.
   // 미국은 티커 50개 묶음(ticker=, 식별자 50개 상한, 미국 거래소만 남김), 그 밖은 회사 키 묶음(companyKey=). 없는 키(코스닥 등)는 조용히 빠지지만 알 수 없는 거래소 접두어(XKOS_ 등)는 묶음 전체를 실패시키므로
   // 반으로 나눠 다시 묻고 끝내 없는 키는 missing으로 낸다. 출력 → 파일 → `py radar/markets/earnings_calendar.py --fiscal-put <파일>`

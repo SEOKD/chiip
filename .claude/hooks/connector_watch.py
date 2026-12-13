@@ -29,6 +29,21 @@ def fallback(ch):
         return ""
 
 
+def down_until(ch, resp, now):
+    """막힘 끝 시각(KST) — 2026-12-13(ADR-052): Fiscal 한도 응답은 초기화 시각이 정해져 있다. 전에는 1시간만 막아 주간 한도 뒤 사흘 동안 같은 호출이 되풀이됐다
+    (12/5~7 한도 응답 110회). 주간 'reset at Monday 00:00 UTC' → 다음 월요일 00:00 UTC, 일간 'reset at midnight UTC' → 다음 00:00 UTC, 분당 → 2분"""
+    utc = now.astimezone(timezone.utc)
+    if re.search(r"Weekly request limit", resp, re.I):
+        d = utc.date() + timedelta(days=7 - utc.weekday())
+        return datetime(d.year, d.month, d.day, tzinfo=timezone.utc).astimezone(KST) + timedelta(minutes=1)
+    if re.search(r"Daily request limit|reset at midnight UTC", resp, re.I):
+        d = utc.date() + timedelta(days=1)
+        return datetime(d.year, d.month, d.day, tzinfo=timezone.utc).astimezone(KST) + timedelta(minutes=1)
+    if re.search(r"requests per minute|per minute", resp, re.I):
+        return now + timedelta(minutes=2)
+    return now + timedelta(hours=DOWN_H[ch])
+
+
 def main(event):
     try:
         inp = json.load(sys.stdin)
@@ -54,10 +69,18 @@ def main(event):
         st = json.loads(f.read_text(encoding="utf-8"))
     except Exception:
         st = {}
-    st[ch] = (now + timedelta(hours=DOWN_H[ch])).isoformat(timespec="seconds")
+    until = down_until(ch, resp, now)
+    st[ch] = until.isoformat(timespec="seconds")
+    try:   # 막힘 사유 — connector_budget 훅은 한도(quota) 막힘만 호출 전에 거부한다(서버 오류·시간 초과는 다시 시도를 막지 않는다)
+        wf = ROOT / "radar" / "state" / "channel_down_why.json"
+        why = json.loads(wf.read_text(encoding="utf-8")) if wf.exists() else {}
+        why[ch] = "quota" if re.search(r"limit exceeded|rate.?limit|too many requests|quota|(?<![\w.])429(?![\w.])", resp, re.I) else "error"
+        wf.write_text(json.dumps(why, ensure_ascii=False), encoding="utf-8")
+    except Exception:
+        pass
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
-    msg = (f"[커넥터 막힘] {ch} 오류(한도·인증·서버) — {DOWN_H[ch]}시간 동안 막힘으로 기록했다(radar/state/channel_down.json). "
+    msg = (f"[커넥터 막힘] {ch} 오류(한도·인증·서버) — {until.strftime('%m-%d %H:%M')} KST까지 막힘으로 기록했다(radar/state/channel_down.json). "
            f"같은 호출을 되풀이하지 말고 대체 경로를 쓴다: {fallback(ch)} · 상태 확인 py radar/market_data.py --status")
     print(json.dumps({"hookSpecificOutput": {"hookEventName": "PostToolUseFailure" if failed else "PostToolUse", "additionalContext": msg}}, ensure_ascii=False))
 

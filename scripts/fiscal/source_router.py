@@ -6,9 +6,11 @@ Easyconomics는 하루 상한이나 호출 제한 응답이 있으면 그 시간
       py scripts/fiscal/source_router.py used easyconomics [횟수]
       py scripts/fiscal/source_router.py limited easyconomics   # 호출 제한 응답을 받았을 때
       py scripts/fiscal/source_router.py status
+      py scripts/fiscal/source_router.py plan <항목> [시장]   # 채널 지도(config/channel_map.yaml) 순서 + 지금 쓸 수 있는지(막힘·예산) — ADR-052
+      py scripts/fiscal/source_router.py budget               # Fiscal·Easyconomics·TradingView·키 API 오늘·이번 주 사용량
 """
 import sys
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -88,6 +90,75 @@ def limited(src, now=None):
     return until
 
 
+# ---------- 채널 지도(2026-12-13 마스터 지시 "Fiscal.ai와 TradingView, Easyconomics는 호출에 제한이 있으니까 다양한 채널을 참조할 수 있도록", ADR-052) ----------
+def channel_map():
+    return common.load_yaml("config/channel_map.yaml") or {}
+
+
+def mcp_state(ch, now=None):
+    """MCP 채널 상태 → (쓸 수 있나, 한 줄 설명)"""
+    now = now or common.now_kst()
+    down = common.load_state("channel_down", {}).get("tradingview" if ch == "tradingview" else ch)
+    why = common.load_state("channel_down_why", {}).get(ch, "")
+    if down and datetime.fromisoformat(down) > now and why != "error":
+        return False, f"막힘 {down[5:16].replace('T', ' ')}까지"
+    if ch == "tradingview":
+        tv = common.load_state("tv_budget", {})
+        bu = tv.get("blocked_until")
+        if bu and datetime.fromisoformat(bu) > now:
+            return False, f"한도 대기 {bu[5:16].replace('T', ' ')}까지"
+        lim = (common.load_yaml("config/tv_budget.yaml") or {}).get("daily_budget", 25)
+        return tv.get("used", 0) < lim, f"오늘 {tv.get('used', 0)}/{lim}건"
+    u = (common.load_state("connector_usage", {}) or {}).get(ch) or {}
+    b = ((channel_map().get("budgets") or {}).get(ch)) or {}
+    utc = now.astimezone(timezone.utc)
+    if ch == "fiscal":
+        wk = (utc.date() - timedelta(days=utc.weekday())).isoformat()
+        w = u.get("w_est", 0) if u.get("week") == wk else 0
+        d = u.get("d_est", 0) if u.get("day") == utc.date().isoformat() else 0
+        el = (utc - datetime(*map(int, wk.split("-")), tzinfo=timezone.utc)).total_seconds() / (7 * 86400)
+        line = b.get("weekly", 10000) * min(1.0, el + 1 / 7)
+        return w < line * b.get("deny_over", 1.25) and d < b.get("daily", 3000) * 0.95, f"이번 주 추정 {int(w)}/{b.get('weekly', 10000)}건(속도선 {int(line)}) · 오늘 {int(d)}/{b.get('daily', 3000)}"
+    d = u.get("d_calls", 0) if u.get("day") == utc.date().isoformat() else 0
+    return d < b.get("daily", 480), f"오늘 {d}/{b.get('daily', 480)}회"
+
+
+def key_state(name):
+    if name in ("fund_free", "fund_free_calendar"):
+        sys.path.insert(0, str(ROOT / "radar"))
+        import fund_free
+        return True, "FMP·Finnhub " + " · ".join(f"{k} {v}" for k, v in fund_free.status().items())
+    if name == "alphavantage":
+        sys.path.insert(0, str(ROOT / "radar"))
+        import alphavantage
+        st = alphavantage.budget()
+        return not st.get("limited") and st.get("calls", 0) < alphavantage.BUDGET, f"오늘 {st.get('calls', 0)}/{alphavantage.BUDGET}회"
+    if name == "market_data":
+        return True, "키 API 9곳 순서·하루 상한은 radar/market_data.py가 지킨다"
+    return True, ""
+
+
+def plan(item, market=None, now=None):
+    m = channel_map()
+    it = (m.get("items") or {}).get(item)
+    if not it:
+        raise SystemExit(f"항목 없음: {item} — {', '.join(m.get('items') or {})}")
+    out = []
+    for step in it.get("order") or []:
+        kind = next(k for k in ("free", "key", "mcp") if k in step)
+        name = step[kind]
+        mk = step.get("markets") or it.get("markets")
+        if market and mk and market not in mk:
+            continue
+        ok, note = (True, "한도 없음") if kind == "free" else key_state(name) if kind == "key" else mcp_state(name, now)
+        out.append({"kind": kind, "channel": name, "ok": ok, "note": note, "cmd": step.get("cmd", "")})
+    if it.get("fiscal_first"):   # 리포트 대상 핵심 숫자 — Fiscal이 속도선 안이면 맨 앞(2026-11-01 "Fiscal.ai 1순위" 유지)
+        fx = [x for x in out if x["channel"] == "fiscal" and x["ok"]]
+        out = fx + [x for x in out if x not in fx]
+    out = [x for x in out if x["ok"]] + [x for x in out if not x["ok"]]   # 쓸 수 있는 것 먼저(같은 상태 안에서는 지도 순서)
+    return {"item": item, "name": it.get("name"), "reserve": bool(it.get("reserve")), "order": out}
+
+
 def main(argv):
     sys.stdout.reconfigure(encoding="utf-8")
     cfg = config()
@@ -103,6 +174,19 @@ def main(argv):
         return 0
     if len(argv) >= 2 and argv[0] == "limited":
         print(f"[{argv[1]}] {limited(argv[1]):%m-%d %H:%M}까지 뒤로 보낸다")
+        return 0
+    if len(argv) >= 2 and argv[0] == "plan":
+        r = plan(argv[1], argv[2] if len(argv) > 2 else None)
+        print(f"[{r['name']}]" + (" · Fiscal.ai 예산을 남겨 둘 항목(대체 없음)" if r["reserve"] else ""))
+        for i, x in enumerate(r["order"], 1):
+            print(f"{i}. {'✔' if x['ok'] else '✖'} {x['channel']}({x['kind']}) — {x['note']} · {x['cmd']}")
+        return 0
+    if argv[:1] == ["budget"]:
+        for ch in ("fiscal", "easyconomics", "tradingview"):
+            ok, note = mcp_state(ch)
+            print(f"{ch}: {'사용 가능' if ok else '막힘·예산 소진'} · {note}")
+        for k in ("fund_free", "alphavantage"):
+            print(f"{k}: {key_state(k)[1]}")
         return 0
     if argv[:1] == ["status"]:
         st, now = common.load_state(STATE, {}), common.now_kst()

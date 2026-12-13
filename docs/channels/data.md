@@ -1,5 +1,6 @@
 # 데이터 원천 운영 규칙
 
+- **데이터 채널 다변화(2026-12-13 마스터 지시 "Fiscal.ai와 TradingView, Easyconomics는 호출에 제한이 있으니까 다양한 채널을 참조할 수 있도록", ADR-052):** Fiscal.ai·Easyconomics·TradingView를 부르기 전에 `py scripts/fiscal/source_router.py plan <항목> [시장]`으로 순서를 본다(항목: price_quote·ohlcv·fundamentals_line·financial_statements·estimates·surprise·ratings_targets·multiples_now·multiples_history·transcripts·earnings_calendar·profile_peers·segments_kpi·screener·news, `config/channel_map.yaml`). 미국 동종 비교·사전 업사이드·알파 재료는 `py radar/fund_free.py <티커> [--fund-line]`(Finnhub·FMP 무료 키, Fiscal 한도를 쓰지 않는다), 미국 재무는 SEC XBRL, 실적 일정은 `fund_free.py --calendar`. Fiscal은 리포트 대상의 추정·의견·지금 배수(속도선 안일 때)와 대체 없는 항목(과거 배수·추정 변경 이력·어닝콜 전문·세그먼트)에 쓴다. 훅(`.claude/hooks/connector_budget.py`)이 같은 호출을 공용 캐시 파일로 돌려보내거나 속도·한도로 거부하면 그 안내대로 대체 채널을 쓴다 — 되풀이하지 않는다. 사용량 `source_router.py budget`.
 - **데이터 추출 우선순위**(2026-11-01 마스터 지시 "Fiscal.ai를 1순위, Easyconomics와 Zacks를 2순위로. Easyconomics도 호출 제한이 있으니 같은 우선순위인 Zacks와 번갈아 쓰고, 2순위 채널끼리 서로 보완할 부분이 있으면 보완하는 구조도 만들어라", ADR-014, 아래 2026-10-30 '퇴역·호출 금지'보다 우선):
   - Fiscal.ai 칸이 비었을 때만 2순위를 부른다. 항목별 경로는 `config/data_sources.yaml`.
   - 두 채널이 모두 내는 항목(지난 분기 추정 매출·EPS, 의견 분포·목표가)은 `py scripts/fiscal/source_router.py next <항목>`이 회차마다 번갈아 고른다. Easyconomics를 부르면 `used easyconomics`, 호출 제한 응답을 받으면 `limited easyconomics`를 기록한다. 하루 상한은 `limits`(실제 한도 미확인, 보수적 값).
