@@ -37,7 +37,7 @@ MACRO = re.compile(r"Rates|\bFX\b|Macro|Economics? (Outlook|Indicators|Analyst)|
 def is_macro(name):
     return bool(MACRO.search(str(name or "").replace("_", " ")))
 MSG_MAX = 3800    # 텔레그램 한 통(4,096자) 안
-DAILY_MAX = 999   # 하루 상한 없음 — 올리는 즉시 전부(2026-12-05 마스터 지시). 전 이력: 11-23 10건 → 11-28 15건
+DAILY_MAX = 999   # 하루 상한 없음 — 올리는 즉시 전부(2026-12-05 마스터 지시, 2026-12-13 재확인 "새 PDF는 올라온 지 하루 안에 모두 — 한도 때문에 다음 날로 밀리면 안 된다"). 전 이력: 11-23 10건 → 11-28 15건
 
 
 def report_key(name):
@@ -226,6 +226,15 @@ def date_in_text(i, date):
     return any(re.search(x, t, re.I) for x in pats)
 
 
+def already_sent(picks, rows=None):
+    """이미 보낸 PDF(같은 id이거나 같은 파일 이름 열쇠)인가 — --send 직전 확인"""
+    st = common.load_state(STATE, {})
+    keys = set(st.get("sent_keys") or [])
+    import notion_library as NL
+    names = {r["id"]: r["name"] for r in (rows if rows is not None else NL.read())}
+    return [p["id"] for p in picks if report_key(names.get(p.get("id"), "")) in keys and report_key(names.get(p.get("id"), ""))]
+
+
 def done(ids, sent=False, rows=None):
     """본 자료 표시. 보낸 리포트는 이름 열쇠도 남겨 같은 PDF의 다른 사본까지 막는다"""
     st = common.load_state(STATE, {})
@@ -356,6 +365,9 @@ def main(argv):
     if argv[:1] == ["--send"]:
         picks = json.loads(Path(argv[1]).read_text(encoding="utf-8"))
         bad = check(picks)
+        dup = already_sent(picks)
+        if dup:   # 작업자와 Pulse 2-6이 같은 PDF를 동시에 잡아도 한 번만(2026-12-13 — 12-13 20:08 MU 1Q Preview 23초 간격 두 번)
+            raise SystemExit("IB Digest 중복 — 이미 보낸 리포트: " + ", ".join(dup) + " (보내지 않았다)")
         if left_today() < len(picks):
             bad.append(f"오늘 리포트 {DAILY_MAX}건 상한 도달 — 다음 날(2026-11-23 마스터 지시)")
         if bad:

@@ -56,9 +56,36 @@ def _alive():
         return False
 
 
-def todo(n=BATCH):
+BATCH_MAX = 20          # 새로 올린 PDF가 많을 때 한 번에 늘리는 상한
+FRESH_DAYS = 1          # '새 PDF' = 오늘·어제 올린 것(색인 날짜 기준) — 2026-12-13 마스터 지시 "올라온 지 하루 안에 모두 해설"
+
+
+def fresh(rows, today=None):
+    from datetime import date
+    t = today or common.now_kst().date()
+    cut = (t - timedelta(days=FRESH_DAYS)).isoformat()
+    return [r for r in rows if (r.get("added") or "")[:10] >= cut]
+
+
+def todo(n=None):
+    """새로 올린 것부터(F.candidates가 올린 날짜 최신순). 오늘·어제 올린 PDF가 BATCH보다 많으면 묶음을 BATCH_MAX까지 늘린다 —
+    하루 상한(DAILY_MAX)·Pulse 회차 상한(MAX_SEND 15)과 무관하게 새 PDF가 다음 날로 밀리지 않게(2026-12-13 마스터 지시)"""
     st = F.status()
-    return [c for c in (st.get("top") or [])][:n] if st.get("due") else []
+    if not st.get("due"):
+        return []
+    c, _ = F.candidates()
+    c = [x for x in c if not x["macro"]]
+    if n is None:
+        n = min(BATCH_MAX, max(BATCH, len(fresh(c))))
+    return c[:n]
+
+
+def overdue(today=None):
+    """어제 올렸는데 아직 안 보낸 PDF 수 — 0이 아니면 health 경고(Proviser가 본다)"""
+    t = today or common.now_kst().date()
+    y = (t - timedelta(days=1)).isoformat()
+    c, _ = F.candidates()
+    return sum(1 for x in c if not x["macro"] and (x.get("added") or "")[:10] == y)
 
 
 def _items(rows):
@@ -133,6 +160,12 @@ def run():
     """run_hourly용 관문 — 모델 없음"""
     if todo(1):
         spawn()
+    try:   # 하루 안 발송 점검(2026-12-13) — 저녁 18시 뒤에도 어제 올린 PDF가 남아 있으면 경고
+        n = overdue()
+        if common.now_kst().hour >= 18:
+            common.record_health("ib-digest-sla", n == 0, f"어제 올린 IB PDF {n}건 미발송" if n else None)
+    except Exception:
+        pass
     return 0
 
 
