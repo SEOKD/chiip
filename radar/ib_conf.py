@@ -297,10 +297,13 @@ def to_check(st, now, c=None):
         r.setdefault("tier", _tier(r["id"]))
         route = "easyconomics" if is_us(r["key"], c) else ("tradingview" if r["tier"] < 2 else None)
         if route and tk not in out:
-            out[tk] = {"ticker": tk, "key": r["key"], "id": r["id"], "route": route, "tier": r["tier"], "date": r["date"], "conf": r["conf"]}
+            out[tk] = {"ticker": tk, "key": r["key"], "id": r["id"], "route": route, "tier": r["tier"], "date": r["date"], "conf": r["conf"], "utc": r["utc"]}
     # 한 번도 안 본 종목 먼저(2026-12-06 마스터 지적 "Snowflake도 UBS Conference에 참석했는데 왜 안 다루나" — 대기 140건에 회차당 8건,
     # tier·행사일 순이라 tier 2 SNOW가 사흘 동안 한 번도 조회되지 않았다), 그다음 가장 오래 안 본 순
-    rows = sorted(out.values(), key=lambda x: (x["ticker"] in last, x["tier"], last.get(x["ticker"], ""), x["date"]))
+    # 미국(Easyconomics) 먼저(2026-12-13 — 미국 밖 tradingview 건이 한 번도 확인되지 않아 매 회차 앞자리를 차지해 Nasdaq 콘퍼런스 CSCO·APP·AMKR가 목록에 못 들었다),
+    # 그 안에서 행사 뒤 48시간 안(확인 간격 짧은 건) → 한 번도 안 본 종목 → 최근 행사 먼저 → tier
+    rows = sorted(out.values(), key=lambda x: (x["route"] != "easyconomics", interval_min(x, now, c) > 60,
+                                             x["ticker"] in last, -date.fromisoformat(x["date"]).toordinal(), x["tier"], last.get(x["ticker"], "")))
     return rows[: c.get("check_per_round", 8)]
 
 
@@ -377,7 +380,16 @@ def due(now=None, st=None):
     fis = not st.get("fiscal_at") or datetime.fromisoformat(st["fiscal_at"]) + timedelta(days=c.get("fiscal_recheck_days", 7)) <= now
     waiting = sum(r["status"] == "wait" for r in st.get("events", {}).values())
     return {"due": bool(cal_old or chk or summ), "calendar": cal_old, "check": [x["ticker"] for x in chk], "waiting": waiting,
-            "to_summarize": len(summ), "fiscal_recheck": fis}
+            "to_summarize": len(summ), "fiscal_recheck": fis, "worker_ok": _worker_ok()}
+
+
+def _worker_ok():
+    """전용 작업자(radar/ib_conf_worker.py, 2026-12-13)가 최근 돌았으면 Pulse 1-1c는 건너뛴다"""
+    try:
+        import ib_conf_worker
+        return ib_conf_worker.recent()
+    except Exception:
+        return False
 
 
 def fiscal_code(st=None):
@@ -488,6 +500,9 @@ def main(argv):
     elif "--alpha" in argv:   # 콘퍼런스 발언이 알파 동인을 바꿨을 때 '알파 산정' 대기열
         i = argv.index("--alpha")
         print(json.dumps(alpha(argv[i + 1], argv[i + 2]), ensure_ascii=False))
+    elif "--feed" in argv:   # 정리 피드 한 통(전용 작업자 — 2026-12-13)
+        import notify
+        print(notify.send(Path(g("--feed")).read_text(encoding="utf-8").strip(), "PULSE"))
     elif "--fiscal-code" in argv:
         print(fiscal_code())
     elif "--fiscal-put" in argv:
