@@ -75,6 +75,14 @@ def metrics(s, kind="level"):
     if not s:
         return None
     last = max(s)
+    imputed = []
+    if kind == "level":   # 한 달만 빈 칸(예: 2025-10 미국 정부 셧다운으로 BLS 10월 CPI 미공표)은 앞뒤 달의 평균으로 메운다 — 비교 기준으로만 쓰고 표시한다
+        s = dict(s)       # (2026-12-13 마스터 지시 — 이 빈 칸 때문에 2026-11 CPI가 나왔는데도 보드가 9월 기준에 머물렀다)
+        for m in sorted(s):
+            nx, gap = shift(m, 2), shift(m, 1)
+            if gap not in s and nx in s and nx <= last:
+                s[gap] = (s[m] + s[nx]) / 2
+                imputed.append(gap)
 
     def yoy3(m):
         ms = [shift(m, -k) for k in range(3)]
@@ -104,7 +112,8 @@ def metrics(s, kind="level"):
         z = (y3 - mu) / sd if sd > 0 else None
     r = lambda v, n=4: None if v is None else round(v, n)
     return {"month": at, "latest": last, "value": s.get(at), "yoy1": r(yoy1(at)), "yoy3": r(y3),
-            "accel_pp": r((y3 - prev) * 100, 2) if y3 is not None and prev is not None else None, "z": r(z, 2), "n_hist": len(hist)}
+            "accel_pp": r((y3 - prev) * 100, 2) if y3 is not None and prev is not None else None, "z": r(z, 2), "n_hist": len(hist),
+            "imputed": [m for m in imputed if shift(at, -14) <= m <= at]}
 
 
 def flag(m, noisy, alert):
