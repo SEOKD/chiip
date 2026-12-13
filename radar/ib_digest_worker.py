@@ -33,6 +33,9 @@ PROMPT = """Chiip IB Digest 작업자다. 노션 IB Report에 마스터가 올�
    title='증권사 - 회사/업종(티커) - 리포트 제목(한국어)', date=PDF 본문에 적힌 발행일 YYYY-MM-DD. 전부 자기 말(한국어)로 — 원문 문장 복제 금지(라이선스).
    항목 260자 안, 전체 3,800자 안. 매매 지시 표현 금지(등급은 '증권사 등급: 매수(Buy)'처럼 전달만). 달러는 $25B·$340M. '테제' 대신 '투자 논리'. 견해는 1인칭.
    대만·홍콩 회사명은 한국어 표기. 필드 인텔·채널체크·Exclusive Source 내용은 넣지 않는다.
+   **단일 기업 커버리지면 company 칸을 더한다**(2026-12-13 마스터 지시 — Analysis 후보): 한 회사를 주로 다루는 리포트(개시·등급/목표가 변경·실적 리뷰·기업 심층)면
+   "company": {{"name": "회사 공식명", "ticker": "상장 티커(ADR이 있으면 미국 ADR 티커)", "market": "us|jp|kr|tw|hk|eu|uk|cn|기타", "kind": "개시|등급·목표가|실적 리뷰|심층", "rating": "증권사 등급 원문 영어(예: Overweight) 또는 미확인", "target": "목표가(통화 포함) 또는 미확인"}}.
+   업종·여러 회사 비교·매크로 리포트면 넣지 않는다. 티커를 PDF에서 확인 못 하면 "ticker": "미확인".
 3) `py radar/ib_digest_feed.py --check radar/inbox/ib_picks/<id>.json` → '통과'가 나올 때까지 고친다.
 4) `py radar/ib_digest_feed.py --send radar/inbox/ib_picks/<id>.json`
 매크로(금리·환율·경제·자산배분·원자재 시황 일일)라 해석할 가치가 없으면 `py radar/ib_digest_feed.py --done <id>`만.

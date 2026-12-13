@@ -257,6 +257,44 @@ def event_pick(today, uni, done, alpha_rows, th):
             "reason": f"기존 종목 이벤트({r['events']}) — 재산정 알파 {v.get('total')}(전 {r.get('alpha_before')}), 지난 리포트 {last.get(k) or '없음'}"}
 
 
+IB_COV = ROOT / "knowledge" / "models" / "tenbagger" / "ib_coverage_queue.csv"
+IB_COV_DAILY = 2      # 하루 Analysis 3회차 중 IB 커버리지 몫 상한 — 나머지는 Pulse 발굴·이벤트 몫(ADR-051). 바꾸려면 여기
+IB_COV_DAYS = 45      # 올라온 지 이만큼 지난 커버리지는 꺼내지 않는다(리포트가 낡는다)
+
+
+def ib_cov_pick(today, uni, done, alpha_rows):
+    """노션 IB Report에 올라온 단일 기업 커버리지 중 Analysis를 한 번도 쓰지 않은 종목 — 마스터 지시 2026-12-13
+    "Notion의 IB Report에도 텐배거 리포트로 안 다룬 종목의 커버리지 리포트가 올라오면 텐배거 리포트로 쓰도록".
+    radar/ib_digest_feed.cov_register가 장부를 채운다. 새로 올린 것부터. 마스터가 올린 자료라 알파 5.0 문턱으로 거르지 않는다(알파는 산정해 기록) —
+    발행 관문(IB식 등급 Buy 이상)은 그대로. 하루 IB_COV_DAILY건까지"""
+    if not IB_COV.exists():
+        return None
+    with IB_COV.open(encoding="utf-8", newline="") as fh:
+        q = list(csv.DictReader(fh))
+    ids = {x["id"] for x in q}
+    today_n = 0
+    if LOG.exists():
+        with LOG.open(encoding="utf-8", newline="") as fh:
+            today_n = sum(1 for r in csv.DictReader(fh) if r["date"] == today.isoformat() and r["id"] in ids)
+    if today_n >= IB_COV_DAILY:
+        return None
+    ever = ever_reported()
+    cut = (today - timedelta(days=IB_COV_DAYS)).isoformat()
+    q = [x for x in q if x.get("status", "pending") == "pending" and x.get("added", "") >= cut]
+    q.sort(key=lambda x: (x.get("added", ""), x.get("doc_date", "")), reverse=True)
+    for x in q:
+        k, tk = x["id"], (x.get("ticker") or "").upper()
+        if k in ever or (tk and tk in ever) or k in done or (tk and tk in done) or kr_no_script(k, uni):
+            continue
+        u = uni.get(k) or {}
+        a = (alpha_rows.get(k) or {}).get("total")
+        return {"id": k, "name": x.get("name") or u.get("name"), "ticker": tk or u.get("ticker"), "ib_cov": True, "needs_alpha": a is None,
+                "reason": f"IB 커버리지(노션 IB Report {x.get('added')}) — {x.get('broker') or '증권사 미확인'} {x.get('kind') or ''}"
+                          f"{(' · ' + x['rating']) if x.get('rating') else ''}{(' · 목표가 ' + x['target']) if x.get('target') else ''}, 첫 Analysis"
+                          + (f", 알파 {a}" if a is not None else ", 알파 미산정(산정해 기록, 문턱으로 거르지 않음)")}
+    return None
+
+
 def notion_pick(today, uni):
     """마스터 노션 Stocks — 오늘 ±7일 안의 어닝콜 스크립트 + 컨센서스가 입력된 종목(scripts/tenbagger/notion_stocks.py 색인, 마스터 지시 2026-10-30).
     30일 재작성 금지 대신 '그 콜 날짜 이후에 이미 쓴 리포트가 없을 것' — 새 실적이 나왔으면 30일 안이라도 다시 쓴다"""
@@ -441,6 +479,9 @@ def pick(today=None):
         """알파 5.0 이상만 대기열 밖에서 고른다(마스터 지시 2026-11-30 "Chiip Ten-bagger 시스템에서 알파 점수 5.0 이상 받는 종목이어야 한다")"""
         row = (d.get("rows") or {}).get(k) or (d.get("rows") or {}).get(tk2id.get(str(tk or "").upper()), {})
         return (row.get("total") or 0) >= th
+    hit = ib_cov_pick(today, uni, done, d.get("rows") or {})   # 노션 IB Report 커버리지 신규 종목(2026-12-13)
+    if hit:
+        return hit
     hit = fresh_pick(today, uni, done, d.get("rows") or {}, th)   # 신규 발굴 먼저(2026-12-02)
     if hit:
         return hit

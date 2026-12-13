@@ -13,6 +13,7 @@
       py radar/ib_digest_feed.py --send <json 파일>    # [{id, title, date, why, conclusion, claims[3~6], numbers[2~6], logic, gap, weak, next}] 1건 → 텔레그램 1통
       py radar/ib_digest_feed.py --done <id> [<id> ...]   # 본 자료 표시(보낸 것·안 고른 것 모두)
 """
+import csv
 import json
 import re
 import sys
@@ -192,7 +193,11 @@ def check(picks, rows=None, need_read=True):
             bad.append(f"{p.get('id')}: 근거 숫자 2~6개")
         if any(len(x) > 260 for x in (p.get("claims") or []) + (p.get("numbers") or [])):
             bad.append(f"{p.get('id')}: 항목은 260자 안")
-        if re.search(r"(사라|팔아라|매수하라|매도하라|비중 확대|비중 축소)", json.dumps(p, ensure_ascii=False)):
+        c = p.get("company")
+        if c is not None and (not isinstance(c, dict) or not str(c.get("name") or "").strip() or not str(c.get("ticker") or "").strip()
+                              or str(c.get("market") or "").lower() not in ("us", "jp", "kr", "tw", "hk", "eu", "uk", "cn", "기타")):
+            bad.append(f"{p.get('id')}: company는 {{name, ticker(모르면 '미확인'), market(us|jp|kr|tw|hk|eu|uk|cn|기타), kind, rating, target}}")
+        if re.search(r"(사라|팔아라|매수하라|매도하라|비중 확대|비중 축소)", json.dumps({k: v for k, v in p.items() if k != "company"}, ensure_ascii=False)):
             bad.append(f"{p.get('id')}: 매매 지시 표현")
     if not bad:
         n = len(message(picks, rows))
@@ -239,6 +244,113 @@ def done(ids, sent=False, rows=None):
     common.save_state(STATE, st)
 
 
+# ---------- IB 커버리지 → Analysis 후보(2026-12-13 마스터 지시) ----------
+# "Notion의 IB Report에도 텐배거 리포트로 안 다룬 종목의 커버리지 리포트가 올라오면 텐배거 리포트로 쓰도록 시스템을 설계하라"
+# 발송한 해설의 company 칸(작업자가 PDF를 읽고 채운다) 또는 결정론 예비 판정(주 대상 감시 종목 1개 + 파일 이름이 개시·등급·실적 리뷰 유형)
+# → knowledge/models/tenbagger/ib_coverage_queue.csv. Analysis를 한 번도 쓰지 않은 종목만. pick_report.ib_cov_pick이 마스터 요청 다음 순서로 꺼낸다.
+COV_Q = common.ROOT / "knowledge" / "models" / "tenbagger" / "ib_coverage_queue.csv"
+COV_QF = ["added", "id", "name", "ticker", "market", "kind", "rating", "target", "broker", "doc_date", "file_id", "title", "status", "note"]
+
+
+def _gid(ticker, market):
+    """티커·시장 → 회사 id(글로벌 명부 → 감시 목록 → us-<티커>)"""
+    t = str(ticker or "").strip().upper()
+    m = str(market or "").strip().lower()
+    if not t or t == "미확인":
+        return None
+    t = t.split(":")[-1].replace(" ", "")
+    for k, v in ((((common.load_yaml("config/adr.yaml") or {}).get("adr")) or {}).items()):   # 미국 ADR → 감시 id(co-tsmc 등)
+        if str(v.get("ticker") or "").upper() == t:
+            return k
+    if "." in t:   # 거래소 접미사 → 시장(2026-12-13 백필: GTK.NZ·ITX.MC가 us- id로 잡혔다)
+        t, suf = t.split(".", 1)
+        sm = {"T": "jp", "JP": "jp", "KS": "kr", "KQ": "kr", "TW": "tw", "TWO": "tw", "HK": "hk", "SS": "cn", "SZ": "cn",
+              "PA": "eu", "FP": "eu", "BR": "eu", "MC": "eu", "AS": "eu", "NA": "eu", "DE": "eu", "GR": "eu", "MI": "eu", "IM": "eu", "L": "eu", "LN": "eu",
+              "ST": "eu", "SS_": "eu", "HE": "eu", "CO": "eu", "VI": "eu", "LS": "eu", "IR": "eu", "SW": "other", "OL": "other", "AX": "other", "NZ": "other", "TO": "other"}.get(suf)
+        m = m if m and m not in ("기타",) else (sm or "other")
+    g = common.ROOT / "knowledge" / "models" / "universe" / "global.csv"
+    if g.exists() and m in ("us", "jp", "kr", "tw", ""):
+        with g.open(encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                if r["code"].upper() == t and (not m or r["market"] == m):
+                    return r["id"]
+    for path in ("config/valuation.yaml", "config/earnings_watch.yaml"):
+        y = common.load_yaml(path) or {}
+        for u in (y.get("universe") or []) + (y.get("extra") or []):
+            if str(u.get("code") or "").upper().split(".")[0] == t or str(u.get("sec_ticker") or "").upper() == t:
+                return u["id"]
+    if m in ("us", ""):
+        return f"us-{t.lower()}"
+    return f"{'eu' if m == 'uk' else m}-{t.lower()}"
+
+
+def cov_load():
+    if not COV_Q.exists():
+        return []
+    with COV_Q.open(encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
+
+
+def cov_register(picks, rows=None, today=None):
+    import notion_library as NL
+    sys.path.insert(0, str(common.ROOT / "scripts" / "tenbagger"))
+    import pick_report
+    rows = {r["id"]: r for r in (rows if rows is not None else NL.read())}
+    ever = pick_report.ever_reported()
+    q = cov_load()
+    have = {x["id"] for x in q} | {x["ticker"].upper() for x in q if x.get("ticker")}
+    today = today or common.now_kst().date().isoformat()
+    added = []
+    for p in picks:
+        r = rows.get(p.get("id")) or {}
+        c = p.get("company") or {}
+        if not c:   # 예비 판정 — 해설 제목 '증권사 - 회사(티커) - 제목'에 티커가 하나이고 업종·시황·전망 묶음이 아닐 때만
+            # (파일 이름의 감시 종목 매칭은 쓰지 않는다 — 2026-12-13 백필에서 '유럽 미디어 업종'→FIVE, '일일 시황'→아마존 오탐)
+            t = str(p.get("title") or "")
+            parts = [x.strip() for x in t.split(" - ")]
+            tks = re.findall(r"\(([A-Z][A-Z0-9.]{0,9})\)", parts[1] if len(parts) > 1 else "")
+            nm = re.sub(r"\(.*?\)", "", parts[1] if len(parts) > 1 else "").strip()
+            group = re.search(r"^(미주|미국|유럽|아시아|중국|일본|한국|글로벌|신흥국|북미|남미|중동)\s|업종|시황|섹터|산업|증시|전망|지표|주간|지수| 등\b|등 |·|Daily|Morning", nm)
+            if len(tks) == 1 and not group and not is_macro(r.get("name")):
+                c = {"name": re.sub(r"\(.*?\)", "", parts[1]).strip(), "ticker": tks[0], "market": "", "kind": "제목 판정"}
+        if not c:
+            continue
+        eid = c.get("id") or _gid(c.get("ticker"), c.get("market"))
+        tk = str(c.get("ticker") or "").upper()
+        if not eid or str(c.get("market") or "").lower() == "cn" or eid.startswith("cn-"):
+            continue   # 티커 미확인·본토 A주(따라가지 않는다)
+        if eid in ever or (tk and tk in ever) or eid in have or (tk and tk in have):
+            continue   # 이미 Analysis로 다뤘거나 장부에 있다
+        row = {"added": today, "id": eid, "name": c.get("name") or eid, "ticker": tk, "market": c.get("market") or "", "kind": c.get("kind") or "",
+               "rating": c.get("rating") or "", "target": c.get("target") or "", "broker": r.get("broker") or "", "doc_date": p.get("date") or r.get("doc_date") or "",
+               "file_id": p.get("id") or "", "title": str(p.get("title") or r.get("name") or "")[:160], "status": "pending", "note": ""}
+        q.append(row)
+        have |= {eid, tk}
+        added.append(row)
+    if added:
+        COV_Q.parent.mkdir(parents=True, exist_ok=True)
+        with COV_Q.open("w", encoding="utf-8", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=COV_QF)
+            w.writeheader()
+            for x in q:
+                w.writerow({k: x.get(k, "") for k in COV_QF})
+    return added
+
+
+def cov_backfill():
+    """이미 보낸 해설(ib_picks/*.json)에서 커버리지를 다시 찾아 장부에 넣는다 — 처음 한 번"""
+    out = []
+    for f in sorted((common.ROOT / "radar" / "inbox" / "ib_picks").glob("*.json")):
+        try:
+            picks = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        st = common.load_state(STATE, {})
+        if all(p.get("id") in set(st.get("done") or []) for p in picks):
+            out += cov_register(picks)
+    return out
+
+
 def main(argv):
     sys.stdout.reconfigure(encoding="utf-8")
     if argv[:1] == ["--send"]:
@@ -252,6 +364,11 @@ def main(argv):
         ok = notify.send(message(picks), "P1")
         if ok:
             done([p["id"] for p in picks], sent=True)
+            try:   # 단일 기업 커버리지 → Analysis 후보 장부(2026-12-13 마스터 지시)
+                for x in cov_register(picks):
+                    print(f"[IB Digest] Analysis 후보 등록 — {x['name']} ({x['ticker']}) · {x['id']}")
+            except Exception as exc:
+                print(f"[IB Digest] Analysis 후보 등록 실패: {type(exc).__name__}: {exc}")
         print("[IB Digest] 발송" if ok else "[IB Digest] 발송 실패")
         return 0
     if argv[:1] == ["--check"]:   # 보내지 않고 관문만(해설 문안 검사)
@@ -264,6 +381,10 @@ def main(argv):
     if argv[:1] == ["--pages"]:   # 이미지 PDF 페이지 PNG(git 제외 폴더)
         import channel_check_feed
         print("\n".join(channel_check_feed.pages(argv[1])))
+        return 0
+    if argv[:1] == ["--cov-backfill"]:
+        for x in cov_backfill():
+            print(f"{x['id']} {x['name']} {x['ticker']} · {x['title'][:60]}")
         return 0
     if argv[:1] == ["--done"]:
         done(argv[1:])
