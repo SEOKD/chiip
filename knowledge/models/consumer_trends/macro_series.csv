@@ -3447,7 +3447,6 @@ eu-nl-total,2026-07,104.3
 eu-nl-total,2026-08,105.0
 eu-nl-total,2026-09,104.4
 eu-nl-total,2026-10,104.3
-jp-admission,2020-10,2105.0
 jp-admission,2020-11,2190.0
 jp-admission,2020-12,1781.0
 jp-admission,2021-01,1342.0
@@ -3519,7 +3518,7 @@ jp-admission,2026-06,2927.0
 jp-admission,2026-07,3869.0
 jp-admission,2026-08,4021.0
 jp-admission,2026-09,3452.0
-jp-alcohol,2020-10,3331.0
+jp-admission,2026-10,3536.0
 jp-alcohol,2020-11,3793.0
 jp-alcohol,2020-12,5222.0
 jp-alcohol,2021-01,3335.0
@@ -3591,7 +3590,7 @@ jp-alcohol,2026-06,3730.0
 jp-alcohol,2026-07,3735.0
 jp-alcohol,2026-08,4026.0
 jp-alcohol,2026-09,3926.0
-jp-burger,2020-10,411.0
+jp-alcohol,2026-10,3555.0
 jp-burger,2020-11,421.0
 jp-burger,2020-12,470.0
 jp-burger,2021-01,486.0
@@ -3663,7 +3662,7 @@ jp-burger,2026-06,529.0
 jp-burger,2026-07,621.0
 jp-burger,2026-08,660.0
 jp-burger,2026-09,684.0
-jp-cafe,2020-10,532.0
+jp-burger,2026-10,601.0
 jp-cafe,2020-11,518.0
 jp-cafe,2020-12,455.0
 jp-cafe,2021-01,394.0
@@ -3735,7 +3734,7 @@ jp-cafe,2026-06,938.0
 jp-cafe,2026-07,1071.0
 jp-cafe,2026-08,1364.0
 jp-cafe,2026-09,1013.0
-jp-clothing,2020-10,10609.0
+jp-cafe,2026-10,1028.0
 jp-clothing,2020-11,10394.0
 jp-clothing,2020-12,11269.0
 jp-clothing,2021-01,8769.0
@@ -3807,7 +3806,7 @@ jp-clothing,2026-06,7983.0
 jp-clothing,2026-07,10126.0
 jp-clothing,2026-08,7754.0
 jp-clothing,2026-09,7153.0
-jp-console,2020-10,97.0
+jp-clothing,2026-10,9284.0
 jp-console,2020-11,263.0
 jp-console,2020-12,275.0
 jp-console,2021-01,39.0
@@ -3879,7 +3878,7 @@ jp-console,2026-06,15.0
 jp-console,2026-07,52.0
 jp-console,2026-08,55.0
 jp-console,2026-09,54.0
-jp-cosmetics,2020-10,4010.0
+jp-console,2026-10,46.0
 jp-cosmetics,2020-11,4024.0
 jp-cosmetics,2020-12,4941.0
 jp-cosmetics,2021-01,3675.0
@@ -3951,7 +3950,7 @@ jp-cosmetics,2026-06,4574.0
 jp-cosmetics,2026-07,5079.0
 jp-cosmetics,2026-08,4766.0
 jp-cosmetics,2026-09,4458.0
-jp-drinks,2020-10,4659.0
+jp-cosmetics,2026-10,4556.0
 jp-drinks,2020-11,4464.0
 jp-drinks,2020-12,5038.0
 jp-drinks,2021-01,4335.0
@@ -4023,7 +4022,7 @@ jp-drinks,2026-06,6051.0
 jp-drinks,2026-07,6785.0
 jp-drinks,2026-08,6890.0
 jp-drinks,2026-09,5648.0
-jp-eatout,2020-10,12413.0
+jp-drinks,2026-10,5958.0
 jp-eatout,2020-11,12669.0
 jp-eatout,2020-12,11396.0
 jp-eatout,2021-01,8829.0
@@ -4095,7 +4094,7 @@ jp-eatout,2026-06,14974.0
 jp-eatout,2026-07,17432.0
 jp-eatout,2026-08,21235.0
 jp-eatout,2026-09,16722.0
-jp-gamesoft,2020-10,113.0
+jp-eatout,2026-10,17053.0
 jp-gamesoft,2020-11,169.0
 jp-gamesoft,2020-12,428.0
 jp-gamesoft,2021-01,138.0
@@ -4167,7 +4166,7 @@ jp-gamesoft,2026-06,241.0
 jp-gamesoft,2026-07,370.0
 jp-gamesoft,2026-08,247.0
 jp-gamesoft,2026-09,238.0
-jp-gym,2020-10,330.0
+jp-gamesoft,2026-10,250.0
 jp-gym,2020-11,314.0
 jp-gym,2020-12,301.0
 jp-gym,2021-01,301.0
@@ -4239,6 +4238,7 @@ jp-gym,2026-06,433.0
 jp-gym,2026-07,565.0
 jp-gym,2026-08,457.0
 jp-gym,2026-09,560.0
+jp-gym,2026-10,515.0
 jp-inb-cn,2020-11,18147.0
 jp-inb-cn,2020-12,18365.0
 jp-inb-cn,2021-01,10225.0
@@ -4671,7 +4671,6 @@ jp-inb-us,2026-07,286180.0
 jp-inb-us,2026-08,197459.0
 jp-inb-us,2026-09,217500.0
 jp-inb-us,2026-10,351500.0
-jp-lodging,2020-10,1340.0
 jp-lodging,2020-11,1628.0
 jp-lodging,2020-12,846.0
 jp-lodging,2021-01,800.0
@@ -4743,7 +4742,7 @@ jp-lodging,2026-06,2470.0
 jp-lodging,2026-07,3384.0
 jp-lodging,2026-08,6204.0
 jp-lodging,2026-09,3452.0
-jp-petfood,2020-10,710.0
+jp-lodging,2026-10,3566.0
 jp-petfood,2020-11,682.0
 jp-petfood,2020-12,751.0
 jp-petfood,2021-01,635.0
@@ -4815,7 +4814,7 @@ jp-petfood,2026-06,866.0
 jp-petfood,2026-07,903.0
 jp-petfood,2026-08,938.0
 jp-petfood,2026-09,898.0
-jp-recreation,2020-10,26470.0
+jp-petfood,2026-10,929.0
 jp-recreation,2020-11,26079.0
 jp-recreation,2020-12,30034.0
 jp-recreation,2021-01,22414.0
@@ -4887,7 +4886,7 @@ jp-recreation,2026-06,29869.0
 jp-recreation,2026-07,32700.0
 jp-recreation,2026-08,36572.0
 jp-recreation,2026-09,29127.0
-jp-snack,2020-10,451.0
+jp-recreation,2026-10,30888.0
 jp-snack,2020-11,438.0
 jp-snack,2020-12,489.0
 jp-snack,2021-01,409.0
@@ -4959,7 +4958,7 @@ jp-snack,2026-06,623.0
 jp-snack,2026-07,639.0
 jp-snack,2026-08,717.0
 jp-snack,2026-09,628.0
-jp-sneakers,2020-10,211.0
+jp-snack,2026-10,631.0
 jp-sneakers,2020-11,238.0
 jp-sneakers,2020-12,227.0
 jp-sneakers,2021-01,195.0
@@ -5031,7 +5030,7 @@ jp-sneakers,2026-06,380.0
 jp-sneakers,2026-07,372.0
 jp-sneakers,2026-08,396.0
 jp-sneakers,2026-09,387.0
-jp-sportswear,2020-10,962.0
+jp-sneakers,2026-10,370.0
 jp-sportswear,2020-11,916.0
 jp-sportswear,2020-12,1007.0
 jp-sportswear,2021-01,888.0
@@ -5103,7 +5102,7 @@ jp-sportswear,2026-06,726.0
 jp-sportswear,2026-07,853.0
 jp-sportswear,2026-08,621.0
 jp-sportswear,2026-09,693.0
-jp-sweets,2020-10,6717.0
+jp-sportswear,2026-10,954.0
 jp-sweets,2020-11,6851.0
 jp-sweets,2020-12,9273.0
 jp-sweets,2021-01,6780.0
@@ -5175,7 +5174,7 @@ jp-sweets,2026-06,8631.0
 jp-sweets,2026-07,9290.0
 jp-sweets,2026-08,10468.0
 jp-sweets,2026-09,8658.0
-jp-total,2020-10,283508.0
+jp-sweets,2026-10,8801.0
 jp-total,2020-11,278718.0
 jp-total,2020-12,315007.0
 jp-total,2021-01,267760.0
@@ -5247,7 +5246,7 @@ jp-total,2026-06,290886.0
 jp-total,2026-07,301245.0
 jp-total,2026-08,310975.0
 jp-total,2026-09,289536.0
-jp-tour-dom,2020-10,1873.0
+jp-total,2026-10,310784.0
 jp-tour-dom,2020-11,1476.0
 jp-tour-dom,2020-12,564.0
 jp-tour-dom,2021-01,255.0
@@ -5319,7 +5318,7 @@ jp-tour-dom,2026-06,2304.0
 jp-tour-dom,2026-07,2399.0
 jp-tour-dom,2026-08,2160.0
 jp-tour-dom,2026-09,1519.0
-jp-tour-int,2020-10,0.0
+jp-tour-dom,2026-10,1795.0
 jp-tour-int,2020-11,0.0
 jp-tour-int,2020-12,3.0
 jp-tour-int,2021-01,0.0
@@ -5391,7 +5390,7 @@ jp-tour-int,2026-06,984.0
 jp-tour-int,2026-07,1190.0
 jp-tour-int,2026-08,1613.0
 jp-tour-int,2026-09,528.0
-jp-toys,2020-10,321.0
+jp-tour-int,2026-10,1742.0
 jp-toys,2020-11,365.0
 jp-toys,2020-12,1018.0
 jp-toys,2021-01,325.0
@@ -5463,7 +5462,7 @@ jp-toys,2026-06,399.0
 jp-toys,2026-07,540.0
 jp-toys,2026-08,672.0
 jp-toys,2026-09,471.0
-jp-watch,2020-10,79.0
+jp-toys,2026-10,406.0
 jp-watch,2020-11,107.0
 jp-watch,2020-12,100.0
 jp-watch,2021-01,225.0
@@ -5535,6 +5534,7 @@ jp-watch,2026-06,210.0
 jp-watch,2026-07,126.0
 jp-watch,2026-08,46.0
 jp-watch,2026-09,182.0
+jp-watch,2026-10,223.0
 uk-clothing,2020-11,-30.5
 uk-clothing,2020-12,-11.3
 uk-clothing,2021-01,-46.1
@@ -6111,7 +6111,6 @@ us-clothing,2026-07,26327.0
 us-clothing,2026-08,26505.0
 us-clothing,2026-09,26575.0
 us-clothing,2026-10,26377.0
-us-cpi-alcohol,2020-10,258.936
 us-cpi-alcohol,2020-11,259.995
 us-cpi-alcohol,2020-12,259.397
 us-cpi-alcohol,2021-01,259.765
@@ -6183,7 +6182,7 @@ us-cpi-alcohol,2026-07,301.367
 us-cpi-alcohol,2026-08,301.724
 us-cpi-alcohol,2026-09,301.738
 us-cpi-alcohol,2026-10,301.812
-us-cpi-apparel,2020-10,117.158
+us-cpi-alcohol,2026-11,301.305
 us-cpi-apparel,2020-11,117.411
 us-cpi-apparel,2020-12,117.967
 us-cpi-apparel,2021-01,119.065
@@ -6255,7 +6254,7 @@ us-cpi-apparel,2026-07,136.434
 us-cpi-apparel,2026-08,136.457
 us-cpi-apparel,2026-09,136.875
 us-cpi-apparel,2026-10,136.985
-us-cpi-foodaway,2020-10,297.893
+us-cpi-apparel,2026-11,136.872
 us-cpi-foodaway,2020-11,298.253
 us-cpi-foodaway,2020-12,299.369
 us-cpi-foodaway,2021-01,300.382
@@ -6327,7 +6326,7 @@ us-cpi-foodaway,2026-07,396.859
 us-cpi-foodaway,2026-08,397.868
 us-cpi-foodaway,2026-09,398.783
 us-cpi-foodaway,2026-10,400.85
-us-cpi-foodhome,2020-10,251.641
+us-cpi-foodaway,2026-11,402.163
 us-cpi-foodhome,2020-11,251.365
 us-cpi-foodhome,2020-12,252.536
 us-cpi-foodhome,2021-01,252.541
@@ -6399,7 +6398,7 @@ us-cpi-foodhome,2026-07,321.216
 us-cpi-foodhome,2026-08,321.335
 us-cpi-foodhome,2026-09,321.111
 us-cpi-foodhome,2026-10,322.535
-us-cpi-footwear,2020-10,133.066
+us-cpi-foodhome,2026-11,324.625
 us-cpi-footwear,2020-11,134.236
 us-cpi-footwear,2020-12,134.36
 us-cpi-footwear,2021-01,134.325
@@ -6471,7 +6470,7 @@ us-cpi-footwear,2026-07,151.944
 us-cpi-footwear,2026-08,151.55
 us-cpi-footwear,2026-09,152.359
 us-cpi-footwear,2026-10,153.945
-us-cpi-recreation,2020-10,122.765
+us-cpi-footwear,2026-11,151.52
 us-cpi-recreation,2020-11,123.319
 us-cpi-recreation,2020-12,122.996
 us-cpi-recreation,2021-01,122.133
@@ -6543,7 +6542,7 @@ us-cpi-recreation,2026-07,145.19
 us-cpi-recreation,2026-08,145.196
 us-cpi-recreation,2026-09,145.937
 us-cpi-recreation,2026-10,147.128
-us-cpi-toys,2020-10,29.066
+us-cpi-recreation,2026-11,147.264
 us-cpi-toys,2020-11,28.944
 us-cpi-toys,2020-12,28.885
 us-cpi-toys,2021-01,28.817
@@ -6615,7 +6614,7 @@ us-cpi-toys,2026-07,29.306
 us-cpi-toys,2026-08,28.636
 us-cpi-toys,2026-09,29.834
 us-cpi-toys,2026-10,30.381
-us-cpi-video,2020-10,108.453
+us-cpi-toys,2026-11,30.253
 us-cpi-video,2020-11,108.434
 us-cpi-video,2020-12,108.893
 us-cpi-video,2021-01,108.149
@@ -6687,6 +6686,7 @@ us-cpi-video,2026-07,124.08
 us-cpi-video,2026-08,124.236
 us-cpi-video,2026-09,124.096
 us-cpi-video,2026-10,125.09
+us-cpi-video,2026-11,124.649
 us-electronics,2020-11,6372.0
 us-electronics,2020-12,6098.0
 us-electronics,2021-01,6913.0
