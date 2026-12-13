@@ -480,6 +480,29 @@ def run():
     return {"brief": "보냄" if text else "일정 없음"}
 
 
+def layout(text):
+    """콘퍼런스 피드 문단(마스터 지시 2026-12-14 NTAP 예시): 제목 / 빈 줄 / ☞ 사업 + 행사 줄 / 빈 줄 / ■ 항목(사이 빈 줄 없음) /
+    빈 줄 / ☞ Q&A 초점 / 빈 줄 / ☞ 알파 영향 / 빈 줄 / 고지"""
+    L = [ln.strip() for ln in text.splitlines() if ln.strip()]
+    if not L:
+        return ""
+    head, biz, items, tail = L[0], [], [], []
+    for ln in L[1:]:
+        s = ln.lstrip("☞").strip()
+        if ln.startswith("■"):
+            items.append(ln)
+        elif s.startswith(("Q&A", "알파 영향")):
+            tail.append("☞ " + s)
+        elif s.startswith("행사:"):
+            biz.append(s)
+        elif not items and not tail:
+            biz.append("☞ " + s if not biz else s)
+        else:
+            tail.append(ln)
+    blocks = [head, "\n".join(biz), "\n".join(items)] + tail
+    return "\n\n".join(b for b in blocks if b)
+
+
 def main(argv):
     sys.stdout.reconfigure(encoding="utf-8")
     g = lambda f: argv[argv.index(f) + 1]
@@ -502,7 +525,7 @@ def main(argv):
         print(json.dumps(alpha(argv[i + 1], argv[i + 2]), ensure_ascii=False))
     elif "--feed" in argv:   # 정리 피드 한 통(전용 작업자 — 2026-12-13)
         import notify
-        print(notify.send(Path(g("--feed")).read_text(encoding="utf-8").strip(), "PULSE"))
+        print(notify.send(layout(Path(g("--feed")).read_text(encoding="utf-8")), "PULSE"))
     elif "--fiscal-code" in argv:
         print(fiscal_code())
     elif "--fiscal-put" in argv:
