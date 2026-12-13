@@ -1744,3 +1744,20 @@
   reliability_default: 정부 통계(BLS 원자료, FRED 경유)
   verified: true
   enabled: true
+
+- id: src-logmi-qa
+  name: ログミーFinance 일본 상장사 決算説明会 書き起こし·質疑応答 — 마스터 본인 세션(로그인 구간 포함)
+  category: B-공시
+  module: logmi_qa
+  entry: poll
+  method: html
+  endpoint_doc: "config/login_sites.yaml"
+  auth: session_cookie
+  scope: [글로벌]
+  interval_min: 60
+  run_on: local
+  language: ja
+  doc_type: IR 질의응답
+  terms_note: "2026-12-13 마스터 지시(애니칼라 등 일본 상장사 로그미 로그인 구간 자동 접근). 로그인은 마스터가 직접(구글 계정), 세션 쿠키는 D:\\local-only\\secrets\\cookies\\logmi.txt만. 利用規約 제5조·제6조 확인(크롤링 금지 조항 없음), robots는 일부 봇만 차단. 요청 사이 2초. 전사 원문은 radar/inbox/jp_qa(git 제외)에만, 산출물은 요지·15단어 이하 인용·링크"
+  reliability_default: C(제3자 전사)
+  enabled: true

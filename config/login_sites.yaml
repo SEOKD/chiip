@@ -1,0 +1,16 @@
+# 로그인이 필요한 IR 전사 사이트 — 마스터 본인 계정 세션으로 읽는다 (마스터 지시 2026-12-13 "Anycolor IR이 로그인을 해야 하던데
+# https://finance.logmi.jp/articles/386678?lock_section_id=s13 에 내 구글 아이디 로그인해 자동 접근하는 시스템을 갖춰라. 애니칼라뿐 아니라 일본 상장종목 중에서
+# 이런 접근을 요구하는 곳은 모두 같은 방식을 적용하라", radar/login_fetch.py)
+# 로그인(구글 계정 입력)은 마스터가 직접 한다 — 에이전트는 비밀번호를 입력하지 않는다. 세션 쿠키는 D:\local-only\secrets\cookies\<사이트>.txt(저장소 밖)에만.
+# 약관 확인(2026-12-13): ログミー 利用規約 제5조(계정을 제3자에게 쓰게 하지 않는다 — 마스터 본인 목적의 자동 열람), 제6조(권리 침해·운영 방해 금지 — 크롤링 금지 조항 없음),
+#   robots.txt는 dotbot·MegaIndex·MJ12bot만 막는다. 전사는 저작물 → 원문은 radar/inbox/jp_qa(git 제외)에만, 산출물은 요지·15단어 이하 인용·링크.
+sites:
+  logmi:
+    name: ログミーFinance(決算説明会 書き起こし·質疑応答)
+    host: finance.logmi.jp
+    cookie_names: [finance_session_id]      # 서버 세션 쿠키(2026-12-13 확인)
+    login_url: https://finance.logmi.jp/signin
+    locked_re: "LockForm_container"                 # 비로그인 때 잠긴 구간 자리에 오는 폼(클래스 이름 앞부분)
+    logged_in_re: "signout|ログアウト|mypage"
+    test_url: https://finance.logmi.jp/articles/386678
+    delay_s: 2.0

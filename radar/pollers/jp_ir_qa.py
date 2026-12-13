@@ -134,6 +134,12 @@ def allowed(url):
 def fetch(url, timeout=20):
     if not allowed(url):
         raise PermissionError(f"robots.txt 차단: {url}")
+    try:   # 로그인 사이트(로그미 등)는 마스터 세션으로 — 잠긴 질의응답 구간까지(2026-12-13 마스터 지시, radar/login_fetch.py)
+        import login_fetch
+        if login_fetch.site_of(url):
+            return login_fetch.get(url, timeout)[0].encode("utf-8")
+    except ImportError:
+        pass
     time.sleep(1.0)
     try:
         return common.http_get(url, timeout=timeout, headers={"User-Agent": UA, "Accept-Language": "ja"})
