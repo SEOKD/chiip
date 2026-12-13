@@ -1726,3 +1726,21 @@
   terms_note: "2026-11-01 마스터 지시 — 회사 공식 IR 페이지와 StockAnalysis 공개 페이지만, robots 매회 확인, 요청 간격 1초, 유료 구역 안 열림. 본문은 git 제외 폴더"
   reliability_default: 공식 A·B, 비공식 C
   verified: true
+
+- id: src-price-release
+  name: 미국 CPI·PPI 발표 감시(FRED 메타) — 즉시 반영
+  category: F-정부통계
+  module: price_release
+  entry: poll
+  method: api
+  endpoint_doc: "https://fred.stlouisfed.org/docs/api/fred/series.html · radar/pollers/price_release.py"
+  auth: env:FRED_API_KEY
+  scope: [글로벌]
+  interval_min: 10
+  run_on: local
+  language: en
+  doc_type: 정부 통계
+  terms_note: "2026-12-13 마스터 지시 '물가(CPI, PPI) 지표가 뜨면 바로 반영'. FRED API 공식(소비 통계 radar/consumer_macro.py와 같은 키·약관). 10분마다 series 메타 2건만 — 최신 달이 바뀌면 consumer_macro 재계산·보드 갱신·개인 텔레그램 한 통."
+  reliability_default: 정부 통계(BLS 원자료, FRED 경유)
+  verified: true
+  enabled: true
