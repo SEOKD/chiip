@@ -77,13 +77,15 @@ def recent(now=None, hours=HOURS):
     return out
 
 
-def match(codes, texts, urls, now=None, hours=HOURS, skip_feed=None, only=None):
+def match(codes, texts, urls, now=None, hours=HOURS, skip_feed=None, only=None, keep=None):
     """같은 사건이면 그 장부 줄, 아니면 None. texts = 이 건의 제목·머리 사건들(한·영 섞여도 된다)"""
     codes = {str(c).upper() for c in codes or [] if c}
     urls = {norm_url(u) for u in urls or [] if u}
     texts = [t for t in texts or [] if t]
     for e in recent(now, hours):
         if skip_feed and e.get("feed") == skip_feed:   # 같은 묶음을 다시 만들 때(링크 고친 뒤 재실행) 자기 자신과 겹치지 않게
+            continue
+        if keep and not keep(e):
             continue
         if only and e["ch"] != only:
             continue
@@ -157,7 +159,26 @@ def direct(text, now=None):
     row = {"feed": f"direct:{now:%Y%m%d_%H%M%S}", "codes": sorted(codes), "text": head, "titles": [head], "urls": sorted(urls)}
     if not head:
         return None, None
+    # 실적 3단의 ②·③(머리 '… 뉴팩트 정리 TICKER'·'… 분석 TICKER')은 같은 실적의 ①과 같은 사건이 맞다 — 같은 역할 줄끼리만 잰다
+    # (2026-12-02 MRVL·CRDO ②③이 ① 직후 '같은 종목 20분'·'제목 겹침'으로 막혀 못 나감)
+    # IB 콘퍼런스 정리('… 콘퍼런스 정리 TICKER')는 같은 행사 여러 회사가 연달아 나간다 — 꼬리 티커가 같은 줄끼리만 잰다
+    # (2026-12-13 Nasdaq 런던 콘퍼런스: ZM이 직전 ADP와 '제목 겹침 0.73'으로 막힘)
+    cm = CONF_RX.search(head.strip())
+    if cm:
+        return match(codes, [head], urls, now, keep=lambda e: (CONF_RX.search((e.get("text") or "").strip()) or [None, None])[1] == cm.group(1)), row
+    role = _earn_role(head)
+    if role:
+        return match(codes, [head], urls, now, keep=lambda e: _earn_role(e.get("text") or "") == role), row
     return match(codes, [head], urls, now), row
+
+
+CONF_RX = re.compile(r"(?:콘퍼런스|행사|컨퍼런스|Day|데이) 정리\s+([A-Z0-9.\-]{1,10})$")
+EARN_ROLE_RX = re.compile(r"\s((?:뉴팩트 정리|분석|해설)(?:\s*\([^)]*\))?)\s+[A-Z0-9.\-]{1,10}$")   # '(어닝콜 반영)'본은 보도자료본과 다른 역할(2026-12-03 SNOW 콜 반영본 오차단)
+
+
+def _earn_role(head):
+    m = EARN_ROLE_RX.search((head or "").strip())
+    return m.group(1) if m else None
 
 
 def forget_feed(feed):
