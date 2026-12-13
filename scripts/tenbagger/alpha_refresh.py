@@ -230,9 +230,20 @@ def done_today(st, today):
     return sum(1 for x in st.get("done", []) if str(x.get("at", ""))[:10] == today.isoformat())
 
 
-def due(now=None, state_path=None, force_window=False, regular_left=None):
-    """지금 처리할 갱신(최대 DAILY_MAX − 오늘 완료). regular_left: 오늘 남은 정기 후보 수(모르면 None = 시간 규칙만)"""
+def due(now=None, state_path=None, force_window=False, regular_left=None, new_left=None):
+    """지금 처리할 갱신(최대 DAILY_MAX − 오늘 완료). regular_left: 오늘 남은 정기 후보 수(모르면 None = 시간 규칙만)
+    new_left: 알파 5.0 이상인데 Analysis를 안 쓴 종목 수 — 1 이상이면 갱신(이미 쓴 종목 재작성)을 미룬다(마스터 지시 2026-12-13
+    "알파 점수가 5.0점이 넘은 종목 중에서 텐배거 리포트로 안 다룬 게 있으면 Analysis 태스크를 가동할 때 이미 리포트로 썼던 종목보다 우선순위로 둬라").
+    None이면 실제 실행(state_path 없음)에서만 pick_report.new_alpha로 센다"""
     now = now or now_kst()
+    if new_left is None and state_path is None:
+        try:
+            import pick_report
+            new_left = len(pick_report.new_alpha(now.date()))
+        except Exception:
+            new_left = None
+    if new_left:
+        return {"items": [], "why": f"신규 우선 — 알파 5.0 이상·미작성 {new_left}종목이 남아 있다(2026-12-13 마스터 지시)"}
     st = load(state_path)
     if done_today(st, now.date()) >= DAILY_MAX:
         return {"items": [], "why": f"오늘 갱신 {DAILY_MAX}건 완료"}

@@ -81,6 +81,14 @@ class TestRefresh(unittest.TestCase):
         A.save(st, self.state)
         self.assertEqual(A.due(datetime(2026, 11, 13, 20, tzinfo=KST), self.state)["items"], [])
 
+    def test_due_waits_for_new_names(self):   # 2026-12-13 마스터 지시 — 알파 5.0 이상·미작성 종목이 남으면 갱신(재작성)을 미룬다
+        st = {"watch": {}, "queue": [{"id": "co-x", "status": "대기", "rise": 1.2, "registered": "2026-11-10T09:00:00+09:00"}], "done": []}
+        A.save(st, self.state)
+        r = A.due(datetime(2026, 11, 13, 20, tzinfo=KST), self.state, force_window=True, new_left=3)
+        self.assertEqual(r["items"], [])
+        self.assertIn("신규 우선", r["why"])
+        self.assertEqual(len(A.due(datetime(2026, 11, 13, 20, tzinfo=KST), self.state, new_left=0)["items"]), 1)
+
     def test_section_compares(self):
         x = {"report_date": "2026-10-20", "base_alpha": 5.0, "alpha": 6.2, "confirmed": "다음 산정 유지", "basis": "리포트 기록", "drift": 0}
         sec = A.section(x, {"verdict": {"alpha": 5.0, "rating": "Neutral"}}, {"verdict": {"alpha": 6.2, "rating": "Buy"}},

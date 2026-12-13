@@ -188,8 +188,11 @@ def fresh_pick(today, uni, done, alpha_rows, th):
     ever = ever_reported()
     hits = pulse_hits(today)
 
+    m = adr_map()
+
     def new(k, tk):
-        return (k not in ever and str(tk or "").upper() not in ever and k not in done and str(tk or "") not in done
+        tk = tk or (k[3:].upper() if k.startswith("us-") else "")
+        return (not reported_before(k, tk, ever, m) and k not in done and str(tk or "") not in done and canon(k, m) not in done
                 and not kr_no_script(k, uni))
     a = [(k, v) for k, v in alpha_rows.items() if (v.get("total") or 0) >= th and new(k, (uni.get(k) or {}).get("ticker"))]
     tiers = script_tiers(today, [k for k, _ in a])   # 2026-12-13: 스크립트 제공(Fiscal 재무+전문 또는 IR 실적 스크립트·Q&A) 먼저 — ADR-051
@@ -293,6 +296,35 @@ def ib_cov_pick(today, uni, done, alpha_rows):
                           f"{(' · ' + x['rating']) if x.get('rating') else ''}{(' · 목표가 ' + x['target']) if x.get('target') else ''}, 첫 Analysis"
                           + (f", 알파 {a}" if a is not None else ", 알파 미산정(산정해 기록, 문턱으로 거르지 않음)")}
     return None
+
+
+def new_alpha(today=None):
+    """알파 5.0 이상인데 Analysis를 한 번도 쓰지 않은 종목 id — 막힘·30일·한국 스크립트 없음은 뺀다.
+    이게 남아 있으면 이미 쓴 종목(재작성·알파 상승 갱신·기존 종목 이벤트·노션 Stocks 재작성)보다 먼저 쓴다(마스터 지시 2026-12-13)"""
+    today = today or date.today()
+    uni = _universe()
+    done = recent(today) | blocked_ids()
+    al = ROOT / "knowledge" / "models" / "alpha" / "latest.json"
+    d = json.loads(al.read_text(encoding="utf-8")) if al.exists() else {}
+    th = float(d.get("threshold", 5.0))
+    ever = ever_reported()
+    m = adr_map()
+    out = []
+    for k, v in (d.get("rows") or {}).items():
+        tk = str((uni.get(k) or {}).get("ticker") or (k[3:].upper() if k.startswith("us-") else ""))
+        if (v.get("total") or 0) >= th and not reported_before(k, tk, ever, m) and k not in done and tk not in done and canon(k, m) not in done \
+                and not kr_no_script(k, uni):
+            out.append(k)
+    return out
+
+
+def reported_before(k, tk, ever=None, m=None):
+    """id·티커·ADR 짝(us-asx ↔ co-ase) 어느 것으로든 Analysis를 쓴 적 있으면 True"""
+    ever = ever_reported() if ever is None else ever
+    m = adr_map() if m is None else m
+    c = canon(k, m)
+    adr_tk = str((m.get(c) or {}).get("ticker") or "").upper()
+    return k in ever or c in ever or (tk and tk.upper() in ever) or (adr_tk and adr_tk in ever)
 
 
 def notion_pick(today, uni):

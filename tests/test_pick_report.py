@@ -53,6 +53,15 @@ class TestQueue(unittest.TestCase):
         self.assertEqual(self.queue.read_text(encoding="utf-8"), "ORCL | new | 메모\n")
 
 
+class TestReportedBefore(unittest.TestCase):
+    """ADR id와 본주 id를 한 회사로 — us-asx는 co-ase(ASX)를 쓴 적 있으면 신규가 아니다(2026-12-13)"""
+    def test_adr_pair(self):
+        m = {"co-ase": {"ticker": "ASX"}}
+        self.assertTrue(pr.reported_before("us-asx", "ASX", {"co-ase", "ASX"}, m))
+        self.assertTrue(pr.reported_before("us-asx", "", {"co-ase"}, m))
+        self.assertFalse(pr.reported_before("us-geo", "GEO", {"co-ase", "ASX"}, m))
+
+
 class TestEventPick(unittest.TestCase):
     """기존 종목 이벤트 → 재산정 알파 5.0 이상 → 리포트 후보(2026-12-13, ADR-051)"""
     def setUp(self):
