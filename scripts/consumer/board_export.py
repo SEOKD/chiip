@@ -111,6 +111,13 @@ def main(outdir):
     disc = discovery_rows(board)
     (out / "discovery.json").write_text(json.dumps({"rows": disc, "meta": base + [{"label": "원천", "value": "애플 앱 순위 RSS · 스팀 상점 판매 상위 · Wikimedia 일별 상위 1,000 문서 · Google Trends 급상승 RSS"}]
                                                     + code_meta(me, ROOT / "radar" / "consumer_discovery.py")}, ensure_ascii=False), encoding="utf-8")
+    cw = DIR / "cpi_world.json"   # 각국 CPI(2026-12-13 마스터 지시 — radar/cpi_world.py)
+    if cw.exists():
+        c = json.loads(cw.read_text(encoding="utf-8"))
+        rows = [{k: v for k, v in r.items() if k != "series"} | {"spark": ";".join(f"{x['month']}={x['yoy_pct']}" for x in r.get("series") or [])} for r in c.get("rows") or []]
+        (out / "cpiworld.json").write_text(json.dumps({"rows": rows, "meta": [{"label": "기준", "value": c.get("as_of")}, {"label": "미수록", "value": " · ".join(c.get("missing") or [])},
+                                                                            {"label": "원천", "value": "BLS(FRED) · Eurostat teicp000 · ONS · 総務省(e-Stat) · 통계청(ECOS)"}]
+                                                       + code_meta(ROOT / "radar" / "cpi_world.py")}, ensure_ascii=False), encoding="utf-8")
     return len(heat), len(ser), len(disc)
 
 
