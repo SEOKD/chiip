@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / "radar"))
 from pollers import common  # noqa: E402
 
 STATE = "price_release"
-SERIES = {"CPI": "CPIAUCSL", "PPI": "PPIFIS"}
+SERIES = {"CPI": "CPIAUCSL", "PPI": "PPIFIS", "소매판매": "RSAFS"}   # 소매(Census) 추가 — 2026-12-13 마스터 지시 "새로운 리포트가 나올 때마다 대시보드에 업로드"
 FRED = "https://api.stlouisfed.org/fred/series"
 LATEST = ROOT / "knowledge" / "models" / "consumer_trends" / "macro_latest.json"
 
@@ -55,7 +55,7 @@ def message(changed):
     imp = sorted({m for v in d.values() for m in (v.get("imputed") or []) if v.get("family") == "us"})
     if imp:
         L.append(f"\n※ 비교 기준의 빈 달 {', '.join(imp)}은 앞뒤 달 평균으로 메움(미공표 달)")
-    L += ["", "소비 트렌드 보드 숫자는 갱신됨 — 대시보드 화면은 다음 주간 갱신 때 바뀝니다.", "공개 자료 기반 분석이며 투자 권유가 아님"]
+    L += ["", "소비 트렌드 보드 숫자는 갱신됨 — 대시보드 화면은 다음 Pulse 회차(10분 안팎)에 바뀝니다.", "공개 자료 기반 분석이며 투자 권유가 아님"]
     return "\n".join(L)
 
 
@@ -84,6 +84,8 @@ def poll(env):
     note = consumer_macro.run()
     subprocess.run([sys.executable, str(ROOT / "scripts" / "consumer" / "trends_board.py")], cwd=str(ROOT), timeout=600,
                    env={**__import__("os").environ, "PYTHONIOENCODING": "utf-8"}, capture_output=True)
+    import consumer_dash   # 다음 Pulse 회차가 대시보드 자료를 올린다(2026-12-13)
+    consumer_dash.mark("미국 " + "·".join(f"{n} {m}" for n, m in changed))
     import notify
     notify.send(message(changed), "P1")
     st["last_release"] = {"what": changed, "at": common.iso(common.now_kst()), "macro": note}

@@ -138,6 +138,9 @@ def run(alert=True):
         st[r["id"]] = r["month"]
     common.save_state(STATE, st)
     common.record_health("cpi-world", not (errors and not out), "; ".join(errors[:2]) or None)
+    if new and not first:
+        import consumer_dash
+        consumer_dash.mark("각국 CPI " + "·".join(f"{r['country']} {r['month']}" for r in new))
     if alert and new and not first:
         import notify
         L = ["[Chiip 각국 물가] " + " · ".join(f"{r['country']} {r['month'][5:]}월" for r in new) + " CPI 발표", ""]
@@ -145,7 +148,7 @@ def run(alert=True):
             core = next((x for x in out if x["country"] == r["country"] and x["id"].endswith("core")), None)
             L.append(f"· {r['country']} {r['month']}: 전년 대비 {r['yoy_pct']:+.1f}%" + (f"(전월 {r['prev_pct']:+.1f}%)" if r.get("prev_pct") is not None else "")
                      + (f" · 근원 {core['yoy_pct']:+.1f}%" if core and core["month"] == r["month"] else ""))
-        L += ["", "대시보드 '각국 물가'는 다음 갱신 때 바뀝니다. 공개 자료 기반 분석이며 투자 권유가 아님"]
+        L += ["", "대시보드 '각국 물가'는 다음 Pulse 회차에 바뀝니다. 공개 자료 기반 분석이며 투자 권유가 아님"]
         notify.send("\n".join(L), "P1")
     return f"각국 CPI {len(out)}개 · 새 발표 {len(new)} · 오류 {len(errors)}"
 
