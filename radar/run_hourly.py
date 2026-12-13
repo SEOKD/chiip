@@ -103,6 +103,7 @@ JOBS = [  # (job id, module, interval_min)
     ("src-fulltext-retry", "fulltext", 60),  # 원문 열람 실패(SEC 403 등) 재시도 — 1시간 간격 최대 6회, 모델 없음(2026-11-13 마스터 지시)
     ("src-alpha-watch", "alpha_watch", 60),  # 핵심 루프: P0·P1 알림·알파 진입·실적일 → 알파 ≥5면 v2 3요인 텔레그램(동인 없으면 대기열)  # 밸류에이션 v2 시장 체제(FRED 국채·스프레드·환율) — 하루 1회
     ("src-earnings-calendar", "markets.earnings_calendar", 30),
+    ("src-earnings-topup", "markets.earnings_topup", 60),  # 미국 실적 일정 Finnhub 보충(6시간마다) — Fiscal 일정은 24시간 주기(2026-12-13 ADR-053, Pulse Fiscal 절반)
     ("src-attention", "attention", 1440),
     ("src-consumer-macro", "consumer_macro", 360),   # 한국 외 소비 통계(미 FRED·일 가계조사·JNTO·유럽 Eurostat·영 ONS) — 새 달에 문턱 넘는 업종만 지표 발표(2026-11-14 마스터 지시)
     ("src-consumer-discovery", "consumer_discovery", 1440),

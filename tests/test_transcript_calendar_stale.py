@@ -30,7 +30,8 @@ class Stale(unittest.TestCase):
         t = time.time() - 7200
         os.utime(self.watch, (t, t))
         self.assertIsNone(T.calendar_stale(now))
-        self.assertIn("시간", T.calendar_stale(now + timedelta(hours=7)))
+        self.assertIsNone(T.calendar_stale(now + timedelta(hours=7)))   # 2026-12-13 6→24시간(ADR-053)
+        self.assertIn("시간", T.calendar_stale(now + timedelta(hours=25)))
 
 
 if __name__ == "__main__":

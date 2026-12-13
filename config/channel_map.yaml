@@ -11,11 +11,11 @@ budgets:
     daily: 3000            # "3,000 requests per day, reset at midnight UTC"
     calib: 1.3             # 정적 추정 → 실제 요청 배율(12/1~13 추정 15,809 vs 실제 약 2만). 한도 응답을 받으면 훅이 그때 추정치로 다시 맞춘다
     share:                 # 주간 예산 몫(예약 작업 이름 앞부분) — 전체가 속도선 아래면 몫을 넘어도 막지 않는다(빌려 쓴다)
-      chiip-tenbagger-report: 0.40
-      chiip-pulse: 0.28
-      chiip-valuation-queue: 0.12
-      chiip-portfolio: 0.07
-      other: 0.13
+      chiip-tenbagger-report: 0.46
+      chiip-pulse: 0.17          # 2026-12-13 마스터 지시 "Pulse가 사용하는 Fiscal.ai 호출 비중을 절반으로"(실측 34% → 17%, ADR-053) — 0.28에서
+      chiip-valuation-queue: 0.15
+      chiip-portfolio: 0.08
+      other: 0.14
     deny_over: 1.25        # 전체 사용이 속도선(남은 예산 ÷ 남은 일수 누적)의 이 배를 넘고 그 작업도 제 몫 속도를 넘으면 막는다(사람 세션은 막지 않는다)
   easyconomics:
     daily: 480             # 관측 차단점 약 500회(12/5) 아래

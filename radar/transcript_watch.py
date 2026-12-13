@@ -31,13 +31,19 @@ STATE = "transcripts"
 CAL = common.ROOT / "knowledge" / "models" / "earnings" / "fiscal_calendar.json"
 TPL = common.ROOT / "scripts" / "fiscal" / "templates" / "transcript_check.js"
 EARN = common.ROOT / "outputs" / "article" / "earnings"
-WAIT_DAYS = 10        # 발표 뒤 이 기간까지 전문을 기다린다
+WAIT_DAYS = 7         # 발표 뒤 이 기간까지 전문을 기다린다(2026-12-13 10→7 — 실측 최장 156시간 = 6.5일)
 CALL_LAG_H = 1        # 예정 시각 + 이 시간이 지나야 콜이 끝난 것으로 본다
 EVERY_MIN = 20        # 대기 건이 있을 때 확인 간격 — 콜이 끝난 지 24시간 안(STEPS 첫 칸)
 # 2026-11-24 점검 D2(docs/audit/20261124_pipeline_audit.md): 찾은 전문 121건의 게재 지연은 중앙 8.1시간·90% 11.9시간·99% 24시간 안, 48시간 넘은 건 0건.
 # 그런데 대기는 10일(WAIT_DAYS)이고 20분마다 확인해, 오래된 대기 건이 Pulse 모델 회차를 계속 열었다(11/22~24 회차 204번 중 93번이 이 확인).
 # 콜 종료 뒤 경과로 간격을 늘린다: 24시간 안 20분 · 48시간 안 2시간 · 그 뒤 12시간(10일까지 기다리는 것은 그대로)
 STEPS = ((24, 20), (48, 120), (None, 720))
+# 2026-12-13 마스터 지시 "Pulse가 사용하는 Fiscal.ai 호출 비중을 절반으로 줄이도록"(ADR-053): Pulse Fiscal 사용의 42%가 이 확인이었다.
+# ① 건별 간격 — 전에는 가장 짧은 간격(20분)이 되면 대기 건 전부(최대 36건)를 확인해, 닷새 지난 건도 20분마다 물었다. 이제 건마다 last_checked와 간격을 본다.
+# ② 등급별 간격 — 게재 지연 실측(169건): 10% 2.6시간·25% 3.4·중앙 8.8·75% 11.0·90% 16.5시간, 48시간 넘은 건 3건(51.9·122·156시간).
+#    tier 0·1(보유·테마·노션 Stocks·알파 5+ — 3단 정리)은 촘촘히, tier 2(② 뉴팩트 한 통)는 성기게. 한 건당 확인 수 약 52회·24회(전 100회 이상).
+TIER_STEPS = {0: ((4, 30), (16, 40), (48, 120), (None, 720)), 1: ((4, 30), (16, 40), (48, 120), (None, 720)),
+              2: ((16, 90), (48, 240), (None, 1440))}
 MAX_CHECK = 36        # 한 번에 확인하는 건수(execute_code 60초 안)
 PT_ONLY = ("XKRX_",)  # 전문을 기다리지 않는 시장 — 당기·직전 PT로 정리한다
 
@@ -96,11 +102,16 @@ def refresh(st, now, cal=None):
                 idmap = {}
         cid = idmap.get(e["key"]) or idmap.get(e.get("ticker") or "")
         ev[rid] = {"key": e["key"], "event": k, "ticker": e.get("ticker"), "name": e.get("name"), "date": e["date"],
-                   "utc": _utc(e).isoformat(), "id": cid, "status": "wait"}
+                   "utc": _utc(e).isoformat(), "id": cid, "status": "wait", **({"src": e["src"]} if e.get("src") else {})}
     cut = now - timedelta(days=WAIT_DAYS)
     for r in ev.values():
         if r["status"] == "wait" and datetime.fromisoformat(r["utc"]) < cut:
             r["status"] = "expired"
+    for r in ev.values():   # Finnhub로 보충한 미국 일정(earnings_calendar.finnhub_topup)은 같은 회사의 Fiscal 일정(±5일)이 들어오면 물러난다 — 이벤트 키가 어긋나면 헛확인이 된다
+        if r["status"] == "wait" and r.get("src") == "finnhub":
+            d0 = datetime.fromisoformat(r["utc"])
+            if any(o is not r and o["key"] == r["key"] and o.get("src") != "finnhub" and abs((datetime.fromisoformat(o["utc"]) - d0).days) <= 5 for o in ev.values()):
+                r["status"] = "superseded"
     # 오래된 기록은 정리(60일)
     old = (now - timedelta(days=60)).isoformat()
     st["events"] = {k: v for k, v in ev.items() if v["utc"] >= old}
@@ -121,15 +132,21 @@ def to_summarize(st):
 
 
 def interval_min(r, now):
-    """이 대기 건의 확인 간격(분) — 콜이 끝난 뒤 경과 시간으로 STEPS에서 고른다"""
+    """이 대기 건의 확인 간격(분) — 콜이 끝난 뒤 경과 시간과 등급으로 TIER_STEPS에서 고른다(2026-12-13, 전 STEPS)"""
     try:
         age = (now - datetime.fromisoformat(r["utc"])).total_seconds() / 3600 - CALL_LAG_H
     except (KeyError, TypeError, ValueError):
         return EVERY_MIN
-    for lim, every in STEPS:
+    for lim, every in TIER_STEPS.get(r.get("tier", 2), TIER_STEPS[2]):
         if lim is None or age <= lim:
             return every
     return EVERY_MIN
+
+
+def item_due(r, now):
+    """이 건을 지금 확인할 차례인가 — 건별 마지막 확인 뒤 간격이 지났으면"""
+    last = r.get("last_checked")
+    return not last or datetime.fromisoformat(last) + timedelta(minutes=interval_min(r, now)) <= now
 
 
 def due(now=None, st=None):
@@ -139,14 +156,15 @@ def due(now=None, st=None):
     last = st.get("last_check")
     waiting = pending(st, now)
     every = min((interval_min(r, now) for r in waiting), default=EVERY_MIN)
-    check = bool(waiting) and (not last or datetime.fromisoformat(last) + timedelta(minutes=every) <= now)
+    check = any(item_due(r, now) for r in waiting)   # 건별(2026-12-13) — 전: 마지막 확인 뒤 가장 짧은 간격
     cal = calendar_stale(now)
     return {"due": check or bool(to_summarize(st)) or bool(cal), "check": check, "waiting": len(waiting), "to_summarize": len(to_summarize(st)),
             "calendar": cal, "every_min": every}
 
 
 WATCH = common.ROOT / "config" / "earnings_watch.yaml"
-CAL_MAX_H = 6   # 실적 일정이 이보다 오래되면 다시 받는다
+CAL_MAX_H = 24  # 실적 일정이 이보다 오래되면 다시 받는다 — 2026-12-13 6→24(ADR-053, Pulse Fiscal의 23%). 그 사이 미국 일정은
+                # radar/markets/earnings_calendar.py finnhub_topup(무료 키, run_hourly 6시간)이 보충한다
 
 
 def calendar_stale(now=None):
@@ -159,11 +177,24 @@ def calendar_stale(now=None):
         fetched = datetime.fromisoformat(json.loads(CAL.read_text(encoding="utf-8")).get("fetched"))
     except (TypeError, ValueError):
         return "일정 받은 시각 없음"
-    if WATCH.exists() and datetime.fromtimestamp(WATCH.stat().st_mtime, timezone.utc) > fetched:
-        return "감시 목록이 일정 뒤에 바뀜"
+    if WATCH.exists() and datetime.fromtimestamp(WATCH.stat().st_mtime, timezone.utc) > fetched and _new_non_us():
+        return "감시 목록에 비미국 종목이 일정 뒤에 들어옴"   # 미국 종목만 늘었으면 Finnhub 보충이 맡는다(2026-12-13)
     if now - fetched > timedelta(hours=CAL_MAX_H):
         return f"일정이 {CAL_MAX_H}시간 넘음"
     return None
+
+
+def _new_non_us():
+    """지난 Fiscal 일정 조회(targets) 뒤 감시 목록에 들어온 비미국 회사 키가 있나 — targets가 없는 옛 파일이면 True(전처럼)"""
+    try:
+        data = json.loads(CAL.read_text(encoding="utf-8"))
+        if "targets" not in data:
+            return True
+        from markets import earnings_calendar as ec
+        _, keys = ec.fiscal_targets(ec.watch())
+        return bool(set(keys) - set(data.get("targets") or []))
+    except Exception:
+        return True
 
 
 def _rel(p):
@@ -203,7 +234,7 @@ def written_before_transcript(rel, prev_check):
 def code(now=None):
     now = now or datetime.now(timezone.utc)
     st = refresh(common.load_state(STATE, {}), now)
-    items = [{"key": r["key"], "event": r["event"]} for r in pending(st, now)[:MAX_CHECK]]
+    items = [{"key": r["key"], "event": r["event"]} for r in pending(st, now) if item_due(r, now)][:MAX_CHECK]   # 차례가 된 건만(2026-12-13)
     common.save_state(STATE, st)
     return TPL.read_text(encoding="utf-8").replace("__ITEMS__", json.dumps(items)), len(items)
 
@@ -215,6 +246,9 @@ def put(path, now=None):
     st = refresh(common.load_state(STATE, {}), now)
     ev = st["events"]
     prev_check = st.get("last_check")
+    for x in [f"{f['key']}|{f['event']}" for f in data.get("found") or []] + [m for m in data.get("missing") or [] if isinstance(m, str)]:
+        if x in ev:   # 건별 마지막 확인 시각(오류 건은 남기지 않는다 — 다음 회차가 다시 묻는다)
+            ev[x]["last_checked"] = now.isoformat()
     for f in data.get("found") or []:
         r = ev.get(f"{f['key']}|{f['event']}")
         if r and r["status"] == "wait":

@@ -169,6 +169,12 @@ def fiscal_put(path):
     text = Path(path).read_text(encoding="utf-8")
     data = json.loads(text[text.index("{"):text.rindex("}") + 1])
     data["fetched"] = common.iso(common.now_kst())
+    try:   # 이번 조회 대상(transcript_watch._new_non_us가 감시 목록 변경 때 비미국 신규만 다시 받게 — 2026-12-13 ADR-053)
+        us, keys = fiscal_targets(watch())
+        data["targets"] = sorted(keys)
+        data["targets_us"] = sorted(us)
+    except Exception:
+        pass
     FISCAL.parent.mkdir(parents=True, exist_ok=True)
     FISCAL.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     return data
@@ -399,6 +405,93 @@ def run(days=21, send=None, force_collect=False):
         st["sent_day"] = today.isoformat()
     common.save_state("earnings_calendar", st)
     return len(events), added, sent, errors
+
+
+# ---------- Finnhub 보충(2026-12-13 마스터 지시 "Pulse가 사용하는 Fiscal.ai 호출 비중을 절반으로", ADR-053) ----------
+# Fiscal 일정 갱신을 6시간 → 24시간으로 늘린 사이, 미국 감시 종목의 새 일정·시각 변경은 Finnhub calendar/earnings(무료 키, 한 번 호출로 미국 전체)로 채운다.
+# 행 꼴은 Fiscal 행과 같고 src: finnhub. Finnhub 분기·연도는 회계 기준(NVDA 2027Q3·ORCL 2027Q2 — Fiscal 이벤트 키와 같은 꼴). 같은 회사 Fiscal 행이 ±5일에 있으면 넣지 않는다.
+TOPUP_STATE = "finnhub_calendar_topup"
+
+
+def _et_utc(d, hm):
+    """미국 동부 현지 시각 → UTC(서머타임: 3월 둘째 일요일 ~ 11월 첫째 일요일)"""
+    y = d.year
+    mar = date(y, 3, 8) + timedelta(days=(6 - date(y, 3, 8).weekday()) % 7)
+    nov = date(y, 11, 1) + timedelta(days=(6 - date(y, 11, 1).weekday()) % 7)
+    off = 4 if mar <= d < nov else 5
+    h, m = hm
+    return datetime(d.year, d.month, d.day, h, m) + timedelta(hours=off)
+
+
+def _us_key(ticker, wid):
+    k = (((common.load_yaml("config/fiscal_keys.yaml") or {}).get("keys") or {}).get(wid) or {}).get("key")
+    if k:
+        return k
+    g = common.ROOT / "knowledge" / "models" / "universe" / "global.csv"
+    if g.exists():
+        with g.open(encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                if r["market"] == "us" and r["code"].upper() == ticker.upper() and r.get("exchange") in ("NYSE", "NASDAQ"):
+                    return f"{r['exchange']}_{ticker.upper()}"
+    return None
+
+
+def finnhub_topup(days=21, rows=None, data=None, wl=None):
+    """→ 추가한 행 수. rows(시험용)를 주면 Finnhub를 부르지 않는다"""
+    wl = wl if wl is not None else watch()
+    us, _ = fiscal_targets(wl)
+    today = common.now_kst().date()
+    if rows is None:
+        sys.path.insert(0, str(common.ROOT / "radar"))
+        import fund_free
+        r = fund_free.calendar((today - timedelta(days=1)).isoformat(), (today + timedelta(days=days)).isoformat())
+        if r.get("error"):
+            return 0
+        rows = json.loads((fund_free.CACHE / f"calendar_{(today - timedelta(days=1)).isoformat()}_{(today + timedelta(days=days)).isoformat()}.json").read_text(encoding="utf-8"))
+    if data is None:
+        data = json.loads(FISCAL.read_text(encoding="utf-8")) if FISCAL.exists() else {"events": []}
+    ev = data.setdefault("events", [])
+    have = {}
+    for e in ev:
+        have.setdefault(str(e.get("ticker") or "").upper(), []).append(e)
+    added = 0
+    for r in rows:
+        t = str(r.get("symbol") or "").upper()
+        if t not in us or not r.get("date") or not r.get("quarter") or not r.get("year"):
+            continue
+        d = date.fromisoformat(r["date"])
+        same = [e for e in have.get(t, []) if e.get("date") and abs((date.fromisoformat(e["date"]) - d).days) <= 5]
+        if any(e.get("src") != "finnhub" for e in same):
+            continue   # Fiscal 행이 있다 — 그쪽이 정본
+        key = _us_key(t, us[t])
+        if not key:
+            continue
+        hour = r.get("hour") or ""
+        utc = _et_utc(d, (16, 30) if hour == "amc" else (8, 30) if hour == "bmo" else (12, 0))
+        row = {"key": key, "ticker": t, "exchange": key.split("_")[0], "country": "US", "name": t, "date": r["date"], "status": "estimated",
+               "session": {"amc": "after_close", "bmo": "before_open"}.get(hour, "during_market"), "utc": utc.strftime("%Y-%m-%dT%H:%M:00Z"),
+               "period": f"Q{r['quarter']} {r['year']}", "window": None, "q": "us", "roles": ["financial_results_release", "earnings_call_for_results"], "src": "finnhub"}
+        for e in [e for e in same if e.get("src") == "finnhub"]:
+            ev.remove(e)   # 지난 보충 행은 새 값으로 바꾼다(시각·날짜 변경)
+        ev.append(row)
+        have.setdefault(t, []).append(row)
+        added += 1
+    data["finnhub_topup"] = common.iso(common.now_kst())
+    if FISCAL.exists() or added:
+        FISCAL.parent.mkdir(parents=True, exist_ok=True)
+        FISCAL.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    return added
+
+
+def run_topup():
+    """run_hourly용 — 6시간마다(Fiscal 일정이 24시간 주기라 그 사이 보충)"""
+    st = common.load_state(TOPUP_STATE, {})
+    now = common.now_kst()
+    if st.get("at") and now - datetime.fromisoformat(st["at"]) < timedelta(hours=6):
+        return ("6시간 안", 0)
+    n = finnhub_topup()
+    common.save_state(TOPUP_STATE, {"at": common.iso(now), "added": n})
+    return (f"Finnhub 미국 일정 보충 {n}건", 0)
 
 
 def main(argv):

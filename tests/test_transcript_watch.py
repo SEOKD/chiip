@@ -41,6 +41,31 @@ class TestTranscriptWatch(unittest.TestCase):
             x.stop()
         self.tmp.cleanup()
 
+    def test_per_item_schedule(self):   # 2026-12-13(ADR-053) — 확인한 건은 제 간격이 지나야 다시 묻는다, tier 2는 성기게
+        from datetime import timedelta
+        st = tw.refresh(tw.common.load_state("transcripts"), NOW)
+        tw.common.save_state("transcripts", st)
+        f =Path(self.tmp.name) / "out.json"
+        f.write_text(json.dumps({"found": [], "missing": ["NASDAQ_AAA|q3-2026", "NASDAQ_BBB|q1-2027"], "errors": []}), encoding="utf-8")
+        tw.put(f, NOW)
+        st = tw.refresh(tw.common.load_state("transcripts"), NOW)
+        self.assertFalse(tw.due(NOW + timedelta(minutes=10), st)["check"])
+        aaa = st["events"]["NASDAQ_AAA|q3-2026"]
+        bbb = st["events"]["NASDAQ_BBB|q1-2027"]
+        self.assertEqual(tw.interval_min(aaa, NOW), 30)    # tier 0, 콜 뒤 약 2.5시간
+        self.assertEqual(tw.interval_min(bbb, NOW), 90)    # tier 2, 콜 뒤 약 11시간
+        later = NOW + timedelta(minutes=31)
+        code, n = tw.code(later)
+        self.assertEqual(n, 1)                              # AAA만 차례 — BBB는 90분 전까지 묻지 않는다
+        self.assertIn("NASDAQ_AAA", code)
+
+    def test_finnhub_row_superseded_by_fiscal(self):
+        cal = {"events": [{"key": "NASDAQ_DDD", "ticker": "DDD", "date": "2026-10-29", "utc": "2026-10-29T21:30:00Z", "period": "Q4 2026", "src": "finnhub"},
+                          {"key": "NASDAQ_DDD", "ticker": "DDD", "date": "2026-10-29", "utc": "2026-10-29T21:00:00Z", "period": "Q1 2027"}]}
+        st = tw.refresh({}, NOW, cal)
+        self.assertEqual(st["events"]["NASDAQ_DDD|q4-2026"]["status"], "superseded")
+        self.assertEqual(st["events"]["NASDAQ_DDD|q1-2027"]["status"], "wait")
+
     def test_event_key(self):
         self.assertEqual(tw.event_key("Q1 2027"), "q1-2027")
         self.assertEqual(tw.event_key("FY 2026"), "q4-2026")
