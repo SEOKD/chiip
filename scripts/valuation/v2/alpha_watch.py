@@ -603,6 +603,57 @@ def evaluate_and_send(eid, reasons, alpha_total, send, c_all, update_note=None, 
     return text, sent
 
 
+RESCORE_LOG = ROOT / "knowledge" / "models" / "discovery" / "event_rescore.csv"
+RESCORE_TYPES = ("실적", "보도자료", "공시", "IR 질의응답", "IR 자료", "회사 원문", "속보", "숏 리포트")
+
+
+def event_rescore(items, rows, now):
+    """기존 목록 종목에 사건(어닝·프레스·콘퍼런스·MOU·M&A·내러티브·테마)이 뜨면 알파를 다시 매긴다 — 마스터 지시 2026-12-13
+    "기존 리스트에 있는 종목의 이벤트(어닝, 프레스, 콘퍼런스, MOU, M&A, 내러티브, 테마 등)가 뜨면 알파 점수를 산정하고 알파 점수가 5.0점 이상인 종목 중에 하나를 골라 텐배거 리포트".
+    알파가 사건보다 옛날(scored_on < 사건일)일 때만, 하루 rescore_daily_max개(config/daily_new.yaml, 모델 부담 상한).
+    기록은 event_rescore.csv — pick_report가 '기존 종목 이벤트' 후보로 읽는다(재산정 뒤 5.0 이상이고 지난 리포트보다 새 사건)"""
+    import csv as _csv
+    import gate_ids
+    sys.path.insert(0, str(ROOT / "radar"))
+    import daily_new
+    cap = int((common.load_yaml("config/daily_new.yaml") or {}).get("rescore_daily_max", 15))
+    st = common.load_state("event_rescore", {})
+    day = now.date().isoformat()
+    if st.get("day") != day:
+        st = {"day": day, "n": 0, "ids": []}
+    added, log = 0, []
+    watch = gate_ids.watch()
+    for it in items:
+        if st["n"] >= cap:
+            break
+        cats = daily_new.event_cat(f"{it.get('doc_type', '')} {it.get('title', '')} {it.get('impact', '')}")
+        if it.get("doc_type") not in RESCORE_TYPES or not cats:
+            continue
+        ev_day = str(it.get("published_at") or it.get("saved_at") or day)[:10].replace("-", "")
+        for e in it.get("entities_matched") or []:
+            r = rows.get(e) or {}
+            if e not in watch or r.get("total") is None or e in st["ids"] or str(r.get("scored_on") or "") >= ev_day:
+                continue
+            why = f"이벤트 재산정({'/'.join(cats)}) — {it.get('doc_type')}: {str(it.get('title', ''))[:90]}"
+            if enqueue(e, r.get("name") or e, why, "알파 산정", refs={why: it}):
+                added += 1
+            st["n"] += 1
+            st["ids"].append(e)
+            log.append({"date": day, "id": e, "events": "/".join(cats), "alpha_before": r.get("total"), "reason": why[:200]})
+            if st["n"] >= cap:
+                break
+    if log:
+        new = not RESCORE_LOG.exists()
+        RESCORE_LOG.parent.mkdir(parents=True, exist_ok=True)
+        with RESCORE_LOG.open("a", encoding="utf-8", newline="") as fh:
+            w = _csv.DictWriter(fh, fieldnames=["date", "id", "events", "alpha_before", "reason"])
+            if new:
+                w.writeheader()
+            w.writerows(log)
+    common.save_state("event_rescore", st)
+    return added
+
+
 def run(send=True, now=None):
     """run_hourly용 — (감지 수, 발송 수, 대기열 추가 수)"""
     import score as alpha
@@ -635,6 +686,7 @@ def run(send=True, now=None):
             if e in gate_ids.watch() and (rows.get(e) or {}).get("total") is None:
                 why = f"{it['doc_type']}: {it.get('title', '')[:90]}"
                 n_q += enqueue(e, e, why, "알파 산정", refs={why: it})
+    n_q += event_rescore(items, rows, now)   # 기존 목록 종목 이벤트 → 알파 재산정(2026-12-13, ADR-051)
     for eid, reasons in found.items():
         if evaluated.get(eid) == now.date().isoformat() and eid not in p0:
             continue

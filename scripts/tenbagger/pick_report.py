@@ -192,12 +192,13 @@ def fresh_pick(today, uni, done, alpha_rows, th):
         return (k not in ever and str(tk or "").upper() not in ever and k not in done and str(tk or "") not in done
                 and not kr_no_script(k, uni))
     a = [(k, v) for k, v in alpha_rows.items() if (v.get("total") or 0) >= th and new(k, (uni.get(k) or {}).get("ticker"))]
-    a.sort(key=lambda kv: (-hits.get(kv[0], 0), -(kv[1].get("total") or 0)))
+    tiers = script_tiers(today, [k for k, _ in a])   # 2026-12-13: 스크립트 제공(Fiscal 재무+전문 또는 IR 실적 스크립트·Q&A) 먼저 — ADR-051
+    a.sort(key=lambda kv: ({"A": 0, "U": 1, "B": 2, "N": 3}.get(tiers.get(kv[0], "U"), 1), -hits.get(kv[0], 0), -(kv[1].get("scored_on") and int(kv[1]["scored_on"]) or 0) // 7, -(kv[1].get("total") or 0)))
     if a:
         k, v = a[0]
         u = uni.get(k, {})
-        return {"id": k, "name": v.get("name") or u.get("name"), "ticker": u.get("ticker"),
-                "reason": f"신규 발굴 — 알파 {v.get('total')}, 첫 Analysis" + (f", Pulse 최근 {PULSE_DAYS}일 {hits[k]}건" if hits.get(k) else "")}
+        return {"id": k, "name": v.get("name") or u.get("name"), "ticker": u.get("ticker"), "script": tiers.get(k, "U"),
+                "reason": f"신규 발굴 — 알파 {v.get('total')}, 첫 Analysis, 스크립트 {SCRIPT_TXT.get(tiers.get(k, 'U'))}" + (f", Pulse 최근 {PULSE_DAYS}일 {hits[k]}건" if hits.get(k) else "")}
     b = [(k, n) for k, n in hits.items() if k not in alpha_rows and new(k, (uni.get(k) or {}).get("ticker"))]
     b.sort(key=lambda kn: -kn[1])
     if b:
@@ -207,6 +208,53 @@ def fresh_pick(today, uni, done, alpha_rows, th):
         return {"id": k, "name": u.get("name") or k, "ticker": tk, "needs_alpha": True,
                 "reason": f"신규 발굴 — Pulse 최근 {PULSE_DAYS}일 P0·P1 {n}건, 알파 미산정(먼저 산정 → 5.0 이상일 때만)"}
     return None
+
+
+EVENT_LOG = ROOT / "knowledge" / "models" / "discovery" / "event_rescore.csv"
+SCRIPT_TXT = {"A": "제공(Fiscal 재무+전문 또는 IR 스크립트)", "U": "미확인", "B": "재무만", "N": "없음"}
+
+
+def script_tiers(today, ids):
+    """radar/daily_new.tier — A·U·B·N(ADR-051). 실패하면 전부 U"""
+    try:
+        sys.path.insert(0, str(ROOT / "radar"))
+        import daily_new
+        cov, seed = daily_new.cov_load(), daily_new.cov_seed()
+        return {i: daily_new.tier(i, cov, seed, today) for i in ids}
+    except Exception:
+        return {}
+
+
+def event_pick(today, uni, done, alpha_rows, th):
+    """기존 종목 이벤트 — Analysis를 쓴 적 있는 종목에 사건이 떠 알파를 다시 매겼고(event_rescore.csv) 그 점수가 5.0 이상이며
+    재산정이 지난 리포트보다 뒤인 종목(마스터 지시 2026-12-13 "기존 리스트에 있는 종목의 이벤트 … 알파 점수를 산정하고 5.0점 이상인 종목 중에 하나"). 신규 발굴 다음 순위"""
+    f = EVENT_LOG
+    if not f.exists():
+        return None
+    last = {}
+    if LOG.exists():
+        with LOG.open(encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                last[r["id"]] = max(last.get(r["id"], ""), r["date"])
+    with f.open(encoding="utf-8", newline="") as fh:
+        ev = [r for r in csv.DictReader(fh) if r.get("date", "") >= (today - timedelta(days=14)).isoformat()]
+    best = None
+    for r in sorted(ev, key=lambda r: r["date"], reverse=True):
+        k = r["id"]
+        v = alpha_rows.get(k) or {}
+        tk = (uni.get(k) or {}).get("ticker")
+        if k in done or str(tk or "") in done or (v.get("total") or 0) < th or kr_no_script(k, uni):
+            continue
+        if str(v.get("scored_on") or "") < r["date"].replace("-", "") or last.get(k, "") >= r["date"]:
+            continue   # 아직 재산정 전이거나, 그 사건 뒤에 이미 리포트를 썼다
+        if best is None or (v.get("total") or 0) > (alpha_rows.get(best[0]) or {}).get("total", 0):
+            best = (k, r)
+    if not best:
+        return None
+    k, r = best
+    v, u = alpha_rows.get(k) or {}, uni.get(k) or {}
+    return {"id": k, "name": v.get("name") or u.get("name"), "ticker": u.get("ticker"),
+            "reason": f"기존 종목 이벤트({r['events']}) — 재산정 알파 {v.get('total')}(전 {r.get('alpha_before')}), 지난 리포트 {last.get(k) or '없음'}"}
 
 
 def notion_pick(today, uni):
@@ -398,6 +446,9 @@ def pick(today=None):
         return hit
     hit = notion_pick(today, uni)
     if hit and alpha_ok(hit["id"], hit.get("ticker")):
+        return hit
+    hit = event_pick(today, uni, done, d.get("rows") or {}, th)   # 기존 종목 이벤트 → 재산정 알파 5.0 이상(2026-12-13)
+    if hit:
         return hit
     tb = ROOT / "knowledge" / "models" / "tenbagger" / "watch.csv"
     if tb.exists():
@@ -629,6 +680,11 @@ def main(argv):
         d.pop(argv[1], None)
         BLOCKED.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
         return 0
+    if argv and argv[0] in ("--slate", "--choose") and "--force" not in argv:   # 2026-12-13 마스터 지시 "Analysis를 기존 시스템으로 되돌리자" — 슬레이트 흐름 중단(ADR-051)
+        print(json.dumps({"stopped": True, "why": "2026-12-13 슬레이트 흐름 중단 — Pulse 발굴·이벤트 → 알파 5.0 이상 → 한 종목(신규 우선). "
+                          "`py scripts/tenbagger/pick_report.py`(인자 없음)를 쓴다. 굳이 돌리려면 --force"}, ensure_ascii=False))
+        return 3
+    argv = [x for x in argv if x != "--force"] if argv and argv[0] in ("--slate", "--choose") else argv
     if argv and argv[0] == "--slate":   # 회차 50종목 발굴(신규 40개 이상·미국 20개 이상, 2026-12-12)
         print(json.dumps(build_slate(), ensure_ascii=False, indent=1))
         return 0

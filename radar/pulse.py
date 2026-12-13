@@ -1026,6 +1026,12 @@ def run(now=None, peek=False):
         ibd = ib_digest_feed.status(now)
     except Exception as exc:
         ibd = {"due": False, "error": type(exc).__name__}
+    try:   # 신규 발굴 스크립트 제공 확인(2026-12-13 ADR-051) — 하루 한 번, radar/daily_new.py가 확인 대기를 걸면 모델이 Fiscal.ai로 확인(2-0)
+        import daily_new
+        dnw = daily_new.status(now.date())
+        dnw["due"] = bool(dnw.get("cov_pending")) and not dnw.get("allocated")
+    except Exception as exc:
+        dnw = {"due": False, "error": type(exc).__name__}
     try:   # Chiip Memory Channel Check(2026-11-18 마스터 지시 "업로드되는 모든 pdf를 모두 읽고 풀이 및 해설해 텔레그램으로") — 새 PDF가 있을 때만
         import channel_check_feed
         mcc = channel_check_feed.status(now)
@@ -1074,7 +1080,7 @@ def run(now=None, peek=False):
     except Exception as exc:
         body_hold = []
         errors.append(f"본문 보류: {type(exc).__name__}")
-    if not sources and not body_hold and (not q or busy) and not tw.get("due") and not ibc.get("due") and not jp.get("due") and not ex.get("due") and not heal.get("due") and not soc.get("due") and not i13.get("due") and not fdocs.get("due") and not iq.get("due") and not iev.get("due") and not ibd.get("due") and not gpu.get("due") and not tki.get("due") and not mspot.get("due") and not gday.get("due") and not rreq.get("due") and not _spot_due(rdm):
+    if not sources and not body_hold and (not q or busy) and not tw.get("due") and not ibc.get("due") and not jp.get("due") and not ex.get("due") and not heal.get("due") and not soc.get("due") and not i13.get("due") and not fdocs.get("due") and not iq.get("due") and not iev.get("due") and not ibd.get("due") and not dnw.get("due") and not gpu.get("due") and not tki.get("due") and not mspot.get("due") and not gday.get("due") and not rreq.get("due") and not _spot_due(rdm):
         if not peek:
             common.save_state(STATE, st)
         return None, (f"[펄스] 새 원본 없음 · 알파 산정 대기 {len(q)}{'(valuation-queue 실행 창)' if busy and q else ''}"
@@ -1108,7 +1114,7 @@ def run(now=None, peek=False):
             "earnings_unsent": _earnings_unsent(),   # 콜 반영 정리 파일을 쓰고 안 보낸 건(2일 안) — 이 회차에 보내고 --done(2026-12-06 세일즈포스 누락)
             "candidates": candidates(sources, watch)[:20],
             "queue": {"alpha": [{"id": x["id"], "name": x.get("name"), "reason": x.get("reason")} for x in q], "busy": busy},
-            "transcripts": tw, "ib_conf": ibc, "jp_transcripts": jp, "exclusive": ex, "repair": heal, "social": soc, "inst13f": i13, "fiscal_ir_docs": fdocs, "industry_quarter": iq, "industry_event": iev, "ib_digest": ibd, "channel_check": mcc, "gpu_weekly": gpu, "token_index": tki, "memory_spot": mspot, "spot_report": rdm, "breadth": brd, "gpu_daily": gday, "report_requests": rreq, "body_hold": body_hold, "tg_other": st.pop("tg_other", []), "deliver_max": DELIVER_MAX, "earnings_max": EARNINGS_MAX}
+            "transcripts": tw, "ib_conf": ibc, "jp_transcripts": jp, "exclusive": ex, "repair": heal, "social": soc, "inst13f": i13, "fiscal_ir_docs": fdocs, "industry_quarter": iq, "industry_event": iev, "ib_digest": ibd, "daily_new": dnw, "channel_check": mcc, "gpu_weekly": gpu, "token_index": tki, "memory_spot": mspot, "spot_report": rdm, "breadth": brd, "gpu_daily": gday, "report_requests": rreq, "body_hold": body_hold, "tg_other": st.pop("tg_other", []), "deliver_max": DELIVER_MAX, "earnings_max": EARNINGS_MAX}
     ir_ledger.offered([s["url"] for s in data["sources"] if s.get("source_class") == ir_ledger.CLASS], now)
     if body_hold:
         fulltext.offered([h["item"]["item_id"] for h in body_hold], now)
