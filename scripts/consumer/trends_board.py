@@ -59,20 +59,54 @@ def prices(macro):
                    for sid, r in macro.get("series", {}).items() if r.get("cat") == "price" and r.get("yoy3") is not None], key=lambda x: -(x["z"] or -99))
 
 
+def near(h, al, n=8):
+    """상승 근접 — 가속·5년 z 중 하나만 상승 문턱을 넘고 다른 하나도 플러스인 업종(2026-12-13)"""
+    out = []
+    for f in h.values():
+        for r in f:
+            if r["flag"] or r["accel_pp"] is None or r["z"] is None:
+                continue
+            thr = al.get("accel_pp_noisy", 8) if r.get("noisy") else al.get("accel_pp", 3)
+            ua, uz = r["accel_pp"] >= thr, r["z"] >= al.get("z", 1.5)
+            if (ua != uz) and r["accel_pp"] > 0 and r["z"] > 0:
+                lack = f"5년 z {r['z']:+.2f} < +{al.get('z', 1.5)}" if ua else f"가속 {r['accel_pp']:+.1f}%p < +{thr:g}%p"
+                nm = r["name"] if not r.get("region") or str(r["region"]) in r["name"] else f"{r['region']} {r['name']}"
+                out.append({**r, "name": nm, "lack": lack, "score": r["accel_pp"] / thr + r["z"] / al.get("z", 1.5)})
+    return sorted(out, key=lambda x: -x["score"])[:n]
+
+
 def render(macro, disc, day):
     h = heat(macro)
     flagged = [r for f in h.values() for r in f if r["flag"]]
     L = [f"# 한국 외 소비 트렌드 보드 — {day}", "",
          "공식 통계는 무엇이 실제로 팔리는지(월간, 늦지만 정직하다), 상향식 발굴은 무엇이 막 뜨는지(매일, 빠르지만 단서다)를 본다. "
          "노출 종목은 업종·브랜드로 연결한 가설이다(금지표: 업종 판매 증가 → 특정 기업 매출, 관심 증가 → 매출).", ""]
-    L += ["## ■ 문턱을 넘은 업종", ""]
-    if flagged:
-        L += ["| 업종 | 기준 달 | 3개월 YoY | 가속 | 5년 z | 노출 종목(가설) |", "|---|---|---|---|---|---|"]
-        for r in sorted(flagged, key=lambda x: -abs(x["accel_pp"] or 0)):
-            L.append(f"| {'▲' if r['flag'] == 'up' else '▼'} {r['name']} | {r['month']} | {pct(r['yoy3'])} | {pp(r['accel_pp'])} | {zz(r['z'])} | {ex_short(r['exposure'])} |")
+    # 상승 먼저(2026-12-13 마스터 지시 "투자자 입장에서는 상승이 가속화된 종목을 알고 싶어 하지 않을까?") — ▲ 상승 가속 → ▲ 상승 근접 → ▼ 하락 가속(위험 점검)
+    al = macro.get("alert") or {}
+    up = sorted([r for r in flagged if r["flag"] == "up"], key=lambda x: -(x["accel_pp"] or 0))
+    down = sorted([r for r in flagged if r["flag"] == "down"], key=lambda x: (x["accel_pp"] or 0))
+    nr = near(h, al)
+    head = "| 업종 | 기준 달 | 3개월 YoY | 가속 | 5년 z | {} |"
+    L += ["## ■ ▲ 상승 가속 업종 — 평소보다 빨라진 곳(관심 후보)", ""]
+    if up:
+        L += [head.format("노출 종목(관심 후보·가설)"), "|---|---|---|---|---|---|"]
+        L += [f"| ▲ {r['name']} | {r['month']} | {pct(r['yoy3'])} | {pp(r['accel_pp'])} | {zz(r['z'])} | {ex_short(r['exposure'])} |" for r in up]
+    else:
+        L.append("이번에는 두 조건을 다 넘은 상승 업종이 없다 — 아래 '상승 근접'이 다음 후보다.")
+    L += ["", "## ■ ▲ 상승 근접 — 조건 하나만 넘은 곳(관찰)", ""]
+    if nr:
+        L += ["| 업종 | 기준 달 | 3개월 YoY | 가속 | 5년 z | 모자란 조건 | 노출 종목(가설) |", "|---|---|---|---|---|---|---|"]
+        L += [f"| {r['name']} | {r['month']} | {pct(r['yoy3'])} | {pp(r['accel_pp'])} | {zz(r['z'])} | {r['lack']} | {ex_short(r['exposure'])} |" for r in nr]
     else:
         L.append("이번에는 없다.")
-    L += ["", f"문턱: 가속 ±{(macro.get('alert') or {}).get('accel_pp', 3)}%p와 5년 z ±1.5가 같은 방향(가계조사 품목은 표본 조사라 ±8%p)."]
+    L += ["", "## ■ ▼ 하락 가속 — 평소보다 느려진 곳(위험 점검)", ""]
+    if down:
+        L += [head.format("노출 종목(실적 하향 위험 점검·가설)"), "|---|---|---|---|---|---|"]
+        L += [f"| ▼ {r['name']} | {r['month']} | {pct(r['yoy3'])} | {pp(r['accel_pp'])} | {zz(r['z'])} | {ex_short(r['exposure'])} |" for r in down]
+    else:
+        L.append("이번에는 없다.")
+    L += ["", f"기준: '빨라짐' = 최근 3개월 증가율이 3개월 전보다 +{al.get('accel_pp', 3)}%p 이상 오르고(가속) 지난 5년 평소 범위의 +1.5 표준편차 밖(5년 z)일 때 — 두 조건을 같은 방향으로 함께 넘어야 한다. "
+          f"'근접'은 하나만 넘고 다른 하나도 플러스인 곳. 일본 가계조사 품목은 표본이 출렁여 가속 ±{al.get('accel_pp_noisy', 8)}%p. 물가 지표는 업종 판매가 아니라 여기서 뺀다."]
     for fam, title in FAMILY:
         rows = h.get(fam) or []
         if not rows:
@@ -153,7 +187,7 @@ def run(day=None):
     out = OUTDIR / f"trends_{day}.md"
     out.write_text(md, encoding="utf-8")
     # 시계열은 macro_series.csv(최근 72개월)에 있다 — 보드 파일에는 넣지 않는다(매일 다시 쓰는 파일이 무거워지지 않게)
-    BOARD.write_text(json.dumps({"day": day, "macro_as_of": macro.get("as_of"), "discovery_as_of": disc.get("as_of"), "heat": h, "flags": flagged, "prices": pr,
+    BOARD.write_text(json.dumps({"day": day, "macro_as_of": macro.get("as_of"), "discovery_as_of": disc.get("as_of"), "heat": h, "flags": flagged, "near": near(h, macro.get("alert") or {}), "prices": pr,
                                  "alerts": disc.get("alerts") or [], "rising": disc.get("rising") or {}, "baseline_days": disc.get("baseline_days"),
                                  "series_file": "knowledge/models/consumer_trends/macro_series.csv", "sources": SOURCES}, ensure_ascii=False, indent=1), encoding="utf-8")
     return out, len(flagged)

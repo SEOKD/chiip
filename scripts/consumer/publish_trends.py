@@ -37,21 +37,29 @@ def md(day):
     return (OUT / f"trends_{day}.md").read_text(encoding="utf-8")
 
 
-def threshold_rows(text):
-    """'■ 문턱을 넘은 업종' 표의 행 → [(업종, 3개월 YoY, 가속)]"""
-    sec = text.split("■ 문턱을 넘은 업종", 1)[-1].split("\n## ", 1)[0]
+def section_rows(text, key):
+    """보드 md에서 제목에 key가 든 절의 표 행 → [(업종, 3개월 YoY, 가속, 모자란 조건 또는 '')]"""
+    parts = text.split("\n## ")
+    sec = next((p for p in parts if p.startswith("■") and key in p.splitlines()[0]), "")
     out = []
-    for line in sec.splitlines():
+    for line in sec.splitlines()[1:]:
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if len(cells) >= 4 and cells[0] not in ("업종", "") and not set(cells[0]) <= set("-: "):
-            out.append((cells[0], cells[2], cells[3]))
+        if len(cells) >= 5 and cells[0] not in ("업종", "") and not set(cells[0]) <= set("-: "):
+            out.append((cells[0], cells[2], cells[3], cells[5] if len(cells) >= 7 else ""))
     return out
 
 
+def threshold_rows(text):
+    """두 조건을 다 넘은 업종(▲ 먼저, ▼ 뒤) — 옛 보드('■ 문턱을 넘은 업종')도 읽는다"""
+    rows = section_rows(text, "상승 가속") + section_rows(text, "하락 가속")
+    return rows or section_rows(text, "문턱을 넘은")
+
+
 def title(day):
-    rows = threshold_rows(md(day))
-    head = ", ".join(r[0].lstrip("▲▼ ") for r in rows[:3]) or "문턱 업종 없음"
-    return f"Consumer Trends {day} — {head}"
+    t = md(day)
+    up, nr = section_rows(t, "상승 가속"), section_rows(t, "상승 근접")
+    head = ", ".join(r[0].lstrip("▲▼ ") for r in (up or nr)[:3]) or "상승 업종 없음"
+    return f"Consumer Trends {day} — {'▲ ' if up else '근접 '}{head}"
 
 
 def prep(day):
@@ -78,14 +86,22 @@ def record_notion(day, page=None, fail=None):
 
 
 def message(day):
+    """상승 먼저(2026-12-13 마스터 지시): ▲ 상승 가속(관심 후보) → ▲ 상승 근접 → ▼ 하락 가속(위험 점검)"""
     st = (common.load_state(STATE, {}).get(day) or {})
-    rows = threshold_rows(md(day))
+    t = md(day)
+    up, nr, dn = section_rows(t, "상승 가속"), section_rows(t, "상승 근접"), section_rows(t, "하락 가속")
+    if not (up or nr or dn):   # 옛 보드
+        rows = section_rows(t, "문턱을 넘은")
+        up, dn = [r for r in rows if r[0].startswith("▲")], [r for r in rows if r[0].startswith("▼")]
     L = [f"[Chiip Consumer Trends] {day}", ""]
-    if rows:
-        L.append(f"문턱을 넘은 업종 {len(rows)}곳")
-        L += [f"· {n} — 3개월 YoY {y}, 가속 {a}" for n, y, a in rows[:6]]
-    else:
-        L.append("이번 주 문턱을 넘은 업종 없음")
+    L.append(f"▲ 상승 가속(관심 후보) {len(up)}곳" if up else "▲ 상승 가속: 이번 주 없음")
+    L += [f"· {n.lstrip('▲ ')} — 3개월 YoY {y}, 가속 {a}" for n, y, a, _ in up[:5]]
+    if nr:
+        L += ["", f"▲ 상승 근접(조건 하나만) {len(nr)}곳"]
+        L += [f"· {n} — 3개월 YoY {y}, 가속 {a} · 모자람: {lk}" for n, y, a, lk in nr[:4]]
+    if dn:
+        L += ["", f"▼ 하락 가속(위험 점검) {len(dn)}곳"]
+        L += [f"· {n.lstrip('▼ ')} — 3개월 YoY {y}, 가속 {a}" for n, y, a, _ in dn[:4]]
     L += ["", f"[대시보드 보기]({DASH})"]
     L.append(f"[노션]({st['notion']})" if st.get("notion") else "노션 기록 실패 — 다음 회차에 다시 올립니다")
     return "\n".join(L + ["", DISCLAIMER])
