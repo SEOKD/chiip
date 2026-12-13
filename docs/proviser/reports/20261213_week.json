@@ -1,0 +1,926 @@
+{
+ "date": "2026-12-13",
+ "week": true,
+ "reports": [
+  {
+   "id": "co-ase",
+   "ticker": "ASX",
+   "json": "outputs\\tenbagger\\reports\\20261212_ASX.json",
+   "auto": 9.3,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "경고",
+     "detail": "datapack_check 9.5/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 31.2 vs 가격 31.2 · 시총 69.74"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "통과",
+     "detail": "조회 2026-12-12 · 리포트 2026-12-12"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "통과",
+     "detail": "모두 있음"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 31(사진 0) · svg 31"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "통과",
+     "detail": "출처 30 · 1차 2"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 -47.2% vs 표기 -47.2%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 18.3 · 약세 9.39 · 강세 27.58"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 5개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  },
+  {
+   "id": "co-comfort",
+   "ticker": "FIX",
+   "json": "outputs\\tenbagger\\reports\\20261212_FIX.json",
+   "auto": 8.6,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "경고",
+     "detail": "datapack_check 9.8/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 1098.47 vs 가격 1098.47 · 시총 38.43"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "실패",
+     "detail": "조회 2026-11-15 · 리포트 2026-12-12"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "통과",
+     "detail": "모두 있음"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 39(사진 1) · svg 39"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "통과",
+     "detail": "출처 31 · 1차 12"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 +2.6% vs 표기 +2.6%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 1006.0 · 약세 732.58 · 강세 1684.09"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 5개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  },
+  {
+   "id": "co-eaton",
+   "ticker": "ETN",
+   "json": "outputs\\tenbagger\\reports\\20261212_ETN.json",
+   "auto": 8.2,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "실패",
+     "detail": "datapack_check 6.3/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 320.37 vs 가격 320.37 · 시총 124.46"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "실패",
+     "detail": "조회일 없음(-)"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "통과",
+     "detail": "모두 있음"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 30(사진 1) · svg 30"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "통과",
+     "detail": "출처 28 · 1차 5"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 -10.5% vs 표기 -10.5%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 275.0 · 약세 192.51 · 강세 413.99"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 4개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  },
+  {
+   "id": "co-emcor",
+   "ticker": "EME",
+   "json": "outputs\\tenbagger\\reports\\20261212_EME.json",
+   "auto": 8.9,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "통과",
+     "detail": "datapack_check 10.0/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 639.48 vs 가격 634.97 · 시총 27.8"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "실패",
+     "detail": "조회 2026-11-29 · 리포트 2026-12-12"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "통과",
+     "detail": "모두 있음"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 41(사진 0) · svg 41"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "통과",
+     "detail": "출처 28 · 1차 8"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 -17.9% vs 표기 -17.9%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 578.0 · 약세 347.0 · 강세 733.49"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 5개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  },
+  {
+   "id": "co-schneider",
+   "ticker": "SU",
+   "json": "outputs\\tenbagger\\reports\\20261212_SU.json",
+   "auto": 8.6,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "경고",
+     "detail": "datapack_check 8.1/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 226.0 vs 가격 226.0 · 시총 132.8"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "통과",
+     "detail": "조회 2026-12-12 · 리포트 2026-12-12"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "경고",
+     "detail": "빠짐: 수급"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 20(사진 0) · svg 20"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "경고",
+     "detail": "출처 25 · 1차 0"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 +2.5% vs 표기 +2.5%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 215.0 · 약세 162.94 · 강세 326.85"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 4개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  },
+  {
+   "id": "co-sterling",
+   "ticker": "STRL",
+   "json": "outputs\\tenbagger\\reports\\20261212_STRL.json",
+   "auto": 8.9,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "통과",
+     "detail": "datapack_check 10.0/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 286.42 vs 가격 286.42 · 시총 8.74"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "실패",
+     "detail": "조회 2026-11-03 · 리포트 2026-12-12"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "통과",
+     "detail": "모두 있음"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 36(사진 0) · svg 36"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "통과",
+     "detail": "출처 45 · 1차 11"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 +37.8% vs 표기 +37.8%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 402.0 · 약세 267.18 · 강세 642.05"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 5개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  },
+  {
+   "id": "co-vertiv",
+   "ticker": "VRT",
+   "json": "outputs\\tenbagger\\reports\\20261212_VRT.json",
+   "auto": 8.9,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "통과",
+     "detail": "datapack_check 10.0/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 172.29 vs 가격 172.29 · 시총 66.34"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "실패",
+     "detail": "조회 2026-11-16 · 리포트 2026-12-12"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "통과",
+     "detail": "모두 있음"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 43(사진 1) · svg 43"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "통과",
+     "detail": "출처 41 · 1차 10"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 +1.6% vs 표기 +1.7%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 172.0 · 약세 115.57 · 강세 278.45"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 4개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  },
+  {
+   "id": "us-halo",
+   "ticker": "HALO",
+   "json": "outputs\\tenbagger\\reports\\20261212_HALO.json",
+   "auto": 9.6,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "통과",
+     "detail": "datapack_check 10.0/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 100.24 vs 가격 100.24 · 시총 11.42"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "통과",
+     "detail": "조회 2026-12-12 · 리포트 2026-12-12"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "통과",
+     "detail": "모두 있음"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 35(사진 1) · svg 34"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "통과",
+     "detail": "출처 44 · 1차 33"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 +17.6% vs 표기 +17.6%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 111.0 · 약세 83.38 · 강세 165.86"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 5개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  },
+  {
+   "id": "us-jbl",
+   "ticker": "JBL",
+   "json": "outputs\\tenbagger\\reports\\20261212_JBL.json",
+   "auto": 9.6,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "통과",
+     "detail": "datapack_check 10.0/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 233.01 vs 가격 233.01 · 시총 23.99"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "통과",
+     "detail": "조회 2026-12-12 · 리포트 2026-12-12"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "통과",
+     "detail": "모두 있음"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 40(사진 1) · svg 40"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "통과",
+     "detail": "출처 46 · 1차 18"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 +2.1% vs 표기 +2.1%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 253.0 · 약세 172.11 · 강세 350.79"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 5개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  },
+  {
+   "id": "us-lgn",
+   "ticker": "LGN",
+   "json": "outputs\\tenbagger\\reports\\20261212_LGN.json",
+   "auto": 9.3,
+   "checks": [
+    {
+     "axis": "사실",
+     "name": "데이터 검증 10/10",
+     "status": "경고",
+     "detail": "datapack_check 9.7/10"
+    },
+    {
+     "axis": "사실",
+     "name": "현재값 = 원자료",
+     "status": "통과",
+     "detail": "차트 현재값 33.31 vs 가격 33.31 · 시총 3.62"
+    },
+    {
+     "axis": "사실",
+     "name": "원자료 조회일 = 리포트 날짜",
+     "status": "통과",
+     "detail": "조회 2026-12-12 · 리포트 2026-12-12"
+    },
+    {
+     "axis": "사실",
+     "name": "금액 단위 $B·$M",
+     "status": "통과",
+     "detail": "남은 표기 없음"
+    },
+    {
+     "axis": "과정",
+     "name": "의무 절",
+     "status": "통과",
+     "detail": "모두 있음"
+    },
+    {
+     "axis": "과정",
+     "name": "차트 ≥ 3·렌더 일치",
+     "status": "통과",
+     "detail": "차트 27(사진 0) · svg 27"
+    },
+    {
+     "axis": "과정",
+     "name": "출처 ≥ 3·1차 출처",
+     "status": "통과",
+     "detail": "출처 15 · 1차 7"
+    },
+    {
+     "axis": "과정",
+     "name": "프로바이저 보강 표시",
+     "status": "경고",
+     "detail": "출처 끝 '보강 적용: D-…' 없음"
+    },
+    {
+     "axis": "결론",
+     "name": "시나리오 확률 합 = 1",
+     "status": "통과",
+     "detail": "합 1.000"
+    },
+    {
+     "axis": "결론",
+     "name": "확률 가중값 재계산",
+     "status": "통과",
+     "detail": "재계산 +72.1% vs 표기 +72.1%"
+    },
+    {
+     "axis": "결론",
+     "name": "목표주가 범위",
+     "status": "통과",
+     "detail": "목표주가 48.0 · 약세 32.31 · 강세 87.05"
+    },
+    {
+     "axis": "결론",
+     "name": "v2와 차이 설명",
+     "status": "통과",
+     "detail": "시나리오·DCF 업사이드 병기"
+    },
+    {
+     "axis": "결론",
+     "name": "킬 조건 2~4 + 날짜",
+     "status": "통과",
+     "detail": "킬 조건 4개 · 날짜 있음"
+    },
+    {
+     "axis": "결론",
+     "name": "처방 표현 없음·면책",
+     "status": "통과",
+     "detail": "이상 없음"
+    }
+   ]
+  }
+ ]
+}
