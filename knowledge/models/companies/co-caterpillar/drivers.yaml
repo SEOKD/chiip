@@ -1,0 +1,102 @@
+auto: true
+id: co-caterpillar
+name: Caterpillar
+ticker: CAT
+unit: B$
+unit_usd: 1000000000.0
+industry: machinery
+region_mix:
+  US: 0.58
+  EU: 0.18
+  LATAM: 0.1
+  APAC: 0.14
+tax: 0.23
+horizon: 10
+as_of: '2026-12-15'
+market:
+  date: '2026-12-15'
+  price: 532.2
+  shares: 0.459394
+  net_debt: 2.721
+  source: 가격 = 2026-12-14(미국) 종가 $532.20(Easyconomics 일봉·개요). 주식 = 3Q26 10-Q 표지 9/30
+    457,594,174주. 현금 = 연결 현금 $7.929B(9/30). 차입 = 기계·전력에너지(MP&E) 장기차입 $10.650B(1년 내
+    $36M + 1년 후 $10,614M) — 금융상품(Cat Financial) 차입 $34.55B는 금융채권으로 상환되는 사업 부채라 순차입에서
+    뺐다(동종 관행). 10/31 Fabick 딜러 인수 현금 $1.24B는 9/30 재무상태표 뒤라 반영 전
+rev0: 79.08
+ic0: 24.203
+scenarios:
+  base:
+    prob: 0.35
+    growth:
+      start: 0.1184
+      end: 0.035
+      decay: 0.7
+    margin:
+      m0: 0.2016
+      target: 0.2126
+      year_target: 2
+      lr: 0.166
+      lam: 0.35
+      anchors:
+      - 0.2126
+    s2c: 3.213
+  bull:
+    prob: 0.2
+    growth:
+      start: 0.1719
+      end: 0.04
+      decay: 0.75
+    margin:
+      m0: 0.2016
+      target: 0.2326
+      year_target: 2
+      lr: 0.166
+      lam: 0.25
+      anchors:
+      - 0.2126
+    s2c: 3.695
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.0795
+      end: 0.030000000000000002
+      decay: 0.6
+    margin:
+      m0: 0.2016
+      target: 0.1926
+      year_target: 2
+      lr: 0.166
+      lam: 0.5
+      anchors:
+      - 0.2126
+    s2c: 2.731
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [77.73, 80.43] (3Q26 10-Q·콜(2026-10-29): 2026 매출 ''10%대 중후반''
+    성장 유지(2025 $67.59B 기준 15~19% = $77.7~80.4B, 중간 $79.08B로 환산 — 계산). 관세 제외 조정 영업이익률은
+    목표 범위 하단 부근, MP&E 잉여현금흐름은 $6~15B 범위 상단 절반, 2026 CAPEX 약 $3.3B(이전 $3.5B), 관세 비용
+    약 $2.2B, 세율 약 23%)'
+  growth: 컨센서스 1년차 11.8%
+  margin: 1년차 컨센서스 21.3% 고정 → 목표 21%(2년차) → 장기 수렴 17%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 3.213
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 7.9%~17.2%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.35, ''bull'': 0.2} — 다음 해 매출 성장 분포로 계산
+    — 약세 +9.9% 아래·강세 +14.5% 위 확률. 내부 관점(컨센서스 +11.8%, σ 4.0%: 범위 9.2% ÷ d2(17) × 1.5)
+    70% + 외부 관점(같은 규모 >500억$ 실제 1년 성장, 중앙값 +3.6%) 30%'
+  shares: '완전 희석 = 기본 0.457594174(2026-09-30) + 옵션·RSU·워런트·전환 0.0018 — 3Q26 10-Q 주당이익
+    주석: 주식 보상 희석 1.8M주(자사주 방식 순증), 반희석 제외 0.1M주. '
+notes:
+- 자동 생성(build_drivers) 2026-12-15 — 데이터 묶음 2026-12-15
+- '어닝콜 위험: Power & Energy는 생산능력이 성장 속도를 정한다 — 시험 셀 한 곳 정지만으로도 빠듯'
+- '어닝콜 위험: 관세 비용 2026 약 $2.2B(4Q 약 $0.6B)'
+- '어닝콜 위험: 운송비·자재비·증설 감가상각이 가격 효과를 대부분 상쇄'
+evidence:
+- https://www.sec.gov/Archives/edgar/data/18230/000001823026000057/cat-20260930.htm
+- https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm
+- https://www.sec.gov/Archives/edgar/data/18230/000001823026000052/ex991toformcat3q2026earnin.htm
+- https://www.sec.gov/Archives/edgar/data/18230/000130817926000358/cat014496-def14a.htm
+- https://www.sec.gov/Archives/edgar/data/18230/000110465926116198/tm2627668d1_8k.htm
