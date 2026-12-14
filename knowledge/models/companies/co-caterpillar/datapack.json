@@ -2594,16 +2594,27 @@
   ],
   "costs": [
    {
-    "name": "자재·구매 부품(강재·주물·유압·전장)",
+    "name": "강재(열연·후판)",
     "stage": "매출원가",
-    "pct_rev": 0.43,
+    "pct_rev": 0.1,
     "prior_pct": "미확인",
     "fixed": 0.0,
     "driver": "강재·부품 가격",
     "basis": "추정",
     "source": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
     "input": "hot_rolled_steel",
-    "why": "매출원가 64.5%(3Q26) 안에서 나눈 추정 — 회사는 비용 항목별 몫을 공시하지 않는다"
+    "why": "매출원가 안에서 나눈 추정 — 강재 직접 구매 몫은 공시되지 않는다"
+   },
+   {
+    "name": "기타 구매 부품(주물·유압·전장·타이어)",
+    "stage": "매출원가",
+    "pct_rev": 0.33,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "강재·부품 가격",
+    "basis": "추정",
+    "source": "https://www.sec.gov/Archives/edgar/data/18230/000001823026000008/cat-20251231.htm",
+    "why": "매출원가 안에서 나눈 추정 — 품목별 PPI 미연결"
    },
    {
     "name": "관세",
