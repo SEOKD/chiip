@@ -28,21 +28,38 @@ class TestPeers(unittest.TestCase):
 
 
 class TestHorizon(unittest.TestCase):
+    """12개월 목표주가 = Fwd 1Y 배수 × 12개월 뒤 다음 4개 분기 이익(ADR-054, IB 관행) — 예전 ADR-041의 2년 뒤 배수·할인 경로를 대체"""
     DP = {"forward": {"ntm": {"eps": 4.97}, "horizons": {"2": {"eps": 5.42}, "3": {"eps": 6.22}}}, "multiples_now": {"pe_fwd": 13.9, "pe_fwd2": 12.8}}
-    MM = {"horizons": [{"h": 1, "peer_range": {"p50": 20.0}}, {"h": 2, "peer_range": {"p50": 17.0}}]}
 
-    def test_ntm_case_keeps_one_year(self):
-        self.assertEqual(report_layout.case_horizon(self.DP, self.MM, {"eps": 5.0}, False)[:2], (1, 1.0))
+    def test_ntm_case_rolls_one_year(self):
+        h, roll, why = report_layout.case_horizon(self.DP, {"eps": 5.0}, "eps")
+        self.assertEqual(h, 1)
+        self.assertAlmostEqual(roll, 5.42 / 4.97)
+        self.assertIn("할인 없음", why)
 
-    def test_two_year_case_uses_two_year_multiple(self):   # PRIM형: 기본 EPS가 2년 뒤 컨센서스
-        h, ratio, why = report_layout.case_horizon(self.DP, self.MM, {"eps": 5.6}, False)
+    def test_two_year_case_not_rolled_again(self):   # PRIM형: 모델이 이미 2년 뒤 컨센서스를 썼으면 그대로
+        h, roll, _ = report_layout.case_horizon(self.DP, {"eps": 5.5}, "eps")
         self.assertEqual(h, 2)
-        self.assertAlmostEqual(ratio, 17.0 / 20.0)
-        self.assertIn("2년 뒤", why)
+        self.assertAlmostEqual(roll, 1.0)
 
-    def test_fallback_to_own_multiples(self):
-        h, ratio, _ = report_layout.case_horizon(self.DP, {"horizons": []}, {"eps": 5.6}, False)
-        self.assertAlmostEqual(ratio, 12.8 / 13.9)
+    def test_three_year_case_rolled_back(self):
+        h, roll, _ = report_layout.case_horizon(self.DP, {"eps": 6.2}, "eps")
+        self.assertEqual(h, 3)
+        self.assertAlmostEqual(roll, 5.42 / 6.22)
+
+    def test_missing_forward_keeps_today(self):
+        h, roll, why = report_layout.case_horizon({"forward": {"ntm": {"eps": 4.97}}}, {"eps": 5.0}, "eps")
+        self.assertEqual((h, roll), (1, 1.0))
+        self.assertIn("재료 없음", why)
+
+    def test_loss_maker_keeps_today(self):
+        h, roll, _ = report_layout.case_horizon({"forward": {"ntm": {"eps": -1.0}, "horizons": {"2": {"eps": 0.5}}}}, {"eps": -1.0}, "eps")
+        self.assertEqual((h, roll), (1, 1.0))
+
+    def test_roll_clipped(self):   # 적자 직후 흑자 전환처럼 경로가 비정상적으로 크면 자른다
+        h, roll, why = report_layout.case_horizon({"forward": {"ntm": {"eps": 0.1}, "horizons": {"2": {"eps": 1.0}}}}, {"eps": 0.1}, "eps")
+        self.assertAlmostEqual(roll, 3.0)
+        self.assertIn("자름", why)
 
 
 def rev(rows):

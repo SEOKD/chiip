@@ -41,8 +41,10 @@ def _clip(x, lo=-1.0, hi=1.0):
     return max(lo, min(hi, x))
 
 
-def coverage(today=None, days=180):
-    """최근 리포트 원장 종목별 마지막 행 — [(ticker, rating, upside, ib)]"""
+def coverage(today=None, days=180, legacy_roll=None, min_new=None):
+    """최근 리포트 원장 종목별 마지막 행 — [(ticker, rating, upside, ib)].
+    ADR-054(2026-12-14)부터 목표주가가 12개월 뒤 이익 기준(pt=12m)이라 옛 행(오늘 이익 기준)과 업사이드 눈금이 다르다:
+    새 기준 행이 min_new곳 이상이면 새 기준 행만, 아니면 옛 행의 업사이드를 (1 + up) × (1 + legacy_roll) − 1로 옮겨 섞는다(legacy_roll = 측정한 다음 해 이익 성장 중앙값)"""
     if not LEDGER.exists():
         return []
     cut = ((today or date.today()) - timedelta(days=days)).isoformat()
@@ -52,11 +54,18 @@ def coverage(today=None, days=180):
             if r.get("date", "") >= cut:
                 last[r["ticker"]] = r
     out = []
+    n_new = sum(1 for r in last.values() if r.get("pt") == "12m")
+    only_new = min_new is not None and n_new >= min_new
     for tk, r in last.items():
         try:
             up = float(r.get("upside") or "nan")
         except ValueError:
             continue
+        if r.get("pt") != "12m":
+            if only_new:
+                continue
+            if legacy_roll:
+                up = (1 + up) * (1 + legacy_roll) - 1
         try:
             ib = float(r.get("ib") or "nan")
         except ValueError:
@@ -134,7 +143,7 @@ def valuation_score(dcf_up, upside, sel, moat):
         parts.append(_clip(dcf_up / 0.3) * (1.0 if same else 0.7))
         why.append(f"DCF {dcf_up:+.0%}({'같은 방향' if same else '반대 방향'})")
     try:
-        prem = float(sel["value"]) / float(sel["peer_p50"]) - 1
+        prem = float(sel.get("anchor") or sel["value"]) / float(sel["peer_p50"]) - 1   # 배수 괴리 지속(ADR-054) 전 앵커 — 요인 뜻을 그대로 둔다
         just = (moat or 0) * 5   # 해자 점수 0.04 = 강함 1개 → 프리미엄 20%까지 설명
         parts.append(_clip((just - prem) / 0.3))
         why.append(f"선정 배수 동종 중앙 대비 {prem:+.0%}, 해자로 설명되는 폭 {just:+.0%}")
@@ -157,7 +166,7 @@ def grade(s, dcf_up, dp, sel, bars, cfg=None, moat=None, today=None, cov=None):
     c = {**DEFAULT, **(cfg or {})}
     w, cuts = c["weights"], c["cuts"]
     up, rr, dn = float(s["upside"]), s.get("rr"), s.get("downside")
-    cov = coverage(today, c["coverage_days"]) if cov is None else cov
+    cov = coverage(today, c["coverage_days"], c.get("coverage_legacy_roll"), c["coverage_min"]) if cov is None else cov
     med = _median([x[2] for x in cov]) if len(cov) >= c["coverage_min"] else 0.0
     vol = ann_vol(bars) or c["vol_default"]
     rel = _clip((up - med) / vol / c["rel_z_full"])

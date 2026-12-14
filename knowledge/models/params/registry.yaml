@@ -9081,3 +9081,94 @@ params:
   fit:
     method: 비중 상한 유무 그림자 비교
     target: Buy 무리 초과수익
+- id: prm-tb-pt-anchor
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#target_price.anchor
+  value: base
+  unit: 선택(base | weighted)
+  status: prior
+  prior:
+    value: base
+    basis: 'IB 12개월 목표주가 관행 — 목표주가 = 기본 시나리오, 강세·약세는 범위로만(확률 가중은 참고). 2026-12-14 진단: 확률 가중은 중앙값 −1.6%, 고성장주 −7~−21%(약세 확률이 외부 관점으로 부풀어). 2026-11-27 마스터 지시(수정 가중평균)를 2026-12-14 마스터 승인("All four now")으로 바꿈, weighted로 되돌릴 수 있다'
+    source: 'ADR-054(docs/decisions/ADR-054-ib-12m-target.md)'
+  fit:
+    method: 목표주가 뒤 12개월 도달률·초과수익 순위 상관을 base·weighted 그림자 비교(원장 pt 칸으로 기준 구분)
+    target: 브라이어 점수·순위 상관
+- id: prm-tb-pt-roll-clip
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#target_price.roll_clip
+  value: [0.5, 3.0]
+  unit: 배(Fwd 2Y ÷ 사례 해 컨센서스 이익)
+  status: prior
+  prior:
+    value: [0.5, 3.0]
+    basis: '12개월 뒤 이익 경로의 이상값 방어 — 흑자 전환 직후(분모 0 근처) 수십 배가 나오는 경우. 2026-12-14 datapack 165곳 다음 해 이익 성장 사분위 15·22·34%로 범위 안이 대부분'
+    source: 치입 운영 가정(ADR-054)
+  fit:
+    method: 자른 종목의 목표주가 오차를 따로 집계
+    target: 목표주가 오차
+- id: prm-tb-mult-revert-hl
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#multiple_select.revert_halflife_years
+  value: 1.0
+  unit: 년(배수 괴리 반감기)
+  status: prior
+  prior:
+    value: 1.0
+    basis: '2026-12-14 진단: 동종 1.5배 넘는 32곳 중 88%가 업사이드 음수(중앙 −31%) — 12개월 안 완전 회귀 가정 탓. 가치 스프레드(싼 주식과 비싼 주식의 배수 차)는 해마다 크게 남는다(Cohen·Polk·Vuolteenaho 2003, JF 58(2) — 원문 수치 미대조). IB는 자기 과거 배수 범위·성장 보정 배수를 함께 본다. 반감기 1년은 사전 가정'
+    source: 'Cohen, Polk, Vuolteenaho (2003) The Value Spread, Journal of Finance 58(2) — 반감기 값 자체는 논문 값 아님(미대조)'
+  fit:
+    method: 반감기 0.5·1·2·∞ 그림자 목표주가로 12개월 실현 가격 오차(로그) 비교 — 원장 pt=12m 행이 30건 넘은 뒤, 중첩 표본 외 검정
+    target: 목표주가 로그 오차·초과수익 순위 상관
+- id: prm-tb-mult-revert-drift
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#multiple_select.revert_drift
+  value: 0.1
+  unit: 비율(자기자본비용 근사)
+  status: prior
+  prior:
+    value: 0.1
+    basis: '재평가 없을 때 12개월 뒤 배수 = 지금 Fwd 2Y 배수 × (1 + 요구수익) — 오늘 가격이 1년 요구수익만큼 오른다는 중립 가정. 커버리지 자기자본비용 대부분 9~12%'
+    source: 치입 운영 가정(ADR-054) — 종목별 ke로 바꿀 후보
+  fit:
+    method: 종목별 ke 대입과 비교
+    target: 목표주가 로그 오차
+- id: prm-tb-mult-judge-evidence
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#multiple_select.judge_needs_evidence
+  value: true
+  unit: 규칙
+  status: prior
+  prior:
+    value: true
+    basis: '사이클·실행 판단 조정이 평균 −6%, 171곳 중 60%가 감점으로만 쓰였다(2026-12-14) — 약세 시나리오·확률과 이중 계산. 숫자·출처 근거(multiple_view.evidence)가 있을 때만, 상한 ±10%(judge_cap 0.3 → 0.1)'
+    source: 치입 운영 가정(ADR-054)
+  fit:
+    method: 근거 있는 조정의 방향과 12개월 초과수익 부호 일치율
+    target: 일치율
+- id: prm-sp-vis-cut
+  model: valuation.v2
+  binding: config/scenario_prob.yaml#scenario_prob.visibility_cut
+  value: 1.0
+  unit: 비율
+  status: prior
+  prior:
+    value: 1.0
+    basis: '외부 관점(같은 규모 기업의 무조건 1년 매출 성장 분포, 중앙 +5% 안팎)을 반복 매출·잔고로 다음 해 매출이 보이는 회사에도 30% 섞어 약세 확률이 부풀었다(CRWD 45%·SpaceX 50%). 외부 관점 비중 × (1 − 가시성)'
+    source: 'Kahneman·Lovallo(1993) 외부 관점, Mauboussin·Callahan(2016) Base Rate Book — 가시성 보정은 치입 운영 가정(ADR-054)'
+  fit:
+    method: 다음 해 실제 매출 성장이 약세·기본·강세 구간에 든 비율로 확률 보정(브라이어)
+    target: 브라이어 점수
+- id: prm-tb-rate-ib-legacy-roll
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#rating.ib.coverage_legacy_roll
+  value: 0.22
+  unit: 비율(다음 해 이익 성장)
+  status: prior
+  prior:
+    value: 0.22
+    basis: '목표주가 기준 전환(ADR-054) 전 원장 업사이드를 12개월 기준으로 옮기는 값 — 2026-12-14 datapack 165곳 Fwd 1Y ÷ Fwd 2Y 배수로 잰 다음 해 이익 성장 중앙 22.1%(사분위 15·34%). 새 기준 행이 coverage_min곳 넘으면 쓰지 않는다'
+    source: 치입 측정(2026-12-14)
+  fit:
+    method: 전환기 한정 — 새 기준 행이 쌓이면 폐기
+    target: 해당 없음

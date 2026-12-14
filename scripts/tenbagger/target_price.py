@@ -1,7 +1,9 @@
 """목표주가 (마스터 지시 2026-11-01 "현 시점 목표 주가를 월스트리트 IB 리서치 하우스 모델링으로 산정하고 이를 기준으로 업사이드를 측정. 기본 시나리오가 목표 주가라고 생각하면
 그것으로, 기본과 강세 사이에 도달할 확률이 높아 보이면 그 사이로. DCF 한 요인에만 의존하지 말고 차트 기법 상승 여력, 내러티브 멀티플 프리미엄 확정 여력까지 반영")
 
-2026-11-27 마스터 지시로 바꿨다 — "시장이 반영하는 게 베이스 시나리오 단일에서 다중 시나리오 수정가중평균으로 바뀌었다"(100% 반영):
+2026-12-14 마스터 승인("All four now", ADR-054)으로 다시 바꿨다 — 목표주가 = 기본 시나리오(12개월 뒤 이익 기준, IB 관행). 확률 수정 가중평균은 참고값으로 표에 남긴다.
+설정 target_price.anchor: base | weighted(weighted면 아래 11-27 방식으로 돌아간다).
+2026-11-27 마스터 지시(옛 방식) — "시장이 반영하는 게 베이스 시나리오 단일에서 다중 시나리오 수정가중평균으로 바뀌었다"(100% 반영):
 최종 목표주가 = 약세·기본·강세의 수정 가중평균. 요인(DCF·차트·내러티브·판단 조정)의 기울기(tilt, −1~+1)는 주가가 아니라 시나리오 확률을 옮긴다(build 참고).
 요인: 시나리오 확률 가중 · DCF 12개월 뒤 값 · 차트(일봉만 — 200일선·일봉 스윙 고점·피보나치 되돌림과 확장) · 내러티브 프리미엄 여력. 재료가 없는 요인은 빼고 나머지 비중을 다시 맞춘다.
 상수는 config/tenbagger.yaml target_price(등록부 prm-tb-pt-*). 판단 조정은 모델이 이유와 함께 datapack target_view {"adj": 0.1, "why": "..."}에 쓴다.
@@ -44,10 +46,10 @@ def narrative_price(s, stage, room, net_debt, shares):
     share = room.get(stage, 0.0)
     m0 = cases["기본"]["multiple"]
     m = m0 + abs(share) * (cases["강세" if share >= 0 else "약세"]["multiple"] - m0)
-    k = cases["기본"]
+    k = cases["기본"]   # 12개월 뒤 이익(*_12m, ADR-054) — 없으면 사례 값
     if k.get("eps") is None and k.get("ebitda") is None and k.get("rev") is not None:   # EV/매출 기준(매출 전 기업, 2026-11-15)
-        return (m * k["rev"] - net_debt) / shares
-    return k["eps"] * m if k.get("eps") is not None else (m * k["ebitda"] - net_debt) / shares
+        return (m * k.get("rev_12m", k["rev"]) - net_debt) / shares
+    return k.get("eps_12m", k["eps"]) * m if k.get("eps") is not None else (m * k.get("ebitda_12m", k["ebitda"]) - net_debt) / shares
 
 
 def signal(p, s):
@@ -76,7 +78,9 @@ def modify(probs, tilt, lam):
     return {k: v / t for k, v in raw.items()}
 
 
-def place(tilt, p0=None, p1=None):
+def place(tilt, p0=None, p1=None, mode="weighted"):
+    if mode == "base":
+        return "기본 시나리오(12개월 뒤 이익 기준)"
     if p0 is None or abs(tilt) < 0.05:
         return "시나리오 확률 가중평균"
     return ("시나리오 수정 가중평균(강세 확률 " if tilt > 0 else "시나리오 수정 가중평균(약세 확률 ") + (
@@ -112,10 +116,12 @@ def build(s, dcf_ratio, ke, stage, view, daily, net_debt, shares, cfg, street=No
     p0 = {k: v / t0 for k, v in p0.items()}
     p1 = modify(p0, tilt, cfg.get("prob_lambda", 1.0))
     anchor = sum(p0[k] * vals[k] for k in vals)
-    raw = sum(p1[k] * vals[k] for k in vals)
+    weighted_mod = sum(p1[k] * vals[k] for k in vals)
+    mode = cfg.get("anchor", "weighted")
+    raw = s["base"] if mode == "base" else weighted_mod   # ADR-054: IB 관행 = 기본 시나리오가 목표주가, 확률 가중은 참고
     target = float(round(raw)) if raw >= cfg["round_above"] else round(raw, 1)
-    return {"target": target, "upside": target / s["price"] - 1, "tilt": tilt, "place": place(tilt, p0, p1), "reach": reach(target, s), "factors": rows, "judge": judge,
-            "why": (view or {}).get("why"), "street": street, "anchor": anchor, "probs": p0, "probs_mod": p1}
+    return {"target": target, "upside": target / s["price"] - 1, "tilt": tilt, "place": place(tilt, p0, p1, mode), "reach": reach(target, s), "factors": rows, "judge": judge,
+            "why": (view or {}).get("why"), "street": street, "anchor": anchor, "probs": p0, "probs_mod": p1, "weighted_mod": weighted_mod, "mode": mode}
 
 
 def table(pt, s):
@@ -130,8 +136,14 @@ def table(pt, s):
     if pt.get("street"):
         rows.append(["애널리스트 평균(참고)", "-", f"{cur}{pt['street']:,.0f}", "-", "가중하지 않는 대조값"])
     rows.append(["③ 수정 확률", "", "", f"{pt['tilt']:+.2f}", "약세·기본·강세 " + " · ".join(f"{p1.get(k, 0):.0%}" for k in ("약세", "기본", "강세"))])
-    rows.append(["**④ 목표주가 = 수정 가중평균**", "", f"**{cur}{pt['target']:,.0f}**", "", pt["place"]])
-    return {"type": "table", "title": "목표주가 산정 — 기본 시나리오 단일이 아니라 세 시나리오의 수정 가중평균", "headers": ["단계·요인", "비중", "가리키는 주가", "기울기(−1 약세 · +1 강세)", "근거"], "rows": rows}
+    if pt.get("mode") == "base":
+        rows.append(["확률 수정 가중평균(참고)", "", f"{cur}{pt.get('weighted_mod', 0):,.0f}", "", "목표주가에 쓰지 않는 대조값 — 시나리오 위험의 무게"])
+        rows.append(["**④ 목표주가 = 기본 시나리오**", "", f"**{cur}{pt['target']:,.0f}**", "", "12개월 뒤 이익 × 선정 배수(IB 관행, ADR-054)"])
+        title = "목표주가 산정 — 기본 시나리오(12개월 뒤), 확률 가중은 참고"
+    else:
+        rows.append(["**④ 목표주가 = 수정 가중평균**", "", f"**{cur}{pt['target']:,.0f}**", "", pt["place"]])
+        title = "목표주가 산정 — 기본 시나리오 단일이 아니라 세 시나리오의 수정 가중평균"
+    return {"type": "table", "title": title, "headers": ["단계·요인", "비중", "가리키는 주가", "기울기(−1 약세 · +1 강세)", "근거"], "rows": rows}
 
 
 def chart(pt, s):
@@ -139,6 +151,8 @@ def chart(pt, s):
     cur = s["sym"]
     rows = [{"label": "시나리오 확률 가중평균", "bars": [{"name": "요인", "color": "d", "value": round(pt.get("anchor", 0), 1)}]}] if pt.get("anchor") else []
     rows += [{"label": f"{x['name']} ({x['weight']:.0%})", "bars": [{"name": "요인", "color": "d" if x["price"] >= pt["target"] else "b", "value": round(x["price"], 1)}]} for x in pt["factors"]]
+    if pt.get("mode") == "base" and pt.get("weighted_mod"):
+        rows.append({"label": "확률 수정 가중평균(참고)", "bars": [{"name": "요인", "color": "d" if pt["weighted_mod"] >= pt["target"] else "b", "value": round(pt["weighted_mod"], 1)}]})
     rows.append({"label": "목표주가", "bars": [{"name": "목표주가", "color": "c", "value": pt["target"]}]})
     rows.append({"label": "현재 주가", "bars": [{"name": "현재", "color": "e", "value": s["price"]}]})
     return {"kind": "hbars", "w": 640, "label_w": 230, "title": f"목표주가 산정 — {pt['place']}, 도달 확률 약 {pt['reach']:.0%}", "unit": cur.strip(), "rows": rows}

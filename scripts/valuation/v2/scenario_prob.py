@@ -121,6 +121,28 @@ def _start(spec):
     return (spec or {}).get("start")
 
 
+def visibility(dp):
+    """다음 해 매출 가시성 0~1(ADR-054) — 이미 반복 단계인 반복 매출 비중, 잔고 중 다음 회계연도 몫 ÷ 다음 해 매출, 없으면 잔고 개월 ÷ 12의 절반 중 큰 값.
+    가시성이 높을수록 1년 성장 예측에서 같은 규모 기업의 무조건 분포(외부 관점)를 덜 섞는다 — 구독·수주 잔고로 다음 해 매출이 대부분 정해진 회사에
+    중앙값 +5% 분포를 30% 섞으면 약세 확률이 부풀었다(CRWD 약세 45%·SpaceX 50%)"""
+    rec, bk = (dp or {}).get("recurring") or {}, (dp or {}).get("backlog") or {}
+    xs, why = [], []
+    try:
+        if rec.get("share") is not None and float(rec.get("years_to_recurring") or 0) <= 1:
+            xs.append(float(rec["share"])); why.append(f"반복 매출 {float(rec['share']):.0%}")
+    except (TypeError, ValueError):
+        pass
+    try:
+        if bk.get("coverage_next_fy") is not None:
+            xs.append(float(bk["coverage_next_fy"])); why.append(f"잔고 커버리지 {float(bk['coverage_next_fy']):.2f}")
+        elif bk.get("conversion_months") is not None:
+            xs.append(0.5 * min(float(bk["conversion_months"]) / 12, 1.0)); why.append(f"잔고 {float(bk['conversion_months']):.0f}개월(절반만 인정)")
+    except (TypeError, ValueError):
+        pass
+    v = max([0.0] + [min(max(x, 0.0), 1.0) for x in xs])
+    return v, " · ".join(why)
+
+
 def apply(co, dp):
     """drivers(co)의 시나리오 확률을 근거 계산값으로 바꾼다(제자리). datapack scenario_probs는 ±judge_cap 안의 조정으로만.
     계산할 수 없으면(약세 < 기본 < 강세가 아니거나 재료 없음) 기존 확률을 두고 사유를 남긴다. 반환 co['scenario_prob']"""
@@ -132,7 +154,14 @@ def apply(co, dp):
     nxt = keys[1] if len(keys) > 1 else (keys[0] if keys else None)
     lo, hi = (cons.get("rev_low") or {}).get(nxt), (cons.get("rev_high") or {}).get(nxt)
     g, gb, gu = (_start(sc[k]["growth"]) for k in ("base", "bear", "bull"))
-    r = compute(g, gb, gu, co.get("rev0"), lo, hi, cons.get("n_analysts"), (co.get("rev0") or 0) * float(co.get("unit_usd") or 1e9))
+    c = cfg()
+    vis, vis_why = visibility(dp)
+    w0 = c["outside_weight"]
+    c = {**c, "outside_weight": w0 * (1 - c.get("visibility_cut", 0.0) * vis)}   # ADR-054
+    r = compute(g, gb, gu, co.get("rev0"), lo, hi, cons.get("n_analysts"), (co.get("rev0") or 0) * float(co.get("unit_usd") or 1e9), c=c)
+    if r and vis > 0 and c.get("visibility_cut"):
+        r["why"] += f" — 외부 관점 비중 {w0:.0%}→{c['outside_weight']:.0%}(다음 해 매출 가시성 {vis:.2f}: {vis_why})"
+        r["parts"]["visibility"] = round(vis, 3)
     if not r:
         co["scenario_prob"] = {"status": "계산 불가", "why": f"성장률 순서가 약세 {gb} < 기본 {g} < 강세 {gu}가 아니다 — 동인 재생성(build_drivers) 필요", "probs": {k: sc[k].get("prob") for k in sc}}
         return co["scenario_prob"]

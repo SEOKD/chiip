@@ -85,6 +85,7 @@ rating:
     vol_default: 0.45
     coverage_days: 180
     coverage_min: 10
+    coverage_legacy_roll: 0.22   # ADR-054 전 원장 행(오늘 이익 기준 목표주가)의 업사이드를 12개월 기준으로 옮기는 값 — 2026-12-14 datapack 165곳 다음 해 이익 성장 중앙 22.1%. 새 기준 행이 coverage_min곳 넘으면 옛 행은 안 쓴다
     narrative: {태동: 0.5, 확산: 1.0, 컨센서스: 0.0, 과밀: -0.5, 소멸: -1.0, 붕괴: -1.0}
     crowding: {높음: -0.3, 보통: 0.0, 낮음: 0.1}
     catalyst_days: 365
@@ -106,6 +107,8 @@ target_price:
   judge_cap: 0.25      # 모델 판단 조정 상한(위치 단위)
   prob_lambda: 1.0     # 기울기 ±1일 때 강세·약세 확률을 e배(≈2.7배)까지 옮긴다 — 목표주가 = 세 시나리오 수정 가중평균(마스터 지시 2026-11-27, prm-tb-pt-prob-lambda). scenario 비중은 이제 쓰지 않는다(출발점이 시나리오 가중평균)
   round_above: 20      # 이 값 이상이면 정수로 반올림
+  anchor: base         # 목표주가 = 기본 시나리오(12개월 뒤 이익 기준, IB 관행) — weighted면 11-27 수정 가중평균(2026-12-14 마스터 승인 "All four now", ADR-054, 등록부 prm-tb-pt-anchor)
+  roll_clip: [0.5, 3.0]   # 12개월 뒤 이익 경로(Fwd 2Y ÷ Fwd 1Y 컨센서스) 상·하한 — 흑자 전환 직후처럼 비정상적으로 크면 자른다(report_layout.case_horizon)
   chart: {near_high: 0.95, min_gap: 0.01}   # 52주 고점의 이 비율 위면 피보나치 확장, 저항선은 현재가보다 이만큼 위
 
 # 목표 멀티플 선정 — 마스터 지시 2026-10-31 "피어그룹 레인지를 참조하고 내러티브와 구조적 체질 변화를 정량적으로 반영"(scripts/valuation/v2/multiples.py select_multiple, 등록부 prm-tb-mult-*)
@@ -116,7 +119,11 @@ multiple_select:
   moat_cap: 0.12
   moat_baseline: 0.055   # 해자 프리미엄은 동종 대비 상대값 — 동종 중앙값 배수에 동종의 해자가 이미 들어 있다. 75곳 해자 점수 중앙값 0.055를 빼고 상한(ADR-042, 등록부 prm-tb-mult-moat-base)
   stage: {태동: 0.0, 확산: 0.05, 컨센서스: 0.0, 과밀: -0.05, 소멸: -0.1, 붕괴: -0.2}
-  judge_cap: 0.3       # 사이클·실행 판단 조정 상한
+  judge_cap: 0.10      # 사이클·실행 판단 조정 상한(2026-12-14 0.3 → 0.10, ADR-054 — 평균 −6%·60%가 감점으로만 쓰였다)
+  judge_needs_evidence: true   # datapack multiple_view.evidence(숫자·출처)가 없으면 판단 조정을 0으로 — 위험은 약세 시나리오·확률에(ADR-054)
+  revert_halflife_years: 1.0   # 배수 괴리 지속: 앵커(동종 중앙 + 조정)와 지금 배수의 로그 괴리가 이 반감기로 준다 — 12개월 뒤 0.5^(1/반감기)가 남음(ADR-054, 등록부 prm-tb-mult-revert-hl, 사전값)
+  revert_clip: [0.3333, 3.0]   # 괴리(재평가 없을 때 12개월 뒤 배수 ÷ 앵커)를 이 범위로 자른다
+  revert_drift: 0.10           # 재평가 없을 때 12개월 뒤 배수 = 지금 Fwd 2Y 배수 × (1 + 이 값) — 자기자본비용 근사(종목별 ke가 select_multiple에 없어 상수)
   over_peer: 0.15      # 동종 최고값을 넘을 수 있는 폭
   spread: {bear: -0.25, base: 0.0, bull: 0.25}
   # 반복 매출 프리미엄(scripts/valuation/v2/multiples.py recurring_premium, 마스터 지시 2026-11-04) — 등록부 prm-tb-mult-rec-*, 사전값

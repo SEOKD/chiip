@@ -27,6 +27,7 @@ datapack 새 재료(없으면 --merge가 멈춘다, 옛 리포트 정정은 --le
   "terms": {"Triton": "CPO 광 시험 장비"}   # 이 리포트의 제품명·정책명 풀이
   "currency_symbol": "NOK ", "unit": "BNOK", "unit_usd": 1.0e+8   # 달러가 아닌 종목만. 금액은 현지 통화로 쓴다
 JSON '판단 시나리오' 절의 scenario 차트: cases마다 {"name", "prob", "eps" 또는 "ebitda", "why", "color"} — 멀티플·주가는 엔진이 정한다.
+  사례 이익은 오늘 기준 다음 4개 분기 값으로 쓴다. 엔진이 컨센서스 이익 경로(Fwd 2Y ÷ Fwd 1Y)를 곱해 12개월 뒤 값으로 옮긴다(ADR-054).
 """
 import re
 import sys
@@ -95,37 +96,37 @@ def reward_risk(price, bull, bear):
     return (bull - price) / (price - bear) if price > bear else None
 
 
-def case_horizon(dp, mm, base_case, ev_metric):
-    """시나리오 기본 이익이 몇 년 뒤 컨센서스와 맞나(ADR-041 — Fwd 1Y 멀티플에 사실상 2년 뒤 이익을 곱해 22/77곳 목표가 10~38% 과대).
-    → (h, 그 해 멀티플 ÷ 1년 뒤 멀티플, 설명). h = argmin |ln(기본 ÷ h년 뒤 컨센서스)|. 비율은 동종 h년 뒤 중앙값 ÷ 1년 뒤 중앙값, 없으면 대상 지금 배수 비율"""
+def case_horizon(dp, base_case, key):
+    """12개월 목표주가의 이익 시점(2026-12-14 마스터 승인 "All four now" — IB 관행 정렬, ADR-054).
+    IB의 12개월 목표주가 = 목표 배수(지금의 Fwd 1Y) × 12개월 뒤 시점의 다음 4개 분기 이익(≈ 오늘 기준 Fwd 2Y 컨센서스). 할인하지 않는다.
+    예전(ADR-041)에는 오늘의 다음 4개 분기 이익에 곱하거나(= 오늘 적정가, 최신 149건 중 98건), 2년 뒤 이익에 2년 뒤 배수를 곱하고 1년을 또 할인했다(이중 할인, 40건).
+    → (h, roll, 설명). h = 모델이 쓴 기본 이익이 맞는 컨센서스 해, roll = Fwd 2Y 컨센서스 ÷ h해 컨센서스(사례 이익에 곱해 12개월 뒤 이익으로 옮긴다)"""
     fw = dp.get("forward") or {}
-    key = "ebitda" if ev_metric else "eps"
-    val = base_case.get(key)
-    if val is None:
-        return 1, 1.0, None
-    scale = 1e9 if (ev_metric and dp.get("unit", "B$") == "B$") else 1.0
-    if ev_metric and scale == 1.0:
-        return 1, 1.0, None   # 원화·엔화 EBITDA 단위가 달라 비교하지 않는다
-    hz = {1: (fw.get("ntm") or {}).get(key)}
-    hz.update({int(h): (x or {}).get(key) for h, x in (fw.get("horizons") or {}).items() if str(h).isdigit()})
+    ck = {"eps": "eps", "ebitda": "ebitda", "rev": "revenue"}[key]
+    hz = {1: (fw.get("ntm") or {}).get(ck)}
+    hz.update({int(h): (x or {}).get(ck) for h, x in (fw.get("horizons") or {}).items() if str(h).isdigit()})
     hz = {h: v for h, v in hz.items() if v and v > 0}
-    if not hz or val <= 0:
-        return 1, 1.0, None
+    val = base_case.get(key)
+    if 1 not in hz or 2 not in hz or val is None or float(val) <= 0:
+        return 1, 1.0, "12개월 뒤 이익 재료 없음(컨센서스 Fwd 1Y·2Y 중 빠짐 또는 적자) — 오늘 이익 기준이라 12개월 목표보다 낮게 나올 수 있다"
     import math as _m
-    h = min(hz, key=lambda k: abs(_m.log(val * scale / hz[k])))
-    if h == 1 or abs(_m.log(val * scale / hz[1])) <= _m.log(1.10):
-        return 1, 1.0, None
-    views = {x["h"]: x for x in (mm or {}).get("horizons") or []}
-    p1, ph = ((views.get(1) or {}).get("peer_range") or {}).get("p50"), ((views.get(h) or {}).get("peer_range") or {}).get("p50")
-    now = dp.get("multiples_now") or {}
-    k1 = "ev_ebitda_fwd" if ev_metric else "pe_fwd"
-    if p1 and ph:
-        ratio, src = ph / p1, f"동종 {h}년 뒤 중앙값 {ph:.1f}배 ÷ 1년 뒤 {p1:.1f}배"
-    elif now.get(k1) and now.get(f"{k1}{h}"):
-        ratio, src = now[f"{k1}{h}"] / now[k1], f"대상 지금 배수 {h}년 뒤 {now[f'{k1}{h}']:.1f} ÷ 1년 뒤 {now[k1]:.1f}"
+    cfg_ = config().get("target_price") or {}
+    scale = 1.0
+    if key in ("ebitda", "rev"):
+        scale = 1e9 if dp.get("unit", "B$") == "B$" else None   # 원화·엔화는 단위가 달라 해 맞춤을 하지 않고 1년차로 본다
+    if scale is None:
+        h = 1
     else:
-        raise SystemExit(f"시나리오 기본 {key} {val}가 {h}년 뒤 컨센서스와 맞는데 그 해 멀티플 재료가 없다 — 사례 이익을 1년 뒤 기준으로 쓰거나 동종 {h}년 뒤 배수를 채운다(ADR-041)")
-    return h, ratio, f"기본 이익이 {h}년 뒤 컨센서스와 맞아 {h}년 뒤 멀티플({src})을 쓰고 {h - 1}년을 자기자본비용으로 할인"
+        h = min(hz, key=lambda k: abs(_m.log(float(val) * scale / hz[k])))
+        if abs(_m.log(float(val) * scale / hz[1])) <= _m.log(1.10):
+            h = 1
+    lo, hi = cfg_.get("roll_clip", [0.5, 3.0])
+    roll_raw = hz[2] / hz[h]
+    roll = max(lo, min(hi, roll_raw))
+    clip_txt = f"(원값 {roll_raw:.2f}배를 {lo}~{hi}배로 자름)" if roll != roll_raw else ""
+    name = {"eps": "EPS", "ebitda": "EBITDA", "rev": "매출"}[key]
+    return h, roll, (f"12개월 목표주가 — 사례 {name}(오늘 기준 {'다음 4개 분기' if h == 1 else f'{h}년 뒤'} 컨센서스 해)에 컨센서스 이익 경로 ×{roll:.2f}{clip_txt}를 곱해 "
+                     f"12개월 뒤 다음 4개 분기 {name}로 옮기고 Fwd 1Y 배수를 적용했다(IB 관행, 할인 없음)")
 
 
 def scenario_build(d, dp, mm, sel, shares, co=None, ke=None):
@@ -154,25 +155,32 @@ def scenario_build(d, dp, mm, sel, shares, co=None, ke=None):
     ev_metric = sel["basis"] != "pe_fwd"
     rev_metric = sel["basis"] == "ev_sales"   # 선행 이익·EBITDA 모두 적자인 매출 전 기업(2026-11-15 OKLO) — EV/매출 × 매출이어야 한다. 예전엔 EV/매출에 ebitda를 곱했다
     base_case = next((k for k in c["cases"] if k["name"] == "기본"), {})
-    h, h_ratio, h_why = (1, 1.0, None) if rev_metric else case_horizon(dp, mm, base_case, ev_metric)
-    disc = (1 + (ke or 0.10)) ** (h - 1)
-    if h_why:
-        c["horizon_why"] = h_why
+    key = "rev" if rev_metric else ("ebitda" if ev_metric else "eps")
+    h, roll, h_why = case_horizon(dp, base_case, key)   # 12개월 뒤 이익으로 옮김(ADR-054) — 사례 이익(모델 값)은 그대로 두고 *_12m에 옮긴 값을 적는다(다시 돌려도 두 번 곱하지 않게)
+    c["horizon_why"], c["roll"] = h_why, round(roll, 4)
+    g2_gap = {}
+    try:   # v2 동인 시나리오별 2년차 매출 성장(scenarios.growth_path) — 없으면 1
+        import scenarios as _scn
+        sc_ = (co or {}).get("scenarios") or {}
+        g2 = {nm: _scn.growth_path(sc_[kk]["growth"], 2)[1] for nm, kk in (("약세", "bear"), ("기본", "base"), ("강세", "bull")) if kk in sc_}
+        if "기본" in g2:
+            g2_gap = {nm: max(0.7, min(1.3, (1 + g) / (1 + g2["기본"]))) for nm, g in g2.items()}
+            c["path_why"] = "둘째 해 시나리오 경로: v2 동인 2년차 매출 성장 " + " · ".join(f"{nm} {g:+.1%}" for nm, g in g2.items())
+    except Exception:
+        g2_gap = {}
     for k in c["cases"]:
         name = k["name"]
-        m = sel["value"] * h_ratio * (1 + spread[{"약세": "bear", "강세": "bull"}.get(name, "base")])
-        if rev_metric:
-            if k.get("rev") is None:
-                raise SystemExit(f"시나리오 {name}: 기준이 EV/매출이라 rev(B$, 12개월 뒤 다음 4개 분기 매출)가 필요하다")
-            k["value"] = round((m * float(k["rev"]) - net_debt) / shares / disc, 2)
-        elif ev_metric:
-            if k.get("ebitda") is None:
-                raise SystemExit(f"시나리오 {name}: 주요 지표가 EBITDA라 ebitda가 필요하다")
-            k["value"] = round((m * float(k["ebitda"]) - net_debt) / shares / disc, 2)
-        else:
-            if k.get("eps") is None:
-                raise SystemExit(f"시나리오 {name}: eps가 필요하다")
-            k["value"] = round(m * float(k["eps"]) / disc, 2)
+        m = sel["value"] * (1 + spread[{"약세": "bear", "강세": "bull"}.get(name, "base")])
+        if k.get(key) is None:
+            raise SystemExit(f"시나리오 {name}: " + {"rev": "기준이 EV/매출이라 rev(B$, 오늘 기준 다음 4개 분기 매출)가 필요하다",
+                                                   "ebitda": "주요 지표가 EBITDA라 ebitda가 필요하다", "eps": "eps가 필요하다"}[key])
+        x = float(k[key])
+        # 시나리오 경로는 둘째 해에도 갈라진다 — 컨센서스 경로만 곱하면 약세도 컨센서스 성장을 누려 약세가 지금 주가 위로 올라갔다(2026-12-14 미리보기 NVDA·HPE 손익비 0).
+        # v2 동인의 시나리오별 2년차 매출 성장(1 + g2_사례) ÷ (1 + g2_기본)을 곱한다 — DCF 시나리오와 같은 성장 경로
+        gap = g2_gap.get(name, 1.0)
+        x12 = x * roll * gap
+        k[f"{key}_12m"] = round(x12, 4)
+        k["value"] = round((m * x12 - net_debt) / shares, 2) if key in ("rev", "ebitda") else round(m * x12, 2)
         k["multiple"] = round(m, 1)
     c.update({"current": price, "unit": sym(dp).strip(), "title": "밸류에이션 주가 시나리오"})
     cases = {k["name"]: k for k in c["cases"]}
@@ -182,7 +190,8 @@ def scenario_build(d, dp, mm, sel, shares, co=None, ke=None):
     weighted = sum(float(k["prob"]) * k["value"] for k in c["cases"])
     return {"chart": c, "price": price, "bull": cases["강세"]["value"], "base": cases["기본"]["value"], "bear": cases["약세"]["value"], "weighted": weighted,
             "upside": weighted / price - 1, "downside": cases["약세"]["value"] / price - 1, "bull_up": cases["강세"]["value"] / price - 1,
-            "rr": reward_risk(price, cases["강세"]["value"], cases["약세"]["value"]) or 0.0, "cases": c["cases"], "metric_name": "매출" if rev_metric else ("EBITDA" if ev_metric else "EPS"), "sym": sym(dp)}
+            "rr": reward_risk(price, cases["강세"]["value"], cases["약세"]["value"]) or 0.0, "cases": c["cases"], "metric_name": "매출" if rev_metric else ("EBITDA" if ev_metric else "EPS"), "sym": sym(dp),
+            "roll": roll, "metric_key": key}
 
 
 FRAME = {"일봉": "일봉", "주봉": "주봉", "월봉": "월봉"}
@@ -489,6 +498,22 @@ def rational_chart(view):
     return {"kind": "hbars", "w": 480, "label_w": 130, "title": "합리적 멀티플", "unit": "배", "rows": bars}
 
 
+def _metric_txt(k, cur, roll=None):
+    """사례 가정의 이익 표기 — 12개월 뒤 값(오늘 값 × 경로)"""
+    if k.get("eps") is not None:
+        x, x0 = k.get("eps_12m", k["eps"]), k["eps"]
+        t, t0 = f"{cur}{x:.2f}", f"{cur}{x0:.2f}"
+    elif k.get("rev") is not None and k.get("ebitda") is None:
+        x, x0 = k.get("rev_12m", k["rev"]), k["rev"]
+        t, t0 = f"{cur}{x * 1000:,.0f}M", f"{cur}{x0 * 1000:,.0f}M"
+    else:
+        x, x0 = k.get("ebitda_12m", k["ebitda"]), k["ebitda"]
+        t, t0 = f"{cur}{x:,.2f}B", f"{cur}{x0:,.2f}B"
+    if not roll or not x0 or abs(x / x0 - 1) < 1e-6:
+        return t
+    return t + (f"(오늘 기준 {t0} × 이익 경로 {roll:.2f}" + (f" × 시나리오 2년차 성장 차이 {x / x0 / roll:.2f}" if abs(x / x0 / roll - 1) > 1e-3 else "") + ")")
+
+
 def valuation_section(s, sel, mm, r, co, sec, name, decision_line, pt, dp=None):
     """밸류에이션 — 계산은 엔진이 체계적으로, 글은 짧게(마스터 지시 2026-10-31)"""
     mcap = r["mcap"]
@@ -504,7 +529,7 @@ def valuation_section(s, sel, mm, r, co, sec, name, decision_line, pt, dp=None):
                                 + dcf_txt}]
     B.append({"type": "chart", "chart": target_price.chart(pt, s)})
     B.append({"type": "boxes", "items": [{"title": f"{k['name']} {pf_(k['value'])} ({k['value'] / s['price'] - 1:+.0%})", "tag": f"확률 {k['prob']:.0%}",
-                                          "lines": [["가정", f"{k['multiple']:.1f}배 × {s['metric_name']} " + (f"{cur}{k['eps']:.2f}" if k.get("eps") is not None else (f"{cur}{k['rev'] * 1000:,.0f}M" if k.get("rev") is not None and k.get("ebitda") is None else f"{cur}{k['ebitda']:,.2f}B"))], ["근거", k.get("why", "")]]} for k in s["cases"]]})
+                                          "lines": [["가정", f"{k['multiple']:.1f}배 × 12개월 뒤 {s['metric_name']} " + _metric_txt(k, cur, s.get("roll"))], ["근거", k.get("why", "")]]} for k in s["cases"]]})
     B.append({"type": "table", "title": f"멀티플 선정 — {sel['label']}", "headers": ["단계", "조정", "근거"], "rows": sel["rows"]})
     peers = [[x["ticker"]] + [("-" if x.get(k) is None else f"{x[k]:.1f}") for k in sel["keys"]] + [f"{x['growth']:.0%}", f"{x['ebit_margin']:.0%}", "-" if x.get("roic") is None else f"{x['roic']:.0%}"] for x in mm["peers"]]
     B.append({"type": "table", "title": "동종 레인지", "headers": ["회사"] + sel["labels"] + ["성장", "영업이익률", "ROIC"], "rows": peers + [[f"**{name}**"] + [f"{v:.1f}" for v in sel["now"]] + ["", "", ""]]})
@@ -636,7 +661,8 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
     alpha = v.get("insight") if v.get("insight") is not None else v.get("alpha")
     cur = sym(dp)
     v.update({"rating": grade, "rule_rating": deb["rule"], "upside": round(s["upside"], 4), "downside": round(s["downside"], 4), "rr": round(s["rr"], 3), "price": s["price"], "bear": s["bear"], "bull": s["bull"], "dcf_up": round(dcf_up, 4) if dcf_up is not None else None, "dcf_status": dq["status"], "dcf_flags": dq["flags"] + dq["warns"], "target": pt["target"], "target_text": price_fmt(cur, pt["target"], s["price"]), "narrative_warns": nw, "target_place": pt["place"], "target_reach": round(pt["reach"], 3),
-              "weighted_upside": round(s["weighted_up"], 4), "upside_basis": f"목표주가 {price_fmt(cur, pt['target'], s['price'])}", "ib_rating": ib})
+              "weighted_upside": round(s["weighted_up"], 4), "upside_basis": f"목표주가 {price_fmt(cur, pt['target'], s['price'])}", "ib_rating": ib,
+              "pt_basis": "12m", "roll": round(s.get("roll") or 1.0, 4)})   # 12개월 뒤 이익 기준 목표주가(ADR-054) — 등급 원장 pt 칸·커버리지 눈금 구분
     v.pop("confidence", None)
     m_short = {"label_short": sel["label"], "current": sel["now"][0], "peer_p50": sel["peer_p50"], "basis": sel["basis"]}
     d["tiles"] = dashboard(dp, s, m_short, alpha, grade, r["mcap"], r["unit"], entity)

@@ -334,12 +334,43 @@ def select_multiple(m, dp, cfg):
     n = dp.get("narrative") or {}
     narr = cfg["stage"].get(n.get("stage"), 0.0)
     mv = dp.get("multiple_view") or {}
-    judge = clip(float(mv.get("adj") or 0), cfg["judge_cap"])
+    judge_raw = float(mv.get("adj") or 0)
+    judge_ok = bool(mv.get("evidence")) or not cfg.get("judge_needs_evidence")   # ADR-054: 숫자·출처 근거(evidence) 없는 판단 조정은 쓰지 않는다 — 위험은 약세 시나리오·확률에(평균 −6%, 60%가 감점으로만 쓰였다)
+    judge = clip(judge_raw, cfg["judge_cap"]) if judge_ok else 0.0
     rec, rec_why = recurring_premium(dp, cfg)                 # 반복 매출(2026-11-04)
     conv, vis, bk_why = backlog_premium(dp, cfg)              # 수주 전환·가시성(2026-11-04)
     struct = clip(moat + rec + conv + vis, cfg.get("structure_cap", 1.0)) - moat   # 해자와 겹치는 몫(전환 비용 등)을 합쳐서 상한 — 이중 계산 방지
     raw = p50 * (1 + fund + moat + struct + narr + judge)
     value = max(low, min(high * (1 + cfg["over_peer"]), raw))
+    # 배수 괴리 지속 — 12개월 안에 동종 앵커로 완전히 돌아간다고 보지 않는다(ADR-054: 동종 1.5배 넘는 32곳 중 88%가 업사이드 음수, 중앙 −31%).
+    # 앵커와 '재평가 없을 때 12개월 뒤 배수'의 로그 괴리가 반감기(revert_halflife_years)로 줄어 12개월 뒤 0.5^(1/반감기)가 남는다.
+    # 재평가 없을 때 12개월 뒤 배수 = 지금 Fwd 2Y 배수 × (1 + 자기자본비용 근사) — 오늘 가격이 2년 뒤 이익을 사는 값에 1년 요구수익만 붙인다.
+    # 지금 Fwd 1Y 배수를 쓰면 고성장주는 성장 프리미엄을 이익 경로(12개월 뒤 이익)와 배수에 두 번 넣는다(SpaceX 38.9배 vs Fwd 2Y 18.9배).
+    # 이익이 0 가까워 배수가 왜곡되면(OUTLIER 위) 하지 않는다
+    anchor, rev_row = value, None
+    hl = cfg.get("revert_halflife_years")
+    v2 = next((h for h in views if h["h"] == 2), None)
+    drift = float(cfg.get("revert_drift", 0.10))
+    now_ = dp.get("multiples_now") or {}
+    k2 = v["key"] + "2"
+    if v2 and (v2.get("current") or 0) > 0:
+        c2 = float(v2["current"])
+    elif (now_.get(k2) or 0) > 0 and (now_.get(v["key"]) or 0) > 0 and (v.get("current") or 0) > 0:   # 동종 2년 뒤 배수가 모자라 분류가 없어도 대상 비율로(같은 스냅숏의 Fwd 2Y ÷ Fwd 1Y)
+        c2 = float(v["current"]) * now_[k2] / now_[v["key"]]
+    else:
+        c2 = None
+    cur_m = c2 * (1 + drift) if c2 else float(v.get("current") or 0)
+    cur_txt = (f"재평가 없을 때 12개월 뒤 배수 {cur_m:.1f}배(지금 Fwd 2Y {c2:.1f}배 × {1 + drift:.2f})" if c2
+               else f"지금 {cur_m:.1f}배(Fwd 2Y 배수 없음)")
+    if hl and value > 0 and cur_m > 0:
+        if cur_m > OUTLIER.get(v["key"], float("inf")):
+            rev_row = ["배수 괴리 지속(12개월 부분 회귀)", "+0%", f"{cur_txt}가 이익 왜곡 구간({OUTLIER[v['key']]:.0f}배 위)이라 계산하지 않음 — 앵커 그대로"]
+        else:
+            keep = 0.5 ** (1.0 / float(hl))
+            lo_r, hi_r = cfg.get("revert_clip", [1 / 3, 3.0])
+            ratio = max(lo_r, min(hi_r, cur_m / value))
+            value = anchor * ratio ** keep
+            rev_row = ["배수 괴리 지속(12개월 부분 회귀)", pct(value / anchor - 1), f"앵커 {anchor:.1f}배와 {cur_txt}의 괴리가 반감기 {float(hl):g}년으로 줄어 12개월 뒤 {keep:.0%}가 남는다고 본다(괴리는 {lo_r:.2g}~{hi_r:g}배로 자름, ADR-054)"]
     rows = [["동종 중앙값", f"{p50:.1f}배", f"범위 {low:.1f}~{high:.1f}배, {len(acts)}곳" + (f" · 이상치 제외 {', '.join(m['trimmed'][:4])}" if m.get("trimmed") else "")
              + (f" · 지금 배수를 오늘 가격으로 다시 잼({', '.join(m['now_refreshed'][:3])})" if m.get("now_refreshed") else "")],
             ["펀더멘털", pct(fund), (f"성장·이익률·ROIC로 본 합리적 멀티플 {rational:.1f}배와의 차이의 일부만 인정(로그 차이 × {cfg['fund_weight']}, 상한 ±{cfg['fund_cap']:.0%}에 부드럽게 수렴)" if ok_r
@@ -349,10 +380,12 @@ def select_multiple(m, dp, cfg):
             ["수주 전환·가시성", pct(conv + vis), bk_why],
             *([["구조 상한 조정", pct(struct - rec - conv - vis), f"해자+반복+수주 합 {cfg.get('structure_cap', 1.0):.0%} 상한"]] if abs(struct - rec - conv - vis) > 1e-9 else []),
             ["내러티브", pct(narr), f"단계 {n.get('stage') or '미확인'}"],
-            ["사이클·실행 판단", pct(judge), str(mv.get("why") or "조정 없음")],
+            ["사이클·실행 판단", pct(judge), (str(mv.get("why") or "조정 없음") + (f" — 근거: {mv['evidence']}" if judge_ok and mv.get("evidence") and judge else "")
+                                           + (f" — 숫자·출처 근거(evidence)가 없어 {judge_raw:+.0%}를 쓰지 않음(위험은 약세 시나리오·확률에, ADR-054)" if judge_raw and not judge_ok else ""))],
+            *([rev_row] if rev_row else []),
             ["**선정**", f"**{value:.1f}배**", f"지금 {v['current']:.1f}배"]]
     keys, labels = [h["key"] for h in views], [h["label"] for h in views]
-    return {"basis": m["basis"], "key": v["key"], "label": v["label"], "value": value, "peer_p50": p50, "rows": rows, "keys": keys, "labels": labels, "now": [h["current"] for h in views]}
+    return {"basis": m["basis"], "key": v["key"], "label": v["label"], "value": value, "anchor": anchor, "peer_p50": p50, "rows": rows, "keys": keys, "labels": labels, "now": [h["current"] for h in views]}
 
 
 def report_blocks(m, unit, mcap, name="대상"):

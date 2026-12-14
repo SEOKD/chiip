@@ -101,20 +101,24 @@ class TestMultiple(unittest.TestCase):
                 "horizons": [{"h": 1, "key": "pe_fwd", "label": "Fwd 1Y P/E", "current": 21.0, "peer_range": {"p50": 25.0}, "rational": {"p50": 35.0}}], "sentiment": {"n": 5}}
 
     def test_steps_from_peer_median(self):
-        dp = {"moat": {"items": [{"kind": "a에 따른 b", "verdict": "강함"}]}, "narrative": {"stage": "확산"}, "multiple_view": {"adj": -0.1, "why": "사이클"}}
+        dp = {"moat": {"items": [{"kind": "a에 따른 b", "verdict": "강함"}]}, "narrative": {"stage": "확산"}, "multiple_view": {"adj": -0.1, "why": "사이클", "evidence": "4Q 수주 −20%(10-Q)"}}
         s = multiples.select_multiple(self.mm(), dp, CFG["multiple_select"])
         import math
         fund = 0.2 * math.tanh(0.5 * math.log(35 / 25) / 0.2)   # 로그 차이 × 0.5, ±20%에 부드럽게(ADR-041)
         moat = 0.04 - CFG["multiple_select"].get("moat_baseline", 0.0)   # 동종 평균 해자만큼 뺀다(ADR-042)
-        self.assertAlmostEqual(s["value"], 25 * (1 + fund + moat + 0.05 - 0.1))
+        anchor = 25 * (1 + fund + moat + 0.05 - 0.1)
+        self.assertAlmostEqual(s["anchor"], anchor)
+        self.assertAlmostEqual(s["value"], anchor * (21.0 / anchor) ** 0.5)   # 배수 괴리 지속 — 반감기 1년(ADR-054, Fwd 2Y 재료가 없어 지금 배수)
         self.assertEqual(s["rows"][-1][0], "**선정**")
         thin = dict(self.mm(), sentiment={"n": 2})   # 심리 배율 표본 4곳 미만 — 합리적 멀티플을 믿지 않는다
-        self.assertAlmostEqual(multiples.select_multiple(thin, dp, CFG["multiple_select"])["value"], 25 * (1 + moat + 0.05 - 0.1))
+        self.assertAlmostEqual(multiples.select_multiple(thin, dp, CFG["multiple_select"])["anchor"], 25 * (1 + moat + 0.05 - 0.1))
+        no_ev = dict(dp, multiple_view={"adj": -0.1, "why": "사이클"})   # 근거 없는 판단 조정은 0(ADR-054)
+        self.assertAlmostEqual(multiples.select_multiple(self.mm(), no_ev, CFG["multiple_select"])["anchor"], 25 * (1 + fund + moat + 0.05))
 
     def test_stays_inside_peer_range(self):
-        dp = {"multiple_view": {"adj": -0.9, "why": "x"}, "narrative": {"stage": "붕괴"}}
-        s = multiples.select_multiple(self.mm(), dp, CFG["multiple_select"])
-        self.assertEqual(s["value"], 20.0)
+        dp = {"multiple_view": {"adj": -0.9, "why": "x", "evidence": "y"}, "narrative": {"stage": "붕괴"}}
+        s = multiples.select_multiple(dict(self.mm(), sentiment={"n": 2}), dp, CFG["multiple_select"])   # 판단 상한 ±10%(ADR-054)라 펀더멘털을 끄고 하한까지 내린다
+        self.assertEqual(s["anchor"], 20.0)   # 앵커는 동종 레인지 안 — 그 뒤 괴리 지속은 지금 배수 쪽으로만
 
 
 class TestNotation(unittest.TestCase):

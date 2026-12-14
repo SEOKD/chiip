@@ -8,3 +8,4 @@ scenario_prob:
   min_prob: 0.05          # 각 시나리오 확률 하한
   round_to: 0.05          # 확률 단위
   judge_cap: 0.10         # 모델(datapack scenario_probs)이 엔진 확률에서 옮길 수 있는 폭(시나리오마다), 이유 필수
+  visibility_cut: 1.0     # 외부 관점 비중 = outside_weight × (1 − visibility_cut × 가시성) — 반복 매출·잔고로 다음 해 매출이 보일수록 덜 섞는다(2026-12-14 마스터 승인, ADR-054, 등록부 prm-sp-vis-cut, 사전값)
