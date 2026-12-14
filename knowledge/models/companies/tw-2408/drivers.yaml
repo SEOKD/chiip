@@ -1,0 +1,112 @@
+auto: true
+id: tw-2408
+name: Nanya Technology
+ticker: '2408'
+unit: BTWD
+unit_usd: 30257186.0
+industry: semiconductor
+region_mix:
+  TW: 0.21
+  ASIA: 0.6
+  US: 0.04
+  EU: 0.15
+tax: 0.19
+horizon: 10
+as_of: '2026-12-15'
+market:
+  date: '2026-12-15'
+  price: 286.5
+  shares: 3.594006
+  net_debt: -267.354
+  source: 가격 = 2026-12-14 종가 NT$286.5(공개 시세 개요(Easyconomics company_profile, yfinance,
+    2026-12-14 종가 기준)). 주식 3,450,206천 주 = 3Q26 가중평균·자본금 NT$34.502B ÷ 액면 NT$10(난야 3Q26
+    연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131).
+    현금 NT$289.93B, 차입 = 장기차입 14.40 + 사채 4.00 + 리스 0.48 + 3.70 = NT$22.57B(9/30 재무상태표).
+    4/8 사모 증자 351,578천 주·NT$78.72B 유입이 현금에 들어 있다
+rev0: 411.099
+ic0: 143.337
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.55
+      end: 0.03
+      decay: 0.1
+    margin:
+      m0: 0.77
+      target: 0.32
+      year_target: 5
+      lr: 0.32
+      lam: 0.35
+      anchors:
+      - 0.785
+    s2c: 0.8
+  bull:
+    prob: 0.2
+    growth:
+      start: 0.77
+      end: 0.034999999999999996
+      decay: 0.15000000000000002
+    margin:
+      m0: 0.77
+      target: 0.34
+      year_target: 5
+      lr: 0.32
+      lam: 0.25
+      anchors:
+      - 0.785
+    s2c: 0.92
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.33
+      end: 0.024999999999999998
+      decay: 0.3
+    margin:
+      m0: 0.77
+      target: 0.3
+      year_target: 5
+      lr: 0.32
+      lam: 0.5
+      anchors:
+      - 0.785
+    s2c: 0.68
+mc:
+  sigma_growth: 0.11
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 411.099
+  growth: 컨센서스 1년차 57.8% → 덮어쓰기 1년차 55.0%
+  margin: 1년차 컨센서스 78.5% 고정 → 목표 32%(5년차, 덮어쓰기) → 장기 수렴 32%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 2.061 → 덮어쓰기 0.8
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.3, ''bull'': 0.2} — 다음 해 매출 성장 분포로 계산
+    — 약세 +44.0% 아래·강세 +66.0% 위 확률. 내부 관점(컨센서스 +55.0%, σ 18.8%: 추정 범위 없음 — 5% + 0.25
+    × |성장률|) 70% + 외부 관점(같은 규모 100~500억$ 실제 1년 성장, 중앙값 +3.4%) 30%'
+  overrides: '1년차 성장 55%: FY2027 매출 컨센서스 NT$648.7B는 FY2026 NT$411.1B 대비 +58%지만 10·11월
+    월매출 증가율이 +3%·+2%로 줄었다 — 컨센서스보다 조금 낮게(판단). FY2028은 JPM·블룸버그 모두 정체·감소라 감쇠를 빠르게(0.1).
+    출발 이익률 77% = FY2026 컨센서스 영업이익률 76.6%. 장기 32%는 2017~2025년 난야 영업이익률(호황 40~55%, 불황
+    −15~−48%, JPM 그림 2)의 사이클 평균에 LTA·서버 비중 상승 몫을 더한 판단 — 지금 80%를 영구값으로 두지 않는다. 증분
+    매출/투하자본 0.8은 팹 5A 약정 NT$132.1B를 반영한 판단'
+  shares: '완전 희석 = 기본 3.450206(2026-09-30) + 옵션·RSU·워런트·전환 0.1438 — 3Q26 희석 EPS 산식:
+    직원 스톡옵션 125,847천 주 + 직원 보상 주식 17,996천 주 = 14'
+notes:
+- 자동 생성(build_drivers) 2026-12-15 — 데이터 묶음 2026-12-15
+- '어닝콜 위험: DDR4 비중이 크다 — 수급 정상화 때 가격 하락 폭이 가장 크다(JPM 요지)'
+- '어닝콜 위험: 마이크론 매너세스 팹 DDR4 생산 4배(2026-05) — 미국 쪽 DDR4 공급 증가'
+- '어닝콜 위험: CXMT 저가 공세·DDR5 가격 정상화(3월 업계 보도 요약)'
+evidence:
+- 난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131
+- 난야 월매출 공시 https://www.nanya.com/en/IR/36
+- 난야 IR 일정 — 4Q26 실적 설명회 2027-01-13 https://www.nanya.com/en/IR/14?IRId=5302
+- JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)
+- JPM 글로벌 메모리 수급 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)
+- 딘스티커 1Q26 실적·콜 요약(2026-04-14) https://t.me/d_ticker/2957
+- 딘스티커 2Q26 잠정 실적(2026-07-10) https://t.me/d_ticker/3452
+- 딘스티커 키옥시아 출자(Nikkei 인용, 2026-03-25) https://t.me/d_ticker/2627
+- 딘스티커 4Q25 콜 Q&A 요약(2026-01-22) https://t.me/d_ticker/1639 · 디지타임즈 인용 https://t.me/d_ticker/1638
+- 딘스티커 마이크론 매너세스 DDR4 증설(2026-05-25) https://t.me/d_ticker/3155
+- 공개 시세 개요(Easyconomics company_profile, yfinance, 2026-12-14 종가 기준)
+- MS 중화권 반도체 요지(노션 IB, 2026-11-15)

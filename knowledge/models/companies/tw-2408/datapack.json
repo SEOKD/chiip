@@ -1,0 +1,2058 @@
+{
+ "id": "tw-2408",
+ "name": "Nanya Technology",
+ "ticker": "2408",
+ "as_of": "2026-12-15",
+ "unit": "BTWD",
+ "unit_usd": 30257186.0,
+ "currency_symbol": "NT$",
+ "usd_per_unit": 0.030257,
+ "industry": "semiconductor",
+ "industry_why": "매출의 99.98%가 DRAM이다(3Q26 연결 재무제표 제품별 매출 NT$133.62B / NT$133.65B) — 메모리 반도체 제조사라 등록부 semiconductor를 쓴다",
+ "region_mix": {
+  "TW": 0.21,
+  "ASIA": 0.6,
+  "US": 0.04,
+  "EU": 0.15
+ },
+ "region_why": "3Q26 도착지 기준 매출: 홍콩 NT$53.02B(39.7%)·대만 27.62(20.7%)·중국 13.67(10.2%)·말레이시아 9.46(7.1%)·미국 5.62(4.2%)·일본 4.50(3.4%)·기타 19.76(14.8%). 홍콩·대만은 유통·모듈 조립 경유지라 최종 고객 지역과 다르다. 기타를 EU 몫으로 둔 것은 가정이다(근거 약함)",
+ "tax": 0.19,
+ "tax_why": "1~3Q26 법인세 NT$39.50B ÷ 세전이익 NT$203.38B = 19.4%(연결 재무제표)",
+ "main_metric": "eps",
+ "main_metric_why": "흑자 회사이고 감가상각이 작다(1~3Q26 감가상각 NT$8.8B vs 영업이익 NT$197.8B) — EPS가 주요 지표다. 메모리 하강기에는 IB가 P/B로 바꾸는 관행이 있어 본문에서 P/B를 함께 본다",
+ "profile": {
+  "price": 286.5,
+  "shares_basic": 3.450206,
+  "shares_date": "2026-09-30",
+  "cash": 289.928,
+  "debt": 22.574,
+  "customer_deposits": 0.0,
+  "div_yield": 0.0047,
+  "source": "가격 = 2026-12-14 종가 NT$286.5(공개 시세 개요(Easyconomics company_profile, yfinance, 2026-12-14 종가 기준)). 주식 3,450,206천 주 = 3Q26 가중평균·자본금 NT$34.502B ÷ 액면 NT$10(난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131). 현금 NT$289.93B, 차입 = 장기차입 14.40 + 사채 4.00 + 리스 0.48 + 3.70 = NT$22.57B(9/30 재무상태표). 4/8 사모 증자 351,578천 주·NT$78.72B 유입이 현금에 들어 있다"
+ },
+ "dilution": {
+  "potential_total": 0.1438,
+  "date": "2026-09-30",
+  "source": "3Q26 희석 EPS 산식: 직원 스톡옵션 125,847천 주 + 직원 보상 주식 17,996천 주 = 143.8M주(희석 가중 3,594,049천 주, 희석 EPS NT$24.38 vs 기본 25.40). 사채 NT$4.0B는 일반 사채로 전환 조건 없음(재무상태표 '사채')",
+  "items": [
+   {
+    "kind": "옵션",
+    "shares": 0.125847,
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "kind": "직원 보상",
+    "shares": 0.017996,
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   }
+  ]
+ },
+ "financials": {
+  "rev_ttm": 295.379,
+  "ebit_ttm": 209.612,
+  "invested_capital": 143.337,
+  "capex_ttm": 34.9,
+  "da_ttm": 12.3,
+  "sbc_ttm": 0.33,
+  "acq_ttm": 0.0,
+  "rnd_ttm": 12.4,
+  "basis": "대만 IFRS 연결",
+  "note": "TTM = 4Q25~3Q26. 매출 = 4Q25 NT$30.094B(JPM 표 FY25 NT$66.587B − 1~3Q25 36.493) + 1~3Q26 265.285 = NT$295.38B(공개 시세 개요 TTM NT$295.38B와 일치). 영업이익 = 4Q25 11.780(FY25 5.243 − 1~3Q25 −6.537) + 1~3Q26 197.832 = NT$209.61B. 투하자본 = 자본총계 410.691 + 차입 22.574 − 현금 289.928. 설비투자 TTM = 1~3Q26 현금 취득 27.64 + 4Q25 추정 7.3(2026 계획 NT$50B가 전년의 2.7배라는 회사 발언 보도로 FY25 약 NT$18.5B − 1~3Q25 11.21, 추정). 감가상각 TTM = 1~3Q26 8.96 + 4Q25 추정 3.3. 연구개발 TTM = 1~3Q26 10.48 + 4Q25 추정 1.9. 주식보상 1~3Q26 NT$0.26B"
+ },
+ "leases": {
+  "liab": 4.177,
+  "rate": null,
+  "in_debt": true,
+  "source": "유동 0.477 + 비유동 3.700(9/30 재무상태표, 난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131) — 차입에 포함"
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 411.099,
+   "FY2027": 648.693
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "n_analysts": 19,
+  "ebit_margin": {
+   "FY2026": 0.766,
+   "FY2027": 0.785
+  },
+  "eps": {
+   "FY2026": 73.95,
+   "FY2027": 120.03,
+   "FY2028": 128.15
+  },
+  "quarters_est": {
+   "2026Q4": 145.814,
+   "2027Q1": 156.449,
+   "2027Q2": 154.224,
+   "2027Q3": 152.697,
+   "2027Q4": 185.323
+  },
+  "quarters_act": {
+   "2025Q4": 30.094,
+   "2026Q1": 49.087,
+   "2026Q2": 82.549,
+   "2026Q3": 133.649
+  },
+  "eps_quarters_est": {
+   "2026Q4": 27.88,
+   "2027Q1": 30.0
+  },
+  "revisions_90d": {},
+  "ratings": {
+   "buy": 15,
+   "hold": 2,
+   "sell": 2,
+   "date": "2026-12-11",
+   "source": "JPM 리포트 표지의 블룸버그 의견 집계(15|2|2)"
+  },
+  "note": "컨센서스 = 블룸버그 집계(JPM 리포트 표 3·표 2 인용, 2026-12-12): FY2026 매출 NT$407.8B·영업이익률 76.6%·EPS NT$73.95, FY2027 NT$648.7B·78.5%·NT$120.03, FY2028 EPS NT$128.15. 분기: 4Q26 매출 NT$145.8B·EPS 27.88, 1Q27 NT$156.4B·30.00. FY2026 매출은 1~3Q 실적 NT$265.29B + 4Q 분기 컨센서스 NT$145.81B = NT$411.10B로 맞췄다(블룸버그 연간 값 NT$407.76B는 분기 값과 0.8% 어긋난다). 2Q27~4Q27 분기 매출은 공개 컨센서스가 없어 FY2027 컨센서스에서 1Q27을 뺀 NT$492.24B를 JPM 분기 모양(161.2·159.6·193.7)으로 나눈 추정. 공개 시세 개요 선행 EPS NT$123.17(애널리스트 수·범위 없음). 목표가 컨센서스 미확인(공개 개요 비어 있음) — JPM 목표가 NT$450(직전 850)은 기대의 증거로만 쓴다. (JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지))",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 30094,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2025Q4",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 3.58,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2025Q4",
+    "metric": "EBIT",
+    "unit": "NT$M",
+    "actual": 11780,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 49087,
+    "est": 46130,
+    "est_src": "딘스티커 정리 컨센서스",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 8.41,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "EBIT",
+    "unit": "NT$M",
+    "actual": 30111,
+    "est": 27955,
+    "est_src": "딘스티커 정리 컨센서스(매출 × OPM 60.6%)",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 82549,
+    "est": 73700,
+    "est_src": "딘스티커 정리 컨센서스",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 14.66,
+    "est": 12.95,
+    "est_src": "딘스티커 정리 컨센서스",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "EBIT",
+    "unit": "NT$M",
+    "actual": 60826,
+    "est": 52917,
+    "est_src": "딘스티커 정리 컨센서스(매출 × OPM 71.8%)",
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 133649,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 25.4,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EBIT",
+    "unit": "NT$M",
+    "actual": 106894,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   }
+  ],
+  "surprise_note": "분기 EPS는 기본 EPS(회사). 2Q26 기본 EPS NT$14.66은 4/8 사모 증자 뒤 가중 주식 수 기준 — JPM 표는 14.55. 4Q25·3Q26 발표 전 컨센서스는 공개 자료로 확인하지 못했다(미확인). 3Q26 매출은 7~9월 월매출 합 NT$133.65B와 같아 발표 전에 사실상 알려져 있었다",
+  "price_window": {
+   "from": 488.0,
+   "to": 286.5,
+   "note": "3Q26 설명회 전 10/13 종가 NT$488 → 12/14 NT$286.5(일봉)"
+  },
+  "eps_low": {},
+  "eps_high": {}
+ },
+ "guidance": {
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "long_term": "회사는 숫자 가이던스를 내지 않는다. 2026 설비투자 약 NT$50B(전년의 2.7배, 1월 콜 발언 보도 — 딘스티커 4Q25 콜 Q&A 요약(2026-01-22) https://t.me/d_ticker/1639 · 디지타임즈 인용 https://t.me/d_ticker/1638). 공급 부족이 2027년 상반기까지 간다는 발언(같은 출처). 팹 5A 장비 구매 공시 NT$9.0B·6.9B·3.9B(10/27·10/30·11/2) — 유형자산 취득 약정 NT$132.1B(9/30, 전년 말 NT$15.0B)(난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131). 배당 성향 30% 이상, 자사주 매입 검토 안 함(JPM 요지).",
+  "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131 · 딘스티커 4Q25 콜 Q&A 요약(2026-01-22) https://t.me/d_ticker/1639 · 디지타임즈 인용 https://t.me/d_ticker/1638",
+  "capex_fy0": 50.0,
+  "next_note": "회사 분기 가이던스 없음. 4Q26 매출 컨센서스 NT$145.8B — 10·11월 월매출 합 NT$93.80B에 12월을 11월 수준(NT$47.3B)으로 두면 NT$141.1B로 컨센서스보다 3% 낮다"
+ },
+ "next_event": {
+  "date": "2027-01-13",
+  "tag": "4Q26 실적 설명회(온라인, 15:00) — 2027년 LTA 비중·DDR4 계약가 방향·팹 5A 일정·배당 발표 여부",
+  "source": "난야 IR 일정 — 4Q26 실적 설명회 2027-01-13 https://www.nanya.com/en/IR/14?IRId=5302"
+ },
+ "call": {
+  "date": "2026-10-14",
+  "prev_date": "2026-07-10",
+  "tone": "flat",
+  "tone_delta": 0.0,
+  "guidance_direction": null,
+  "script": null,
+  "kpis": {
+   "rev_3q_b": 133.649,
+   "gpm_3q": 0.857,
+   "opm_3q": 0.8,
+   "op_3q_b": 106.894,
+   "eps_3q": 25.4,
+   "cash_b": 289.928,
+   "ppe_commit_b": 132.132,
+   "oct_rev_b": 46.476,
+   "nov_rev_b": 47.328
+  },
+  "guidance_changes": [
+   "회사는 숫자 가이던스를 내지 않는다 — 1월 콜에서 '2026년 하반기~2027년 구형 DRAM 공급 부족', 4월 콜에서 '높은 GPM이 몇 분기 지속'이라고 했고 3Q26 GPM 85.7%로 그대로 나왔다",
+   "10·11월 월매출 NT$46.5B·47.3B — 3Q 월평균 NT$44.5B보다 높지만 증가율이 +3.1%·+1.8%로 줄었다(7월 +49%)"
+  ],
+  "new_topics": [
+   "팹 5A 장비 구매 공시 3건(NT$19.8B) — 유형자산 취득 약정 NT$132.1B(전년 말 NT$15.0B의 9배)",
+   "20nm 장비 내용연수를 6년으로 줄임(10/1 시행, 2026 감가상각 +NT$2.44B) — 구형 공정 정리 신호",
+   "핑둥 과학단지 토지 임차 — 3D 웨이퍼 패키징·테스트 공장(12/3 회사 뉴스 제목, 본문 미열람)",
+   "4/8 사모 증자 351.6M주·NT$78.7B — 키옥시아 7,000만 주(NT$15.6B)·샌디스크(약 NT$31B, 보도) 등 고객이 지분과 장기 공급 계약을 함께 맺었다"
+  ],
+  "dropped_topics": [
+   "1월 콜의 '한국 경쟁사 월 단위 계약 전환에 따르지 않는다'는 분기·월 계약 고수 발언은 JPM 요지에서 'LTA 커버리지 50~70%'로 바뀌었다 — 계약 구조가 장기 쪽으로 움직였다"
+  ],
+  "risks": [
+   "DDR4 비중이 크다 — 수급 정상화 때 가격 하락 폭이 가장 크다(JPM 요지)",
+   "마이크론 매너세스 팹 DDR4 생산 4배(2026-05) — 미국 쪽 DDR4 공급 증가",
+   "CXMT 저가 공세·DDR5 가격 정상화(3월 업계 보도 요약)",
+   "다년 LTA 물량은 추정치의 20~25%로 작아 대형사보다 가격 양보 위험이 크다(JPM 요지)",
+   "배당 성향 30% — 직전 호황 약 50%보다 낮고 자사주 매입 없음"
+  ],
+  "qa_focus": [
+   "3Q26 콜 질의응답 원천 미확인 — 1월 4Q25 콜 Q&A 요약(딘스티커): 사양 하향(DDR4→DDR3) 제한적, HBM 캐파 잠식으로 전 제품 부족, 월 단위 계약 전환 안 함"
+  ],
+  "answer": "3Q26 콜 전문·질의응답 미확인 — 4Q25·1Q26 콜 요약과 3Q26 재무제표·월매출로 대신한다",
+  "source": "콜 원천: 3Q26 전문 미확인(① 회사 IR 페이지에 3Q26 설명회 자료가 동적 목록이라 열리지 않음 ② Fiscal.ai 주간 예산 소진(12-15 09:08까지) ③ TradingView 한도 대기). 대신 난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131 · 딘스티커 1Q26 실적·콜 요약(2026-04-14) https://t.me/d_ticker/2957 · 딘스티커 2Q26 잠정 실적(2026-07-10) https://t.me/d_ticker/3452 · 딘스티커 4Q25 콜 Q&A 요약(2026-01-22) https://t.me/d_ticker/1639 · 디지타임즈 인용 https://t.me/d_ticker/1638 · 난야 월매출 공시 https://www.nanya.com/en/IR/36",
+  "tone_note": "3Q 영업이익 +76% QoQ지만 월매출 증가율 둔화·IB 하향(목표가 NT$850 → 450)이 겹쳐 톤은 flat으로 둔다(판단)",
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "매출총이익률",
+    "label": "GPM 85.7%",
+    "prior": "79.5%(2Q26)",
+    "latest": "85.7%(3Q26)",
+    "driver": "margin_m0",
+    "shift": 0.06,
+    "confidence": 1.0,
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "분기 매출",
+    "label": "3Q 매출 +62% QoQ",
+    "prior": "NT$82.55B(2Q26)",
+    "latest": "NT$133.65B(3Q26)",
+    "driver": "rev0",
+    "shift": 0.15,
+    "confidence": 1.0,
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "id": "F3",
+    "kind": "신규",
+    "item": "팹 5A 투자",
+    "label": "설비 약정 NT$132B",
+    "prior": "NT$15.0B(2025년 말)",
+    "latest": "NT$132.1B(9/30)",
+    "driver": "s2c",
+    "shift": -0.1,
+    "confidence": 1.0,
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "id": "F4",
+    "kind": "부정",
+    "item": "월매출 증가율",
+    "label": "월매출 증가 +1.8%",
+    "prior": "+49.3% MoM(7월)",
+    "latest": "+1.8% MoM(11월)",
+    "driver": "growth_start",
+    "shift": -0.05,
+    "confidence": 1.0,
+    "source": "난야 월매출 공시 https://www.nanya.com/en/IR/36"
+   },
+   {
+    "id": "F5",
+    "kind": "신규",
+    "item": "고객 지분 투자·LTA",
+    "label": "고객 사모 증자 NT$78.7B",
+    "prior": "분기·월 계약 고수(1월 콜)",
+    "latest": "키옥시아·샌디스크 등 사모 참여 + 장기 공급 계약",
+    "driver": "margin_target",
+    "shift": 0.02,
+    "confidence": 0.8,
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131 · 딘스티커 키옥시아 출자(Nikkei 인용, 2026-03-25) https://t.me/d_ticker/2627"
+   },
+   {
+    "id": "F6",
+    "kind": "부정",
+    "item": "감가상각",
+    "label": "20nm 내용연수 단축",
+    "prior": "기존 내용연수",
+    "latest": "6년으로 단축(10/1), 2026 +NT$2.44B",
+    "driver": "margin_m0",
+    "shift": -0.005,
+    "confidence": 1.0,
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   }
+  ]
+ },
+ "overrides": {
+  "growth_base": {
+   "start": 0.55,
+   "end": 0.03,
+   "decay": 0.1
+  },
+  "margin_base": {
+   "m0": 0.77,
+   "target": 0.32,
+   "year_target": 5,
+   "lr": 0.32,
+   "lam": 0.35
+  },
+  "s2c": 0.8,
+  "why": "1년차 성장 55%: FY2027 매출 컨센서스 NT$648.7B는 FY2026 NT$411.1B 대비 +58%지만 10·11월 월매출 증가율이 +3%·+2%로 줄었다 — 컨센서스보다 조금 낮게(판단). FY2028은 JPM·블룸버그 모두 정체·감소라 감쇠를 빠르게(0.1). 출발 이익률 77% = FY2026 컨센서스 영업이익률 76.6%. 장기 32%는 2017~2025년 난야 영업이익률(호황 40~55%, 불황 −15~−48%, JPM 그림 2)의 사이클 평균에 LTA·서버 비중 상승 몫을 더한 판단 — 지금 80%를 영구값으로 두지 않는다. 증분 매출/투하자본 0.8은 팹 5A 약정 NT$132.1B를 반영한 판단"
+ },
+ "raw": {
+  "retrieved_at": "2026-12-15T06:15:00+09:00",
+  "source_note": "원자료 = 공개 시세 개요(yfinance via Easyconomics company_profile, 12/14 종가 기준)·Easyconomics 일봉·회사 3Q26 연결 재무제표(감사인 검토)·월매출. fiscal_profile 칸 이름을 쓰지만 Fiscal.ai 자료가 아니다(XTAI_2408 — 12/15 09:08까지 Fiscal 주간 예산 소진)",
+  "fiscal_profile": {
+   "price": 286.5,
+   "market_cap": 988.484,
+   "total_cash": 289.928,
+   "total_debt": 22.574,
+   "shares_outstanding": 3.450206,
+   "as_of": "2026-12-14",
+   "balance_date": "2026-09-30",
+   "auditUrl": "https://www.nanya.com/en/IR/39"
+  },
+  "shares_cover_implied": 3.450206,
+  "quarters_gaap": {
+   "rev": {
+    "2025Q4": 30.094,
+    "2026Q1": 49.087,
+    "2026Q2": 82.549,
+    "2026Q3": 133.649
+   },
+   "op_income": {
+    "2025Q4": 11.78,
+    "2026Q1": 30.111,
+    "2026Q2": 60.826,
+    "2026Q3": 106.894
+   },
+   "note": "3Q26·1~3Q 누계는 연결 재무제표, 1Q26·2Q26은 JPM 분기 표(회사 실적), 4Q25는 FY25(JPM 표) − 1~3Q25(재무제표 전년 열)"
+  },
+  "balance_2026_09_30": {
+   "equity": 410.691,
+   "equity_parent": 410.553,
+   "debt_lt": 18.397,
+   "bonds_in_debt_lt": 3.997,
+   "lease_current": 0.477,
+   "lease_lt": 3.7,
+   "cash": 289.928,
+   "total_assets": 509.575,
+   "liabilities": 98.883,
+   "ar": 62.236,
+   "inventory": 20.853,
+   "ppe": 116.78,
+   "current_tax_liab": 36.258,
+   "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+  },
+  "estimates_sales_m": {
+   "2026Q1": 49087,
+   "2026Q2": 82549,
+   "2026Q3": 133649,
+   "2026Q4": 145814,
+   "2027Q1": 156449,
+   "2027Q2": 154224,
+   "2027Q3": 152697,
+   "2027Q4": 185323
+  },
+  "monthly_rev": {
+   "2026-07": 43.868,
+   "2026-08": 44.69,
+   "2026-09": 45.091,
+   "2026-10": 46.476,
+   "2026-11": 47.328,
+   "source": "난야 월매출 공시 https://www.nanya.com/en/IR/36"
+  },
+  "cash_flow_9m26": {
+   "ocf": 184.833,
+   "capex": 27.638,
+   "dep": 8.798,
+   "amort": 0.166,
+   "dividends": 4.648,
+   "share_issue": 78.718,
+   "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+  },
+  "private_placement": {
+   "date": "2026-04-08",
+   "shares": 0.351578,
+   "amount": 78.718,
+   "price_implied": 223.9,
+   "lockup": "3년 양도 제한(증권거래법 43-8조)",
+   "investors": "키옥시아 7,000만 주·NT$15.6B(Nikkei 인용), 샌디스크 약 NT$31B(보도), SK하이닉스 자회사(보도, 금액 원문 잘림 — 미확인)",
+   "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131 · 딘스티커 키옥시아 출자(Nikkei 인용, 2026-03-25) https://t.me/d_ticker/2627"
+  },
+  "sec_checks": {
+   "note": "대만 상장사라 SEC 10-K·10-Q가 없다. 네 곳 대응(3Q26 연결 재무제표): ① 구매 약정 — 유형자산 취득 약정 NT$132.13B(전년 말 14.95B), 미사용 신용장 NT$2.14B ② 제한 현금 — 상각후원가 금융자산(비유동, 담보 포함) NT$0.91B ③ 10% 초과 고객 — 분기 보고서에 없음(연차보고서 미열람, 미확인) ④ 정부 지원·전략 계약 — 고객 사모 증자·장기 공급 계약(키옥시아 등), 녹색 전력 10년 계약"
+  },
+  "rf_local": {
+   "TW10Y": null,
+   "as_of": null,
+   "source": "미조회(TradingView 한도)"
+  }
+ },
+ "quarters_hist": {
+  "source": "회사 연결 재무제표(감사인 검토·감사) — 2024Q3·2025Q1·Q2·Q3·2026Q1·Q2·Q3는 분기 열, 2024Q4·2025Q4는 연간 − 9개월 누계. 2Q25 영업이익 = 9개월 누계 − 1Q − 3Q. sga 칸 = 영업비용 합계(연구개발 포함). 2026Q1 매출총이익은 미실현 이익 조정 뒤 값(증권사 표와 같다) https://www.nanya.com/en/IR/39",
+  "key": "TWSE:2408",
+  "currency": "TWD",
+  "q": [
+   {
+    "period": "2024-09-30",
+    "rev": 8132593000,
+    "cogs": 7868968000,
+    "gp": 263625000,
+    "sga": 2768995000,
+    "rd": 2138055000,
+    "da": null,
+    "other": null,
+    "op": -2505370000
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 6575094000,
+    "cogs": 7269640000,
+    "gp": -694546000,
+    "sga": 2117262000,
+    "rd": 1489445000,
+    "da": null,
+    "other": null,
+    "op": -2811812000
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 7187940000,
+    "cogs": 8262612000,
+    "gp": -1074672000,
+    "sga": 2080665000,
+    "rd": 1531334000,
+    "da": null,
+    "other": null,
+    "op": -3155337000
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 10526094000,
+    "cogs": 12691077000,
+    "gp": -2164983000,
+    "sga": 2336201000,
+    "rd": 1710848000,
+    "da": null,
+    "other": null,
+    "op": -4501185000
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 18778868000,
+    "cogs": 15314021000,
+    "gp": 3464847000,
+    "sga": 2345689000,
+    "rd": 1671588000,
+    "da": null,
+    "other": null,
+    "op": 1119158000
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 30093618000,
+    "cogs": 15334355000,
+    "gp": 14759263000,
+    "sga": 2978611000,
+    "rd": 2127046000,
+    "da": null,
+    "other": null,
+    "op": 11780652000
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 49086932000,
+    "cogs": 15770807000,
+    "gp": 33316125000,
+    "sga": 3204842000,
+    "rd": 2109026000,
+    "da": null,
+    "other": null,
+    "op": 30111283000
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 82549073000,
+    "cogs": 16929865000,
+    "gp": 65619208000,
+    "sga": 4792931000,
+    "rd": 3229782000,
+    "da": null,
+    "other": null,
+    "op": 60826277000
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 133648966000,
+    "cogs": 19166847000,
+    "gp": 114482119000,
+    "sga": 7588102000,
+    "rd": 5145213000,
+    "da": null,
+    "other": null,
+    "op": 106894017000
+   }
+  ]
+ },
+ "peers_basis": "ntm",
+ "peers_source": "동종 메모리 4사 — 마이크론·SK하이닉스·삼성전자·샌디스크(NAND 위주라 비교력 약함). 각 회사 Chiip datapack(11/06~12/05)의 선행 배수에 최신 종가 비율을 곱해 12/11(한국)·12/14(미국) 기준으로 맞췄다. 금액은 달러당 NT$33.05(JPM 표지 환율)로 NT$B 환산. 윈본드·CXMT는 공개 추정 부족으로 뺐다",
+ "peers": [
+  {
+   "ticker": "마이크론",
+   "key": "NASDAQ:MU",
+   "rev": 4401.9,
+   "ebit_margin": 0.746,
+   "mcap": 27647.8,
+   "pb": null,
+   "debt": 171.2,
+   "cash": 2427.6,
+   "ev_sales": 5.77,
+   "growth": 1.11,
+   "pe_fwd": 4.1,
+   "pe_fwd2": 3.17,
+   "pe_fwd3": 2.89,
+   "ev_ebitda_fwd": 3.19
+  },
+  {
+   "ticker": "SK하이닉스",
+   "key": "KRX:000660",
+   "rev": 6613.9,
+   "ebit_margin": 0.745,
+   "mcap": 19962.6,
+   "pb": null,
+   "debt": 450.0,
+   "cash": 2361.6,
+   "ev_sales": 2.73,
+   "growth": 1.1,
+   "pe_fwd": 2.33,
+   "pe_fwd2": 1.94,
+   "pe_fwd3": 2.42,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "삼성전자",
+   "key": "KRX:005930",
+   "rev": 14469.9,
+   "ebit_margin": 0.461,
+   "mcap": 28115.3,
+   "pb": null,
+   "debt": 418.5,
+   "cash": 5229.0,
+   "ev_sales": 1.61,
+   "growth": 0.48,
+   "pe_fwd": 2.74,
+   "pe_fwd2": 2.25,
+   "pe_fwd3": 1.95,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "샌디스크",
+   "key": "NASDAQ:SNDK",
+   "rev": 957.5,
+   "ebit_margin": 0.725,
+   "mcap": 3243.9,
+   "pb": null,
+   "debt": 6.6,
+   "cash": 172.1,
+   "ev_sales": 3.22,
+   "growth": 0.89,
+   "pe_fwd": 2.65,
+   "pe_fwd2": 2.35,
+   "pe_fwd3": 1.96,
+   "ev_ebitda_fwd": 2.07
+  }
+ ],
+ "peers_hist_note": "동종 후행 배수 이력은 이번 회차에 받지 않았다(TradingView 한도) — 선행 배수 현재값만",
+ "multiples_now": {
+  "pe_fwd": 2.48,
+  "pe_fwd2": 2.13,
+  "pe_fwd3": 2.54
+ },
+ "forward": {
+  "as_of": "2026-12-14",
+  "ntm": {
+   "eps": 115.32,
+   "revenue": 609.18,
+   "rev_ttm": 295.379
+  },
+  "horizons": {
+   "2": {
+    "eps": 134.5
+   },
+   "3": {
+    "eps": 113.0,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "consensus"
+  },
+  "source": "Fwd 1Y = 4Q26~3Q27 EPS: 블룸버그 분기 컨센서스 4Q26 NT$27.88·1Q27 30.00 + 2Q27·3Q27은 JPM 분기 추정(30.95·30.23)에 컨센서스/JPM FY27 비율 0.939를 곱한 29.06·28.38 = NT$115.32 → 2.48배. Fwd 2Y = 4Q27~3Q28: JPM 분기 모양(36.90·35.14·28.45·25.66)에 FY27 비율 0.939(4Q27)·FY28 비율 1.119(2028)를 곱해 NT$134.5 → 2.13배. Fwd 3Y = 4Q28~3Q29는 컨센서스가 없어 JPM 4Q28 NT$25.25 × 1.119 = 28.25를 네 분기 유지로 외삽(ext) NT$113.0 → 2.54배 — 근거가 약하다"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-31",
+    "value": 90.6
+   },
+   {
+    "date": "2026-03-31",
+    "value": 17.8
+   },
+   {
+    "date": "2026-06-30",
+    "value": 16.7
+   },
+   {
+    "date": "2026-09-30",
+    "value": 10.0
+   }
+  ],
+  "pe_ttm_note": "분기말 종가 ÷ 그 분기까지 4개 분기 기본 EPS 합: 4Q25 NT$2.13(FY25)·1Q26 11.17·2Q26 27.15·3Q26 52.05. 종가 193.0·198.5·452.5·519.0(일봉)"
+ },
+ "multiple_view": {
+  "adj": 0,
+  "why": "조정 없음 — DDR4 집중·다년 LTA 비중이 작다는 약점과 고객 지분 투자·LTA 커버리지 50~70%라는 강점은 해자 판정(약함~보통)과 약세 시나리오 확률에 이미 들어 있다",
+  "evidence": []
+ },
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "scenario_probs_why": "조정 없음 — 계산된 확률을 그대로 쓴다",
+ "customers": {
+  "as_of": "2026-12-15",
+  "period": "3Q26",
+  "summary": "회사는 분기 보고서에서 고객 이름과 몫을 밝히지 않는다. 3Q26 도착지 매출은 홍콩 39.7%·대만 20.7%·중국 10.2%로 유통·모듈 경유지가 크다. 2026년 4월 사모 증자에 키옥시아·샌디스크 등 저장장치 고객이 지분과 장기 공급 계약을 함께 맺었다(보도) — 몫은 미공시",
+  "items": [
+   {
+    "name": "PC·소비자 기기 고객(모듈 업체 경유)",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "DDR4·DDR3·LPDDR4",
+    "source": "JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)",
+    "why": "JPM은 매출 대부분이 DDR4이고 B2C 비중이 높다고 본다 — 응용별 몫 수치는 공시 없음"
+   },
+   {
+    "name": "서버·AI 인프라 고객(RDIMM·eSSD용 DRAM·클라우드)",
+    "share": [
+     0.18,
+     0.22
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "DDR5 RDIMM·SSD용 DRAM",
+    "source": "JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)",
+    "why": "JPM 요지: 서버·AI 인프라 매출 약 20% — 회사 공시가 아니라 증권사 추정"
+   },
+   {
+    "name": "키옥시아",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "보도",
+    "buys": "SSD용 DRAM(장기 조달 계약)",
+    "source": "딘스티커 키옥시아 출자(Nikkei 인용, 2026-03-25) https://t.me/d_ticker/2627",
+    "alias": "사모 증자 참여자",
+    "why": "7,000만 주(NT$15.6B) 사모 참여와 장기 조달 계약(Nikkei 인용 보도) — 매출 몫 미공시"
+   },
+   {
+    "name": "샌디스크",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "보도",
+    "buys": "SSD용 DRAM(추정)",
+    "source": "딘스티커 키옥시아 출자(Nikkei 인용, 2026-03-25) https://t.me/d_ticker/2627",
+    "why": "사모 증자 약 NT$31B 참여(보도) — 공급 계약 내용 미확인"
+   }
+  ],
+  "concentration_note": "10% 초과 고객은 분기 보고서에 없다(연차보고서 미열람, 미확인). 도착지 '홍콩 39.7%'는 고객 집중이 아니라 물류 경유지다"
+ },
+ "pipeline": {
+  "none": "건별 수주를 공시하지 않는다 — DRAM은 분기·월 계약과 LTA로 출하하고 수주잔고를 내지 않는다. 고객 사모 증자에 붙은 장기 공급 계약의 물량·가격은 미공시"
+ },
+ "backlog": {
+  "none": "수주잔고 미공시"
+ },
+ "recurring": {
+  "none": "반복 매출 사업이 아니다 — DRAM 제품 판매(계약가·현물가 연동)"
+ },
+ "ma": {
+  "none": "최근 3년 인수가 없다. 1~3Q26에 관계기업 지분 일부를 처분해 NT$0.49B 이익(재무제표) — 규모가 작다. 사모 증자는 지분 매각이지 인수가 아니다"
+ },
+ "midterm": {
+  "exposure": {
+   "chips_subsidy": 0.0,
+   "tariff_codify": 0.1
+  },
+  "sub": "memory",
+  "etf": "SMH",
+  "why": "미국 생산이 없어 CHIPS 보조금 노출은 없다. 미국 도착 매출 4.2%(3Q26)로 직접 관세 노출도 작다. MATCH 법안(중국 메모리 장비 제한)이 통과되면 중국 경쟁사 증설을 묶는 간접 이익이 있다(정책 0단계 가설)"
+ },
+ "sync": {
+  "why": "난야 매출은 DRAM 계약가 × 비트 출하다. 한국 D램 생산자물가와 대만·미국 메모리 교역이 같은 흐름을 먼저 또는 함께 보인다",
+  "indicators": [
+   {
+    "label": "한국 D램 PPI",
+    "source": "ppi",
+    "input": "memory",
+    "country": "kr",
+    "segment": "DRAM",
+    "why": "한국은행 품목 지수 — 범용 DRAM 출하 가격 대용(난야와 같은 제품군)"
+   },
+   {
+    "label": "미국 메모리 반도체 수입",
+    "source": "hs",
+    "reporter": "us",
+    "flow": "import",
+    "hs": "854232",
+    "segment": "DRAM",
+    "why": "미국으로 들어오는 메모리 금액 — 고객 쪽 수요"
+   }
+  ]
+ },
+ "pq": {
+  "none": "회사는 ASP·비트 출하를 수준이 아니라 증감률 발언으로만 밝힌다(1Q26 ASP +70% QoQ·출하 −4~6%). JPM 추정 혼합 ASP는 증권사 가정이라 쓰지 않는다 — 한국 D램 PPI 대용",
+  "why": "가격은 한국 D램 PPI(대용), 물량은 매출 ÷ 가격"
+ },
+ "events": [
+  {
+   "date": "2026-03-25",
+   "tag": "키옥시아 NT$15.6B 사모 참여·장기 조달 계약(Nikkei)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-04-14",
+   "tag": "1Q26 실적·콜 — 매출 NT$49.09B(컨센서스 46.13B)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-05-25",
+   "tag": "마이크론 매너세스 DDR4 생산 4배 발표 — 당일 −4.7%",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-10",
+   "tag": "2Q26 잠정 실적 — EPS NT$14.66(컨센서스 12.95)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-14",
+   "tag": "3Q26 실적 설명회 전후 — 다음 날 −8.5%(480.5 → 439.5), 설명회 날짜는 1차 미대조",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-04",
+   "tag": "20nm 장비 내용연수 6년으로 단축 이사회 결의",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-12-12",
+   "tag": "JPM 목표가 NT$850 → 450, 메모리 가격 2H27 하락 전환 전망",
+   "kind": "의견 변경"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-01-22",
+   "kind": "실적",
+   "tag": "4Q25 실적·2026 공급 부족 발언",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-04-14",
+   "kind": "실적",
+   "tag": "1Q26 실적 서프라이즈",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-07-10",
+   "kind": "실적",
+   "tag": "2Q26 잠정 실적 서프라이즈",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-10-14",
+   "kind": "실적",
+   "tag": "3Q26 실적",
+   "q": "3Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "내러티브",
+   "tag": "IB 메모리 가격 정점 전망·목표가 하향",
+   "source": "JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)"
+  }
+ ],
+ "terms": {
+  "DDR4": "4세대 PC·서버용 DRAM 규격 — 난야 매출의 대부분",
+  "DDR5": "5세대 DRAM 규격 — 신형 PC·서버용",
+  "LPDDR": "모바일·저전력 기기용 DRAM",
+  "HBM": "칩을 수직으로 쌓은 AI 가속기용 고대역폭 메모리",
+  "LTA": "고객과 맺는 다년 장기 공급 계약",
+  "RDIMM": "서버용 등록형 메모리 모듈",
+  "eSSD": "데이터센터용 SSD",
+  "KGD": "검증을 마친 웨이퍼 상태의 칩",
+  "MCP": "여러 메모리 칩을 한 패키지에 담은 제품",
+  "팹 5A": "난야가 신베이시 타이산에 짓는 새 12인치 DRAM 공장",
+  "MATCH 법안": "중국 메모리 업체의 장비 확보를 묶는 미국 법안(발의 단계)",
+  "웨이퍼 본딩 DRAM": "로직 칩과 DRAM 웨이퍼를 붙여 대역폭을 키운 맞춤형 메모리",
+  "CXMT": "중국 최대 DRAM 업체(비상장)",
+  "ArF": "불화아르곤 레이저를 쓰는 DUV 노광 방식",
+  "DUV": "심자외선 노광 장비",
+  "B2C": "소비자 기기 시장",
+  "DDR3": "3세대 구형 DRAM 규격",
+  "LPDDR4": "4세대 모바일용 저전력 DRAM",
+  "MATCH": "중국 메모리 업체의 장비 확보를 묶는 미국 법안(발의 단계)"
+ },
+ "names": [
+  "Nanya Technology",
+  "난야테크놀로지",
+  "난야",
+  "마이크론",
+  "SK하이닉스",
+  "삼성전자",
+  "샌디스크",
+  "키옥시아",
+  "윈본드",
+  "CXMT",
+  "JPM",
+  "블룸버그",
+  "Nikkei",
+  "디지타임즈",
+  "포모사 그룹",
+  "난야플라스틱",
+  "KPMG",
+  "엔비디아",
+  "Easyconomics",
+  "ASML",
+  "SUMCO",
+  "MS",
+  "신에쓰",
+  "글로벌웨이퍼스",
+  "니콘"
+ ],
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "대만 IFRS",
+  "summary": "1~3Q26 매출총이익률 80.5%(전년 0.6%), 영업비용률 5.9%(전년 18.5%) — 영업이익률이 −17.9% → 74.6%로 올랐다. 3Q 단독 매출총이익률 85.7%·영업이익률 80.0%. 매출원가는 3Q NT$19.2B로 1년 전 15.3B보다 25%만 늘었고 매출은 7.1배가 됐다 — 이익률 상승은 원가가 아니라 판가다",
+  "periods": [
+   {
+    "period": "1~3Q25",
+    "rev": 36.493,
+    "cogs": 36.268,
+    "rd": 4.914,
+    "sga": 1.849,
+    "other": 0.0
+   },
+   {
+    "period": "1~3Q26",
+    "rev": 265.285,
+    "cogs": 51.868,
+    "rd": 10.484,
+    "sga": 5.102,
+    "other": 0.0
+   }
+  ],
+  "periods_note": "연결 재무제표 손익(판매비 1.640 + 관리비 3.462 = 판관비 5.102). 난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131",
+  "costs": [
+   {
+    "name": "웨이퍼 감가상각(장비·건물)",
+    "stage": "매출원가",
+    "pct_rev": 0.03,
+    "prior_pct": 0.305,
+    "fixed": 1.0,
+    "driver": "20nm 장비 내용연수 단축(4Q26부터 연 +NT$2.4B 수준)·팹 5A 가동 뒤 증가",
+    "basis": "공시",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "name": "웨이퍼·화학·가스·소모품 재료",
+    "stage": "매출원가",
+    "pct_rev": 0.07,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "실리콘 웨이퍼·특수 가스 단가",
+    "basis": "추정",
+    "source": "업계 원가 구조(추정)"
+   },
+   {
+    "name": "인건비·전력·기타 제조 경비",
+    "stage": "매출원가",
+    "pct_rev": 0.095,
+    "prior_pct": "미확인",
+    "fixed": 0.7,
+    "driver": "직원 보상(이익 연동)·전력 요금",
+    "input": "commercial_power",
+    "basis": "추정",
+    "source": "1~3Q26 매출원가 19.6% − 감가상각·재료 추정의 나머지"
+   },
+   {
+    "name": "연구개발",
+    "stage": "연구개발",
+    "pct_rev": 0.04,
+    "prior_pct": 0.135,
+    "fixed": 0.8,
+    "driver": "1B·1C 공정·DDR5·맞춤형 DRAM 개발",
+    "basis": "공시",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "name": "판매·관리비",
+    "stage": "판관비",
+    "pct_rev": 0.019,
+    "prior_pct": 0.051,
+    "fixed": 0.6,
+    "driver": "이익 연동 보상",
+    "basis": "공시",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   }
+  ],
+  "products": [
+   {
+    "name": "범용 DRAM(DDR4·DDR3·DDR5·LPDDR)",
+    "rev_share": 0.9998,
+    "mix_basis": "3Q26 제품별 매출 DRAM NT$133.62B / NT$133.65B(연결 재무제표)",
+    "gpm": 0.857,
+    "gpm_basis": "전사 3Q26 매출총이익률(사실상 단일 제품)",
+    "bom": [
+     {
+      "item": "12인치 실리콘 웨이퍼",
+      "share": [
+       0.01,
+       0.03
+      ],
+      "basis": "추정",
+      "source": "업계 원가 구조(추정)",
+      "pass_through": "미확인",
+      "why": "웨이퍼 한 장 원가는 판가 급등기에 매출 대비 비중이 아주 작다"
+     },
+     {
+      "item": "노광·식각·증착 장비 감가상각",
+      "share": [
+       0.02,
+       0.04
+      ],
+      "basis": "추정",
+      "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131",
+      "pass_through": "미확인",
+      "why": "1~3Q26 감가상각 NT$8.8B ÷ 매출 NT$265.3B = 3.3%(공시 비율로 범위 설정)"
+     },
+     {
+      "item": "특수 가스·화학",
+      "share": [
+       0.01,
+       0.02
+      ],
+      "basis": "추정",
+      "source": "업계 원가 구조(추정)",
+      "pass_through": "미확인",
+      "why": "네온·불소계 가스·포토레지스트 — 단가 변동이 판가보다 작다"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-15",
+  "summary": "약한 고리는 장비다 — 팹 5A 장비를 10~11월에 NT$19.8B 주문했고 약정 잔액이 NT$132.1B다. 노광(ASML·니콘)·식각·증착 장비 리드타임이 증설 시점을 정한다. 공급사 이름과 계약은 회사가 공시하지 않아 업계 구조로 적는다",
+  "links": [
+   {
+    "item": "DUV 노광 장비",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "ASML",
+      "role": "ArF 액침 노광기(업계 구조)",
+      "status": "추정",
+      "source": "업계 구조 — 난야 계약 미공시"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "빠듯",
+    "capacity_basis": "메모리 증설 동시 진행(JPM: DRAM 캐파 2026년 말 대비 2027년 +37만 장/월)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 0.9,
+    "region_share": 0.9,
+    "region": "네덜란드",
+    "input": "semicap",
+    "secured": "주문(팹 5A 장비 구매 공시)",
+    "why": "노광기가 늦으면 팹 5A 램프(JPM 4Q27)가 밀린다",
+    "relief": "미확인",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "item": "12인치 실리콘 웨이퍼",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "글로벌웨이퍼스·신에쓰·SUMCO(업계 구조)",
+      "role": "웨이퍼 공급",
+      "status": "추정",
+      "source": "업계 구조"
+     }
+    ],
+    "qualified": 3,
+    "capacity": "여유",
+    "capacity_basis": "웨이퍼는 다수 공급사",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 0.3,
+    "region_share": 0.6,
+    "region": "일본·대만",
+    "secured": "미확인",
+    "why": "병목 아님",
+    "relief": "해당 없음",
+    "source": "업계 구조(난야 공시 없음)"
+   }
+  ]
+ },
+ "moat": {
+  "summary": "해자는 약하다. 범용 DRAM은 규격 제품이라 가격은 업계 수급이 정한다. 난야의 방어 수단은 ① 3대사가 HBM으로 웨이퍼를 돌리며 비운 구형 DRAM 자리를 메우는 위치 ② 고객 지분 투자·LTA로 묶은 물량이다",
+  "items": [
+   {
+    "kind": "구형 DRAM 공급 공백 점유",
+    "verdict": "보통",
+    "claim": "삼성·SK하이닉스·마이크론이 HBM·DDR5로 웨이퍼를 옮기며 DDR4·DDR3 공급이 줄었고 난야가 그 수요를 받는다",
+    "evidence": "1Q26 콜 '산업 전반의 DDR3·4 공급 부족분을 메운다'(딘스티커 1Q26 실적·콜 요약(2026-04-14) https://t.me/d_ticker/2957); 3Q26 매출총이익률 85.7%(난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131)",
+    "quant": "3Q26 매출 NT$133.6B(+612% YoY), 영업이익률 80.0%",
+    "falsifier": "마이크론 매너세스 DDR4 4배 증설(2026 말 인증 완료 목표)·CXMT 증설로 DDR4 계약가가 2개 분기 연속 하락"
+   },
+   {
+    "kind": "고객 지분 투자와 장기 공급 계약",
+    "verdict": "보통",
+    "claim": "키옥시아·샌디스크 등이 NT$78.7B 사모 증자에 참여하며 장기 조달 계약을 맺었다 — 하락기에 물량을 받치는 장치",
+    "evidence": "사모 증자 351.6M주·NT$78.72B(난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131); 키옥시아 7,000만 주·장기 조달(딘스티커 키옥시아 출자(Nikkei 인용, 2026-03-25) https://t.me/d_ticker/2627)",
+    "quant": "JPM: LTA 커버리지 50~70%, 다년 계약은 추정 물량의 20~25%",
+    "falsifier": "2H27 가격 하락기에 LTA 물량 재협상·가격 양보 공시"
+   },
+   {
+    "kind": "공정 기술(1B·1C)",
+    "verdict": "약함",
+    "claim": "선단 공정은 3대사보다 한두 세대 뒤다",
+    "evidence": "MS 요지: DDR4 공급사 중 공정 우위, DDR5 매출 약 10%(노션 IB 요지 2026-11-15)",
+    "quant": "DDR5 비중 약 10%(증권사 추정)",
+    "falsifier": "1C 공정 DDR5 양산·서버 고객 인증 발표"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-12-15",
+  "unit": "웨이퍼 장/월(12인치 환산)",
+  "summary": "현재 캐파는 월 약 6.2만 장(JPM 가정 — 회사 공시 수치 아님). 팹 5A가 4Q27부터 월 1만 장, 4Q28 1.5만 장을 더한다고 JPM은 본다. 회사는 10~11월 팹 5A 장비 NT$19.8B를 주문했고 유형자산 취득 약정이 NT$132.1B다",
+  "current": {
+   "nameplate": 62000,
+   "utilization": "미확인",
+   "basis": "JPM 분기 가정 '캐파 6.2만 장(12인치 환산)' — 회사 공시 아님",
+   "source": "JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)"
+  },
+  "plans": [
+   {
+    "name": "팹 5A(신베이시 타이산)",
+    "add": 25000,
+    "stage": "발표",
+    "online": "4Q27",
+    "capex": "미확인",
+    "capex_note": "유형자산 취득 약정 NT$132.1B 중 일부 — 팹별 금액 미공시",
+    "blocker": "장비 리드타임·공정 인증",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131 · JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)"
+   },
+   {
+    "name": "핑둥 3D 웨이퍼 패키징·테스트 공장",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "미확인",
+    "source": "난야 홈페이지 뉴스 제목(2026-12-03, 본문 미열람)"
+   }
+  ],
+  "capex": [
+   {
+    "period": "1~3Q25",
+    "capex": 11.205,
+    "rev": 36.493,
+    "kind": "실적"
+   },
+   {
+    "period": "1~3Q26",
+    "capex": 27.638,
+    "rev": 265.285,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 50.0,
+    "rev": 411.099,
+    "kind": "가이던스"
+   }
+  ],
+  "capex_note": "실적 = 현금흐름표 유형자산 취득. FY2026 = 회사 계획 약 NT$50B(1월 콜 보도) ÷ 매출 컨센서스. 1~3Q26 집행 NT$27.6B라 4Q26에 약 NT$22B가 남는다",
+  "facilities": {
+   "count": 2,
+   "count_basis": "회사 주소·공시로 확인한 거점만 센다 — 본사·팹 3A(타이산)와 건설 중인 팹 5A. 핑둥은 토지 임차 단계라 세지 않는다",
+   "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131",
+   "items": [
+    {
+     "name": "팹 3A(본사 팹)",
+     "location": "대만 신베이시 타이산구 난린로 98",
+     "owned": "미확인",
+     "use": "12인치 DRAM 생산",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시 — 전사 약 6.2만 장(JPM 가정)",
+     "status": "가동"
+    },
+    {
+     "name": "팹 5A",
+     "location": "대만 신베이시 타이산구",
+     "owned": "미확인",
+     "use": "12인치 DRAM 신규 팹",
+     "capacity": "미확인",
+     "capacity_basis": "JPM 가정 4Q27 1만 장 + 4Q28 1.5만 장",
+     "status": "건설 중"
+    }
+   ]
+  },
+  "sites_none": "시설 좌표를 1차 자료로 확인하지 못해 위성 판독 등록부를 쓰지 않았다"
+ },
+ "leaders": {
+  "as_of": "2026-12-15",
+  "summary": "총경리(President)는 이페이잉(Pei-Ing Lee) — 4Q26 설명회 발표자 명단(회사 IR). 포모사 그룹 계열사로 내부자·관계사 지분이 약 52%다(공개 시세 개요 내부자 비율). 회장 이름은 이번 회차에 1차로 확인하지 못했다",
+  "people": [
+   {
+    "name": "이페이잉(Pei-Ing Lee)",
+    "role": "총경리(President)",
+    "since": "미확인",
+    "profile": "4Q26 실적 설명회 발표자(총경리)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "난야 IR 일정 — 4Q26 실적 설명회 2027-01-13 https://www.nanya.com/en/IR/14?IRId=5302"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "포모사 그룹(난야플라스틱 등) — 지배 주주 계열",
+    "strength": 4,
+    "exposure": 0.0,
+    "basis": "그룹이 난야 매출을 만든다는 근거는 없다 — 지배구조 연결",
+    "evidence": "공개 시세 개요(Easyconomics company_profile, yfinance, 2026-12-14 종가 기준)"
+   }
+  ]
+ },
+ "social": {
+  "few": false,
+  "stats": "Quantral 7일 점수 74(Moderate), 24시간 언급 없음(12/15 조회)",
+  "views": [
+   {
+    "side": "강세",
+    "claim": "HBM이 웨이퍼를 2~3배 더 먹어 DDR4·DDR3가 품귀가 됐고, 난야 1월 매출이 전년의 5배를 넘었다는 논지",
+    "source": "한국 공개 텔레그램 채널(딘스티커) https://t.me/d_ticker/1875",
+    "date": "2026-02-03",
+    "check": "확인",
+    "fact": "1월 월매출 NT$15.31B(회사 월매출 공시와 같은 방향)"
+   },
+   {
+    "side": "약세",
+    "claim": "DDR5 가격 정상화와 CXMT 저가 공세로 레거시 DRAM 펀더멘털이 빠르게 나빠진다는 논지 — 3대사가 반등해도 난야는 어렵다는 주장",
+    "source": "한국 공개 텔레그램 채널(딘스티커) https://t.me/d_ticker/2776",
+    "date": "2026-03-31",
+    "check": "사실관계 미확인",
+    "fact": "그 뒤 2Q·3Q 실적은 컨센서스를 넘었다 — 시점 판단은 빗나갔다"
+   },
+   {
+    "side": "새 쟁점",
+    "claim": "마이크론이 매너세스 팹 DDR4 생산을 4배로 늘린다는 소식에 난야가 하루 −4.7% — DDR4 공급 증가가 새 쟁점이 됐다",
+    "source": "한국 공개 텔레그램 채널(딘스티커) https://t.me/d_ticker/3155",
+    "date": "2026-05-25",
+    "check": "사실관계 미확인",
+    "fact": "마이크론 1차 발표문은 이번 회차에 열지 않았다"
+   }
+  ],
+  "note": "영어권 커뮤니티 언급은 적다(Quantral 24시간 0건). 한국 공개 채널이 주된 논의 장소다",
+  "turn": null
+ },
+ "narrative": {
+  "as_of": "2026-12-15",
+  "stage": "과밀",
+  "crowding": "높음",
+  "summary": "3대 메모리 회사가 HBM으로 웨이퍼를 옮기면서 구형 DRAM(DDR4·DDR3)이 품귀가 됐고, 그 공백을 메우는 거의 유일한 대형 공급사가 난야라는 이야기다. 주가는 1년 새 NT$162.5 → 장중 NT$569까지 갔다가 IB가 '가격 정점 1H27'을 말하자 NT$286.5로 반 토막 났다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "블룸버그 의견",
+      "매수 15·보유 2·매도 2"
+     ],
+     [
+      "FY2027 EPS 컨센서스",
+      "NT$120.03"
+     ],
+     [
+      "JPM 목표가",
+      "NT$850 → NT$450(12/12)"
+     ]
+    ],
+    "read": "셀사이드는 여전히 매수 우위지만 평가 기준을 P/E에서 P/B로 바꾸기 시작했다 — 이익 정점을 인정하는 신호다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "15.5%(공개 시세 개요)"
+     ],
+     [
+      "고객 사모 참여",
+      "NT$78.7B"
+     ]
+    ],
+    "read": "전략적 투자자(키옥시아·샌디스크 등)가 NT$224 수준에 3년 보호예수로 들어왔다 — 지금 가격 NT$286.5는 그 단가의 1.28배"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral 7일",
+      "74 Moderate"
+     ]
+    ],
+    "read": "한국 공개 채널은 실적 서프라이즈와 레거시 DRAM 품귀를 전해 왔고, 3월·5월 악재(CXMT·마이크론 DDR4)에 크게 흔들렸다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "가격 정점·DDR4 공급 증가"
+     ]
+    ],
+    "read": "12월 보도 초점은 메모리 가격 정점과 IB 목표가 하향이다"
+   }
+  },
+  "factors": [
+   {
+    "name": "구형 DRAM 품귀(HBM 캐파 잠식)",
+    "thesis": "3대사가 HBM·DDR5로 옮긴 만큼 DDR4·DDR3가 모자라 난야가 판가를 올린다",
+    "inputs": "매출 성장·이익률",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "강"
+    },
+    "drives": "both",
+    "quant": "3Q26 매출 +612% YoY, 매출총이익률 85.7%",
+    "status": "약화",
+    "falsifier": "DDR4 계약가 2개 분기 연속 하락",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "name": "고객 지분 투자·LTA",
+    "thesis": "고객이 지분까지 사며 물량을 묶었다 — 하락기 방어",
+    "inputs": "이익 하단",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "사모 NT$78.7B, LTA 커버리지 50~70%(JPM)",
+    "status": "유지",
+    "falsifier": "LTA 재협상·가격 양보 공시",
+    "source": "딘스티커 키옥시아 출자(Nikkei 인용, 2026-03-25) https://t.me/d_ticker/2627"
+   },
+   {
+    "name": "가격 정점과 공급 증가(반대 내러티브)",
+    "thesis": "2H27부터 범용 DRAM 가격이 내리고 DDR4가 가장 먼저 맞는다",
+    "inputs": "EPS 리비전",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "JPM FY27~28 EPS −12~−36%, 범용 DRAM ASP 28E −10%",
+    "status": "강화",
+    "falsifier": "1H27 계약가 추가 상승과 FY28 컨센서스 상향",
+    "source": "JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)"
+   },
+   {
+    "name": "팹 5A 증설",
+    "thesis": "4Q27부터 캐파 +16%로 하락기 물량을 늘린다",
+    "inputs": "매출 규모",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "약정 NT$132.1B, JPM 4Q27 +1만 장",
+    "status": "강화",
+    "falsifier": "팹 5A 일정 연기 공시",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   }
+  ],
+  "lead": {
+   "summary": "난야테크놀로지(2408)는 대만 신베이시에 본사를 둔 포모사 그룹 계열 DRAM 회사다. 매출의 사실상 전부가 DRAM이고 대부분이 DDR4 같은 구형 규격이다. 3대사가 HBM으로 옮겨 간 2026년, 3Q 영업이익률 80%를 냈다",
+   "value_story": "Fwd 1Y P/E 2.48배(다음 4개 분기 EPS 컨센서스 약 NT$115)는 동종 메모리 4사 중앙값 2.70배와 비슷하다. 시장은 지금 이익이 아니라 2028년 가격 하락 폭을 사고판다. 가치를 가르는 것은 2H27~2028 DDR4 계약가가 얼마나 내리느냐와 LTA가 버티느냐다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 2.48배 vs 동종 중앙값 2.70배(마이크론 4.10·삼성전자 2.74·샌디스크 2.65·SK하이닉스 2.33) — 소폭 할인",
+    "eps": "TTM 기본 EPS NT$52.05(4Q25~3Q26), FY2027 컨센서스 NT$120.03"
+   },
+   "why_excited": "1월 매출이 전년의 5배를 넘고 1~3Q 실적이 매번 컨센서스를 넘자 2026년 8월 장중 NT$569까지 올랐다. 10월 3Q 설명회 뒤부터 식었다 — 월매출 증가율이 한 자릿수로 줄고, 마이크론 DDR4 증설·IB 가격 정점 전망이 겹쳐 12월 NT$286.5까지 내렸다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "범용 DRAM(DDR4·DDR3·DDR5·LPDDR)",
+     "what": "PC·서버·TV·네트워크·자동차용 표준 DRAM 칩과 모듈 — 매출 대부분이 DDR4",
+     "use": "PC·서버 메모리, TV·셋톱박스, 산업·자동차 기기",
+     "money": "칩·모듈 판매(분기·월 계약가와 LTA)",
+     "rev_share": 0.9998,
+     "rev_share_prev": 0.9983,
+     "mix_basis": "3Q26 DRAM NT$133.62B / 133.65B, 3Q25 NT$18.75B / 18.78B(연결 재무제표)",
+     "name_en": "DDR4 DRAM memory chip and module",
+     "what_en": "A standard DDR4 DRAM memory module with black memory packages mounted on a green circuit board",
+     "use_en": "a green rectangular memory module with eight black chip packages and gold edge contacts",
+     "bom": {
+      "as_of": "2026-12-15",
+      "items": [
+       {
+        "no": 1,
+        "part": "DRAM 칩 패키지",
+        "part_en": "DRAM chip packages",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "난야 자체 생산",
+        "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+       },
+       {
+        "no": 2,
+        "part": "모듈 기판(PCB)",
+        "part_en": "module printed circuit board",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "업계 구조(미공시)",
+        "source": "업계 구조"
+       },
+       {
+        "no": 3,
+        "part": "금도금 접점",
+        "part_en": "gold edge contacts",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "업계 구조(미공시)",
+        "source": "업계 구조"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "맞춤형 웨이퍼 본딩 DRAM",
+     "what": "로직 칩과 DRAM 웨이퍼를 붙여 대역폭을 키운 맞춤형 메모리 — FY27 매출의 약 10% 목표(JPM 요지)",
+     "use": "AI 엣지 기기·맞춤형 가속기",
+     "money": "고객별 맞춤 공급(아직 매출 미공시 — 회사 목표 보도, JPM 요지)",
+     "name_en": "wafer-bonded custom DRAM",
+     "what_en": "Two stacked silicon wafers bonded face to face",
+     "use_en": "two thin round silicon wafers stacked together"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "B2C 범용 DRAM 회사에서 서버·LTA 비중을 늘리는 회사로 — 서버·AI 인프라 약 20%(JPM)",
+     "evidence": "JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)",
+     "drives": "multiple",
+     "status": "태동",
+     "falsifier": "서버 비중이 늘지 않고 DDR4 가격 하락에 이익이 그대로 노출"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "DDR5 약 10%, 맞춤형 웨이퍼 본딩 DRAM FY27 약 10% 목표",
+     "evidence": "MS 요지(노션 IB 2026-11-15) · JPM 요지",
+     "drives": "both",
+     "status": "태동",
+     "falsifier": "FY27 맞춤형 DRAM 매출 미발생"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "1B·1C 공정 전환은 3대사보다 늦다 — 혁신이 아니라 추격",
+     "evidence": "MS 요지",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "1C DDR5 서버 인증"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(표준 DRAM은 재고·분기 계약으로 출하하고 납기 리드타임을 공시하지 않는다) — 참고로 팹 5A 장비 발주에서 가동까지 약 1년(10월 발주 → JPM 4Q27 가동)",
+     "evidence": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "팹 5A 가동 연기"
+    },
+    {
+     "lens": "M&A",
+     "change": "해당 없음 — 인수 없음. 반대로 고객이 지분을 샀다(사모 증자)",
+     "evidence": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "고객 쪽 예산은 기기 BOM(부품 원가)이다 — PC·TV·서버 제조사의 부품 구매",
+     "evidence": "JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "기기 탑재량 감소가 작게 끝남",
+     "budgets": [
+      {
+       "business": "범용 DRAM(소비자 기기)",
+       "budget": "혼합",
+       "line": "기기 제조사 부품 원가(BOM)",
+       "share": "미확인",
+       "driver": "PC·스마트폰·TV 출하 × 탑재량",
+       "evidence": "JPM: DRAM이 기기 ASP의 10%대 후반 — 탑재량 압박"
+      },
+      {
+       "business": "서버 DRAM",
+       "budget": "CAPEX",
+       "line": "클라우드 데이터센터 서버 투자",
+       "share": [
+        0.18,
+        0.22
+       ],
+       "driver": "서버 출하·CPU당 메모리",
+       "evidence": "JPM 요지 서버·AI 인프라 약 20%"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음 — 난야를 겨냥한 미국·대만 재정정책은 회사 공시·증권사 리포트에 언급이 없다",
+     "evidence": "3Q26 연결 재무제표·증권사 리포트 요지",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "관련 논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음 — 범용 DRAM을 겨냥한 행정명령은 회사 공시·증권사 리포트에 언급이 없다",
+     "evidence": "3Q26 연결 재무제표·증권사 리포트 요지",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "구형 DRAM 관세·통제",
+     "house": {
+      "level": 1,
+      "why": "관련 행정명령 언급 없음(회사 공시·증권사 리포트 기준)"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "MATCH 법안 — 중국 메모리 장비 확보 제한(발의 단계, 의결 기록 미확인). 통과되면 CXMT 증설을 묶어 난야에 간접 이익(JPM 요지)",
+     "evidence": "JPM 글로벌 메모리 수급 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)",
+     "drives": "multiple",
+     "status": "태동",
+     "falsifier": "법안 폐기·중국 예외 확대"
+    }
+   }
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익은 사상 최고, 시장은 2028년을 판다",
+    "claim": "3Q 영업이익률 80%인데 주가는 고점에서 반이 됐다 — 내린 것은 지금 이익이 아니라 2028년 이익 추정과 배수다",
+    "evidence": "3Q26 영업이익 NT$106.9B(영업이익률 80.0%). JPM FY28 EPS −36% 하향, 목표가 NT$850 → 450",
+    "variant": "시장은 DDR4가 가장 먼저 무너진다고 본다. 제 판단은 하락 시점(2H27)은 맞을 수 있으나 고객 지분 투자·LTA가 낙폭을 줄이는지가 아직 시험 전이라는 것이다",
+    "proof": "1/13 4Q26 설명회의 2027년 LTA 비중·1Q27 계약가 방향",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "title": "고객이 지분을 산 값보다 28% 위",
+    "claim": "키옥시아·샌디스크 등이 NT$224 수준에 3년 보호예수로 들어왔다",
+    "evidence": "사모 351.6M주·NT$78.72B(주당 약 NT$223.9)",
+    "variant": "전략 투자자 단가는 하단 증거가 아니다 — 그들은 물량을 산 것이다",
+    "proof": "LTA 물량·가격 조건 공개",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   {
+    "title": "팹 5A는 하락기에 들어온다",
+    "claim": "약정 NT$132.1B 증설이 JPM이 본 가격 하락 시기(2H27~28)에 가동된다",
+    "evidence": "4Q27 +1만 장, 4Q28 +1.5만 장(JPM 가정)",
+    "variant": "증설은 점유율 방어지만 판가가 내리면 ROIC를 깎는다",
+    "proof": "팹 5A 램프 일정과 2028 계약가",
+    "source": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-04-14",
+    "status": "완료",
+    "kind": "확인",
+    "event": "1Q26 실적·콜(매출 컨센서스 상회)",
+    "reaction": "-2.4%"
+   },
+   {
+    "date": "2026-07-13",
+    "status": "완료",
+    "kind": "확인",
+    "event": "2Q26 잠정 실적(EPS 컨센서스 상회) 다음 거래일",
+    "reaction": "-2.9%"
+   },
+   {
+    "date": "2026-10-15",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "3Q26 실적 설명회 다음 날",
+    "reaction": "-8.5%"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "20nm 장비 내용연수 단축 결의 다음 날",
+    "reaction": "-9.9%"
+   },
+   {
+    "date": "2026-12-14",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "증권사 목표가 NT$850→450 하향 뒤 첫 거래일",
+    "reaction": "-5.4%"
+   },
+   {
+    "date": "2027-01-10(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "12월 월매출",
+    "check": "NT$47B 이상",
+    "then": "넘으면 4Q 매출 컨센서스 NT$145.8B에 근접(기본), NT$45B 아래면 가격 정점 확인(약세)"
+   },
+   {
+    "date": "2027-01-13",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적 설명회",
+    "check": "2027 LTA 비중·1Q27 가격 방향·배당",
+    "then": "LTA 비중 확대·가격 상승 발언이면 기본~강세, 가격 하락 언급이면 약세"
+   },
+   {
+    "date": "2027 상반기(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "마이크론 매너세스 DDR4 고객 인증",
+    "check": "인증 완료·출하 시작",
+    "then": "DDR4 공급 증가가 계약가에 들어온다(약세)"
+   }
+  ],
+  "trade": {
+   "watch": "지금 가격 아래 지지 구간은 최근 30거래일 종가 저점 NT$264.5와 고객 사모 증자 단가 약 NT$224다",
+   "confirm": "12월 월매출 NT$47B 이상과 1/13 설명회의 LTA 비중 확대, 그리고 주가가 50일선(약 NT$396) 위에서 주간 마감",
+   "invalid": "월매출이 2개월 연속 줄거나 DDR4 계약가 하락이 회사·업계 발표로 확인된다",
+   "trim": "목표주가 부근은 Fwd 1Y P/E가 동종 중앙값보다 뚜렷이 높아지는 자리다 — 2028년 이익 하단이 확인되기 전에는 그 프리미엄의 근거가 약하다",
+   "style": "3Q 설명회 뒤 두 달 동안 하루 −8~−10%가 세 번 나왔다 — 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ },
+ "guru": {
+  "horizon_years": 3,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "구형 DRAM 품귀는 3대사의 웨이퍼 이동이 만든 일시 공백이다 — 마이크론 DDR4 4배 증설과 CXMT가 2027년에 들어온다",
+    "evidence": "딘스티커 마이크론 매너세스 DDR4 증설(2026-05-25) https://t.me/d_ticker/3155"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM 영업이익 NT$209.6B ÷ 순투하자본 NT$143.3B — 지금 자본수익률은 매우 높다. 다만 사이클 정점 값이다",
+    "evidence": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "약정 NT$132.1B를 가격 하락이 예상되는 2027~28년에 투입한다 — 재투자 수익률이 판가에 달렸다",
+    "evidence": "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131"
+   },
+   "people": {
+    "verdict": "unknown",
+    "why": "경영진 지분 매매·보상 공시를 이번 회차에 보지 않았다",
+    "evidence": "미확인"
+   },
+   "change": {
+    "verdict": "fail",
+    "why": "Fwd 2Y EPS(4Q27~3Q28, 추정)는 다음 12개월보다 +17%지만 그 증가는 4Q27 한 분기에 몰리고 2028년 분기 EPS는 1Q 정점 뒤 줄어드는 경로다. FY2028 컨센서스 NT$128.15는 FY2027 120.03과 비슷하고 JPM은 FY28 −10% — 무게는 꺾이는 쪽에 둔다",
+    "evidence": "JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "시가총액 NT$988B(약 $30B)에서 3년 5배는 사이클 정점 이익이 두 배 넘게 더 늘어야 한다",
+    "evidence": "밸류에이션 계산"
+   }
+  },
+  "dissent": {
+   "view": "runway",
+   "why": "LTA와 고객 지분 투자가 하락기 물량을 예상보다 강하게 묶으면 이익 하단이 높아진다"
+  },
+  "hold": {
+   "kpis": [
+    "월매출(매월 10일)",
+    "분기 매출총이익률",
+    "1/13 설명회 LTA 비중"
+   ],
+   "rule": "월매출이 2개월 연속 줄고 매출총이익률이 80% 아래로 내려가면 투자 논리는 약해진다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "Fwd 1Y P/E 2.5배는 하락기 이익을 이미 깎아 둔 값이다",
+    "evidence": [
+     "다음 4개 분기 EPS 컨센서스 약 NT$115",
+     "현금 NT$289.9B = 시가총액의 29%"
+    ],
+    "falsifier": "1Q27 계약가 하락 전환"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "고객이 지분까지 사며 물량을 묶었다 — 하락 폭이 과거 사이클보다 작다",
+    "evidence": [
+     "사모 NT$78.7B·키옥시아 장기 조달 계약",
+     "LTA 커버리지 50~70%(JPM)"
+    ],
+    "falsifier": "LTA 재협상 공시"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "배수는 동종 중앙값과 같다 — 싸지도 비싸지도 않다",
+    "evidence": [
+     "Fwd 1Y P/E 2.48배 vs 중앙값 2.70배",
+     "FY28 EPS 컨센서스 정체"
+    ],
+    "falsifier": "FY28 컨센서스 10% 이상 상향"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "DDR4가 가장 먼저 맞는다 — 마이크론·CXMT 증설이 2027년에 들어온다",
+    "evidence": [
+     "마이크론 매너세스 DDR4 4배(2026-05)",
+     "JPM 범용 DRAM ASP 28E −10%, 비LTA −25~30%"
+    ],
+    "falsifier": "1H27 DDR4 계약가 추가 상승"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "과거 하강기마다 영업적자였다 — 80% 이익률은 평균 회귀한다",
+    "evidence": [
+     "2023년 영업이익률 −48%(JPM 그림)",
+     "1~3Q25 영업손실 NT$6.5B"
+    ],
+    "falsifier": "2028년 영업이익률 50% 이상 유지 증거"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "다음 4개 분기 EPS NT$115에 2.5배다. 순현금만 NT$267B다"
+     },
+     {
+      "seat": "Buy",
+      "text": "고객이 NT$224에 3년 보호예수로 들어왔다. 물량을 산 것이다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "동종 중앙값이 2.7배다. 메모리 전체가 정점 이익에 낮은 배수를 받는다"
+     },
+     {
+      "seat": "Sell",
+      "text": "월매출 증가율이 +49%에서 +2%로 줄었다. 가격 상승이 끝나 간다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "1년 전 이 회사는 영업적자였다. 사이클은 돌아온다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "정점 이익에 낮은 배수는 늘 싸 보인다. 2018년도 그랬다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "월매출은 여전히 매달 최고다. 증가율 둔화는 하락이 아니다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "1년 전과 달리 고객 지분 투자·LTA가 있다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "다년 LTA는 물량의 20~25%뿐이다(JPM). 나머지는 계약가에 노출된다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Neutral",
+      "text": "FY28 컨센서스 NT$128은 JPM보다 12% 높다. 아직 덜 깎였다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "JPM조차 영업이익률 70% 이상 유지(28E)를 본다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "LTA는 2H27에 처음 시험받는다. 시험 전에는 확인이 아니다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "순현금은 팹 5A 약정 NT$132B에 묶여 있다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "1~3Q25 적자는 DDR4 공급 과잉 때다. 지금은 3대사가 그 시장을 떠났다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "마이크론이 DDR4로 돌아왔다. 떠난 시장이 아니다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "배수는 하락을 이미 담았다"
+     },
+     {
+      "seat": "Buy",
+      "text": "LTA가 하단을 높인다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "1/13 설명회의 LTA 비중을 보고 판단해도 늦지 않다"
+     },
+     {
+      "seat": "Sell",
+      "text": "DDR4 가격이 먼저 꺾인다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "평균 회귀가 기본값이다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "토론은 Neutral~Buy 사이로 모였다 — 규칙 등급에서 한 단계 안에서만 옮긴다",
+   "dissent": "Strong Sell 자리: 과거 하강기 적자 이력"
+  }
+ },
+ "photos": [
+  {
+   "for": "product",
+   "name": "범용 DRAM(DDR4·DDR3·DDR5·LPDDR)",
+   "file": "File:RAM Module (SDRAM-DDR4).jpg",
+   "caption": "DDR4 메모리 모듈 — 같은 종류 예시(난야 제품 사진 아님)"
+  }
+ ],
+ "unknown_hunt": [
+  {
+   "item": "목표가 컨센서스",
+   "tried": [
+    "공개 시세 개요(목표가 칸 비어 있음)",
+    "증권사 리포트 요지(블룸버그 의견 집계만)",
+    "노션 IB Report·게시글 검색",
+    "Fiscal.ai(주간 예산 소진)"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "4Q25·3Q26 발표 전 분기 컨센서스",
+   "tried": [
+    "딘스티커 실적 정리(1Q·2Q만)",
+    "증권사 리포트 요지",
+    "공개 시세 개요(실적 이력 비어 있음)",
+    "Easyconomics 실적 정리(대만 미지원)"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "3Q26 콜 질의응답",
+   "tried": [
+    "회사 IR 페이지(동적 목록)",
+    "텔레그램 공개 채널 검색(글 없음)",
+    "Easyconomics 실적 정리(대만 미지원)",
+    "TradingView 문서함(한도 대기)"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "3Q26 콜 전문",
+   "tried": [
+    "회사 IR 일정·보도자료 페이지",
+    "Fiscal.ai(예산 소진)",
+    "TradingView(한도 대기)",
+    "딘스티커(4Q25·1Q26 요약만)"
+   ],
+   "found": "없음 — 3Q26 재무제표·월매출로 대신"
+  },
+  {
+   "item": "3Q26 설명회 자료(슬라이드)",
+   "tried": [
+    "회사 IR 페이지",
+    "회사 재무 보고서 목록(재무제표만)",
+    "노션 자료실"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "SK하이닉스 자회사 사모 참여 금액",
+   "tried": [
+    "딘스티커(원문 잘림)",
+    "3Q26 연결 재무제표 자본 주석(참여자 이름 없음)",
+    "증권사 리포트 요지"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "10% 초과 고객",
+   "tried": [
+    "3Q26 연결 재무제표",
+    "증권사 리포트 요지",
+    "공개 시세 개요"
+   ],
+   "found": "없음 — 연차보고서 필요"
+  },
+  {
+   "item": "샌디스크 공급 계약 내용",
+   "tried": [
+    "딘스티커(Nikkei 인용)",
+    "3Q26 연결 재무제표",
+    "증권사 리포트 요지"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "고객별 매출 몫",
+   "tried": [
+    "3Q26 연결 재무제표 매출 분해(지역·제품만)",
+    "증권사 리포트 요지(서버 약 20%)",
+    "노션 게시글"
+   ],
+   "found": "응용 몫 일부만(서버 약 20%, 추정)"
+  },
+  {
+   "item": "웨이퍼·가스·노광기 공급사 계약",
+   "tried": [
+    "3Q26 연결 재무제표 약정 주석",
+    "회사 장비 구매 공시 제목",
+    "증권사 리포트 요지"
+   ],
+   "found": "없음 — 업계 구조로 적음"
+  },
+  {
+   "item": "커뮤니티 논지의 사실관계",
+   "tried": [
+    "회사 월매출 공시",
+    "3Q26 연결 재무제표",
+    "증권사 리포트 요지"
+   ],
+   "found": "일부 확인(월매출) — 마이크론 발표·CXMT 가격은 1차 미대조"
+  },
+  {
+   "item": "MATCH 법안 의결 단계",
+   "tried": [
+    "증권사 업종 리포트 요지",
+    "노션 게시글",
+    "보도 제목"
+   ],
+   "found": "발의 단계까지만 — 의결 기록 없음"
+  },
+  {
+   "item": "회장 이름·경영진 지분 매매",
+   "tried": [
+    "회사 IR 일정 페이지(발표자 명단)",
+    "공개 시세 개요",
+    "노션 검색"
+   ],
+   "found": "총경리만 확인"
+  },
+  {
+   "item": "팹·시설별 캐파",
+   "tried": [
+    "3Q26 연결 재무제표 유형자산 주석",
+    "증권사 리포트(전사 6.2만 장 가정)",
+    "회사 홈페이지 뉴스 제목"
+   ],
+   "found": "전사 가정치만"
+  },
+  {
+   "item": "4Q25 설비투자·감가상각",
+   "tried": [
+    "3Q26 재무제표(전년 9개월 열)",
+    "증권사 리포트 그림",
+    "1월 콜 보도(2026 계획 2.7배)"
+   ],
+   "found": "추정으로 대신"
+  },
+  {
+   "item": "DRAM ASP·비트 출하 수준",
+   "tried": [
+    "딘스티커 1Q26 콜 요약(증감률만)",
+    "증권사 리포트(혼합 ASP 가정)",
+    "3Q26 재무제표"
+   ],
+   "found": "증감률만 — 수준 미공시"
+  },
+  {
+   "item": "납기 리드타임",
+   "tried": [
+    "회사 공시",
+    "증권사 리포트",
+    "콜 요약"
+   ],
+   "found": "없음 — 표준 제품"
+  }
+ ],
+ "sources": [
+  "난야 3Q26 연결 재무제표(감사인 검토, 2026-09-30) https://www.nanya.com/en/Activity?Action=Get_IRFinancialReport_FileName&Id=131",
+  "난야 월매출 공시 https://www.nanya.com/en/IR/36",
+  "난야 IR 일정 — 4Q26 실적 설명회 2027-01-13 https://www.nanya.com/en/IR/14?IRId=5302",
+  "JPM 난야 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)",
+  "JPM 글로벌 메모리 수급 리포트 요지(노션 IB Report, 2026-12-12, 라이선스 자료 — 외부 공유 금지)",
+  "딘스티커 1Q26 실적·콜 요약(2026-04-14) https://t.me/d_ticker/2957",
+  "딘스티커 2Q26 잠정 실적(2026-07-10) https://t.me/d_ticker/3452",
+  "딘스티커 키옥시아 출자(Nikkei 인용, 2026-03-25) https://t.me/d_ticker/2627",
+  "딘스티커 4Q25 콜 Q&A 요약(2026-01-22) https://t.me/d_ticker/1639 · 디지타임즈 인용 https://t.me/d_ticker/1638",
+  "딘스티커 마이크론 매너세스 DDR4 증설(2026-05-25) https://t.me/d_ticker/3155",
+  "공개 시세 개요(Easyconomics company_profile, yfinance, 2026-12-14 종가 기준)",
+  "MS 중화권 반도체 요지(노션 IB, 2026-11-15)"
+ ]
+}
