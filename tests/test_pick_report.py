@@ -94,5 +94,58 @@ class TestEventPick(unittest.TestCase):
         self.assertIsNone(pr.event_pick(date(2026, 12, 13), {}, {"co-old"}, rows, 5.0))
 
 
+class TestAnyGrade(unittest.TestCase):
+    """2026-12-14 마스터 지시 "알파 점수 최상위권 종목 두 개를 업사이드와 Neutral과 무관하게 … 신규 종목 위주로" """
+    def test_gate_block_reasons(self):
+        self.assertTrue(pr.gate_block("IB식 등급 Neutral(종합 -0.3, 업사이드 -23.4%, 손익비 0.6)"))
+        self.assertTrue(pr.gate_block("업사이드 사전 관문 — Fwd 1Y P/E 20.7배 vs 동종 6곳 중앙 21.7배"))
+        self.assertTrue(pr.gate_block("업사이드 -27.9% < +10%"))
+        self.assertFalse(pr.gate_block("업사이드 사전 관문 — 매출·선행 이익이 없는 개발 단계 회사라 Fwd 1Y 이익 배수가 없다"))   # 데이터 문제
+        self.assertFalse(pr.gate_block("TradingView 일일 한도"))
+        self.assertFalse(pr.gate_block("알파 4.6 < 5.0"))
+
+    def test_blocked_ids_skip_gate_blocks(self):
+        import json
+        from datetime import datetime
+        with tempfile.TemporaryDirectory() as t:
+            f = Path(t) / "blocked.json"
+            at = datetime.now().isoformat(timespec="minutes")
+            f.write_text(json.dumps({"us-neu": {"at": at, "why": "IB식 등급 Neutral(종합 0.1)"},
+                                     "us-dat": {"at": at, "why": "데이터: Fiscal.ai 주간 한도"}}, ensure_ascii=False), encoding="utf-8")
+            with mock.patch.object(pr, "BLOCKED", f):
+                with mock.patch.object(pr, "ANY_GRADE", True):
+                    self.assertEqual(pr.blocked_ids(), {"us-dat"})
+                with mock.patch.object(pr, "ANY_GRADE", False):
+                    self.assertEqual(pr.blocked_ids(), {"us-neu", "us-dat"})
+
+    def _fresh(self, alpha_top):
+        rows = {"us-aaa": {"total": 5.2, "scored_on": "20261213"}, "us-bbb": {"total": 6.4, "scored_on": "20261202"}}
+        with mock.patch.object(pr, "ALPHA_TOP", alpha_top), \
+                mock.patch.object(pr, "script_tiers", lambda today, ids: {"us-aaa": "A", "us-bbb": "N"}), \
+                mock.patch.object(pr, "ever_reported", lambda: set()), \
+                mock.patch.object(pr, "pulse_hits", lambda today: {}), \
+                mock.patch.object(pr, "adr_map", lambda: {}):
+            return pr.fresh_pick(date(2026, 12, 14), {}, set(), rows, 5.0)
+
+    def test_alpha_first(self):
+        hit = self._fresh(True)
+        self.assertEqual(hit["id"], "us-bbb")   # 스크립트 등급 N이어도 알파 6.4가 5.2보다 먼저
+        self.assertIn("2종목 중 최고", hit["reason"])
+        self.assertEqual(self._fresh(False)["id"], "us-aaa")   # 옛 순서는 스크립트 A 먼저
+
+    def test_n_lists_distinct_picks(self):
+        import io
+        import json
+        pool = [{"id": "us-aaa", "ticker": "AAA"}, {"id": "us-bbb", "ticker": "BBB"}, {"id": "us-ccc", "ticker": "CCC"}]
+
+        def fake(today=None, exclude=()):
+            return next((p for p in pool if p["id"] not in exclude), {"id": None})
+        buf = io.StringIO()
+        with mock.patch.object(pr, "pick", fake), mock.patch.object(sys, "stdout", buf):
+            buf.reconfigure = lambda **k: None
+            pr.main(["--n"])
+        self.assertEqual([x["id"] for x in json.loads(buf.getvalue())], ["us-aaa", "us-bbb"])   # PER_RUN = 2
+
+
 if __name__ == "__main__":
     unittest.main()

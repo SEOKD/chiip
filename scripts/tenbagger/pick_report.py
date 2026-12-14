@@ -9,7 +9,9 @@
   3. 알파 잠재력 최신 점수(knowledge/models/alpha/latest.json) 5.0 이상, 점수 높은 순
   4. 마스터 보유 종목(config/portfolio.yaml) 중 오래 안 쓴 것
   5. 후보가 바닥나면(주 21건) 알파 5.0 미만 산정 종목, 그다음 알파 5.0 이상 중 7일 지난 종목
+2026-12-14 마스터 지시: 회차당 2종목(PER_RUN), 신규 알파 5.0 이상은 알파 높은 순(ALPHA_TOP), 업사이드·등급과 무관하게 발행(ANY_GRADE — 사전 거름·발행 관문 끔)
 사용: py scripts/tenbagger/pick_report.py            → JSON 한 줄(id·name·ticker·reason)
+      py scripts/tenbagger/pick_report.py --n [2]    → 이번 회차 종목 목록(기록 없음, 미리 보기)
       py scripts/tenbagger/pick_report.py --done <id> <ticker> <html 경로> <치입 판단 한 줄>   → log.csv에 기록, 대기열에서 제거
       py scripts/tenbagger/pick_report.py --blocked <id> "<막힌 이유>"   → 이 종목을 BLOCK_HOURS 동안 건너뛴다(2026-11-18: ASML이 13·18·22시 세 회차 모두 같은 관문에서 멈췄다)
       py scripts/tenbagger/pick_report.py --unblock <id>
@@ -34,6 +36,12 @@ MIN_RR = 1.0        # 손익비 1.0 미만도 다루지 않는다(마스터 지�
 # 업사이드 숫자 문턱은 없다. 남은 숫자 조건은 바닥뿐(업사이드 음수·손익비 1.0 미만이면 Buy가 될 수 없다)
 MIN_UPSIDE, MIN_RR = 0.0, 1.0
 GRADES = ("Strong Buy", "Buy")
+# 2026-12-14 마스터 지시 "요새 Analysis 리포트에 걸리는 종목이 너무 없다. 알파가 5.0점 넘는 종목 중에 알파 점수 최상위권 종목 두 개를
+# 업사이드와 Neutral과 무관하게 쓰도록 하라. 신규 종목 위주로 다뤄라" — 같은 날 회차 8종목(CRWD·SpaceX·TDY·PSN·BLDR·HRB·INOD·AVT)이
+# 리포트를 다 만든 뒤 IB식 Buy 관문에서 멈췄다. 되돌리려면 아래 둘을 False로(코드 삭제 금지라 끄는 방식)
+ANY_GRADE = True     # 업사이드·등급 관문을 끈다: 사전 거름(low_upside·v2_fail), 업사이드·등급 막힘 기록, 발행 관문(v2_to_report --merge) — 등급은 리포트에 그대로 적는다
+ALPHA_TOP = True     # 신규 후보 순서 = 알파 높은 순(같은 점수 안에서 스크립트 등급 → Pulse 언급 → 최근 산정). 끄면 2026-12-13 순서(스크립트 등급 먼저)
+PER_RUN = 2          # 회차당 리포트 수 — `--n` 기본값
 UPSIDE_DAYS = 120    # 등급 원장의 지난 업사이드를 이 기간까지 믿는다(그 뒤 종가로 다시 환산)
 REPEAT_MIN_DAYS = 7    # 주중 매시간 회차에서 후보가 바닥났을 때만 — 이보다 짧으면 같은 내용 반복이다
 
@@ -196,12 +204,18 @@ def fresh_pick(today, uni, done, alpha_rows, th):
                 and not kr_no_script(k, uni))
     a = [(k, v) for k, v in alpha_rows.items() if (v.get("total") or 0) >= th and new(k, (uni.get(k) or {}).get("ticker"))]
     tiers = script_tiers(today, [k for k, _ in a])   # 2026-12-13: 스크립트 제공(Fiscal 재무+전문 또는 IR 실적 스크립트·Q&A) 먼저 — ADR-051
-    a.sort(key=lambda kv: ({"A": 0, "U": 1, "B": 2, "N": 3}.get(tiers.get(kv[0], "U"), 1), -hits.get(kv[0], 0), -(kv[1].get("scored_on") and int(kv[1]["scored_on"]) or 0) // 7, -(kv[1].get("total") or 0)))
+    tier_n = lambda k: {"A": 0, "U": 1, "B": 2, "N": 3}.get(tiers.get(k, "U"), 1)
+    week = lambda v: -(v.get("scored_on") and int(v["scored_on"]) or 0) // 7
+    if ALPHA_TOP:   # 2026-12-14 마스터 지시 "알파 점수 최상위권 종목 두 개" — 알파가 먼저, 스크립트 등급은 같은 점수 안에서만
+        a.sort(key=lambda kv: (-round(kv[1].get("total") or 0, 2), tier_n(kv[0]), -hits.get(kv[0], 0), week(kv[1])))
+    else:
+        a.sort(key=lambda kv: (tier_n(kv[0]), -hits.get(kv[0], 0), week(kv[1]), -(kv[1].get("total") or 0)))
     if a:
         k, v = a[0]
         u = uni.get(k, {})
         return {"id": k, "name": v.get("name") or u.get("name"), "ticker": u.get("ticker"), "script": tiers.get(k, "U"),
-                "reason": f"신규 발굴 — 알파 {v.get('total')}, 첫 Analysis, 스크립트 {SCRIPT_TXT.get(tiers.get(k, 'U'))}" + (f", Pulse 최근 {PULSE_DAYS}일 {hits[k]}건" if hits.get(k) else "")}
+                "reason": f"신규 발굴 — 알파 {v.get('total')}" + (f"(신규 알파 5.0 이상 {len(a)}종목 중 최고)" if ALPHA_TOP else "")
+                          + f", 첫 Analysis, 스크립트 {SCRIPT_TXT.get(tiers.get(k, 'U'))}" + (f", Pulse 최근 {PULSE_DAYS}일 {hits[k]}건" if hits.get(k) else "")}
     b = [(k, n) for k, n in hits.items() if k not in alpha_rows and new(k, (uni.get(k) or {}).get("ticker"))]
     b.sort(key=lambda kn: -kn[1])
     if b:
@@ -400,13 +414,24 @@ def _hours(why):
     return next((h for k, h in BLOCK_LONG.items() if k in str(why or "")), BLOCK_HOURS)
 
 
+GATE_DATA = ("배수가 없", "선행 이익 없", "선행 이익이 없", "산정 불가")   # 관문 사유처럼 보여도 실은 데이터 문제(선행 이익이 없어 배수를 못 잼). '적자'만으로는 넣지 않는다(MXL: GAAP 적자지만 Fwd P/E 12.7배로 잴 수 있다)
+
+
+def gate_block(why):
+    """업사이드·등급 관문으로 막힌 기록인가 — ANY_GRADE(2026-12-14)면 이 막힘은 무시하고 다시 후보로 둔다.
+    선행 이익이 없어 배수를 못 잰 기록은 데이터 문제라 그대로 막는다(다시 골라도 같은 이유로 멈춘다)"""
+    w = str(why or "")
+    return (w.startswith(("IB식 등급", "업사이드")) or "사전 관문" in w) and not any(h in w for h in GATE_DATA)
+
+
 def blocked_ids(now=None):
     from datetime import datetime, timedelta as _td
     if not BLOCKED.exists():
         return set()
     now = now or datetime.now()
     d = json.loads(BLOCKED.read_text(encoding="utf-8"))
-    return {k for k, v in d.items() if datetime.fromisoformat(v["at"]) + _td(hours=_hours(v.get("why"))) > now}
+    return {k for k, v in d.items() if datetime.fromisoformat(v["at"]) + _td(hours=_hours(v.get("why"))) > now
+            and not (ANY_GRADE and gate_block(v.get("why")))}
 
 
 def _fix(t):
@@ -491,17 +516,22 @@ def new_unscored(today, n=10):
     return [i for i in reversed(ids) if i not in rows][:n]
 
 
-def pick(today=None):
+def pick(today=None, exclude=()):
+    """exclude = 이번 회차에 이미 고른 id·티커(`--n`이 두 번째 종목을 미리 볼 때)"""
     today = today or date.today()
-    done = recent(today) | blocked_ids()   # 막힌 종목은 다음 후보로(2026-11-18)
+    excl = {str(x) for x in exclude if x}
+    done = recent(today) | blocked_ids() | excl   # 막힌 종목은 다음 후보로(2026-11-18)
     uni = _universe()
     for q in queue_lines():
         key = q["key"]
+        if key in excl:
+            continue
         if q["mode"] or key not in done:
             hit = uni.get(key) or next((u for u in uni.values() if (u.get("ticker") or "").upper() == key.upper()), None)
             base = hit or {"id": f"us-{key.lower()}" if key.isalpha() and q["mode"] else key, "name": key, "ticker": key}
             return {**base, "reason": "마스터 요청 대기열", **({"mode": q["mode"], "note": q["note"]} if q["mode"] else {})}
-    done = done | low_upside(today, uni)   # Buy 등급 문턱(업사이드·손익비) 미달은 대기열 밖에서 고르지 않는다(2026-11-29 → 2026-12-07 Buy 문턱)
+    if not ANY_GRADE:   # 2026-12-14 마스터 지시 "업사이드와 Neutral과 무관하게" — 끈다
+        done = done | low_upside(today, uni)   # Buy 등급 문턱(업사이드·손익비) 미달은 대기열 밖에서 고르지 않는다(2026-11-29 → 2026-12-07 Buy 문턱)
     al = ROOT / "knowledge" / "models" / "alpha" / "latest.json"
     d = json.loads(al.read_text(encoding="utf-8")) if al.exists() else {}
     th = float(d.get("threshold", 5.0))
@@ -518,7 +548,7 @@ def pick(today=None):
     if hit:
         return hit
     hit = notion_pick(today, uni)
-    if hit and alpha_ok(hit["id"], hit.get("ticker")):
+    if hit and alpha_ok(hit["id"], hit.get("ticker")) and hit["id"] not in excl and str(hit.get("ticker") or "") not in excl:
         return hit
     hit = event_pick(today, uni, done, d.get("rows") or {}, th)   # 기존 종목 이벤트 → 재산정 알파 5.0 이상(2026-12-13)
     if hit:
@@ -556,7 +586,7 @@ def pick(today=None):
         for k, v in scored:
             if False and v["total"] < th and k not in done and uni[k]["ticker"] not in done:   # 알파 5.0 미만은 고르지 않는다(2026-11-30) — 코드 삭제 금지라 끈다
                 return {"id": k, "name": v.get("name") or uni[k].get("name"), "ticker": uni[k]["ticker"], "reason": f"알파 {v['total']}(5.0 이상 후보 소진)"}
-        soon = recent(today, REPEAT_MIN_DAYS) | blocked_ids() | low_upside(today, uni)   # 막힌 종목·원장 업사이드 +10% 미만도 재작성에서 뺀다(2026-12-01 — AXTI·WDC가 관문 미달인데 다시 뽑혔다)
+        soon = recent(today, REPEAT_MIN_DAYS) | blocked_ids() | excl | (set() if ANY_GRADE else low_upside(today, uni))   # 막힌 종목·원장 업사이드 +10% 미만도 재작성에서 뺀다(2026-12-01 — AXTI·WDC가 관문 미달인데 다시 뽑혔다)
         for k, v in scored:   # 재작성은 지난 리포트 뒤 새 사건(주가 ±15%)이 있을 때만(마스터 지시 2026-12-08 "왤케 한 번 다뤘던 종목만 리포트로 쓰나?" → "유입 넓혀")
             if v["total"] >= th and k not in soon and uni[k]["ticker"] not in soon and moved(k, uni[k]["ticker"]):
                 return {"id": k, "name": v.get("name") or uni[k].get("name"), "ticker": uni[k]["ticker"], "reason": f"알파 {v['total']}(후보 소진, 지난 리포트 뒤 주가 {moved(k, uni[k]['ticker']):+.0%} — 재작성)"}
@@ -771,6 +801,16 @@ def main(argv):
     if argv and argv[0] == "--done":
         done(*argv[1:5])
         print("[텐배거 리포트] 기록 완료")
+        return 0
+    if argv and argv[0] == "--n":   # 회차 PER_RUN종목을 한 번에 본다(2026-12-14) — 기록하지 않는다. 쓰는 것은 한 종목씩, 끝나면 --done
+        out, ex = [], set()
+        for _ in range(int(argv[1]) if len(argv) > 1 else PER_RUN):
+            h = pick(exclude=ex)
+            out.append(h)
+            if not h.get("id"):
+                break
+            ex |= {h["id"]} | ({str(h["ticker"])} if h.get("ticker") else set())
+        print(json.dumps(out, ensure_ascii=False))
         return 0
     print(json.dumps(pick(), ensure_ascii=False))
     return 0
