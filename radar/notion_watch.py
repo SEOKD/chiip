@@ -40,7 +40,8 @@ ROLES = {"insights": 1, "informations": 2}   # 역할 → 하위 페이지를 �
 SETTLE_MIN = 10
 WATCH_EVERY_MIN = 5
 DAILY_JOBS = 20            # 하루 헤드리스 작업 상한(비용 안전장치)
-IB_PAGES = {"40bb5d1e09988064ba1efd1d57bb67e3"}   # config/notion_library.yaml IB Report 페이지
+IB_PAGES = {"40bb5d1e09988064ba1efd1d57bb67e3"}
+CHECK_PAGES = re.compile(r"^\s*(Memory|Nuclear|Grid)(\s+Channel)?(\s+Check)?\s*$|Channel Check", re.I)   # 2026-12-14 — PDF 해설은 channel_check_feed가 맡는다(정보 해설 중복 방지)   # config/notion_library.yaml IB Report 페이지
 MODEL = {"insights": "opus", "informations": "sonnet", "stocks": "sonnet"}
 
 
@@ -207,7 +208,7 @@ def detect(tok, now=None, dry=False):
             if edited and now - datetime.fromisoformat(edited.replace("Z", "+00:00")) < timedelta(minutes=SETTLE_MIN):
                 continue      # 아직 쓰는 중일 수 있음 — 다음 회차에
             d = notion_state.decide(role, pid, title, edited, st)
-            if pid.replace("-", "") in IB_PAGES and d in ("NEW", "CHANGED"):   # IB Report PDF는 IB Digest 작업자만(2026-12-12 — 정보 해설로 한 번 더 나가던 중복)
+            if (pid.replace("-", "") in IB_PAGES or (role == "Informations" and CHECK_PAGES.search(title or ""))) and d in ("NEW", "CHANGED"):   # 채널체크 하위 페이지(Memory·Nuclear·Grid)는 channel_check_feed만(2026-12-14)   # IB Report PDF는 IB Digest 작업자만(2026-12-12 — 정보 해설로 한 번 더 나가던 중복)
                 if not dry:
                     notion_state.baseline(role, pid, title, edited, st)
                 continue

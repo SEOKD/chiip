@@ -58,16 +58,27 @@ def status(now=None):
     return {"due": bool(cands), "n": len(cands), "max_send": MAX_SEND, "todo": cands[:MAX_SEND], "waiting_text": waiting}
 
 
+def topic(page):
+    """노션 하위 페이지 → (피드 머리, 한국 절 이름). 2026-12-14 마스터 지시 — Memory Channel Check를 Memory로 바꾸고 Nuclear·Grid를 열었다"""
+    p = str(page or "").lower()
+    if "nuclear" in p:
+        return "Nuclear Check", "한국 원자력·기자재 기업에 주는 뜻"
+    if "grid" in p:
+        return "Grid Check", "한국 전력기기·전선 기업에 주는 뜻"
+    return "Memory Channel Check", "한국 메모리에 주는 뜻"
+
+
 def message(p, rows=None):
     import notion_library as NL
     rows = {r["id"]: r for r in (rows if rows is not None else NL.read())}
     r = rows.get(p["id"]) or {}
     title = re.sub(r"\.pdf$", "", str(r.get("name") or p["id"]), flags=re.I).replace("_", " ")
     meta = " · ".join(x for x in (r.get("broker") if r.get("broker") not in (None, "", "미확인") else "", r.get("doc_date") or "") if x)
-    L = ["[Chiip Memory Channel Check]", title[:110] + (f" ({meta})" if meta else ""), "",
+    feed, kr = topic(r.get("page"))   # 2026-12-14: Memory·Nuclear·Grid 하위 페이지별 머리·한국 절 이름
+    L = [f"[Chiip {feed}]", title[:110] + (f" ({meta})" if meta else ""), "",
          f"■ 풀이: {p['summary']}", "", "■ 핵심 내용", ""] + [f"• {x}" for x in p["claims"]]
     L += ["", "■ 근거 숫자", ""] + [f"• {x}" for x in p["numbers"]]
-    L += ["", "■ 한국 메모리에 주는 뜻", p["korea"], "", "■ 약한 고리", p["weak"], "", "■ 다음 확인", p["next"]]
+    L += ["", f"■ {kr}", p["korea"], "", "■ 약한 고리", p["weak"], "", "■ 다음 확인", p["next"]]
     return "\n".join(L)
 
 

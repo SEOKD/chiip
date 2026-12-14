@@ -47,3 +47,16 @@ class TestIbDigestMacro(unittest.TestCase):
         for n in ("Bernstein - US Semis - Intel and AMD", "MS - SpaceX (SPCX) - SpaceX Economics, 10 Takeaways.pdf",
                   "Bernstein - China Semicap - HBM Shortage Drives More DRAM Capex.pdf", "Citi - Hesai (HSAI.US)"):
             self.assertFalse(D.is_macro(n), n)
+
+
+class TestTopics(unittest.TestCase):   # 2026-12-14 — Memory·Nuclear·Grid 하위 페이지
+    def test_topic_and_classify(self):
+        import channel_check_feed as C
+        import notion_library as N
+        self.assertEqual(C.topic("Nuclear Check")[0], "Nuclear Check")
+        self.assertEqual(C.topic("Grid")[0], "Grid Check")
+        self.assertEqual(C.topic("Memory")[0], "Memory Channel Check")
+        cfg = N.config()
+        for sub in ("Memory", "Nuclear", "Grid", "Memory Channel Check"):
+            self.assertEqual(N.classify(f"Informations / {sub}", cfg), "채널체크", sub)
+        self.assertEqual(N.classify("Informations / Telegram feed", cfg), cfg["default_class"])
