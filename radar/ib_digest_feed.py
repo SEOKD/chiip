@@ -29,8 +29,9 @@ MAX_PICK = 1      # 한 통에 리포트 1건(2026-11-12 마스터 지시 — �
 MAX_SEND = 15     # 회차당 통수 — 15통(2026-12-12 마스터 재지시 "기존보다 1.5배", 10→15). 전 — 20통(2026-12-11 "2배"). 전 — 10통(2026-12-05 마스터 지시 "회차당 1건만 고른다 — 이 조건을 회차당 10건으로 상한을 올리겠다. 주말과 주중 Pulse에 모두 적용"). 전: 3 — 고르지 않고 매크로 외 전건을 차례로(2026-11-18 마스터 지시), 남은 것은 다음 회차
 # 매크로(금리·환율·경제·전략·자산배분·원자재 시황) 자료는 해설하지 않는다(2026-11-18 마스터 지시 "매크로 외 산업 및 기업 관련 pdf는 읽도록").
 # 파일 이름으로 가른다 — 애매하면 산업·기업 쪽으로 둔다(놓치는 쪽보다 한 통 더 보내는 쪽).
-MACRO = re.compile(r"Rates|\bFX\b|Macro|Economics? (Outlook|Indicators|Analyst)|Economics 20|Treasur|Fixed Income|Strategy|Equity Outlook|Global Outlook|"
-                   r"Market Review|Week Ahead|Inflation|Indicators|Kickstart|HY and Leveraged|Precious Metals|Oil 2027|Iron Ore|USD-CNY|CTA.Report|"
+# 2026-12-15: 'for Rates'(번스타인 미국 트럭 운임)·'Precious Metals & Mining'(씨티 귀금속·광업 업종)은 산업 리포트 — 매크로로 빠지던 것을 바로잡았다
+MACRO = re.compile(r"(?<!for )(?<!Freight )(?<!Spot )(?<!Charter )Rates|\bFX\b|Macro|Economics? (Outlook|Indicators|Analyst)|Economics 20|Treasur|Fixed Income|Strategy|Equity Outlook|Global Outlook|"
+                   r"Market Review|Week Ahead|Inflation|Indicators|Kickstart|HY and Leveraged|Precious Metals(?! & Mining)|Oil 2027|Iron Ore|USD-CNY|CTA.Report|"
                    r"China Insights|Chart of the Week|Volatility|^Barclays - 2027 Outlook|EM Equity", re.I)
 
 
@@ -45,7 +46,16 @@ def report_key(name):
     return re.sub(r"[\W_]+", "", re.sub(r"\.pdf$", "", str(name or ""), flags=re.I).lower())
 
 
-def candidates(rows=None, st=None, cfg=None):
+FRESH_DAYS = 1    # 오늘·어제 올린 PDF만 해설한다(2026-12-15 마스터 지시 "실시간으로 해설해 올리도록 하라. 과거에 밀린 리포트 올리는 건 그만둬라").
+#                   그보다 먼저 올린 미발송분(12/05·12/08·12/11 일괄 업로드 대기 약 250건)은 대기열에서 뺀다 — 보내지 않는다
+
+
+def fresh_cut(today=None):
+    from datetime import timedelta
+    return ((today or common.now_kst().date()) - timedelta(days=FRESH_DAYS)).isoformat()
+
+
+def candidates(rows=None, st=None, cfg=None, today=None):
     import notion_library as NL
     rows = rows if rows is not None else NL.read()
     cfg = cfg or NL.config()
@@ -56,8 +66,11 @@ def candidates(rows=None, st=None, cfg=None):
     sent_keys = set(st.get("sent_keys") or [])
     out, keys = [], set()
     themes = None
+    cut = fresh_cut(today)
     for r in rows:
         if r["cls"] != "IB 리포트" or r["id"] in seen or r["status"] not in ("text", "digest", "image"):
+            continue
+        if r.get("added") and r["added"][:10] < cut:   # 밀린 대기분은 보내지 않는다(2026-12-15)
             continue
         k = report_key(r["name"])
         if k in sent_keys or k in keys:   # 이미 보낸 리포트·이번 목록 안의 중복 사본

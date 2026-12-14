@@ -283,10 +283,11 @@ def walk(page_id, token, depth=2, sub=None):
 DOWNLOAD_SEC = 360
 
 
-def pull(token, rows, cfg, cos, today, limit=40):
+def pull(token, rows, cfg, cos, today, limit=40, budget=None):
     """NOTION_TOKEN 경로(2026-11-04 마스터 지시): 공식 API가 주는 서명 주소(1시간)로 스크립트가 직접 내려받는다 — 모델 복사 없음"""
     have = {r["id"]: r for r in rows}
     new, done, failed = [], 0, []
+    budget = budget or DOWNLOAD_SEC   # IB 빠른 길(ib_digest_worker.fast)은 더 길게 — 한꺼번에 올린 수십 건을 한 번에(2026-12-15)
     t0 = time.monotonic()   # 내려받기는 DOWNLOAD_SEC 안에서만 — 넘으면 색인만 하고 끝내 결과를 저장한다(2026-12-05 시간 초과로 색인 누락)
     jobs = []
     for root in cfg["roots"]:
@@ -313,11 +314,11 @@ def pull(token, rows, cfg, cos, today, limit=40):
                        "reference": f"notion-file-block://{bid}/api?name={urllib.parse.quote(name)}"}
                 have[bid] = row
                 new.append(row)
-            if row["status"] in ("new", "failed") and done + len(failed) < limit and url and time.monotonic() - t0 < DOWNLOAD_SEC:
+            if row["status"] in ("new", "failed") and done + len(failed) < limit and url and time.monotonic() - t0 < budget:
                 d, f = put({"files": [{"reference": f"notion-file-block://{bid}/00000000-0000-0000-0000-000000000000?name=x", "url": url}]}, [row], cos)   # put이 블록 id로 행을 찾는다
                 done += d
                 failed += f
-            elif row["kind"] == "pdf" and row["status"] in ("text", "digest") and not (IMG / bid).exists() and done + len(failed) < limit and url and time.monotonic() - t0 < DOWNLOAD_SEC:
+            elif row["kind"] == "pdf" and row["status"] in ("text", "digest") and not (IMG / bid).exists() and done + len(failed) < limit and url and time.monotonic() - t0 < budget:
                 try:   # 이미지 도구 전에 읽은 PDF — 그림만 다시 뽑는다
                     with tempfile.TemporaryDirectory() as tmp:
                         p = Path(tmp) / "doc.pdf"
@@ -683,16 +684,62 @@ def week(end=None, days=7, rows=None, cfg=None):
     return sorted(out, key=lambda r: (r.get("doc_date") or r.get("added") or "", r.get("broker") or ""), reverse=True)
 
 
+LIB_LOCK = common.ROOT / "radar" / "state" / "notion_library.lock"
+LIB_LOCK_MIN = 20   # 색인·내려받기 한 번의 최대 수명(분)
+
+
+def _lock():
+    """색인 잠금 — run_hourly 색인과 IB 빠른 길(2026-12-15)이 동시에 library.csv를 고쳐 쓰지 않게. 잡으면 True"""
+    try:
+        at = datetime.fromisoformat(json.loads(LIB_LOCK.read_text(encoding="utf-8"))["at"])
+        if common.now_kst() - at < timedelta(minutes=LIB_LOCK_MIN):
+            return False
+    except (OSError, ValueError, KeyError):
+        pass
+    LIB_LOCK.parent.mkdir(parents=True, exist_ok=True)
+    LIB_LOCK.write_text(json.dumps({"at": common.iso(common.now_kst())}), encoding="utf-8")
+    return True
+
+
+def _unlock():
+    try:   # 파일을 지우지 않고 만료값으로(ib_digest_worker 잠금과 같은 방식)
+        LIB_LOCK.write_text(json.dumps({"at": "2000-01-01T00:00:00+09:00"}), encoding="utf-8")
+    except OSError:
+        pass
+
+
 def run():
     """run_hourly 30분 — NOTION_TOKEN이 있을 때만 새 첨부를 색인하고 내려받는다(모델 없음)"""
     token = common.load_env().get("NOTION_TOKEN")
     if not token:
         return "NOTION_TOKEN 없음 — 건너뜀"
-    rows = read()
-    new, done, failed = pull(token, rows, config(), companies(), date.today().isoformat())
-    write(rows + new)
-    common.save_state("notion_library", {"synced": common.iso(common.now_kst())})
+    if not _lock():
+        return "다른 색인(IB 빠른 길)이 도는 중 — 건너뜀"
+    try:
+        rows = read()
+        new, done, failed = pull(token, rows, config(), companies(), date.today().isoformat())
+        write(rows + new)
+        common.save_state("notion_library", {"synced": common.iso(common.now_kst())})
+    finally:
+        _unlock()
     return f"새 첨부 {len(new)}건, 텍스트 {done}건, 실패 {len(failed)}건"
+
+
+def pull_ib(limit=200, budget=900):
+    """IB Report 페이지만 색인·내려받기(2026-12-15 마스터 지시 "실시간으로 해설") — ib_digest_worker 빠른 길이 페이지 수정을 보면 부른다.
+    돌려주는 값: (새 첨부 수, 텍스트 뽑은 수, 실패 목록) 또는 None(다른 색인이 도는 중)"""
+    token = common.load_env().get("NOTION_TOKEN")
+    if not token or not _lock():
+        return None
+    try:
+        cfg = config()
+        cfg = {**cfg, "roots": [r for r in cfg["roots"] if r["name"] == "IB Report"]}
+        rows = read()
+        new, done, failed = pull(token, rows, cfg, companies(), date.today().isoformat(), limit=limit, budget=budget)
+        write(rows + new)
+    finally:
+        _unlock()
+    return len(new), done, failed
 
 
 def main(argv):

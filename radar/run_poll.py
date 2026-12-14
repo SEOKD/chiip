@@ -448,6 +448,7 @@ def enrich(items):
         f = common.STATE / "fast_batch.json"
         f.write_text(json.dumps(batch, ensure_ascii=False, indent=1), encoding="utf-8")
         out = run_triage.run_claude(FAST_PROMPT, "haiku", FAST_SCHEMA, timeout=180)
+        common.record_health("fast-enrich", True)   # 성공도 남긴다 — 안 남기면 옛 실패가 복구 대기에 계속 뜬다
         return {r["item_id"]: r for r in (out.get("structured_output") or {}).get("results", []) if r.get("item_id")}
     except Exception as exc:
         print(f"빠른 길 요약 실패: {type(exc).__name__}: {exc}")
@@ -523,6 +524,11 @@ def main(argv=None):
             notion_watch.run()
         except Exception as exc:
             common.record_health("src-notion-watch", False, f"{type(exc).__name__}: {exc}")
+        try:  # IB Report 빠른 길(2026-12-15 마스터 지시 "실시간으로 해설") — 페이지 수정 시각만 보고(API 1회) 바뀌면 별도 프로세스가 곧바로 내려받아 해설
+            import ib_digest_worker
+            ib_digest_worker.fast()
+        except Exception as exc:
+            common.record_health("ib-digest-fast", False, f"{type(exc).__name__}: {exc}")
         new_total, hot = [], set()
         if not args.only:
             new_total, hot = fast_feeds()

@@ -7,6 +7,12 @@ Pulse의 2-6 단계는 작업자가 최근 WORKER_STALE_MIN분 안에 돌았으�
 사용: py radar/ib_digest_worker.py            # 관문(필요하면 작업자를 띄움)
       py radar/ib_digest_worker.py --worker   # 작업자 본체(관문이 띄운다)
       py radar/ib_digest_worker.py --dry      # 띄울지·무엇을 줄지만 출력
+      py radar/ib_digest_worker.py --fast     # IB Report만 바로 색인·내려받고 작업자로 이어 간다(빠른 길이 띄운다)
++ 2026-12-15 마스터 지시 "IB Report 서브페이지에 pdf 파일이 올라오면 왜 해설하는 데 하루가 넘겨지니? 실시간으로 해설해 올리도록 하라.
+  과거에 밀린 리포트 올리는 건 그만둬라": ① 오늘·어제 올린 PDF만(ib_digest_feed.FRESH_DAYS) ② 빠른 길 — run_poll(2분)이 IB Report 페이지
+  수정 시각만 보고(API 1회), 바뀌면 이 파일 --fast를 띄워 IB Report만 곧바로 내려받는다(전: run_hourly 30분 색인, 회차당 40건·6분)
+  ③ 작업자는 한 묶음 뒤 다시 내려받아 새 PDF가 없을 때까지 이어서 돈다(전: 한 묶음 끝나야 다음 PDF — 밀린 묶음이 새 PDF를 막았다)
+  ④ 내려받은 지 60분이 지나도 안 나간 새 PDF가 있으면 health 'ib-digest-sla' 경고
 """
 import json
 import subprocess
@@ -57,6 +63,7 @@ def _alive():
 
 
 BATCH_MAX = 20          # 새로 올린 PDF가 많을 때 한 번에 늘리는 상한
+MAX_TRIES = 2           # 같은 PDF를 작업자에 맡기는 최대 횟수(2026-12-15)
 FRESH_DAYS = 1          # '새 PDF' = 오늘·어제 올린 것(색인 날짜 기준) — 2026-12-13 마스터 지시 "올라온 지 하루 안에 모두 해설"
 
 
@@ -74,7 +81,8 @@ def todo(n=None):
     if not st.get("due"):
         return []
     c, _ = F.candidates()
-    c = [x for x in c if not x["macro"]]
+    tries = common.load_state("ib_digest_worker", {}).get("tries") or {}
+    c = [x for x in c if not x["macro"] and int(tries.get(x["id"], 0)) < MAX_TRIES]   # 두 번 맡겨도 안 나간 PDF는 다시 띄우지 않는다(빠른 길이 2분마다 헛돌지 않게)
     if n is None:
         n = min(BATCH_MAX, max(BATCH, len(fresh(c))))
     return c[:n]
@@ -92,13 +100,42 @@ def _items(rows):
     return "\n".join(f"- {r['id']} | {r['name']} | 본문 {'이미지 PDF' if r.get('scanned') else '텍스트'}" for r in rows)
 
 
+LOOP_MIN = 240          # 작업자 한 번의 최대 수명(분) — 묶음을 이어 돌 때(2026-12-15)
+
+
+def _pull():
+    """IB Report만 곧바로 색인·내려받기 — 실패해도 작업자는 이미 받은 PDF로 계속한다"""
+    try:
+        import notion_library as NL
+        return NL.pull_ib()
+    except Exception as exc:
+        common.record_health("ib-digest-fast", False, f"내려받기 {type(exc).__name__}: {exc}"[:200])
+        return None
+
+
 def worker():
-    rows = todo()
-    if not rows or _alive():
+    """묶음(BATCH~BATCH_MAX건)을 한 번 돌고, IB Report를 다시 내려받아 새 PDF가 남아 있으면 이어서 돈다(2026-12-15 — 실시간)"""
+    if _alive():
         return 0
+    t0, total, tried = common.now_kst(), 0, set()
+    while True:
+        rows = todo()
+        rows = [r for r in rows if r["id"] not in tried]   # 한 번 맡겼는데 남은 것(관문 실패 등)은 이번 작업자에서 다시 잡지 않는다
+        if not rows or common.now_kst() - t0 > timedelta(minutes=LOOP_MIN):
+            return total
+        tried |= {r["id"] for r in rows}
+        ok = _batch(rows)
+        total += len(rows)
+        if not ok:   # 실패(사용 한도 등) — 같은 회차에서 다시 띄우지 않는다
+            return total
+        _pull()      # 묶음 도는 동안 새로 올린 PDF
+
+
+def _batch(rows):
     LOCK.parent.mkdir(parents=True, exist_ok=True)
     LOCK.write_text(json.dumps({"at": common.iso(common.now_kst()), "ids": [r["id"] for r in rows]}), encoding="utf-8")
     PICKS.mkdir(parents=True, exist_ok=True)
+    ok = False
     try:
         import shutil
         import model_budget
@@ -121,13 +158,17 @@ def worker():
         st["last_done"] = common.iso(common.now_kst())
         st["last_result"] = str(out.get("result") or proc.stderr or proc.stdout)[-600:]
         st["last_turns"] = out.get("num_turns")
+        tries = st.get("tries") or {}
+        for r in rows:
+            tries[r["id"]] = int(tries.get(r["id"], 0)) + 1
+        st["tries"] = dict(list(tries.items())[-400:])
         common.save_state("ib_digest_worker", st)
     finally:
         try:
             LOCK.write_text(json.dumps({"at": "2000-01-01T00:00:00+09:00"}), encoding="utf-8")   # 잠금 해제(파일 삭제 대신 만료값)
         except OSError:
             pass
-    return len(rows)
+    return ok
 
 
 def spawn():
@@ -156,16 +197,117 @@ def recent(minutes):
     return False
 
 
+SLA_MIN = 60            # 내려받은 뒤 이 시간 안에 나가야 한다(2026-12-15 "실시간")
+
+
+def late(minutes=SLA_MIN):
+    """내려받은 지 minutes분이 지났는데 아직 안 나간 새 PDF 수(본문 파일 시각 = 내려받은 시각)"""
+    c, _ = F.candidates()
+    now = datetime.now().timestamp()
+    n = 0
+    for x in c:
+        if x["macro"]:
+            continue
+        f = common.ROOT / x["text"]
+        if f.exists() and now - f.stat().st_mtime > minutes * 60:
+            n += 1
+    return n
+
+
 def run():
     """run_hourly용 관문 — 모델 없음"""
     if todo(1):
         spawn()
-    try:   # 하루 안 발송 점검(2026-12-13) — 저녁 18시 뒤에도 어제 올린 PDF가 남아 있으면 경고
-        n = overdue()
-        if common.now_kst().hour >= 18:
-            common.record_health("ib-digest-sla", n == 0, f"어제 올린 IB PDF {n}건 미발송" if n else None)
+    try:   # 실시간 발송 점검(2026-12-15) — 내려받은 지 60분 넘은 새 PDF가 남아 있으면 경고(전: 18시 뒤 어제분)
+        n = late()
+        common.record_health("ib-digest-sla", n == 0, f"내려받은 지 {SLA_MIN}분 넘은 IB PDF {n}건 미발송" if n else None)
     except Exception:
         pass
+    return 0
+
+
+# ---------- 빠른 길(2026-12-15 마스터 지시 "실시간으로 해설해 올리도록 하라") ----------
+IB_ROOT = "40bb5d1e-0998-8064-ba1e-fd1d57bb67e3"   # config/notion_library.yaml roots 'IB Report'
+FAST_LOCK = common.ROOT / "radar" / "state" / "ib_digest_fast.lock"
+FAST_EVERY_MIN = 2
+
+
+def _edited(token):
+    """IB Report 페이지 마지막 수정 시각 — PDF를 올리면 바뀐다(API 1회, 10초 제한)"""
+    import urllib.request
+    req = urllib.request.Request(f"https://api.notion.com/v1/pages/{IB_ROOT}",
+                                 headers={"Authorization": f"Bearer {token}", "Notion-Version": "2022-06-28"})
+    with urllib.request.urlopen(req, timeout=10) as r:
+        return json.loads(r.read().decode("utf-8")).get("last_edited_time")
+
+
+def _fast_alive():
+    try:
+        at = datetime.fromisoformat(json.loads(FAST_LOCK.read_text(encoding="utf-8"))["at"])
+        return common.now_kst() - at < timedelta(minutes=30)
+    except (OSError, ValueError, KeyError):
+        return False
+
+
+def _pending():
+    """색인만 되고 아직 못 내려받은 오늘·어제 IB PDF가 있나(한 번에 다 못 받았을 때)"""
+    import notion_library as NL
+    cut = F.fresh_cut()
+    return any(r["cls"] == "IB 리포트" and r["status"] in ("new", "failed") and (r.get("added") or "") >= cut for r in NL.read())
+
+
+def fast():
+    """run_poll(2분)용 — 모델 없음. IB Report 페이지가 바뀌었거나 덜 받은 PDF가 있으면 --fast를 띄우고,
+    새 PDF가 있는데 작업자가 없으면 작업자를 띄운다"""
+    if not common.is_due("ib-digest-fast", FAST_EVERY_MIN):
+        return 0
+    common.mark_run("ib-digest-fast")
+    token = common.load_env().get("NOTION_TOKEN")
+    if not token:
+        return 0
+    try:
+        edited = _edited(token)
+    except Exception as exc:
+        common.record_health("ib-digest-fast", False, f"{type(exc).__name__}: {exc}"[:200])
+        return 0
+    st = common.load_state("ib_digest_worker", {})
+    if (edited and edited != st.get("ib_root_edited")) or _pending():
+        if not _fast_alive():
+            flags = getattr(subprocess, "CREATE_NO_WINDOW", 0) | getattr(subprocess, "DETACHED_PROCESS", 0)
+            subprocess.Popen([sys.executable, str(Path(__file__).resolve()), "--fast", edited or ""], cwd=common.ROOT,
+                             stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=flags)
+            return 1
+    elif todo(1) and not _alive():
+        spawn()
+    common.record_health("ib-digest-fast", True)
+    return 0
+
+
+def fast_run(edited=""):
+    """--fast 본체: IB Report만 곧바로 색인·내려받기 → 새 PDF가 있으면 같은 프로세스에서 작업자로 이어 간다"""
+    if _fast_alive():
+        return 0
+    FAST_LOCK.parent.mkdir(parents=True, exist_ok=True)
+    FAST_LOCK.write_text(json.dumps({"at": common.iso(common.now_kst())}), encoding="utf-8")
+    try:
+        r = _pull()
+        if r is not None and edited:   # 받았으면 이 수정 시각은 처리한 것으로(다른 색인이 돌아 건너뛰었으면 다음 2분에 다시)
+            st = common.load_state("ib_digest_worker", {})
+            st["ib_root_edited"] = edited
+            st["last_fast"] = common.iso(common.now_kst())
+            st["last_fast_result"] = f"새 첨부 {r[0]}건, 텍스트 {r[1]}건, 실패 {len(r[2])}건"
+            common.save_state("ib_digest_worker", st)
+            common.record_health("ib-digest-fast", True)
+    finally:
+        try:
+            FAST_LOCK.write_text(json.dumps({"at": "2000-01-01T00:00:00+09:00"}), encoding="utf-8")
+        except OSError:
+            pass
+    if todo(1) and not _alive():
+        st = common.load_state("ib_digest_worker", {})
+        st["last_spawn"] = common.iso(common.now_kst())
+        common.save_state("ib_digest_worker", st)
+        worker()
     return 0
 
 
@@ -173,6 +315,9 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     if "--worker" in sys.argv:
         worker()
+    elif "--fast" in sys.argv:
+        i = sys.argv.index("--fast")
+        fast_run(sys.argv[i + 1] if len(sys.argv) > i + 1 else "")
     elif "--dry" in sys.argv:
         r = todo()
         print(f"작업자 {'도는 중' if _alive() else '없음'} · 다음 묶음 {len(r)}건")
