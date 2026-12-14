@@ -27,7 +27,7 @@
 | ③ 스크립트 우선 | Fiscal 재무+어닝콜·콘퍼런스콜 전문, 또는 회사 IR 실적 스크립트·Q&A | 등급 A(Fiscal 재무 4분기+전문 400일 안, 또는 IR Q&A 수집 기록) > U(미확인) > B(재무만) > N(없음). 정렬 = (B·N 뒤로, 명부 순환 뒤로, 등급, 점수) | `daily_new.tier`·`cov_seed`(Fiscal 전문 게재 기록·일본 IR Q&A) |
 | ③-a 확인 | 미확인을 확인 | 08시 뒤 순위 상위 미확인 40종목에 확인 대기 → Pulse가 Fiscal.ai 2회/종목(분기 손익·IR 이벤트) → `--cov-put` → 즉시 할당. 한도·오류면 다음 회차 재시도, 11시 지나면 미확인인 채 할당 | `daily_new.cov_pending`·`cov_code`·`cov_put`, `radar/pulse.py` `daily_new` 관문, `docs/tasks/chiip-pulse.md` 2-0 |
 | ④ 알파 산정 | 발굴 종목 알파 산정 | 할당 20종목 → Valuation Queue '알파 산정'(신규 발굴 몫 10자리, spot 2.5) | `daily_new.run` → `alpha_watch.enqueue`(기존) |
-| ⑤ 기존 종목 이벤트 | 기존 리스트 종목에 이벤트가 뜨면 알파 산정 | 감시 종목에 실적·보도자료·공시·IR·속보·숏 리포트가 오고 사건 종류가 하나 이상이며 알파가 사건보다 옛날이면 '알파 산정' 재등록, 하루 15개 상한, `event_rescore.csv`에 기록 | `alpha_watch.event_rescore`, `config/daily_new.yaml` `rescore_daily_max` |
+| ⑤ 기존 종목 이벤트 | 기존 리스트 종목에 이벤트가 뜨면 알파 산정 | 감시 종목에 실적·보도자료·공시·IR·속보·숏 리포트가 오고 사건 종류가 하나 이상이며 알파가 사건보다 옛날이면 '알파 산정' 재등록, 하루 15개 상한, `event_rescore.csv`에 기록. 설명서·사례·채용·블로그 같은 잡문서는 빼고(`daily_new.is_junk`), 어닝·M&A → MOU → 기타 → 일반 프레스 순으로 몫을 쓰며, 짝 id(co-·eu-)는 1개로 센다. 사업 매각('Sell … Business')·인수('to Buy')도 M&A로 잡는다(2026-12-14 마스터 "고쳐라") | `alpha_watch.event_rescore`, `config/daily_new.yaml` `rescore_daily_max` |
 | ⑥ 리포트 선정 | 알파 5.0 이상 중 하나, 신규 우선 | 회차당 1종목: 마스터 대기열 → 신규(알파 ≥5.0, 스크립트 A 먼저) → Pulse 신규 미산정 → 노션 Stocks → 기존 종목 이벤트(재산정 알파 ≥5.0, 사건 뒤 리포트 없음) → 옛 순서 | `scripts/tenbagger/pick_report.py` `pick`·`fresh_pick`·`event_pick`·`script_tiers` |
 | ⑦ 발행 관문 | (기존 유지) | 업사이드 0% 이상·알파 5.0·IB식 Buy 이상·손익비 1.0. 사전 배수 관문은 폐지 상태 유지 | `v2_to_report --merge`(변경 없음) |
 

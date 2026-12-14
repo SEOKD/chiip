@@ -217,11 +217,12 @@ def cfg():
 
 
 EVENT_CATS = [   # 마스터가 든 사건 종류(2026-12-13 "어닝, 프레스, 콘퍼런스, MOU, M&A, 내러티브, 테마")
-    ("어닝", r"실적|어닝|earnings|決算|業績|가이던스|guidance|上方修正|下方修正|results"),   # 8-K 자체는 어닝이 아니다(항목 2.02만 '실적')
+    ("어닝", r"실적|어닝|earnings|決算|業績|가이던스|guidance|上方修正|下方修正|results|trading.?update|pre.?close|interim|half.?year|full.?year|잠정"),   # 8-K 자체는 어닝이 아니다(항목 2.02만 '실적')
     ("프레스", r"보도자료|press|newsroom|IR 자료"),   # 8-K 항목 7.01(공정 공시 자료)은 프레스로 센다
     ("콘퍼런스", r"콘퍼런스|conference|investor day|IR 질의응답|説明会|summit|fireside"),
     ("MOU", r"MOU|양해각서|협약|제휴|partnership|공급 계약|중요 계약|contract|수주|award|합작"),
-    ("M&A", r"인수|합병|M&A|acqui|merger|매각|divest|spin.?off|분할"),
+    ("M&A", r"인수|합병|M&A|acqui|merger|매각|divest|spin.?off|분할|carve.?out|takeover|tender offer|공개매수|買収|売却|譲渡|"
+            r"\bsale of\b|\bto (buy|sell)\b|\bbuys?\b|\bsell(s|ing)?\b.{0,60}\b(business|unit|division|stake|segment|operations|assets)\b"),   # 2026-12-14 BKR 'Sell … Business'가 프레스로만 잡힘
     ("내러티브", r"내러티브|narrative|SNS|커뮤니티|retail|관심|주목|숏 리포트"),
     ("테마", r"테마|theme|정책|규제|policy|관세|tariff|보조금"),
 ]
@@ -230,6 +231,28 @@ EVENT_CATS = [   # 마스터가 든 사건 종류(2026-12-13 "어닝, 프레스,
 def event_cat(text):
     t = str(text or "")
     return [k for k, rx in EVENT_CATS if re.search(rx, t, re.I)]
+
+
+# 알파 재산정 대상에서 뺄 잡문서 — IR 자료실·뉴스룸 수집이 실적과 무관한 설명서·사례·채용·블로그를 '보도자료'로 넣는다
+# (2026-12-14 마스터 지시 "고쳐라": 인피니언 펌웨어 설명서·지멘스 사례 문서·BAE 보안 블로그가 하루 재산정 몫을 먼저 씀)
+JUNK_RX = (r"manual|user.?guide|datasheet|data sheet|application note|case stud|brochure|white.?paper|webinar|podcast|"
+           r"\bblog\b|\bcareers?\b|\bjobs?\b|\bvacanc|\b(engineer|technician|specialist|intern|manager|analyst) in [A-Z]|"
+           r"\bhow (does|do|to|can)\b|testing your|\btips\b|\bstudents?\b|learning and skills|cookie|privacy|terms of use|"
+           r"compliance conference|sustainability report|esg report|code of conduct|\[인터뷰\]|채용|사례 연구|사용 설명서")
+# 사건 무게 — 같은 날 몫(rescore_daily_max)을 무게 큰 사건부터 쓴다. '프레스'만 걸린 일반 보도자료는 맨 뒤
+CAT_WEIGHT = {"어닝": 3, "M&A": 3, "MOU": 2, "콘퍼런스": 1, "테마": 1, "내러티브": 1, "프레스": 0}
+MATERIAL_RX = (r"\$\s?[\d.,]+\s?(billion|million|bn|mn|[BM])\b|£\s?[\d.,]+|€\s?[\d.,]+|억|조 원|approv|clearance|FDA|launch|"
+               r"agreement|order|wins?\b|record|guidance|dividend|buyback|자사주|배당|승인|출시|수주")
+
+
+def is_junk(text):
+    return bool(re.search(JUNK_RX, str(text or ""), re.I))
+
+
+def event_weight(text, cats=None):
+    """재산정 순서용 무게: 사건 종류 최댓값 + 금액·승인·수주 같은 실질 단어 1"""
+    cats = event_cat(text) if cats is None else cats
+    return max([CAT_WEIGHT.get(c, 0) for c in cats] or [0]) + (1 if re.search(MATERIAL_RX, str(text or ""), re.I) else 0)
 
 
 EU = {"eu", "de", "fr", "it", "es", "nl", "be", "at", "ie", "pt", "fi", "se", "dk", "gr", "cz", "pl", "hu", "lu", "ro", "sk", "si",

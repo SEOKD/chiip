@@ -623,12 +623,18 @@ def event_rescore(items, rows, now):
         st = {"day": day, "n": 0, "ids": []}
     added, log = 0, []
     watch = gate_ids.watch()
+    cand = []   # 잡문서(설명서·사례·채용·블로그)는 빼고, 무게 큰 사건(어닝·M&A > MOU > 기타 > 일반 프레스)부터 — 2026-12-14
     for it in items:
+        text = f"{it.get('doc_type', '')} {it.get('title', '')} {it.get('impact', '')}"
+        cats = daily_new.event_cat(text)
+        if it.get("doc_type") not in RESCORE_TYPES or not cats or daily_new.is_junk(f"{it.get('title', '')} {it.get('url', '')}"):
+            continue
+        cand.append((daily_new.event_weight(text, cats), it, cats))
+    cand.sort(key=lambda x: -x[0])
+    for _w, it, cats in cand:
         if st["n"] >= cap:
             break
-        cats = daily_new.event_cat(f"{it.get('doc_type', '')} {it.get('title', '')} {it.get('impact', '')}")
-        if it.get("doc_type") not in RESCORE_TYPES or not cats:
-            continue
+        used = False
         ev_day = str(it.get("published_at") or it.get("saved_at") or day)[:10].replace("-", "")
         for e in it.get("entities_matched") or []:
             r = rows.get(e) or {}
@@ -637,11 +643,10 @@ def event_rescore(items, rows, now):
             why = f"이벤트 재산정({'/'.join(cats)}) — {it.get('doc_type')}: {str(it.get('title', ''))[:90]}"
             if enqueue(e, r.get("name") or e, why, "알파 산정", refs={why: it}):
                 added += 1
-            st["n"] += 1
+            used = True   # 같은 사건의 짝 id(co-·eu- 등)는 몫 1개로 센다
             st["ids"].append(e)
             log.append({"date": day, "id": e, "events": "/".join(cats), "alpha_before": r.get("total"), "reason": why[:200]})
-            if st["n"] >= cap:
-                break
+        st["n"] += 1 if used else 0
     if log:
         new = not RESCORE_LOG.exists()
         RESCORE_LOG.parent.mkdir(parents=True, exist_ok=True)

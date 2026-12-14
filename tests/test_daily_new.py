@@ -53,5 +53,42 @@ class T2(unittest.TestCase):
         self.assertEqual(_run(cands, n=2)[0]["id"], "us-two")
 
 
+class TRescoreFilter(unittest.TestCase):
+    """2026-12-14 마스터 "고쳐라" — 잡문서가 재산정 몫을 먼저 쓰고, 사업 매각이 M&A로 안 잡히던 것"""
+    def test_divest_is_ma(self):
+        t = "Baker Hughes Advances Portfolio Transformation with $3.5 Billion Agreement to Sell Subsea & Surface Pressure Systems Business to Expro"
+        self.assertIn("M&A", D.event_cat(t))
+        self.assertIn("M&A", D.event_cat("Expro to Buy Baker Hughes' Subsea Business"))
+        self.assertNotIn("M&A", D.event_cat("Sell-side analysts upbeat on margins"))
+        self.assertIn("어닝", D.event_cat("halma-plc-trading-update-september-2025.pdf"))
+
+    def test_junk(self):
+        for t in ("tld4030-12es-firmware-user-manual-myicp-usermanual", "Healthcare finance case study - Siemens",
+                  "Electrical Engineer in Clearfield, Utah", "Testing your defences against SQL injection"):
+            self.assertTrue(D.is_junk(t), t)
+        self.assertFalse(D.is_junk("Baker Hughes to Sell Subsea Business to Expro"))
+        self.assertGreater(D.event_weight("보도자료 Agreement to Sell Subsea Business for $3.5 Billion"),
+                           D.event_weight("보도자료 Airbus A350 cabin story"))
+
+    def test_rescore_order_and_cap(self):
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts" / "valuation" / "v2"))
+        import alpha_watch as A
+        items = [{"doc_type": "보도자료", "title": "Infineon firmware user manual", "entities_matched": ["co-a"], "published_at": "2026-12-14"},
+                 {"doc_type": "보도자료", "title": "Siemens newsroom story", "entities_matched": ["co-b", "eu-b"], "published_at": "2026-12-14"},
+                 {"doc_type": "보도자료", "title": "BKR to Sell Subsea Business for $3.5 Billion", "entities_matched": ["co-c"], "published_at": "2026-12-14"}]
+        rows = {k: {"total": 4.0, "scored_on": "20261107"} for k in ("co-a", "co-b", "eu-b", "co-c")}
+        q, st = [], {}
+        with mock.patch("gate_ids.watch", return_value=set(rows)), \
+                mock.patch.object(A, "enqueue", side_effect=lambda e, *a, **k: q.append(e) or True), \
+                mock.patch.object(A.common, "load_yaml", return_value={"rescore_daily_max": 2}), \
+                mock.patch.object(A.common, "load_state", return_value={}), \
+                mock.patch.object(A.common, "save_state", side_effect=lambda n, v: st.update(v)), \
+                mock.patch.object(A, "RESCORE_LOG", Path(__import__("tempfile").mkdtemp()) / "r.csv"):
+            from datetime import datetime
+            A.event_rescore(items, rows, datetime(2026, 12, 14, 10))
+        self.assertEqual(q, ["co-c", "co-b", "eu-b"])   # 매각 먼저, 설명서 제외, 짝 id는 몫 1개
+        self.assertEqual(st["n"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()
