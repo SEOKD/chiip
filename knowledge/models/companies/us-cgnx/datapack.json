@@ -1,0 +1,3012 @@
+{
+ "id": "us-cgnx",
+ "name": "Cognex",
+ "ticker": "CGNX",
+ "as_of": "2026-12-14",
+ "unit": "B$",
+ "industry": "instruments",
+ "region_mix": {
+  "US": 0.33,
+  "EU": 0.67
+ },
+ "tax": 0.18,
+ "main_metric": "eps",
+ "main_metric_why": "회사가 조정 EPS로 가이던스를 내고 동종 계측·자동화 기업도 P/E로 비교한다. 순현금 기업이라 P/E와 EV/EBITDA 차이가 작다",
+ "region_why": "FY25 고객 소재지 기준 미국 33%·유럽 25%·중화권 16%·기타 26%(10-K). 해외 몫은 유럽 국가위험으로 대신한다(중화권 위험은 반대 검증에 적는다)",
+ "profile": {
+  "price": 46.76,
+  "shares_basic": 0.168378,
+  "shares_date": "2026-11-01",
+  "cash": 0.346,
+  "debt": 0.0,
+  "source": "가격 = 12/11 종가(TradingView 실측 일봉). 주식 = 3Q26 10-Q 표지 11/1 168,378,060주. 현금 = 10/4 현금·투자 $846.0M에서 12/1 RealSense 인수 현금 약 $500M을 뺀 약 $346M(계산, 4Q 영업현금흐름 미반영 — 보수적). 차입 없음(리스 $70.4M 제외)"
+ },
+ "dilution": {
+  "potential_total": 0.012791,
+  "options": 0.01039,
+  "rsu": 0.002401,
+  "warrants": 0.0,
+  "converts_shares": 0.0,
+  "date": "2025-12-31",
+  "source": "FY25 10-K: 옵션 10.39M주(평균 행사가 $47.35, 행사 가능 6.0M주 평균 $51.47), RSU 2.116M + PRSU 0.285M. 9M26 옵션 대량 행사(스톡플랜 순발행 $137.5M)로 잔량은 줄었을 것 — 10-Q 미공시. 3Q 희석 효과 2.72M주. RealSense 직원 RSU 약 $50M 예정"
+ },
+ "financials": {
+  "rev_ttm": 1.1254,
+  "ebit_ttm": 0.2815,
+  "invested_capital": 1.0268,
+  "capex_ttm": 0.0095,
+  "da_ttm": 0.0283,
+  "sbc_ttm": 0.0482,
+  "rnd_ttm": 0.1394,
+  "acq_ttm": 0.0,
+  "basis": "GAAP",
+  "note": "TTM = 4Q25~3Q26(2025-12-31~2026-10-04 분기 합, 실적 보도자료). 투하자본 = 자기자본 1.7215 − 10/4 현금 0.6947(장기 투자 $151M은 남긴다, RealSense 인수 전 재무상태표 기준). 4Q25 매출원가에 재고 상각 $13.1M 포함. RealSense $500M은 12/1 종결 — TTM 밖"
+ },
+ "raw": {
+  "retrieved_at": "2026-12-14T13:00:00+09:00",
+  "fiscal_profile": {
+   "companyKey": "NASDAQ_CGNX",
+   "price": 46.76,
+   "market_cap": 7.8734,
+   "total_cash": 0.346,
+   "total_debt": 0.0,
+   "shares_outstanding": 0.168378,
+   "as_of": "2026-12-11",
+   "balance_date": "2026-10-04",
+   "note": "대체 원천(Fiscal.ai 주간 한도): 가격 TradingView 12/11 종가, 시가총액 = 가격 × 표지 주식(계산, Easyconomics 개요 $7.87B와 일치). 현금 = 10-Q 현금·투자 $846.0M − RealSense 인수 약 $500M(8-K, 계산)"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025-12": 0.252338,
+    "2026-04": 0.26843700000000004,
+    "2026-07": 0.291263,
+    "2026-10": 0.313387
+   },
+   "op_income": {
+    "2025-12": 0.035276,
+    "2026-04": 0.059872999999999996,
+    "2026-07": 0.085517,
+    "2026-10": 0.10082200000000001
+   }
+  },
+  "quarters_adj": {
+   "ebit": {
+    "2025-12": 0.052736,
+    "2026-04": 0.067765,
+    "2026-07": 0.089301,
+    "2026-10": 0.10709
+   },
+   "eps": {
+    "2025-12": 0.27,
+    "2026-04": 0.34,
+    "2026-07": 0.45,
+    "2026-10": 0.53
+   }
+  },
+  "estimates_sales_m": {
+   "2026_1Q": 268.437,
+   "2026_2Q": 291.263,
+   "2026_3Q": 313.387,
+   "2026_4Q": 282.161,
+   "2027_1Q": 294.385,
+   "2027_2Q": 320.0,
+   "2027_3Q": 345.0,
+   "2027_4Q": 336.258
+  },
+  "estimates_note": "키 = 회계연도(달력)_분기. 2026 1~3Q 실적, 4Q26·1Q27은 AlphaVantage 분기 평균(17명·12명). 2~4Q27은 FY27 연간 평균 $1.296B(20명)에서 1Q를 빼고 계절성으로 나눈 값(계산·추정). RealSense 포함 여부는 컨센서스마다 다를 수 있다(미확인)",
+  "shares_cover_implied": 0.168378,
+  "balance_2026_10_04": {
+   "equity": 1.7215,
+   "debt": 0.0,
+   "cash": 0.6947,
+   "investments": 0.1513,
+   "goodwill": 0.3861,
+   "intangibles": 0.0633,
+   "ppe": 0.0797,
+   "inventories": 0.1585,
+   "receivables": 0.2167,
+   "lease_liab": 0.0704,
+   "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000082/cgnx-20261004.htm"
+  },
+  "sec": {
+   "excluded_antidilutive_2026_10_04": 0.00165,
+   "cik": "851205",
+   "note": "잠재 희석 = 옵션 10.39M + RSU·PRSU 2.4M(10-K). 3Q 반희석 옵션 가중 1.65M"
+  }
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 1.1549,
+   "FY2027": 1.2956
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "ebit_margin": {
+   "FY2026": 0.3,
+   "FY2027": 0.3
+  },
+  "ebit_margin_note": "조정 영업이익률 = 조정 EBITDA율 − 유형 감가상각(약 1.5%p, 계산). FY26 30% = 가이던스 조정 EBITDA율 31~32%에서 계산. FY27 30% = 증분 이익 전환율이 2026 약 93% → 2027 약 60%로 낮아지고 RealSense(저마진)가 더해진다는 콜·증권사 노트를 반영한 추정(컨센서스 영업이익률 미확인)",
+  "rev_low": {
+   "FY2027": 1.1898
+  },
+  "rev_high": {
+   "FY2027": 1.44
+  },
+  "n_analysts": 20,
+  "revisions_90d": {
+   "eps_fy2026": 0.0106,
+   "eps_fy2027": -0.0095
+  },
+  "quarters_est": {
+   "2026Q4": 0.2822,
+   "2027Q1": 0.2944,
+   "2027Q2": 0.32,
+   "2027Q3": 0.345,
+   "2027Q4": 0.3363
+  },
+  "quarters_act": {
+   "2025-12": 0.252338,
+   "2026-04": 0.26843700000000004,
+   "2026-07": 0.291263,
+   "2026-10": 0.313387
+  },
+  "eps_quarters_est": {
+   "2026Q4": 0.3985,
+   "2027Q1": 0.4017,
+   "2027Q2": 0.52,
+   "2027Q3": 0.54,
+   "2027Q4": 0.5432
+  },
+  "eps_year": {
+   "FY2026": [
+    1.7097,
+    1.69,
+    1.722
+   ],
+   "FY2027": [
+    2.0049,
+    1.8,
+    2.17
+   ]
+  },
+  "ratings": {
+   "buy": 16,
+   "hold": 8,
+   "sell": 0,
+   "as_of": "2026-12-11",
+   "source": "Easyconomics 개요(yfinance 집계)",
+   "target_mean": 69.8,
+   "target_high": 87,
+   "target_low": 55
+  },
+  "target_mean": 69.8,
+  "target_low": 55,
+  "target_high": 87,
+  "surprise": [
+   {
+    "period": "2026Q3",
+    "report_date": "2026-10-04",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 313.387,
+    "est": 313.6173,
+    "basis": "gaap",
+    "earnings_date": "2026-11-04",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-10-04",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.53,
+    "est": 0.5183,
+    "basis": "non_gaap",
+    "earnings_date": "2026-11-04",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-07-05",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 291.263,
+    "est": 292.0973,
+    "basis": "gaap",
+    "earnings_date": "2026-08-05",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-07-05",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.45,
+    "est": 0.4238,
+    "basis": "non_gaap",
+    "earnings_date": "2026-08-05",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-04-05",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 268.437,
+    "est": 245.9798,
+    "basis": "gaap",
+    "earnings_date": "2026-05-06",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-04-05",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.34,
+    "est": 0.2483,
+    "basis": "non_gaap",
+    "earnings_date": "2026-05-06",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 252.338,
+    "est": 238.9926,
+    "basis": "gaap",
+    "earnings_date": "2026-02-11",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.27,
+    "est": 0.22,
+    "basis": "non_gaap",
+    "earnings_date": "2026-02-11",
+    "est_src": "yfinance"
+   }
+  ],
+  "price_window": {
+   "from": 58.11,
+   "to": 46.76,
+   "note": "3Q 실적 발표(11/4) 전 마지막 종가 11/3 $58.11 → 12/11 종가(TradingView 일봉)"
+  },
+  "revisions": {
+   "from_date": "2026-09-14",
+   "to_date": "2026-12-14",
+   "from_label": "90일 전",
+   "source": "AlphaVantage 평균 추정",
+   "rows": [
+    {
+     "period": "FY2026",
+     "metric": "EPS",
+     "from": 1.6917,
+     "to": 1.7097
+    },
+    {
+     "period": "FY2027",
+     "metric": "EPS",
+     "from": 2.0242,
+     "to": 2.0049
+    }
+   ]
+  }
+ },
+ "sbc_pct_rev": 0.043,
+ "sbc_why": "TTM SBC $48.2M ÷ 매출 $1.13B = 4.3%(보도자료, 계산). 조정 EPS는 SBC를 더한 값이다",
+ "guidance": {
+  "rev_fy0": [
+   1.143,
+   1.163
+  ],
+  "ebit_margin_fy0": 0.3,
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "source": "3Q26 실적 보도자료(2026-11-04): FY26 매출 $1.143~1.163B·조정 EBITDA율 31~32%·조정 EPS $1.68~1.72(상향, 직전 $1.13~1.15B·29~31%·$1.64~1.68). 4Q 매출 $270~290M·EPS $0.37~0.41",
+  "next": {
+   "period": "4Q26",
+   "rev": 280.0,
+   "rev_cons": 282.2,
+   "eps": 0.39,
+   "eps_cons": 0.3985,
+   "unit": "$M",
+   "note": "회사 4Q 가이던스 중간값. RealSense 포함 여부 미명시. 컨센서스는 AlphaVantage 분기 평균(17·18명)"
+  }
+ },
+ "next_event": {
+  "date": "2027-02-10",
+  "tag": "4Q26 실적·1Q27 가이던스(예상 — 작년 2/11 기준). RealSense 연결 첫 분기·2027 총마진 방향"
+ },
+ "forward": {
+  "as_of": "2026-12-11",
+  "ntm": {
+   "eps": 1.8602,
+   "ebitda": 384900000.0,
+   "ebit": null,
+   "revenue": 1241600000.0,
+   "rev_ttm": 1125400000.0
+  },
+  "horizons": {
+   "2": {
+    "eps": 2.139,
+    "ext": 1
+   },
+   "3": {
+    "eps": 2.439,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "street",
+   "ev_ebitda_fwd": "street"
+  },
+  "source": "대체 원천(Fiscal.ai 주간 한도): 다음 4개 분기 조정 EPS = 4Q26 $0.40·1Q27 $0.40(AlphaVantage 분기 평균) + 2·3Q27은 FY27 평균 $2.00에서 1Q를 뺀 값을 계절성으로 배분(추정). 5~8·9~12번째 분기 = +15%·+14% 가정(FY26→FY27 컨센서스 +17%에서 완만한 둔화, 외삽 추정). EBITDA = NTM 매출 × 31%(FY26 가이던스 하단, 추정)"
+ },
+ "multiples_now": {
+  "pe_fwd": 25.14,
+  "pe_fwd2": 21.86,
+  "pe_fwd3": 19.17,
+  "ev_ebitda_fwd": 19.56,
+  "growth": 0.103
+ },
+ "peers_basis": "ntm",
+ "peers_source": "Finnhub·FMP 무료 키(fund_free, 12/11 종가) — Fwd P/E·EV/매출·매출 성장·영업이익률. 동종 = 계측·자동화·검사 8곳(Keysight·AMETEK·Zebra·Rockwell·Teradyne·Novanta·MKS·Teledyne). Fwd 2Y·3Y·분기말 이력은 Fiscal.ai 한도로 미확인",
+ "peers": [
+  {
+   "ticker": "KEYS",
+   "key": "NYSE_KEYS",
+   "rev": 7.084,
+   "ebit_margin": 0.2378,
+   "mcap": 50.26,
+   "pb": 7.23,
+   "ev_sales": 6.97,
+   "growth": 0.331,
+   "pe_fwd": 19.46
+  },
+  {
+   "ticker": "AME",
+   "key": "NYSE_AME",
+   "rev": 8.164,
+   "ebit_margin": 0.257,
+   "mcap": 52.51,
+   "pb": 4.49,
+   "ev_sales": 7.14,
+   "growth": 0.143,
+   "pe_fwd": 26.18
+  },
+  {
+   "ticker": "ZBRA",
+   "key": "NASDAQ_ZBRA",
+   "rev": 6.076,
+   "ebit_margin": 0.1485,
+   "mcap": 13.74,
+   "pb": 3.85,
+   "ev_sales": 2.63,
+   "growth": 0.169,
+   "pe_fwd": 16.53
+  },
+  {
+   "ticker": "ROK",
+   "key": "NYSE_ROK",
+   "rev": 15.513,
+   "ebit_margin": 0.1877,
+   "mcap": 42.38,
+   "pb": 11.93,
+   "ev_sales": 2.89,
+   "growth": 0.876,
+   "pe_fwd": 29.3
+  },
+  {
+   "ticker": "TER",
+   "key": "NASDAQ_TER",
+   "rev": 4.957,
+   "ebit_margin": 0.3211,
+   "mcap": 35.25,
+   "pb": 9.56,
+   "ev_sales": 6.96,
+   "growth": 0.749,
+   "pe_fwd": 22.97
+  },
+  {
+   "ticker": "NOVT",
+   "key": "NASDAQ_NOVT",
+   "rev": 0.962,
+   "ebit_margin": 0.0776,
+   "mcap": 4.58,
+   "pb": 2.82,
+   "ev_sales": 4.84,
+   "growth": 0.132,
+   "pe_fwd": 37.85
+  },
+  {
+   "ticker": "MKSI",
+   "key": "NASDAQ_MKSI",
+   "rev": 4.451,
+   "ebit_margin": 0.1788,
+   "mcap": 13.45,
+   "pb": 4.09,
+   "ev_sales": 3.47,
+   "growth": 0.245,
+   "pe_fwd": 12.07
+  },
+  {
+   "ticker": "TDY",
+   "key": "NYSE_TDY",
+   "rev": 6.5198,
+   "ebit_margin": 0.2,
+   "mcap": 30.21,
+   "pb": 2.71,
+   "ev_sales": 4.86,
+   "growth": 0.094,
+   "pe_fwd": 24.26
+  }
+ ],
+ "history": {},
+ "call": {
+  "date": "2026-11-05",
+  "prev_date": "2026-08-06",
+  "tone": "up",
+  "tone_score": 7.5,
+  "tone_delta": 0.5,
+  "guidance_direction": "raise",
+  "kpis": {
+   "rev_m": 313.4,
+   "adj_gross_margin": 0.713,
+   "adj_ebitda_margin": 0.355,
+   "adj_eps": 0.53,
+   "fcf_m": 103.8,
+   "net_cash_m": 846.0
+  },
+  "guidance_changes": [
+   "FY26 매출 $1.143~1.163B로 상향(직전 $1.13~1.15B, 물류 주도)",
+   "조정 EBITDA율 31~32%(직전 29~31%)",
+   "조정 EPS $1.68~1.72(직전 $1.64~1.68 — 투자수익 감소가 상향 폭을 줄였다)"
+  ],
+  "new_topics": [
+   "RealSense 인수 12/2 종결(약 $500M 현금, 로봇 깊이 카메라)",
+   "반도체 웨이퍼·패널 ID용 In-Sight 1750 출시",
+   "2027 총마진 정체·하락 가능성(콘퍼런스)"
+  ],
+  "dropped_topics": [
+   "데이터센터 공급망 매출 수치(매출의 한 자릿수 초반·30% 이상 성장, 2Q에 처음 공개) — 3Q 콜에선 ",
+   "메모리 가격으로 인한 3Q 총마진 역풍 약 75bp 수치 — 3Q엔 '가격 인상이 더 빨라 상쇄'로 바뀌고 ",
+   "신규 고객 수 누적(2Q '연초 이후 약 4,500곳') — 3Q 콜에선 정확한 숫자 비공개 방침(콘퍼런스에",
+   "채널 파트너 프로그램 재정비 세부(시스템 통합사·장비 제작사·서비스 파트너 성과표)"
+  ],
+  "risks": [
+   "단일 고객 매출 15%(FY25)",
+   "2027 물류 정체 위험",
+   "메모리 원가 상승",
+   "인도네시아 단일 위탁생산사"
+  ],
+  "qa_focus": [
+   "JPMorgan: 4Q 성장의 시장별 구성(공장 자동화 vs 물류), 수요가 강한 업종",
+   "BNP Paribas: 소비자 전자·반도체의 2027 감소 가능성, 사이클 위치를 감안한 추가 마진 확대 방식",
+   "UBS: 자동차 반등이 기저 효과인지 실수요인지, 물류 성장의 고객 집중도·그린필드·향후 수년 성장 여력",
+   "Stephens: 4Q 전분기 대비 감소폭의 계절성 설명(전자 영향 정량화), 신규 고객·채널 현황",
+   "Barclays: 물류와 공장 자동화 간 총마진 격차 축소 가능성, 물류 그린필드 증가 여부",
+   "Needham: 자동화 투자 확대가 RealSense(휴머노이드 제외) 성장에 주는 상방, In-Sight 1750 호환성과 반도체 인증 기간",
+   "TD Cowen: 4Q 공식 가이던스가 지난 분기 예비 신호보다 약 $10M만 높은 이유, 2027 유기 성장 틀",
+   "Citi: 2027 증분 이익 전환율 60~90% 틀 유지 여부, RealSense 고객 초기 반응"
+  ],
+  "answer": "질문은 마진 지속성·2027 증분 마진·물류 사이클·RealSense 기여에 몰렸다. 경영진은 마진 개선 대부분이 구조적(운영 모델 전환)이라고 답했다",
+  "source": "3Q26 콜(2026-11-05)·2Q26 콜(2026-08-06)·GS(12-03)·나스닥 런던(12-08) 콘퍼런스 전사 요지 + 실적 보도자료(8-K EX-99.1)",
+  "script": {
+   "kind": "전문",
+   "source": "easyconomics",
+   "date": "2026-11-05",
+   "url": "https://investor.cognex.com"
+  },
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "FY26 매출(RealSense 제외)",
+    "label": "FY26 매출 가이던스 상향",
+    "prior": "$1.13B~$1.15B(중간값 $1.14B)",
+    "latest": "$1.14B~$1.16B(중간값 $1.15B, +0.9%), 물류가 상향 동인",
+    "driver": "rev0",
+    "shift": 0.009,
+    "confidence": 1.0,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "FY26 조정 EBITDA 마진",
+    "label": "FY26 마진 31~32%로 상향",
+    "prior": "29~31%(중간값 30%), 증분 전환율 약 87%",
+    "latest": "31~32%(중간값 31.5%), 증분 전환율 약 93%, 3Q 실적 35.5%",
+    "driver": "margin_m0",
+    "shift": 0.015,
+    "confidence": 1.0,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F3",
+    "kind": "부정",
+    "item": "2027 총마진",
+    "label": "2027 총마진율 정체·하락 가능",
+    "prior": "메모리 원가는 2026 하반기 시차 문제, 2027엔 가격으로 완전 상쇄(마진 중립 뉘앙스)",
+    "latest": "달러 기준 상쇄일 뿐 비율로는 역풍 — 2027 총마진은 2026과 비슷하거나 낮을 수 있음",
+    "driver": "margin_m0",
+    "shift": -0.005,
+    "confidence": 0.5,
+    "source": "12-03 GS 콘퍼런스"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "2027 이익 레버리지",
+    "label": "2027 증분 전환율 약 60%",
+    "prior": "2026 증분 전환율 약 87%, 2027 언급 없음",
+    "latest": "2027 증분 전환율 60% 안팎(90%까지는 아님), 영업비용 물가 수준 증가, 1Q 주식보상 +$6M",
+    "driver": "margin_m0",
+    "shift": 0.0,
+    "confidence": 0.5,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F5",
+    "kind": "부정",
+    "item": "물류 성장(최대 시장)",
+    "label": "물류 2027 정체·감소 위험",
+    "prior": "연간 한 자릿수 후반으로 상향, 하반기 둔화 예상",
+    "latest": "3Q엔 가이던스 상향 동인이었으나 단기 둔화·변동 가능 언급, 12월엔 2027 정체 또는 감소 가능성까지 제시",
+    "driver": "growth_start",
+    "shift": -0.01,
+    "confidence": 0.5,
+    "source": "3Q 콜 11-05, 12-03 GS 콘퍼런스"
+   },
+   {
+    "id": "F6",
+    "kind": "신규",
+    "item": "인수 성장 기여",
+    "label": "RealSense 종결·인수 성장 +3%p",
+    "prior": "4Q 종결 예상, 재무 반영 전",
+    "latest": "12-02 종결, 2027 RealSense 매출 25% 이상 성장 목표, 사이클 평균 인수 성장 최소 3%p",
+    "driver": "growth_start",
+    "shift": 0.03,
+    "confidence": 0.5,
+    "source": "12-03 GS 콘퍼런스, 12-08 런던 콘퍼런스"
+   },
+   {
+    "id": "F7",
+    "kind": "반복",
+    "item": "중기 성장 색채",
+    "label": "사이클 지속성·2028 연장 시각",
+    "prior": "강한 수요가 2027까지 이어질 수 있으나 판단 이르다",
+    "latest": "2027 넘어 2028까지 연장 가능(밀린 투자·AI 검사·공급망 이전), 유기 성장 틀 10~11% 재확인, 2027 수치 가이던스는 없음",
+    "driver": "growth_end",
+    "shift": 0.0,
+    "confidence": 0.3,
+    "source": "3Q 콜 11-05, 12-03 GS 콘퍼런스"
+   },
+   {
+    "id": "F8",
+    "kind": "반복",
+    "item": "장기 EBITDA 마진 틀",
+    "label": "25~31% 마진 틀·구조적 개선",
+    "prior": "25~31% 틀, 2026 마진이 원래 목표 크게 상회",
+    "latest": "25~31% 유지, 경기 진폭 약 6%p라 14%p 개선 대부분이 구조적, 하강기에도 25% 이상 목표, 추가 확대 여지 — 구체 수치는 4Q 콜·6월 투자자의 날",
+    "driver": "margin_lr",
+    "shift": 0.0,
+    "confidence": 0.5,
+    "source": "12-03 GS 콘퍼런스, 12-08 런던 콘퍼런스"
+   },
+   {
+    "id": "F9",
+    "kind": "업데이트",
+    "item": "순현금(순부채 음수)",
+    "label": "RealSense 현금 지급으로 순현금 축소",
+    "prior": "현금·투자자산 약 $846M(3Q 말, 무차입)",
+    "latest": "약 $500M 현금 지급 후 순현금 약 $350M(Chiip 계산, 4Q FCF 제외), 부채 조달 M&A 개방",
+    "driver": "net_debt",
+    "shift": 0.5,
+    "confidence": 0.8,
+    "source": "3Q 콜 11-05, 12-08 런던 콘퍼런스"
+   },
+   {
+    "id": "F10",
+    "kind": "업데이트",
+    "item": "FY26 조정 EPS",
+    "label": "FY26 EPS 상향 폭 제한",
+    "prior": "$1.64~$1.68, 투자수익 주당 약 $0.11",
+    "latest": "$1.68~$1.72, 투자수익 주당 약 $0.08로 축소(RealSense 대금용 자산 처분)",
+    "driver": "margin_m0",
+    "shift": 0.0,
+    "confidence": 0.8,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F11",
+    "kind": "신규",
+    "item": "반도체 시장(매출 약 10%→10% 초반)",
+    "label": "반도체 신제품 In-Sight 1750",
+    "prior": "반도체 연간 두 자릿수 성장으로 상향, AI 인프라 투자 주도",
+    "latest": "1740 호환 업그레이드형 ID 리더 출시로 장비사 채택 가속 기대, 업계 CAPEX 2027~28 강세 인용",
+    "driver": "growth_start",
+    "shift": 0.002,
+    "confidence": 0.3,
+    "source": "3Q 콜 11-05, 12-03 GS 콘퍼런스"
+   },
+   {
+    "id": "F12",
+    "kind": "부정",
+    "item": "데이터센터 공급망 매출",
+    "label": "데이터센터 수치 공시 소멸",
+    "prior": "매출의 한 자릿수 초반, 30% 이상 성장(2Q 첫 공개)",
+    "latest": "3Q 콜에서 재언급 없음, 12월엔 'AI 데이터센터 노출 합계 15% 이하'(반도체 포함, 다른 분모) — 비교 불가",
+    "driver": "growth_start",
+    "shift": 0.0,
+    "confidence": 0.3,
+    "source": "3Q 콜 11-05, 12-03 GS 콘퍼런스"
+   }
+  ]
+ },
+ "terms": {
+  "In-Sight": "Cognex 스마트 카메라 비전 시스템",
+  "VisionPro": "Cognex 비전 소프트웨어",
+  "DataMan": "Cognex 산업용 바코드 판독기",
+  "OneVision": "Cognex 클라우드 AI 비전 학습 플랫폼",
+  "RealSense": "로봇용 깊이 카메라 회사(2026-12 Cognex 인수)",
+  "QuickBuild": "그래픽 방식 비전 앱 작성 도구",
+  "ASCS": "고객 맞춤형 솔루션 매출",
+  "CP": "의료 실험실 자동화 채널 제휴 일회성 매출",
+  "AMR": "자율 이동 로봇",
+  "EMS": "전자제품 위탁생산",
+  "NCNR": "취소·반품 불가 주문",
+  "OBBBA": "2025년 7월 미국 세법",
+  "PRSU": "성과 조건부 RSU",
+  "RSU": "양도 제한 주식",
+  "ID": "식별(바코드·문자 판독)",
+  "I/O": "입출력",
+  "EBITDA": "이자·세금·감가상각 전 이익",
+  "FCF": "잉여현금흐름",
+  "SBC": "주식 보상 비용",
+  "SOTP": "사업부별 가치 합산",
+  "LD": "하원 로비 공개 보고서",
+  "2D": "평면 영상",
+  "3D": "입체 영상",
+  "GPU": "그래픽 처리 장치",
+  "CEO": "최고경영자",
+  "CFO": "최고재무책임자",
+  "COO": "최고운영책임자",
+  "CRO": "최고매출책임자",
+  "AI": "인공지능"
+ },
+ "names": [
+  "Cognex",
+  "CGNX",
+  "Moritex",
+  "RealSense",
+  "Intel",
+  "Keysight",
+  "KEYS",
+  "AMETEK",
+  "AME",
+  "Zebra",
+  "ZBRA",
+  "Rockwell",
+  "ROK",
+  "Teradyne",
+  "TER",
+  "Novanta",
+  "NOVT",
+  "MKS",
+  "MKSI",
+  "Teledyne",
+  "TDY",
+  "Apple",
+  "Goldman Sachs",
+  "GS",
+  "JPMorgan",
+  "BNP Paribas",
+  "UBS",
+  "Stephens",
+  "Barclays",
+  "Needham",
+  "TD Cowen",
+  "Citi",
+  "Baird",
+  "Evercore",
+  "KPMG",
+  "Grant Thornton",
+  "ABB",
+  "Zendesk",
+  "Matt Moschner",
+  "Dennis Fehr",
+  "Robert Willett",
+  "Sami Atiya",
+  "Chris Donato",
+  "Joerg Kuechen",
+  "Natick",
+  "Cork",
+  "Southborough",
+  "Singapore",
+  "Shenzhen",
+  "Bac Ninh",
+  "Cupertino",
+  "Nasdaq",
+  "II"
+ ],
+ "narrative": {
+  "as_of": "2026-12-14",
+  "stage": "확산",
+  "crowding": "보통",
+  "summary": "물류 자동화와 반도체·전자 검사 수요, 그리고 운영 모델 전환으로 마진이 2년 만에 20%에서 35%로 뛴 '머신비전 재가속' 이야기다. RealSense 인수로 휴머노이드·로봇의 '눈'이라는 피지컬 AI 이야기가 더해졌다. 반대 축은 단일 대형 고객 의존과 2027 증분 마진 둔화다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "의견 분포",
+      "Buy 16 · Hold 8(12/11, 24명)",
+      "매수 67%",
+      "12/11"
+     ],
+     [
+      "목표가 평균",
+      "$69.8(범위 $55~87)",
+      "현재가 대비 +49%",
+      "12/11"
+     ],
+     [
+      "추정 변화",
+      "FY27 EPS 평균 90일 $2.02 → $2.00(−1%)",
+      "보합",
+      "12/14"
+     ]
+    ],
+    "read": "셀사이드는 매수 우위이고 평균 목표가가 현재가보다 49% 높다. GS는 Buy $87"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "공매도",
+      "유통 주식 4.3%",
+      "낮다",
+      "12/11"
+     ]
+    ],
+    "read": "13F 증감은 Fiscal.ai 한도로 미확인"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "24시간·7일 언급 없음",
+      "관심 없음",
+      "12/14"
+     ]
+    ],
+    "read": "리테일 관심이 거의 없다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "RealSense 인수·피지컬 AI",
+      "",
+      "9~12월"
+     ]
+    ],
+    "read": "로봇 비전 인수로 소개된다"
+   }
+  },
+  "factors": [
+   {
+    "name": "운영 모델 전환·마진 재평가",
+    "thesis": "비용 구조 개편으로 마진이 구조적으로 올랐다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "조정 EBITDA율 3Q25 22% → 3Q26 35.5%, 9분기 연속 확대",
+    "status": "강화",
+    "falsifier": "2027 조정 EBITDA율 30% 미만",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000079/a10042026-xex991xq32026ear.htm"
+   },
+   {
+    "name": "물류·반도체 수요",
+    "thesis": "물류 자동화와 반도체·전자 검사가 성장을 끈다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "물류 11분기 연속 두 자릿수, 중화권 +35%(연초 이후)",
+    "status": "유지",
+    "falsifier": "물류 성장 정체",
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "name": "피지컬 AI(RealSense)",
+    "thesis": "휴머노이드·AMR의 깊이 카메라로 새 시장",
+    "inputs": "장기 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "RealSense 2026 매출 $80~90M(회사 추정), 인수가 약 $500M",
+    "status": "강화",
+    "falsifier": "RealSense 매출 성장 정체",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm"
+   },
+   {
+    "name": "반대 — 고객 집중·증분 마진 둔화",
+    "thesis": "단일 고객 15%, 2027 증분 전환율 93% → 60%",
+    "inputs": "멀티플",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "FY25 단일 고객 15%(FY24 10%)",
+    "status": "유지",
+    "falsifier": "고객 분산·2027 마진 확대",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000012/cgnx-20251231.htm"
+   }
+  ],
+  "lead": {
+   "summary": "Cognex는 공장·물류 자동화용 머신비전 카메라와 영상 판독 소프트웨어, 바코드 판독기를 만든다. 3Q26 매출 $313M(+13%, 일회성 제외 +19%), 조정 EBITDA율 35.5%, 조정 EPS $0.53이다. 차입이 없고 12월 RealSense를 약 $500M 현금으로 인수했다",
+   "value_story": "기업가치는 마진 재평가가 구조적인지와 물류·반도체·로봇 수요가 두 자릿수 성장을 이어가는지가 정한다. Fwd P/E 약 25배로 동종 8곳 중앙값 23.6배와 비슷하다",
+   "premium": {
+    "multiple": "Fwd P/E 약 25배, 동종 중앙값 23.6배보다 약 6% 높다",
+    "eps": "FY27 EPS 컨센서스 평균 90일 사이 $2.02 → $2.00(보합)"
+   },
+   "why_excited": "2025-04-08 종가 저점 $23.27에서 마진 재평가와 실적 연속 상회로 2026-06-30 종가 고점 $72.42까지 세 배 넘게 올랐다. 3Q 실적 전후(11/3 종가 $58.11 → 11/5 $47.50, −18%) 2027 마진 둔화 우려로 내려왔고 12/11 종가 $46.76은 고점 대비 −35%다(TradingView 일봉)",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "머신비전 시스템·센서(In-Sight·VisionPro)",
+     "what": "스마트 카메라와 규칙 기반·딥러닝 영상 판독 소프트웨어",
+     "use": "전자·반도체·자동차 조립 검사, 로봇 유도",
+     "money": "기기 판매·소프트웨어 라이선스",
+     "rev_share": 0.51,
+     "rev_share_prev": 0.504,
+     "mix_basis": "제품군 매출 미공시 — 표준 제품·서비스 85%(3Q) 중 비전 시스템 약 60%로 추정",
+     "name_en": "Machine vision systems and sensors",
+     "what_en": "Smart industrial camera with an integrated processor, lens and ring light, mounted above a conveyor to inspect parts"
+    },
+    {
+     "kind": "제품",
+     "name": "바코드 판독기(DataMan)",
+     "what": "고정형·핸드헬드 영상 바코드 판독기·검증기",
+     "use": "물류 센터·전자상거래 분류, 부품 추적",
+     "money": "기기 판매",
+     "rev_share": 0.34,
+     "rev_share_prev": 0.336,
+     "mix_basis": "제품군 매출 미공시 — 표준 제품·서비스 중 약 40%로 추정",
+     "name_en": "Industrial image-based barcode readers",
+     "what_en": "Compact fixed-mount barcode reader with a lens window and LED illumination, scanning packages on a logistics conveyor"
+    },
+    {
+     "kind": "서비스",
+     "name": "고객 맞춤형 솔루션(ASCS)",
+     "what": "대형 고객 프로젝트형 시스템",
+     "use": "소비자 전자·물류 대형 프로젝트(추정)",
+     "money": "프로젝트 판매",
+     "rev_share": 0.15,
+     "rev_share_prev": 0.16,
+     "mix_basis": "3Q26 ASCS 매출 $47.0M(10-Q)",
+     "name_en": "Application-specific customer solutions",
+     "what_en": "Custom multi-camera inspection station built for a large manufacturing line"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "운영 모델 전환으로 조정 영업비용 −7%, 마진 20% → 35%",
+     "evidence": "3Q 보도자료",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "영업비용 재증가"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "조정 총마진 71.3%(+360bp), 가격 인상이 메모리 원가를 상쇄",
+     "evidence": "3Q 콜",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "총마진 70% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "OneVision 클라우드 AI 학습, In-Sight 1750, RealSense 깊이 카메라",
+     "evidence": "10-K·8-K",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "오픈소스 AI 비전 대체"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "단기 주기 사업 — 공장 자동화 가시성 약 3개월, 물류 6개월 미만",
+     "evidence": "3Q 콜",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "가시성 단축",
+     "lead_time": {
+      "now": 3,
+      "prior": 3,
+      "prior_when": "2026-08",
+      "peers": [
+       {
+        "name": "Zebra(주문→출하)",
+        "value": "미확인"
+       },
+       {
+        "name": "Keysight(주문→출하)",
+        "value": "미확인"
+       }
+      ],
+      "unit": "개월",
+      "basis": "수주 가시성(3Q 콜)"
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "RealSense 약 $500M 현금 인수(12/2 종결), 일본 무역 사업 매각",
+     "evidence": "8-K·10-Q",
+     "drives": "both",
+     "status": "진행",
+     "falsifier": "통합 비용 초과"
+    },
+    {
+     "lens": "재정정책",
+     "change": "해당 없음(정부 매출 미미) — 관세·미중 무역이 위험 요인",
+     "evidence": "10-K",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "대중 관세 인상"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "제조·물류 고객의 자동화 설비투자(CAPEX)",
+     "evidence": "10-K",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "물류 CAPEX 축소",
+     "budgets": [
+      {
+       "business": "공장 자동화(전자·반도체·자동차)",
+       "budget": "CAPEX",
+       "line": "생산 라인 검사 장비",
+       "share": 0.6,
+       "driver": "신규 라인·AI 칩 증설",
+       "evidence": "4대 시장 85%(10-K)"
+      },
+      {
+       "business": "물류",
+       "budget": "CAPEX",
+       "line": "물류 센터 자동화",
+       "share": 0.3,
+       "driver": "전자상거래·인건비",
+       "evidence": "3Q 콜 물류 11분기 두 자릿수"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(정부 매출이 미미하다)",
+     "evidence": "10-K",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "해당 의결 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "관세·미중 수출 규제가 위험 요인 — 인도네시아·말레이시아 위탁생산",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000012/cgnx-20251231.htm",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "동남아 관세 인상",
+     "house": {
+      "level": 1,
+      "why": "행정부 결정"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(회사를 직접 겨냥한 법안 의결을 찾지 못했다. 하원 로비 공개 상위 표본에 없음)",
+     "evidence": "하원 LD",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "AI 규제 법안"
+    }
+   }
+  }
+ },
+ "moat": {
+  "summary": "해자는 40년 넘게 쌓은 비전 알고리즘·설치 기반과 3만 곳 넘는 고객 채널이다. 다만 오픈소스 AI 도구와 고객 자체 개발이 위협이다",
+  "items": [
+   {
+    "kind": "비전 알고리즘·특허",
+    "verdict": "강함",
+    "claim": "규칙 기반+딥러닝 비전 도구 특허 포트폴리오",
+    "evidence": "10-K",
+    "quant": "총마진 71%",
+    "falsifier": "총마진 하락"
+   },
+   {
+    "kind": "설치 기반·채널",
+    "verdict": "보통",
+    "claim": "3만 곳 넘는 고객과 시스템 통합사 채널",
+    "evidence": "회사 소개",
+    "quant": "신규 고객 연초 이후 약 4,500곳(2Q 콜)",
+    "falsifier": "점유율 하락"
+   },
+   {
+    "kind": "순현금 재무",
+    "verdict": "보통",
+    "claim": "차입 없이 인수·자사주 여력",
+    "evidence": "10-Q",
+    "quant": "인수 후 순현금 약 $0.35B(계산)",
+    "falsifier": "차입 인수"
+   }
+  ]
+ },
+ "multiple_view": {
+  "adj": 0,
+  "why": "조정 없음 — 피지컬 AI 프리미엄과 고객 집중 할인이 상쇄된다"
+ },
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "customers": {
+  "as_of": "2025-12-31",
+  "period": "FY2025",
+  "summary": "단일 고객이 FY25 매출의 15%(FY24 10%)다(10-K, 이름 미공시 — 소비자 전자 대형 고객으로 추정). 나머지는 3만 곳 넘게 분산돼 있다",
+  "items": [
+   {
+    "name": "단일 대형 고객(이름 미공시, 소비자 전자 추정)",
+    "alias": "10-K 'one customer'",
+    "share": 0.15,
+    "prior": 0.1,
+    "basis": "공시",
+    "buys": "비전 시스템·맞춤형 솔루션",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000012/cgnx-20251231.htm",
+    "why": "FY25 10-K 고객 집중 공시 — 이름은 추정하지 않는다"
+   },
+   {
+    "name": "나머지 고객(3만 곳 이상)",
+    "alias": "회사 소개",
+    "share": 0.85,
+    "prior": 0.9,
+    "basis": "공시",
+    "buys": "표준 제품",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000012/cgnx-20251231.htm",
+    "why": "단일 고객 외 나머지(계산)"
+   }
+  ]
+ },
+ "pipeline": {
+  "none": "공식 수주잔고를 공시하지 않는다 — 단기 주기(공장 3개월·물류 6개월 미만 가시성) 사업"
+ },
+ "margin": {
+  "as_of": "2026-10-04",
+  "basis": "GAAP",
+  "summary": "3Q26 GAAP 매출원가는 매출의 29.2%로 1년 전 32.4%보다 낮다. 판관비 27.8%(1년 전 34.1%), 연구개발 10.8%로 운영 모델 전환 효과가 크다",
+  "periods": [
+   {
+    "period": "3Q25",
+    "rev": 0.27689199999999997,
+    "cogs": 0.089602,
+    "rd": 0.035081,
+    "sga": 0.094444,
+    "other": -0.0
+   },
+   {
+    "period": "3Q26",
+    "rev": 0.313387,
+    "cogs": 0.091644,
+    "rd": 0.033897,
+    "sga": 0.087024,
+    "other": 0.0
+   }
+  ],
+  "costs": [
+   {
+    "name": "부품(이미지 센서·메모리·광학)",
+    "stage": "매출원가",
+    "pct_rev": 0.18,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "메모리 가격·센서 단가",
+    "basis": "추정",
+    "source": "3Q 콜(메모리 원가 역풍)",
+    "input": "memory"
+   },
+   {
+    "name": "위탁생산·물류·보증",
+    "stage": "매출원가",
+    "pct_rev": 0.1124,
+    "prior_pct": "미확인",
+    "fixed": 0.4,
+    "driver": "생산량",
+    "basis": "추정",
+    "source": "10-K(인도네시아 위탁생산)"
+   },
+   {
+    "name": "연구개발",
+    "stage": "연구개발",
+    "pct_rev": 0.1082,
+    "prior_pct": 0.1267,
+    "fixed": 0.8,
+    "driver": "엔지니어 인건비",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000079/a10042026-xex991xq32026ear.htm"
+   },
+   {
+    "name": "판매·일반관리",
+    "stage": "판관비",
+    "pct_rev": 0.2777,
+    "prior_pct": 0.3411,
+    "fixed": 0.7,
+    "driver": "영업 인력·채널",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000079/a10042026-xex991xq32026ear.htm"
+   }
+  ],
+  "products": [
+   {
+    "name": "머신비전 시스템·센서(In-Sight·VisionPro)",
+    "rev_share": 0.51,
+    "rev_share_basis": "추정",
+    "gpm": 0.72,
+    "gpm_basis": "제품군 총이익률 미공시 — 전사 GAAP 70.8%·조정 71.3%로 추정",
+    "bom": [
+     {
+      "item": "이미지 센서",
+      "share": [
+       0.25,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "10-K(단일 공급원 부품)",
+      "pass_through": "미확인",
+      "why": "카메라 핵심 부품"
+     },
+     {
+      "item": "메모리·프로세서",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "3Q 콜(메모리 원가 역풍)",
+      "pass_through": "미확인",
+      "why": "엣지 AI 추론",
+      "input": "memory"
+     },
+     {
+      "item": "광학(렌즈·조명, Moritex)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "10-K(선전·박닌 광학 공장)",
+      "pass_through": "미확인",
+      "why": "자체 광학 부품",
+      "input": "optical_lens"
+     }
+    ]
+   },
+   {
+    "name": "바코드 판독기(DataMan)",
+    "rev_share": 0.34,
+    "rev_share_basis": "추정",
+    "gpm": 0.68,
+    "gpm_basis": "미공시 — 전사 총마진으로 추정",
+    "bom": [
+     {
+      "item": "이미지 센서",
+      "share": [
+       0.25,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "10-K",
+      "pass_through": "미확인",
+      "why": "판독 핵심"
+     },
+     {
+      "item": "프로세서·메모리",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K",
+      "pass_through": "미확인",
+      "why": "디코딩"
+     },
+     {
+      "item": "하우징·광학",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K",
+      "pass_through": "미확인",
+      "why": "산업용 외장",
+      "input": "optical_lens"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-10-04",
+  "summary": "생산은 인도네시아·말레이시아 위탁생산사에 맡기고 상당 부분이 인도네시아 1개 업체다. 일부 부품은 단일 공급원이고 3Q에 메모리 원가가 올랐다",
+  "links": [
+   {
+    "item": "위탁생산(EMS)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "인도네시아 주 위탁생산사(이름 미공시)",
+      "role": "완제품 조립",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000012/cgnx-20251231.htm"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "균형",
+    "capacity_basis": "10-K: 종료 통지 기간·최종 구매권 확보. 2022-06 인도네시아 공장 화재 이력",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 9,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "인도네시아·말레이시아",
+    "secured": "장기계약",
+    "why": "단일 업체 의존",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000012/cgnx-20251231.htm"
+   },
+   {
+    "item": "메모리·단일 공급원 부품",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "메모리·센서",
+      "status": "회사 발표",
+      "source": "3Q26 콜(2026-11-05)"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "3Q 콜: 메모리 원가 역풍을 가격 인상으로 상쇄",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 6,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "아시아(추정)",
+    "secured": "복수구매",
+    "why": "AI 증설로 메모리 가격 상승",
+    "relief": "미확인",
+    "source": "3Q26 콜(2026-11-05)",
+    "input": "memory"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2025-12-31",
+  "unit": "회사는 생산 캐파를 공시하지 않는다 — 위탁생산",
+  "summary": "완제품은 위탁생산, 자체 공장은 광학 부품(선전 자가 16.2만 sqft·박닌 임차 2.2만 sqft)뿐이다. 물류센터는 코크·사우스버러·싱가포르. CAPEX는 매출의 1% 미만(TTM $9.5M)",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "위탁생산 — 캐파 공시 없음",
+   "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000012/cgnx-20251231.htm"
+  },
+  "plans": [
+   {
+    "name": "RealSense 통합",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "2026-12",
+    "capex": 0.5,
+    "blocker": "통합·리텐션",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2025",
+    "capex": 0.0087,
+    "rev": 0.9944,
+    "kind": "실적"
+   },
+   {
+    "period": "TTM 3Q26",
+    "capex": 0.0095,
+    "rev": 1.1254,
+    "kind": "실적"
+   }
+  ],
+  "facilities": {
+   "count": 6,
+   "count_basis": "10-K Item 2 — 본사·물류센터 3곳·광학 부품 공장 2곳(완제품은 위탁생산)",
+   "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000012/cgnx-20251231.htm",
+   "items": [
+    {
+     "name": "본사",
+     "location": "미국 매사추세츠 Natick",
+     "owned": "소유",
+     "use": "본사·연구개발",
+     "capacity": "미확인",
+     "capacity_basis": "사무·연구 시설",
+     "status": "가동"
+    },
+    {
+     "name": "유럽 물류센터",
+     "location": "아일랜드 Cork",
+     "owned": "소유",
+     "use": "유럽 물류",
+     "capacity": "미확인",
+     "capacity_basis": "물류 시설",
+     "status": "가동"
+    },
+    {
+     "name": "미주 물류센터",
+     "location": "미국 매사추세츠 Southborough",
+     "owned": "임차",
+     "use": "미주 물류",
+     "capacity": "미확인",
+     "capacity_basis": "물류 시설",
+     "status": "가동"
+    },
+    {
+     "name": "아시아 물류센터",
+     "location": "싱가포르",
+     "owned": "임차",
+     "use": "아시아 물류",
+     "capacity": "미확인",
+     "capacity_basis": "물류 시설",
+     "status": "가동"
+    },
+    {
+     "name": "광학 부품 공장",
+     "location": "중국 Shenzhen",
+     "owned": "소유",
+     "use": "렌즈·조명(Moritex)",
+     "capacity": "미확인",
+     "capacity_basis": "생산량 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "광학 부품 공장",
+     "location": "베트남 Bac Ninh",
+     "owned": "임차",
+     "use": "광학 부품",
+     "capacity": "미확인",
+     "capacity_basis": "생산량 미공시",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "완제품을 위탁생산하고 자체 공장은 광학 부품 2곳뿐이라 위성으로 볼 증설 부지가 없다"
+ },
+ "pq": {
+  "none": "출하량·평균 단가를 공시하지 않는다"
+ },
+ "sync": {
+  "none": "매출이 고객 소재지 기준이고 생산은 인도네시아·말레이시아 위탁이라 한 나라 무역 지표와 맞지 않는다"
+ },
+ "recurring": {
+  "none": "서비스 매출이 10% 미만이고 반복 계약 매출 비중을 공시하지 않는다"
+ },
+ "midterm": {
+  "sub": "instruments",
+  "etf": "NASDAQ:BOTZ",
+  "why": "공장·물류 자동화 — 관세·미중 무역 노출(해외 매출 67%)"
+ },
+ "ma": {
+  "deals": [
+   {
+    "target": "RealSense",
+    "closed": "2026-12-01",
+    "price": 0.5,
+    "target_rev": 0.085,
+    "target_ebitda": 0.0,
+    "target_ni": 0.0,
+    "premium": 0.0,
+    "financing": {
+     "cash": 0.5,
+     "debt": 0.0,
+     "rate": 0.0,
+     "new_shares": 0.0
+    },
+    "synergies": [
+     {
+      "type": "매출",
+      "name": "로봇 비전 교차 판매",
+      "run_rate": 0.0,
+      "full_year": 2028,
+      "prob": 0.5,
+      "margin": 0.3,
+      "mechanism": "Cognex 채널로 RealSense 깊이 카메라 판매(금액 미공시)",
+      "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm"
+     }
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm",
+    "note": "종결 완료(12/1). target_rev = 2026 매출 $80~90M(회사 추정) 중간값. EBITDA·시너지 금액 미공시라 0. 3년 현금 리텐션 $56.5~69M·RSU 약 $50M"
+   }
+  ],
+  "acquirer": {
+   "eps": 2.0,
+   "shares": 0.171,
+   "tax": 0.18,
+   "year0": 2027
+  }
+ },
+ "leaders": {
+  "as_of": "2026-12-14",
+  "summary": "2025년 6월 Matt Moschner가 CEO가 돼 운영 모델 전환을 이끌었다. 2026년 이사회에 전 ABB 로보틱스 사장 Sami Atiya가 합류했다",
+  "people": [
+   {
+    "name": "Matt Moschner",
+    "role": "사장·CEO",
+    "since": "2025",
+    "profile": "운영 모델 전환·마진 재평가",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000012/cgnx-20251231.htm"
+   },
+   {
+    "name": "Sami Atiya",
+    "role": "이사(전 ABB 로보틱스 사장)",
+    "since": "2026-03",
+    "profile": "로봇 산업 경험",
+    "business": "ABB",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000018/cgnx-20260211.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "로봇 산업 이사 영입·RealSense 인수",
+    "strength": 3,
+    "exposure": "미확인",
+    "basis": "회사 발표",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm"
+   }
+  ]
+ },
+ "social": {
+  "as_of": "2026-12-14",
+  "summary": "리테일 언급이 없다(Quantral null). 셀사이드는 매수 우위다",
+  "narratives": [
+   {
+    "channel": "셀사이드",
+    "theme": "마진 재평가 구조적",
+    "expectation": "상향",
+    "vs_fact": "확인 — 9분기 연속 마진 확대",
+    "share": 0.6
+   },
+   {
+    "channel": "셀사이드",
+    "theme": "2027 증분 마진 둔화",
+    "expectation": "하향",
+    "vs_fact": "확인 — 회사 2027 증분 전환율 약 60%",
+    "share": 0.4
+   }
+  ],
+  "turn": "6/30 종가 고점 $72.42 뒤 횡보, 11월 3Q 실적 전후 2027 마진 둔화 우려로 하락",
+  "views": [
+   {
+    "side": "강세",
+    "claim": "마진 개선 대부분이 구조적이고 사이클이 2028년까지 간다",
+    "basis": "GS 노트 요지",
+    "source": "GS",
+    "date": "2026-12-03",
+    "check": "확인"
+   },
+   {
+    "side": "약세",
+    "claim": "2027 총마진 정체·물류 정체 위험",
+    "basis": "콘퍼런스",
+    "source": "GS 노트 요지",
+    "date": "2026-12-03",
+    "check": "확인"
+   }
+  ],
+  "few": true
+ },
+ "events": [
+  {
+   "date": "2025-06-27",
+   "tag": "CEO 교체(Moschner)",
+   "kind": "company"
+  },
+  {
+   "date": "2026-08-05",
+   "tag": "2Q26 실적(가이던스 상향)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-09-22",
+   "tag": "RealSense 인수 발표",
+   "kind": "ma"
+  },
+  {
+   "date": "2026-11-04",
+   "tag": "3Q26 실적(가이던스 상향)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-12-01",
+   "tag": "RealSense 종결",
+   "kind": "ma"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-11",
+   "kind": "실적",
+   "tag": "4Q25 실적",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-06",
+   "kind": "실적",
+   "tag": "1Q26 실적",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-08-05",
+   "kind": "실적",
+   "tag": "2Q26 실적",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-04",
+   "kind": "실적",
+   "tag": "3Q26 실적",
+   "q": "3Q26",
+   "session": "after"
+  }
+ ],
+ "guru": {
+  "horizon_years": 5,
+  "target_multiple": 2,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "매출 경로가 연 10%대라 5년 2배(연 15%)에 못 미친다 — 로봇 비전이 붙어야 가능",
+    "evidence": "3Q 실적 보도자료 https://www.sec.gov/Archives/edgar/data/851205/000085120526000079/a10042026-xex991xq32026ear.htm"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM GAAP 영업이익 $281M ÷ 투하자본 약 $0.88B(현금 제외) ≈ 32%",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/851205/000085120526000082/cgnx-20261004.htm"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "FCF $286M(TTM)를 RealSense 인수·자사주·배당에 썼다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/851205/000085120526000082/cgnx-20261004.htm"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "새 CEO가 2년 만에 마진을 20% → 35%로 올렸다",
+    "evidence": "8-K https://www.sec.gov/Archives/edgar/data/851205/000085120526000018/cgnx-20260211.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "가이던스 2분기 연속 상향, 마진 9분기 연속 확대",
+    "evidence": "3Q 실적 보도자료 https://www.sec.gov/Archives/edgar/data/851205/000085120526000079/a10042026-xex991xq32026ear.htm"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "Fwd P/E 약 25배로 동종 중앙값 23.6배와 비슷 — 싸지 않다",
+    "evidence": "knowledge/models/companies/us-cgnx/datapack.json peers"
+   }
+  },
+  "dissent": {
+   "view": "runway",
+   "why": "RealSense·피지컬 AI가 성장 경로를 바꿀 수 있다"
+  },
+  "hold": {
+   "kpis": [
+    "조정 EBITDA율",
+    "물류 성장률",
+    "단일 고객 비중"
+   ],
+   "rule": "가격만 빠지고 지표가 살아 있으면 판단을 유지한다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "마진은 구조적으로 올랐다",
+    "claim": "조정 EBITDA율 22% → 35.5%(1년)",
+    "evidence": "3Q 보도자료",
+    "variant": "시장은 2027 둔화를 본다",
+    "proof": "2027 마진",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000079/a10042026-xex991xq32026ear.htm"
+   },
+   {
+    "title": "2027은 증분 마진이 낮다",
+    "claim": "증분 전환율 93% → 약 60%",
+    "evidence": "3Q 콜·콘퍼런스",
+    "variant": "가격 인상 지속 여부",
+    "proof": "1Q27 총마진",
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "title": "로봇의 눈",
+    "claim": "RealSense 약 $500M 인수",
+    "evidence": "8-K",
+    "variant": "피지컬 AI 프리미엄",
+    "proof": "RealSense 성장",
+    "source": "https://www.sec.gov/Archives/edgar/data/851205/000085120526000092/a12126-8kxexhibit991.htm"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-08-05",
+    "status": "완료",
+    "kind": "생성",
+    "event": "2Q 가이던스 상향",
+    "reaction": "급등",
+    "check": "완료"
+   },
+   {
+    "date": "2026-11-04",
+    "status": "완료",
+    "kind": "생성",
+    "event": "3Q 상향·2027 둔화 우려",
+    "reaction": "하락",
+    "check": "완료"
+   },
+   {
+    "date": "2027-02-10",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·1Q27 가이던스(예상)",
+    "reaction": "미정",
+    "check": "RealSense·총마진"
+   },
+   {
+    "date": "2027-05-05",
+    "status": "예정",
+    "kind": "확인",
+    "event": "1Q27 실적(예상)",
+    "reaction": "미정",
+    "check": "물류 성장"
+   }
+  ],
+  "trade": {
+   "watch": "52주 저점 $34.60·12월 저점 $44",
+   "confirm": "1Q27 가이던스 마진 30% 이상",
+   "invalid": "물류 역성장",
+   "trim": "목표주가 근처",
+   "style": "실적일 변동 ±15%"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "구조적 마진 재평가·피지컬 AI",
+    "evidence": [
+     "마진 35.5%",
+     "RealSense"
+    ],
+    "falsifier": "2027 마진 30% 미만"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "가이던스 연속 상향·순현금",
+    "evidence": [
+     "2분기 연속 상향"
+    ],
+    "falsifier": "가이던스 하향"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "좋지만 동종과 비슷한 배수",
+    "evidence": [
+     "Fwd P/E 25배 vs 23.6배"
+    ],
+    "falsifier": "EPS 상향"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "2027 증분 마진 둔화·물류 정체",
+    "evidence": [
+     "증분 전환율 60%"
+    ],
+    "falsifier": "물류 두 자릿수 지속"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "단일 고객 15% 의존",
+    "evidence": [
+     "FY25 15%"
+    ],
+    "falsifier": "고객 분산"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "마진이 1년에 13%p 올랐다"
+     },
+     {
+      "seat": "Buy",
+      "text": "가이던스를 두 번 올렸다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "25배는 동종과 비슷하다"
+     },
+     {
+      "seat": "Sell",
+      "text": "2027 증분 마진이 낮아진다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "한 고객이 15%다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "FY27 EPS 추정은 90일 동안 오르지 않았다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "증분 60%도 높은 수준이다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "투자수익 감소가 EPS 상향을 갉아먹었다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "대형 고객 매출채권은 10% 미만이다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Neutral",
+      "text": "구매처 이동이 지역 매출을 왜곡한다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "RealSense는 마진을 희석한다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "로봇 비전은 동종에 없는 축이다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "순현금은 인수로 절반 아래가 됐다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "물류는 11분기 연속 두 자릿수다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "메모리 원가가 오른다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "유지하되 확인 사건을 본다",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "유지",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Neutral",
+      "text": "유지",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Sell",
+      "text": "마진 확인 전 중립",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "고객 집중은 남는다",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "마진 재평가와 상향 흐름이 살아남았고 배수 반박은 크지 않다",
+   "dissent": "Strong Sell 자리는 고객 집중으로 Sell을 지켰다"
+  }
+ },
+ "unknown_hunt": [
+  {
+   "item": "제품군·최종시장별 매출",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "동종 Fwd 2Y·3Y·선행 EV/EBITDA",
+   "tried": [
+    "Fiscal.ai(주간 한도)",
+    "Finnhub·FMP",
+    "Easyconomics 개요"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "13F 기관 증감",
+   "tried": [
+    "Fiscal.ai holders(한도)",
+    "Easyconomics 개요",
+    "SEC 13G 목록"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "위탁생산 캐파",
+   "tried": [
+    "10-K",
+    "콜",
+    "콘퍼런스"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "RealSense EBITDA·시너지",
+   "tried": [
+    "8-K",
+    "콜",
+    "콘퍼런스"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "경영진 정치·학연·사회 연결",
+   "tried": [
+    "10-K",
+    "위임장 요약",
+    "8-K"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "대형 고객 이름",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "부품 리드타임·공급사 몫",
+   "tried": [
+    "10-K",
+    "콜",
+    "콘퍼런스"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "가동률",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "기타",
+   "tried": [
+    "10-Q",
+    "보도자료",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "제품군·최종시장별 매출",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "동종 Fwd 2Y·3Y·선행 EV/EBITDA",
+   "tried": [
+    "Fiscal.ai(주간 한도)",
+    "Finnhub·FMP",
+    "Easyconomics 개요"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "13F 기관 증감",
+   "tried": [
+    "Fiscal.ai holders(한도)",
+    "Easyconomics 개요",
+    "SEC 13G 목록"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "위탁생산 캐파",
+   "tried": [
+    "10-K",
+    "콜",
+    "콘퍼런스"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "RealSense EBITDA·시너지",
+   "tried": [
+    "8-K",
+    "콜",
+    "콘퍼런스"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "경영진 정치·학연·사회 연결",
+   "tried": [
+    "10-K",
+    "위임장 요약",
+    "8-K"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "대형 고객 이름",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "부품 리드타임·공급사 몫",
+   "tried": [
+    "10-K",
+    "콜",
+    "콘퍼런스"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "가동률",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "기타",
+   "tried": [
+    "10-Q",
+    "보도자료",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "제품군·최종시장별 매출",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "동종 Fwd 2Y·3Y·선행 EV/EBITDA",
+   "tried": [
+    "Fiscal.ai(주간 한도)",
+    "Finnhub·FMP",
+    "Easyconomics 개요"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "13F 기관 증감",
+   "tried": [
+    "Fiscal.ai holders(한도)",
+    "Easyconomics 개요",
+    "SEC 13G 목록"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "위탁생산 캐파",
+   "tried": [
+    "10-K",
+    "콜",
+    "콘퍼런스"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "RealSense EBITDA·시너지",
+   "tried": [
+    "8-K",
+    "콜",
+    "콘퍼런스"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "경영진 정치·학연·사회 연결",
+   "tried": [
+    "10-K",
+    "위임장 요약",
+    "8-K"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "대형 고객 이름",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "부품 리드타임·공급사 몫",
+   "tried": [
+    "10-K",
+    "콜",
+    "콘퍼런스"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "가동률",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "기타",
+   "tried": [
+    "10-Q",
+    "보도자료",
+    "콜"
+   ],
+   "found": "없음"
+  }
+ ],
+ "quarters_hist": {
+  "source": "SEC 실적 보도자료(분기, EX-99.1) — Fiscal.ai 주간 한도로 SEC 원문",
+  "key": "NASDAQ_CGNX",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2024-12-31",
+    "rev": 229684000.0,
+    "cogs": 71825000.0,
+    "gp": 157858999.99999997,
+    "sga": 94481000.0,
+    "rd": 32537999.999999996,
+    "da": 7859000.0,
+    "other": -0.0,
+    "op": 30840000.0
+   },
+   {
+    "period": "2025-03-30",
+    "rev": 216036000.0,
+    "cogs": 71713000.0,
+    "gp": 144323000.0,
+    "sga": 83504000.0,
+    "rd": 34727000.0,
+    "da": 7934000.0,
+    "other": 0.0,
+    "op": 26092000.0
+   },
+   {
+    "period": "2025-06-29",
+    "rev": 249093000.0,
+    "cogs": 81217000.0,
+    "gp": 167875999.99999997,
+    "sga": 91341000.0,
+    "rd": 33101999.999999996,
+    "da": 7999000.0,
+    "other": -0.0,
+    "op": 43433000.0
+   },
+   {
+    "period": "2025-09-28",
+    "rev": 276892000.0,
+    "cogs": 89602000.0,
+    "gp": 187290000.0,
+    "sga": 94444000.0,
+    "rd": 35081000.0,
+    "da": 7533000.0,
+    "other": -0.0,
+    "op": 57765000.0
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 252338000.0,
+    "cogs": 86434000.0,
+    "gp": 165904000.0,
+    "sga": 94568000.0,
+    "rd": 36060000.0,
+    "da": 7327000.0,
+    "other": -0.0,
+    "op": 35276000.0
+   },
+   {
+    "period": "2026-04-05",
+    "rev": 268437000.0,
+    "cogs": 77498000.0,
+    "gp": 190939000.00000003,
+    "sga": 94041000.0,
+    "rd": 37025000.0,
+    "da": 7235000.0,
+    "other": 0.0,
+    "op": 59873000.0
+   },
+   {
+    "period": "2026-07-05",
+    "rev": 291263000.0,
+    "cogs": 85490000.0,
+    "gp": 205772999.99999997,
+    "sga": 87865000.0,
+    "rd": 32391000.0,
+    "da": 6880000.0,
+    "other": -0.0,
+    "op": 85517000.0
+   },
+   {
+    "period": "2026-10-04",
+    "rev": 313387000.0,
+    "cogs": 91644000.0,
+    "gp": 221743000.0,
+    "sga": 87024000.0,
+    "rd": 33897000.0,
+    "da": 6820000.0,
+    "other": 0.0,
+    "op": 100822000.0
+   }
+  ]
+ },
+ "overrides": {
+  "margin_base": {
+   "target": 0.3,
+   "lr": 0.27
+  },
+  "why": "규칙의 장기 이익률 15%는 사업 구조와 맞지 않는다 — 조정 영업이익률이 TTM 28%, 3Q 34%(보도자료)이고 총마진 71%. 2년차 30%(2027 증분 마진 둔화·RealSense 희석 반영)에서 장기 27%로 둔다(경쟁·오픈소스 AI 위험 반영, 추정)"
+ },
+ "assets": {
+  "as_of": "4Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-12-31",
+   "2024-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     226.015,
+     225.509
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   140.0,
+   127.064
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     386.279,
+     384.937
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     127.716,
+     127.304
+    ],
+    "accum": [
+     46.616,
+     36.62
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 20.289,
+    "amort": 10.504
+   },
+   {
+    "year": 2024,
+    "dep": 21.271,
+    "amort": 11.418
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-29",
+    "da": 5.432,
+    "ppe_net": 103.177,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 5.367,
+    "ppe_net": 98.445,
+    "ppe_gross": 225.509
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-30",
+    "da": 5.306,
+    "ppe_net": 95.979,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-29",
+    "da": 5.321,
+    "ppe_net": 93.428,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-28",
+    "da": 4.894,
+    "ppe_net": 89.868,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 4.768,
+    "ppe_net": 86.015,
+    "ppe_gross": 226.015
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-04-05",
+    "da": 4.703,
+    "ppe_net": 84.291,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-07-05",
+    "da": 4.591,
+    "ppe_net": 81.452,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q26",
+    "end": "2026-10-04",
+    "da": 4.543,
+    "ppe_net": 79.72,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 4Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    1125.425,
+    971.705
+   ],
+   "ebit": [
+    281.488,
+    158.13
+   ],
+   "acq_amort": [
+    10.504,
+    11.418
+   ],
+   "tax_rate": 0.18,
+   "lease_liab": [
+    70.362,
+    78.925,
+    77.181
+   ],
+   "lease_rate": 0.059,
+   "impairment_cum": 0.0,
+   "capital": {
+    "nwc": [
+     237.603,
+     197.789,
+     245.383
+    ],
+    "ppe": [
+     79.72,
+     89.868,
+     103.177
+    ],
+    "rou": [
+     66.153,
+     74.182,
+     72.433
+    ],
+    "goodwill": [
+     386.105,
+     392.084,
+     391.673
+    ],
+    "intangibles": [
+     63.295,
+     86.751,
+     102.55
+    ],
+    "other": [
+     2.471,
+     5.169,
+     5.589
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-12-31",
+    "rev": 239.433,
+    "ebit": 54.337,
+    "cogs": 69.869,
+    "capex": 4.062,
+    "da": 4.171,
+    "amort": 0.806,
+    "bal": {
+     "ar": 125.417,
+     "inv": 122.48,
+     "prepaid": 67.49,
+     "ap": 27.103,
+     "accrued": 93.235,
+     "deferred_rev": 40.787,
+     "ppe": 79.714,
+     "rou": 37.682,
+     "goodwill": 242.63,
+     "intangibles": 12.414,
+     "other": 4.738
+    },
+    "lease": 39.752
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-04-02",
+    "rev": 201.124,
+    "ebit": 22.161,
+    "cogs": 57.384,
+    "capex": 5.507,
+    "da": 3.986,
+    "amort": 0.942,
+    "bal": {
+     "ar": 144.154,
+     "inv": 127.147,
+     "prepaid": 67.634,
+     "ap": 26.939,
+     "accrued": 83.527,
+     "deferred_rev": 57.805,
+     "ppe": 81.274,
+     "rou": 37.769,
+     "goodwill": 242.041,
+     "intangibles": 11.472,
+     "other": 6.281
+    },
+    "lease": 39.566
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-07-02",
+    "rev": 242.512,
+    "ebit": 65.175,
+    "cogs": 62.829,
+    "capex": 4.7,
+    "da": 4.191,
+    "amort": 0.743,
+    "bal": {
+     "ar": 147.864,
+     "inv": 126.226,
+     "prepaid": 73.09,
+     "ap": 26.109,
+     "accrued": 83.605,
+     "deferred_rev": 43.439,
+     "ppe": 81.638,
+     "rou": 68.594,
+     "goodwill": 241.582,
+     "intangibles": 10.729,
+     "other": 6.035
+    },
+    "lease": 70.04
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-10-01",
+    "rev": 197.241,
+    "ebit": 30.637,
+    "cogs": 54.467,
+    "capex": 5.855,
+    "da": 4.38,
+    "amort": 0.743,
+    "bal": {
+     "ar": 130.542,
+     "inv": 133.866,
+     "prepaid": 68.347,
+     "ap": 23.053,
+     "accrued": 79.121,
+     "deferred_rev": 40.246,
+     "ppe": 82.965,
+     "rou": 66.76,
+     "goodwill": 241.042,
+     "intangibles": 9.986,
+     "other": 6.151
+    },
+    "lease": 68.432
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-31",
+    "rev": 196.67,
+    "ebit": 12.729,
+    "cogs": 61.626,
+    "capex": 7.015,
+    "da": 4.713,
+    "amort": 2.182,
+    "bal": {
+     "ar": 114.164,
+     "inv": 162.285,
+     "prepaid": 68.099,
+     "ap": 21.454,
+     "accrued": 72.374,
+     "deferred_rev": 31.525,
+     "ppe": 105.849,
+     "rou": 75.115,
+     "goodwill": 393.181,
+     "intangibles": 112.952,
+     "other": 6.789
+    },
+    "lease": 78.601
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-31",
+    "rev": 210.797,
+    "ebit": 14.204,
+    "cogs": 68.86,
+    "capex": 4.061,
+    "da": 5.279,
+    "amort": 2.813,
+    "bal": {
+     "ar": 138.556,
+     "inv": 170.871,
+     "prepaid": 71.173,
+     "ap": 27.459,
+     "accrued": 70.429,
+     "deferred_rev": 39.983,
+     "ppe": 104.111,
+     "rou": 74.113,
+     "goodwill": 386.157,
+     "intangibles": 105.054,
+     "other": 5.386
+    },
+    "lease": 77.165
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "rev": 239.292,
+    "ebit": 38.457,
+    "cogs": 72.693,
+    "capex": 4.51,
+    "da": 5.193,
+    "amort": 2.727,
+    "bal": {
+     "ar": 159.305,
+     "inv": 157.255,
+     "prepaid": 73.524,
+     "ap": 22.617,
+     "accrued": 75.405,
+     "deferred_rev": 40.529,
+     "ppe": 102.997,
+     "rou": 71.283,
+     "goodwill": 381.042,
+     "intangibles": 98.548,
+     "other": 5.091
+    },
+    "lease": 74.183
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-29",
+    "rev": 234.742,
+    "ebit": 31.564,
+    "cogs": 75.343,
+    "capex": 4.399,
+    "da": 5.432,
+    "amort": 3.386,
+    "bal": {
+     "ar": 157.968,
+     "inv": 155.278,
+     "prepaid": 68.841,
+     "ap": 29.984,
+     "accrued": 76.675,
+     "deferred_rev": 30.045,
+     "ppe": 103.177,
+     "rou": 72.433,
+     "goodwill": 391.673,
+     "intangibles": 102.55,
+     "other": 5.589
+    },
+    "lease": 77.181
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 229.684,
+    "ebit": 30.84,
+    "cogs": 71.825,
+    "capex": 2.073,
+    "da": 5.367,
+    "amort": 2.492,
+    "bal": {
+     "ar": 143.359,
+     "inv": 157.527,
+     "prepaid": 63.376,
+     "ap": 38.046,
+     "accrued": 71.76,
+     "deferred_rev": 25.035,
+     "ppe": 98.445,
+     "rou": 67.326,
+     "goodwill": 384.937,
+     "intangibles": 90.684,
+     "other": 3.945
+    },
+    "lease": 70.217
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-30",
+    "rev": 216.036,
+    "ebit": 26.092,
+    "cogs": 71.713,
+    "capex": 2.501,
+    "da": 5.306,
+    "amort": 2.628,
+    "bal": {
+     "ar": 161.185,
+     "inv": 152.113,
+     "prepaid": 61.179,
+     "ap": 43.303,
+     "accrued": 67.849,
+     "deferred_rev": 39.858,
+     "ppe": 95.979,
+     "rou": 70.212,
+     "goodwill": 389.929,
+     "intangibles": 91.134,
+     "other": 5.003
+    },
+    "lease": 73.702
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-29",
+    "rev": 249.093,
+    "ebit": 43.433,
+    "cogs": 81.217,
+    "capex": 2.194,
+    "da": 5.321,
+    "amort": 2.678,
+    "bal": {
+     "ar": 183.946,
+     "inv": 144.577,
+     "prepaid": 66.823,
+     "ap": 42.273,
+     "accrued": 78.344,
+     "deferred_rev": 53.077,
+     "ppe": 93.428,
+     "rou": 77.99,
+     "goodwill": 397.389,
+     "intangibles": 92.135,
+     "other": 5.203
+    },
+    "lease": 83.185
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-28",
+    "rev": 276.892,
+    "ebit": 57.765,
+    "cogs": 89.602,
+    "capex": 1.452,
+    "da": 4.894,
+    "amort": 2.639,
+    "bal": {
+     "ar": 154.612,
+     "inv": 143.679,
+     "prepaid": 55.453,
+     "ap": 45.48,
+     "accrued": 86.708,
+     "deferred_rev": 23.767,
+     "ppe": 89.868,
+     "rou": 74.182,
+     "goodwill": 392.084,
+     "intangibles": 86.751,
+     "other": 5.169
+    },
+    "lease": 78.925
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 252.338,
+    "ebit": 35.276,
+    "cogs": 86.434,
+    "capex": 2.596,
+    "da": 4.768,
+    "amort": 2.559,
+    "bal": {
+     "ar": 146.713,
+     "inv": 137.889,
+     "prepaid": 58.702,
+     "ap": 50.203,
+     "accrued": 91.397,
+     "deferred_rev": 21.094,
+     "ppe": 86.015,
+     "rou": 72.31,
+     "goodwill": 386.279,
+     "intangibles": 81.1,
+     "other": 3.542
+    },
+    "lease": 76.586
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-04-05",
+    "rev": 268.437,
+    "ebit": 59.873,
+    "cogs": 77.498,
+    "capex": 2.757,
+    "da": 4.703,
+    "amort": 2.532,
+    "bal": {
+     "ar": 170.721,
+     "inv": 135.549,
+     "prepaid": 70.922,
+     "ap": 59.551,
+     "accrued": 77.399,
+     "deferred_rev": 34.053,
+     "ppe": 84.291,
+     "rou": 69.709,
+     "goodwill": 382.818,
+     "intangibles": 67.14,
+     "other": 3.134
+    },
+    "lease": 74.017
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-07-05",
+    "rev": 291.263,
+    "ebit": 85.517,
+    "cogs": 85.49,
+    "capex": 1.532,
+    "da": 4.591,
+    "amort": 2.289,
+    "bal": {
+     "ar": 216.232,
+     "inv": 142.839,
+     "prepaid": 73.755,
+     "ap": 65.06,
+     "accrued": 80.586,
+     "deferred_rev": 48.978,
+     "ppe": 81.452,
+     "rou": 68.543,
+     "goodwill": 381.385,
+     "intangibles": 64.464,
+     "other": 2.436
+    },
+    "lease": 72.477
+   },
+   {
+    "q": "4Q26",
+    "end": "2026-10-04",
+    "rev": 313.387,
+    "ebit": 100.822,
+    "cogs": 91.644,
+    "capex": 2.639,
+    "da": 4.543,
+    "amort": 2.277,
+    "bal": {
+     "ar": 216.72,
+     "inv": 158.453,
+     "prepaid": 68.206,
+     "ap": 74.708,
+     "accrued": 88.618,
+     "deferred_rev": 42.45,
+     "ppe": 79.72,
+     "rou": 66.153,
+     "goodwill": 386.105,
+     "intangibles": 63.295,
+     "other": 2.471
+    },
+    "lease": 70.362
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2008,
+     36.262
+    ],
+    [
+     2009,
+     31.132
+    ],
+    [
+     2010,
+     33.08
+    ],
+    [
+     2011,
+     40.946
+    ],
+    [
+     2012,
+     41.549
+    ],
+    [
+     2013,
+     44.315
+    ],
+    [
+     2014,
+     55.831
+    ],
+    [
+     2015,
+     69.791
+    ],
+    [
+     2016,
+     78.269
+    ],
+    [
+     2017,
+     99.205
+    ],
+    [
+     2018,
+     116.445
+    ],
+    [
+     2019,
+     119.427
+    ],
+    [
+     2020,
+     130.982
+    ],
+    [
+     2021,
+     135.372
+    ],
+    [
+     2022,
+     141.133
+    ],
+    [
+     2023,
+     139.4
+    ],
+    [
+     2024,
+     139.815
+    ],
+    [
+     2025,
+     138.97
+    ]
+   ],
+   "sga": [
+    [
+     2008,
+     112.629
+    ],
+    [
+     2009,
+     96.35
+    ],
+    [
+     2010,
+     104.235
+    ],
+    [
+     2011,
+     117.694
+    ],
+    [
+     2012,
+     119.828
+    ],
+    [
+     2013,
+     123.509
+    ],
+    [
+     2014,
+     148.699
+    ],
+    [
+     2015,
+     156.674
+    ],
+    [
+     2016,
+     166.11
+    ],
+    [
+     2017,
+     220.728
+    ],
+    [
+     2018,
+     262.699
+    ],
+    [
+     2019,
+     273.842
+    ],
+    [
+     2020,
+     267.593
+    ],
+    [
+     2021,
+     309.354
+    ],
+    [
+     2022,
+     312.107
+    ],
+    [
+     2023,
+     339.139
+    ],
+    [
+     2024,
+     370.914
+    ],
+    [
+     2025,
+     363.857
+    ]
+   ]
+  },
+  "missing": [
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ }
+}
