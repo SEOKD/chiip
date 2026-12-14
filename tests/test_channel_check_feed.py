@@ -57,6 +57,10 @@ class TestTopics(unittest.TestCase):   # 2026-12-14 — Memory·Nuclear·Grid �
         self.assertEqual(C.topic("Grid")[0], "Grid Check")
         self.assertEqual(C.topic("Memory")[0], "Memory Channel Check")
         cfg = N.config()
-        for sub in ("Memory", "Nuclear", "Grid", "Memory Channel Check"):
+        for sub in ("Memory", "Memory Channel Check"):
             self.assertEqual(N.classify(f"Informations / {sub}", cfg), "채널체크", sub)
+        for sub in ("Nuclear", "Grid"):   # 2026-12-14 "리포트에도 써라" — 해설 피드 + 리포트 참고(막지 않는다)
+            self.assertEqual(N.classify(f"Informations / {sub}", cfg), "섹터 리포트", sub)
+        self.assertNotIn("섹터 리포트", cfg["blocked_classes"])
+        self.assertIn("섹터 리포트", C.CLASSES)
         self.assertEqual(N.classify("Informations / Telegram feed", cfg), cfg["default_class"])

@@ -22,6 +22,7 @@ from pollers import common  # noqa: E402
 
 STATE = "channel_check_feed"
 CLS = "채널체크"
+CLASSES = ("채널체크", "섹터 리포트")   # 2026-12-14 — Nuclear·Grid(섹터 리포트)도 같은 해설 피드, 리포트 사용 여부만 다르다
 MAX_SEND = 3       # 회차당 해설 통수 — 나머지는 다음 회차(모든 PDF를 보낸다)
 MSG_MAX = 3800
 OUT = common.ROOT / "radar" / "inbox" / "channel_check"   # git 제외
@@ -33,10 +34,10 @@ def candidates(rows=None, st=None, today=None):
     st = st if st is not None else common.load_state(STATE, {})
     if "baseline" not in st:   # 처음: 지시 전날까지 올라온 자료는 기준선, 그 뒤 올린 것부터 보낸다
         cut = ((today or date.today()) - timedelta(days=1)).isoformat()
-        st = {"baseline": sorted(r["id"] for r in rows if r["cls"] == CLS and r["added"] < cut), "done": []}
+        st = {"baseline": sorted(r["id"] for r in rows if r["cls"] in CLASSES and r["added"] < cut), "done": []}
     seen = set(st["baseline"]) | set(st.get("done") or [])
     out, waiting = [], []
-    for r in sorted((r for r in rows if r["cls"] == CLS and r["id"] not in seen), key=lambda r: (r["added"], r["name"])):
+    for r in sorted((r for r in rows if r["cls"] in CLASSES and r["id"] not in seen), key=lambda r: (r["added"], r["name"])):
         if r["status"] in ("text", "digest"):
             out.append({"id": r["id"], "name": r["name"], "broker": r.get("broker"), "doc_date": r.get("doc_date"), "added": r["added"],
                         "chars": int(r.get("chars") or 0), "text": f"radar/inbox/notion_files/{r['id']}.txt",

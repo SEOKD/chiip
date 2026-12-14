@@ -11,9 +11,11 @@ aliases:                # 영문 파일 이름과 맞추는 이름
 # 페이지 제목으로 분류한다. 라이선스 = 저장소에 원문을 두지 않고 요지만 둔다
 classes:
   - {name: IB 리포트, match: ["IB Report", "IB 리포트"], license: true}
-  - {name: 채널체크, match: ["Channel Check", "채널체크", "채널 체크", "Informations / Memory", "Informations / Nuclear", "Informations / Grid"]}
+  - {name: 섹터 리포트, match: ["Informations / Nuclear", "Informations / Grid"], license: true}   # 2026-12-14 마스터 지시 "리포트에도 써라" — Nuclear·Grid는 해설 피드 + 리포트·Analysis·Industry 참고(원문은 저장소에 두지 않고 요지만)
+  - {name: 채널체크, match: ["Channel Check", "채널체크", "채널 체크", "Informations / Memory"]}
   # 2026-12-14 마스터 지시 "Memory Channel Check 서브 페이지를 Memory로 명칭을 바꿨다. 그리고 Nuclear, Grid 서브 페이지도 열었다. 두 개의 서브 페이지도 접근해 이에 있는 pdf 파일을 읽도록 하라"
-  #   → Informations 아래 Memory·Nuclear·Grid는 같은 채널체크 흐름(올린 PDF 전부 해설 → 개인 봇, 다른 기능에는 내주지 않음 — blocked_classes)
+  #   → Informations 아래 Memory·Nuclear·Grid는 같은 해설 흐름(올린 PDF 전부 해설 → 개인 봇). Memory(채널체크)만 다른 기능에 내주지 않는다(blocked_classes),
+#     Nuclear·Grid(섹터 리포트)는 같은 날 "리포트에도 써라"로 리포트·Analysis·Industry 참고 자료
   - {name: 링크드인 메모, match: ["LinkedIn", "링크드인"]}   # 마스터가 옮겨 둔 글만. 자동 수집하지 않는다(docs/channels/notion.md)
 # 새 첨부를 찾을 때 읽는 페이지. Stocks 종목 페이지와 Informations 하위 페이지는 notion-fetch로 돌며 --sync에 넣는다
 roots:
@@ -29,6 +31,7 @@ themes:
   - {match: ["Networking", "Optical", "Switch"], subs: [Communications Equipment, Semiconductors, Electronic Components]}
   - {match: ["\\bCCL\\b", "\\bPCB\\b", "Substrate", "Passive", "MLCC"], subs: [Electronic Components, Electronic Manufacturing Services]}
   - {match: ["Semiconductor", "Semis\\b", "Memory", "DRAM", "NAND", "HBM", "Foundry", "Wafer Fab", "WFE"], subs: [Semiconductors, Semiconductor Materials & Equipment, Technology Hardware, Storage & Peripherals]}
+  - {match: ["Nuclear", "\\bSMRs?\\b", "Uranium", "Fission", "Fusion"], subs: [Electric Utilities, Independent Power Producers & Energy Traders, Heavy Electrical Equipment, Construction & Engineering, Coal & Consumable Fuels, Industrial Machinery & Supplies & Components]}   # 2026-12-14 Nuclear 페이지
   - {match: ["Solar", "Clean Tech"], subs: [Electrical Components & Equipment, Renewable Electricity, Semiconductors]}
   - {match: ["Oil ?field", "Oilfield", "Energy Services", "Frac"], subs: [Oil & Gas Equipment & Services]}
   - {match: ["Aerospace", "Defen[cs]e"], subs: [Aerospace & Defense]}

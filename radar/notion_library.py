@@ -500,7 +500,7 @@ def industry_docs(rows, key, cfg, sub=None, members=()):
             out.append({**r, "via": "산업 키"})
         elif sub and not ents and any(sub in t["subs"] and any(re.search(m, name, re.I) for m in t["match"]) for t in cfg.get("themes") or []):
             out.append({**r, "via": "세부 산업 테마"})
-        elif ents & mem and r["cls"] == "IB 리포트":
+        elif ents & mem and r["cls"] in ("IB 리포트", "섹터 리포트"):
             out.append({**r, "via": "구성 종목"})
         elif mem and r["status"] in ("text", "digest") and any(mentions(r, m) >= int(cfg.get("mention_min", 5)) for m in mem):
             out.append({**r, "via": "본문 언급"})   # 파일 이름·주 대상에 없어도 본문에서 구성 종목을 다루는 자료(2026-11-15 마스터 지시 "넓혀 줘")
@@ -612,7 +612,7 @@ def title_cites(text, rows=None, extra=()):
             rows = read()
         except Exception:
             rows = []
-    lib = [r["name"] for r in rows if r.get("cls") == "IB 리포트"]
+    lib = [r["name"] for r in rows if r.get("cls") in ("IB 리포트", "섹터 리포트")]
 
     def find(broker, day):
         pat = re.compile(BROKER_ALIAS.get(broker, re.escape(broker)))
