@@ -1,0 +1,3075 @@
+{
+ "id": "us-hrb",
+ "name": "H&R Block",
+ "ticker": "HRB",
+ "as_of": "2026-12-14",
+ "unit": "B$",
+ "industry": "consumer_services",
+ "industry_why": "개인 세무 대행·소비자 서비스. 업종 자본비용 표에 맞는 칸이 없어 consumer_services(Business & Consumer Services 근사, 미대조)를 새로 둔다",
+ "region_mix": {
+  "US": 0.93,
+  "UK": 0.07
+ },
+ "region_why": "FY26 매출 미국 93%·해외(캐나다·호주) 6.7%(10-K 매출 분해 $265.4M ÷ $3.95B). 캐나다·호주 칸이 국가위험 표에 없어 영국 칸으로 대신한다 — 실제 위험은 더 낮다(추정)",
+ "tax": 0.23,
+ "main_metric": "eps",
+ "main_metric_why": "회사는 조정 EPS와 EBITDA를 함께 가이던스로 내고, 셀사이드 컨센서스는 조정 EPS로 비교한다. 감가상각은 EBITDA의 약 12%",
+ "profile": {
+  "price": 48.62,
+  "shares_basic": 0.121553,
+  "shares_date": "2026-10-30",
+  "cash": 0.3905,
+  "debt": 1.4921,
+  "source": "가격 = 12/11 종가(TradingView 실측 일봉). 주식 = 1Q FY27 10-Q 표지 10/30 121,553,093주. 현금 = 9/30 현금 $390.5M(제한 현금 $21.2M 제외, 계절 저점). 차입 = 선순위채 2028 $500M·2030 $650M·2032 $350M − 발행비 = 장부가 $1.49B(리스 제외, 신용한도 인출 없음)"
+ },
+ "dilution": {
+  "potential_total": 0.002472,
+  "options": 0.0,
+  "rsu": 0.002472,
+  "warrants": 0.0,
+  "converts_shares": 0.0,
+  "date": "2026-10-30",
+  "source": "FY26 10-K: RSU·DSU 1.724M주 + 성과 연동 RSU 0.748M주, 스톡옵션 잔량은 미미. FY26 희석 가중 주식 128.9M − 기본 127.6M = 1.2M주(10-K EPS 주석) — 10-Q는 RSU 잔량을 다시 공시하지 않아 10-K(6/30) 잔량을 표지 주식 날짜(10/30)에 맞춰 쓴다(그 사이 부여·소멸 미반영)"
+ },
+ "financials": {
+  "rev_ttm": 3.9662,
+  "ebit_ttm": 0.8828,
+  "invested_capital": 1.4615,
+  "capex_ttm": 0.0902,
+  "da_ttm": 0.1257,
+  "sbc_ttm": 0.0292,
+  "rnd_ttm": 0.0,
+  "acq_ttm": 0.0628,
+  "basis": "GAAP",
+  "note": "TTM = 2025-12~2026-09 네 분기 합(SEC XBRL: 매출 − 총영업비용). 영업이익 = 매출 − 총영업비용(기타 수익·이자 제외). 투하자본 = 자기자본 −$242.3M + 차입 $1.49B + 운용리스 $602.3M − 현금 $390.5M(9/30, 계절상 자기자본 최저점이라 연말(6/30) 기준이면 더 크다). 연구개발 별도 공시 없음(기술 비용 $129.3M은 기타 영업비용). 인수 TTM = 가맹점·경쟁사 매입"
+ },
+ "sbc_pct_rev": 0.0074,
+ "sbc_why": "TTM SBC $29.2M ÷ 매출 $3.97B = 0.7%(현금흐름표 누적 차분, 계산). 조정 EPS는 SBC를 빼지 않는다(회사 비GAAP 정의는 무형 상각·일회성 제외)",
+ "raw": {
+  "retrieved_at": "2026-12-14T13:30:00+09:00",
+  "fiscal_profile": {
+   "companyKey": "NYSE_HRB",
+   "price": 48.62,
+   "market_cap": 5.9099,
+   "total_cash": 0.3905,
+   "total_debt": 1.4921,
+   "shares_outstanding": 0.121553,
+   "as_of": "2026-12-11",
+   "balance_date": "2026-09-30",
+   "note": "대체 원천(Fiscal.ai 한도 막힘 12-14 15:08까지): 가격 TradingView 12/11 종가, 시가총액 = 가격 × 표지 주식(계산, Finnhub $5.91B와 일치), 현금·차입 10-Q"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025-12": 0.1989,
+    "2026-03": 2.3981,
+    "2026-06": 1.1449,
+    "2026-09": 0.2243
+   },
+   "op_income": {
+    "2025-12": -0.2989,
+    "2026-03": 1.0368,
+    "2026-06": 0.3768,
+    "2026-09": -0.2319
+   }
+  },
+  "quarters_adj": {
+   "eps": {
+    "2025-12": -1.84,
+    "2026-03": 6.02,
+    "2026-06": 2.38,
+    "2026-09": -1.4
+   }
+  },
+  "estimates_sales_m": {
+   "2027_1Q": 224.3,
+   "2027_2Q": 211.1,
+   "2027_3Q": 2501.1,
+   "2027_4Q": 1197.5
+  },
+  "estimates_note": "키 = 회계연도_회계분기(HRB 회계연도 6월 말: 1Q = 9월 분기). FY27 1Q는 실적, 2Q·3Q는 AlphaVantage 분기 평균(4명), 4Q = FY27 평균 $4.134B − 앞 세 분기(계산). 컨센서스 quarters_est는 달력 분기 라벨(2026Q4 = 12월 분기)로 적는다",
+  "balance_2026_09_30": {
+   "equity": -0.2423,
+   "debt_lt": 1.4921,
+   "cash": 0.3905,
+   "cash_restricted": 0.0212,
+   "goodwill": 0.8173,
+   "intangibles": 0.263,
+   "ppe": 0.1463,
+   "rou": 0.5885,
+   "total_assets": 2.686,
+   "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000036/hrb-20260930.htm",
+   "lease_current": 0.2218,
+   "lease_lt": 0.3804
+  },
+  "sec": {
+   "cik": "12659",
+   "excluded_antidilutive": "손실 분기라 희석 주식 0(10-Q)",
+   "note": "잠재 희석 = RSU·PSU 2.47M(10-K)"
+  },
+  "shares_cover_implied": 0.121553,
+  "year_end_balance_2026_06_30": {
+   "equity": 0.1175,
+   "debt_lt": 1.4915,
+   "cash": 0.9587,
+   "lease_liab": 0.6109,
+   "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+  }
+ },
+ "consensus": {
+  "rev": {
+   "FY2027": 4.134,
+   "FY2028": 4.3357
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "ebit_margin": {
+   "FY2027": 0.241,
+   "FY2028": 0.246
+  },
+  "ebit_margin_note": "조정 영업이익 = 조정 EBITDA − 감가상각(계산). FY27 24.1% = 가이던스 조정 EBITDA 중간값 $1.125B − 감가상각 약 $0.13B ÷ 매출 $4.134B. FY28 24.6% = 투자자의 날 마진 경로(FY29까지 +200bp)를 1/3 반영한 추정(컨센서스 영업이익률 미확인)",
+  "rev_low": {
+   "FY2027": 4.118,
+   "FY2028": 4.3201
+  },
+  "rev_high": {
+   "FY2027": 4.1506,
+   "FY2028": 4.344
+  },
+  "n_analysts": 5,
+  "revisions_90d": {
+   "eps_fy2027": 0.0055,
+   "eps_fy2028": 0.0208
+  },
+  "quarters_est": {
+   "2026Q4": 0.2111,
+   "2027Q1": 2.5011,
+   "2027Q2": 1.1975,
+   "2027Q3": 0.235
+  },
+  "quarters_act": {
+   "2025-12": 0.1989,
+   "2026-03": 2.3981,
+   "2026-06": 1.1449,
+   "2026-09": 0.2243
+  },
+  "eps_quarters_est": {
+   "2026Q4": -2.132,
+   "2027Q1": 7.056,
+   "2027Q2": 2.66,
+   "2027Q3": -1.35
+  },
+  "eps_year": {
+   "FY2027": [
+    6.184,
+    6.13,
+    6.28
+   ],
+   "FY2028": [
+    7.064,
+    6.72,
+    7.35
+   ]
+  },
+  "ratings": {
+   "buy": 1,
+   "hold": 5,
+   "sell": 6,
+   "as_of": "2026-12-01",
+   "source": "Finnhub 의견 분포(Strong Buy 1·Hold 5·Sell 5·Strong Sell 1, 12명)"
+  },
+  "surprise": [
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 224.336,
+    "est": 212.28,
+    "basis": "gaap",
+    "earnings_date": "2026-11-09",
+    "est_src": "easyconomics"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": -1.4,
+    "est": -1.43,
+    "basis": "non_gaap",
+    "earnings_date": "2026-11-09",
+    "est_src": "easyconomics"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 1144.9,
+    "est": 1120.0,
+    "basis": "gaap",
+    "earnings_date": "2026-08-11",
+    "est_src": "easyconomics"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 2.38,
+    "est": 2.21,
+    "basis": "non_gaap",
+    "earnings_date": "2026-08-11",
+    "est_src": "easyconomics"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 2398.1,
+    "est": 2340.0,
+    "basis": "gaap",
+    "earnings_date": "2026-05-06",
+    "est_src": "easyconomics"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 6.02,
+    "est": 5.77,
+    "basis": "non_gaap",
+    "earnings_date": "2026-05-06",
+    "est_src": "easyconomics"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 198.87,
+    "est": 187.37,
+    "basis": "gaap",
+    "earnings_date": "2026-02-03",
+    "est_src": "easyconomics"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": -1.84,
+    "est": -1.89,
+    "basis": "non_gaap",
+    "earnings_date": "2026-02-03",
+    "est_src": "easyconomics"
+   }
+  ],
+  "price_window": {
+   "from": 55.01,
+   "to": 48.62,
+   "note": "1Q FY27 콜(11/9) 전 거래일 11/6 종가 → 12/11 종가(TradingView 일봉)"
+  },
+  "revisions": {
+   "from_date": "2026-09-14",
+   "to_date": "2026-12-14",
+   "from_label": "90일 전",
+   "source": "AlphaVantage 평균 추정",
+   "rows": [
+    {
+     "period": "FY2027",
+     "metric": "EPS",
+     "from": 6.15,
+     "to": 6.184
+    },
+    {
+     "period": "FY2028",
+     "metric": "EPS",
+     "from": 6.92,
+     "to": 7.064
+    }
+   ]
+  }
+ },
+ "guidance": {
+  "rev_fy0": [
+   4.11,
+   4.16
+  ],
+  "ebit_margin_fy0": 0.241,
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "source": "1Q FY27 실적 보도자료(2026-11-09): FY27 매출 $4.11~4.16B·조정 EBITDA $1.11~1.14B·유효세율 약 23%·조정 EPS $6.04~6.24 유지. 투자자의 날(12/3, 8-K)에서 EPS를 $6.08~6.28로 올림(자사주 $100M 추가)",
+  "next": {
+   "period": "4Q26",
+   "rev": 211.1,
+   "rev_cons": 211.1,
+   "eps": -2.13,
+   "eps_cons": -2.13,
+   "unit": "$M",
+   "note": "회사는 분기 가이던스를 내지 않는다 — 2Q FY27(12월 분기) 영업비용 증가율은 1Q(퇴직 비용 제외 9.2%)와 비슷하고 전략 투자 약 $12M. 표의 값은 컨센서스(4명)"
+  }
+ },
+ "next_event": {
+  "date": "2027-02-03",
+  "tag": "2Q FY27(12월 분기) 실적(예상 — 작년 2/3 기준). 신고 시즌 초반 물량 언급이 첫 확인점"
+ },
+ "forward": {
+  "as_of": "2026-12-11",
+  "ntm": {
+   "eps": 6.234,
+   "ebitda": 1130000000.0,
+   "ebit": null,
+   "revenue": 4144700000.0,
+   "rev_ttm": 3966200000.0
+  },
+  "horizons": {
+   "2": {
+    "eps": 7.1,
+    "ext": 1
+   },
+   "3": {
+    "eps": 7.95,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": true,
+   "ebitda": true
+  },
+  "src": {
+   "pe_fwd": "street",
+   "ev_ebitda_fwd": "street"
+  },
+  "source": "대체 원천(Fiscal.ai 한도): 다음 4개 분기 조정 EPS = 2Q FY27 −$2.13·3Q $7.06(AlphaVantage 분기 평균) + 4Q $2.66(FY27 평균 $6.18 − 앞 세 분기, 계산) + 1Q FY28 −$1.35(추정). 5~8번째 = FY28 평균 $7.06 근처 $7.10, 9~12번째 = $7.95(FY28 × 1.125 — 회사 FY29 틀 $8.20~8.95 하단 아래, 추정). EBITDA = FY27 가이던스 중간값 $1.125B 근처"
+ },
+ "multiples_now": {
+  "pe_fwd": 7.8,
+  "pe_fwd2": 6.85,
+  "pe_fwd3": 6.12,
+  "ev_ebitda_fwd": 6.2,
+  "growth": 0.05
+ },
+ "peers_basis": "ntm",
+ "peers_source": "Finnhub·FMP 무료 키(fund_free, 12/11 종가) — Fwd P/E·EV/매출·매출 성장·영업이익률. 동종 = 소비자 세무 소프트웨어(Intuit)·급여·인사 서비스(Paychex·Paycom·Paylocity)·소비자 금융 서비스 지점망(Western Union·Euronet). 분기말 후행 P/E(hist_q) = TradingView 월봉 종가 ÷ SEC 희석 EPS 4개 분기 합. 직접 경쟁 대면 세무사(Jackson Hewitt·Liberty Tax)는 비상장",
+ "peers": [
+  {
+   "ticker": "INTU",
+   "key": "NASDAQ_INTU",
+   "rev": 21.855,
+   "ebit_margin": 0.2837,
+   "mcap": 73.11,
+   "pb": 4.01,
+   "ev_sales": 3.47,
+   "growth": 0.128,
+   "pe_fwd": 13.93
+  },
+  {
+   "ticker": "PAYX",
+   "key": "NASDAQ_PAYX",
+   "rev": 6.591,
+   "ebit_margin": 0.3919,
+   "mcap": 39.38,
+   "pb": 10.63,
+   "ev_sales": 6.56,
+   "growth": 0.14,
+   "pe_fwd": 18.29
+  },
+  {
+   "ticker": "PAYC",
+   "key": "NYSE_PAYC",
+   "rev": 2.219,
+   "ebit_margin": 0.338,
+   "mcap": 11.0,
+   "pb": 15.55,
+   "ev_sales": 5.27,
+   "growth": 0.095,
+   "pe_fwd": 19.38,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 19.72
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 14.07
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 13.37
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 20.87
+    }
+   ]
+  },
+  {
+   "ticker": "WU",
+   "key": "NYSE_WU",
+   "rev": 3.993,
+   "ebit_margin": 0.1423,
+   "mcap": 1.85,
+   "pb": 2.08,
+   "ev_sales": 0.91,
+   "growth": -0.021,
+   "pe_fwd": 4.23,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 6.17
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 6.47
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 6.31
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 5.67
+    }
+   ]
+  },
+  {
+   "ticker": "PCTY",
+   "key": "NASDAQ_PCTY",
+   "rev": 1.762,
+   "ebit_margin": 0.2171,
+   "mcap": 9.36,
+   "pb": 8.14,
+   "ev_sales": 5.12,
+   "growth": 0.106,
+   "pe_fwd": 18.87
+  },
+  {
+   "ticker": "EEFT",
+   "key": "NASDAQ_EEFT",
+   "rev": 3.588,
+   "ebit_margin": 0.1097,
+   "mcap": 2.49,
+   "pb": 1.94,
+   "ev_sales": 0.64,
+   "growth": 0.05,
+   "pe_fwd": 5.5
+  }
+ ],
+ "history": {
+  "pe_ttm": [
+   {
+    "date": "2025-12-31",
+    "value": 10.09
+   },
+   {
+    "date": "2026-03-31",
+    "value": 5.66
+   },
+   {
+    "date": "2026-06-30",
+    "value": 6.73
+   },
+   {
+    "date": "2026-09-30",
+    "value": 7.51
+   }
+  ],
+  "pe_ttm_note": "분기말 종가(TradingView 일봉) ÷ 최근 4개 분기 GAAP 희석 EPS(계속영업, SEC 10-K·10-Q: 순이익 ÷ 희석 주식으로 분기 계산, 4분기 = 연간 − 9개월). 계절 손실 분기가 섞여 있어 TTM으로만 잰다"
+ },
+ "call": {
+  "date": "2026-11-09",
+  "prev_date": "2026-08-11",
+  "tone": "flat",
+  "tone_score": 8.3,
+  "tone_delta": -0.1,
+  "guidance_direction": "maintain",
+  "kpis": {
+   "rev_m": 224.3,
+   "adj_eps": -1.4,
+   "adj_ebitda_m": -185.2,
+   "opex_growth": 0.111,
+   "buyback_m": 100.3,
+   "dividend_q": 0.46
+  },
+  "guidance_changes": [
+   "FY27 매출 $4.11~4.16B·조정 EBITDA $1.11~1.14B·EPS $6.04~6.24 유지(11/9)",
+   "투자자의 날에 FY27 EPS $6.08~6.28로 $0.04 상향 — 자사주 $100M 추가(12/3)",
+   "장기 틀 매출 성장 연 3~6% → 4~6%, FY29 EPS $8.20~8.95"
+  ],
+  "new_topics": [
+   "상담형 모델 5개 → 약 650개 지점 시험",
+   "가상 세무 전담팀(FY27부터 별도 채널)",
+   "ChatGPT 안 예약·지점 찾기·환급 예상 기능",
+   "새 자사주 승인 $1.5B·FCF 85% 이상 환원"
+  ],
+  "dropped_topics": [
+   "FY26 하반기 가이던스 하단 표현",
+   "대면 물량 감소 설명(점유율 안정으로 대체)"
+  ],
+  "risks": [
+   "1Q 영업비용 +11.1%가 매출 +10.2%보다 빠름",
+   "Second Look 증분 효과 미검증",
+   "해외 성장의 대부분이 환율",
+   "AI 기반 DIY 경쟁(Intuit 하이브리드)"
+  ],
+  "qa_focus": [
+   "Goldman Sachs: 상담형 모델이 세무 전문가 1인당 처리 건수를 늘리는지, Second Look 유지율 증분 판단법",
+   "Stephens: 비용 증가 중 일회성 몫, 해외 고정환율 성장, 소상공인 성장 구성",
+   "Northcoast Research: 2027 시즌 물량을 움직일 가장 큰 변수"
+  ],
+  "answer": "질문은 상담형 모델의 생산성, 비용 증가의 일회성 여부, 시즌 물량 동인에 몰렸다. 경영진은 수치 답을 투자자의 날로 미뤘고, 투자자의 날에서 FY29 틀을 냈다",
+  "source": "1Q FY27 콜(2026-11-09)·4Q FY26 콜(2026-08-11) 녹취 요약, 투자자의 날(2026-12-03) 8-K, 실적 보도자료(8-K EX-99.1)",
+  "script": {
+   "kind": "녹취 요약",
+   "source": "company",
+   "date": "2026-11-09",
+   "url": "https://investors.hrblock.com"
+  },
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "반복",
+    "item": "FY27 가이던스",
+    "label": "FY27 가이던스 유지",
+    "prior": "매출 $4.11~4.16B, EBITDA $1.11~1.14B, EPS $6.04~6.24(8/11)",
+    "latest": "같음(11/9)",
+    "driver": "rev0",
+    "shift": 0.0,
+    "confidence": 1.0,
+    "source": "1Q FY27 콜(2026-11-09)"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "FY27 EPS 가이던스",
+    "label": "EPS 가이던스 +$0.04",
+    "prior": "$6.04~6.24",
+    "latest": "$6.08~6.28(자사주 $100M 추가)",
+    "driver": "growth_start",
+    "shift": 0.0,
+    "confidence": 0.8,
+    "source": "투자자의 날(2026-12-03)"
+   },
+   {
+    "id": "F3",
+    "kind": "신규",
+    "item": "장기 매출 성장 틀",
+    "label": "장기 성장 4~6%로 상향",
+    "prior": "연 3~6%",
+    "latest": "연 4~6%, FY29 매출 $4.5~4.75B",
+    "driver": "growth_end",
+    "shift": 0.005,
+    "confidence": 0.5,
+    "source": "투자자의 날(2026-12-03)"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "FY29 EBITDA 마진",
+    "label": "FY29 마진 +200bp",
+    "prior": "EBITDA 성장 = 매출 성장 × 1.5",
+    "latest": "FY29 조정 EBITDA $1.28~1.38B(마진 28.8%), 변동 인력 시간 20% 절감 약 $100M",
+    "driver": "margin_target",
+    "shift": 0.015,
+    "confidence": 0.5,
+    "source": "투자자의 날(2026-12-03)"
+   },
+   {
+    "id": "F5",
+    "kind": "업데이트",
+    "item": "대면 점유율·전환·유지",
+    "label": "대면 점유율 안정",
+    "prior": "3년 연속 점유율 하락",
+    "latest": "FY26 직영 물량 +2.0%, 전환율 +2.0%·유지율 +1.9%, 점유율 안정",
+    "driver": "growth_start",
+    "shift": 0.003,
+    "confidence": 1.0,
+    "source": "1Q FY27 콜(2026-11-09)"
+   },
+   {
+    "id": "F6",
+    "kind": "부정",
+    "item": "1Q 비용",
+    "label": "비용이 매출보다 빠름",
+    "prior": "FY26 비용 +3.6% < 매출 +4.9%",
+    "latest": "1Q 비용 +11.1% > 매출 +10.2%(퇴직 $8M 제외 9.2%), 2Q 전략 투자 약 $12M",
+    "driver": "margin_m0",
+    "shift": -0.003,
+    "confidence": 0.8,
+    "source": "1Q FY27 콜(2026-11-09)"
+   },
+   {
+    "id": "F7",
+    "kind": "신규",
+    "item": "상담형 모델",
+    "label": "상담형 650개 지점 시험",
+    "prior": "5개 지점 시범",
+    "latest": "2027 시즌 약 650개 지점",
+    "driver": "margin_lr",
+    "shift": 0.0,
+    "confidence": 0.3,
+    "source": "1Q FY27 콜(2026-11-09)"
+   },
+   {
+    "id": "F8",
+    "kind": "신규",
+    "item": "가상 전담 채널",
+    "label": "가상 전담팀 신설",
+    "prior": "지점 세무사가 가상 고객 겸업",
+    "latest": "FY27부터 가상 전담팀·별도 업무 흐름",
+    "driver": "growth_start",
+    "shift": 0.002,
+    "confidence": 0.3,
+    "source": "투자자의 날(2026-12-03)"
+   },
+   {
+    "id": "F9",
+    "kind": "업데이트",
+    "item": "소상공인·Wave",
+    "label": "Wave Pro 구독 성장",
+    "prior": "FY26 Wave +12.3%",
+    "latest": "1Q 소상공인 서비스 +12.4%, 소상공인 매출 연 약 9% 성장 목표",
+    "driver": "growth_start",
+    "shift": 0.001,
+    "confidence": 0.8,
+    "source": "1Q FY27 콜(2026-11-09)"
+   },
+   {
+    "id": "F10",
+    "kind": "업데이트",
+    "item": "자본 환원",
+    "label": "자사주 $1.5B 승인",
+    "prior": "FY27 자사주 약 $400M",
+    "latest": "FY27 $500M, 새 승인 $1.5B, FCF 85% 이상 환원",
+    "driver": "net_debt",
+    "shift": 0.0,
+    "confidence": 0.8,
+    "source": "투자자의 날(2026-12-03)"
+   }
+  ]
+ },
+ "narrative": {
+  "as_of": "2026-12-14",
+  "stage": "태동",
+  "crowding": "낮음",
+  "summary": "시장은 'AI가 대면 세무 신고를 대체한다'는 이야기로 배수를 눌렀다. 회사는 대면 점유율 안정과 FY29 EPS 연 17% 성장 틀로 회복 이야기를 막 쓰기 시작했다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "의견 분포",
+      "Strong Buy 1 · Hold 5 · Sell 5 · Strong Sell 1(12/1, 12명)",
+      "매도 쪽 우세",
+      "12/01"
+     ],
+     [
+      "추정 변화",
+      "FY27 EPS 평균 90일 $6.15 → $6.18, FY28 $6.92 → $7.06",
+      "소폭 상향",
+      "12/14"
+     ],
+     [
+      "GS",
+      "Sell, 목표가 $40 → $41(EV/EBITDA 4.75배)",
+      "약세 유지",
+      "12/03"
+     ]
+    ],
+    "read": "의견은 매도 쪽인데 추정치는 오른다. GS는 10년 평균 7.5배보다 낮은 배수를 AI·DIY 이동 때문이라고 본다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "유통 주식의 약 66%(Easyconomics 개요)",
+      "",
+      "12/14"
+     ],
+     [
+      "내부자",
+      "최고소매책임자 9/30 $110K 매도, 전 CEO 2025-11 $13.9M 매도",
+      "매도",
+      "Form 4"
+     ]
+    ],
+    "read": "13F 증감은 Fiscal.ai 한도로 미확인. 내부자 장내 매수는 없다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "24시간·7일 언급 없음",
+      "관심 없음",
+      "12/14"
+     ]
+    ],
+    "read": "리테일 관심이 거의 없다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "투자자의 날 장기 틀·AI 경쟁",
+      "",
+      "11~12월"
+     ]
+    ],
+    "read": "AI 위협과 자사주가 같이 다뤄진다"
+   }
+  },
+  "factors": [
+   {
+    "name": "대면 점유율 회복",
+    "thesis": "전환·유지율 개선으로 3년 하락이 멈췄다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "FY26 직영 신고 +2.0%, 전환율 +2.0%·유지율 +1.9%",
+    "status": "강화",
+    "falsifier": "2027 시즌 대면 물량 감소",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "자사주로 만드는 EPS 성장",
+    "thesis": "FCF의 85% 이상을 돌려 주식 수를 연 4~5% 줄인다",
+    "inputs": "EPS",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "FY27 자사주 $500M(시가총액의 약 8%), 1Q 220만 주 매입",
+    "status": "강화",
+    "falsifier": "FCF $700M 아래",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm"
+   },
+   {
+    "name": "FY29 마진 +200bp",
+    "thesis": "고정비 60%라 매출이 조금만 늘어도 마진이 오른다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "EBITDA 마진 26.8% → 28.8%, 변동 인력 시간 20% 절감",
+    "status": "유지",
+    "falsifier": "FY27 EBITDA 가이던스 하단 미달",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm"
+   },
+   {
+    "name": "반대 — AI가 대면 세무를 대체",
+    "thesis": "AI 기반 DIY와 하이브리드 상품이 대면 신고의 가격·차별성을 깎는다",
+    "inputs": "멀티플",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "2026-02 $28.34까지 하락(52주 저점), GS 목표 배수 4.75배",
+    "status": "강화",
+    "falsifier": "2027 시즌 대면 NAC·물량 동시 증가",
+    "source": "https://x.com/TheValueist/status/2123667878264123534"
+   },
+   {
+    "name": "반대 — 업계 신고 건수 정체",
+    "thesis": "업계 성장 0.5% 미만이라 점유율이 아니면 성장 원천이 없다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "회사 가정 업계 성장 연 0.5% 미만, DIY로 30bp 이동",
+    "status": "유지",
+    "falsifier": "점유율 2년 연속 상승",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm"
+   }
+  ],
+  "lead": {
+   "summary": "H&R Block은 미국 개인 세금 신고를 지점(직영 6,802·가맹 1,814곳)과 가상 상담, DIY 소프트웨어로 대행하고 캐나다·호주에서도 영업한다. FY26(6월 결산) 매출 $3.95B(+4.9%), 조정 EPS $5.31, FCF $756M이다. 매출의 대부분이 2~4월 신고 시즌에 나온다",
+   "value_story": "기업가치는 대면 점유율이 AI 경쟁 속에서 지켜지는지와 FCF를 자사주로 돌려 EPS를 연 두 자릿수로 키우는지가 정한다. Fwd P/E 약 7.8배로 동종 5곳 중앙값 18.3배보다 낮다",
+   "premium": {
+    "multiple": "Fwd P/E 약 7.8배, 동종 중앙값 18.3배보다 약 57% 낮다",
+    "eps": "FY27 EPS 컨센서스 평균 90일 사이 $6.15 → $6.18(+0.6%)"
+   },
+   "why_excited": "2026년 2월 AI 세무 경쟁 우려 속에 $28.34(종가)까지 빠졌다가, 5월 시즌 실적(+23.8%)과 8월 FY27 가이던스(+16.1%)로 11/4 $55.47까지 올랐다. 투자자의 날 뒤 $48대로 식었다",
+   "products": [
+    {
+     "kind": "서비스",
+     "name": "미국 대면 세무 신고",
+     "what": "직영 지점·가상 상담에서 세무 전문가가 신고를 대행",
+     "use": "중위 소득 가계·소상공인",
+     "money": "신고 건당 요금(NAC)",
+     "rev_share": 0.649,
+     "rev_share_prev": 0.642,
+     "mix_basis": "FY26 $2.56B ÷ $3.95B(10-K 매출 분해)"
+    },
+    {
+     "kind": "소프트웨어",
+     "name": "DIY 세무 소프트웨어",
+     "what": "온라인·모바일·데스크톱 직접 신고",
+     "use": "단순 신고 가계",
+     "money": "유료 신고 건당 요금",
+     "rev_share": 0.0975,
+     "rev_share_prev": 0.102,
+     "mix_basis": "FY26 $384.6M(10-K)"
+    },
+    {
+     "kind": "서비스",
+     "name": "신고 부가 상품",
+     "what": "환급 이전(RT)·PoM 보장·TIS 신원 보호·기타",
+     "use": "신고 고객",
+     "money": "건당 수수료·보장 계약",
+     "rev_share": 0.0829,
+     "rev_share_prev": 0.0832,
+     "mix_basis": "FY26 RT $145.1M + PoM $84.6M + TIS $34.2M + 기타 $63.0M(10-K)"
+    },
+    {
+     "kind": "서비스",
+     "name": "가맹 로열티",
+     "what": "가맹점 매출의 일정 비율",
+     "use": "가맹점",
+     "money": "로열티",
+     "rev_share": 0.047,
+     "rev_share_prev": 0.0513,
+     "mix_basis": "FY26 $185.4M(가맹점 매입으로 감소, 10-K)"
+    },
+    {
+     "kind": "서비스",
+     "name": "해외(캐나다·호주)",
+     "what": "현지 대면·DIY 세무 신고",
+     "use": "캐나다·호주 가계",
+     "money": "건당 요금",
+     "rev_share": 0.0673,
+     "rev_share_prev": 0.0657,
+     "mix_basis": "FY26 $265.4M(10-K)"
+    },
+    {
+     "kind": "소프트웨어",
+     "name": "Wave(소상공인 장부·결제)",
+     "what": "회계·송장·급여·결제 구독 서비스",
+     "use": "소상공인",
+     "money": "구독료·결제 수수료",
+     "rev_share": 0.0311,
+     "rev_share_prev": 0.029,
+     "mix_basis": "FY26 $122.7M(+12.3%, 10-K)"
+    },
+    {
+     "kind": "금융",
+     "name": "금융 서비스(Emerald Card·Spruce)",
+     "what": "선불카드·모바일 계좌·Emerald Advance 신용한도",
+     "use": "환급 수령 고객",
+     "money": "카드 수수료·이자",
+     "rev_share": 0.0252,
+     "rev_share_prev": 0.0271,
+     "mix_basis": "FY26 $99.5M(10-K)"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "가맹점을 직영으로 사들여(FY26 164곳·$57.6M) 로열티가 줄고 대면 매출이 는다",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+     "drives": "revision",
+     "status": "진행",
+     "falsifier": "매입 지점 수익성 하락"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "AGI $10만 초과 복잡 고객이 가장 빠르게 늘고 NAC +4.0%",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "NAC 증가율 2% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "AI 데이터 입력 자동화(변동 인력 시간 20% 절감 목표), Second Look AI 과거 신고 검토(유지율 +600bp)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm",
+     "drives": "both",
+     "status": "진행",
+     "falsifier": "FY27 비용 증가가 매출 증가보다 큼"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(납품이 없는 소비자 서비스 — 신고 처리 시간은 공시하지 않는다. 회사는 데이터 입력 자동화로 상담 시간을 늘린다고만 밝혔다)",
+     "evidence": "1Q FY27 콜(2026-11-09)",
+     "drives": "revision",
+     "status": "미확인",
+     "falsifier": "상담형 지점 처리 건수 감소"
+    },
+    {
+     "lens": "M&A",
+     "change": "해당 없음(최근 3년 대형 인수 없음 — 가맹점·소규모 경쟁사 매입만, FY26 $57.6M)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "대형 인수"
+    },
+    {
+     "lens": "재정정책",
+     "change": "세법 개정(복잡도)과 IRS 무료 직접 신고(Direct File) 존폐가 수요를 바꾼다",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "IRS 무료 신고 재확대"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "가계의 세무 비용(가처분소득 안 OPEX)과 소상공인 운영 예산",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "가계 실질소득 감소",
+     "budgets": [
+      {
+       "business": "미국 대면·DIY 신고",
+       "budget": "OPEX",
+       "line": "가계 세무 대행비(환급에서 차감 가능)",
+       "share": 0.83,
+       "driver": "신고 복잡도·환급액",
+       "evidence": "FY26 미국 세무 매출 $3.46B ÷ $3.95B"
+      },
+      {
+       "business": "Wave·소상공인",
+       "budget": "OPEX",
+       "line": "소상공인 회계·급여 소프트웨어 예산",
+       "share": 0.03,
+       "driver": "신규 창업 수",
+       "evidence": "FY26 Wave $122.7M"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "세법 변경이 신고 복잡도를 높이면 대면 수요가 는다 — 회사는 업계 신고 성장 0.5% 미만을 가정",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "세법 단순화 입법",
+     "house": {
+      "level": 1,
+      "why": "회사 직접 연결 세출·법안 의결 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "IRS 무료 직접 신고(Direct File) 축소 — 행정부 결정이라 정권·의회 구성에 따라 되살아날 수 있다(중간선거 뒤 민주 의회는 재확대 쪽, 가설)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "Direct File 재개 발표",
+     "house": {
+      "level": 1,
+      "why": "행정부 결정, 의회 의결 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(회사를 직접 겨냥한 법안 의결을 찾지 못했다. 세무 쟁점 로비 공시는 분기 $30~60K 규모)",
+     "evidence": "https://lda.gov/filings/public/filing/96986cc0-cf26-4339-a80b-b0fd0677dc16/print/",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "세무 대행사 규제 입법"
+    }
+   }
+  }
+ },
+ "moat": {
+  "summary": "해자는 전국 지점망과 브랜드, 시즌마다 모으는 세무 전문가 인력, 은행 파트너와 묶은 환급 상품이다. 다만 AI 기반 DIY가 '전문가에게 맡기는 이유'를 계속 깎는다",
+  "items": [
+   {
+    "kind": "지점망·브랜드",
+    "verdict": "보통",
+    "claim": "모든 하원 선거구에 지점이 있다(약 8,600곳)",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm (직영 6,802·가맹 1,814곳, 2026-03-31)",
+    "quant": "대면 신고 매출 $2.56B",
+    "falsifier": "대면 물량 2년 연속 감소"
+   },
+   {
+    "kind": "세무 전문가 인력",
+    "verdict": "보통",
+    "claim": "시즌 최대 7.34만 명을 고용·교육한다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm (정규 4,600명, 성수기 73,400명)",
+    "quant": "세무 전문가 약 4.5만 명(투자자의 날)",
+    "falsifier": "시즌 채용 차질"
+   },
+   {
+    "kind": "환급 연계 금융 상품",
+    "verdict": "약함",
+    "claim": "무이자 환급 선지급(RA)·환급 이전(RT)을 Pathward와 묶어 대면 고객을 끈다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+    "quant": "RT 매출 $145.1M, RA 최대 $4,000",
+    "falsifier": "경쟁사 같은 상품 무료화"
+   }
+  ]
+ },
+ "customers": {
+  "none": "수백만 개인 가계·소상공인에게 파는 회사라 고객 집중도가 무의미하다 — 10-K에 매출 10% 이상 단일 고객 없음. 사업별 매출 몫(대면 65%·DIY 10%·해외 7%·Wave 3%)은 포트폴리오 표에 있다"
+ },
+ "pipeline": {
+  "none": "개별 수주 사업이 아니다 — 매년 1~4월 신고 시즌의 소비자 거래로 매출이 생긴다"
+ },
+ "backlog": {
+  "none": "수주 잔고 개념이 없다(소비자 거래)"
+ },
+ "recurring": {
+  "share": 0.061,
+  "kind": "구독·보장 상품(Wave 구독·PoM·TIS)",
+  "base": "Wave 활성 사업자 수십만 곳(투자자의 날), 신고 고객 수 미공시. 유지율은 개선폭(+1.9%)만 공개",
+  "years_to_recurring": 0,
+  "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm — Wave $122.7M + PoM $84.6M + TIS $34.2M = $241.5M ÷ $3.95B(계산). 매년 돌아오는 신고 고객은 계약상 반복 매출이 아니라 넣지 않았다"
+ },
+ "ma": {
+  "none": "최근 3년 대형 인수 없음 — 가맹점·소규모 경쟁사 매입(FY26 $57.6M, 164개 지점)은 반복 소규모 거래라 시너지 모델 대상이 아니다"
+ },
+ "margin": {
+  "as_of": "2026-06-30",
+  "basis": "GAAP",
+  "summary": "회사는 매출원가를 따로 내지 않는다. 성격별 비용으로 보면 FY26 인건비가 매출의 39.6%, 임차 11.6%, 마케팅 7.0%, 기술 3.3%다. 비용의 약 60%가 고정비라 신고 물량이 마진을 크게 흔든다",
+  "periods": [
+   {
+    "period": "FY2025",
+    "rev": 3.761,
+    "cogs": 1.9986,
+    "rd": 0.0,
+    "sga": 0.8177,
+    "other": 0.1168
+   },
+   {
+    "period": "FY2026",
+    "rev": 3.9454,
+    "cogs": 2.0971,
+    "rd": 0.0,
+    "sga": 0.8181,
+    "other": 0.1224
+   }
+  ],
+  "costs": [
+   {
+    "name": "현장 인건비(세무 전문가)",
+    "stage": "매출원가",
+    "pct_rev": 0.2526,
+    "prior_pct": 0.2466,
+    "fixed": 0.2,
+    "driver": "시즌 세무 전문가 임금·물량",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "기타 인건비·복리후생",
+    "stage": "매출원가",
+    "pct_rev": 0.1438,
+    "prior_pct": 0.1483,
+    "fixed": 0.8,
+    "driver": "본사·정규 인력",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "지점 임차·설비",
+    "stage": "매출원가",
+    "pct_rev": 0.1159,
+    "prior_pct": 0.1167,
+    "fixed": 0.9,
+    "driver": "지점 수·임대료",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "대손",
+    "stage": "매출원가",
+    "pct_rev": 0.0192,
+    "prior_pct": 0.0198,
+    "fixed": 0.0,
+    "driver": "Emerald Advance·환급 상품",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "마케팅·광고",
+    "stage": "판관비",
+    "pct_rev": 0.0704,
+    "prior_pct": 0.076,
+    "fixed": 0.6,
+    "driver": "TV·온라인 광고·고객 인센티브",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "기술 비용(클라우드)",
+    "stage": "판관비",
+    "pct_rev": 0.0328,
+    "prior_pct": 0.0317,
+    "fixed": 0.8,
+    "driver": "클라우드·소프트웨어",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "카드·은행 수수료",
+    "stage": "판관비",
+    "pct_rev": 0.0293,
+    "prior_pct": 0.029,
+    "fixed": 0.0,
+    "driver": "결제·Wave 결제 수수료",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "컨설팅·외주",
+    "stage": "판관비",
+    "pct_rev": 0.0267,
+    "prior_pct": 0.0277,
+    "fixed": 0.5,
+    "driver": "외주 서비스",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "기타 영업비용",
+    "stage": "판관비",
+    "pct_rev": 0.0482,
+    "prior_pct": 0.0507,
+    "fixed": 0.5,
+    "driver": "법률·보험·소모품·출장·은행 파트너 수수료",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "감가상각",
+    "stage": "기타",
+    "pct_rev": 0.031,
+    "prior_pct": 0.0311,
+    "fixed": 1.0,
+    "driver": "지점 설비·소프트웨어·인수 무형",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   }
+  ],
+  "products": [
+   {
+    "name": "미국 대면 세무 신고",
+    "rev_share": 0.649,
+    "rev_share_basis": "공시",
+    "gpm": 0.35,
+    "gpm_basis": "사업별 원가 미공시 — 현장 인건비·임차를 대면 사업에 몰아 넣은 추정 — 범위 중간값(30~40% / 60~80%)",
+    "bom": [
+     {
+      "item": "세무 전문가 시즌 인건비",
+      "share": [
+       0.45,
+       0.55
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+      "pass_through": "미확인",
+      "why": "현장 인건비 $996.7M의 대부분"
+     },
+     {
+      "item": "지점 임차",
+      "share": [
+       0.2,
+       0.27
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+      "pass_through": "미확인",
+      "why": "임차·설비 $457.2M"
+     },
+     {
+      "item": "마케팅",
+      "share": [
+       0.08,
+       0.12
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+      "pass_through": "미확인",
+      "why": "광고 $277.8M 배분"
+     }
+    ]
+   },
+   {
+    "name": "DIY 세무 소프트웨어",
+    "rev_share": 0.0975,
+    "rev_share_basis": "공시",
+    "gpm": 0.7,
+    "gpm_basis": "사업별 원가 미공시 — 소프트웨어 업계 수준을 대입한 추정 — 범위 중간값(30~40% / 60~80%)",
+    "bom": [
+     {
+      "item": "클라우드·기술",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+      "pass_through": "미확인",
+      "why": "기술 비용 $129.3M 일부"
+     },
+     {
+      "item": "온라인 광고",
+      "share": [
+       0.3,
+       0.45
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+      "pass_through": "미확인",
+      "why": "DIY 고객 확보"
+     },
+     {
+      "item": "결제 수수료",
+      "share": [
+       0.05,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+      "pass_through": "미확인",
+      "why": "카드 결제"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-06-30",
+  "summary": "핵심 투입물은 시즌 세무 전문가와 은행 파트너다. 환급 이전·선지급·Emerald Card는 Pathward 한 곳이 발행하고, 데이터 처리는 FIS, 기업 기술은 Microsoft에 기댄다(10-K 단일 공급원 위험)",
+  "links": [
+   {
+    "item": "시즌 세무 전문가",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "자체 고용(성수기 73,400명)",
+      "role": "신고 대행",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "보통",
+    "capacity_basis": "10-K: 시즌 인력 확보·교육에 의존",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 3,
+    "top_share": "미확인",
+    "region_share": 0.93,
+    "region": "미국",
+    "secured": "내재화",
+    "why": "시즌 직전 채용·교육",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "item": "환급 연계 은행 상품",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Pathward, N.A.",
+      "role": "RT·RA·Emerald Card·Spruce·EA 발행",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "여유",
+    "capacity_basis": "10-K: 단일 파트너 의존 위험만 공시",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 12,
+    "top_share": 1.0,
+    "region_share": 1.0,
+    "region": "미국",
+    "secured": "장기계약",
+    "why": "은행 인가가 필요한 상품",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "item": "데이터 처리·카드 제작",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "FIS",
+      "role": "데이터 처리·카드 제작",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "여유",
+    "capacity_basis": "10-K",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 12,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미국",
+    "secured": "장기계약",
+    "why": "카드 상품 운영",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "item": "지점 임차",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "다수 임대인",
+      "role": "지점 공간(보통 5/1~4/30 계약, 2~5년)",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "여유",
+    "capacity_basis": "운용리스 부채 $602M",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 1,
+    "top_share": "미확인",
+    "region_share": 0.93,
+    "region": "미국",
+    "secured": "장기계약",
+    "why": "지점망 유지",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-06-30",
+  "unit": "지점·세무 전문가(서비스 회사 — 생산 설비 없음)",
+  "summary": "미국 지점 직영 6,802·가맹 1,814곳(2026-03-31), 대부분 임차. 본사(미주리 캔자스시티)만 자가. 성수기 고용 73,400명이 사실상 캐파다. CAPEX는 매출의 약 2%(FY26 $82.6M)이고 FY29 $140M으로 늘린다(지점 재배치)",
+  "current": {
+   "nameplate": 8616,
+   "utilization": "미확인",
+   "basis": "지점 수(직영 6,802·가맹 1,814, 2026-03-31) — 처리 능력 대신 지점 수를 캐파로 쓴다. 성수기 인력 73,400명",
+   "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+  },
+  "plans": [
+   {
+    "name": "상담형 모델 지점 시험(약 650곳)",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2027-01",
+    "capex": "미확인",
+    "blocker": "실행 일관성·교육",
+    "source": "1Q FY27 콜(2026-11-09)"
+   },
+   {
+    "name": "지점 재배치·리프레시(CAPEX $83M → $140M)",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2029-06",
+    "capex": 0.14,
+    "blocker": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2025",
+    "capex": 0.082,
+    "rev": 3.761,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 0.0826,
+    "rev": 3.9454,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2027",
+    "capex": 0.0958,
+    "rev": 4.134,
+    "kind": "컨센서스"
+   },
+   {
+    "period": "FY2029",
+    "capex": 0.14,
+    "rev": 4.625,
+    "kind": "가이던스"
+   }
+  ],
+  "facilities": {
+   "count": 8622,
+   "count_basis": "10-K Item 1·2 — 미국 직영 6,802·가맹 1,814곳(2026-03-31) + 본사·캐나다 2·호주 1·인도 2 사무소. 개별 지점 위치는 미공시",
+   "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+   "items": [
+    {
+     "name": "본사",
+     "location": "미국 미주리 캔자스시티",
+     "owned": "소유",
+     "use": "본사",
+     "capacity": "미확인",
+     "capacity_basis": "사무 시설 — 생산능력 개념 없음",
+     "status": "가동"
+    },
+    {
+     "name": "미국 직영 지점군",
+     "location": "미국 전역(모든 하원 선거구)",
+     "owned": "임차",
+     "use": "대면 세무 신고",
+     "capacity": {
+      "value": 6802,
+      "unit": "지점",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "미국 가맹 지점군",
+     "location": "미국 전역",
+     "owned": "위탁",
+     "use": "대면 세무 신고(로열티)",
+     "capacity": {
+      "value": 1814,
+      "unit": "지점",
+      "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+     },
+     "status": "가동"
+    },
+    {
+     "name": "캐나다 본부",
+     "location": "캐나다 캘거리·토론토",
+     "owned": "임차",
+     "use": "캐나다 사업 본부",
+     "capacity": "미확인",
+     "capacity_basis": "사무 시설",
+     "status": "가동"
+    },
+    {
+     "name": "호주 본부",
+     "location": "호주 뉴사우스웨일스 손리",
+     "owned": "임차",
+     "use": "호주 사업 본부",
+     "capacity": "미확인",
+     "capacity_basis": "사무 시설",
+     "status": "가동"
+    },
+    {
+     "name": "인도 공유 서비스 센터",
+     "location": "인도 하이데라바드·트리반드룸",
+     "owned": "임차",
+     "use": "후선 업무·기술",
+     "capacity": "미확인",
+     "capacity_basis": "사무 시설",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "생산 공장이 없고 지점 대부분이 소형 임차 점포라 위성 영상으로 볼 부지가 없다(본사 1곳만 자가)"
+ },
+ "leaders": {
+  "as_of": "2026-12-14",
+  "summary": "Curtis Campbell CEO(2026-01~)는 TaxAct CEO(2018~2023) 출신으로 제품 총괄에서 올라왔다. CFO Tiffany Mason(2024-09~)은 Driven Brands CFO·Lowe's 재무 출신이다",
+  "people": [
+   {
+    "name": "Curtis A. Campbell",
+    "role": "사장·CEO",
+    "since": "2026-01",
+    "profile": "TaxAct CEO(2018~2023), Capital One 이사급, HRB 글로벌 소비자 세무 사장·최고제품책임자(2024~2026)",
+    "business": "TaxAct·Capital One",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "Tiffany L. Mason",
+    "role": "CFO",
+    "since": "2024-09",
+    "profile": "Driven Brands CFO(2020~2023), Lowe's 임시 CFO(2018)·재무 담당",
+    "business": "Driven Brands·Lowe's",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   {
+    "name": "Dara S. Redler",
+    "role": "최고법무·행정책임자",
+    "since": "2022-01",
+    "profile": "Tilray 법무총괄, Coca-Cola 법무",
+    "business": "Tilray·Coca-Cola",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "CEO의 DIY 세무 소프트웨어(TaxAct) 운영 경험 — 하이브리드·디지털 채널 전략",
+    "strength": 2,
+    "exposure": "미확인",
+    "basis": "공시",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   }
+  ]
+ },
+ "social": {
+  "as_of": "2026-12-14",
+  "summary": "리테일 언급이 거의 없다(Quantral 24시간·7일 null, 월간 요약 없음). 최근 글은 Intuit 실적을 근거로 한 약세 논지 1건이다",
+  "narratives": [
+   {
+    "channel": "X",
+    "theme": "Intuit 하이브리드(AI + 전문가 서명) 상품이 대면 가격을 깎는다",
+    "expectation": "하향",
+    "vs_fact": "미확인 — Intuit 상품 영향은 2027 시즌 숫자로만 확인",
+    "share": 0.6
+   },
+   {
+    "channel": "X",
+    "theme": "AI 세무 공포가 지나치다(OpenAI 세무 에이전트 글에도 주가가 버텼다)",
+    "expectation": "상향",
+    "vs_fact": "확인 — 5/28 전후 주가 유지",
+    "share": 0.4
+   }
+  ],
+  "turn": "2026-05 시즌 실적(+23.8%) 뒤 AI 공포가 누그러졌다는 글이 나왔다",
+  "views": [
+   {
+    "side": "약세",
+    "claim": "Intuit의 AI·전문가 결합 신고가 대면 신고의 가격 결정력을 약하게 만든다",
+    "basis": "Intuit 1Q FY27 콜(11/19)",
+    "source": "X",
+    "date": "2026-11-20",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "강세",
+    "claim": "AI 에이전트 글이 나와도 세무 대행주가 오르는 건 공포가 과했다는 뜻",
+    "basis": "OpenAI 블로그(5/28)",
+    "source": "X",
+    "date": "2026-05-28",
+    "check": "확인"
+   }
+  ],
+  "few": true
+ },
+ "multiple_view": {
+  "adj": 0.0,
+  "why": "조정 없음 — AI 대체·업계 정체 위험은 약세 시나리오 확률에 이미 들어 있다",
+  "evidence": []
+ },
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "pq": {
+  "none": "가격(NAC)·물량(신고 건수)을 연 1회만 공시해 분기 분해 표본이 부족하다 — FY26 NAC +4.0%·직영 물량 +2.0%(10-K)"
+ },
+ "sync": {
+  "none": "세무 대행 매출은 무역·PPI 품목 지표로 따라가지 않는다 — 수요는 신고 건수·세법 복잡도에 달렸다"
+ },
+ "midterm": {
+  "sub": "software",
+  "etf": "AMEX:XLY",
+  "exposure": 0.0,
+  "why": "정책 채널 표에 세무 대행 칸이 없다. 실제 채널은 IRS 무료 직접 신고(Direct File) 존폐 — 민주 의회는 재확대 쪽(가설, 측정 안 함). 매출 93% 미국"
+ },
+ "guru": {
+  "horizon_years": 5,
+  "target_multiple": 2,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "회사 장기 틀도 매출 연 4~6%라 5년 2배(연 15%)는 자사주·배당을 더해야 겨우 닿는다",
+    "evidence": "투자자의 날 8-K https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM GAAP 영업이익 $883M ÷ 투하자본 약 $1.5B — 자본이 적게 드는 사업이라 ROIC가 매우 높다(자기자본이 계절적으로 음수라 분모 변동 큼)",
+    "evidence": "1Q FY27 10-Q https://www.sec.gov/Archives/edgar/data/12659/000001265926000036/hrb-20260930.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "CAPEX는 매출의 2%뿐이고 FCF의 85% 이상을 배당·자사주로 돌린다 — 안에서 복리로 굴릴 곳이 적다",
+    "evidence": "투자자의 날 8-K https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "새 CEO가 DIY(TaxAct) 운영 경험이 있고 제품 총괄 시절 대면 점유율 안정을 이끌었다 — 다만 내부자 장내 매수는 없다",
+    "evidence": "FY26 10-K https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "FY26 직영 물량 +2.0%, 전환율 +2.0%·유지율 +1.9%로 3년 하락이 멈췄고 EPS 가이던스가 올랐다",
+    "evidence": "FY26 10-K https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+   },
+   "mispricing": {
+    "verdict": "pass",
+    "why": "Fwd P/E 약 7.8배로 동종 중앙값 18.3배의 절반 아래, GS가 든 회사 10년 평균 EV/EBITDA 7.5배보다도 낮다",
+    "evidence": "knowledge/models/companies/us-hrb/datapack.json peers"
+   }
+  },
+  "dissent": {
+   "view": "change",
+   "why": "점유율 회복은 한 시즌 숫자이고, AI 하이브리드 경쟁이 본격화되는 2027 시즌이 진짜 시험이다"
+  },
+  "hold": {
+   "kpis": [
+    "미국 대면 신고 건수(직영)",
+    "대면 NAC 증가율",
+    "FCF와 자사주 매입액"
+   ],
+   "rule": "가격만 빠지고 지표가 살아 있으면 판단을 유지한다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "AI 공포가 배수를 눌렀다",
+    "claim": "Fwd P/E 약 7.8배 — 동종 18.3배, 회사 10년 평균 EV/EBITDA 7.5배보다 낮다",
+    "evidence": "동종 5곳·GS 노트",
+    "variant": "점유율이 지켜지면 배수 정상화 여지",
+    "proof": "2027 시즌 대면 물량",
+    "source": "datapack peers"
+   },
+   {
+    "title": "EPS 성장의 절반은 자사주",
+    "claim": "FY29 EPS 연 17% 목표 중 매출 성장은 4~6%",
+    "evidence": "투자자의 날",
+    "variant": "주식 수 감소가 하방을 받친다",
+    "proof": "FY27 자사주 $500M 집행",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm"
+   },
+   {
+    "title": "비용이 먼저 늘었다",
+    "claim": "1Q 비용 +11.1% > 매출 +10.2%",
+    "evidence": "1Q 10-Q",
+    "variant": "투자는 시즌에 회수돼야 한다",
+    "proof": "3Q FY27(3월 분기) 마진",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000036/hrb-20260930.htm"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-05-06",
+    "status": "완료",
+    "kind": "생성",
+    "event": "3Q FY26 시즌 실적 — 직영 물량 증가",
+    "reaction": "급등",
+    "check": "완료"
+   },
+   {
+    "date": "2026-08-11",
+    "status": "완료",
+    "kind": "생성",
+    "event": "FY27 가이던스",
+    "reaction": "급등",
+    "check": "완료"
+   },
+   {
+    "date": "2026-12-03",
+    "status": "완료",
+    "kind": "확인",
+    "event": "투자자의 날 FY29 틀·자사주 $1.5B",
+    "reaction": "보합",
+    "check": "완료"
+   },
+   {
+    "date": "2027-02-03",
+    "status": "예정",
+    "kind": "확인",
+    "event": "2Q FY27 실적(예상)",
+    "reaction": "미정",
+    "check": "시즌 초반 물량"
+   },
+   {
+    "date": "2027-05-05",
+    "status": "예정",
+    "kind": "확인",
+    "event": "3Q FY27 시즌 실적(예상)",
+    "reaction": "미정",
+    "check": "대면 점유율·NAC"
+   }
+  ],
+  "trade": {
+   "watch": "지지 구간 근처",
+   "confirm": "2027 시즌 대면 물량 증가",
+   "invalid": "대면 물량 감소와 NAC 둔화 동시",
+   "trim": "목표주가 근처",
+   "style": "시즌 실적일 변동 ±15~25%"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "7.8배는 AI 공포 과잉, 자사주로 EPS 연 두 자릿수",
+    "evidence": [
+     "Fwd P/E 7.8배",
+     "FY27 자사주 $500M"
+    ],
+    "falsifier": "2027 대면 물량 감소"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "점유율 안정·가이던스 상향",
+    "evidence": [
+     "직영 물량 +2.0%"
+    ],
+    "falsifier": "FY27 EPS 가이던스 하향"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "싸지만 성장이 없다",
+    "evidence": [
+     "업계 성장 0.5% 미만"
+    ],
+    "falsifier": "점유율 2년 연속 상승"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "AI 하이브리드가 대면 가격을 깎는다",
+    "evidence": [
+     "Intuit 하이브리드 상품"
+    ],
+    "falsifier": "대면 NAC +4% 유지"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "대면 세무의 구조적 쇠퇴, 낮은 배수는 함정",
+    "evidence": [
+     "과거 3년 점유율 하락"
+    ],
+    "falsifier": "2027 시즌 점유율 상승"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "동종 절반 아래 배수다"
+     },
+     {
+      "seat": "Buy",
+      "text": "점유율이 멈췄고 EPS 가이던스가 올랐다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "업계가 크지 않는다"
+     },
+     {
+      "seat": "Sell",
+      "text": "AI가 대면의 이유를 깎는다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "싼 데는 이유가 있다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "EPS 성장 절반이 자사주라 사업 성장은 4~6%다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "AI 공포 최고점 2월에도 시즌 물량은 늘었다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "1Q 비용이 매출보다 빨랐다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "전환율 +2.0%·유지율 +1.9%는 숫자다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Neutral",
+      "text": "DIY 쪽 이동 30bp를 회사도 가정했다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "GS는 4.75배를 정당하다고 본다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "FCF 수익률 약 13%면 성장 없이도 돈이 된다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "Second Look 효과는 회사도 미검증이라 했다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "대면 NAC는 4% 올랐다 — 가격 결정력이 있다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "애널리스트 다수가 Hold·Sell이다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "시즌 확인 전이라 한 단계 낮춘다",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "유지",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Neutral",
+      "text": "FCF 수익률은 인정",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Sell",
+      "text": "2027 시즌 전까지 중립",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "유지",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Buy",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "FCF 수익률과 동종 대비 낮은 배수가 성장 정체 반박을 이겼지만, AI 경쟁 확인은 2027 시즌으로 남았다",
+   "dissent": "Strong Sell 자리는 대면 세무의 구조적 쇠퇴를 근거로 Sell을 지켰다"
+  }
+ },
+ "unknown_hunt": [
+  {
+   "item": "고객 신고 건수·점유율 수치",
+   "tried": [
+    "10-K",
+    "1Q 10-Q",
+    "콜·투자자의 날"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "사업별 원가·마진",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "투자자의 날"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "신고 처리 시간(실행 속도)",
+   "tried": [
+    "10-K",
+    "콜",
+    "투자자의 날"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "13F 기관 증감",
+   "tried": [
+    "Fiscal.ai holders(한도)",
+    "Easyconomics 개요",
+    "SEC 13G 목록"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "애널리스트 평균 목표가",
+   "tried": [
+    "Fiscal.ai(한도)",
+    "Finnhub·FMP",
+    "Easyconomics 개요"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "동종 Fwd 2Y·3Y 배수",
+   "tried": [
+    "Fiscal.ai(한도)",
+    "Finnhub·FMP",
+    "Easyconomics 개요"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "Wave 활성 사업자 수·유지율",
+   "tried": [
+    "10-K",
+    "콜",
+    "투자자의 날"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "경영진 정치·학연·사회 연결",
+   "tried": [
+    "10-K",
+    "위임장",
+    "8-K"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "지점 가동률·처리 능력",
+   "tried": [
+    "10-K Item 2",
+    "콜",
+    "투자자의 날"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "기타",
+   "tried": [
+    "10-Q",
+    "보도자료",
+    "콜"
+   ],
+   "found": "없음"
+  }
+ ],
+ "quarters_hist": {
+  "source": "SEC XBRL(10-K·10-Q) — 매출원가 미공시라 cogs = 총영업비용 − 판관비(XBRL) − 감가상각(계산). 4분기(6월) = 연간 − 9개월",
+  "key": "NYSE_HRB",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2024-12-31",
+    "rev": 179070000,
+    "cogs": 285014000,
+    "gp": -105944000,
+    "sga": 158152000,
+    "rd": 0.0,
+    "da": 29195000,
+    "other": 0.0,
+    "op": -293291000
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 2277104000,
+    "cogs": 940171000,
+    "gp": 1336933000,
+    "sga": 329399000,
+    "rd": 0.0,
+    "da": 29221000,
+    "other": 0.0,
+    "op": 978313000
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 1111011000,
+    "cogs": 503349000,
+    "gp": 607662000,
+    "sga": 206803000,
+    "rd": 0.0,
+    "da": 29580000,
+    "other": 0.0,
+    "op": 371279000
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 203551000,
+    "cogs": 245095000,
+    "gp": -41544000,
+    "sga": 136565000,
+    "rd": 0.0,
+    "da": 28922000,
+    "other": 0.0,
+    "op": -207031000
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 198865000,
+    "cogs": 309918000,
+    "gp": -111053000,
+    "sga": 157825000,
+    "rd": 0.0,
+    "da": 30001000,
+    "other": 0.0,
+    "op": -298879000
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 2398107000,
+    "cogs": 1000432000,
+    "gp": 1397675000,
+    "sga": 329332000,
+    "rd": 0.0,
+    "da": 31519000,
+    "other": 0.0,
+    "op": 1036824000
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 1144869000,
+    "cogs": 518522000,
+    "gp": 626347000,
+    "sga": 217577000,
+    "rd": 0.0,
+    "da": 31998000,
+    "other": 0.0,
+    "op": 376772000
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 224336000,
+    "cogs": 278083000,
+    "gp": -53747000,
+    "sga": 145955000,
+    "rd": 0.0,
+    "da": 32191000,
+    "other": 0.0,
+    "op": -231893000
+   }
+  ]
+ },
+ "events": [
+  {
+   "date": "2025-11-19",
+   "tag": "전 CEO 장내 매도 $5.7M(Form 4)",
+   "kind": "insider"
+  },
+  {
+   "date": "2026-01-20",
+   "tag": "CEO 교체 — Curtis Campbell 취임(8-K)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-02-03",
+   "tag": "2Q FY26 실적",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-02-11",
+   "tag": "−8.6% 급락(원인 미확인)",
+   "kind": "sector"
+  },
+  {
+   "date": "2026-05-06",
+   "tag": "3Q FY26 시즌 실적(+23.8%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-11",
+   "tag": "4Q FY26 실적·FY27 가이던스(+16.1%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-09",
+   "tag": "1Q FY27 실적",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "투자자의 날 — FY29 틀·자사주 $1.5B / GS Sell $41",
+   "kind": "8-K"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-03",
+   "kind": "실적",
+   "tag": "2Q FY26 실적",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-06",
+   "kind": "실적",
+   "tag": "3Q FY26 시즌 실적",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-08-11",
+   "kind": "실적",
+   "tag": "4Q FY26·FY27 가이던스",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-09",
+   "kind": "실적",
+   "tag": "1Q FY27 실적",
+   "q": "3Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "내러티브",
+   "tag": "투자자의 날 FY29 틀",
+   "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm"
+  }
+ ],
+ "terms": {
+  "NAC": "고객 1건당 평균 순요금",
+  "DIY": "직접 신고 소프트웨어",
+  "RT": "환급 이전 — 세무 수수료를 환급금에서 떼는 상품",
+  "RA": "무이자 환급 선지급 대출",
+  "PoM": "Peace of Mind 연장 보장(세무 감사 지원)",
+  "TIS": "Tax Identity Shield 신원 보호",
+  "EA": "Emerald Advance 신용한도",
+  "CLOC": "약정 신용한도",
+  "AGI": "조정총소득",
+  "IRS": "미 국세청",
+  "Wave": "소상공인 회계·결제 소프트웨어",
+  "Second Look": "신규 고객 과거 3년 신고 재검토 서비스",
+  "AEL": "지역 경험 리더(시즌 지점 관리직)",
+  "TAM": "전체 시장 규모",
+  "CPA": "공인회계사",
+  "LTV": "고객 생애 가치",
+  "Direct File": "IRS 무료 직접 신고",
+  "Pro Tier": "Wave 유료 구독 등급",
+  "Emerald Card": "선불 카드",
+  "Spruce": "모바일 금융 계좌",
+  "FCF": "잉여현금흐름",
+  "EBITDA": "이자·세금·감가상각 전 이익",
+  "LD": "하원 로비 공개 보고서",
+  "Form 4": "내부자 거래 보고서",
+  "SG&A": "판매·일반관리비",
+  "RSU": "양도제한 조건부 주식",
+  "PSU": "성과 연동 주식",
+  "DSU": "이연 주식",
+  "TV": "텔레비전"
+ },
+ "names": [
+  "H&R Block",
+  "HRB",
+  "Intuit",
+  "TurboTax",
+  "TaxAct",
+  "Jackson Hewitt",
+  "Liberty Tax",
+  "Pathward",
+  "FIS",
+  "Microsoft",
+  "OpenAI",
+  "ChatGPT",
+  "Goldman Sachs",
+  "Stephens",
+  "Northcoast Research",
+  "ADP",
+  "Paychex",
+  "Paycom",
+  "Western Union",
+  "Driven Brands",
+  "Lowe's",
+  "Capital One",
+  "Tilray",
+  "Coca-Cola",
+  "Blucora",
+  "Finnhub",
+  "Curtis Campbell",
+  "Tiffany Mason",
+  "Paylocity",
+  "Euronet",
+  "GS"
+ ],
+ "assets": {
+  "as_of": "3Q14",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py · 유형·무형 항목은 FY26 10-K 주석 5·6(https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm)",
+  "note_periods": [
+   "2026-06-30",
+   "2025-06-30"
+  ],
+  "ppe": [
+   {
+    "name": "건물(순액)",
+    "kind": "building",
+    "gross": [
+     10.24,
+     12.919
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "split": true
+   },
+   {
+    "name": "컴퓨터·장비(순액)",
+    "kind": "equipment",
+    "gross": [
+     62.881,
+     54.853
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "split": true
+   },
+   {
+    "name": "임차 개량(순액)",
+    "kind": "leasehold",
+    "gross": [
+     67.792,
+     66.758
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "split": true
+   },
+   {
+    "name": "구입 소프트웨어·토지 등(순액)",
+    "kind": "other",
+    "gross": [
+     0.543,
+     0.538
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "split": true
+   }
+  ],
+  "ppe_accum": [
+   529.841
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     812.543,
+     802.053
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "재취득 가맹권",
+    "kind": "finite",
+    "gross": [
+     432.226,
+     415.7
+    ],
+    "accum": [
+     258.297,
+     243.33
+    ],
+    "acquired": true
+   },
+   {
+    "name": "고객 관계",
+    "kind": "finite",
+    "gross": [
+     376.133,
+     354.107
+    ],
+    "accum": [
+     299.569,
+     287.067
+    ],
+    "acquired": true
+   },
+   {
+    "name": "자체 개발 소프트웨어",
+    "kind": "finite",
+    "gross": [
+     118.768,
+     119.959
+    ],
+    "accum": [
+     114.854,
+     117.604
+    ],
+    "acquired": false
+   },
+   {
+    "name": "경업 금지 약정",
+    "kind": "finite",
+    "gross": [
+     24.428,
+     23.07
+    ],
+    "accum": [
+     21.056,
+     20.188
+    ],
+    "acquired": true
+   },
+   {
+    "name": "구입 기술",
+    "kind": "finite",
+    "gross": [
+     68.1,
+     68.1
+    ],
+    "accum": [
+     60.633,
+     55.655
+    ],
+    "acquired": true
+   },
+   {
+    "name": "상표",
+    "kind": "finite",
+    "gross": [
+     5.8,
+     5.8
+    ],
+    "accum": [
+     4.06,
+     3.48
+    ],
+    "acquired": true
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2017,
+    "dep": 119.789,
+    "amort": 62.379
+   },
+   {
+    "year": 2016,
+    "dep": 115.907,
+    "amort": 57.691
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "da": 28.831,
+    "ppe_net": 135.533,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 29.195,
+    "ppe_net": 143.833,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 29.221,
+    "ppe_net": 146.456,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 29.58,
+    "ppe_net": 135.068,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 28.922,
+    "ppe_net": 137.623,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 30.001,
+    "ppe_net": 149.554,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 31.519,
+    "ppe_net": 147.694,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 31.998,
+    "ppe_net": 141.456,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 32.191,
+    "ppe_net": 146.258,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기). 분기 유형자산 총액이 없어 순액 기준",
+  "roic": {
+   "periods": [
+    "TTM 3Q14",
+    "TTM 3Q13"
+   ],
+   "rev": [
+    3030.686,
+    2936.649
+   ],
+   "ebit": [
+    767.631,
+    689.544
+   ],
+   "acq_amort": [
+    62.379,
+    57.691
+   ],
+   "tax_rate": 0.23,
+   "lease_liab": [
+    null,
+    null,
+    null
+   ],
+   "lease_rate": 0.046,
+   "impairment_cum": 151.109,
+   "capital": {
+    "nwc": [
+     68.746,
+     42.514,
+     434.619
+    ],
+    "ppe": [
+     314.531,
+     286.584,
+     242.585
+    ],
+    "goodwill": [
+     478.845,
+     435.667,
+     431.101
+    ],
+    "intangibles": [
+     347.89,
+     280.455,
+     271.533
+    ],
+    "other": [
+     14.635,
+     -42.651,
+     101.72
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q10",
+    "end": "2010-10-31",
+    "rev": 119.59,
+    "ebit": -187.368,
+    "cogs": 231.975,
+    "capex": 26.371,
+    "da": 18.468,
+    "amort": 4.2,
+    "bal": {
+     "ar": 416.333,
+     "inv": null,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 327.881,
+     "rou": null,
+     "goodwill": 867.417,
+     "intangibles": 373.324,
+     "other": 21.186
+    },
+    "lease": null
+   },
+   {
+    "q": "1Q11",
+    "end": "2011-01-31",
+    "rev": 680.296,
+    "ebit": -27.927,
+    "cogs": 494.884,
+    "capex": 16.193,
+    "da": 18.044,
+    "amort": 4.5,
+    "bal": {
+     "ar": 1173.472,
+     "inv": null,
+     "prepaid": null,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 321.075,
+     "rou": null,
+     "goodwill": 849.028,
+     "intangibles": 375.644,
+     "other": 31.67
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q11",
+    "end": "2011-04-30",
+    "rev": 2045.259,
+    "ebit": 1042.053,
+    "cogs": 824.248,
+    "capex": 11.761,
+    "da": 6.632,
+    "amort": 16.7,
+    "bal": {
+     "ar": 230.172,
+     "inv": null,
+     "prepaid": 191.36,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 255.298,
+     "rou": null,
+     "goodwill": 434.151,
+     "intangibles": 275.342,
+     "other": 165.359
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q11",
+    "end": "2011-07-31",
+    "rev": 100.623,
+    "ebit": -204.614,
+    "cogs": 212.584,
+    "capex": 10.953,
+    "da": 16.472,
+    "amort": 5.1,
+    "bal": {
+     "ar": 123.882,
+     "inv": null,
+     "prepaid": 191.36,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 295.22,
+     "rou": null,
+     "goodwill": 742.611,
+     "intangibles": 360.035,
+     "other": 324.188
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q11",
+    "end": "2011-10-31",
+    "rev": 129.194,
+    "ebit": -206.431,
+    "cogs": 227.613,
+    "capex": 29.557,
+    "da": 16.652,
+    "amort": 5.4,
+    "bal": {
+     "ar": 128.062,
+     "inv": null,
+     "prepaid": 191.36,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 257.87,
+     "rou": null,
+     "goodwill": 438.403,
+     "intangibles": 262.106,
+     "other": 253.376
+    },
+    "lease": null
+   },
+   {
+    "q": "1Q12",
+    "end": "2012-01-31",
+    "rev": 663.28,
+    "ebit": -3.696,
+    "cogs": 455.24,
+    "capex": 31.039,
+    "da": 17.77,
+    "amort": 4.7,
+    "bal": {
+     "ar": 1035.902,
+     "inv": null,
+     "prepaid": 230.612,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 260.755,
+     "rou": null,
+     "goodwill": 433.595,
+     "intangibles": 268.148,
+     "other": 234.57
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q12",
+    "end": "2012-04-30",
+    "rev": 2000.674,
+    "ebit": 981.033,
+    "cogs": 806.258,
+    "capex": 10.908,
+    "da": 10.496,
+    "amort": 4.647,
+    "bal": {
+     "ar": 193.858,
+     "inv": null,
+     "prepaid": 314.702,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 240.772,
+     "rou": null,
+     "goodwill": 427.566,
+     "intangibles": 276.664,
+     "other": 37.923
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q12",
+    "end": "2012-07-31",
+    "rev": 96.489,
+    "ebit": -172.413,
+    "cogs": 193.424,
+    "capex": 13.273,
+    "da": 14.534,
+    "amort": 6.0,
+    "bal": {
+     "ar": 116.357,
+     "inv": null,
+     "prepaid": 318.262,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 242.585,
+     "rou": null,
+     "goodwill": 431.101,
+     "intangibles": 271.533,
+     "other": 101.72
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q12",
+    "end": "2012-10-31",
+    "rev": 137.263,
+    "ebit": -165.075,
+    "cogs": 212.011,
+    "capex": 47.447,
+    "da": 16.196,
+    "amort": 7.3,
+    "bal": {
+     "ar": 124.511,
+     "inv": null,
+     "prepaid": 282.874,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 272.438,
+     "rou": null,
+     "goodwill": 434.492,
+     "intangibles": 275.193,
+     "other": 82.194
+    },
+    "lease": null
+   },
+   {
+    "q": "1Q13",
+    "end": "2013-01-31",
+    "rev": 471.979,
+    "ebit": -92.636,
+    "cogs": 377.618,
+    "capex": 35.343,
+    "da": 18.381,
+    "amort": 6.3,
+    "bal": {
+     "ar": 949.16,
+     "inv": null,
+     "prepaid": 331.046,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": null,
+     "ppe": 273.45,
+     "rou": null,
+     "goodwill": 435.256,
+     "intangibles": 288.238,
+     "other": 116.402
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q13",
+    "end": "2013-04-30",
+    "rev": 2200.212,
+    "ebit": 1126.81,
+    "cogs": 747.438,
+    "capex": 17.176,
+    "da": 19.081,
+    "amort": -2.422,
+    "bal": {
+     "ar": 206.835,
+     "inv": null,
+     "prepaid": 390.087,
+     "ap": null,
+     "accrued": 523.921,
+     "deferred_rev": null,
+     "ppe": 267.88,
+     "rou": null,
+     "goodwill": 434.782,
+     "intangibles": 284.439,
+     "other": -93.399
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q13",
+    "end": "2013-07-31",
+    "rev": 127.195,
+    "ebit": -179.555,
+    "cogs": 210.053,
+    "capex": 34.386,
+    "da": 18.62,
+    "amort": 4.254,
+    "bal": {
+     "ar": 121.309,
+     "inv": null,
+     "prepaid": 364.27,
+     "ap": null,
+     "accrued": 443.065,
+     "deferred_rev": null,
+     "ppe": 286.584,
+     "rou": null,
+     "goodwill": 435.667,
+     "intangibles": 280.455,
+     "other": -42.651
+    },
+    "lease": null
+   },
+   {
+    "q": "4Q13",
+    "end": "2013-10-31",
+    "rev": 134.34,
+    "ebit": -180.616,
+    "cogs": 207.063,
+    "capex": 52.54,
+    "da": 22.095,
+    "amort": 4.573,
+    "bal": {
+     "ar": 131.701,
+     "inv": null,
+     "prepaid": 225.66,
+     "ap": null,
+     "accrued": 443.065,
+     "deferred_rev": null,
+     "ppe": 311.157,
+     "rou": null,
+     "goodwill": 442.812,
+     "intangibles": 296.213,
+     "other": 0.651
+    },
+    "lease": null
+   },
+   {
+    "q": "1Q14",
+    "end": "2014-01-31",
+    "rev": 199.77,
+    "ebit": -338.215,
+    "cogs": 349.665,
+    "capex": 38.728,
+    "da": 25.267,
+    "amort": 6.544,
+    "bal": {
+     "ar": 677.221,
+     "inv": null,
+     "prepaid": 345.231,
+     "ap": null,
+     "accrued": 443.065,
+     "deferred_rev": null,
+     "ppe": 314.565,
+     "rou": null,
+     "goodwill": 437.386,
+     "intangibles": 318.719,
+     "other": -54.062
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q14",
+    "end": "2014-04-30",
+    "rev": 2562.99,
+    "ebit": 1461.597,
+    "cogs": 819.399,
+    "capex": 21.357,
+    "da": 27.277,
+    "amort": 6.974,
+    "bal": {
+     "ar": 191.618,
+     "inv": null,
+     "prepaid": 62.94,
+     "ap": null,
+     "accrued": 222.489,
+     "deferred_rev": null,
+     "ppe": 304.911,
+     "rou": null,
+     "goodwill": 436.117,
+     "intangibles": 355.622,
+     "other": 6.636
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q14",
+    "end": "2014-07-31",
+    "rev": 133.586,
+    "ebit": -175.135,
+    "cogs": 197.726,
+    "capex": 25.841,
+    "da": 25.085,
+    "amort": 8.601,
+    "bal": {
+     "ar": 122.315,
+     "inv": null,
+     "prepaid": 74.343,
+     "ap": null,
+     "accrued": 127.912,
+     "deferred_rev": null,
+     "ppe": 314.531,
+     "rou": null,
+     "goodwill": 478.845,
+     "intangibles": 347.89,
+     "other": 14.635
+    },
+    "lease": null
+   }
+  ],
+  "intangible_cap": {
+   "rd": [],
+   "sga": [
+    [
+     2008,
+     788.898
+    ],
+    [
+     2009,
+     648.49
+    ],
+    [
+     2010,
+     480.604
+    ],
+    [
+     2011,
+     529.159
+    ],
+    [
+     2012,
+     618.375
+    ],
+    [
+     2013,
+     604.469
+    ],
+    [
+     2014,
+     633.428
+    ],
+    [
+     2015,
+     653.502
+    ],
+    [
+     2016,
+     719.409
+    ],
+    [
+     2017,
+     675.953
+    ],
+    [
+     2018,
+     668.152
+    ],
+    [
+     2019,
+     722.167
+    ],
+    [
+     2020,
+     744.361
+    ],
+    [
+     2021,
+     802.268
+    ],
+    [
+     2022,
+     837.111
+    ],
+    [
+     2023,
+     800.035
+    ],
+    [
+     2024,
+     813.504
+    ],
+    [
+     2025,
+     846.914
+    ],
+    [
+     2026,
+     841.299
+    ]
+   ]
+  },
+  "missing": [
+   "리스 사용권자산"
+  ],
+  "ppe_note": "10-K 주석 5는 항목별 순액만 공시 — 누적 감가상각 합계는 2026-06-30 $863.8M(재무상태표). 순액을 gross 칸에 넣고 accum 0으로 둔다"
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "12659",
+  "as_of": "2026-12-14",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-09-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/12659/000110465926111942/tm2617324-4_def14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-08-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm"
+  },
+  "form4_12m": {
+   "filings": 28,
+   "read": 28,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 5,
+   "sell_usd": 631807,
+   "sell_planned_n": 2
+  }
+ },
+ "scenario_probs": {
+  "bear": 0.35,
+  "base": 0.3,
+  "bull": 0.35
+ },
+ "scenario_probs_why": "컨센서스 범위가 0.6%로 좁아(애널리스트 5명) 약세·강세 경계가 기본 경로 바로 옆에 붙어 기본 확률이 10%로 깎였다. 회사 가이던스($4.11~4.16B, 중간값 +4.8%)와 FY26 실적 +4.9%가 기본 경로를 받치므로 약세·강세를 각 10%p 기본으로 옮긴다",
+ "overrides": {
+  "margin_base": {
+   "target": 0.245,
+   "year_target": 3,
+   "lr": 0.23
+  },
+  "why": "규칙의 장기 수렴 20%는 HRB의 실제 조정 영업이익률(FY26 약 23.7% = EBITDA $1.06B − 감가상각 $122M ÷ 매출 $3.94B, 계산)보다 낮다. 3년차 24.5%는 회사 FY29 EBITDA 마진 28.8%에서 감가상각 약 3.4%p와 재투자 $225M을 뺀 보수치(추정). 장기 23%는 AI 기반 DIY 가격 압력으로 지금 수준 아래로 둔다(판단)"
+ },
+ "customers_types": {
+  "as_of": "2026-06-30",
+  "period": "FY2026",
+  "summary": "고객은 수백만 개인 가계와 소상공인이다. 매출 10% 이상 단일 고객은 없다(10-K 고객 집중 공시 없음). 가장 빠르게 느는 고객군은 AGI $10만 초과 복잡 가계다",
+  "items": [
+   {
+    "name": "미국 개인 가계(대면 신고)",
+    "alias": "10-K 'assisted tax preparation'",
+    "share": 0.649,
+    "prior": 0.642,
+    "basis": "공시",
+    "buys": "세무 전문가 대행 신고",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+    "why": "FY26 매출 분해 $2.56B ÷ $3.95B"
+   },
+   {
+    "name": "미국 개인 가계(DIY)",
+    "alias": "10-K 'DIY tax preparation'",
+    "share": 0.0975,
+    "prior": 0.102,
+    "basis": "공시",
+    "buys": "온라인·데스크톱 신고 소프트웨어",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+    "why": "FY26 $384.6M"
+   },
+   {
+    "name": "소상공인(세무·Wave)",
+    "alias": "투자자의 날 'small business'",
+    "share": [
+     0.15,
+     0.19
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "소상공인 세무·장부·급여·결제",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000049/hrb-20261203.htm",
+    "why": "회사가 밝힌 FY26 소상공인 매출 약 $700M ÷ $3.95B — 대면 신고 매출과 겹친다"
+   },
+   {
+    "name": "캐나다·호주 가계",
+    "alias": "10-K 'International'",
+    "share": 0.0673,
+    "prior": 0.0657,
+    "basis": "공시",
+    "buys": "현지 세무 신고",
+    "source": "https://www.sec.gov/Archives/edgar/data/12659/000001265926000026/hrb-20260630.htm",
+    "why": "FY26 $265.4M"
+   }
+  ]
+ }
+}
