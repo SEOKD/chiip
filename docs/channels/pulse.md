@@ -96,3 +96,4 @@
 adar_themes.humanoid_robot에 넣어 공시·실적·보도를 상시 수집한다(Pulse extra_focus). 본토 A주 12종목(Unitree·Estun·Leader Drive·Sanhua A·Ningbo Tuopu·Zhongda Leader·Shuanghuan·Ningbo Joyson·Hengli Hydraulic·Wolong Electric·Orbbec·Zhaowei)은 넣지 않는다. 일반 규칙: 상해·심천 상장 종목(id cn-·sh-·sz-)은 어떤 명단에도 팔로업하지 않는다 — 
 adar/core_follow.py MAINLAND가 걸러 낸다. 같은 회사의 홍콩 H주·미국 ADR은 허용.
 - 2026-12-09 · 첫 줄 결론(Pulse 8.8, 표본 40 — Proviser 6-8) · 16:08 MUFG(8306) P1 첫 줄이 '회사｜<a href=Google News 주소>일본어 원제목</a>｜시각'(5.8점) — 11/10·11/19·12/07에 이은 네 번째 재발. 새 문장 규칙을 더하지 않는다(같은 규칙이 이미 있고 10/29 마스터 양식 `종목｜기사｜시간`과 부딪힘) · 바꾼 규칙: 없음 — 마스터 결정 대기(docs/TODO_MASTER.md 21-73 ②, 12-09 근거 보강) · 예상: 결정 후 첫 줄 지표 0.41 → 0.1 감점
+- **기업 줄도 ■ 말머리(2026-12-14 마스터 지시 "이것도 기업 앞에 ■로 말머리를 붙여라"):** 실시간 알림의 `기업: …` 줄은 발송 직전 `notify.company_mark`가 `■ 기업` 머리 + 설명 줄로 바꾼다(■ 결론·■ 근거와 같은 꼴). Portfolio는 기존대로 `- 기업:`.

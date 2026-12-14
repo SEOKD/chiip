@@ -342,11 +342,18 @@ def feed_tidy(text, md=False):
     return "\n".join(out)
 
 
+def company_mark(text):
+    """'기업: 설명' 줄 → '■ 기업' 머리 + 설명 줄(■ 결론과 같은 꼴). 이미 ■가 붙었으면 그대로"""
+    return re.sub(r"(?m)^[ \t]*기업[:：][ \t]*(\S.*)$", r"■ 기업\n\1", text)
+
+
 def _send(text, level="P1", ref=None, html_mode=False, md=False, buttons=None):
     text = feed_tidy(text, md)
     raw_text = text
     if level == "PORTFOLIO":   # Chiip View 항목의 '기업:' 줄도 다른 항목처럼 하이픈으로 시작한다(마스터 지시 2026-10-31)
         text = re.sub(r"(?m)^기업:", "- 기업:", text)
+    elif not html_mode:   # 실시간 알림의 '기업:' 줄도 ■결론·■근거처럼 ■ 말머리 절로(마스터 지시 2026-12-14 "이것도 기업 앞에 ■로 말머리를 붙여라")
+        text = company_mark(text)
     if level == "PULSE" and not html_mode:   # '간단히' 해설 단락마다 ■(마스터 지시 2026-11-18)
         text = pulse_feed.brief_marks(text)
     if level == "PULSE" and not html_mode:   # 기술·세그먼트·제품·정책·프로젝트 이름을 처음 나오는 곳에서 풀이(마스터 지시 2026-10-31)
