@@ -492,6 +492,23 @@ def start_tg_keeper():
     threading.Thread(target=loop, daemon=True).start()
 
 
+def start_ib_keeper():
+    """IB Report 빠른 길을 2분마다 보는 보조 스레드(2026-12-15 마스터 지시 "실시간으로 해설") — chiip-radar는 앞 회차가 도는 동안 새 회차를
+    건너뛰어(IgnoreNew, 회차 최대 22분) 앞 단계 한 번으로는 업로드 감지가 20분 넘게 밀릴 수 있다. 간격은 fast()의 is_due가 프로세스 사이에서 지킨다"""
+    import threading
+    import time
+
+    def loop():
+        while True:
+            time.sleep(120)
+            try:
+                import ib_digest_worker
+                ib_digest_worker.fast()
+            except Exception as exc:
+                common.record_health("ib-digest-fast", False, f"{type(exc).__name__}: {exc}")
+    threading.Thread(target=loop, daemon=True).start()
+
+
 def main(argv=None):
     common.stay_awake()
     ap = argparse.ArgumentParser()
@@ -513,6 +530,7 @@ def main(argv=None):
     import time
     try:
         start_tg_keeper()
+        start_ib_keeper()
         env = common.load_env()
         try:  # 텔레그램 '⭐ 노션 기록' 버튼·답장 메모 처리 → 노션 인텔 아카이브(§21.13)
             import telegram_inbox
