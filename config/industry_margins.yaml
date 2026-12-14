@@ -1,0 +1,26 @@
+# DCF 장기 수렴 영업이익률·매출/투하자본 — 업종별(2026-12-14 마스터 승인 "Yes, fix here", ADR-054 후속)
+# 예전에는 모든 업종이 장기 이익률 15%로 수렴했다(build_drivers 기본값) — 고마진 업종(소프트웨어·반도체)은 낮게, 저마진 업종(EMS·건설·방산)은 높게 잡혔다.
+# 출처: Aswath Damodaran, NYU Stern 데이터 — 미국, "Data used is as of January 2026"
+#   이익률: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html — Pre-tax Unadjusted Operating Margin(GAAP 영업이익 ÷ 매출, SBC 비용 포함 — Chiip DCF 이익률과 같은 기준)
+#   매출/투하자본: https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/capex.html — Sales/ Invested Capital (LTM)
+# 2026-12-14 Chiip 확인(웹 페이지 원문). 업종 총합 이익률이라 적자 기업이 많은 업종은 낮게 나온다 — distorted: true면 floor(시장 전체, 금융 제외)를 하한으로.
+# 등록부 prm-v2-lr-industry. 표에 없는 업종은 default.
+source_date: "2026-01"
+default: {lr: 0.15, s2c: null, row: "업종 표 없음 — 옛 일괄 기본값 15%"}
+floor: {lr: 0.122, row: "Total Market (without financials) 12.20%"}
+band: 0.05   # 회사 SBC 전 컨센서스 목표 이익률에서 이만큼(±)만 업종 쪽으로 — 하위 업종 차이(패키징 vs 팹리스)를 업종 키 하나로 덮지 않게(industry_lr.effective)
+industries:
+  semiconductor:        {lr: 0.3533, s2c: 1.21, row: "Semiconductor"}
+  semicap:              {lr: 0.2617, s2c: 1.85, row: "Semiconductor Equip"}
+  software:             {lr: 0.3298, s2c: 1.54, row: "Software (System & Application)"}
+  software_internet:    {lr: 0.0369, s2c: 1.35, row: "Software (Internet)", distorted: true}
+  computers:            {lr: 0.2248, s2c: 3.62, row: "Computers/Peripherals"}
+  electronics:          {lr: 0.1042, s2c: 2.38, row: "Electronics (General)"}
+  electrical_equipment: {lr: 0.0953, s2c: 2.03, row: "Electrical Equipment"}
+  machinery:            {lr: 0.1586, s2c: 1.95, row: "Machinery"}
+  aerospace_defense:    {lr: 0.0865, s2c: 2.74, row: "Aerospace/Defense"}
+  telecom_equipment:    {lr: 0.2070, s2c: 2.57, row: "Telecom. Equipment"}
+  power_utility:        {lr: 0.2349, s2c: 0.30, row: "Utility (General)"}
+  power_ipp:            {lr: 0.2147, s2c: 0.37, row: "Power"}
+  oilfield_services:    {lr: 0.0465, s2c: 2.79, row: "Oilfield Svcs/Equip."}
+  oil_gas_ep:           {lr: 0.2542, s2c: 0.57, row: "Oil/Gas (Production and Exploration)"}

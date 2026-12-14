@@ -9172,3 +9172,42 @@ params:
   fit:
     method: 전환기 한정 — 새 기준 행이 쌓이면 폐기
     target: 해당 없음
+- id: prm-v2-lr-industry
+  model: valuation.v2
+  binding: config/industry_margins.yaml#source_date
+  value: 2026-01
+  unit: 업종 표 기준월(값은 industries — semiconductor 35.3%·software 33.0%·electronics 10.4%·electrical_equipment 9.5% 등, GAAP 영업이익률·매출/투하자본)
+  status: prior
+  prior:
+    value: Damodaran 2026-01 미국 업종 표
+    basis: '모든 업종 장기 이익률 15% 수렴(옛 build_drivers 기본값)을 업종 총합 이익률로 — 고마진 업종은 낮게, 저마진 업종은 높게 잡혔다. 적자 기업이 많은 업종은 시장 전체(금융 제외) 12.2% 하한'
+    source: 'Damodaran, margin.html·capex.html(Data used is as of January 2026, 2026-12-14 원문 확인)'
+  fit:
+    method: 연 1회 표 갱신(1월). 업종 이익률 대신 회사 과거 10년 이익률 중앙과의 혼합을 그림자 비교
+    target: DCF 가치 ÷ 12개월 뒤 실현 가격 로그 오차
+- id: prm-v2-lr-band
+  model: valuation.v2
+  binding: config/industry_margins.yaml#band
+  value: 0.05
+  unit: 이익률 %p
+  status: prior
+  prior:
+    value: 0.05
+    basis: '업종 키 하나가 하위 업종 이익률 차이를 덮는다(반도체 총합 35% vs 패키징·테스트 10%대) — 회사 SBC 전 컨센서스 목표 이익률에서 ±5%p 안으로만 업종 쪽으로. 수익성 차이의 일부는 오래 남는다(Fama·French 2000 — 기대 수익성 대비 편차가 회귀, 원문 수치 미대조)'
+    source: 치입 운영 가정(ADR-054 후속)
+  fit:
+    method: 띠 ±3·5·10%p·제한 없음 그림자 DCF 비교
+    target: DCF 가치 로그 오차
+- id: prm-tb-mult-revert-min-margin
+  model: tenbagger.report
+  binding: config/tenbagger.yaml#multiple_select.revert_min_margin
+  value: 0.05
+  unit: 이익률(P/E는 순이익률, EV/EBITDA는 EBITDA 이익률)
+  status: prior
+  prior:
+    value: 0.05
+    basis: '배수 괴리 지속에서 이익 왜곡을 가르는 기준 — 배수 OUTLIER 위이고 다음 4개 분기 이익률 5% 밑 또는 다음 해 이익 +50% 초과면 왜곡. 배수 크기만 보면 CRWD(비GAAP 순이익률 23%)의 진짜 프리미엄도 막았다'
+    source: 치입 운영 가정(ADR-054 후속)
+  fit:
+    method: 왜곡 판정 종목의 목표주가 오차를 따로 집계
+    target: 목표주가 로그 오차

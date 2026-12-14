@@ -362,9 +362,29 @@ def select_multiple(m, dp, cfg):
     cur_m = c2 * (1 + drift) if c2 else float(v.get("current") or 0)
     cur_txt = (f"재평가 없을 때 12개월 뒤 배수 {cur_m:.1f}배(지금 Fwd 2Y {c2:.1f}배 × {1 + drift:.2f})" if c2
                else f"지금 {cur_m:.1f}배(Fwd 2Y 배수 없음)")
+    # 이익 왜곡 판정(2026-12-14 고침): 배수가 OUTLIER 위이고, 그 까닭이 이익 왜곡일 때만 — 다음 4개 분기 이익률이 revert_min_margin(5%) 밑이거나
+    # 다음 해 이익이 50% 넘게 뛰는(지금 이익이 눌린) 경우. CRWD P/E 148배는 비GAAP 순이익률 23%·성장 27%의 진짜 프리미엄이라 괴리 지속을 한다.
+    # 저마진 업종(EMS 순이익률 3%대)은 배수가 OUTLIER 밑이면 왜곡으로 보지 않는다. 이익률을 잴 수 없으면 배수 기준만
+    ntm_, prof_ = (dp.get("forward") or {}).get("ntm") or {}, dp.get("profile") or {}
+    rev_, mg_ = ntm_.get("revenue"), None
+    try:
+        if rev_ and rev_ > 0 and dp.get("unit", "B$") == "B$":
+            if v["key"].startswith("pe") and ntm_.get("eps") is not None and prof_.get("shares_basic"):
+                mg_ = float(ntm_["eps"]) * float(prof_["shares_basic"]) * 1e9 / float(rev_)
+            elif v["key"].startswith("ev_ebitda") and ntm_.get("ebitda") is not None:
+                mg_ = float(ntm_["ebitda"]) / float(rev_)
+    except (TypeError, ValueError):
+        mg_ = None
+    min_m = float(cfg.get("revert_min_margin", 0.05))
+    k1_ = "eps" if v["key"].startswith("pe") else "ebitda"
+    h2_ = (((dp.get("forward") or {}).get("horizons") or {}).get("2") or {}).get(k1_)
+    jump_ = (float(h2_) / float(ntm_[k1_]) - 1) if (h2_ and ntm_.get(k1_) and float(ntm_[k1_]) > 0) else None
+    distorted = cur_m > OUTLIER.get(v["key"], float("inf")) and (mg_ is None or mg_ < min_m or (jump_ is not None and jump_ > 0.5))
     if hl and value > 0 and cur_m > 0:
-        if cur_m > OUTLIER.get(v["key"], float("inf")):
-            rev_row = ["배수 괴리 지속(12개월 부분 회귀)", "+0%", f"{cur_txt}가 이익 왜곡 구간({OUTLIER[v['key']]:.0f}배 위)이라 계산하지 않음 — 앵커 그대로"]
+        if distorted:
+            rev_row = ["배수 괴리 지속(12개월 부분 회귀)", "+0%", f"{cur_txt}가 {OUTLIER[v['key']]:.0f}배 위이고 " + (
+                f"다음 4개 분기 이익률 {mg_:.1%}가 {min_m:.0%} 밑" if mg_ is not None and mg_ < min_m else (f"다음 해 이익 {jump_:+.0%}로 지금 이익이 눌려" if jump_ is not None and jump_ > 0.5 else "이익률을 잴 수 없어"))
+                + " 배수가 이익 왜곡으로 부풀었다고 보고 계산하지 않음 — 앵커 그대로"]
         else:
             keep = 0.5 ** (1.0 / float(hl))
             lo_r, hi_r = cfg.get("revert_clip", [1 / 3, 3.0])

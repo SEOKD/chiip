@@ -53,6 +53,19 @@ def load_company(entity):
     """drivers.yaml + 리스 일관 처리(방식 A, ADR-026) — 리스 부채를 순차입에, 리스 내재 이자를 마진에(scenarios.drivers가 더한다)"""
     co = yaml.safe_load((ROOT / "knowledge" / "models" / "companies" / entity / "drivers.yaml").read_text(encoding="utf-8"))
     import leases
+    try:   # 옛 일괄 장기 이익률 15%가 그대로 남은 동인은 업종 값으로(Damodaran 2026-01, 2026-12-14 — build_drivers가 새로 만들면 처음부터 업종 값). 모델이 덮어쓴 값은 그대로
+        import industry_lr
+        dp0 = leases.load_datapack(entity) or {}
+        bm = ((co.get("scenarios") or {}).get("base") or {}).get("margin")
+        sbc0 = dp0.get("sbc_pct_rev") if ((dp0.get("consensus") or {}).get("margin_basis") == "non_gaap") else None
+        ilr = industry_lr.effective(co.get("industry"), bm.get("target") if isinstance(bm, dict) else None, sbc0)
+        hit = [k for k, sc in (co.get("scenarios") or {}).items() if isinstance(sc.get("margin"), dict) and sc["margin"].get("lr") == industry_lr.LEGACY_LR]
+        if hit and abs(ilr["lr"] - industry_lr.LEGACY_LR) > 1e-9:
+            for k in hit:
+                co["scenarios"][k]["margin"]["lr"] = round(ilr["lr"], 4)
+            co["lr_why"] = ilr["why"] + " (옛 일괄 15%를 바꿈)"
+    except Exception as exc:
+        co["lr_why"] = f"업종 장기 이익률 적용 실패 {type(exc).__name__}"
     reg = regime_mod.load() or {}
     cfg = yaml.safe_load((ROOT / "config" / "valuation_v2.yaml").read_text(encoding="utf-8"))
     dp = leases.load_datapack(entity)

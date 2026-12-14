@@ -124,6 +124,7 @@ multiple_select:
   revert_halflife_years: 1.0   # 배수 괴리 지속: 앵커(동종 중앙 + 조정)와 지금 배수의 로그 괴리가 이 반감기로 준다 — 12개월 뒤 0.5^(1/반감기)가 남음(ADR-054, 등록부 prm-tb-mult-revert-hl, 사전값)
   revert_clip: [0.3333, 3.0]   # 괴리(재평가 없을 때 12개월 뒤 배수 ÷ 앵커)를 이 범위로 자른다
   revert_drift: 0.10           # 재평가 없을 때 12개월 뒤 배수 = 지금 Fwd 2Y 배수 × (1 + 이 값) — 자기자본비용 근사(종목별 ke가 select_multiple에 없어 상수)
+  revert_min_margin: 0.05      # 다음 4개 분기 순이익률(P/E)·EBITDA 이익률(EV/EBITDA)이 이 밑이면 배수가 이익 왜곡으로 부푼 것으로 보고 괴리 지속을 하지 않는다(2026-12-14 — 배수 100배 기준은 CRWD 같은 진짜 프리미엄도 막았다)
   over_peer: 0.15      # 동종 최고값을 넘을 수 있는 폭
   spread: {bear: -0.25, base: 0.0, bull: 0.25}
   # 반복 매출 프리미엄(scripts/valuation/v2/multiples.py recurring_premium, 마스터 지시 2026-11-04) — 등록부 prm-tb-mult-rec-*, 사전값

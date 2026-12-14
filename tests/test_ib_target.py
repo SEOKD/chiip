@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 for sub in ("scripts/valuation/v2", "scripts/tenbagger"):
     sys.path.insert(0, str(ROOT / sub))
 import ib_rating  # noqa: E402
+import industry_lr  # noqa: E402
 import multiples  # noqa: E402
 import report_layout  # noqa: E402
 import scenario_prob  # noqa: E402
@@ -47,6 +48,38 @@ class TestReversion(unittest.TestCase):
     def test_fallback_to_own_ratio(self):   # 동종 2년 뒤 배수가 모자라 분류가 없으면 대상 Fwd 2Y ÷ Fwd 1Y 비율
         sel = multiples.select_multiple(mm(40.0), {"multiples_now": {"pe_fwd": 40.0, "pe_fwd2": 30.0}}, CFG)
         self.assertAlmostEqual(sel["value"], 20.0 * (33.0 / 20.0) ** 0.5, places=3)
+
+
+class TestDistortion(unittest.TestCase):
+    def test_real_premium_not_skipped(self):   # CRWD형: P/E 148배·12개월 뒤 128배여도 비GAAP 순이익률 23%·성장 27%면 진짜 프리미엄 — 괴리 지속을 한다
+        dp = {"unit": "B$", "profile": {"shares_basic": 1.03}, "forward": {"ntm": {"eps": 1.56, "revenue": 7.14e9}, "horizons": {"2": {"eps": 1.99}}}}
+        sel = multiples.select_multiple(mm(148.0, 116.5), dp, CFG)
+        self.assertGreater(sel["value"], sel["anchor"])
+
+    def test_thin_margin_skipped(self):   # 이익이 0 가까워 배수가 부푼 경우
+        dp = {"unit": "B$", "profile": {"shares_basic": 1.0}, "forward": {"ntm": {"eps": 0.1, "revenue": 5e9}, "horizons": {"2": {"eps": 0.12}}}}
+        sel = multiples.select_multiple(mm(300.0, 250.0), dp, CFG)
+        self.assertAlmostEqual(sel["value"], sel["anchor"])
+
+    def test_depressed_earnings_skipped(self):   # 다음 해 이익 +80% — 지금 이익이 눌려 배수가 부풂
+        dp = {"unit": "B$", "profile": {"shares_basic": 1.0}, "forward": {"ntm": {"eps": 1.0, "revenue": 5e9}, "horizons": {"2": {"eps": 1.8}}}}
+        sel = multiples.select_multiple(mm(150.0, 110.0), dp, CFG)
+        self.assertAlmostEqual(sel["value"], sel["anchor"])
+
+
+class TestIndustryLR(unittest.TestCase):
+    def test_lookup(self):
+        self.assertAlmostEqual(industry_lr.lookup("software")["lr"], 0.3298)
+        self.assertAlmostEqual(industry_lr.lookup("electronics")["lr"], 0.1042)
+        self.assertAlmostEqual(industry_lr.lookup("없는업종")["lr"], 0.15)
+
+    def test_distorted_industry_floor(self):   # 적자 기업이 많은 업종 총합(Software (Internet) 3.7%)은 시장 전체 하한
+        self.assertAlmostEqual(industry_lr.lookup("software_internet")["lr"], 0.122)
+
+    def test_effective_band(self):
+        self.assertAlmostEqual(industry_lr.effective("semiconductor", 0.11, 0.005)["lr"], 0.165)   # 패키징형: 업종 35%가 아니라 SBC 전 11.5% + 5%p
+        self.assertAlmostEqual(industry_lr.effective("software", 0.04, 0.23)["lr"], 0.32)          # 고SBC 소프트웨어: SBC 전 27% + 5%p(업종 33% 밑)
+        self.assertAlmostEqual(industry_lr.effective("electronics", 0.062)["lr"], 0.1042)          # 업종 값이 띠 안이면 그대로
 
 
 class TestJudge(unittest.TestCase):

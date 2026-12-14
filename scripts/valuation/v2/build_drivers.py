@@ -130,8 +130,10 @@ def build(p):
         target, tsrc, yt = peer_m[len(peer_m) // 2], f"동종 {len(peer_m)}사 중앙값", 4
     else:
         target, tsrc, yt = m0, "현재 유지", 3
-    margin_base = {"m0": round(m0, 4), "target": round(target, 4), "year_target": int(yt), "lr": 0.15, "lam": 0.35}
-    prov["margin"] = f"출발 {src} {m0:.1%} → 목표 {tsrc} {target:.1%}({int(yt)}년)" + (f" · 비GAAP → SBC {sbc:.0%} 차감" if sbc else "")
+    import industry_lr   # 업종별 장기 이익률(Damodaran 2026-01, 2026-12-14) — 예전엔 모든 업종 15%
+    ilr = industry_lr.effective(p.get("industry"), target, sbc)
+    margin_base = {"m0": round(m0, 4), "target": round(target, 4), "year_target": int(yt), "lr": round(ilr["lr"], 4), "lam": 0.35}
+    prov["margin"] = f"출발 {src} {m0:.1%} → 목표 {tsrc} {target:.1%}({int(yt)}년) → {ilr['why']}" + (f" · 비GAAP → SBC {sbc:.0%} 차감" if sbc else "")
     if gd.get("ebit_margin_fy0") is not None and not g_basis_ok:
         prov["margin"] += " · 가이던스 이익률은 기준이 달라 비교 불가로 제외"
 
@@ -140,6 +142,8 @@ def build(p):
         s2c, ssrc = fin["s2c"], "재무 재구성 증분 매출/투하자본"
     elif fin.get("invested_capital") and fin.get("rev_ttm"):
         s2c, ssrc = fin["rev_ttm"] / fin["invested_capital"], "TTM 매출 ÷ 투하자본(평균 근사)"
+    elif ilr.get("s2c"):
+        s2c, ssrc = float(ilr["s2c"]), "업종 매출/투하자본(Damodaran 2026-01)"
     else:
         s2c, ssrc = 2.0, "기본값(자료 없음)"
     s2c = round(clamp(s2c, 0.5, 6.0), 3)

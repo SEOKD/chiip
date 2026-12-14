@@ -43,8 +43,14 @@
 ## 되돌림
 `target_price.anchor: weighted`(11-27 방식), `revert_halflife_years: null`(완전 회귀), `judge_needs_evidence: false`, `visibility_cut: 0`. ①은 정의 오류라 되돌리지 않는다.
 
+## 후속(같은 날, 마스터 승인 "Yes, fix here" — 소프트웨어 기준 배수·DCF 업종 이익률)
+- **기준 배수는 바꾸지 않았다(근거):** CRWD의 다음 4개 분기 EPS $1.56은 회사 가이던스 기준 비GAAP EPS다(FY27 비GAAP EPS 가이던스 약 $1.28 → +22%). P/E 148배는 SBC로 눌린 GAAP 이익의 왜곡이 아니라 진짜 프리미엄이었다 — 진단 보고의 "GAAP EPS가 SBC로 작아 P/E가 왜곡" 설명은 틀렸다. 동종 EV/매출 ÷ 성장(중앙 93배 × 성장 24%)으로 다시 재도 EV/매출 약 22배로 지금 42배보다 낮아 결론이 같다. 동종 선행 FCF가 datapack에 없어 EV/FCF는 재료 확보 뒤 과제로 남긴다.
+- **이익 왜곡 판정 고침:** ②의 '배수 OUTLIER 위면 괴리 지속 안 함'이 CRWD 같은 진짜 프리미엄도 막았다 → 배수가 OUTLIER 위이고 (다음 4개 분기 이익률 < 5% 또는 다음 해 이익 +50% 초과)일 때만 왜곡으로 본다(`multiple_select.revert_min_margin`). 저마진 업종(EMS 순이익률 3%대)은 배수가 OUTLIER 밑이면 왜곡이 아니다.
+- **DCF 장기 이익률 업종별:** 모든 업종 15% 수렴(build_drivers 기본값)을 Damodaran 2026-01 미국 업종 표(Pre-tax Unadjusted Operating Margin, 매출/투하자본)로 — `config/industry_margins.yaml`, `scripts/valuation/v2/industry_lr.py`. 업종 키 하나가 하위 업종을 덮지 않게 회사 SBC 전 컨센서스 목표 이익률 ±5%p 안으로만 업종 쪽으로 간다(`effective`; ASX 같은 패키징은 반도체 총합 35%가 아니라 16.5%). 적자 기업이 많은 업종 총합(Software (Internet) 3.7%)은 시장 전체(금융 제외) 12.2% 하한. 모델이 덮어쓴 장기 이익률(NVDA 40%·JBL 6% 등)은 그대로 두고, 옛 일괄 15%가 남은 동인만 `run.load_company`가 바꾼다. 매출/투하자본 자료가 없으면 업종 값(예전 2.0).
+- 미리보기: CRWD DCF −93% → −87%(남은 차이는 성장 감쇠 — 외부 관점으로 5년 안에 기저율로 식는 설계), 목표 Sell −37% → Sell −17%(괴리 지속 적용). ASX DCF −54% → −29%. SpaceX Neutral +26%(약세 −66%).
+
 ## 남긴 것
-- DCF 기본값(장기 이익률 15% 일률·성장 감쇠 0.7/년·좁은 해자 회귀 38%/년)이 고마진·고SBC 소프트웨어를 −90%대로 낸다 — 업종별 장기 이익률(Damodaran 업종 표)로 그림자 계산 후 채택(model-lab).
-- 기준 배수 선택: SBC가 큰 소프트웨어는 EV/FCF·EV/매출(성장 보정) 기준 추가.
+- DCF 성장 감쇠(0.7/년 + 외부 관점)가 장기 고성장 소프트웨어를 −80%대로 낸다 — 성장 지속 기간 기저율(시작 성장 구간별)로 그림자 계산 후 채택(model-lab).
+- EV/FCF 기준: 동종 선행 FCF를 datapack peers에 넣는 수집부터(Fiscal.ai).
 - 반감기·드리프트·가시성 계수는 사전값 — 원장 pt=12m 행이 30건 넘고 3개월 실현 초과수익이 쌓이면(2027-01 말부터) 중첩 표본 외 검정으로 피팅.
 - 증권가 목표가 내포 수익률은 평균 25~33%이고 12개월 도달은 절반 미만(Asquith·Mikhail·Au 2005, Bradshaw·Brown·Huang 2013) — 증권가 수준을 따라가지 않고 순위·범위 대조만 한다.
