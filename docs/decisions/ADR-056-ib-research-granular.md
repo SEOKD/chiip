@@ -72,6 +72,10 @@
 `report_layout.assemble`에서 `band=None`(옛 ±25%), `grade(..., ctx=None)`(옛 6요인), `ib_framework.yaml conviction.strong_needs_high: false`·`committee.speculative_no_strong_buy: false`, `risk_tier.hurdle_add` 전부 0, 기저율 칸 `by_start_growth: false`, 산업 `industry_view.w`를 gap만 남기면 옛 규칙과 같다. 투자 논리 추적표·사이클 signal 관문은 `PILLAR_FROM`·`signal_from`을 먼 날짜로.
 
 ## 남긴 것
-- ADR-041 합리적 멀티플 '3배 밖 재료 불신'의 불연속(DCF가 좋아지면 목표가가 내려가는 경우 — STRL).
+- ~~ADR-041 합리적 멀티플 '3배 밖 재료 불신'의 불연속~~ → 같은 날 고침(아래 후속).
 - ASX 미리보기 업사이드 −91%(옛 계산도 같다 — ADR·본주 가격 단위 문제로 보인다, 이번 변경과 무관).
 - 확신도 '방법 일치'에 차트·내러티브 신호를 넣을지, 위험 등급에 고객 집중도를 넣을지.
+
+## 후속(같은 날, 마스터 지시 "고쳐") — 합리적 멀티플 3배 밖 관문
+- `multiples.select_multiple`: 합리적 멀티플 ÷ 동종 중앙이 1/3~3배 밖이면 펀더멘털 가점을 0으로 끄던 것을 경계에서 잘라 인정한다(`multiple_select.rational_band` 3.0). tanh라 경계에서 상한 ±20% 근처로 포화해 단조가 된다. 심리 배율 표본 4곳 미만이면 여전히 0(ADR-041 그대로), DCF 산정 불가면 합리적 멀티플 자체가 없다.
+- 효과: STRL 선정 배수 12.0배 → 13.2배(펀더멘털 +20%, 옛 계산과 같음). 최근 60종목 중 잘린 종목은 AKAM 1곳(합리적 ÷ 중앙 0.0배 → 1/3배, 0% → −20%).

@@ -115,6 +115,7 @@ target_price:
 multiple_select:
   fund_weight: 0.5     # 합리적 멀티플과 동종 중앙값 차이 중 인정하는 몫
   fund_cap: 0.2
+  rational_band: 3.0   # 합리적 멀티플 ÷ 동종 중앙이 1/이 값~이 값 밖이면 경계에서 잘라 인정(예전엔 0으로 꺼서 DCF가 좋아질수록 목표가가 내려갔다 — STRL, 2026-12-15 마스터 지시 "고쳐", ADR-056, 등록부 prm-tb-mult-rational-band)
   moat_points: {강함: 0.04, 보통: 0.015, 약함: -0.015, 해당 없음: 0.0}
   moat_cap: 0.12
   moat_baseline: 0.055   # 해자 프리미엄은 동종 대비 상대값 — 동종 중앙값 배수에 동종의 해자가 이미 들어 있다. 75곳 해자 점수 중앙값 0.055를 빼고 상한(ADR-042, 등록부 prm-tb-mult-moat-base)

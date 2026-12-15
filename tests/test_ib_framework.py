@@ -233,5 +233,26 @@ class TestThesisTracker(unittest.TestCase):
         self.assertTrue(playbook_view.check(bad_kvd))
 
 
+class TestRationalClip(unittest.TestCase):
+    """합리적 멀티플이 동종 중앙의 3배를 넘어도 0으로 끄지 않고 3배에서 자른다(2026-12-15 마스터 지시 "고쳐" — STRL 불연속)"""
+    def fund(self, ratio):
+        import multiples
+        import report_layout
+        m = {"basis": "pe_fwd", "sentiment": {"n": 5}, "peers": [{"pe_fwd": v} for v in (8.0, 9.0, 10.0, 11.0, 12.0)],
+             "horizons": [{"h": 1, "key": "pe_fwd", "label": "Fwd 1Y P/E", "current": 10.0, "peer_range": {"p50": 10.0}, "rational": {"p50": 10.0 * ratio}}]}
+        sel = multiples.select_multiple(m, {}, report_layout.config()["multiple_select"])
+        return float(sel["rows"][1][1].rstrip("%")) / 100, sel["rows"][1][2]
+
+    def test_monotone_through_band_edge(self):
+        f25, _ = self.fund(2.5)
+        f4, why = self.fund(4.0)
+        self.assertGreaterEqual(f4, f25)        # 예전엔 3배 밖이면 0 — DCF가 좋아질수록 목표가가 내려갔다
+        self.assertGreater(f4, 0.15)
+        self.assertIn("잘라 인정", why)
+        f_low, why_low = self.fund(0.1)
+        self.assertLess(f_low, -0.15)
+        self.assertIn("1/3배", why_low)
+
+
 if __name__ == "__main__":
     unittest.main()

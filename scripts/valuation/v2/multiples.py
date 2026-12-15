@@ -325,8 +325,12 @@ def select_multiple(m, dp, cfg):
     pct = lambda x: f"{x:+.0%}"
     rational = (v.get("rational") or {}).get("p50")
     n_sent = (m.get("sentiment") or {}).get("n") or 0
-    ok_r = rational and 1 / 3 <= rational / p50 <= 3 and n_sent >= 4   # 심리 배율 표본 4곳 미만·합리적/중앙값 3배 밖이면 재료 불신(ADR-041 — 29/75곳이 상한에 붙어 ±20% 스위치였다)
-    fund = cfg["fund_cap"] * math.tanh(cfg["fund_weight"] * math.log(rational / p50) / cfg["fund_cap"]) if ok_r else 0.0
+    # 심리 배율 표본 4곳 미만이면 재료 불신(ADR-041). 합리적/중앙값이 1/3~3배 밖이면 예전엔 0으로 껐다 — DCF가 좋아질수록 목표가가 내려가는
+    # 불연속(2026-12-15 STRL +20% → 0, ADR-056)이라 마스터 지시 "고쳐"로 경계에서 자른다(rational_band). tanh라 경계에서 상한 근처로 포화한다
+    band_r = float(cfg.get("rational_band", 3.0))
+    ok_r = bool(rational) and n_sent >= 4
+    r_ratio = max(1 / band_r, min(band_r, rational / p50)) if ok_r else None
+    fund = cfg["fund_cap"] * math.tanh(cfg["fund_weight"] * math.log(r_ratio) / cfg["fund_cap"]) if ok_r else 0.0
     items = (dp.get("moat") or {}).get("items") or []
     import plus   # 같은 뜻 다른 표기(중간·약점·약화 중)를 점수표 이름으로 — DCF 해자 점수와 같은 규칙(ADR-040)
     moat_raw = sum(cfg["moat_points"].get(plus.verdict(x), 0) for x in items)
@@ -393,7 +397,8 @@ def select_multiple(m, dp, cfg):
             rev_row = ["배수 괴리 지속(12개월 부분 회귀)", pct(value / anchor - 1), f"앵커 {anchor:.1f}배와 {cur_txt}의 괴리가 반감기 {float(hl):g}년으로 줄어 12개월 뒤 {keep:.0%}가 남는다고 본다(괴리는 {lo_r:.2g}~{hi_r:g}배로 자름, ADR-054)"]
     rows = [["동종 중앙값", f"{p50:.1f}배", f"범위 {low:.1f}~{high:.1f}배, {len(acts)}곳" + (f" · 이상치 제외 {', '.join(m['trimmed'][:4])}" if m.get("trimmed") else "")
              + (f" · 지금 배수를 오늘 가격으로 다시 잼({', '.join(m['now_refreshed'][:3])})" if m.get("now_refreshed") else "")],
-            ["펀더멘털", pct(fund), (f"성장·이익률·ROIC로 본 합리적 멀티플 {rational:.1f}배와의 차이의 일부만 인정(로그 차이 × {cfg['fund_weight']}, 상한 ±{cfg['fund_cap']:.0%}에 부드럽게 수렴)" if ok_r
+            ["펀더멘털", pct(fund), (f"성장·이익률·ROIC로 본 합리적 멀티플 {rational:.1f}배와의 차이의 일부만 인정(로그 차이 × {cfg['fund_weight']}, 상한 ±{cfg['fund_cap']:.0%}에 부드럽게 수렴)"
+                                   + (f" — 동종 중앙값의 {rational / p50:.2f}배라 {'1/' + format(band_r, 'g') if r_ratio < 1 else format(band_r, 'g')}배로 잘라 인정" if abs(r_ratio - rational / p50) > 1e-9 else "") if ok_r
                                    else (f"합리적 멀티플 {rational:.1f}배는 쓰지 않음 — 심리 배율 표본 {n_sent}곳·동종 중앙값의 {rational / p50:.1f}배" if rational else "재료 없음"))],
             ["해자", pct(moat), (" · ".join(f"{str(x.get('kind')).split('에 따른')[0]} {x.get('verdict')}" for x in items) + (f" — 점수 {moat_raw:.1%}에서 동종 기준 {cfg.get('moat_baseline', 0.0):.1%}를 뺌" if cfg.get("moat_baseline") else "")) if items else "재료 없음"],
             ["반복 매출", pct(rec), rec_why],
