@@ -1,0 +1,3942 @@
+{
+ "id": "us-mxl",
+ "name": "MaxLinear",
+ "ticker": "MXL",
+ "as_of": "2026-12-15",
+ "unit": "B$",
+ "industry": "semiconductor",
+ "region_mix": {
+  "US": 1.0
+ },
+ "region_why": "미국 상장·달러 표시 매출. 고객(광 모듈 제조사)은 대부분 아시아 — 10-K 지역별 매출 표로 나누지 않고 미국 할인율을 쓴다(지역 표 대조는 다음 회차)",
+ "tax": 0.15,
+ "main_metric": "eps",
+ "main_metric_why": "회사가 비GAAP EPS·영업이익률로 가이던스를 내고, 다음 4개 분기 EBITDA 중 감가상각 비중이 작다",
+ "profile": {
+  "price": 42.6,
+  "shares_basic": 0.091,
+  "shares_date": "2026-10-15",
+  "cash": 0.08244,
+  "debt": 0.164062,
+  "source": "가격 = TradingView NASDAQ:MXL 2026-12-14 종가 $42.60 · 주식 수 91,000,008주(10-Q 표지 2026-10-15, https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm) · 현금 = 9/30 현금성 자산 $82.4M(Fiscal.ai 표준화 — 10-Q 현금 $81.1M + 단기 제한분, 제한 현금 포함 합계 $109.9M) · 차입 = 장기차입 $164.1M(10-Q 9/30, 운용리스 $21.9M는 leases로 따로)",
+  "share_class_note": "Fiscal.ai calculated_market_cap $3.80B는 이전 주식 수(약 83.1M주) 기준이다 — 10-Q 표지 91,000,008주(2026-10-15)와 3Q 기본 가중 90.82M주가 최신 1차 자료라 이 값을 쓴다"
+ },
+ "dilution": {
+  "potential_total": 0.0087,
+  "options": null,
+  "rsu": null,
+  "warrants": null,
+  "converts_shares": 0.0,
+  "date": "2026-10-15",
+  "source": "4Q26 가이던스 희석 주식 약 99.7M주(3Q 실적 보도자료) − 표지 기본 주식 91.0M = 약 8.7M주(RSU·PSU·스톡옵션, 회사 가이던스 기준). 3Q 희석 가중 97.71M vs 기본 90.82M"
+ },
+ "financials": {
+  "rev_ttm": 0.660528,
+  "ebit_ttm": -0.006059,
+  "invested_capital": 0.637929,
+  "capex_ttm": 0.01337,
+  "da_ttm": 0.043402,
+  "sbc_ttm": 0.086923,
+  "s2c": 1.04,
+  "rev_growth_ttm": 0.4124,
+  "basis": "GAAP",
+  "note": "TTM = SEC XBRL 4Q25(FY2025 10-K − 9개월)~3Q26: 매출 136.4+137.2+168.8+218.1 = $660.5M, GAAP 영업이익 −14.9−17.2−4.2+30.2 = −$6.1M, SBC 19.6+20.0+27.5+19.8 = $86.9M, 감가상각 16.4+27.0, CAPEX 3.7+9.7. 투하자본 = 자기자본 533.0 + 차입 164.1 + 리스 21.9 − 현금 81.1 = $637.9M",
+  "rnd_ttm": 0.221528,
+  "acq_ttm": 0.0,
+  "acq_note": "최근 4개 분기 사업 인수 지출 없음(현금흐름표 — 무형자산 구입 $5.4M(9개월)만)"
+ },
+ "sbc_pct_rev": 0.08,
+ "sbc_why": "TTM SBC $86.9M은 매출의 13%이나 분기 SBC가 약 $20M로 고정에 가깝고 매출 추정은 FY2027 $1.15B — 다음 해 기준 약 7~8%로 차감",
+ "consensus": {
+  "rev": {
+   "FY2026": 0.77728,
+   "FY2027": 1.15,
+   "FY2028": 1.5
+  },
+  "ebit_margin": {
+   "FY2026": 0.2727,
+   "FY2027": 0.3635,
+   "FY2028": 0.3967
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "rev_low": {
+   "FY2027": 0.95
+  },
+  "rev_high": {
+   "FY2027": 1.35
+  },
+  "n_analysts": 3,
+  "note": "Fiscal.ai 자체 추정(company_estimates 2026-12-10): FY2026 매출 $777.3M·조정 EBIT $212M, FY2027 $1.15B(범위 $0.95~1.35B)·$418M, FY2028 $1.5B·$595M. 조정 EPS FY2026 $2.04·FY2027 $3.84·FY2028 $5.20. 추정 애널리스트 수는 Zacks 3명(의견은 10명)",
+  "ratings": {
+   "strong_buy": 0,
+   "buy": 8,
+   "hold": 3,
+   "sell": 0,
+   "strong_sell": 0,
+   "as_of": "2026-12-15",
+   "source": "yfinance",
+   "target_mean": 96.45,
+   "target_high": 125,
+   "target_low": 45
+  },
+  "eps": {
+   "FY2026": 1.99,
+   "FY2027": 3.84
+  },
+  "quarters_est": {
+   "2026Q4": 0.2502,
+   "2027Q1": 0.255,
+   "2027Q2": 0.275,
+   "2027Q3": 0.3,
+   "2027Q4": 0.32
+  },
+  "quarters_act": {
+   "2025-12": 0.1364,
+   "2026-03": 0.1372,
+   "2026-06": 0.1688,
+   "2026-09": 0.2181
+  },
+  "eps_quarters_est": {
+   "2026Q4": 0.79,
+   "2027Q1": 0.82,
+   "2027Q2": 0.91,
+   "2027Q3": 1.0,
+   "2027Q4": 1.11
+  },
+  "quarters_note": "4Q26 = 컨센서스 평균(10명, 매출 $250.2M·조정 EPS $0.79 — 회사 가이던스 중간값과 같다). 2027 분기는 FY2027 컨센서스(매출 $1.15B·조정 EPS $3.84)를 분기 램프로 나눈 추정(추정)",
+  "revisions_90d": {
+   "eps_fy2026": 0.1383,
+   "eps_fy2027": 0.6644
+  },
+  "revisions": {
+   "from_date": "2026-09-16",
+   "to_date": "2026-12-15",
+   "from_label": "90일 전",
+   "source": "AlphaVantage 평균 추정(EPS 11명)",
+   "rows": [
+    {
+     "period": "4Q26",
+     "metric": "EPS",
+     "from": 0.6056,
+     "to": 0.786
+    },
+    {
+     "period": "FY2026",
+     "metric": "EPS",
+     "from": 1.75,
+     "to": 1.992
+    },
+    {
+     "period": "FY2027",
+     "metric": "EPS",
+     "from": 2.5831,
+     "to": 4.2994
+    }
+   ]
+  },
+  "price_window": {
+   "from": 69.51,
+   "to": 42.6,
+   "note": "리비전과 같은 구간 — 9/16 종가 $69.51 → 12/14 종가 $42.60(일봉)"
+  },
+  "revision_breadth_note": "30일 상향 10건·하향 0건(FY2027 EPS, AlphaVantage)",
+  "surprise": [
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 218.057,
+    "est": 214.9468,
+    "basis": "gaap",
+    "earnings_date": "2026-10-22",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.62,
+    "est": 0.5584,
+    "basis": "non_gaap",
+    "earnings_date": "2026-10-22",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 168.847,
+    "est": 164.6374,
+    "basis": "gaap",
+    "earnings_date": "2026-07-23",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.35,
+    "est": 0.3293,
+    "basis": "non_gaap",
+    "earnings_date": "2026-07-23",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 137.188,
+    "est": 134.5582,
+    "basis": "gaap",
+    "earnings_date": "2026-04-23",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.22,
+    "est": 0.1754,
+    "basis": "non_gaap",
+    "earnings_date": "2026-04-23",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 136.436,
+    "est": 134.8205,
+    "basis": "gaap",
+    "earnings_date": "2026-01-29",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.19,
+    "est": 0.1793,
+    "basis": "non_gaap",
+    "earnings_date": "2026-01-29",
+    "est_src": "yfinance"
+   }
+  ],
+  "surprise_note": "발표 직전 컨센서스는 Easyconomics 개요(yfinance) 실적 이력. Fiscal.ai는 12/15 한도로 대조 못 함 — Finnhub 실적 행(3Q EPS 추정 $0.552)과 1% 안에서 일치"
+ },
+ "guidance": {
+  "rev_fy0": [
+   0.764092,
+   0.784092
+  ],
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "q4_rev": [
+   0.24,
+   0.26
+  ],
+  "q4_gm_nongaap": [
+   0.59,
+   0.62
+  ],
+  "q4_opex_nongaap_m": [
+   65,
+   70
+  ],
+  "q4_diluted_shares_m": 99.7,
+  "source": "회사 3Q26 실적 보도자료(8-K 2026-10-22, https://www.sec.gov/Archives/edgar/data/1288469/000128846926000060/mxl-20261022.htm): 4Q 매출 $240~260M, 비GAAP 총이익률 59~62%, 비GAAP 영업비용 $65~70M, 희석 주식 약 99.7M주 → FY2026 = 1~3Q 실적 $524.1M + 4Q 가이던스. 2026 광학 데이터센터 매출 전망 $250~270M(상향)",
+  "next": {
+   "period": "4Q26",
+   "rev": 250.0,
+   "rev_cons": 250.2,
+   "unit": "$M",
+   "note": "회사 4Q 매출 가이던스 $240~260M 중간값. 컨센서스는 10명 평균(AlphaVantage) — EPS는 회사가 직접 가이던스를 내지 않는다"
+  }
+ },
+ "call": {
+  "date": "2026-10-22",
+  "tone": "up",
+  "guidance_direction": "raise",
+  "source": "3Q26 콜(2026-10-22) 전사 정리 + 2Q26 콜(2026-07-23) 전사 정리 + UBS(11/30)·Barclays(12/8) 콘퍼런스 요약 + 3Q26 실적 보도자료(8-K EX-99.1)",
+  "script": {
+   "kind": "녹취 요약",
+   "source": "3Q26 어닝콜 전사 정리(Easyconomics 실적 정리, 전문 기반) + TradingView 문서 Quartr 콘퍼런스 요약(UBS 11/30·Wells Fargo 12/3·Barclays 12/8)",
+   "date": "2026-10-22",
+   "via": "tradingview"
+  },
+  "prev_date": "2026-07-23",
+  "tone_score": 8.0,
+  "tone_delta": -0.4,
+  "kpis": {
+   "rev_m": 218.1,
+   "rev_yoy": 0.724,
+   "infra_rev_m": 124.9,
+   "infra_yoy": 2.1,
+   "gm_nongaap": 0.6,
+   "opm_nongaap": 0.295,
+   "eps_adj": 0.62,
+   "optical_2026_m": [
+    250,
+    270
+   ],
+   "q4_rev_m": [
+    240,
+    260
+   ],
+   "lead_weeks": [
+    26,
+    28
+   ],
+   "ocf_q3_m": -13.6
+  },
+  "guidance_changes": [
+   "2026 광 데이터센터 매출 전망 $210~230M(2Q) → $250~270M(3Q)",
+   "4Q 매출 $240~260M(+15% QoQ 중간값), 비GAAP 총이익률 59~62%",
+   "1.6T 첫 매출 '2027년 중'(2Q) → '2027 상반기 시작, 하반기 본격'(3Q)"
+  ],
+  "new_topics": [
+   "수주가 2027년을 넘어 2028년까지 잡혀 있다(리드타임 26~28주보다 훨씬 앞선 주문)",
+   "1.6T 초기 설계 수주가 DSP와 TIA(Washington)를 함께 포함 — 1.6T 전환 때 콘텐츠 두 배 이상",
+   "웨이퍼 선급금 확대와 리볼버 $200M 증액(유동성 약정 $80M → $60M 완화)",
+   "능동 전기 케이블(AEC)용 Annapurna — 한두 미국 데이터센터에서 1.6T 사이클 점유율 20~30% 목표",
+   "여러 모듈사 인증을 동시에 받쳐 줄 내부 엔지니어링 자원이 병목"
+  ],
+  "dropped_topics": [
+   "2Q 때 '가시성 약 6개월' 표현이 '2028년까지 예약'으로 바뀌었다",
+   "2Q의 '경쟁 대비 약 40% 낮은 전력' 비교가 콘퍼런스에서는 '모듈 기준 약 15% 낮은 전력'으로 낮아졌다"
+  ],
+  "risks": [
+   "DSP 공급은 파운드리(5·4nm) 캐파 제약 — 웨이퍼 선급금이 현금흐름을 누른다(3Q 영업현금흐름 −$13.6M)",
+   "모듈사 동시 인증 지원 자원 병목 — 1.6T 램프 순서가 늦어질 수 있다",
+   "웨이퍼·기판·테스트 원가 상승 — 일부만 고객에게 전가(UBS 11/30: '영원히는 아님')",
+   "2028년부터 가격 약화 가능성(UBS 11/30 새 발언)",
+   "Silicon Motion 중재(해지 수수료·추가 손해배상 청구, 비공개 진행)"
+  ],
+  "qa_focus": [
+   "Stifel: 2027 광 DSP 규모($400M+ 가능성)·고객 다변화",
+   "Loop Capital: 미국 하이퍼스케일러 비중·NPO/CPO 참여 방식",
+   "StoneX: 2027 가시성·총이익률 경로·Washington 부착률",
+   "Susquehanna: 이중 주문 위험·DSP vs 레이저 병목",
+   "BNP Paribas: 800G vs 1.6T 성장 구성",
+   "Needham: 웨이퍼 선급금 규모·점유율 5~7% 이상 여부",
+   "Northland: 시장 성장률 대비 초과 성장·2030 광 DSP 시장",
+   "Wells Fargo: 광대역 2027 회복"
+  ],
+  "answer": "질문은 2027 광 DSP 규모, 이중 주문 위험, 선급금·현금, 점유율에 몰렸다. 경영진은 2027 숫자를 주지 않으면서 '시장보다 빠른 성장'과 2028년까지의 예약을 반복했고, 이중 주문은 부인했다",
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "2026 광 데이터센터 매출 전망",
+    "label": "광 DC $260M로 상향",
+    "prior": "$210~230M(2Q 콜)",
+    "latest": "$250~270M(3Q 콜)",
+    "driver": "rev0",
+    "shift": 0.02,
+    "confidence": 0.8,
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "4Q 매출 가이던스",
+    "label": "4Q $250M 가이던스",
+    "prior": "3Q 가이던스 $210~220M",
+    "latest": "4Q $240~260M(+15% QoQ)",
+    "driver": "growth_start",
+    "shift": 0.03,
+    "confidence": 0.8,
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "id": "F3",
+    "kind": "신규",
+    "item": "1.6T 첫 매출 앞당김",
+    "label": "1.6T 1H27 시작",
+    "prior": "2027년 중(2Q 콜)",
+    "latest": "2027 상반기 초기 출하, 하반기 본격(3Q 콜)",
+    "driver": "growth_start",
+    "shift": 0.02,
+    "confidence": 0.5,
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "2028년까지 예약",
+    "label": "2028 수주 가시성",
+    "prior": "가시성 약 6개월(2Q 콜)",
+    "latest": "2027~2028년 예약, 일부 2028 주문 시작",
+    "driver": "growth_end",
+    "shift": 0.005,
+    "confidence": 0.5,
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "id": "F5",
+    "kind": "업데이트",
+    "item": "비GAAP 총이익률",
+    "label": "총이익률 60%",
+    "prior": "59.5%(2Q)",
+    "latest": "60%(3Q), 4Q 60.5% 가이던스",
+    "driver": "margin_m0",
+    "shift": 0.005,
+    "confidence": 1.0,
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "id": "F6",
+    "kind": "부정",
+    "item": "웨이퍼 선급금·차입",
+    "label": "선급금·리볼버 확대",
+    "prior": "선급 '조금 늘었다'(2Q)",
+    "latest": "선급자산 9개월 $50M→$122M, 리볼버 $200M로 증액·$40M 인출",
+    "driver": "s2c",
+    "shift": -0.05,
+    "confidence": 1.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm"
+   },
+   {
+    "id": "F7",
+    "kind": "신규",
+    "item": "AEC 시장 진입",
+    "label": "AEC 20~30% 목표",
+    "prior": "Annapurna 샘플링(2Q)",
+    "latest": "한두 미국 데이터센터에서 1.6T 사이클 점유율 20~30% 목표",
+    "driver": "growth_end",
+    "shift": 0.003,
+    "confidence": 0.3,
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "id": "F8",
+    "kind": "부정",
+    "item": "2028 가격 약화",
+    "label": "2028 가격 약화 언급",
+    "prior": "언급 없음(3Q 콜)",
+    "latest": "가격은 2026년 유지, 2028년부터 약해질 수 있다(UBS 11/30)",
+    "driver": "margin_target",
+    "shift": -0.01,
+    "confidence": 0.5,
+    "source": "UBS 11-30 콘퍼런스"
+   },
+   {
+    "id": "F9",
+    "kind": "반복",
+    "item": "Rushmore 삼성 파운드리",
+    "label": "삼성·TSMC 이원화",
+    "prior": "Rushmore 삼성 생산(2Q)",
+    "latest": "이원화는 3~4년 전 결정, 공급 다변화로 강조(Barclays 12/8)",
+    "driver": "growth_start",
+    "shift": 0.0,
+    "confidence": 0.8,
+    "source": "Barclays 12-08 콘퍼런스"
+   }
+  ]
+ },
+ "peers_basis": "ttm",
+ "peers_source": "고속 연결·광 인터커넥트 반도체 동종(CRDO·MRVL 광 DSP 직접 경쟁, SMTC·MTSI 광 모듈 아날로그·드라이버, ALAB 연결 반도체) — 매출·이익률·성장 = Fiscal.ai 추정 표 최근 4분기 실적 합(TTM), 시가총액·EV/매출·P/B = daily ratios 2026-12-09",
+ "peers": [
+  {
+   "ticker": "MRVL",
+   "rev": 10.531,
+   "ebit_margin": 0.1754,
+   "mcap": 138.822,
+   "pb": 7.28,
+   "debt": 4.9647,
+   "cash": 3.922,
+   "ev_sales": 13.28,
+   "growth": 0.3513,
+   "pe_fwd": 19.59,
+   "ev_ebitda_fwd": 18.96,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 25.27,
+     "ev_ebitda_fwd": 20.16
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 26.08,
+     "ev_ebitda_fwd": 20.53
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 65.42,
+     "ev_ebitda_fwd": 51.27
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 48.25,
+     "ev_ebitda_fwd": 38.47
+    }
+   ],
+   "pe_fwd2": 12.74,
+   "ev_ebitda_fwd2": 11.89,
+   "pe_fwd3": 9.3,
+   "ev_ebitda_fwd3": 8.44,
+   "ntm_ebit_margin": 0.4222,
+   "ntm_growth": 0.8849
+  },
+  {
+   "ticker": "MTSI",
+   "rev": 1.3276,
+   "ebit_margin": 0.2301,
+   "mcap": 17.668,
+   "pb": 10.41,
+   "debt": 0.0364,
+   "cash": 1.4728,
+   "ev_sales": 13.02,
+   "growth": 0.3726,
+   "pe_fwd": 23.19,
+   "ev_ebitda_fwd": 22.77,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 40.97,
+     "ev_ebitda_fwd": 36.33
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 48.32,
+     "ev_ebitda_fwd": 43.85
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 66.02,
+     "ev_ebitda_fwd": 63.65
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 36.02,
+     "ev_ebitda_fwd": 32.18
+    }
+   ],
+   "pe_fwd2": 17.43,
+   "ev_ebitda_fwd2": 16.27,
+   "pe_fwd3": 14.84,
+   "ev_ebitda_fwd3": 13.12,
+   "ntm_ebit_margin": 0.4128,
+   "ntm_growth": 0.4869
+  },
+  {
+   "ticker": "CRDO",
+   "rev": 1.8632,
+   "ebit_margin": 0.3061,
+   "mcap": 17.858,
+   "pb": 5.99,
+   "debt": 0.0,
+   "cash": 1.1963,
+   "ev_sales": 9.13,
+   "growth": 1.3403,
+   "pe_fwd": 11.81,
+   "ev_ebitda_fwd": 12.88,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 43.22,
+     "ev_ebitda_fwd": 18.97
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 21.49,
+     "ev_ebitda_fwd": 12.07
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 45.42,
+     "ev_ebitda_fwd": 37.12
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 26.73,
+     "ev_ebitda_fwd": 22.59
+    }
+   ],
+   "pe_fwd2": 8.98,
+   "ev_ebitda_fwd2": 9.45,
+   "pe_fwd3": 6.81,
+   "ev_ebitda_fwd3": 6.86,
+   "ntm_ebit_margin": 0.5145,
+   "ntm_growth": 0.7418
+  },
+  {
+   "ticker": "SMTC",
+   "rev": 1.3302,
+   "ebit_margin": 0.1311,
+   "mcap": 9.751,
+   "pb": 11.43,
+   "debt": 0.1436,
+   "cash": 0.2514,
+   "ev_sales": 7.51,
+   "growth": 0.2957,
+   "pe_fwd": 17.27,
+   "ev_ebitda_fwd": 15.4,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 37.38,
+     "ev_ebitda_fwd": 26.61
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 35.19,
+     "ev_ebitda_fwd": 24.96
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 55.11,
+     "ev_ebitda_fwd": 37.9
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 36.64,
+     "ev_ebitda_fwd": 25.77
+    }
+   ],
+   "pe_fwd2": 12.89,
+   "ev_ebitda_fwd2": 11.65,
+   "pe_fwd3": 9.79,
+   "ev_ebitda_fwd3": 9.01,
+   "ntm_ebit_margin": 0.3451,
+   "ntm_growth": 0.5787
+  },
+  {
+   "ticker": "ALAB",
+   "rev": 1.5562,
+   "ebit_margin": 0.2552,
+   "mcap": 33.605,
+   "pb": 16.81,
+   "debt": 0.0,
+   "cash": 2.5471,
+   "ev_sales": 20.71,
+   "growth": 1.1524,
+   "pe_fwd": 27.35,
+   "ev_ebitda_fwd": 28.09,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 72.41,
+     "ev_ebitda_fwd": null
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 42.35,
+     "ev_ebitda_fwd": null
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 136.11,
+     "ev_ebitda_fwd": null
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 60.35,
+     "ev_ebitda_fwd": null
+    }
+   ],
+   "pe_fwd2": 23.79,
+   "ev_ebitda_fwd2": 23.67,
+   "pe_fwd3": 18.48,
+   "ev_ebitda_fwd3": 17.85,
+   "ntm_ebit_margin": 0.4419,
+   "ntm_growth": 1.127
+  }
+ ],
+ "raw": {
+  "retrieved_at": "2026-12-15T12:30:00+09:00",
+  "fiscal_profile": {
+   "companyKey": "NASDAQ_MXL",
+   "terminalUrl": "https://fiscal.ai/company/NasdaqGS-MXL",
+   "price": 42.6,
+   "market_cap": 3.8766,
+   "total_cash": 0.08244,
+   "total_debt": 0.164062,
+   "shares_outstanding": 0.091,
+   "as_of": "2026-12-14",
+   "balance_date": "2026-09-30",
+   "note": "12/15 갱신: 가격·시총은 TradingView 12/14 종가 $42.60 × 표지 주식 91,000,008주(Easyconomics 개요 시총 $3.8766B와 일치). Fiscal.ai 한도 막힘(12/15 15:08까지)"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025Q4": 0.136436,
+    "2026Q1": 0.137188,
+    "2026Q2": 0.168847,
+    "2026Q3": 0.218057
+   },
+   "op_income": {
+    "2025Q4": -0.014892,
+    "2026Q1": -0.017209,
+    "2026Q2": -0.004185,
+    "2026Q3": 0.030227
+   },
+   "source": "SEC XBRL companyfacts CIK 1288469 (RevenueFromContractWithCustomerExcludingAssessedTax·OperatingIncomeLoss, 4Q25 = FY2025 10-K − 9개월)"
+  },
+  "balance_2026_09_30": {
+   "cash": 0.081085,
+   "cash_restricted_total": 0.109864,
+   "debt_current": 0.0,
+   "debt_lt": 0.164062,
+   "lease_current": 0.008167,
+   "equity": 0.533009,
+   "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm",
+   "lease_lt": 0.013776
+  },
+  "estimates_sales_m": {
+   "2026": 777.3,
+   "2027": 1150.0,
+   "2028": 1500.0
+  },
+  "sec": {
+   "shares_cover": 91000008,
+   "shares_cover_date": "2026-10-15",
+   "excluded_from_eps_q3_shares": 97000,
+   "excluded_note": "3Q26 희석 EPS 계산에서 제외된 반희석 증권 9.7만 주(흑자 분기라 희석 대상 대부분은 이미 희석 주식에 포함)"
+  },
+  "shares_cover_implied": 0.091
+ },
+ "multiples_now": {
+  "pe_fwd": 11.8,
+  "ev_ebitda_fwd": null,
+  "pe_fwd2": 8.58,
+  "ev_ebitda_fwd2": null,
+  "pe_fwd3": 6.48,
+  "ev_ebitda_fwd3": null,
+  "note": "12/14 종가 $42.60 ÷ 다음 4개 분기 조정 EPS 컨센서스 $3.61(Fwd 1Y)·$4.97(2Y)·$6.58(3Y) — 추정은 12/10 수집"
+ },
+ "forward": {
+  "as_of": "2026-12-09",
+  "ntm": {
+   "eps": 3.61,
+   "ebitda": 424457913,
+   "ebit": 389146000,
+   "revenue": 1093190457,
+   "rev_ttm": 660528000
+  },
+  "horizons": {
+   "2": {
+    "eps": 4.965916,
+    "ebitda": 595241271,
+    "ext": 0
+   },
+   "3": {
+    "eps": 6.576257916666666,
+    "ebitda": 811110892.4321748,
+    "ext": 3
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "fiscal",
+   "ev_ebitda_fwd": null
+  },
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+ },
+ "history": {
+  "pe_fwd": [
+   {
+    "date": "2023-12-29",
+    "value": 58.33
+   },
+   {
+    "date": "2024-01-31",
+    "value": 26.11
+   },
+   {
+    "date": "2024-09-30",
+    "value": 136.82
+   },
+   {
+    "date": "2024-10-31",
+    "value": 259.4
+   },
+   {
+    "date": "2024-11-29",
+    "value": 302.6
+   },
+   {
+    "date": "2024-12-31",
+    "value": 47.1
+   },
+   {
+    "date": "2025-01-31",
+    "value": 42.52
+   },
+   {
+    "date": "2025-02-28",
+    "value": 35.63
+   },
+   {
+    "date": "2025-03-31",
+    "value": 17.15
+   },
+   {
+    "date": "2025-04-30",
+    "value": 23.32
+   },
+   {
+    "date": "2025-05-30",
+    "value": 26.59
+   },
+   {
+    "date": "2025-06-30",
+    "value": 24.75
+   },
+   {
+    "date": "2025-07-31",
+    "value": 26.37
+   },
+   {
+    "date": "2025-08-29",
+    "value": 26.2
+   },
+   {
+    "date": "2025-09-30",
+    "value": 23.91
+   },
+   {
+    "date": "2025-10-31",
+    "value": 21.88
+   },
+   {
+    "date": "2025-11-28",
+    "value": 22.48
+   },
+   {
+    "date": "2025-12-31",
+    "value": 23.96
+   },
+   {
+    "date": "2026-01-30",
+    "value": 23.85
+   },
+   {
+    "date": "2026-02-27",
+    "value": 20.51
+   },
+   {
+    "date": "2026-03-31",
+    "value": 20.14
+   },
+   {
+    "date": "2026-04-30",
+    "value": 48.29
+   },
+   {
+    "date": "2026-05-29",
+    "value": 63.43
+   },
+   {
+    "date": "2026-06-30",
+    "value": 82.33
+   },
+   {
+    "date": "2026-07-31",
+    "value": 28.02
+   },
+   {
+    "date": "2026-08-31",
+    "value": 25.12
+   },
+   {
+    "date": "2026-09-30",
+    "value": 35.81
+   },
+   {
+    "date": "2026-10-30",
+    "value": 16.97
+   },
+   {
+    "date": "2026-11-30",
+    "value": 11.86
+   }
+  ],
+  "ev_ebitda_fwd": []
+ },
+ "leases": {
+  "liab": 0.021943,
+  "rate": null,
+  "in_debt": false,
+  "source": "10-Q 2026-09-30 운용리스 부채 유동 $8.2M + 비유동 $13.8M"
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-12-31",
+   "2024-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     206.739,
+     195.601
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   157.866,
+   136.301
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     318.588,
+     318.588
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     362.699,
+     484.302
+    ],
+    "accum": [
+     313.807,
+     429.294
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 23.2,
+    "amort": 13.313
+   },
+   {
+    "year": 2024,
+    "dep": 23.0,
+    "amort": 23.151
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "da": 12.142,
+    "ppe_net": 63.493,
+    "ppe_gross": 194.542
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 11.714,
+    "ppe_net": 59.3,
+    "ppe_gross": 195.601
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 11.149,
+    "ppe_net": 55.546,
+    "ppe_gross": 197.775
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 7.433,
+    "ppe_net": 51.125,
+    "ppe_gross": 201.47
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 8.99,
+    "ppe_net": 50.865,
+    "ppe_gross": 205.213
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 16.42,
+    "ppe_net": 48.873,
+    "ppe_gross": 206.739
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 10.939,
+    "ppe_net": 44.362,
+    "ppe_gross": 207.394
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 7.191,
+    "ppe_net": 41.207,
+    "ppe_gross": 209.753
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 8.853,
+    "ppe_net": 41.276,
+    "ppe_gross": 212.461
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    660.528,
+    423.372
+   ],
+   "ebit": [
+    -6.059,
+    -153.171
+   ],
+   "acq_amort": [
+    13.313,
+    23.151
+   ],
+   "tax_rate": 0.15,
+   "lease_liab": [
+    21.943,
+    21.701,
+    29.232
+   ],
+   "lease_rate": 0.042,
+   "impairment_cum": 0.0,
+   "capital": {
+    "nwc": [
+     207.805,
+     62.68,
+     76.966
+    ],
+    "ppe": [
+     41.276,
+     50.865,
+     63.493
+    ],
+    "rou": [
+     18.095,
+     14.624,
+     22.549
+    ],
+    "goodwill": [
+     318.588,
+     318.588,
+     318.588
+    ],
+    "intangibles": [
+     44.046,
+     52.066,
+     58.031
+    ],
+    "other": [
+     -18.771,
+     -11.191,
+     -5.754
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-12-31",
+    "rev": 290.586,
+    "ebit": 41.161,
+    "cogs": 127.246,
+    "capex": 16.628,
+    "da": 18.825,
+    "amort": 10.759,
+    "bal": {
+     "ar": 170.971,
+     "inv": 160.544,
+     "prepaid": 24.745,
+     "ap": 68.576,
+     "accrued": 100.155,
+     "deferred_rev": null,
+     "ppe": 79.018,
+     "rou": 28.515,
+     "goodwill": 306.739,
+     "intangibles": 109.316,
+     "other": 9.356
+    },
+    "lease": 33.842
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-03-31",
+    "rev": 248.442,
+    "ebit": 27.277,
+    "cogs": 108.135,
+    "capex": 5.216,
+    "da": 19.202,
+    "amort": 10.387,
+    "bal": {
+     "ar": 188.733,
+     "inv": 149.585,
+     "prepaid": 27.773,
+     "ap": 54.578,
+     "accrued": 112.943,
+     "deferred_rev": null,
+     "ppe": 77.691,
+     "rou": 26.357,
+     "goodwill": 318.91,
+     "intangibles": 96.352,
+     "other": 6.99
+    },
+    "lease": 31.302
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-06-30",
+    "rev": 183.938,
+    "ebit": -5.937,
+    "cogs": 81.065,
+    "capex": 5.037,
+    "da": 18.707,
+    "amort": 10.043,
+    "bal": {
+     "ar": 155.834,
+     "inv": 126.152,
+     "prepaid": 26.396,
+     "ap": 45.901,
+     "accrued": 90.693,
+     "deferred_rev": null,
+     "ppe": 73.845,
+     "rou": 35.112,
+     "goodwill": 318.456,
+     "intangibles": 91.203,
+     "other": 10.666
+    },
+    "lease": 39.622
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-30",
+    "rev": 135.53,
+    "ebit": -17.818,
+    "cogs": 61.586,
+    "capex": 1.927,
+    "da": 17.014,
+    "amort": 9.234,
+    "bal": {
+     "ar": 158.232,
+     "inv": 114.942,
+     "prepaid": 32.688,
+     "ap": 45.203,
+     "accrued": 86.276,
+     "deferred_rev": null,
+     "ppe": 69.484,
+     "rou": 32.647,
+     "goodwill": 318.456,
+     "intangibles": 82.643,
+     "other": 14.846
+    },
+    "lease": 36.766
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-31",
+    "rev": 125.353,
+    "ebit": -41.743,
+    "cogs": 56.814,
+    "capex": 1.274,
+    "da": 16.593,
+    "amort": 9.171,
+    "bal": {
+     "ar": 170.619,
+     "inv": 99.908,
+     "prepaid": 29.159,
+     "ap": 21.551,
+     "accrued": 98.468,
+     "deferred_rev": null,
+     "ppe": 66.431,
+     "rou": 31.264,
+     "goodwill": 318.588,
+     "intangibles": 73.63,
+     "other": 9.564
+    },
+    "lease": 35.375
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-31",
+    "rev": 95.269,
+    "ebit": -74.616,
+    "cogs": 46.001,
+    "capex": 8.342,
+    "da": 16.684,
+    "amort": 9.059,
+    "bal": {
+     "ar": 126.23,
+     "inv": 96.125,
+     "prepaid": 29.414,
+     "ap": 32.392,
+     "accrued": 98.132,
+     "deferred_rev": null,
+     "ppe": 68.338,
+     "rou": 27.468,
+     "goodwill": 318.588,
+     "intangibles": 64.939,
+     "other": 12.055
+    },
+    "lease": 33.064
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "rev": 91.99,
+    "ebit": -40.82,
+    "cogs": 41.804,
+    "capex": 3.013,
+    "da": 13.6,
+    "amort": 5.928,
+    "bal": {
+     "ar": 84.94,
+     "inv": 94.738,
+     "prepaid": 31.789,
+     "ap": 35.634,
+     "accrued": 70.965,
+     "deferred_rev": null,
+     "ppe": 65.422,
+     "rou": 24.883,
+     "goodwill": 318.588,
+     "intangibles": 61.786,
+     "other": 9.227
+    },
+    "lease": 31.147
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "rev": 81.102,
+    "ebit": -66.743,
+    "cogs": 37.022,
+    "capex": 4.132,
+    "da": 12.142,
+    "amort": 4.336,
+    "bal": {
+     "ar": 47.93,
+     "inv": 96.063,
+     "prepaid": 34.798,
+     "ap": 30.628,
+     "accrued": 71.197,
+     "deferred_rev": null,
+     "ppe": 63.493,
+     "rou": 22.549,
+     "goodwill": 318.588,
+     "intangibles": 58.031,
+     "other": -5.754
+    },
+    "lease": 29.232
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 92.167,
+    "ebit": -41.173,
+    "cogs": 40.919,
+    "capex": 2.193,
+    "da": 11.714,
+    "amort": 3.828,
+    "bal": {
+     "ar": 85.464,
+     "inv": 90.343,
+     "prepaid": 28.057,
+     "ap": 31.378,
+     "accrued": 87.408,
+     "deferred_rev": null,
+     "ppe": 59.3,
+     "rou": 18.184,
+     "goodwill": 318.588,
+     "intangibles": 55.008,
+     "other": -4.694
+    },
+    "lease": 26.365
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "rev": 95.933,
+    "ebit": -46.094,
+    "cogs": 42.102,
+    "capex": 1.989,
+    "da": 11.149,
+    "amort": 3.421,
+    "bal": {
+     "ar": 98.925,
+     "inv": 86.005,
+     "prepaid": 31.436,
+     "ap": 18.355,
+     "accrued": 106.994,
+     "deferred_rev": null,
+     "ppe": 55.546,
+     "rou": 17.939,
+     "goodwill": 318.588,
+     "intangibles": 51.587,
+     "other": -4.444
+    },
+    "lease": 25.662
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "rev": 108.813,
+    "ebit": -24.615,
+    "cogs": 47.288,
+    "capex": 1.172,
+    "da": 7.433,
+    "amort": 3.435,
+    "bal": {
+     "ar": 105.818,
+     "inv": 86.031,
+     "prepaid": 29.682,
+     "ap": 26.86,
+     "accrued": 120.01,
+     "deferred_rev": null,
+     "ppe": 51.125,
+     "rou": 16.528,
+     "goodwill": 318.588,
+     "intangibles": 54.359,
+     "other": -7.896
+    },
+    "lease": 24.363
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "rev": 126.459,
+    "ebit": -41.289,
+    "cogs": 54.558,
+    "capex": 5.729,
+    "da": 8.99,
+    "amort": 3.305,
+    "bal": {
+     "ar": 52.934,
+     "inv": 86.329,
+     "prepaid": 31.63,
+     "ap": 31.411,
+     "accrued": 76.802,
+     "deferred_rev": null,
+     "ppe": 50.865,
+     "rou": 14.624,
+     "goodwill": 318.588,
+     "intangibles": 52.066,
+     "other": -11.191
+    },
+    "lease": 21.701
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 136.436,
+    "ebit": -14.892,
+    "cogs": 57.879,
+    "capex": 3.708,
+    "da": 16.42,
+    "amort": 3.152,
+    "bal": {
+     "ar": 46.122,
+     "inv": 78.104,
+     "prepaid": 50.39,
+     "ap": 37.916,
+     "accrued": 72.392,
+     "deferred_rev": null,
+     "ppe": 48.873,
+     "rou": 15.506,
+     "goodwill": 318.588,
+     "intangibles": 48.892,
+     "other": -11.309
+    },
+    "lease": 21.409
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "rev": 137.188,
+    "ebit": -17.209,
+    "cogs": 58.304,
+    "capex": 1.384,
+    "da": 10.939,
+    "amort": 3.335,
+    "bal": {
+     "ar": 40.855,
+     "inv": 85.839,
+     "prepaid": 60.253,
+     "ap": 32.893,
+     "accrued": 59.712,
+     "deferred_rev": null,
+     "ppe": 44.362,
+     "rou": 21.938,
+     "goodwill": 318.588,
+     "intangibles": 46.412,
+     "other": -17.702
+    },
+    "lease": 27.404
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "rev": 168.847,
+    "ebit": -4.185,
+    "cogs": 71.184,
+    "capex": 2.338,
+    "da": 7.191,
+    "amort": 3.442,
+    "bal": {
+     "ar": 51.037,
+     "inv": 105.49,
+     "prepaid": 75.829,
+     "ap": 40.401,
+     "accrued": 58.244,
+     "deferred_rev": null,
+     "ppe": 41.207,
+     "rou": 19.724,
+     "goodwill": 318.588,
+     "intangibles": 43.78,
+     "other": -19.393
+    },
+    "lease": 24.271
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "rev": 218.057,
+    "ebit": 30.227,
+    "cogs": 89.987,
+    "capex": 5.94,
+    "da": 8.853,
+    "amort": 3.442,
+    "bal": {
+     "ar": 73.381,
+     "inv": 113.722,
+     "prepaid": 121.648,
+     "ap": 36.471,
+     "accrued": 64.475,
+     "deferred_rev": null,
+     "ppe": 41.276,
+     "rou": 18.095,
+     "goodwill": 318.588,
+     "intangibles": 44.046,
+     "other": -18.771
+    },
+    "lease": 21.943
+   }
+  ],
+  "intangible_cap": {
+   "rd": [],
+   "sga": [
+    [
+     2009,
+     9.921
+    ],
+    [
+     2010,
+     15.912
+    ],
+    [
+     2011,
+     20.216
+    ],
+    [
+     2012,
+     27.254
+    ],
+    [
+     2013,
+     32.181
+    ],
+    [
+     2014,
+     34.191
+    ],
+    [
+     2015,
+     77.981
+    ],
+    [
+     2016,
+     64.454
+    ],
+    [
+     2017,
+     105.831
+    ],
+    [
+     2018,
+     101.789
+    ],
+    [
+     2019,
+     88.762
+    ],
+    [
+     2020,
+     130.025
+    ],
+    [
+     2021,
+     149.943
+    ],
+    [
+     2022,
+     168.008
+    ],
+    [
+     2023,
+     132.156
+    ],
+    [
+     2024,
+     138.329
+    ],
+    [
+     2025,
+     159.58
+    ]
+   ]
+  },
+  "missing": [
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "narrative": {
+  "stage": "확산",
+  "crowding": "낮음",
+  "as_of": "2026-12-15",
+  "summary": "광대역·Wi-Fi 칩 회사가 AI 데이터센터 광 모듈의 DSP 공급사로 바뀌는 이야기다. 3Q 인프라 매출이 210% 늘어 전사의 57%가 됐다. 반대 축은 DSP 없는 광학(LPO·CPO)과 2028 가격 약화, 선급금 현금 소모다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "의견 분포",
+      "Buy 8 · Hold 3 · Sell 0(11명)",
+      "매수 73%",
+      "12/15"
+     ],
+     [
+      "목표가 평균",
+      "$96.45(범위 $45~125)",
+      "현재가의 두 배 이상",
+      "12/15"
+     ],
+     [
+      "추정 변화",
+      "FY27 EPS 90일 $2.58 → $4.30(+66%)",
+      "상향 10건·하향 0건(30일)",
+      "12/15"
+     ]
+    ],
+    "read": "추정은 3Q 뒤 크게 올랐고 의견도 매수 쪽인데 주가는 그 사이 39% 빠졌다. Wells Fargo는 10/23 목표가를 $78→$70로 내리며 Hold를 유지했다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "84.6%",
+      "높다",
+      "12/15"
+     ],
+     [
+      "공매도",
+      "유통 주식 8.1%",
+      "다소 높다",
+      "12/15"
+     ],
+     [
+      "내부자",
+      "12개월 장내 매도 30건 $60.1M, 매수 0건",
+      "사전 계획 3건",
+      "12/15"
+     ]
+    ],
+    "read": "기관 보유가 높고 공매도도 8%대다. 창업자 CEO의 8월 대량 매도가 고점 신호로 읽힌다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "7일 59(Moderate), 24시간 없음",
+      "4~7월 Strong에서 식음",
+      "12/15"
+     ]
+    ],
+    "read": "리테일 관심은 4~7월 정점 뒤 크게 식었다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "광 DSP 점유율·AEC 진입·급락 뒤 저가 매수 논쟁",
+      "",
+      "10~12월"
+     ]
+    ],
+    "read": "'한 달 −24%, 저가 매수?'와 '1.6T 콘텐츠'가 함께 나온다"
+   }
+  },
+  "factors": [
+   {
+    "name": "광 DSP 점유율 확대(800G Keystone)",
+    "thesis": "800G 램프에서 점유율을 빼앗아 시장보다 빠르게 큰다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "revision",
+    "quant": "광 DC 2026 전망 $100M대(연초) → $260M(중간값), 점유율 5~7%",
+    "status": "강화",
+    "falsifier": "1Q27 인프라 매출 감소",
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "name": "1.6T 콘텐츠 두 배+TIA",
+    "thesis": "속도 전환에서 DSP 단가 두 배, TIA 동반 판매",
+    "inputs": "성장·이익률",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "강"
+    },
+    "drives": "both",
+    "quant": "1.6T DSP $80~90 + TIA $15~20 vs 800G $35~45",
+    "status": "유지",
+    "falsifier": "Rushmore 출하 2027 하반기 이후로 지연",
+    "source": "Barclays 12-08 콘퍼런스"
+   },
+   {
+    "name": "영업 레버리지",
+    "thesis": "운영비가 매출의 절반 속도로만 늘어 이익률이 30% 넘게 오른다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "비GAAP 영업이익률 3Q25 약 12% → 3Q26 29.5%, 4Q 30% 초과",
+    "status": "강화",
+    "falsifier": "4Q 비GAAP 영업이익률 28% 미만",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000060/mxl-20261022.htm"
+   },
+   {
+    "name": "공급 부족과 선급금",
+    "thesis": "파운드리 캐파가 막혀 물량을 확보한 쪽이 점유율을 가져간다 — 대신 현금을 먼저 쓴다",
+    "inputs": "성장·재투자",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "선급자산 $50M → $122M, 구매 약정 $168M → $273M",
+    "status": "유지",
+    "falsifier": "영업현금흐름 적자 지속",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm"
+   },
+   {
+    "name": "반대 — DSP 없는 광학·2028 가격",
+    "thesis": "LPO·선형 NPO·CPO가 DSP 수요를 줄이고 2028년부터 가격이 내린다",
+    "inputs": "멀티플",
+    "who": {
+     "sell": "약",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "주가 6/30 종가 $128.03 → 12/14 $42.60(−67%), 같은 기간 FY27 EPS 추정 상승",
+    "status": "강화",
+    "falsifier": "1.6T 가격 유지·LPO 비중 10% 미만",
+    "source": "UBS 11-30 콘퍼런스"
+   }
+  ],
+  "lead": {
+   "summary": "MaxLinear는 광대역 게이트웨이·Wi-Fi 칩 회사에서 AI 데이터센터 광 모듈의 DSP·TIA 공급사로 바뀌는 중이다. 3Q26 매출 $218M(+72%), 인프라 매출 $125M(+210%, 전사 57%), 비GAAP 영업이익률 29.5%다. 2026 광 데이터센터 매출 전망은 $250~270M이고 수주는 2028년까지 잡혀 있다",
+   "value_story": "기업가치는 1.6T 전환에서 점유율 5~7%가 중반대로 오르고 콘텐츠가 두 배가 되는지가 정한다. Fwd P/E 11.8배로 연결 반도체 동종 5곳 중앙값(19.6배)보다 40% 낮고, 6월 말 82배에서 7분의 1로 내려왔다",
+   "premium": {
+    "multiple": "Fwd P/E 11.8배, 동종 중앙값 19.6배보다 40% 할인 — 점유율이 작고 2027 숫자가 없어서",
+    "eps": "FY27 EPS 컨센서스 90일 사이 $2.58 → $4.30(+66%)"
+   },
+   "why_excited": "2025-12-15 종가 $17.20에서 4/23 1Q 실적 다음 날 하루 +76%를 시작으로 6/30 종가 고점 $128.03까지 7배 넘게 올랐다. 이후 2Q 실적 상회에도 −21.5%, 11/5 반도체 급락일 −22%가 겹쳐 12/14 종가 $42.60, 고점 대비 −67%다. 같은 기간 FY27 EPS 추정은 올랐다 — 하락은 이익이 아니라 배수에서 왔다(일봉)",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "인프라",
+     "what": "800G Keystone·1.6T Rushmore 광 DSP, Washington TIA, Annapurna AEC 칩, Panther 저장 가속기, 5G 무선·백홀 칩",
+     "use": "광 모듈 제조사·하이퍼스케일러 데이터센터, 통신 기지국",
+     "money": "칩 단위 판매 — 모듈 1개당 DSP $35~45(800G)·$80~90(1.6T)",
+     "name_en": "800G and 1.6T optical transceiver DSP",
+     "what_en": "Pluggable optical transceiver module opened to show the PAM4 DSP chip, transimpedance amplifier and laser driver on a small circuit board",
+     "bom": [
+      {
+       "item": "PAM4 광 DSP 칩",
+       "part_en": "PAM4 DSP chip",
+       "status": "확인",
+       "source": "3Q26 콜(2026-10-22)"
+      },
+      {
+       "item": "TIA(트랜스임피던스 증폭기)",
+       "part_en": "Transimpedance amplifier",
+       "status": "확인",
+       "source": "3Q26 콜(2026-10-22)"
+      },
+      {
+       "item": "레이저·광 엔진",
+       "part_en": "Laser and optical engine",
+       "status": "확인",
+       "source": "3Q26 콜(2026-10-22)"
+      },
+      {
+       "item": "광 검출기",
+       "part_en": "Photodetector",
+       "status": "확인",
+       "source": "3Q26 콜(2026-10-22)"
+      },
+      {
+       "item": "패키지 기판",
+       "part_en": "Package substrate",
+       "status": "확인",
+       "source": "Barclays 12-08 콘퍼런스"
+      },
+      {
+       "item": "전원 관리 칩(Jeju)",
+       "part_en": "Power management IC",
+       "status": "확인",
+       "source": "Jeju 발표 보도자료(2026-11-10)"
+      },
+      {
+       "item": "모듈 하우징·커넥터",
+       "part_en": "Module housing and connector",
+       "status": "확인",
+       "source": "3Q26 콜(2026-10-22)"
+      }
+     ]
+    },
+    {
+     "kind": "제품",
+     "name": "광대역",
+     "what": "PON·케이블(DOCSIS) 모뎀과 게이트웨이 SoC",
+     "use": "통신사 가정용 인터넷 장비 제조사",
+     "money": "게이트웨이 1대당 칩 판매",
+     "name_en": "Broadband gateway SoC",
+     "what_en": "Home fiber PON and cable modem gateway circuit board with a central system-on-chip"
+    },
+    {
+     "kind": "제품",
+     "name": "연결",
+     "what": "Wi-Fi 7·이더넷·G.hn 연결 칩",
+     "use": "게이트웨이·라우터 OEM",
+     "money": "칩 판매",
+     "name_en": "Wi-Fi 7 and Ethernet connectivity chips",
+     "what_en": "Wireless router circuit board with Wi-Fi radio chips and antennas"
+    },
+    {
+     "kind": "제품",
+     "name": "산업·멀티마켓",
+     "what": "인터페이스(UART·USB 브리지)·전원 관리 칩",
+     "use": "산업·자동차·랙 관리 장비",
+     "money": "유통사 경유 칩 판매",
+     "name_en": "Interface and power management ICs",
+     "what_en": "Small industrial control board with interface bridge and power management chips"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "인프라 매출 비중 3Q25 32% → 3Q26 57% — 광대역 칩 회사에서 AI 광 인터커넥트 회사로",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "인프라 비중 50% 아래로"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "인프라 총마진이 전사 평균(약 60%)보다 높아 믹스가 오를수록 총마진이 오른다 — 장기 목표 65%",
+     "evidence": "2Q26 콜(2026-07-23)",
+     "drives": "revision",
+     "status": "진행",
+     "falsifier": "1H27 비GAAP 총이익률 59% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "5nm 100G/레인(Keystone) → 200G/레인(Rushmore) → 400G(Big Sky), 1.6T 전용 전원 칩 Jeju",
+     "evidence": "Jeju 발표 보도자료(2026-11-10)·3Q26 콜(2026-10-22)",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "1.6T 인증 탈락"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "광 제품 리드타임 26~28주, 고객은 그보다 훨씬 먼 2028년 물량까지 주문",
+     "evidence": "3Q26 콜(2026-10-22)",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "리드타임 단축·주문 취소",
+     "lead_time": {
+      "unit": "주",
+      "now": [
+       26,
+       28
+      ],
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": [
+       {
+        "name": "Credo(주문→출하)",
+        "value": "미확인"
+       }
+      ],
+      "basis": "주문→출하(3Q 콜)"
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "해당 없음(인수 없음) — Silicon Motion 인수 해지(2023) 중재가 우발 부채로 남아 있다",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "중재 판정 손해배상"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "인프라는 하이퍼스케일러 데이터센터 CAPEX, 광대역·연결은 통신사 가입자 장비 CAPEX에 붙는다",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "하이퍼스케일러 CAPEX 가이던스 하향",
+     "budgets": [
+      {
+       "business": "인프라",
+       "budget": "CAPEX",
+       "line": "하이퍼스케일러 데이터센터 광 네트워크 투자",
+       "share": 0.573,
+       "driver": "AI 클러스터 증설",
+       "evidence": "3Q 인프라 $125M"
+      },
+      {
+       "business": "광대역",
+       "budget": "CAPEX",
+       "line": "통신사 가정용 게이트웨이·PON 장비 투자",
+       "share": 0.245,
+       "driver": "통신사 광·케이블 업그레이드",
+       "evidence": "3Q 광대역 $53M"
+      },
+      {
+       "business": "연결",
+       "budget": "CAPEX",
+       "line": "통신사·OEM 게이트웨이 장비",
+       "share": 0.113,
+       "driver": "Wi-Fi 7 전환",
+       "evidence": "3Q 연결 $25M"
+      },
+      {
+       "business": "산업·멀티마켓",
+       "budget": "혼합",
+       "line": "산업 설비·부품 구매",
+       "share": 0.069,
+       "driver": "산업 경기",
+       "evidence": "3Q 산업 $15M"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(정부 매출 없음)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    },
+    "orders": {
+     "change": "FCC가 중국산 신모델 광 트랜시버 수입 금지 규칙안을 준비 중(보도) — 미국 부품 비중 조건은 1차 문서로 확인되지 않았다",
+     "evidence": "Tom's Hardware·Cignal AI 보도(2026-08) https://cignal.ai/2026/08/fcc-ban-on-new-chinese-optical-modules/",
+     "drives": "multiple",
+     "status": "규칙안 준비",
+     "falsifier": "규칙안이 DSP를 미국산 부품 계산에서 제외",
+     "house": {
+      "level": 1,
+      "why": "행정 규칙 논의 — 의회 의결 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(직접 연관 법안 없음 — CHIPS는 팹리스에 직접 보조 없음)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    }
+   }
+  }
+ },
+ "multiple_view": {
+  "adj": -0.05,
+  "why": "2027 광 DSP 숫자를 회사가 주지 않고 CEO가 매도한 상태에서, 1.6T 인증 병목·선급금 현금 소모를 할인한다 — 단 약세 시나리오에 넣은 1.6T 지연은 다시 빼지 않았다",
+  "evidence": [
+   "3Q 영업현금흐름 −$13.6M·선급자산 $122M(10-Q 9/30)",
+   "CEO 8/14 장내 매도 $50.4M(Form 4)",
+   "동시 인증 지원 자원이 병목(3Q 콜)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "1288469",
+  "as_of": "2026-12-15",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-04-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000021/mxl-20260402.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-01-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+  },
+  "form4_12m": {
+   "filings": 27,
+   "read": 27,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 30,
+   "sell_usd": 60095716,
+   "sell_planned_n": 3
+  }
+ },
+ "quarters_hist": {
+  "source": "SEC XBRL companyfacts CIK 1288469(분기 = 10-Q 3개월, 4분기 = 10-K 연간 − 9개월)",
+  "key": "NASDAQ_MXL",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2015-12-31",
+    "rev": 98949000,
+    "cogs": 43189000,
+    "gp": 55760000,
+    "rd": 22640000,
+    "sga": 17960000,
+    "op": -8712000,
+    "da": 9479000,
+    "other": 23872000
+   },
+   {
+    "period": "2016-03-31",
+    "rev": 102685000,
+    "cogs": 41515000,
+    "gp": 61170000,
+    "rd": 23752000,
+    "sga": 13610000,
+    "op": 21702000,
+    "da": 5772000,
+    "other": 2106000
+   },
+   {
+    "period": "2016-06-30",
+    "rev": 101687000,
+    "cogs": 38774000,
+    "gp": 62913000,
+    "rd": 24037000,
+    "sga": 16505000,
+    "op": 22371000,
+    "da": null,
+    "other": 0
+   },
+   {
+    "period": "2016-09-30",
+    "rev": 96324000,
+    "cogs": 40820000,
+    "gp": 55504000,
+    "rd": 25921000,
+    "sga": 17619000,
+    "op": 10664000,
+    "da": null,
+    "other": 1300000
+   },
+   {
+    "period": "2016-12-31",
+    "rev": 87136000,
+    "cogs": 36733000,
+    "gp": 50403000,
+    "rd": 24035000,
+    "sga": 16720000,
+    "op": 8322000,
+    "da": 7960000,
+    "other": 1326000
+   },
+   {
+    "period": "2017-03-31",
+    "rev": 88841000,
+    "cogs": 35917000,
+    "gp": 52924000,
+    "rd": 23878000,
+    "sga": 18613000,
+    "op": 10433000,
+    "da": 6899000,
+    "other": 0
+   },
+   {
+    "period": "2017-06-30",
+    "rev": 104175000,
+    "cogs": 53071000,
+    "gp": 51104000,
+    "rd": 29015000,
+    "sga": 31338000,
+    "op": -15795000,
+    "da": null,
+    "other": 6546000
+   },
+   {
+    "period": "2017-09-30",
+    "rev": 113581000,
+    "cogs": 61739000,
+    "gp": 51842000,
+    "rd": 29270000,
+    "sga": 29037000,
+    "op": -10643000,
+    "da": null,
+    "other": 4178000
+   },
+   {
+    "period": "2017-12-31",
+    "rev": 113721000,
+    "cogs": 61628000,
+    "gp": 52093000,
+    "rd": 30116000,
+    "sga": 26843000,
+    "op": -5666000,
+    "da": 20236000,
+    "other": 800000
+   },
+   {
+    "period": "2018-03-31",
+    "rev": 110827000,
+    "cogs": 48159000,
+    "gp": 62668000,
+    "rd": 31121000,
+    "sga": 27117000,
+    "op": 4430000,
+    "da": 20084000,
+    "other": 0
+   },
+   {
+    "period": "2018-06-30",
+    "rev": 101533000,
+    "cogs": 45203000,
+    "gp": 56330000,
+    "rd": 30211000,
+    "sga": 24501000,
+    "op": -247000,
+    "da": null,
+    "other": 1865000
+   },
+   {
+    "period": "2018-09-30",
+    "rev": 85010000,
+    "cogs": 41134000,
+    "gp": 43876000,
+    "rd": 29047000,
+    "sga": 24963000,
+    "op": -12568000,
+    "da": null,
+    "other": 2434000
+   },
+   {
+    "period": "2018-12-31",
+    "rev": 87627000,
+    "cogs": 41727000,
+    "gp": 45900000,
+    "rd": 29667000,
+    "sga": 25208000,
+    "op": -10712000,
+    "da": 19125000,
+    "other": 1737000
+   },
+   {
+    "period": "2019-03-31",
+    "rev": 84635000,
+    "cogs": 39558000,
+    "gp": 45077000,
+    "rd": 27399000,
+    "sga": 23591000,
+    "op": -7830000,
+    "da": 16863000,
+    "other": 1917000
+   },
+   {
+    "period": "2019-06-30",
+    "rev": 82507000,
+    "cogs": 38427000,
+    "gp": 44080000,
+    "rd": 24304000,
+    "sga": 22327000,
+    "op": -2967000,
+    "da": null,
+    "other": 416000
+   },
+   {
+    "period": "2019-09-30",
+    "rev": 80020000,
+    "cogs": 38116000,
+    "gp": 41904000,
+    "rd": 23174000,
+    "sga": 21920000,
+    "op": -3334000,
+    "da": null,
+    "other": 144000
+   },
+   {
+    "period": "2019-12-31",
+    "rev": 70018000,
+    "cogs": 33394000,
+    "gp": 36624000,
+    "rd": 23467000,
+    "sga": 20924000,
+    "op": -7926000,
+    "da": 16473000,
+    "other": 159000
+   },
+   {
+    "period": "2020-03-31",
+    "rev": 62027000,
+    "cogs": 31265000,
+    "gp": 30762000,
+    "rd": 25689000,
+    "sga": 24632000,
+    "op": -20134000,
+    "da": 16733000,
+    "other": 575000
+   },
+   {
+    "period": "2020-06-30",
+    "rev": 65220000,
+    "cogs": 32477000,
+    "gp": 32743000,
+    "rd": 27984000,
+    "sga": 27470000,
+    "op": -22775000,
+    "da": null,
+    "other": 64000
+   },
+   {
+    "period": "2020-09-30",
+    "rev": 156633000,
+    "cogs": 90427000,
+    "gp": 66206000,
+    "rd": 55816000,
+    "sga": 41685000,
+    "op": -34575000,
+    "da": null,
+    "other": 3280000
+   },
+   {
+    "period": "2020-12-31",
+    "rev": 194716000,
+    "cogs": 111629000,
+    "gp": 83087000,
+    "rd": 70504000,
+    "sga": 36238000,
+    "op": -23655000,
+    "da": 22694000,
+    "other": 0
+   },
+   {
+    "period": "2021-03-31",
+    "rev": 209359000,
+    "cogs": 97640000,
+    "gp": 111719000,
+    "rd": 63166000,
+    "sga": 36469000,
+    "op": 9918000,
+    "da": 22325000,
+    "other": 2166000
+   },
+   {
+    "period": "2021-06-30",
+    "rev": 205376000,
+    "cogs": 92833000,
+    "gp": 112543000,
+    "rd": 74416000,
+    "sga": 35885000,
+    "op": 2204000,
+    "da": null,
+    "other": 38000
+   },
+   {
+    "period": "2021-09-30",
+    "rev": 229774000,
+    "cogs": 99981000,
+    "gp": 129793000,
+    "rd": 67538000,
+    "sga": 38469000,
+    "op": 23786000,
+    "da": null,
+    "other": 0
+   },
+   {
+    "period": "2021-12-31",
+    "rev": 247889000,
+    "cogs": 106112000,
+    "gp": 141777000,
+    "rd": 73320000,
+    "sga": 39120000,
+    "op": 29337000,
+    "da": 24353000,
+    "other": 0
+   },
+   {
+    "period": "2022-03-31",
+    "rev": 263927000,
+    "cogs": 109337000,
+    "gp": 154590000,
+    "rd": 65886000,
+    "sga": 40577000,
+    "op": 48127000,
+    "da": 23880000,
+    "other": 0
+   },
+   {
+    "period": "2022-06-30",
+    "rev": 280009000,
+    "cogs": 115658000,
+    "gp": 164351000,
+    "rd": 80395000,
+    "sga": 44487000,
+    "op": 39007000,
+    "da": null,
+    "other": 462000
+   },
+   {
+    "period": "2022-09-30",
+    "rev": 285730000,
+    "cogs": 118242000,
+    "gp": 167488000,
+    "rd": 76437000,
+    "sga": 38472000,
+    "op": 51948000,
+    "da": null,
+    "other": 631000
+   },
+   {
+    "period": "2022-12-31",
+    "rev": 290586000,
+    "cogs": 127246000,
+    "gp": 163340000,
+    "rd": 73724000,
+    "sga": 44472000,
+    "op": 41161000,
+    "da": 18825000,
+    "other": 3983000
+   },
+   {
+    "period": "2023-03-31",
+    "rev": 248442000,
+    "cogs": 108135000,
+    "gp": 140307000,
+    "rd": 67291000,
+    "sga": 38653000,
+    "op": 27277000,
+    "da": 19202000,
+    "other": 7086000
+   },
+   {
+    "period": "2023-06-30",
+    "rev": 183938000,
+    "cogs": 81065000,
+    "gp": 102873000,
+    "rd": 70657000,
+    "sga": 33717000,
+    "op": -5937000,
+    "da": null,
+    "other": 4436000
+   },
+   {
+    "period": "2023-09-30",
+    "rev": 135530000,
+    "cogs": 61586000,
+    "gp": 73944000,
+    "rd": 66306000,
+    "sga": 25402000,
+    "op": -17818000,
+    "da": null,
+    "other": 54000
+   },
+   {
+    "period": "2023-12-31",
+    "rev": 125353000,
+    "cogs": 56814000,
+    "gp": 68539000,
+    "rd": 65250000,
+    "sga": 34384000,
+    "op": -41743000,
+    "da": 16593000,
+    "other": 10648000
+   },
+   {
+    "period": "2024-03-31",
+    "rev": 95269000,
+    "cogs": 46001000,
+    "gp": 49268000,
+    "rd": 64766000,
+    "sga": 36488000,
+    "op": -74616000,
+    "da": 16684000,
+    "other": 22630000
+   },
+   {
+    "period": "2024-06-30",
+    "rev": 91990000,
+    "cogs": 41804000,
+    "gp": 50186000,
+    "rd": 56541000,
+    "sga": 33600000,
+    "op": -40820000,
+    "da": null,
+    "other": 865000
+   },
+   {
+    "period": "2024-09-30",
+    "rev": 81102000,
+    "cogs": 37022000,
+    "gp": 44080000,
+    "rd": 52604000,
+    "sga": 30154000,
+    "op": -66743000,
+    "da": null,
+    "other": 28065000
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 92167000,
+    "cogs": 40919000,
+    "gp": 51248000,
+    "rd": 51278000,
+    "sga": 38087000,
+    "op": -41173000,
+    "da": 11714000,
+    "other": 3056000
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 95933000,
+    "cogs": 42102000,
+    "gp": 53831000,
+    "rd": 55457000,
+    "sga": 36589000,
+    "op": -46094000,
+    "da": 11149000,
+    "other": 7879000
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 108813000,
+    "cogs": 47288000,
+    "gp": 61525000,
+    "rd": 47199000,
+    "sga": 33361000,
+    "op": -24615000,
+    "da": null,
+    "other": 5580000
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 126459000,
+    "cogs": 54558000,
+    "gp": 71901000,
+    "rd": 54252000,
+    "sga": 47674000,
+    "op": -41289000,
+    "da": null,
+    "other": 11264000
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 136436000,
+    "cogs": 57879000,
+    "gp": 78557000,
+    "rd": 51691000,
+    "sga": 41956000,
+    "op": -14892000,
+    "da": 10788000,
+    "other": -198000
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 137188000,
+    "cogs": 58304000,
+    "gp": 78884000,
+    "rd": 53162000,
+    "sga": 42457000,
+    "op": -17209000,
+    "da": 10939000,
+    "other": 474000
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 168847000,
+    "cogs": 71184000,
+    "gp": 97663000,
+    "rd": 56033000,
+    "sga": 45751000,
+    "op": -4185000,
+    "da": null,
+    "other": 64000
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 218057000,
+    "cogs": 89987000,
+    "gp": 128070000,
+    "rd": 60642000,
+    "sga": 36947000,
+    "op": 30227000,
+    "da": null,
+    "other": 254000
+   }
+  ]
+ },
+ "next_event": {
+  "date": "2027-01-28",
+  "tag": "4Q26 실적·1Q27 가이던스(예상 — 작년 1/29 기준). 2027 광 DSP 성장률과 1.6T 첫 출하 시점"
+ },
+ "events": [
+  {
+   "date": "2026-07-23",
+   "tag": "2Q26 실적·광 DC 전망 $210~230M로 상향",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-14",
+   "tag": "CEO 장내 매도 $50.4M(Form 4 8/18)",
+   "kind": "insider"
+  },
+  {
+   "date": "2026-10-22",
+   "tag": "3Q26 실적·4Q $240~260M·리볼버 증액 8-K",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-23",
+   "tag": "Wells Fargo 목표가 $78→$70(Hold)·Stifel $120 유지",
+   "kind": "rating"
+  },
+  {
+   "date": "2026-11-10",
+   "tag": "Jeju 1.6T DSP용 전원 IC 발표(보도자료)",
+   "kind": "product"
+  },
+  {
+   "date": "2026-11-30",
+   "tag": "UBS 콘퍼런스 — 2028 가격 약화 가능성 언급",
+   "kind": "conference"
+  },
+  {
+   "date": "2026-12-08",
+   "tag": "Barclays 콘퍼런스 — 1.6T 양산 2027 중반",
+   "kind": "conference"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-01-29",
+   "kind": "실적",
+   "tag": "4Q25 실적",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-04-23",
+   "kind": "실적",
+   "tag": "1Q26 실적·2Q 가이던스 급상향",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-07-23",
+   "kind": "실적",
+   "tag": "2Q26 실적·광 DC 전망 상향",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-10-22",
+   "kind": "실적",
+   "tag": "3Q26 실적·광 DC $260M",
+   "q": "3Q26",
+   "session": "after"
+  }
+ ],
+ "terms": {
+  "DSP": "디지털 신호 처리 칩(광 모듈 안에서 신호를 복원·변환)",
+  "PAM4": "4단계 진폭 변조(한 번에 2비트를 보내는 방식)",
+  "SerDes": "직렬·병렬 변환 회로(칩 간 고속 신호 통로)",
+  "TIA": "트랜스임피던스 증폭기(광 검출 신호를 키우는 칩)",
+  "AEC": "능동 전기 케이블(신호 증폭 칩이 든 구리 케이블)",
+  "NPO": "근접 패키지 광학(스위치 옆에 광 엔진을 붙이는 구조)",
+  "CPO": "공동 패키지 광학(스위치 칩과 광 엔진을 한 패키지에)",
+  "LPO": "선형 구동 광학(DSP 없이 구동하는 광 모듈)",
+  "LRO": "수신 쪽만 신호를 복원하는 광 모듈",
+  "PON": "수동형 광가입자망(광섬유 가정 인터넷)",
+  "XGS-PON": "10기가급 대칭 광가입자망",
+  "DOCSIS": "케이블 인터넷 표준",
+  "Keystone": "MaxLinear 800G용 5nm 광 DSP",
+  "Rushmore": "MaxLinear 1.6T용 광 DSP",
+  "Washington": "MaxLinear 200G급 TIA",
+  "Annapurna": "MaxLinear 1.6T AEC·온보드 리타이머 칩",
+  "Big Sky": "MaxLinear 3.2T용 차세대 기술",
+  "Panther": "MaxLinear 저장장치 가속 칩",
+  "Jeju": "MaxLinear 1.6T DSP용 전원 관리 칩",
+  "OSAT": "반도체 조립·테스트 외주 업체",
+  "ODM": "주문자 설계 생산 업체",
+  "OEM": "완성품 제조사",
+  "SBC": "주식 보상 비용",
+  "RSU": "양도 제한 주식",
+  "CEO": "최고경영자",
+  "CFO": "최고재무책임자",
+  "AI": "인공지능",
+  "FCC": "미국 연방통신위원회",
+  "CHIPS": "미국 반도체 지원법",
+  "SIAC": "싱가포르 국제중재센터",
+  "Wi-Fi 7": "7세대 무선랜 표준",
+  "5G": "5세대 이동통신",
+  "SoC": "단일 칩 시스템",
+  "PMIC": "전원 관리 칩",
+  "KV 캐시": "AI 추론 때 앞 문맥을 저장하는 메모리 영역",
+  "DC": "데이터센터",
+  "FPGA": "프로그래머블 반도체",
+  "IC": "집적회로",
+  "RF": "무선 주파수",
+  "UART": "직렬 통신 인터페이스",
+  "USB": "범용 직렬 버스"
+ },
+ "names": [
+  "MaxLinear",
+  "MXL",
+  "TSMC",
+  "UMC",
+  "Samsung",
+  "삼성",
+  "Intel",
+  "ASE",
+  "Greatek",
+  "Signetics",
+  "SIGURD",
+  "Silicon Precision",
+  "SPIL",
+  "Marvell",
+  "MRVL",
+  "Broadcom",
+  "Credo",
+  "CRDO",
+  "Semtech",
+  "SMTC",
+  "MACOM",
+  "MTSI",
+  "Astera Labs",
+  "ALAB",
+  "Silicon Motion",
+  "SIMO",
+  "NVIDIA",
+  "Google",
+  "AMD",
+  "Dell",
+  "Edgecore",
+  "GCT",
+  "Stifel",
+  "Wells Fargo",
+  "Loop Capital",
+  "StoneX",
+  "Susquehanna",
+  "BNP Paribas",
+  "Needham",
+  "Northland",
+  "UBS",
+  "Barclays",
+  "Morgan Stanley",
+  "KPMG",
+  "Grant Thornton",
+  "Kishore Seendripu",
+  "Steve Litchfield",
+  "Kris Sennesael",
+  "Skyworks",
+  "Carlsbad",
+  "Irvine",
+  "San Jose",
+  "Singapore",
+  "Nasdaq",
+  "Fabrinet",
+  "Exar",
+  "IIT",
+  "UC",
+  "USC",
+  "HP"
+ ],
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "moat": {
+  "summary": "해자는 자체 SerDes로 만든 저전력 광 DSP와, 데이터센터마다 광 부품·DSP 조합을 함께 인증하는 고착이다. 다만 광 DSP는 Marvell·Broadcom이 시장 대부분을 쥔 3사 구조이고 점유율은 아직 5~7%다",
+  "items": [
+   {
+    "kind": "자체 SerDes·저전력 DSP 설계",
+    "verdict": "보통",
+    "claim": "5nm 100G/레인 SerDes를 직접 설계해 모듈 전력을 낮춘다 — 광 플러거블용 순수 DSP 공급사는 3곳뿐",
+    "evidence": "Keystone 모듈 기준 약 15% 낮은 전력(Barclays 12/8), '광 PAM4 DSP는 사실상 세 곳'(2Q 콜)",
+    "quant": "점유율 5~7%(2026) → 중반대 목표",
+    "falsifier": "1.6T에서 전력 우위 소멸·DSP 없는 LPO 확산"
+   },
+   {
+    "kind": "데이터센터별 공동 인증 고착",
+    "verdict": "보통",
+    "claim": "특정 데이터센터 인증은 광 부품과 DSP 조합 단위라 공급사를 섞지 못한다 — 한 번 들어가면 세대 안에서 바꾸기 어렵다",
+    "evidence": "3Q 콜 — 인증 조합이 고유해 공급망을 섞지 않는다, 2028년까지 예약",
+    "quant": "리드타임 26~28주, 예약은 2028년까지",
+    "falsifier": "고객이 1.6T에서 다른 DSP로 재인증"
+   },
+   {
+    "kind": "파운드리 이원화(TSMC·삼성)",
+    "verdict": "약함",
+    "claim": "Keystone은 TSMC, Rushmore는 삼성에서 만들어 같은 노드를 두고 사내 제품끼리 경쟁하지 않는다 — 공급 부족기 물량 확보 수단",
+    "evidence": "3Q 콜·Barclays 12/8 — 이원화는 3~4년 전 결정",
+    "quant": "선급자산 $122M(9/30)",
+    "falsifier": "삼성 공정 수율 문제로 Rushmore 출하 지연"
+   }
+  ]
+ },
+ "customers": {
+  "as_of": "2026-09-30",
+  "period": "3Q26",
+  "summary": "3Q26에는 매출 10%를 넘는 단일 고객이 없었다(콜). FY2025에는 두 고객이 28%, 상위 10곳이 65%였다(10-K). 매출의 48%가 유통사를 거치고 출하지는 홍콩 52%·중국 12%·베트남 12%다",
+  "items": [
+   {
+    "name": "광 모듈 제조사·데이터센터(인프라)",
+    "alias": "10-Q 시장별 매출 Infrastructure",
+    "share": 0.573,
+    "prior": 0.319,
+    "basis": "공시",
+    "buys": "광 DSP·TIA·저장 가속기·무선 백홀 칩",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm",
+    "why": "시장별 매출로 나눈 고객 유형 — 개별 이름은 공시하지 않는다"
+   },
+   {
+    "name": "광대역 게이트웨이 OEM·ODM(통신사향)",
+    "alias": "10-Q Broadband",
+    "share": 0.245,
+    "prior": 0.461,
+    "basis": "공시",
+    "buys": "PON·케이블 모뎀·게이트웨이 SoC",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm",
+    "why": "시장별 매출"
+   },
+   {
+    "name": "연결(Wi-Fi·이더넷) OEM",
+    "alias": "10-Q Connectivity",
+    "share": 0.113,
+    "prior": 0.15,
+    "basis": "공시",
+    "buys": "Wi-Fi 7·이더넷 칩",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm",
+    "why": "시장별 매출"
+   },
+   {
+    "name": "산업·멀티마켓(유통사 경유 다수)",
+    "alias": "10-Q Industrial and multi-market",
+    "share": 0.069,
+    "prior": 0.07,
+    "basis": "공시",
+    "buys": "인터페이스·전원 칩",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm",
+    "why": "시장별 매출"
+   }
+  ]
+ },
+ "pipeline": {
+  "as_of": "2026-10-22",
+  "summary": "개별 계약 금액은 공시하지 않는다. 아래는 회사가 밝힌 신제품 램프 일정이고 모두 고객 인증 단계라 확정 수주가 아니다",
+  "items": [
+   {
+    "name": "Rushmore 1.6T 광 DSP",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": "미확인",
+    "progress_basis": "고객 인증 중 — 초기 설계 수주 일부(3Q 콜)",
+    "margin": "미확인",
+    "start": "2027-01",
+    "end": "2028-12",
+    "speed": "2027 상반기 초기 출하, 2028 물량 본격",
+    "blockers": [
+     "모듈사 동시 인증 지원 자원",
+     "삼성 파운드리 공정 램프"
+    ],
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "name": "Washington 200G TIA",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": "미확인",
+    "progress_basis": "Rushmore와 묶어 설계 수주(3Q 콜)",
+    "margin": "미확인",
+    "start": "2027-01",
+    "end": "2028-12",
+    "speed": "부착률 100% 이상 목표",
+    "blockers": [
+     "Rushmore 일정에 연동"
+    ],
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "name": "Annapurna 1.6T AEC·리타이머",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": "미확인",
+    "progress_basis": "샘플링·인증",
+    "margin": "미확인",
+    "start": "2027-07",
+    "end": "2028-12",
+    "speed": "2027 하반기 생산, 2028 기여(Barclays)",
+    "blockers": [
+     "Credo 독점 시장",
+     "한두 데이터센터 집중"
+    ],
+    "source": "Barclays 12-08 콘퍼런스"
+   },
+   {
+    "name": "Panther 저장 가속기",
+    "status": "조건부",
+    "total": 0.04,
+    "no_sum": true,
+    "progress": "미확인",
+    "progress_basis": "2026 약 $35~40M(전년 두 배), 2027 다시 두 배 목표",
+    "margin": "미확인",
+    "start": "2026-01",
+    "end": "2026-12",
+    "speed": "연 두 배",
+    "blockers": [
+     "Intel 소프트웨어 방식 경쟁"
+    ],
+    "source": "UBS 11-30 콘퍼런스"
+   },
+   {
+    "name": "XGS-PON 데이터센터 간 제어망",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": "미확인",
+    "progress_basis": "인증 완료, 2027 첫 배치(3Q 콜)",
+    "margin": "미확인",
+    "start": "2027-01",
+    "end": "2027-12",
+    "speed": "첫 배치",
+    "blockers": [
+     "배치 규모 미공개"
+    ],
+    "source": "3Q26 콜(2026-10-22)"
+   }
+  ]
+ },
+ "recurring": {
+  "none": "칩 판매 사업 — 구독·소모품 같은 반복 매출이 없다"
+ },
+ "backlog": {
+  "none": "수주잔고를 공시하지 않는다 — '2028년까지 예약'(3Q 콜)과 재고 구매 약정 $273M(10-Q)만 있다"
+ },
+ "ma": {
+  "none": "최근 3년 안 인수 없음 — Silicon Motion 인수는 2023-07 해지됐고 상대가 싱가포르 국제중재센터에 해지 수수료·손해배상을 청구(비공개 진행)"
+ },
+ "midterm": {
+  "sub": "semis",
+  "etf": "NASDAQ:SMH",
+  "why": "팹리스 반도체 — 출하지가 홍콩·중국·베트남 76%라 미국 정부 매출이 없고 수출 규제·관세·FCC 광모듈 규칙이 주 채널"
+ },
+ "pq": {
+  "none": "출하량·평균 단가를 공시하지 않는다 — 800G DSP $35~45 → 1.6T $80~90(콘퍼런스 발언)은 제품 단가지 회사 ASP 시계열이 아니다"
+ },
+ "sync": {
+  "why": "인프라 매출은 대만·아시아 광 모듈 조립 물량을 따라가야 한다 — 칩은 홍콩·중국·베트남으로 출하된다",
+  "products": [
+   {
+    "name": "인프라",
+    "segment": "인프라",
+    "hs": "854239",
+    "share": 0.573,
+    "inputs": [
+     "logic_ic"
+    ]
+   },
+   {
+    "name": "광대역",
+    "segment": "광대역",
+    "hs": "854239",
+    "share": 0.245,
+    "inputs": [
+     "logic_ic"
+    ]
+   }
+  ],
+  "indicators": [
+   {
+    "label": "대만 기타 IC 수출",
+    "source": "hs",
+    "reporter": "tw",
+    "flow": "export",
+    "hs": "854239",
+    "segment": "인프라",
+    "why": "광 모듈·네트워크 칩 출하"
+   },
+   {
+    "label": "미국 반도체 PPI",
+    "source": "ppi",
+    "input": "logic_ic",
+    "country": "us",
+    "segment": "인프라",
+    "why": "칩 가격 흐름"
+   },
+   {
+    "label": "대만 광 송수신 기기 수출",
+    "source": "hs",
+    "reporter": "tw",
+    "flow": "export",
+    "hs": "851762",
+    "segment": "인프라",
+    "why": "광 모듈 수요"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "GAAP",
+  "summary": "3Q26 GAAP 매출원가는 매출의 41.3%로 1년 전 43.1%보다 낮다. 연구개발 27.8%(1년 전 42.9%), 판관비 16.9%(37.7%)로 매출이 72% 늘며 고정비 비중이 크게 줄었다",
+  "periods": [
+   {
+    "period": "3Q25",
+    "rev": 0.1265,
+    "cogs": 0.0546,
+    "rd": 0.0543,
+    "sga": 0.0477,
+    "other": 0.0113
+   },
+   {
+    "period": "3Q26",
+    "rev": 0.2181,
+    "cogs": 0.09,
+    "rd": 0.0606,
+    "sga": 0.0369,
+    "other": 0.0003
+   }
+  ],
+  "costs": [
+   {
+    "name": "파운드리 웨이퍼",
+    "stage": "매출원가",
+    "pct_rev": 0.24,
+    "prior_pct": 0.25,
+    "fixed": 0.0,
+    "driver": "5·4nm 웨이퍼 단가·물량",
+    "basis": "추정",
+    "source": "10-K(매출원가 구성 설명)·3Q 콜(웨이퍼 원가 상승)",
+    "input": "logic_ic"
+   },
+   {
+    "name": "패키징·테스트(OSAT)",
+    "stage": "매출원가",
+    "pct_rev": 0.1,
+    "prior_pct": 0.11,
+    "fixed": 0.1,
+    "driver": "기판·테스트 단가",
+    "basis": "추정",
+    "source": "10-K(외주 조립·테스트)·UBS 11/30(기판·테스트 인플레이션)"
+   },
+   {
+    "name": "기타 매출원가(기술 상각·물류·인건비)",
+    "stage": "매출원가",
+    "pct_rev": 0.073,
+    "prior_pct": 0.071,
+    "fixed": 0.7,
+    "driver": "인수 기술 상각·운영 인력",
+    "basis": "추정",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm"
+   },
+   {
+    "name": "연구개발",
+    "stage": "연구개발",
+    "pct_rev": 0.278,
+    "prior_pct": 0.429,
+    "fixed": 0.8,
+    "driver": "엔지니어 인건비·설계 툴·시제품",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm"
+   },
+   {
+    "name": "판매·일반관리",
+    "stage": "판관비",
+    "pct_rev": 0.169,
+    "prior_pct": 0.377,
+    "fixed": 0.7,
+    "driver": "영업 인력·법률 비용",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm"
+   },
+   {
+    "name": "구조조정",
+    "stage": "기타",
+    "pct_rev": 0.001,
+    "prior_pct": 0.089,
+    "fixed": 1.0,
+    "driver": "2025년 인력 조정 종료",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm"
+   }
+  ],
+  "products": [
+   {
+    "name": "인프라",
+    "rev_share": 0.573,
+    "rev_share_basis": "공시(시장별 매출)",
+    "gpm": 0.63,
+    "gpm_basis": "제품군 총마진 미공시 — '전사 평균보다 높다'(UBS 11/30)로 추정",
+    "bom": [
+     {
+      "item": "파운드리 웨이퍼",
+      "share": [
+       0.5,
+       0.65
+      ],
+      "basis": "추정",
+      "source": "10-K(TSMC·UMC 위탁)·3Q 콜",
+      "pass_through": 0.5,
+      "why": "5nm(Keystone)·삼성(Rushmore) — 원가 일부만 전가(콜), 비율 0.5는 추정",
+      "input": "logic_ic"
+     },
+     {
+      "item": "패키징·테스트(OSAT)",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K(ASE 등 외주)",
+      "pass_through": "미확인",
+      "why": "플립칩 패키지·고속 테스트"
+     },
+     {
+      "item": "패키지 기판",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "Barclays 12/8(기판 빠듯)",
+      "pass_through": "미확인",
+      "why": "고속 신호용 기판"
+     }
+    ]
+   },
+   {
+    "name": "광대역",
+    "rev_share": 0.245,
+    "rev_share_basis": "공시(시장별 매출)",
+    "gpm": 0.55,
+    "gpm_basis": "미공시 — 전사 60%보다 낮다고 추정(인프라가 평균보다 높다는 발언의 역)",
+    "bom": [
+     {
+      "item": "파운드리 웨이퍼",
+      "share": [
+       0.45,
+       0.6
+      ],
+      "basis": "추정",
+      "source": "10-K",
+      "pass_through": "미확인",
+      "why": "성숙 공정 SoC",
+      "input": "logic_ic"
+     },
+     {
+      "item": "패키징·테스트(OSAT)",
+      "share": [
+       0.25,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "10-K",
+      "pass_through": "미확인",
+      "why": "패키지·테스트"
+     },
+     {
+      "item": "패키지 기판",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "10-K",
+      "pass_through": "미확인",
+      "why": "기판"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-09-30",
+  "summary": "팹리스라 웨이퍼·패키징·테스트를 모두 외주한다. 경영진은 광 부품 공급은 풀리는데 DSP는 파운드리 캐파가 강한 제약이라고 말하고, 웨이퍼 선급금으로 물량을 묶고 있다",
+  "links": [
+   {
+    "item": "파운드리 웨이퍼",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "TSMC",
+      "role": "Keystone 5nm 등",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+     },
+     {
+      "name": "삼성 파운드리",
+      "role": "Rushmore 1.6T",
+      "status": "회사 발표",
+      "source": "3Q26 콜(2026-10-22)"
+     },
+     {
+      "name": "UMC",
+      "role": "성숙 공정",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+     },
+     {
+      "name": "Intel",
+      "role": "일부 제품 턴키",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+     }
+    ],
+    "qualified": 4,
+    "capacity": "빠듯",
+    "capacity_basis": "3Q 콜: DSP 공급은 파운드리 캐파 제약, 5·4nm 증설은 수년",
+    "lead_weeks": [
+     26,
+     28
+    ],
+    "lead_normal": "미확인",
+    "requal_months": 18,
+    "top_share": 0.7,
+    "region_share": 0.85,
+    "region": "대만",
+    "secured": "선급금",
+    "why": "선단 공정 캐파를 GPU·스위치 칩과 나눠 쓴다 — 선급금으로 확보 중",
+    "relief": "삼성 Rushmore 양산(2027) 확인 전에는 풀렸다고 보지 않는다",
+    "source": "3Q26 콜(2026-10-22)",
+    "input": "logic_ic"
+   },
+   {
+    "item": "패키징·테스트(OSAT)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "ASE",
+      "role": "조립·테스트",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+     },
+     {
+      "name": "Greatek",
+      "role": "조립",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+     },
+     {
+      "name": "Signetics",
+      "role": "조립",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+     },
+     {
+      "name": "SIGURD",
+      "role": "테스트",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+     },
+     {
+      "name": "Silicon Precision",
+      "role": "조립",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+     }
+    ],
+    "qualified": 5,
+    "capacity": "빠듯",
+    "capacity_basis": "Barclays 12/8: 기판·패키징도 빠듯",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 6,
+    "top_share": "미확인",
+    "region_share": 0.8,
+    "region": "대만",
+    "secured": "복수구매",
+    "why": "외주 업체 5곳 — 원가 인상은 전가 일부",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+   },
+   {
+    "item": "패키지 기판",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "고속 패키지 기판",
+      "status": "추정",
+      "source": "Barclays 12-08 콘퍼런스"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "Barclays 12/8: 기판 빠듯",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "아시아(추정)",
+    "secured": "현물",
+    "why": "AI 칩 수요와 기판을 다툰다",
+    "relief": "미확인",
+    "source": "Barclays 12-08 콘퍼런스"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-09-30",
+  "unit": "장(웨이퍼, 위탁 생산)",
+  "summary": "생산은 TSMC·UMC·삼성·Intel과 외주 조립·테스트 업체가 한다. 회사가 가진 시설은 설계·시험 거점 15곳(본사 칼즈배드 포함, 모두 임차)이다. CAPEX는 매출의 2%대로 작고, 성장 자금은 웨이퍼 선급금(운전자본)으로 나간다",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "팹리스 — 파운드리 배정 웨이퍼 물량을 공시하지 않는다",
+   "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm"
+  },
+  "plans": [
+   {
+    "name": "Rushmore 삼성 파운드리 물량",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2027-06",
+    "capex": "미확인",
+    "blocker": "삼성 공정 램프·고객 인증",
+    "source": "3Q26 콜(2026-10-22)"
+   },
+   {
+    "name": "웨이퍼 선급(2027~2028 물량 확보)",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2027-01",
+    "capex": "미확인",
+    "blocker": "현금흐름·리볼버 한도 $200M",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2024",
+    "capex": 0.0177,
+    "rev": 0.3605,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2025",
+    "capex": 0.0126,
+    "rev": 0.4676,
+    "kind": "실적"
+   },
+   {
+    "period": "TTM 3Q26",
+    "capex": 0.0134,
+    "rev": 0.6605,
+    "kind": "실적"
+   }
+  ],
+  "facilities": {
+   "count": 15,
+   "count_basis": "10-K Item 2 — 본사 1곳 + 임차 설계·영업 거점 14곳(제조 시설 없음)",
+   "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000011/mxl-20251231.htm",
+   "items": [
+    {
+     "name": "본사·연구소",
+     "location": "미국 California Carlsbad",
+     "owned": "임차",
+     "use": "본사·연구개발·시험",
+     "area": {
+      "value": 68000,
+      "unit": "sq ft"
+     },
+     "capacity": "미확인",
+     "capacity_basis": "설계·시험 시설 — 생산 캐파 없음(2029-12 임차 만료)",
+     "status": "가동"
+    },
+    {
+     "name": "싱가포르 거점",
+     "location": "Singapore",
+     "owned": "임차",
+     "use": "연구개발·운영(장기자산 19%)",
+     "capacity": "미확인",
+     "capacity_basis": "설계·운영 거점 — 생산 캐파 없음",
+     "status": "가동"
+    },
+    {
+     "name": "어바인·새너제이 설계 센터",
+     "location": "미국 California Irvine·San Jose",
+     "owned": "임차",
+     "use": "연구개발",
+     "capacity": "미확인",
+     "capacity_basis": "설계 센터",
+     "status": "가동"
+    },
+    {
+     "name": "타이베이·신주 거점",
+     "location": "대만 Taipei·Hsinchu",
+     "owned": "임차",
+     "use": "연구개발·고객 지원",
+     "capacity": "미확인",
+     "capacity_basis": "설계·지원 거점",
+     "status": "가동"
+    },
+    {
+     "name": "선전·상하이 거점",
+     "location": "중국 Shenzhen·Shanghai",
+     "owned": "임차",
+     "use": "연구개발·영업",
+     "capacity": "미확인",
+     "capacity_basis": "설계·영업 거점",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "소유 시설 없음 — 팹리스, 설계·시험 거점은 모두 임차 사무실(10-K Item 2)"
+ },
+ "leaders": {
+  "as_of": "2026-12-15",
+  "summary": "창업자 Kishore Seendripu(UC Berkeley 박사, Broadcom·Silicon Wave 출신)가 2003년 창업 뒤 회장·CEO를 맡고 10% 넘는 지분을 가진다. CFO Steve Litchfield(2018-07~, Microsemi 출신)가 전략 책임자를 겸한다. 2026-02 Western Digital CFO Kris Sennesael이 이사로 합류했다",
+  "people": [
+   {
+    "name": "Kishore Seendripu",
+    "role": "공동 창업자·회장·사장·CEO",
+    "since": "2003",
+    "profile": "광대역 RF·통신 칩 회사에서 AI 광 인터커넥트로 사업 축 전환을 이끌었다. 10% 넘는 주주",
+    "business": "Rockwell Semiconductor·Broadcom·Silicon Wave RF 칩 설계 엔지니어 출신(위임장)",
+    "political": "미확인",
+    "alumni": "UC Berkeley 석·박사, IIT Bombay 학사, Wharton MBA(위임장)",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000021/mxl-20260402.htm"
+   },
+   {
+    "name": "Steve Litchfield",
+    "role": "CFO 겸 최고전략책임자",
+    "since": "2018-07",
+    "profile": "콘퍼런스·콜에서 숫자와 자본 정책을 맡는다",
+    "business": "Microsemi 전략 책임자(2009~2018)·증권사 애널리스트 출신(위임장)",
+    "political": "미확인",
+    "alumni": "Purdue 산업공학 학사, USC Marshall MBA(위임장)",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000021/mxl-20260402.htm"
+   },
+   {
+    "name": "Kris Sennesael",
+    "role": "이사(감사위원) — Western Digital CFO",
+    "since": "2026-02",
+    "profile": "Western Digital CFO(2025-05~), 전 Skyworks CFO(2016~2025)",
+    "business": "Western Digital·Skyworks·Enphase(위임장)",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000017/mxl-20260213.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "광 모듈 제조사·하이퍼스케일러 공동 인증 관계",
+    "strength": 3,
+    "exposure": 0.573,
+    "basis": "회사 발표",
+    "evidence": "3Q26 콜(2026-10-22)"
+   }
+  ]
+ },
+ "social": {
+  "as_of": "2026-12-15",
+  "summary": "X 중심으로 언급은 4~7월 많았다가(월 20~31건, Strong) 10월 이후 줄었다(Weak~Moderate). 기대는 '2027 광 DSP 가속'과 'DSP 없는 광학이 온다'로 갈려 있다",
+  "narratives": [
+   {
+    "channel": "X",
+    "theme": "800G→1.6T 전환에서 콘텐츠 두 배·점유율 확대",
+    "expectation": "상향",
+    "vs_fact": "확인 — 3Q 인프라 +210%, 1.6T 콘텐츠 $80~90+TIA(콘퍼런스)",
+    "share": 0.5
+   },
+   {
+    "channel": "X",
+    "theme": "LPO·선형 NPO·CPO가 DSP를 없앤다",
+    "expectation": "하향",
+    "vs_fact": "과장 — 경영진은 2030년 플러거블 60~70%로 봄(개인 견해), CPO는 2030~31로 밀림",
+    "share": 0.25
+   },
+   {
+    "channel": "X",
+    "theme": "차트 이중 천장·급락 뒤 반등 매매",
+    "expectation": "혼재",
+    "vs_fact": "미확인",
+    "share": 0.25
+   }
+  ],
+  "turn": "7/23 2Q 실적 뒤 상회에도 −21.5%(7/24)로 기대가 꺾였고, 10월 FCC 광모듈 규칙 기대로 다시 올랐다가 11월 반도체 급락에 −22%(11/5)",
+  "views": [
+   {
+    "side": "강세",
+    "claim": "콘퍼런스마다 수요 둔화 없고 2027이 더 좋다는 말이 나온다",
+    "basis": "11~12월 연결 반도체 콘퍼런스 청취 요약",
+    "source": "X",
+    "date": "2026-12-10",
+    "check": "확인"
+   },
+   {
+    "side": "약세",
+    "claim": "선형 구동 NPO가 DSP를 빼면 MaxLinear 몫이 줄어든다",
+    "basis": "계측 장비사 엔지니어 설명 인용",
+    "source": "X",
+    "date": "2026-10-27",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "새 쟁점",
+    "claim": "3.2T 중국산 모듈을 미국 부품 비중 조건으로 허용하는 FCC 규칙 논의가 미국 DSP 공급사에 유리하다",
+    "basis": "증권사 워싱턴 면담 전언",
+    "source": "X",
+    "date": "2026-10-04",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "시장과 다른 점",
+    "claim": "4Q 가이던스 중간값이면 조정 영업이익률이 33%대로 오른다",
+    "basis": "가이던스 산수",
+    "source": "X",
+    "date": "2026-10-26",
+    "check": "확인"
+   }
+  ],
+  "few": false
+ },
+ "guru": {
+  "horizon_years": 5,
+  "target_multiple": 2,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "광 DSP 점유율 5~7%에서 중반대 목표, 1.6T 콘텐츠는 800G의 두 배 이상 — FY27 매출 컨센서스 +48%",
+    "evidence": "3Q 콜·UBS 11/30, 보도자료 https://www.sec.gov/Archives/edgar/data/1288469/000128846926000060/mxl-20261022.htm"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "TTM GAAP 영업이익이 −$6M으로 아직 적자이고 영업권 $319M이 투하자본의 절반이다 — 3Q 단독 GAAP 영업이익률 13.9%로 이제 막 흑자",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "성장 자금이 설비가 아니라 웨이퍼 선급·재고로 나가 9개월 영업현금흐름 −$17.7M, 리볼버 $40M 인출 — 재투자가 현금으로 돌아오기 전이다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "창업자 CEO가 10% 넘는 지분으로 광 인터커넥트 전환을 이끌었다 — 반대 근거: 12개월 장내 매도 30건 $60.1M, 매수 0건(CEO 8/14 $50.4M)",
+    "evidence": "위임장·Form 4 https://www.sec.gov/Archives/edgar/data/1288469/000128846926000021/mxl-20260402.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "4분기 연속 매출·EPS 상회, 광 DC 전망 세 번 상향($100M대 → $260M), FY27 EPS 추정 90일 +66%",
+    "evidence": "보도자료 https://www.sec.gov/Archives/edgar/data/1288469/000128846926000060/mxl-20261022.htm"
+   },
+   "mispricing": {
+    "verdict": "pass",
+    "why": "Fwd P/E 11.8배로 연결 반도체 동종 5곳 중앙값 19.6배보다 40% 낮다 — 성장은 동종보다 빠르다",
+    "evidence": "knowledge/models/companies/us-mxl/datapack.json peers"
+   }
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "선급금·재고가 매출보다 먼저 현금을 쓰고, 1.6T가 늦어지면 이 운전자본이 묶인다"
+  },
+  "hold": {
+   "kpis": [
+    "광 데이터센터 매출(분기)",
+    "비GAAP 영업이익률",
+    "영업현금흐름·선급자산"
+   ],
+   "rule": "가격만 빠지고 지표가 살아 있으면 판단을 유지한다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익은 다섯 배, 배수는 7분의 1",
+    "claim": "조정 EPS 3Q25 $0.14 → 3Q26 $0.62, Fwd P/E 6월 말 82배 → 12/14 11.8배",
+    "evidence": "보도자료·배수 이력",
+    "variant": "시장은 광 DSP 점유율 확대를 1.6T에서 다시 증명해야 하는 일회성 램프로 본다. 제 판단은 2028년까지 예약이 잡힌 지금은 이익 경로보다 배수가 과하게 빠졌다는 것이다 — 다만 2027 숫자를 회사가 주지 않는다",
+    "proof": "4Q26 실적에서 2027 광 DSP 성장 방향",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000060/mxl-20261022.htm",
+    "kvd": "배수 재평가",
+    "kpi": "Fwd 1Y P/E vs 동종 중앙값",
+    "threshold": "동종 중앙값의 70% 이상으로 회복(지금 60%)",
+    "by": "4Q26 실적(2027-01)"
+   },
+   {
+    "title": "1.6T는 콘텐츠 두 배",
+    "claim": "800G DSP $35~45 → 1.6T DSP $80~90 + TIA $15~20",
+    "evidence": "UBS 11/30·Barclays 12/8",
+    "variant": "물량이 같아도 단가로 매출이 두 배 넘게 뛴다 — 2027 하반기가 분기점",
+    "proof": "1H27 Rushmore 첫 출하",
+    "source": "Barclays 12-08 콘퍼런스",
+    "kvd": "매출 성장",
+    "kpi": "인프라 매출 YoY",
+    "threshold": "1Q27 인프라 매출 $150M 이상(3Q26 $125M)",
+    "by": "1Q27 실적(2027-04)"
+   },
+   {
+    "title": "선급금이 현금을 먼저 쓴다",
+    "claim": "선급자산 $50M → $122M, 9개월 영업현금흐름 −$17.7M",
+    "evidence": "10-Q 9/30",
+    "variant": "이익률이 30%를 넘으면 운전자본 부담을 이익이 덮는다",
+    "proof": "4Q26 영업현금흐름 흑자 전환",
+    "source": "https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm",
+    "kvd": "현금흐름·자본",
+    "kpi": "분기 영업현금흐름",
+    "threshold": "4Q26 또는 1Q27 영업현금흐름 +$20M 이상",
+    "by": "4Q26 실적(2027-01)"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-04-23",
+    "status": "완료",
+    "kind": "생성",
+    "event": "1Q26 실적·2Q 가이던스 급상향",
+    "reaction": "+76.1%(4/23 $34.25 → 4/24 $60.32)"
+   },
+   {
+    "date": "2026-07-23",
+    "status": "완료",
+    "kind": "확인",
+    "event": "2Q26 상회·광 DC 상향",
+    "reaction": "−21.5%(7/23 $91.24 → 7/24 $71.59)"
+   },
+   {
+    "date": "2026-10-22",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q26 상회·광 DC $260M",
+    "reaction": "−2.8%(10/22 $65.28 → 10/23 $63.46)"
+   },
+   {
+    "date": "2027-01-28",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·1Q27 가이던스(예상)",
+    "reaction": "",
+    "check": "2027 광 DSP 성장 방향·영업현금흐름"
+   },
+   {
+    "date": "2027-04-23",
+    "status": "예정",
+    "kind": "확인",
+    "event": "1Q27 실적(예상)",
+    "reaction": "",
+    "check": "1.6T 첫 출하"
+   }
+  ],
+  "trade": {
+   "watch": "11/20 종가 저점 $41.45·12/8 $41.77 부근",
+   "confirm": "4Q26 실적에서 2027 광 DSP 성장 '시장보다 빠름' 유지·영업현금흐름 흑자",
+   "invalid": "1.6T 첫 출하가 2027 하반기로 밀리거나 광 DC 전망 하향",
+   "trim": "목표주가 부근은 Fwd 1Y P/E가 동종 중앙값에 다가가는 구간",
+   "style": "하루 평균 변동 약 8.5%(Quantral 변동성 표시) — 실적일 ±20% 움직임이 반복됐다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "이익이 다섯 배 된 회사가 동종 절반 배수다 — 2028년까지 예약이 있다",
+    "evidence": [
+     "Fwd 1Y P/E 11.8배 vs 동종 중앙값 19.6배",
+     "조정 EPS $0.14 → $0.62(3Q YoY)"
+    ],
+    "falsifier": "4Q26 실적에서 2027 성장 언급 후퇴"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "1.6T 콘텐츠 두 배와 TIA 동반 판매가 2027 하반기부터 매출을 다시 끌어올린다",
+    "evidence": [
+     "1.6T DSP $80~90 + TIA $15~20",
+     "초기 설계 수주에 DSP·TIA 함께"
+    ],
+    "falsifier": "Rushmore 첫 출하 2027 하반기로 지연"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "회사가 2027 숫자를 주지 않아 컨센서스 범위가 넓다 — 4Q 가이던스를 봐야 한다",
+    "evidence": [
+     "FY27 매출 컨센서스 $0.95~1.35B",
+     "애널리스트 추정 3명(매출)"
+    ],
+    "falsifier": "1Q27 가이던스 $280M 이상"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "선급금과 인증 병목이 성장보다 먼저 현금과 일정을 잡아먹는다",
+    "evidence": [
+     "9개월 영업현금흐름 −$17.7M",
+     "동시 인증 지원 자원 병목(콜)"
+    ],
+    "falsifier": "4Q26 영업현금흐름 흑자"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "DSP 없는 광학과 2028 가격 약화가 오면 지금 이익이 정점이다",
+    "evidence": [
+     "2028 가격 약화 가능성(UBS 11/30)",
+     "CEO 8/14 $50.4M 매도"
+    ],
+    "falsifier": "1.6T 가격 유지·LPO 비중 10% 미만 유지"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "4Q 가이던스 중간값이면 조정 영업이익률이 30%를 넘는다. 이 이익률에 11.8배는 연결 반도체에서 가장 낮은 축이다"
+     },
+     {
+      "seat": "Buy",
+      "text": "1.6T에서 DSP 단가가 두 배가 되고 TIA가 붙는다. 점유율이 그대로여도 콘텐츠로 매출이 늘어난다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "FY27 매출 추정이 $0.95B에서 $1.35B까지 벌어져 있다. 분모가 흔들리는 배수는 싸다고 말하기 어렵다"
+     },
+     {
+      "seat": "Sell",
+      "text": "선급자산이 9개월 새 $72M 늘었고 영업현금흐름은 마이너스다. 리볼버도 $40M 썼다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "CEO가 $85에 $50M을 팔았다. 경영진 스스로 2028 가격 약화를 꺼냈다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "선급금은 2027~28 예약 물량을 위한 것이다. 이중 주문이 없다는 게 회사 설명이고 리드타임은 26~28주다",
+      "to": "Sell"
+     },
+     {
+      "seat": "Buy",
+      "text": "가격 약화는 2028년 이야기이고 그 전에 1.6T 물량이 커진다",
+      "to": "Strong Sell"
+     },
+     {
+      "seat": "Neutral",
+      "text": "1.6T 콘텐츠 계산은 인증이 제때 끝난다는 가정이다. 회사도 인증 지원 자원이 병목이라고 했다",
+      "to": "Buy"
+     },
+     {
+      "seat": "Sell",
+      "text": "동종 중앙값 19.6배는 Marvell·Astera 같은 큰 회사 배수다. 점유율 5~7% 회사가 그 배수를 받을 근거가 약하다",
+      "to": "Strong Buy"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "800G 램프는 이미 이익에 들어갔다. 7월 고점 이후 상회 실적에도 주가가 빠졌다",
+      "to": "Buy"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "4분기 연속 상회했고 광 DC 전망은 세 번 올랐다. 추정은 계속 올라가는데 주가만 빠졌다",
+      "to": "Strong Sell"
+     },
+     {
+      "seat": "Buy",
+      "text": "삼성·TSMC 이원화로 1.6T 물량을 따로 확보했다. 공급이 부족한 시장에서 물량이 점유율이다",
+      "to": "Neutral"
+     },
+     {
+      "seat": "Neutral",
+      "text": "CEO 매도는 10% 넘는 지분 중 일부다. 다만 매수 0건은 신호를 약하게 만든다",
+      "to": "Strong Sell"
+     },
+     {
+      "seat": "Sell",
+      "text": "4Q 이자비용 가이던스가 3Q보다 높다. 차입이 성장 비용으로 붙는다",
+      "to": "Strong Buy"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "LPO·선형 NPO가 저전력 구간을 가져가면 DSP 시장 자체가 작아진다",
+      "to": "Buy"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "1월 실적에서 '시장보다 빠른 2027'이 유지되면 배수 회복이 시작된다"
+     },
+     {
+      "seat": "Buy",
+      "text": "1H27 Rushmore 첫 출하가 확인 신호다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "2027 숫자가 나오기 전엔 기본 시나리오다"
+     },
+     {
+      "seat": "Sell",
+      "text": "영업현금흐름이 흑자로 돌아서야 성장의 질을 믿겠다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "1.6T 가격과 LPO 비중이 판단을 가른다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Strong Buy",
+    "Buy": "Buy",
+    "Neutral": "Buy",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "추정 상향과 배수 축소가 엇갈린 구간에서 동종 대비 할인은 크지만, 2027 숫자와 현금흐름이 확인되지 않았다는 반박이 남았다",
+   "dissent": "Sell 자리: 선급금과 인증 병목이 1.6T 램프보다 먼저 현금과 일정을 잡아먹는다"
+  }
+ },
+ "segments_hist": {
+  "segments": {
+   "인프라": [
+    {
+     "period": "2024-03-31",
+     "rev": 32600000
+    },
+    {
+     "period": "2024-06-30",
+     "rev": 31800000
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 23000000
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 26500000
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 26600000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 34700000
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 40300000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 46600000
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 62800000
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 85000000
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 124900000
+    }
+   ],
+   "광대역": [
+    {
+     "period": "2024-03-31",
+     "rev": 33100000
+    },
+    {
+     "period": "2024-06-30",
+     "rev": 21800000
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 32300000
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 29700000
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 40900000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 47600000
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 58200000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 57700000
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 43600000
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 44900000
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 53300000
+    }
+   ],
+   "연결": [
+    {
+     "period": "2024-03-31",
+     "rev": 9700000
+    },
+    {
+     "period": "2024-06-30",
+     "rev": 13300000
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 12700000
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 20100000
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 20200000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 20700000
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 19000000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 18000000
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 18600000
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 24000000
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 24700000
+    }
+   ],
+   "산업·멀티마켓": [
+    {
+     "period": "2024-03-31",
+     "rev": 19900000
+    },
+    {
+     "period": "2024-06-30",
+     "rev": 25100000
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 13100000
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 16000000
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 8300000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 5800000
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 8900000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 14100000
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 12200000
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 15000000
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 15100000
+    }
+   ]
+  },
+  "source": "SEC 10-Q·10-K 'Revenue by Market' 표(4분기 = 연간 − 1~3분기 합) — 2025·2026 10-Q, FY2024·FY2025 10-K. 11개 분기(Fiscal.ai 한도로 12개 분기 전 이력 미수집)"
+ },
+ "scenario_probs_why": "조정 없음 — 엔진 계산 확률을 쓴다",
+ "unknown_hunt": [
+  {
+   "item": "1.6T DSP·TIA·AEC·XGS-PON 프로그램 금액·진척·마진",
+   "tried": [
+    "3Q26 10-Q(수주·잔여 이행 의무 주석)",
+    "3Q26 콜 전사",
+    "UBS 11/30·Barclays 12/8 콘퍼런스 요약",
+    "TradingView 뉴스 40건"
+   ],
+   "found": "없음 — Panther 2026 $35~40M만 확인(UBS)"
+  },
+  {
+   "item": "제품군별 원가 전가율",
+   "tried": [
+    "FY2025 10-K",
+    "3Q26 10-Q",
+    "2Q·3Q 콜 전사",
+    "UBS 11/30 요약"
+   ],
+   "found": "없음 — '일부 전가, 영원히는 아님'(UBS)만"
+  },
+  {
+   "item": "웨이퍼 평시 리드타임·OSAT 리드타임·기판 공급사",
+   "tried": [
+    "FY2025 10-K 제조 절",
+    "3Q26 콜 전사",
+    "Barclays 12/8 요약"
+   ],
+   "found": "없음 — 광 제품 리드타임 26~28주만 확인"
+  },
+  {
+   "item": "OSAT·기판 세계 1위 점유율·지역 집중도",
+   "tried": [
+    "FY2025 10-K",
+    "TrendForce 보도 검색",
+    "Barclays 12/8 요약"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "파운드리 배정 웨이퍼 물량·가동률·증설 금액",
+   "tried": [
+    "FY2025 10-K Item 2",
+    "3Q26 10-Q 구매 약정 주석",
+    "3Q26 콜 전사"
+   ],
+   "found": "없음 — 구매 약정 $273M·선급자산 $122M만"
+  },
+  {
+   "item": "시설별 생산능력",
+   "tried": [
+    "FY2025 10-K Item 2",
+    "3Q26 10-Q",
+    "회사 IR"
+   ],
+   "found": "없음 — 팹리스(시설은 설계·시험 임차 거점)"
+  },
+  {
+   "item": "경영진 정치·사모임 연결",
+   "tried": [
+    "2026 위임장",
+    "SEC 로비 관련 공시 검색(10건)",
+    "Easyconomics 하원 LD(유니버스 밖)",
+    "뉴스 검색"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "리드타임 이전 값·동종 리드타임",
+   "tried": [
+    "2Q26 콜 전사",
+    "3Q26 콜 전사",
+    "콘퍼런스 요약(UBS·Wells Fargo·Barclays)"
+   ],
+   "found": "없음 — 2Q엔 '가시성 약 6개월'만"
+  },
+  {
+   "item": "커뮤니티 주장(선형 NPO의 DSP 제거·FCC 미국 부품 비중 조건)",
+   "tried": [
+    "3Q26 콜 경영진 NPO·LRO 견해",
+    "FCC 규칙안 보도 검색(Tom's Hardware·Cignal AI·SCMP)",
+    "Barclays 12/8 요약"
+   ],
+   "found": "FCC 규칙안 준비 보도는 확인, 미국 부품 비중 조건과 DSP 제거 효과는 없음"
+  }
+ ]
+}

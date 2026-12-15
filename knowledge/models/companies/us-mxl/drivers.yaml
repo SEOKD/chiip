@@ -1,0 +1,96 @@
+auto: true
+id: us-mxl
+name: MaxLinear
+ticker: MXL
+unit: B$
+unit_usd: 1000000000.0
+industry: semiconductor
+region_mix:
+  US: 1.0
+tax: 0.15
+horizon: 10
+as_of: '2026-12-15'
+market:
+  date: '2026-12-15'
+  price: 42.6
+  shares: 0.0997
+  net_debt: 0.081622
+  source: 가격 = TradingView NASDAQ:MXL 2026-12-14 종가 $42.60 · 주식 수 91,000,008주(10-Q
+    표지 2026-10-15, https://www.sec.gov/Archives/edgar/data/1288469/000128846926000061/mxl-20260930.htm)
+    · 현금 = 9/30 현금성 자산 $82.4M(Fiscal.ai 표준화 — 10-Q 현금 $81.1M + 단기 제한분, 제한 현금 포함 합계
+    $109.9M) · 차입 = 장기차입 $164.1M(10-Q 9/30, 운용리스 $21.9M는 leases로 따로)
+rev0: 0.774092
+ic0: 0.637929
+scenarios:
+  base:
+    prob: 0.2
+    growth:
+      start: 0.4856
+      end: 0.035
+      decay: 0.598
+    margin:
+      m0: 0.1927
+      target: 0.3167
+      year_target: 3
+      lr: 0.3533
+      lam: 0.35
+      anchors:
+      - 0.2835
+      - 0.3167
+    s2c: 1.04
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.744
+      end: 0.04
+      decay: 0.648
+    margin:
+      m0: 0.1927
+      target: 0.3787
+      year_target: 3
+      lr: 0.3533
+      lam: 0.25
+      anchors:
+      - 0.2835
+      - 0.3167
+    s2c: 1.196
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.2272
+      end: 0.030000000000000002
+      decay: 0.498
+    margin:
+      m0: 0.1927
+      target: 0.2547
+      year_target: 3
+      lr: 0.3533
+      lam: 0.5
+      anchors:
+      - 0.2835
+      - 0.3167
+    s2c: 0.884
+mc:
+  sigma_growth: 0.12
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.764092, 0.784092] (회사 3Q26 실적 보도자료(8-K 2026-10-22, https://www.sec.gov/Archives/edgar/data/1288469/000128846926000060/mxl-20261022.htm):
+    4Q 매출 $240~260M, 비GAAP 총이익률 59~62%, 비GAAP 영업비용 $65~70M, 희석 주식 약 99.7M주 → FY2026
+    = 1~3Q 실적 $524.1M + 4Q 가이던스. 2026 광학 데이터센터 매출 전망 $250~270M(상향))'
+  growth: 컨센서스 1년차 48.6%, 2년차 30.4%
+  margin: 1~2년차 컨센서스 28.3%, 31.7% 고정 → 목표 32%(3년차) → 장기 수렴 35%
+  s2c: 재무 재구성 증분 매출/투하자본 1.04
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 22.7%~74.4%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.2, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +35.6% 아래·강세 +61.5% 위 확률. 내부 관점(컨센서스 +48.6%, σ 45.8%: 범위 51.7% ÷ d2(3) ×
+    1.5) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: 완전 희석 = 기본 0.091(2026-10-15) + 옵션·RSU·워런트·전환 0.0087 — 4Q26 가이던스 희석 주식 약
+    99.7M주(3Q 실적 보도자료) − 표지 기본 주식 91.0M = 약 8.
+notes:
+- 자동 생성(build_drivers) 2026-12-15 — 데이터 묶음 2026-12-15
+- '어닝콜 위험: DSP 공급은 파운드리(5·4nm) 캐파 제약 — 웨이퍼 선급금이 현금흐름을 누른다(3Q 영업현금흐름 −$13.6M)'
+- '어닝콜 위험: 모듈사 동시 인증 지원 자원 병목 — 1.6T 램프 순서가 늦어질 수 있다'
+- '어닝콜 위험: 웨이퍼·기판·테스트 원가 상승 — 일부만 고객에게 전가(UBS 11/30: ''영원히는 아님'')'
+evidence: []
