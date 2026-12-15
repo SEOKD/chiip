@@ -1,0 +1,116 @@
+auto: true
+id: tw-auras
+name: Auras Technology
+ticker: '3324'
+unit: BTWD
+unit_usd: 30324165.0
+industry: computers
+region_mix:
+  ASIA: 0.6
+  US: 0.3
+  TW: 0.1
+tax: 0.2
+horizon: 10
+as_of: '2026-12-15'
+market:
+  date: '2026-12-15'
+  price: 765.0
+  shares: 0.100661
+  net_debt: 5.634
+  source: 가격 = 2026-12-15 종가 NT$765(TradingView 일봉). 주식 수는 12/2 공개 시세 개요. 주식 93,661,403주
+    = 공개 시세 개요 발행주식 — 9/30 자본금 NT$936.614M ÷ 액면 NT$10 = 93.66M주와 같다(TPEx 재무상태표). 현금
+    NT$5.24B·총차입 NT$10.87B = 9/30 기준 공개 시세 개요(전환사채 5·6·7차 포함으로 본다 — 분기 보고서 주석 미대조)
+rev0: 39.57
+ic0: 21.192
+scenarios:
+  base:
+    prob: 0.2
+    growth:
+      start: 0.4
+      end: 0.03
+      decay: 0.6
+    margin:
+      m0: 0.157
+      target: 0.17
+      year_target: 2
+      lr: 0.11
+      lam: 0.4
+      anchors:
+      - 0.17
+    s2c: 1.8
+  bull:
+    prob: 0.2
+    growth:
+      start: 0.6603
+      end: 0.034999999999999996
+      decay: 0.65
+    margin:
+      m0: 0.157
+      target: 0.19
+      year_target: 2
+      lr: 0.11
+      lam: 0.25
+      anchors:
+      - 0.17
+    s2c: 2.07
+  bear:
+    prob: 0.6
+    growth:
+      start: 0.3191
+      end: 0.024999999999999998
+      decay: 0.5
+    margin:
+      m0: 0.157
+      target: 0.15
+      year_target: 2
+      lr: 0.11
+      lam: 0.5
+      anchors:
+      - 0.17
+    s2c: 1.53
+mc:
+  sigma_growth: 0.0853
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [39.57, 39.57] (3Q26 실적 설명회 보도(중앙통신 2026-11-18) https://finance.technews.tw/2026/11/18/auras-earnings-call-26q3/
+    · 3Q26 실적 설명회 정리(2026-11-20) https://blog.fugle.tw/post/earnings-call-3324-2026-11-20)
+  growth: 컨센서스 1년차 39.0% → 덮어쓰기 1년차 40.0%
+  margin: 1년차 컨센서스 17.0% 고정 → 목표 17%(2년차, 덮어쓰기) → 장기 수렴 11%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.634 → 덮어쓰기 1.8
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 31.9%~66.0% (덮어쓰기만큼 이동)
+  probs: '근거 계산 {''bear'': 0.6, ''base'': 0.2, ''bull'': 0.2} — 다음 해 매출 성장 분포로 계산
+    — 약세 +36.0% 아래·강세 +53.0% 위 확률. 내부 관점(컨센서스 +40.0%, σ 24.9%: 범위 34.1% ÷ d2(4) ×
+    1.5) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: '1년차 매출 성장 40%: 회사는 2027년 +70% 이상을 말했고 증권사 한 곳은 +35%(9월)다 — 10월 월매출 연율
+    NT$40.5B는 FY2026 추정 대비 +5%뿐이라 회사 말보다 증권사 쪽에 가깝게 잡았다(판단). 출발 이익률 15.7% = 1~3Q 영업이익
+    NT$4.27B + 4Q 추정(매출 NT$11.4B × 15.5%) ÷ NT$38.4B. 목표 17%(2년차)는 선행 EPS NT$84가 내포하는
+    수준 — 액체냉각 30~35% 매출총이익률 믹스가 80%로 가면 닿는다. 장기 수렴 11%는 2024년 이전 방열 모듈 업종의 이익률(FY2024
+    영업이익률 약 11%, 추정)과 엔비디아 통합 구매의 판가 압력을 놓고 판단했다. 증분 매출/투하자본 1.8은 TTM 1.63(34.6 ÷
+    21.2)과 증설 2년(연 NT$4~5B)을 반영'
+  shares: 완전 희석 = 기본 0.093661(2026-12-15) + 옵션·RSU·워런트·전환 0.0070 — 추정(근거 약함) — 전환사채
+    5·6·7차(33245·33246·33247)가 거래 중이나 잔액·전환가를 공
+notes:
+- 자동 생성(build_drivers) 2026-12-15 — 데이터 묶음 2026-12-15
+- '어닝콜 위험: 3Q 매출총이익률 25.65%(−2.77%p QoQ, −4.12%p YoY) — 소비자 제품 가동률 하락과 신제품 초기 생산 비용'
+- '어닝콜 위험: 매니폴드 판가 압력·태국 공장 수율·감가상각(증권사가 2026·2027 이익 추정을 17%·19% 내린 이유, 11/19 보도)'
+- '어닝콜 위험: 엔비디아 통합 구매로 콜드플레이트 공급사가 3~4곳으로 늘어난다(2025-11 증권사 보도)'
+evidence:
+- https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+- https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap07_O_ci
+- https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+- 3Q26 실적 설명회 보도(중앙통신 2026-11-18) https://finance.technews.tw/2026/11/18/auras-earnings-call-26q3/
+- 3Q26 실적 설명회 정리(2026-11-20) https://blog.fugle.tw/post/earnings-call-3324-2026-11-20
+- 3Q26 실적·10월 매출 보도(理財周刊 2026-11-17) https://www.moneyweekly.com.tw/_Article?AID=262834
+- 2Q26 매출 공시 보도(2026-07) https://winvest.tw/News/Detail/93506
+- 8월 매출 보도(2026-09-08) https://finance.technews.tw/2026/09/08/auras-3324-202608-financial-report/
+- 3Q25 실적 설명회 정리(2025-11-25) https://blog.fugle.tw/post/earnings-call-3324-2025-11-25
+- FY2025 매출 보도(2026-01-07) https://uanalyze.com.tw/articles/7736644433
+- FY2025 실적·배당 보도(2026-03) https://udn.com/news/story/7254/9357202
+- 증권사 의견 보도(經濟日報 2026-09-19) https://money.udn.com/money/amp/story/5607/9764569
+- 증권사 추정 하향 보도(2026-11-19) https://wantrich.chinatimes.com/news/20261119900120-420101
+- 엔비디아 8-K(2026-11-12, 5.02항 CEO 교체) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=8-K
+- 엔비디아 8-K EX-99.1(2026-11-23, 젠슨 황 복직) https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm
+- 시세·일봉(공개 시세, 2026-12-02 종가) https://www.tpex.org.tw/
+- '동종 시세 개요(공개 시세, 2026-12-02): 에이브이씨·젠텍·가오리·델타·선온 https://www.twse.com.tw/'
