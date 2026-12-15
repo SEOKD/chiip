@@ -38,9 +38,14 @@ def outside_view(growth, median, c):
     return out
 
 
-def base_median(start_rev, sample, years=5):
-    """같은 규모 구간 기저율 5년 CAGR 중앙값(표본 30개 미만이면 전체)"""
+def base_median(start_rev, sample, years=5, start_growth=None):
+    """같은 규모 구간 기저율 5년 CAGR 중앙값(표본 30개 미만이면 전체).
+    start_growth가 있으면 규모 × 출발 성장 칸의 중앙값(ADR-056 — 매출 10억$ 미만 50% 이상 출발 +16.2% vs 역성장 출발 +4.5%를 한 값 7.0%로 보던 것을 나눈다)"""
     import baserates
+    if start_growth is not None and (cfg().get("outside_view") or {}).get("by_start_growth", True):
+        xs, _ = baserates.cond_sample(start_rev, start_growth, years)
+        if xs:
+            return xs[len(xs) // 2]
     lo, hi, _ = baserates.bucket_of(start_rev)
     xs = sorted(c for r, c in sample if lo <= r < hi)
     if len(xs) < 30:

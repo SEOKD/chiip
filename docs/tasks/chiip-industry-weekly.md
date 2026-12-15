@@ -1,5 +1,7 @@
 # 예약 작업: chiip-industry-weekly 하나 = Chiip Industry Indepth(매일 07:00 KST) — 2026-11-08 마스터 지시로 주간·분기 결산 인뎁스를 한 작업에 통합(사건 인뎁스는 Pulse), 발송 작업(chiip-industry-weekly-send)도 통합·삭제
 
+> **산업 판단 다섯 축(2026-12-15 마스터 지시, ADR-056):** 등급은 기대 갭·추정 vs 컨센서스·추정치 수정 폭·역사적 멀티플 위치·사이클 지표의 가중 점수로 계산된다(`docs/channels/industry.md`). **2026-12-16 datapack부터 `logic.cycle` 항목마다 `signal`(+1 좋아짐·0·−1 나빠짐, 산업 기준)을 쓴다** — 없으면 렌더가 멈춘다. 사업군에만 해당하는 추정·수정·밴드·사이클 항목에는 `segment`(사업군 id)를 붙인다. 역사적 멀티플 밴드는 배수(P/E·EV/EBITDA·P/B)로 쓴다 — 주가 52주 밴드는 밸류 축에 들어가지 않는다.
+
 ## 매 회차 순서(매일 07:00)
 1. **화요일~일요일이면 주간 인뎁스(주 6회)** — 아래 '## chiip-industry-weekly' 절차 0~6 + '## 발송'(08:00 전후 1통). 시간이 걸리는 일이라 먼저 한다. 2026-12-11 마스터 지시 "지금보다 태스크 업무를 3배로 늘려라"로 주 2회(토·일) → 주 6회(화·수·목·금·토·일, 월요일은 분기 결산 작성 몫으로 비운다). 회차마다 서로 다른 산업이다(선정이 최근 6일 안에 쓴 산업을 뺀다, config/industry_weekly.yaml same_week_block_days). 이전: 주 2회(2026-11-15 마스터 지시 "일요일 아침 8시와 함께 토요일 아침 8시에도").
 2. **분기 결산 인뎁스** — `py radar/industry_quarter.py` 결과가 `due: true`면 `docs/tasks/chiip-industry-quarterly.md`의 phase(collect: 산업 9개까지 / write: 3개 — 2026-12-11 마스터 지시로 3배, 이전 3개·1개) 절차. 아니면 건너뛴다.

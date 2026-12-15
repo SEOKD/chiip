@@ -6,6 +6,7 @@ outside_view:              # D2 외부 관점 혼합 — 3년차 이후 성장�
   enabled: true
   start_year: 3            # 이 해까지는 종목 가정 그대로(컨센서스·가이던스 구간)
   k: 0.35                  # 혼합 가중 w_t = 1 − exp(−k·(t − start_year)). 10년차 w ≈ 0.91
+  by_start_growth: true     # 기저율 중앙값을 같은 규모 × 같은 출발 성장(지난 12개월 매출 성장 6구간) 칸에서 — 칸 표본 30개 미만이면 규모 구간(2026-12-15 마스터 지시 "더 세분화해라", ADR-056, 등록부 prm-ib-br-cond)
   source: "Mauboussin, Callahan & Majd(2016) The Base Rate Book; Chan, Karceski & Lakonishok(2003) J Finance 58(2) — 장기 성장 지속성은 우연 수준"
 
 normalize:                 # D3 정상화 이익률 — 경기순환 업종은 계속가치 마진을 한 사이클 평균으로

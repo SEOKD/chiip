@@ -18,7 +18,9 @@
    '가격·조건 틀이며 매매 지시가 아니다'를 붙인다.
 
 datapack "playbook":
-  {"points": [{"title": "구리의 수명 연장 = 랙 안 표준", "claim": "한 줄 명제", "evidence": "숫자 근거", "variant": "시장과 다른 점", "proof": "무엇이 증명하나", "source": "출처"}] × 3,
+  {"points": [{"title": "구리의 수명 연장 = 랙 안 표준", "claim": "한 줄 명제", "evidence": "숫자 근거", "variant": "시장과 다른 점", "proof": "무엇이 증명하나", "source": "출처",
+               "kvd": "매출 성장|이익률|현금흐름·자본|배수 재평가|위험 해소", "kpi": "잴 지표", "threshold": "맞음·틀림을 가르는 숫자", "by": "확인 시점(4Q26 실적·2027-02 등)",
+               "status": "확인 대기|확인됨|훼손(선택 — 재발행 때)"}] × 3,   # kvd·kpi·threshold·by는 2026-12-17 datapack부터 필수(투자 논리 추적표, ADR-056)
    "momentum": [{"date": "2026-04-13" | "2026-12 초(예상)", "status": "완료|예정", "kind": "생성|소멸|확인|매크로", "event": "사건",
                  "reaction": "+12%"(완료만), "check": "확인할 숫자·문턱"(예정만), "then": "결과별 시나리오"(예정만)}] (완료 2개 이상 + 예정 2개 이상),
    "trade": {"watch": "관찰 구간을 보는 이유", "confirm": "확인 조건(숫자·이벤트)", "invalid": "무효화 조건", "trim": "차익 고민 근거",
@@ -26,6 +28,10 @@ datapack "playbook":
 """
 
 UNKNOWN = "미확인"
+# 투자 논리 추적표(ADR-056, 마스터 지시 2026-12-15 "투자 아이디어 디벨롭 알고리즘을 … 더 세분화해라") — IB 'thesis pillar → KPI → 문턱 → 확인 시점'.
+# 이 날 이후 datapack(as_of)은 포인트마다 kvd(가치 동인)·kpi(잴 지표)·threshold(맞음·틀림을 가르는 숫자)·by(확인 시점)를 쓴다
+PILLAR_FROM = "2026-12-17"
+KVD = ("매출 성장", "이익률", "현금흐름·자본", "배수 재평가", "위험 해소")
 
 
 def check(dp):
@@ -43,6 +49,10 @@ def check(dp):
     tr = p.get("trade") or {}
     if not (tr.get("confirm") and tr.get("invalid")):
         err.append("playbook.trade confirm·invalid")
+    if str((dp or {}).get("as_of") or "")[:10] >= PILLAR_FROM:   # 투자 논리 추적표(ADR-056)
+        bad = [x.get("title") or "?" for x in pts[:3] if not (x.get("kpi") and x.get("threshold") and x.get("by") and x.get("kvd") in KVD)]
+        if bad:
+            err.append(f"playbook.points 투자 논리 추적 칸 — kvd({'·'.join(KVD)} 중 하나)·kpi·threshold·by: {', '.join(bad)}")
     return err
 
 
@@ -108,6 +118,10 @@ def blocks(dp, v, supports, fmt):
     B = [{"type": "h3", "text": "투자 포인트"},
          {"type": "boxes", "items": [{"title": x["title"], "lines": [["명제", x.get("claim")], ["숫자", x.get("evidence")], ["시장과 다른 점", x.get("variant")],
                                                                      ["증명", x.get("proof")], ["출처", x.get("source")]]} for x in (p.get("points") or [])[:3]]}]
+    pil = [x for x in (p.get("points") or [])[:3] if x.get("kpi")]
+    if pil:   # 투자 논리 추적표(ADR-056) — 포인트가 어느 가치 동인을 움직이고, 무엇을 언제 재서 맞고 틀림을 가르나
+        B.append({"type": "table", "title": "투자 논리 추적표 — 포인트마다 잴 지표·문턱·확인 시점(문턱을 못 넘으면 그 포인트는 훼손)", "headers": ["포인트", "가치 동인", "잴 지표", "문턱", "확인 시점", "상태"],
+                  "rows": [[x["title"], x.get("kvd", ""), x["kpi"], x.get("threshold", ""), x.get("by", ""), x.get("status") or "확인 대기"] for x in pil]})
     mo = p.get("momentum") or []
     if mo:
         B += [{"type": "h3", "text": "모멘텀 생성·소멸 타임라인"},

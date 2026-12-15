@@ -19,7 +19,20 @@ def _median(company):
     start = company["rev0"] * float(company.get("unit_usd") or 1e9)
     if "sample" not in _MEDIAN:
         _MEDIAN["sample"] = baserates.windows(5)
-    return plus.base_median(start, _MEDIAN["sample"]) if _MEDIAN["sample"] else None
+    return plus.base_median(start, _MEDIAN["sample"], start_growth=company.get("start_growth")) if _MEDIAN["sample"] else None   # 규모 × 출발 성장 칸(ADR-056)
+
+
+def median_cell(company):
+    """외부 관점 중앙값을 어느 칸에서 쟀는지 — 표시용"""
+    import baserates
+    if not baserates.BULK.exists():
+        return "기저율 표본 없음"
+    start = company["rev0"] * float(company.get("unit_usd") or 1e9)
+    if company.get("start_growth") is not None and (plus.cfg().get("outside_view") or {}).get("by_start_growth", True):
+        xs, cell = baserates.cond_sample(start, company["start_growth"])
+        if xs:
+            return cell
+    return baserates.bucket_of(start)[2] + " 규모 구간"
 
 
 def growth_path(spec, n):

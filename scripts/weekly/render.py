@@ -28,6 +28,7 @@ MOVERS = ROOT / "knowledge" / "models" / "weekly_movers"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import earnings_alpha  # noqa: E402
+import coverage_changes  # noqa: E402   # 커버리지에서 무엇이 바뀌었나(ADR-056)
 import gpu_rent  # noqa: E402   # Nebius GPU 렌털료 고정 블록(2026-11-13 마스터 지시)
 import surges  # noqa: E402   # 급등 종목, 왜 올랐나(2026-11-14 마스터 지시)
 import sector_moves  # noqa: E402
@@ -188,6 +189,7 @@ def to_md(d, movers):
     L += [f"| {r['name']} | {r['now']} | {r.get('prev', '-')} | {r['normal']} | {r['stress']:.1f}배 | {r['evidence']} |" for r in m["rows"]]
     L += gpu_rent.md_lines(d) if d.get("_gpu") else []   # Nebius GPU 렌털료 추이 — 매주 고정, 변화 없어도 표시(2026-11-13 마스터 지시)
     L += earnings_alpha.md_lines(d)   # Earnings 알파 점검(2026-11-07 마스터 지시)
+    L += coverage_changes.md_lines(d)   # 커버리지에서 무엇이 바뀌었나(ADR-056, 2026-12-15 마스터 지시 "더 세분화해라")
     L += ["", "## 다음 주 볼 것", "", "| 날짜 | 무엇 | 볼 숫자 | 의미 |", "|---|---|---|---|"]
     L += [f"| {x['date']} | {x['what']} | {x['watch']} | {x['means']} |" for x in d["next"]]
     L += ["", "## 이 판단이 틀릴 조건", ""] + [f"- {r}" for r in d["risks"]] + [""]
@@ -266,6 +268,7 @@ def to_html(d, movers):
 <section><h2>AI 하드웨어 리드타임·병목</h2><p class="k">{ltsum}</p><p>{_e(d["leadtime"]["read"])}</p><div class="tw"><table><tr><th>부품</th><th>지금</th><th>전주</th><th>평시</th><th>압박도(지금÷평시)</th><th>근거</th></tr>{lt}</table></div><p class="note">압박도 = 지금 리드타임 ÷ 평시. 병목 지수는 부품 비중으로 가중한 평균. 리드타임은 이번 주 실적·콜·리포트 발언에서 모은 값이다.</p></section>
 {gpu_rent.html_section(d) if d.get("_gpu") else ""}
 {esec}
+{coverage_changes.html_section(d)}
 <section><h2>다음 주 볼 것</h2><div class="tw"><table><tr><th>날짜</th><th>무엇</th><th>볼 숫자</th><th>의미</th></tr>{nxt}</table></div></section>
 <section><h2>이 판단이 틀릴 조건</h2><ul>{''.join(f'<li>{_e(r)}</li>' for r in d['risks'])}</ul></section>
 {''.join(f'<p class="note">{_e(n)}</p>' for n in d.get('notes') or [])}
@@ -294,6 +297,7 @@ def render(week):
         for x in d["changes"]:
             surges.routes_ok(f"changes '{x['title']}'", x.get("routes"))
     d["_earnings_alpha"] = earnings_alpha.load(week)
+    d["_coverage"] = coverage_changes.load(week)   # 등급·목표주가·산업 판단 변화와 다음 주 확인 사건(ADR-056) — 재료가 없으면 절을 뺀다
     md = to_md(d, movers)
     lint(md, c)
     (BRIEF / f"{week}_weekly.md").write_text(md, encoding="utf-8")

@@ -197,7 +197,7 @@ def build(quarter, industry, dp, c=None):
             + ([{"type": "table", "title": "가이던스·재고 — 회사 공시가 비면 국내 증권사 공개 요약(언론 보도, 2차 인용 C등급)", "headers": ["종목", "가이던스", "재고", "출처"], "rows": notes}] if notes else [])},
            {"h2": "⑤ 사이클 지표판", "blocks": LS.get("cycle", []) + [{"type": "p", "text": nar["cycle"]}, cyc_chart]},
            {"h2": "⑥ 이익 풀 — 누가 유리해졌나", "blocks": [{"type": "p", "text": nar["winners"]}] + LS.get("profit_pool", []) + ([{"type": "p", "text": nar["value_chain_shift"]}] if nar.get("value_chain_shift") else [])},
-           {"h2": "⑦ 가격 내포 기대 vs Chiip", "blocks": LS.get("estimates", []) + LS.get("revisions", []) + LS.get("valuation_history", []) + LS.get("expectations", []) + [{"type": "hl", "text": nar.get("gap") or nar["view"]}, rating_tbl]},
+           {"h2": "⑦ 가격 내포 기대 vs Chiip", "blocks": LS.get("estimates", []) + LS.get("revisions", []) + LS.get("valuation_history", []) + LS.get("expectations", []) + [{"type": "hl", "text": nar.get("gap") or nar["view"]}, rating_tbl] + E.axes_blocks(segs)},   # 다섯 축(ADR-056)
            {"h2": "⑧ 시나리오", "blocks": LS.get("sensitivity", []) + LS.get("scenarios", []) + LS.get("exposure", []) + LS.get("positioning", [])},
            {"h2": "⑨ 지난 판단 채점", "blocks": ([{"type": "table", "title": "기한이 이번 시즌에 든 Chiip 산업 예측", "headers": ["예측", "내용", "기한", "확률", "결과"], "rows": preds}] if preds
                                             else [{"type": "p", "text": "이번 시즌에 기한이 든 산업 예측이 없다 — 첫 분기 결산이라 채점할 이력이 없다."}])

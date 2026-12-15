@@ -59,8 +59,8 @@ def rows_of(dp, cfg):
     for s in dp["segments"]:
         gap = s["expected"] - s["market"]
         adj = ((dp.get("debate") or {}).get(s["id"]) or {})
-        rule, final = E.rate(gap, float(s.get("confidence") or 0), cfg, adj.get("adjust", 0))
-        out.append({**s, "gap": gap, "rule": rule, "rating": final, "why": adj.get("why", "")})
+        rule, final, ax = E.rate_multi(gap, float(s.get("confidence") or 0), cfg, adj.get("adjust", 0), dp, s.get("id"))   # 다섯 축(ADR-056) — 갭만 있으면 옛 규칙과 같은 등급
+        out.append({**s, "gap": gap, "rule": rule, "rating": final, "why": adj.get("why", ""), "confidence": ax["conf"], "conf_model": s.get("confidence"), "axes": ax})
     return out
 
 
@@ -104,6 +104,7 @@ def build(dp, cfg=None):
                                                   {"type": "table", "title": f"사업군 판단 등급 — 규칙 계산(갭 ±{cfg['rating']['gap_band']:.0f}%p, 확신도 {cfg['rating']['min_confidence']:.1f} 이상)",
                                                    "headers": ["사업군", "시장 반영", "Chiip 기대", "갭", "확신도", "규칙", "최종"],
                                                    "rows": [[r["name"], pct(r["market"], unit="%p"), pct(r["expected"], unit="%p"), pct(r["gap"], unit="%p"), f"{float(r.get('confidence') or 0):.2f}", r["rule"], r["rating"]] for r in rows]}]
+            + E.axes_blocks(rows)   # 다섯 축 표(ADR-056)
             + [{"type": "p", "text": f"{r['name']}: {r['rule']} → {r['rating']} — {r['why']}"} for r in rows if r["rule"] != r["rating"] and r.get("why")]},
            {"h2": "⑦ 반대 검증", "blocks": [{"type": "hl", "text": nar["counter"]}, {"type": "ul", "items": [f"{x['text']} ({x.get('source', '')})" for x in dp["counter"]]}]},
            {"h2": "⑧ 반증 조건·체크포인트", "blocks": [{"type": "table", "title": "확인할 사건 — 날짜·Chiip 확률(predictions.csv 등록)", "headers": ["기한", "무엇", "잴 것", "확률", "맞으면"],

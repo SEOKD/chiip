@@ -1,0 +1,110 @@
+# IB 리서치 의사결정 체계 세분화 (ADR-056) — 마스터 지시 2026-12-15 "텐배거 리포트, 산업 인뎁스, 위클리 리뷰 등 리포트를 작성할 때 쓰는
+# 밸류에이션 모델링과 투자 아이디어 디벨롭 알고리즘을 고도화하라. IB 리서치 하우스의 접근 방식과 사고 논리, 의사결정 체제를 참조해 고도화하라.
+# 지금 알고리즘보다 더 세분화해라"
+# 값은 모두 사전값(prior) — 등록부 prm-ib-*. 피팅은 원장(rating_ledger.csv) 3·6·12개월 초과수익이 30건 넘게 쌓인 뒤 중첩 표본 외 검정으로(scripts/fit/stepwise.py).
+# 엔진: scripts/valuation/v2/archetype.py(유형·배수 폭·교차 점검) · scripts/tenbagger/ib_rating.py(6요인 세부·네 축·위원회 점검)
+#       scripts/industry/event_frame.py rate_multi(산업 판단 다섯 축) · scripts/weekly/coverage_changes.py(주간 무엇이 바뀌었나)
+
+archetype:                       # 밸류에이션 유형 — 위에서부터 처음 맞는 것(archetype.py 맨 위)
+  hyper_growth: 0.25             # 다음 해 매출 성장 이 이상 = 고성장(Damodaran 생애 주기 '고성장' — 경계값은 Chiip 가정)
+  growth_min: 0.08               # 이 이상 = 성숙 성장, 0~이 값 = 성숙 안정
+  recurring_share: 0.5           # 반복 단계 매출 비중 이 이상 = 반복 매출형
+  backlog_cover: 0.5             # 잔고 ÷ 다음 회계연도 매출 이 이상 = 수주 잔고형
+  asset_heavy_capex: 0.10        # 설비투자 ÷ 매출 이 이상 = 설비 집약(깃발 표시만)
+  pre_revenue_max: 0.02          # 지난 12개월 매출이 이 값($B) 이하 = 매출 전
+  cyclical_industries: [semicap, steel, oilfield_services, offshore_drilling, oil_gas_ep, storage, memory, chemicals, commodity_chemicals]
+
+band:                            # 강세·약세 배수 폭 = 자기 과거 범위 분위 ÷ 중앙 과 동종 분위 ÷ 중앙 의 로그 평균(archetype.band)
+  # 약세·강세는 꼬리 확률 덩어리(보통 20~35%)의 대표값 — 정규분포에서 아래 25% 꼬리의 조건부 평균은 약 10분위(z ≈ −1.27)라 자기 범위는 10·90분위,
+  # 동종은 회사 차이가 섞인 단면이라 사분위(25·75). 약세 배수는 지금 배수에서도 같은 폭만큼 내려간다(싼 종목의 약세가 지금 주가 위로 가지 않게 — report_layout.scenario_build)
+  min_hist: 24                   # 자기 과거 배수 월 수가 이보다 적으면 자기 범위를 쓰지 않는다
+  min_peers: 4
+  fallback: {bear: -0.25, bull: 0.25}   # 재료가 없을 때 — 옛 일괄값(multiple_select.spread)
+  default: {own_q: [0.10, 0.90], peer_q: [0.25, 0.75], w_own: 0.5, clip_bear: [-0.40, -0.15], clip_bull: [0.15, 0.40]}
+  by_type:                       # 경기순환·적자 성장·고성장은 넓게(배수가 실제로 크게 움직인다), 반복 매출·성숙 안정은 좁게
+    cyclical:  {own_q: [0.05, 0.95], clip_bear: [-0.50, -0.20], clip_bull: [0.20, 0.50]}
+    early:     {own_q: [0.05, 0.95], clip_bear: [-0.55, -0.25], clip_bull: [0.25, 0.60]}
+    hyper:     {clip_bear: [-0.50, -0.20], clip_bull: [0.20, 0.45]}
+    recurring: {clip_bear: [-0.40, -0.12], clip_bull: [0.12, 0.35]}
+    backlog:   {clip_bear: [-0.35, -0.12], clip_bull: [0.12, 0.30]}
+    growth:    {clip_bear: [-0.40, -0.15], clip_bull: [0.15, 0.35]}
+    mature:    {own_q: [0.15, 0.85], clip_bear: [-0.30, -0.10], clip_bull: [0.10, 0.25]}
+    decline:   {clip_bear: [-0.40, -0.15], clip_bull: [0.10, 0.25]}
+
+cross_checks:                    # 유형별 교차 점검(archetype.cross_checks) — 신호 −1(약세) ~ +1(강세)
+  min_hist: 24
+  names: {hist_pct: 자기 과거 배수 위치, expectations: 가격에 든 기대(역DCF), cycle: 사이클 위치, rule40: Rule of 40, fcf_yield: FCF 수익률, backlog_cover: 수주 잔고 커버리지, growth_adj: 성장 조정 배수}
+  scale: {expectations_pct: 40, cycle_pos: 0.5, rule40: 0.20, fcf_yield: 0.03, backlog_cover: 0.4, growth_adj: 0.5}
+  by_type:
+    early:     [expectations, growth_adj]
+    cyclical:  [cycle, expectations]                     # 경기순환주는 자기 과거 배수 위치를 쓰지 않는다(정점 이익에서 배수가 낮아 보인다)
+    hyper:     [hist_pct, expectations, growth_adj]
+    recurring: [hist_pct, expectations, rule40]
+    backlog:   [hist_pct, expectations, backlog_cover]
+    growth:    [hist_pct, expectations]
+    mature:    [hist_pct, expectations, fcf_yield]      # FCF 수익률 vs (WACC − 영구성장)은 성장이 영구성장에 가까운 회사에만 맞는 문턱 — 성장주에 쓰면 성장을 벌점으로 센다
+    decline:   [hist_pct, expectations, fcf_yield]
+  by_flag:
+    recurring: [rule40]
+    backlog: [backlog_cover]
+
+clusters:                        # 커버리지 무리 — 상대 기대수익을 같은 업종 무리 안에서 잰다(MS '애널리스트 산업 커버리지', BofA '커버리지 클러스터' 관행)
+  min_n: 8                       # 무리 표본이 이보다 적으면 전체 커버리지 중앙(옛 방식)
+  map:
+    semis: [semiconductor, storage, memory]
+    semicap: [semicap]
+    hardware: [electronics, computers, telecom_equipment, instruments]
+    power: [electrical_equipment, power_ipp, power_utility, datacenter]
+    software: [software, software_internet, payments]
+    defense: [aerospace_defense]
+    industrial: [machinery, industrial_distribution, steel]
+    energy: [oilfield_services, offshore_drilling, oil_gas_ep]
+
+rating:                          # IB식 등급 6요인의 세부 요인(ib_rating.grade — 6요인 비중·문턱은 config/tenbagger.yaml rating.ib 그대로)
+  relative: {w_cluster: 0.6, w_abs: 0.4}   # ① 상대 기대수익 = 같은 무리 중앙 대비 0.6 + 자기자본비용(절대 문턱) 대비 0.4 — 기대 총수익 = 업사이드 + 배당수익률
+  valuation: {w_dcf: 0.35, w_premium: 0.25, w_cross: 0.40}   # ② 밸류 교차 = DCF · 해자로 설명되는 배수 프리미엄 · 유형별 교차 점검 평균
+  catalyst:                      # ⑤ 촉매·확신 = 시점 창 + 변이 관점(목표가·추정치) + 추정치 수정
+    windows: [[90, 0.5], [180, 0.3], [365, 0.1]]   # 가장 가까운 확인 사건까지 날 수 → 점수(없으면 none)
+    none: -0.5
+    w: {variant_pt: 0.25, variant_est: 0.15, revisions: 0.20}
+    scale: {variant_pt: 0.6, variant_est_z: 2.0, revisions: 0.15}
+  # ⑥ 위험 = 손익비·약세 깊이(옛 계산 그대로). 위험 등급은 ①의 절대 문턱을 올린다(risk_tier.hurdle_add) — 두 번 세지 않는다
+
+risk_tier:                       # 위험 등급 A(낮음)·B(중간)·C(높음)·S(투기) — BofA 변동성 위험 등급·Citi 위험 등급 관행을 Chiip 재료로
+  vol_cuts: [0.63, 0.88]         # 연 변동성 커버리지 3분위(원장 256행 2026-12-15: 33·67분위 63%·88%) — 이 밑 A, 사이 B, 위 C
+  dynamic: true                  # 원장 행이 coverage_min 이상이면 3분위를 그때그때 다시 잰다
+  leverage_ndebitda: 3.0         # 순차입 ÷ 다음 4개 분기 EBITDA 이 이상이면 한 칸 위
+  small_mcap_usd: 2.0e+9         # 시가총액 이 밑이면 한 칸 위
+  visibility_down: 0.6           # 반복 매출·잔고 가시성 이 이상이면 한 칸 아래
+  loss_up: 1                     # 다음 4개 분기 적자면 한 칸 위(매출 전이면 바로 S)
+  s_needs_loss: true             # S(투기)는 매출 전이거나 적자일 때만 — 흑자 소형 고변동주는 C에서 멈춘다
+  hurdle_add: {A: 0.0, B: 0.0, C: 0.05, S: 0.10}   # ① 절대 문턱 = 자기자본비용 + 이 값(Citi 고위험 Buy 15%→25% +10%p, UBS 고변동 띠 확대의 Chiip판 — 사전값)
+
+conviction:                      # 확신도 높음·보통·낮음 — GS Conviction List·JPM Analyst Focus List처럼 '같은 등급 안의 확신'을 따로 잰다
+  w: {agree: 0.25, variant: 0.20, catalyst: 0.15, skew: 0.15, data: 0.15, debate: 0.10}
+  cuts: {high: 0.65, mid: 0.45}
+  variant_z_full: 1.5            # 추정치 z가 이만큼이면 변이 관점 만점
+  skew_full_rr: 3.0              # 손익비 3이면 비대칭 만점(1이면 0)
+  strong_needs_high: true        # Strong Buy·Strong Sell은 확신도 높음일 때만(아니면 Buy·Sell)
+
+tactical:                        # 단기 촉매 판단(90일) — JPM·Citi 촉매 관찰(Catalyst Watch) 관행. 12개월 등급과 따로 표시만 한다
+  days: 90
+  cut: 0.4                       # 방향 점수가 ±이 값을 넘으면 긍정·부정
+  w: {variant_est: 0.35, revisions: 0.30, tone: 0.20, surprise: 0.15}
+
+committee:                       # 위원회 점검 — 등급과 목표주가의 일관성(FINRA 2241 공시 관행: 등급 정의·목표주가 근거·위험)
+  speculative_no_strong_buy: true
+
+industry_view:                   # 산업 판단 다섯 축(event_frame.rate_multi) — 갭만 있으면 옛 규칙(±gap_band%p)과 같은 등급
+  w: {gap: 0.35, variant: 0.15, revisions: 0.20, valuation: 0.15, cycle: 0.15}
+  cut: 0.30                      # 종합 점수 ±이 값 = Attractive·Cautious. 갭 신호 = 갭 ÷ (gap_band ÷ cut) — 갭만 있을 때 옛 경계와 같다
+  variant_scale: 0.10            # Chiip 추정 ÷ 컨센서스 − 1 평균 ±10%면 신호 ±1
+  revisions_scale: 0.5           # 순 수정 비율 ±0.5면 ±1
+  cycle_kind_w: {선행: 1.0, 동행: 0.6, 후행: 0.3}
+  conf_mix: 0.5                  # 확신도 = (1 − conf_mix)·모델 확신도 + conf_mix·(0.4 + 0.6 × 재료 축 비율) × (0.5 + 0.5 × 근거 사슬 평균 강도/5)
+  signal_from: "2026-12-16"      # 이 날 이후 datapack은 cycle 항목에 signal(+1 좋아짐·0·−1 나빠짐)을 적는다
+
+weekly:                          # Weekly Review '커버리지에서 무엇이 바뀌었나'(scripts/weekly/coverage_changes.py)
+  lookback_days: 7
+  max_rows: 12
+  catalyst_days: 7

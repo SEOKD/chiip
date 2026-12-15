@@ -129,7 +129,7 @@ def case_horizon(dp, base_case, key):
                      f"12개월 뒤 다음 4개 분기 {name}로 옮기고 Fwd 1Y 배수를 적용했다(IB 관행, 할인 없음)")
 
 
-def scenario_build(d, dp, mm, sel, shares, co=None, ke=None):
+def scenario_build(d, dp, mm, sel, shares, co=None, ke=None, band=None):
     """모델이 쓴 cases(EPS·이유)에 엔진이 고른 멀티플을 곱한다. 주가 = 멀티플 × EPS, EBITDA 지표면 (멀티플 × EBITDA − 순차입) ÷ 주식 수.
     확률은 모델 값이 아니라 v2 동인의 근거 계산 확률(scenario_prob — 다음 해 매출 성장 분포, ADR-035, 마스터 지시 2026-11-14)로 바꾼다"""
     sec = next((s for s in d.get("sections") or [] if s.get("h2", "").startswith("판단 시나리오")), None)
@@ -152,6 +152,9 @@ def scenario_build(d, dp, mm, sel, shares, co=None, ke=None):
     if abs(sum(float(k.get("prob") or 0) for k in c["cases"]) - 1) > 0.01:
         raise SystemExit("판단 시나리오 확률 합이 1이 아니다")
     spread = config()["multiple_select"]["spread"]
+    if band:   # 유형별 강세·약세 배수 폭(ADR-056, scripts/valuation/v2/archetype.band) — 자기 과거 범위·동종 사분위. 없으면 옛 일괄 ±25%
+        spread = {"bear": float(band["bear"]), "base": 0.0, "bull": float(band["bull"])}
+        c["band_why"] = band.get("why")
     ev_metric = sel["basis"] != "pe_fwd"
     rev_metric = sel["basis"] == "ev_sales"   # 선행 이익·EBITDA 모두 적자인 매출 전 기업(2026-11-15 OKLO) — EV/매출 × 매출이어야 한다. 예전엔 EV/매출에 ebitda를 곱했다
     base_case = next((k for k in c["cases"] if k["name"] == "기본"), {})
@@ -171,6 +174,11 @@ def scenario_build(d, dp, mm, sel, shares, co=None, ke=None):
     for k in c["cases"]:
         name = k["name"]
         m = sel["value"] * (1 + spread[{"약세": "bear", "강세": "bull"}.get(name, "base")])
+        if band and name == "약세":   # 약세 배수는 지금 배수에서도 같은 폭만큼 내려간다(ADR-056) — 싼 종목(지금 배수 < 선정 배수)의 약세가 지금 주가 위로 가던 것을 막는다(미리보기 HALO·HRB)
+            cur_m = float((sel.get("now") or [0])[0] or 0)
+            if 0 < cur_m * (1 + spread["bear"]) < m:
+                m = cur_m * (1 + spread["bear"])
+                c["band_why"] = (c.get("band_why") or "") + f" · 약세 배수는 지금 {cur_m:.1f}배에서 {spread['bear']:+.0%}"
         if k.get(key) is None:
             raise SystemExit(f"시나리오 {name}: " + {"rev": "기준이 EV/매출이라 rev(B$, 오늘 기준 다음 4개 분기 매출)가 필요하다",
                                                    "ebitda": "주요 지표가 EBITDA라 ebitda가 필요하다", "eps": "eps가 필요하다"}[key])
@@ -637,7 +645,13 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
     input_view.check(dp)
     margin_sec, supply_sec, capacity_sec, customer_sec = margin_view.section(dp), supply_view.section(dp), capacity_view.section(dp), customer_view.section(dp)   # 재료가 없으면 여기서 멈춘다
     shares = r["market"]["shares"]   # v2와 같은 완전 희석 주식 수 — 시총 ÷ datapack 가격으로 되짚으면 시세 파일이 더 새로울 때 주식 수가 틀렸다(2026-11-14 점검)
-    s = scenario_build(d, dp, mm, sel, shares, co, r["coc"]["ke"])
+    try:   # 밸류에이션 유형·강세·약세 배수 폭(ADR-056, 마스터 지시 2026-12-15 "더 세분화해라") — 실패하면 옛 일괄 ±25%
+        import archetype as _arch
+        arch = _arch.classify(dp, co)
+        band = _arch.band(dp, sel, mm.get("peers") or [], arch)
+    except Exception as exc:
+        _arch, arch, band = None, {"key": "growth", "label": "미확인", "flags": [], "growth": None, "why": f"유형 판정 실패 {type(exc).__name__}"}, None
+    s = scenario_build(d, dp, mm, sel, shares, co, r["coc"]["ke"], band=band)
     tc = text_checks(d, r, s)
     if tc:
         raise SystemExit("글 점검 — " + " / ".join(tc))
@@ -650,19 +664,48 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
     s.update({"weighted_up": s["upside"], "target": pt["target"], "upside": pt["upside"]})
     s["chart"].update({"target": pt["target"]})
     import ib_rating, rating_ledger   # IB식 종합 등급(마스터 지시 2026-12-07 — 업사이드 고정 문턱 대신 상대 기대수익·밸류 교차·내러티브·거래량·촉매·위험, scripts/tenbagger/ib_rating.py)
-    ib_grade, ib = ib_rating.grade(s, dcf_up, dp, sel, flow.load_ohlcv(entity), cfg["rating"].get("ib"), moat=rating_ledger.moat_score(dp.get("ticker")) or 0)
+    checks, skipped = [], []
+    if _arch is not None:   # 유형별 교차 점검(ADR-056) — 점검 하나가 실패해도 조립은 계속
+        try:
+            checks, skipped = _arch.cross_checks(dp, arch, r, sel)
+        except Exception as exc:
+            skipped = [f"교차 점검: 계산 실패 {type(exc).__name__}"]
+    try:
+        mcap_usd = float(r["mcap"]) * float(co.get("unit_usd") or (1e9 if str(r.get("unit") or "B$") == "B$" else 0)) or None
+    except (TypeError, ValueError):
+        mcap_usd = None
+    ctx = {"ke": r["coc"]["ke"], "arch": arch, "checks": checks, "mcap_usd": mcap_usd}   # 6요인 세분화 재료(ADR-056)
+    ib_grade, ib = ib_rating.grade(s, dcf_up, dp, sel, flow.load_ohlcv(entity), cfg["rating"].get("ib"), moat=rating_ledger.moat_score(dp.get("ticker")) or 0, ctx=ctx)
     grade, deb = debate_view.decide(dp, ib_grade)   # IB식 등급 → 가상 애널리스트 5인 토론으로 조율(2026-11-03 마스터 지시)
     grade, fl = ib_rating.floor(grade, s["upside"], s["rr"], cfg["rating"].get("ib"))   # 업사이드 음수·손익비 1.0 미만이면 토론이 올려도 Buy 없음(2026-12-07)
     if fl:
         deb = {**deb, "final": grade, "capped": True}
         ib["caps"] = ib["caps"] + ["토론 뒤 " + x for x in fl]
+    # 네 축(ADR-056): 확신도 → 위원회 점검(Strong 등급은 확신도 높음일 때만·투기 등급 Strong Buy 없음) → 단기 촉매(90일, 등급과 별개)
+    conv_label, conv_score, conv_parts = ib_rating.conviction(grade, ib, s, dcf_up, checks, dp, dq["usable"], len(mm.get("peers") or []))
+    grade_c, ccaps = ib_rating.committee(grade, conv_label, ib.get("risk_tier"))
+    if ccaps:
+        grade = grade_c
+        deb = {**deb, "final": grade, "capped": True}
+        ib["caps"] = ib["caps"] + ["위원회 " + x for x in ccaps]
+    tact = ib_rating.tactical(dp, ib)
+    import ib_view
+    ib.update({"conviction": conv_label, "conviction_score": conv_score, "conviction_parts": conv_parts, "conviction_parts_ko": ib_view.ko_parts(conv_parts),
+               "tactical": tact[0], "tactical_score": tact[1], "tactical_why": tact[2],
+               "archetype": arch.get("key"), "archetype_label": arch.get("label"), "archetype_why": arch.get("why"), "band": band,
+               "checks": checks, "checks_skipped": skipped})
+    try:   # 요인 프로필(커버리지 대비 백분위, 참고 — ADR-056)
+        ib["profile"] = ib_rating.factor_profile(dp)
+    except Exception as exc:
+        ib["profile"] = {"why": f"계산 실패 {type(exc).__name__}"}
     ib["threshold_rule"] = rating(s["upside"], s["rr"], dcf_up, cfg)   # 옛 고정 문턱 규칙 — 비교용 기록만
     v = d.setdefault("verdict", {})
     alpha = v.get("insight") if v.get("insight") is not None else v.get("alpha")
     cur = sym(dp)
     v.update({"rating": grade, "rule_rating": deb["rule"], "upside": round(s["upside"], 4), "downside": round(s["downside"], 4), "rr": round(s["rr"], 3), "price": s["price"], "bear": s["bear"], "bull": s["bull"], "dcf_up": round(dcf_up, 4) if dcf_up is not None else None, "dcf_status": dq["status"], "dcf_flags": dq["flags"] + dq["warns"], "target": pt["target"], "target_text": price_fmt(cur, pt["target"], s["price"]), "narrative_warns": nw, "target_place": pt["place"], "target_reach": round(pt["reach"], 3),
               "weighted_upside": round(s["weighted_up"], 4), "upside_basis": f"목표주가 {price_fmt(cur, pt['target'], s['price'])}", "ib_rating": ib,
-              "pt_basis": "12m", "roll": round(s.get("roll") or 1.0, 4)})   # 12개월 뒤 이익 기준 목표주가(ADR-054) — 등급 원장 pt 칸·커버리지 눈금 구분
+              "pt_basis": "12m", "roll": round(s.get("roll") or 1.0, 4),
+              "conviction": ib.get("conviction"), "risk_tier": ib.get("risk_tier"), "tactical": ib.get("tactical"), "archetype": ib.get("archetype_label")})   # 네 축(ADR-056)   # 12개월 뒤 이익 기준 목표주가(ADR-054) — 등급 원장 pt 칸·커버리지 눈금 구분
     v.pop("confidence", None)
     m_short = {"label_short": sel["label"], "current": sel["now"][0], "peer_p50": sel["peer_p50"], "basis": sel["basis"]}
     d["tiles"] = dashboard(dp, s, m_short, alpha, grade, r["mcap"], r["unit"], entity)
@@ -731,6 +774,7 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
         bear_blocks.append({"type": "boxes", "items": [{"title": "셀온 조건", "lines": [[f"조건 {i}", t] for i, t in enumerate(sell, 1)]}]})
     scen_text = [b for x in find("판단 시나리오") for b in x.get("blocks") or [] if b.get("type") != "chart"]
     val = valuation_section(s, sel, mm, r, co, sec, co.get("name", d.get("company")), (sec.get("blocks") or [{}])[-1].get("text") if (sec.get("blocks") or [{}])[-1].get("type") == "hl" else None, pt, dp)
+    val["blocks"].extend(ib_view.blocks(v, ib, (cfg["rating"].get("ib") or {}).get("weights")))   # IB식 의사결정 네 블록(ADR-056)
     val["blocks"][1:1] = scen_text
     if s["chart"].get("prob_why"):   # 시나리오 확률의 근거 한 줄(ADR-035)
         val["blocks"].insert(1 + len(scen_text), {"type": "p", "text": "시나리오 확률: " + s["chart"]["prob_why"]})

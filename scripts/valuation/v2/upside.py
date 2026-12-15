@@ -29,14 +29,15 @@ def block(company, base_d, mc, mcap, cfg_up, sample=None, years=5):
     out["asymmetry"] = up / dn if dn > 0 else float("inf")
     start_rev = company["rev0"] * float(company.get("unit_usd", 1e9))
     out["base_cagr"] = pie.cagr(base_d, years)
-    out["base_pct"] = baserates.percentile(out["base_cagr"], start_rev, years, sample=sample)
+    sg = company.get("start_growth")   # 규모 × 출발 성장 칸(ADR-056) — 칸 표본이 모자라면 규모 구간
+    out["base_pct"] = baserates.percentile(out["base_cagr"], start_rev, years, sample=sample, start_growth=sg)
     k, ic = pie.implied_growth(base_d, mcap, 0, years)
     out["implied_cagr"] = ic
-    out["implied_pct"] = baserates.percentile(ic, start_rev, years, sample=sample) if ic is not None else (None, 0, "", "역산 불가")
+    out["implied_pct"] = baserates.percentile(ic, start_rev, years, sample=sample, start_growth=sg) if ic is not None else (None, 0, "", "역산 불가")
     out["required"] = {}
     for mult in (2, 3, 5, 10):   # 리포트 배수 사다리 단계(마스터 지시 2026-10-30)
         _, rc = pie.implied_growth(base_d, mult * mcap, years, years)
-        out["required"][mult] = (rc, baserates.percentile(rc, start_rev, years, sample=sample) if rc is not None else (None, 0, "", "역산 불가"))
+        out["required"][mult] = (rc, baserates.percentile(rc, start_rev, years, sample=sample, start_growth=sg) if rc is not None else (None, 0, "", "역산 불가"))
     out["alpha"] = alpha_suggest(out, cfg_up)
     return out
 

@@ -23,7 +23,8 @@ REPORTS = ROOT / "outputs" / "tenbagger" / "reports"
 COMPANIES = ROOT / "knowledge" / "models" / "companies"
 ORDER = ["Strong Sell", "Sell", "Neutral", "Buy", "Strong Buy"]
 HORIZONS = {3: 63, 6: 126, 12: 252}
-COLS = ["date", "ticker", "rating", "rule_rating", "price", "upside", "rr", "dcf_up", "vol", "hyst", "volz", "ex3", "ex6", "ex12", "moat", "ib", "pt"]   # pt = 목표주가 기준(12m = 12개월 뒤 이익, ADR-054 · 빈칸 = 옛 오늘 이익 기준)
+COLS = ["date", "ticker", "rating", "rule_rating", "price", "upside", "rr", "dcf_up", "vol", "hyst", "volz", "ex3", "ex6", "ex12", "moat", "ib", "pt",
+        "ib_v1", "conv", "tier", "tact", "arch", "cluster"]   # ADR-056 세분화: 옛 6요인 등급(그림자)·확신도·위험 등급·단기 촉매·밸류에이션 유형·커버리지 무리   # pt = 목표주가 기준(12m = 12개월 뒤 이익, ADR-054 · 빈칸 = 옛 오늘 이익 기준)
 MIN_N = 30
 
 
@@ -133,7 +134,9 @@ def log():
         vol = ann_vol(key[1], lab["vol_scaled"]["window"])
         rs.append({"date": key[0], "ticker": key[1], "rating": v["rating"], "rule_rating": v.get("rule_rating") or rule(up, rr, du, r), "price": v.get("price"),
                    "upside": up, "rr": rr, "dcf_up": du, "vol": vol or "", "hyst": hyst(up, rr, du, r, last.get(key[1]), lab["hysteresis"]["band"]),
-                   "volz": volz(up, vol, lab["vol_scaled"]), "ex3": "", "ex6": "", "ex12": "", "moat": moat_score(key[1]), "ib": (v.get("ib_rating") or {}).get("score", ""), "pt": v.get("pt_basis", "")})
+                   "volz": volz(up, vol, lab["vol_scaled"]), "ex3": "", "ex6": "", "ex12": "", "moat": moat_score(key[1]), "ib": (v.get("ib_rating") or {}).get("score", ""), "pt": v.get("pt_basis", ""),
+                   "ib_v1": ((v.get("ib_rating") or {}).get("v1") or {}).get("rating", ""), "conv": v.get("conviction") or "", "tier": v.get("risk_tier") or "",
+                   "tact": str(v.get("tactical") or "").split(" ")[0], "arch": (v.get("ib_rating") or {}).get("archetype", "") or "", "cluster": ((((v.get("ib_rating") or {}).get("parts") or {}).get("relative") or {}).get("cluster") or "")})
         last[key[1]] = v["rating"]
         have.add(key)
         n += 1
@@ -198,7 +201,7 @@ def spearman(a, b):
 def fit(mo=12):
     done = [x for x in rows() if x[f"ex{mo}"] != ""]
     out = {"horizon_months": mo, "n": len(done), "min_n": MIN_N, "variants": {}}
-    for col in ("rating", "rule_rating", "hyst", "volz"):
+    for col in ("rating", "rule_rating", "hyst", "volz", "ib_v1"):   # ib_v1 = 세분화 전 6요인 등급(ADR-056 그림자)
         use = [x for x in done if x[col] in ORDER]
         if len(use) < 3:
             continue

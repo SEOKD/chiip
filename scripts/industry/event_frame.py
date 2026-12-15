@@ -99,6 +99,128 @@ def confidence(dp, cfg):
     return conf
 
 
+def _fw():
+    """산업 판단 다섯 축 상수(config/ib_framework.yaml industry_view, ADR-056)"""
+    p = ROOT / "config" / "ib_framework.yaml"
+    return ((yaml.safe_load(p.read_text(encoding="utf-8")) or {}).get("industry_view") or {}) if p.exists() else {}
+
+
+def _n(x):
+    try:
+        v = float(x)
+        return v if v == v else None
+    except (TypeError, ValueError):
+        return None
+
+
+def _clip(x, lo=-1.0, hi=1.0):
+    return max(lo, min(hi, x))
+
+
+AXES = {"gap": "기대 갭", "variant": "추정 vs 컨센서스", "revisions": "추정치 수정 폭", "valuation": "역사적 멀티플 위치", "cycle": "사이클 지표"}
+
+
+def pillars(dp, seg_id=None, iv=None):
+    """사업군 하나의 재료 축 신호(−1 약세 ~ +1 강세) — logic 층에서(ADR-056). 항목에 segment가 있으면 그 사업군에만, 없으면 리포트 전체에 쓴다.
+    ① 추정 vs 컨센서스: Chiip ÷ 컨센서스 − 1 평균 ② 수정 폭: (상향 − 하향) ÷ (상향 + 하향) 평균 ③ 멀티플 위치: (지금 − 저점) ÷ (고점 − 저점) — 주가 밴드는 밸류가 아니라 빼고
+    ④ 사이클: 항목 signal(+1 좋아짐·0·−1 나빠짐)을 선행 1.0·동행 0.6·후행 0.3으로 가중. signal이 없으면 그 축을 쓰지 않는다(글 '읽기'를 기계가 추측하지 않는다)"""
+    iv = iv if iv is not None else _fw()
+    L = (dp or {}).get("logic") or {}
+
+    def mine(xs):
+        return [x for x in xs or [] if isinstance(x, dict) and (not x.get("segment") or x.get("segment") == seg_id)]
+    out, why = {}, {}
+    est = [x for x in mine(L.get("estimates")) if _n(x.get("chiip")) is not None and (_n(x.get("street")) or 0) > 0 and _n(x.get("chiip")) > 0]
+    if est:
+        d = [_n(x["chiip"]) / _n(x["street"]) - 1 for x in est]
+        m = sum(d) / len(d)
+        out["variant"] = _clip(m / float(iv.get("variant_scale", 0.10)))
+        why["variant"] = f"Chiip ÷ 컨센서스 − 1 평균 {m:+.1%}({len(d)}줄)"
+    rv = [x for x in mine(L.get("revisions")) if isinstance(x.get("up"), int) and isinstance(x.get("down"), int) and x["up"] + x["down"] > 0]
+    if rv:
+        net = sum((x["up"] - x["down"]) / (x["up"] + x["down"]) for x in rv) / len(rv)
+        out["revisions"] = _clip(net / float(iv.get("revisions_scale", 0.5)))
+        why["revisions"] = f"순 수정 비율 평균 {net:+.2f}({len(rv)}줄)"
+    vh = [x for x in mine(L.get("valuation_history")) if all(_n(x.get(k)) is not None for k in ("now", "low", "high")) and _n(x["high"]) > _n(x["low"])
+          and "주가" not in str(x.get("multiple") or "")]
+    if vh:
+        pos = sum((_n(x["now"]) - _n(x["low"])) / (_n(x["high"]) - _n(x["low"])) for x in vh) / len(vh)
+        out["valuation"] = _clip((0.5 - pos) * 2)
+        why["valuation"] = f"멀티플 밴드 위치 평균 {pos:.0%}({len(vh)}줄, 0% 저점·100% 고점)"
+    kw = iv.get("cycle_kind_w") or {"선행": 1.0, "동행": 0.6, "후행": 0.3}
+    cy = []
+    for x in mine(L.get("cycle")):
+        sg = _n(x.get("signal"))
+        if sg is not None and sg in (-1.0, 0.0, 1.0):
+            cy.append((float(kw.get(x.get("kind"), 0.6)), sg))
+    if cy:
+        out["cycle"] = sum(w * v for w, v in cy) / sum(w for w, _ in cy)
+        why["cycle"] = f"사이클 지표 {len(cy)}개 가중(선행 1.0·동행 0.6·후행 0.3) {out['cycle']:+.2f}"
+    return out, why
+
+
+def rate_multi(gap, conf, cfg, adjust=0, dp=None, seg_id=None):
+    """산업 판단 다섯 축(ADR-056, 마스터 지시 2026-12-15 "더 세분화해라") → (규칙 등급, 최종 등급, 세부).
+    종합 = Σ 비중 × 신호(재료 있는 축만, 비중 다시 맞춤). 갭 신호 = 갭 ÷ (gap_band ÷ cut) — 갭만 있으면 옛 규칙(±gap_band%p)과 같은 등급.
+    확신도: 재료 축이 없으면 모델 확신도 그대로(옛 규칙), 있으면 (1 − conf_mix)·모델 + conf_mix·(0.4 + 0.6 × 재료 축 비율) × (0.5 + 0.5 × 근거 사슬 평균 강도/5).
+    최약 고리 대신 평균을 쓴다 — 거의 모든 사슬에 자체추론(강도 2) 고리가 하나는 있어 최약 고리로는 모든 사업군이 In-Line으로 묶였다(2026-12-15 미리보기)
+    토론은 한 단계까지(옛 규칙 그대로)"""
+    iv = _fw()
+    r = cfg["rating"]
+    labels = r["labels"]
+    cut = float(iv.get("cut", 0.30))
+    w = iv.get("w") or {"gap": 0.35, "variant": 0.15, "revisions": 0.20, "valuation": 0.15, "cycle": 0.15}
+    sig = {} if gap is None else {"gap": _clip(gap / (r["gap_band"] / cut))}
+    p, why = pillars(dp or {}, seg_id, iv) if dp else ({}, {})
+    sig.update(p)
+    tot = sum(float(w.get(k, 0)) for k in sig)
+    score = sum(float(w.get(k, 0)) * v for k, v in sig.items()) / tot if tot else 0.0
+    conf_model = float(conf or 0)
+    conf_used, chain_s = conf_model, None
+    if p:
+        try:
+            import logic
+            ch = ((dp or {}).get("logic") or {}).get("chain") or []
+            chain_s = (sum(logic.STRENGTH.get(x.get("type"), 0) for x in ch) / len(ch) / 5) if ch else None
+        except Exception:
+            chain_s = None
+        calc = (0.4 + 0.6 * len(p) / 4) * ((0.5 + 0.5 * chain_s) if chain_s is not None else 1.0)
+        mix = float(iv.get("conf_mix", 0.5))
+        conf_used = (1 - mix) * conf_model + mix * calc
+    i = 1
+    if gap is not None and conf_used >= r["min_confidence"]:
+        i = 0 if score >= cut else (2 if score <= -cut else 1)
+    step = max(-r["debate_max_steps"], min(r["debate_max_steps"], int(adjust or 0)))
+    det = {"score": round(score, 3), "signals": {k: round(v, 3) for k, v in sig.items()}, "why": why, "conf": round(conf_used, 3), "conf_model": conf_model,
+           "chain": chain_s, "cut": cut}
+    return labels[i], labels[max(0, min(2, i - step))], det
+
+
+def axes_table(rows):
+    """사업군별 다섯 축 신호 표 — rows는 rate_multi 세부(axes)가 붙은 사업군 행"""
+    rs = [r for r in rows if r.get("axes")]
+    if not rs:
+        return None
+    keys = [k for k in AXES if any(k in (r["axes"].get("signals") or {}) for r in rs)]
+    body = []
+    for r in rs:
+        sg = r["axes"].get("signals") or {}
+        body.append([r.get("name", "")] + [("—" if k not in sg else f"{sg[k]:+.2f}") for k in keys] + [f"{r['axes']['score']:+.2f}", f"{r['axes']['conf']:.2f}", r.get("rule", "")])
+    notes = sorted({f"{AXES[k]}: {t}" for r in rs for k, t in (r["axes"].get("why") or {}).items()})
+    cut = rs[0]["axes"].get("cut", 0.3)
+    return {"type": "table", "title": f"산업 판단 다섯 축 — 종합 ±{cut:.2f} 넘으면 Attractive·Cautious(신호 −1 ~ +1, 재료 없는 축은 —)",
+            "headers": ["사업군"] + [AXES[k] for k in keys] + ["종합", "확신도", "규칙"], "rows": body, "notes": notes}
+
+
+def axes_blocks(rows):
+    """다섯 축 표 + 축별 근거 문단(재료가 없으면 빈 목록)"""
+    t = axes_table(rows)
+    if not t:
+        return []
+    notes = t.pop("notes", [])
+    return [t] + ([{"type": "p", "text": "다섯 축 근거 — " + " · ".join(notes)}] if notes else [])
+
+
 def rate(gap, conf, cfg, adjust=0):
     r = cfg["rating"]
     labels = r["labels"]
@@ -118,9 +240,9 @@ def compute(dp, cfg=None):
         gid = g["id"]
         mk = m.get(gid)
         gap = None if mk is None else e[gid] - mk
-        rule, final = rate(gap if gap is not None else 0.0, conf[gid] if gap is not None else 0.0, cfg, ((dp.get("debate") or {}).get(gid) or {}).get("adjust", 0))
-        rows.append({"id": gid, "name": g["name"], "market": mk, "expected": e[gid], "gap": gap, "conf": conf[gid], "rule": rule, "rating": final,
-                     "worst": lo[gid], "best": hi[gid], "why": ((dp.get("debate") or {}).get(gid) or {}).get("reason")})
+        rule, final, ax = rate_multi(gap, conf[gid] if gap is not None else 0.0, cfg, ((dp.get("debate") or {}).get(gid) or {}).get("adjust", 0), dp, gid)   # 다섯 축(ADR-056)
+        rows.append({"id": gid, "name": g["name"], "market": mk, "expected": e[gid], "gap": gap, "conf": ax["conf"], "rule": rule, "rating": final,
+                     "worst": lo[gid], "best": hi[gid], "why": ((dp.get("debate") or {}).get(gid) or {}).get("reason"), "axes": ax})
     return rows
 
 
@@ -181,6 +303,7 @@ def build(dp, cfg=None):
          {"type": "table", "title": "산업 판단 등급 — 규칙 계산(갭 ±" + f"{cfg['rating']['gap_band']:.0f}%p, 확신도 {cfg['rating']['min_confidence']:.1f} 이상)",
           "headers": ["사업군", "시장 반영(SPY 대비)", "Chiip 기대 영향", "갭", "확신도", "규칙 등급", "최종", "최악(불리한 경로 전부)", "최선(유리한 경로 전부)"],
           "rows": [[r["name"], pct(r["market"], unit="%p"), pct(r["expected"]), pct(r["gap"], unit="%p"), f"{r['conf']:.2f}", r["rule"], r["rating"], pct(r["worst"]), pct(r["best"])] for r in rows]}]
+    B.extend(axes_blocks(rows))   # 다섯 축(ADR-056)
     adj = [f"{r['name']}: {r['rule']} → {r['rating']} — {r['why']}" for r in rows if r["rule"] != r["rating"] and r.get("why")]
     if adj:
         B.append({"type": "ul", "items": adj})

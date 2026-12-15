@@ -39,11 +39,17 @@ def phi(z):
     return 0.5 * (1 + math.erf(z / math.sqrt(2)))
 
 
-def outside(start_rev_usd):
-    """같은 규모 구간의 실제 1년 매출 성장률(정렬) — 프로세스 안에서 한 번만 읽는다"""
+def outside(start_rev_usd, start_growth=None):
+    """같은 규모 구간의 실제 1년 매출 성장률(정렬) — 프로세스 안에서 한 번만 읽는다.
+    start_growth(지난 1년 매출 성장)가 있으면 규모 × 출발 성장 칸(ADR-056): 10~100억$ 회사의 다음 해 성장 중앙값은 역성장 출발 +1.2% ·
+    20~30% 출발 +11.4% · 50% 이상 출발 +14.9%로, 규모만 볼 때의 한 값(+5.0%)보다 훨씬 갈린다 — 고성장주의 약세 확률이 무조건 분포로 부풀던 것을 줄인다"""
     import baserates
     if not baserates.BULK.exists():   # 지금 표본(AI 밸류체인 생존 40종목)은 고성장 쪽으로 치우쳐 외부 관점으로 쓰지 않는다 — sec_bulk.py 뒤에 켜진다
         return [], "SEC 전 상장사 표본 없음"
+    if start_growth is not None and cfg().get("by_start_growth", True):
+        xs, cell = baserates.cond_sample(start_rev_usd, start_growth, 1)
+        if xs:
+            return xs, cell
     if "sample" not in _OUT:
         _OUT["sample"] = baserates.windows(1)
     lo, hi, name = baserates.bucket_of(start_rev_usd)
@@ -76,7 +82,7 @@ def _round(p, c):
     return {"bear": round(b, 2), "base": round(1 - b - u, 2), "bull": round(u, 2)}
 
 
-def compute(g, gb, gu, rev0, lo=None, hi=None, n=None, start_rev_usd=None, c=None, out_sample=None):
+def compute(g, gb, gu, rev0, lo=None, hi=None, n=None, start_rev_usd=None, c=None, out_sample=None, start_growth=None):
     """g·gb·gu = 기본·약세·강세 다음 해 매출 성장률, rev0 = 기준 매출, lo·hi = 다음 해 컨센서스 최저·최고 매출, n = 애널리스트 수.
     반환 {bear, base, bull, why, parts}. 순서가 맞지 않으면(약세 < 기본 < 강세가 아니면) None"""
     c = c or cfg()
@@ -86,7 +92,7 @@ def compute(g, gb, gu, rev0, lo=None, hi=None, n=None, start_rev_usd=None, c=Non
     if out_sample is not None:
         xs, bname = sorted(out_sample), "주어진 표본"
     else:
-        xs, bname = outside(start_rev_usd or 0)
+        xs, bname = outside(start_rev_usd or 0, start_growth)
     w = c["outside_weight"] if xs else 0.0
     c1, c2 = (gb + g) / 2, (g + gu) / 2
     F = lambda x: (1 - w) * phi((x - g) / sig) + (w * ecdf(xs, x) if xs else 0.0)
@@ -158,7 +164,7 @@ def apply(co, dp):
     vis, vis_why = visibility(dp)
     w0 = c["outside_weight"]
     c = {**c, "outside_weight": w0 * (1 - c.get("visibility_cut", 0.0) * vis)}   # ADR-054
-    r = compute(g, gb, gu, co.get("rev0"), lo, hi, cons.get("n_analysts"), (co.get("rev0") or 0) * float(co.get("unit_usd") or 1e9), c=c)
+    r = compute(g, gb, gu, co.get("rev0"), lo, hi, cons.get("n_analysts"), (co.get("rev0") or 0) * float(co.get("unit_usd") or 1e9), c=c, start_growth=co.get("start_growth"))
     if r and vis > 0 and c.get("visibility_cut"):
         r["why"] += f" — 외부 관점 비중 {w0:.0%}→{c['outside_weight']:.0%}(다음 해 매출 가시성 {vis:.2f}: {vis_why})"
         r["parts"]["visibility"] = round(vis, 3)

@@ -46,8 +46,62 @@ def bucket_of(start_rev):
     return BUCKETS[-1]
 
 
-def percentile(cagr, start_rev, years=5, min_n=30, sample=None):
-    """(백분위 0~100, 표본 수, 구간 이름, 비고). 같은 규모 구간 표본이 min_n 미만이면 전체 표본으로"""
+# 출발 성장 구간 — 같은 규모라도 출발 성장이 다르면 이후 성장 분포가 다르다(ADR-056, 마스터 지시 2026-12-15 "더 세분화해라").
+# SEC 일괄 표본(8만 행) 5년 CAGR 중앙값: 매출 10억$ 미만은 역성장 출발 +4.5% ~ 50% 이상 출발 +16.2%, 10~100억$는 +3.4% ~ +8.6%,
+# 100~500억$는 +2.3% ~ +5.5%(큰 회사일수록 고성장 지속이 약하다 — Chan·Karceski·Lakonishok 2003과 같은 방향)
+GROWTH_BUCKETS = [(float("-inf"), 0.0, "역성장"), (0.0, 0.10, "0~10%"), (0.10, 0.20, "10~20%"), (0.20, 0.30, "20~30%"),
+                  (0.30, 0.50, "30~50%"), (0.50, float("inf"), "50% 이상")]
+_COND = {}
+
+
+def growth_bucket(g):
+    for lo, hi, name in GROWTH_BUCKETS:
+        if lo <= g < hi:
+            return lo, hi, name
+    return GROWTH_BUCKETS[-1]
+
+
+def windows_cond(years=5):
+    """[(출발 매출(달러), 출발 해 1년 성장률, 이후 years년 CAGR)] — SEC 일괄 표본만(생존 종목 표본은 쓰지 않는다). 프로세스 안에서 한 번만 읽는다"""
+    if years in _COND:
+        return _COND[years]
+    out = []
+    if BULK.exists():
+        import csv
+        series = {}
+        with BULK.open(encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                series.setdefault(r["cik"], {})[int(r["year"])] = float(r["revenue"])
+        for rev in series.values():
+            for y in rev:
+                if y - 1 in rev and y + years in rev and rev[y] > 0 and rev[y - 1] > 0:
+                    out.append((rev[y], rev[y] / rev[y - 1] - 1, (rev[y + years] / rev[y]) ** (1 / years) - 1))
+    _COND[years] = out
+    return out
+
+
+def cond_sample(start_rev, start_growth, years=5, min_n=30):
+    """같은 규모 × 같은 출발 성장 칸의 CAGR(정렬)과 칸 이름. 출발 성장을 모르거나 칸 표본이 min_n 미만이면 (None, 사유) — 호출부가 규모 구간으로 돌아간다"""
+    if start_growth is None or start_rev is None:
+        return None, "출발 성장 모름"
+    sample = windows_cond(years)
+    if not sample:
+        return None, "SEC 일괄 표본 없음"
+    lo, hi, sname = bucket_of(start_rev)
+    glo, ghi, gname = growth_bucket(float(start_growth))
+    xs = sorted(c for r, g, c in sample if lo <= r < hi and glo <= g < ghi)
+    if len(xs) < min_n:
+        return None, f"{sname} × 출발 성장 {gname} 표본 {len(xs)}개(<{min_n})"
+    return xs, f"{sname} × 출발 성장 {gname}"
+
+
+def percentile(cagr, start_rev, years=5, min_n=30, sample=None, start_growth=None):
+    """(백분위 0~100, 표본 수, 구간 이름, 비고). 같은 규모 구간 표본이 min_n 미만이면 전체 표본으로.
+    start_growth(출발 해 1년 매출 성장률)를 주면 규모 × 출발 성장 칸에서 잰다(ADR-056) — 칸 표본이 모자라면 규모 구간"""
+    if start_growth is not None:
+        xs, cell = cond_sample(start_rev, start_growth, years, min_n)
+        if xs:
+            return 100.0 * bisect.bisect_left(xs, cagr) / len(xs), len(xs), cell, BULK_NOTE + " · 규모 × 출발 성장 칸"
     sample = sample if sample is not None else windows(years)
     lo, hi, name = bucket_of(start_rev)
     xs = sorted(c for r, c in sample if lo <= r < hi)

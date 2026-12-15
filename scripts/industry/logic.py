@@ -8,7 +8,8 @@ datapack["logic"]:
   drivers [{pool, ref(풀:회사 id, 선택), name, volume{name, chg, source}, price{name, chg, source}, mix}]        # chg는 소수(+0.10 = +10%)
   expectations [{what, value, source, implied}]                                            # 시장이 이미 가정한 숫자
   scenarios [{case: 약세|기본|강세, p, assume, kpi, value}]                                 # p 합 1, value는 같은 단위 숫자(선택)
-  cycle [{name, now, prior, kind: 선행|동행|후행, read}]
+  cycle [{name, now, prior, kind: 선행|동행|후행, read, signal: +1 좋아짐|0|−1 나빠짐(산업 기준), segment(선택: 사업군 id)}]   # signal은 2026-12-16 datapack부터 필수 — 산업 판단 다섯 축(ADR-056)
+  estimates·revisions·valuation_history 항목도 segment(사업군 id)를 붙이면 그 사업군 판단에만 쓰인다(없으면 리포트 전체 — event_frame.pillars)
   profit_pool [{layer, before, after, why}]
   chain [{step, type: 확정사실|가이던스|추정|채널체크|자체추론|미확인, ref}]
   base_rate {text, source}  (선택)
@@ -89,9 +90,12 @@ def gate(dp, kind, c=None):
             bad.append(f"시나리오 {s.get('case')}: 가정·결과 지표 없음")
     if len(L.get("cycle") or []) < c["cycle_min"][kind]:
         bad.append(f"사이클 지표 {len(L.get('cycle') or [])}개 — {c['cycle_min'][kind]}개 이상")
+    sig_from = str((((yaml.safe_load((ROOT / "config" / "ib_framework.yaml").read_text(encoding="utf-8")) or {}).get("industry_view") or {}).get("signal_from")) or "9999") if (ROOT / "config" / "ib_framework.yaml").exists() else "9999"
     for x in L.get("cycle") or []:
         if x.get("kind") not in ("선행", "동행", "후행") or not x.get("read"):
             bad.append(f"사이클 지표 {x.get('name')}: 선행·동행·후행 구분과 해석 필요")
+        if str(dp.get("date") or "") >= sig_from and str(x.get("signal")) not in ("1", "0", "-1", "+1"):   # 산업 판단 다섯 축의 사이클 축(ADR-056)
+            bad.append(f"사이클 지표 {x.get('name')}: signal(+1 좋아짐·0·−1 나빠짐, 산업 기준) 필요 — 글 '읽기'를 기계가 추측하지 않는다")
     if kind != "event" and not L.get("profit_pool"):
         bad.append("이익 풀 이동(누가 마진을 가져가나) 없음")
     ch = L.get("chain") or []

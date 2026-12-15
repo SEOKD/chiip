@@ -1,5 +1,7 @@
 # Chiip Industry Quarterly — 분기 결산 산업 리포트 절차 (ADR-018, 마스터 결정 2026-11-08)
 
+> **산업 판단 다섯 축(2026-12-15 마스터 지시, ADR-056):** 등급은 기대 갭·추정 vs 컨센서스·추정치 수정 폭·역사적 멀티플 위치·사이클 지표의 가중 점수로 계산된다(`docs/channels/industry.md`). **2026-12-16 datapack부터 `logic.cycle` 항목마다 `signal`(+1 좋아짐·0·−1 나빠짐, 산업 기준)을 쓴다** — 없으면 렌더가 멈춘다. 사업군에만 해당하는 추정·수정·밴드·사이클 항목에는 `segment`(사업군 id)를 붙인다. 역사적 멀티플 밴드는 배수(P/E·EV/EBITDA·P/B)로 쓴다 — 주가 52주 밴드는 밸류 축에 들어가지 않는다.
+
 마스터 결정: ① 산업마다 따로 쓴다 ② 산업별 구성 매출 80% 발표 관문(또는 분기 말 + 55일) ③ 아시아 종목 가이던스·재고 빈칸은 국내 증권사 공개 요약으로 보완 ④ 2026년 3분기 시험판(NAND·스토리지, 2026-11-08 발송).
 운영 규칙: `docs/channels/industry.md`. **Industry Indepth 작업(chiip-industry-weekly, 매일 07:00)이 회차를 연다**(2026-11-08 마스터 지시, 그전엔 Pulse) — `py radar/industry_quarter.py`(status)의 `due`.
 
