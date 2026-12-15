@@ -59,8 +59,8 @@ TYPES = {   # 유형: (계열, 이름, 기본 강도 0~10 — 사전값, 등록�
     "Z1": ("FILL", "명부 순환(탐색)", 1.0),
 }
 INDEPENDENT = ("EVT", "REV", "FLOW", "SPEC", "QNT", "TOP", "ATT")   # 수렴은 서로 다른 계열만 센다(같은 원출처 재인용은 독립이 아니다)
-SUBS = ("delta", "timing", "expectations", "quality", "growth", "edge", "convergence", "sector", "investability", "track")
-SUB_KO = {"delta": "변화", "timing": "시점", "expectations": "기대(반영도)", "quality": "사업의 질", "growth": "성장", "edge": "정보 우위",
+SUBS = ("delta", "timing", "expectations", "trend", "quality", "growth", "edge", "convergence", "sector", "investability", "track")
+SUB_KO = {"delta": "변화", "timing": "시점", "expectations": "가치(반영도)", "trend": "추세", "quality": "사업의 질", "growth": "성장", "edge": "정보 우위",
           "convergence": "수렴", "sector": "섹터 기저율", "investability": "투자 가능성", "track": "원천 적중률"}
 CORE = ("delta", "expectations", "quality", "growth", "investability")   # 핵심 빈칸 — max_missing을 넘으면 점수 상한
 
@@ -69,8 +69,8 @@ DEFAULT = {
     "prefetch": {"from_hour": 6, "budget_s": 120, "ttl_days": 7, "top_k": 80, "calls_per_min": 48},
     "gate": {"mcap_min_usd": 3.0e8, "mcap_min_conv_usd": 1.0e8, "adv_min_usd": 1.0e6, "price_min": 2.0, "dilution_kill_below_usd": 1.0e9,
              "model_mismatch": True},
-    "weights": {"delta": 0.14, "timing": 0.07, "expectations": 0.13, "quality": 0.11, "growth": 0.11, "edge": 0.07, "convergence": 0.10,
-                "sector": 0.10, "investability": 0.07, "track": 0.10},
+    "weights": {"delta": 0.13, "timing": 0.06, "expectations": 0.10, "trend": 0.08, "quality": 0.10, "growth": 0.10, "edge": 0.07, "convergence": 0.10,
+                "sector": 0.10, "investability": 0.06, "track": 0.10},
     "missing_cap": {"max_missing": 2, "cap": 5.9},
     "tiers": {"high": 7.0, "core": 5.0, "high_min_families": 2, "high_min_delta": 6.0, "high_max_penalty": 0.5},
     "slate": {"per_sector_max": 4, "family_max_share": 0.6, "micro_max": 4, "micro_usd": 1.0e9, "explore_slots": 3, "explore_min_samples": 30},
@@ -517,6 +517,10 @@ def feat_from_raw(code, raw, today):
         n = sum((r.get(k) or 0) for k in ("strongBuy", "buy", "hold", "sell", "strongSell"))
         return (((r.get("strongBuy") or 0) + (r.get("buy") or 0)) / n if n else None), n
 
+    def net(r):
+        n = sum((r.get(k) or 0) for k in ("strongBuy", "buy", "hold", "sell", "strongSell"))
+        return ((r.get("strongBuy") or 0) + (r.get("buy") or 0) - (r.get("sell") or 0) - (r.get("strongSell") or 0)) / n if n else None
+
     s0, n0 = share(rec[0]) if rec else (None, None)
     s3 = share(rec[3])[0] if len(rec) > 3 else None
     pc = lambda v: v / 100 if isinstance(v, (int, float)) else None
@@ -527,7 +531,8 @@ def feat_from_raw(code, raw, today):
             "g_rev": pc(m.get("revenueGrowthTTMYoy")), "g_rev_q": pc(m.get("revenueGrowthQuarterlyYoy")), "g_eps": pc(m.get("epsGrowthTTMYoy")),
             "hi52": m.get("52WeekHigh"), "lo52": m.get("52WeekLow"), "r13": pc(m.get("13WeekPriceReturnDaily")), "r26": pc(m.get("26WeekPriceReturnDaily")),
             "beta": m.get("beta"), "de": m.get("totalDebt/totalEquityQuarterly"), "industry": p2.get("finnhubIndustry"),
-            "n_an": n0, "buy_share": s0, "buy_share_3m": s3,
+            "n_an": n0, "buy_share": s0, "buy_share_3m": s3, "rec_net": net(rec[0]) if rec else None, "rec_net_3m": net(rec[3]) if len(rec) > 3 else None,
+            "pfcf": m.get("pfcfShareTTM"),
             "sur": [round(r["surprisePercent"], 1) for r in sur[:4] if isinstance(r.get("surprisePercent"), (int, float))],
             "sur_period": sur[0].get("period") if sur else None}
 
@@ -623,11 +628,15 @@ def red_flags(a, f, c):
         if re.search(rx, text, re.I):
             pen.append((why, pt))
     r13 = f.get("r13")
+    news = any(x["family"] in ("EVT", "REV", "SPEC") for x in a["ideas"])   # 뉴스 뒤 움직임은 표류, 뉴스 없는 급등은 되돌림(Chan 2003·Da 외 2014)
     if isinstance(r13, (int, float)):
         if r13 > 1.0:
-            pen.append(("13주 +100% 넘는 급등(복권형·추격)", 1.5))
+            pen.append(("13주 +100% 넘는 급등(복권형·추격)" + ("" if not news else " — 뉴스 동반"), 1.0 if news else 1.5))
         elif r13 > 0.6:
-            pen.append(("13주 +60% 넘는 급등(추격 위험)", 1.0))
+            pen.append(("13주 +60% 넘는 급등(추격 위험)" + ("" if not news else " — 뉴스 동반"), 0.5 if news else 1.0))
+    st = surprise_streak(f.get("sur"))
+    if st <= -2:
+        pen.append((f"EPS 연속 하회 {-st}분기", 0.5))
     if isinstance(f.get("g_rev"), (int, float)) and isinstance(f.get("opm"), (int, float)) and f["g_rev"] < -0.10 and f["opm"] < 0:
         pen.append(("매출 역성장·영업적자", 1.0))
     if isinstance(f.get("de"), (int, float)) and f["de"] > 3:
@@ -673,16 +682,41 @@ def sub_delta(a, f, today=None):
     parts = [max([x["eff"] * wt[x["family"]] for x in a["ideas"] if x["family"] in wt] or [None], key=lambda v: v or 0)]
     sp = _d(f.get("sur_period"))
     if f.get("sur") and (today is None or sp is None or (today - sp).days <= DRIFT_DAYS):
-        v = lin(f["sur"][0], -10, 2, 25, 9)
-        if sum(1 for s in f["sur"] if s > 0) >= 3:
-            v = min(9.0, v + 1)
+        st = surprise_streak(f["sur"])   # 크기가 아니라 연속성 — 같은 방향이 이어질 때만 표류가 크다(Loh·Warachka 2012)
+        v = (6.0 + (min(st, 4) - 2) + min(1.0, max(0.0, f["sur"][0]) / 20)) if st >= 2 else 4.5 if st == 1 else 1.5 if st <= -2 else 3.0
         if not any(x["type"] == "E1" for x in a["ideas"]):
             v *= 0.8
         parts.append(v)
-    if f.get("buy_share") is not None and f.get("buy_share_3m") is not None and (f.get("n_an") or 0) >= 3:
-        parts.append(lin((f["buy_share"] - f["buy_share_3m"]) * 100, -15, 2, 15, 9))
+    rc = rec_change(f)
+    if rc is not None:   # 의견 수준이 아니라 변화(Jegadeesh 외 2004) — 순매수 비중 3개월 변화
+        parts.append(lin(rc * 100, -15, 2, 15, 9))
     parts = [p for p in parts if p is not None]
     return round(max(parts), 2) if parts else None
+
+
+def surprise_streak(sur):
+    """최근부터 같은 부호가 몇 분기 이어졌나(양수 +n, 음수 −n, 0·없음 0)"""
+    if not sur or not isinstance(sur[0], (int, float)) or sur[0] == 0:
+        return 0
+    sign = 1 if sur[0] > 0 else -1
+    n = 0
+    for x in sur:
+        if isinstance(x, (int, float)) and x * sign > 0:
+            n += 1
+        else:
+            break
+    return n * sign
+
+
+def rec_change(f):
+    """순매수 의견 비중(강력 매수+매수−매도−강력 매도)/전체의 3개월 변화. 옛 캐시는 매수 비중 변화로. 애널리스트 3명 미만이면 None"""
+    if (f.get("n_an") or 0) < 3:
+        return None
+    if f.get("rec_net") is not None and f.get("rec_net_3m") is not None:
+        return f["rec_net"] - f["rec_net_3m"]
+    if f.get("buy_share") is not None and f.get("buy_share_3m") is not None:
+        return f["buy_share"] - f["buy_share_3m"]
+    return None
 
 
 def sub_timing(a, today):
@@ -699,20 +733,40 @@ def sub_timing(a, today):
 
 
 def sub_expect(f, med_fpe):
-    """무엇이 반영됐나 — 낮을수록 많이 반영(성장 대비 배수가 비싸고 고점 근처). 성장 대비 배수·섹터 대비 배수·52주 고점 대비 재설정"""
+    """가치(무엇이 반영됐나) — 높을수록 덜 반영. 섹터 대비 Fwd P/E(1), FCF 수익률(1), Fwd PEG(0.5 — 장기 성장 추정은 수익과 연결이 가장 약하다,
+    Bradshaw 2004), Fwd P/E가 없으면 EV/매출 ÷ 매출 성장(1). 2026-12-15 조사 반영: 52주 고점 대비 하락은 여기서 빼고 '추세'로(고점 근접이 가점)"""
     parts = []
-    if isinstance(f.get("fpeg"), (int, float)) and f["fpeg"] > 0:
-        parts.append(lin(f["fpeg"], 0.5, 9, 3.0, 2))
     if isinstance(f.get("fpe"), (int, float)) and f["fpe"] > 0 and med_fpe:
-        parts.append(lin(f["fpe"] / med_fpe, 0.6, 9, 1.6, 2))
+        parts.append((lin(f["fpe"] / med_fpe, 0.6, 9, 1.6, 2), 1.0))
     elif isinstance(f.get("ev_rev"), (int, float)) and isinstance(f.get("g_rev"), (int, float)) and f["ev_rev"] > 0:
-        parts.append(lin(f["ev_rev"] / max(f["g_rev"] * 100, 5.0), 0.05, 9, 0.5, 2))
-    hi, px = f.get("hi52"), f.get("price")
+        parts.append((lin(f["ev_rev"] / max(f["g_rev"] * 100, 5.0), 0.05, 9, 0.5, 2), 1.0))
+    if isinstance(f.get("pfcf"), (int, float)) and f["pfcf"] > 0:
+        parts.append((lin(1.0 / f["pfcf"], 0.0, 3, 0.08, 9), 1.0))
+    if isinstance(f.get("fpeg"), (int, float)) and f["fpeg"] > 0:
+        parts.append((lin(f["fpeg"], 0.5, 9, 3.0, 2), 0.5))
+    if not parts:
+        return None
+    return round(sum(v * w for v, w in parts) / sum(w for _, w in parts), 2)
+
+
+def sub_trend(f, market=None):
+    """추세 — 52주 고점 근접(George·Hwang 2004: 고점 근접이 이후 수익을 예측, 장기 반전 없음) + 26주 수익.
+    13주가 26주의 25~75%면 꾸준한 상승 +0.5(정보가 조금씩 들어온 모멘텀이 지속, Da·Gurun·Warachka 2014 — 구간은 Chiip 가정).
+    일본은 모멘텀이 약해 5점 쪽으로 절반(Asness·Moskowitz·Pedersen 2013)"""
+    hi, px, r26, r13 = f.get("hi52"), f.get("price"), f.get("r26"), f.get("r13")
+    parts = []
     if isinstance(hi, (int, float)) and isinstance(px, (int, float)) and hi > 0:
-        dd = 1 - px / hi
-        parts.append(6.0 if dd > 0.7 else lin(dd, 0.03, 4, 0.45, 9))   # 70% 넘게 빠지면 재설정이 아니라 부실 의심 — 중립
+        parts.append(lin(px / hi, 0.5, 2, 1.0, 9))
+    if isinstance(r26, (int, float)):
+        parts.append(lin(r26, -0.30, 2, 0.40, 9))
     v = _mean(parts)
-    return round(v, 2) if v is not None else None
+    if v is None:
+        return None
+    if isinstance(r13, (int, float)) and isinstance(r26, (int, float)) and r26 > 0.10 and 0.25 <= r13 / r26 <= 0.75:
+        v += 0.5
+    if market == "jp":
+        v = 5.0 + (v - 5.0) * 0.5
+    return round(max(0.0, min(10.0, v)), 2)
 
 
 def sub_quality(f):
@@ -904,16 +958,18 @@ def score_one(a, today, c=None, pri=None, cov=None, seed=None):
     p0 = float(c["prior"]["p0"])
     f = features(a, today)
     fams = sorted({x["family"] for x in a["ideas"] if x["family"] in INDEPENDENT and x["eff"] >= 3.0})
-    # 데이터로 드러나는 '추천 분포 상향'(R2) — 소싱 단계에서 안 보이던 아이디어
-    if f.get("buy_share") is not None and f.get("buy_share_3m") is not None and (f.get("n_an") or 0) >= 3 and f["buy_share"] - f["buy_share_3m"] >= 0.10:
-        a["ideas"].append({**_idea(a["id"], a["name"], "R2", 6.0, today, f"매수 의견 비중 {f['buy_share_3m']:.0%} → {f['buy_share']:.0%}(3개월)"), "eff": 6.0})
+    # 데이터로 드러나는 '추천 분포 상향'(R2) — 소싱 단계에서 안 보이던 아이디어(순매수 비중 3개월 +10%p 이상)
+    rc = rec_change(f)
+    if rc is not None and rc >= 0.10:
+        a["ideas"].append({**_idea(a["id"], a["name"], "R2", 6.0, today, f"순매수 의견 비중 3개월 {rc * 100:+.0f}%p(애널리스트 {f.get('n_an')}명)"), "eff": 6.0})
         fams = sorted(set(fams) | {"REV"})
+    mkt = dn.market(a["id"])
     sec = sector_key(a["id"], f)
     tier = dn.tier(a["id"], cov, seed, today)
     medmap, medall = _med_fpe(today)
     types = sorted({x["type"] for x in a["ideas"]})
     subs = {"delta": sub_delta(a, f, today), "timing": sub_timing(a, today), "expectations": sub_expect(f, medmap.get(sec) or medall),
-            "quality": sub_quality(f), "growth": sub_growth(f), "edge": sub_edge(tier, f), "convergence": sub_convergence(fams),
+            "trend": sub_trend(f, mkt), "quality": sub_quality(f), "growth": sub_growth(f), "edge": sub_edge(tier, f), "convergence": sub_convergence(fams),
             "sector": sub_sector(sec, pri), "investability": sub_investability(f), "track": sub_track(types, pri, p0)}
     w = c["weights"]
     avail = {k: v for k, v in subs.items() if v is not None and float(w.get(k, 0)) > 0}
@@ -939,10 +995,34 @@ def score_one(a, today, c=None, pri=None, cov=None, seed=None):
         conv = "X"
     best = max(a["ideas"], key=lambda x: (x["family"] not in ("CAL", "FILL"), x["eff"]))
     events = sorted({cat for x in a["ideas"] if x["family"] in ("EVT", "ATT") for cat in dn.event_cat(x.get("why", "") + " " + x.get("text", ""))})
-    return {"id": a["id"], "name": a["name"], "market": dn.market(a["id"]), "tier": tier, "conv": conv, "composite": comp, "score": comp,
+    return {"id": a["id"], "name": a["name"], "market": mkt, "tier": tier, "conv": conv, "composite": comp, "score": comp,
+            "archetypes": archetypes(a["ideas"], f, subs),
             "p_alpha5": p, "subs": subs, "penalties": pen, "kills": kills, "missing": missing, "families": fams, "types": types,
             "lead_family": best["family"], "best": best, "sector": sec, "ai": is_ai(sec), "feat": f, "why": best["why"], "events": events,
             "ideas": a["ideas"]}
+
+
+def archetypes(ideas, f, subs):
+    """투자 논리 유형 표지(모건스탠리 테마 태그를 옮김 — 역발상·점유율·구조적 성장·자구 노력·특수 상황 등). 점수에는 안 쓰고 카드에만 단다"""
+    tys = {x["type"] for x in ideas}
+    out = []
+    if "E1" in tys or surprise_streak(f.get("sur")) >= 2:
+        out.append("실적 모멘텀")
+    if isinstance(f.get("g_rev"), (int, float)) and f["g_rev"] >= 0.20 and isinstance(f.get("gm"), (int, float)) and f["gm"] >= 0.40:
+        out.append("구조적 성장")
+    if isinstance(f.get("opm"), (int, float)) and f["opm"] >= 0.20 and isinstance(f.get("g_rev"), (int, float)) and f["g_rev"] >= 0.10:
+        out.append("점유율·가격 결정력")
+    if (subs.get("expectations") or 0) >= 7 and subs.get("trend") is not None and subs["trend"] <= 4:
+        out.append("역발상")
+    if tys & {"F1", "F2", "E5"}:
+        out.append("자구 노력·내부자")
+    if tys & {"S1", "E2"}:
+        out.append("특수 상황")
+    if tys & {"T1"}:
+        out.append("리드어크로스")
+    if not out and tys <= {"A1", "A2", "Z1", "C1"}:
+        out.append("관심·탐색")
+    return out
 
 
 RANK = {"H": 0, "C": 1, "X": 2}
@@ -1069,9 +1149,11 @@ def card_text(r, today):
     f, b = r["feat"], r["best"]
     changed = [b["why"]]
     if f.get("sur"):
-        changed.append(f"EPS 서프라이즈 {f['sur'][0]:+.1f}%(최근 {len(f['sur'])}분기 중 상회 {sum(1 for s in f['sur'] if s > 0)}회)")
-    if f.get("buy_share") is not None and f.get("buy_share_3m") is not None and (f.get("n_an") or 0) >= 3:
-        changed.append(f"매수 의견 비중 {f['buy_share_3m']:.0%} → {f['buy_share']:.0%}(애널리스트 {f['n_an']}명)")
+        st = surprise_streak(f["sur"])
+        changed.append(f"EPS 서프라이즈 {f['sur'][0]:+.1f}%(" + (f"{abs(st)}분기 연속 {'상회' if st > 0 else '하회'}" if abs(st) >= 2 else "연속 아님") + ")")
+    rc = rec_change(f)
+    if rc is not None:
+        changed.append(f"순매수 의견 비중 3개월 {rc * 100:+.0f}%p(애널리스트 {f['n_an']}명)")
     ages = [(today - _d(x["date"])).days for x in r["ideas"] if x["family"] not in ("CAL", "FILL") and _d(x.get("date"))]
     now = [f"단서 {min(ages)}일 전" if ages else "명부 순환(탐색)"]
     cal = sorted(_d(x["date"]) for x in r["ideas"] if x["family"] == "CAL" and _d(x.get("date")))
@@ -1082,12 +1164,17 @@ def card_text(r, today):
         medmap, medall = _med_fpe(today)
         med = medmap.get(r["sector"]) or medall
         priced.append(f"Fwd P/E {f['fpe']:.1f}" + (f"(비교 중앙 {med:.1f})" if med else ""))
+    if isinstance(f.get("pfcf"), (int, float)) and f["pfcf"] > 0:
+        priced.append(f"FCF 수익률 {1 / f['pfcf']:.1%}")
     if isinstance(f.get("hi52"), (int, float)) and isinstance(f.get("price"), (int, float)) and f["hi52"] > 0:
         priced.append(f"52주 고점 대비 {f['price'] / f['hi52'] - 1:+.0%}")
+    if isinstance(f.get("r26"), (int, float)):
+        priced.append(f"26주 {f['r26']:+.0%}")
     if isinstance(f.get("r13"), (int, float)):
         priced.append(f"13주 {f['r13']:+.0%}")
     risk = [w for w, _ in r["penalties"]] or ["적신호 없음"]
-    return {"changed": " · ".join(changed), "why_now": " · ".join(now), "priced_in": " · ".join(priced) or "미확인(자료 없음)", "risk": ", ".join(risk)}
+    return {"changed": " · ".join(changed), "why_now": " · ".join(now), "priced_in": " · ".join(priced) or "미확인(자료 없음)", "risk": ", ".join(risk),
+            "thesis": "·".join(r.get("archetypes") or []) or "미분류"}
 
 
 def record(today, picks=None, rejects=None):
@@ -1112,12 +1199,12 @@ def record(today, picks=None, rejects=None):
          f"- 깔때기: 소싱 {fn.get('sourced')}종목 → 관문·적신호 탈락 {fn.get('killed')} → 통과 {fn.get('passed')}(등급 {fn.get('tiers')}) → 선정 {fn.get('picked')}",
          f"- 선정 등급 {fn.get('picked_tiers')} · 자리 {fn.get('slots')} · 시장 {fn.get('markets')} · AI 밸류체인 비중 {fn.get('ai_share')}",
          "- 등급: H 확신 · C 표준 · X 탐색. P(알파≥5.0)는 미보정 사전 확률(성적표가 보정). 점수는 발굴 순서용 판단 보조이며 매수 권유가 아님.", "",
-         "| # | 종목 | 시장 | 등급 | 점수 | P(α≥5) | 계열 | 무엇이 바뀌었나 | 왜 지금 | 무엇이 반영됐나 | 위험 |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+         "| # | 종목 | 시장 | 등급 | 점수 | P(α≥5) | 계열 | 논리 유형 | 무엇이 바뀌었나 | 왜 지금 | 무엇이 반영됐나 | 위험 |", "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for k, r in enumerate(picks, 1):
         t = card_text(r, today)
         L.append(f"| {k} | {r['name']} ({r['id']}) | {r['market']} | {r['conv']} | {r['composite']} | {r['p_alpha5']:.0%} | "
-                 f"{'·'.join(FAMILIES.get(x, x) for x in r['families']) or FAMILIES.get(r['lead_family'])} | {t['changed'][:110]} | {t['why_now']} | {t['priced_in']} | {t['risk']} |")
-    L += ["", "## 심사표(10항목, 0~10)", "", "| 종목 | " + " | ".join(SUB_KO[k] for k in SUBS) + " | 감점 |", "|---|" + "---|" * (len(SUBS) + 1)]
+                 f"{'·'.join(FAMILIES.get(x, x) for x in r['families']) or FAMILIES.get(r['lead_family'])} | {t['thesis']} | {t['changed'][:110]} | {t['why_now']} | {t['priced_in']} | {t['risk']} |")
+    L += ["", f"## 심사표({len(SUBS)}항목, 0~10)", "", "| 종목 | " + " | ".join(SUB_KO[k] for k in SUBS) + " | 감점 |", "|---|" + "---|" * (len(SUBS) + 1)]
     for r in picks:
         L.append(f"| {r['name']} | " + " | ".join("—" if r["subs"].get(k) is None else f"{r['subs'][k]:.1f}" for k in SUBS)
                  + f" | {sum(p for _, p in r['penalties']):.1f} |")

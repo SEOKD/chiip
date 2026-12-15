@@ -79,6 +79,11 @@ class TFlagsGates(unittest.TestCase):
         self.assertIn("100%", names)
         self.assertIn("역성장", names)
         self.assertIn("베타", names)
+        # 뉴스 없는 급등은 무겁게(되돌림), 뉴스 동반은 가볍게(표류)
+        q = _cand("us-q", [("Q1", 5.5, TODAY, "screen")])
+        pq = dict(F.red_flags(q, {"r13": 1.2}, _cfg())[1])
+        pe = dict(F.red_flags(a, {"r13": 1.2}, _cfg())[1])
+        self.assertGreater(max(pq.values()), max(pe.values()))
 
     def test_gates(self):
         c = _cfg()
@@ -96,9 +101,13 @@ class TFlagsGates(unittest.TestCase):
 
 class TScorecard(unittest.TestCase):
     def test_subscores(self):
-        self.assertGreater(F.sub_expect({"fpeg": 0.6, "hi52": 100, "price": 58}, None), 8.0)    # 싸고 많이 빠짐 = 덜 반영
-        self.assertLess(F.sub_expect({"fpeg": 3.0, "hi52": 100, "price": 99}, None), 3.5)       # 비싸고 고점 = 많이 반영
-        self.assertEqual(F.sub_expect({"hi52": 100, "price": 20}, None), 6.0)                   # 80% 하락은 부실 의심 — 중립
+        self.assertGreater(F.sub_expect({"fpe": 12, "pfcf": 12.5, "fpeg": 0.6}, 20.0), 8.0)      # 섹터보다 싸고 FCF 8% = 덜 반영
+        self.assertLess(F.sub_expect({"fpe": 40, "pfcf": 80, "fpeg": 3.0}, 20.0), 3.5)            # 섹터 두 배·FCF 1% = 많이 반영
+        self.assertIsNone(F.sub_expect({"hi52": 100, "price": 20}, None))                          # 52주 위치는 가치가 아니라 추세(2026-12-15 조사 반영)
+        # 추세 — 52주 고점 근접이 가점(George·Hwang 2004), 꾸준한 상승 +0.5, 일본은 절반
+        self.assertGreater(F.sub_trend({"hi52": 100, "price": 95, "r26": 0.3, "r13": 0.12}), F.sub_trend({"hi52": 100, "price": 55, "r26": -0.2}))
+        self.assertEqual(F.sub_trend({"hi52": 100, "price": 95, "r26": 0.3, "r13": 0.12}) - F.sub_trend({"hi52": 100, "price": 95, "r26": 0.3, "r13": 0.29}), 0.5)
+        self.assertLess(abs(F.sub_trend({"hi52": 100, "price": 100, "r26": 0.4}, "jp") - 5.0), abs(F.sub_trend({"hi52": 100, "price": 100, "r26": 0.4}) - 5.0))
         self.assertGreater(F.sub_quality({"opm": 0.25, "gm": 0.6, "roe": 0.25}), 9.5)
         self.assertGreater(F.sub_growth({"g_rev": 0.3, "g_rev_q": 0.45}), F.sub_growth({"g_rev": 0.3, "g_rev_q": 0.1}))   # 가속 가점
         self.assertEqual(F.sub_edge("A", {"n_an": 5}), 10.0)
@@ -113,6 +122,18 @@ class TScorecard(unittest.TestCase):
         self.assertGreater(d1, d0)
         d2 = F.sub_delta(a, {"n_an": 10, "buy_share": 0.8, "buy_share_3m": 0.6})
         self.assertGreater(d2, d0)
+        d3 = F.sub_delta(a, {"n_an": 10, "rec_net": 0.7, "rec_net_3m": 0.4, "buy_share": 0.5, "buy_share_3m": 0.5})
+        self.assertGreater(d3, d0)                                              # 순매수 비중 변화가 있으면 그것을 쓴다
+
+    def test_surprise_streak_not_size(self):
+        """같은 방향이 이어질 때만 표류가 크다(Loh·Warachka 2012) — 큰 서프라이즈라도 연속을 깨면 낮다"""
+        self.assertEqual(F.surprise_streak([12.0, 8.0, -3.0]), 2)
+        self.assertEqual(F.surprise_streak([-5.0, -2.0, 4.0]), -2)
+        self.assertEqual(F.surprise_streak([30.0, -8.0, -5.0]), 1)
+        e1 = _cand("us-x", [("E1", 3.0, TODAY, "실적")])
+        self.assertGreater(F.sub_delta(e1, {"sur": [6.0, 5.0, 4.0]}), F.sub_delta(e1, {"sur": [40.0, -8.0, -5.0]}))
+        _k, pen = F.red_flags(e1, {"sur": [-6.0, -3.0, 2.0]}, _cfg())
+        self.assertTrue(any("연속 하회" in w for w, _ in pen))
 
     def _score(self, a, feat, tier="A", sec="semicap", pri=None):
         pri = pri or {"types": {}, "sectors": {"semicap": {"n": 34, "hit": 16, "p": 0.45}}, "p_all": 0.14}
@@ -122,13 +143,16 @@ class TScorecard(unittest.TestCase):
             return F.score_one(a, TODAY, _cfg(), pri, {}, {})
 
     def test_high_tier_and_missing_cap(self):
-        feat = {"mcap_usd": 8e9, "adv_usd": 6e7, "price": 60, "hi52": 100, "fpe": 14, "fpeg": 0.6, "opm": 0.22, "gm": 0.55, "roe": 0.22,
-                "g_rev": 0.35, "g_rev_q": 0.45, "g_eps": 0.4, "n_an": 12, "sur": [15.0, 9.0, 6.0, 4.0], "r13": -0.1}
+        feat = {"mcap_usd": 8e9, "adv_usd": 6e7, "price": 88, "hi52": 100, "fpe": 14, "fpeg": 0.6, "pfcf": 18, "opm": 0.22, "gm": 0.55, "roe": 0.22,
+                "g_rev": 0.35, "g_rev_q": 0.45, "g_eps": 0.4, "n_an": 12, "sur": [15.0, 9.0, 6.0, 4.0], "r13": 0.1, "r26": 0.25}
         a = _cand("us-x", [("E1", 7.0, TODAY, "Pulse P1 실적"), ("F1", 7.0, TODAY, "단서 insider")])
         r = self._score(a, feat)
         self.assertEqual(r["conv"], "H", r)
         self.assertGreaterEqual(r["composite"], 7.0)
         self.assertGreater(r["p_alpha5"], 0.3)
+        self.assertIn("실적 모멘텀", r["archetypes"])
+        self.assertIn("구조적 성장", r["archetypes"])
+        self.assertIsNotNone(r["subs"]["trend"])
         b = _cand("us-y", [("E1", 7.0, TODAY, "Pulse P1 실적"), ("F1", 7.0, TODAY, "단서 insider")])
         r2 = self._score(b, {})   # 자료 없음 — 핵심 빈칸 5개 > 2 → 상한 5.9, H 불가
         self.assertLessEqual(r2["composite"], 5.9)

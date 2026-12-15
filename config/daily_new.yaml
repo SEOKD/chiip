@@ -36,7 +36,7 @@ funnel:
     price_min: 2.0           # 주가 하한(달러)
     dilution_kill_below_usd: 1.0e+9   # 8-K 3.02 미등록 증권 발행 — 이 시가총액 밑이면 탈락, 위면 감점(인수 대가 주식·전환사채일 수 있음 — 12/15 Expro)
     model_mismatch: true     # 스팩·리츠·은행 지주·우선주·신탁 제외(Fwd 이익 배수·어닝콜 기준 밖) — 사건 종목에도 적용
-  weights: {delta: 0.14, timing: 0.07, expectations: 0.13, quality: 0.11, growth: 0.11, edge: 0.07, convergence: 0.10, sector: 0.10, investability: 0.07, track: 0.10}
+  weights: {delta: 0.13, timing: 0.06, expectations: 0.10, trend: 0.08, quality: 0.10, growth: 0.10, edge: 0.07, convergence: 0.10, sector: 0.10, investability: 0.06, track: 0.10}   # 가치(expectations)·추세(trend) 분리 — IB 정량 스크린의 가치+모멘텀 같은 비중(Citi Radar), 둘은 상관 −0.6(Asness 외 2013)
   missing_cap: {max_missing: 2, cap: 5.9}   # 핵심 5항목(변화·기대·질·성장·투자 가능성) 빈칸이 2개를 넘으면 점수 상한
   tiers: {high: 7.0, core: 5.0, high_min_families: 2, high_min_delta: 6.0, high_max_penalty: 0.5}
   slate: {per_sector_max: 4, family_max_share: 0.6, micro_max: 4, micro_usd: 1.0e+9, explore_slots: 3, explore_min_samples: 30}
