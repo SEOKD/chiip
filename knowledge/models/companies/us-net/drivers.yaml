@@ -1,0 +1,115 @@
+auto: true
+id: us-net
+name: Cloudflare, Inc.
+ticker: NET
+unit: B$
+unit_usd: 1000000000.0
+industry: software_internet
+region_mix:
+  US: 0.52
+  EU: 0.26
+  JP: 0.14
+  KR: 0.08
+tax: 0.21
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-16'
+  price: 343.54
+  shares: 0.373879
+  net_debt: -0.4212
+  source: 가격 = 12/15 종가. 주식 = 3Q26 10-Q 자본변동표 9/30 Class A 324.942M + Class B 33.298M
+    = 358.24M주. 현금 = 현금·현금성자산 $1.9695B + 매도가능증권 $3.1592B(제한 현금 제외). 차입 = 전환사채 장부가
+    $4.4419B + 운용리스 부채 $0.2656B https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm
+rev0: 2.9935
+ic0: 1.0436
+scenarios:
+  base:
+    prob: 0.35
+    growth:
+      start: 0.4531
+      end: 0.035
+      decay: 0.636
+    margin:
+      m0: -0.0425
+      target: 0.0329
+      year_target: 3
+      lr: 0.24
+      lam: 0.35
+      anchors:
+      - 0.0054
+      - 0.0329
+    s2c: 2.619
+  bull:
+    prob: 0.15
+    growth:
+      start: 0.6536
+      end: 0.04
+      decay: 0.686
+    margin:
+      m0: -0.0425
+      target: 0.0706
+      year_target: 3
+      lr: 0.24
+      lam: 0.25
+      anchors:
+      - 0.0054
+      - 0.0329
+    s2c: 3.012
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.2938
+      end: 0.030000000000000002
+      decay: 0.536
+    margin:
+      m0: -0.0425
+      target: -0.0048
+      year_target: 3
+      lr: 0.24
+      lam: 0.5
+      anchors:
+      - 0.0054
+      - 0.0329
+    s2c: 2.226
+mc:
+  sigma_growth: 0.0899
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [2.993, 2.994] (12/14 8-K EX-99.1: FY26 매출 $2.993~2.994B(11/5
+    $2.963~2.964B), 비GAAP 영업이익 $492~493M·EPS $1.41, 4Q26 매출 $875~876M·영업이익 $186~187M·EPS
+    $0.49 https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm)'
+  growth: 컨센서스 1년차 45.3%, 2년차 30.1%
+  margin: 1~2년차 컨센서스 0.5%, 3.3% 고정 → 목표 3%(3년차, 덮어쓰기) → 장기 수렴 24%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 2.619
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 29.4%~65.4%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.35, ''bull'': 0.15} — 다음 해 매출 성장 분포로 계산
+    — 약세 +37.3% 아래·강세 +55.3% 위 확률. 내부 관점(컨센서스 +45.3%, σ 13.7%: 범위 36.0% ÷ d2(32) ×
+    1.5) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: 규칙의 장기 이익률 대신 회사 장기 목표(비GAAP 영업이익률 20% 이상)와 FY28 컨센서스 24%에서 SBC(매출의 약
+    21%) 축소를 반영해 GAAP 기준 장기 수렴을 24%로 둔다(가정)
+  shares: '완전 희석 = 기본 0.35824(2026-09-30) + 옵션·RSU·워런트·전환 0.0156 — 3Q26 10-Q 반희석 제외
+    주식(9/30): 옵션 4.320M, RSU·PSU 8.987M, ESPP 0 · 전환사채 판정: 2030 전환사채(0%) 내가격·순주식 결제
+    — 초과분 0.0023 주식 · 2031 전환사채(0%) 외가격(전환가 496.94 > 가격 343.54) — 차입'
+notes:
+- 자동 생성(build_drivers) 2026-12-16 — 데이터 묶음 2026-12-16
+- '어닝콜 위험: 매출총이익률 72.4%로 1년 새 −290bp(유료 대비 무료 트래픽 원가 배분·개발자 플랫폼 믹스)'
+- '어닝콜 위험: CPU 연산 계약 설비투자 약 $2.3B(4Q26 절반) — 인도 지연 시 요금 할인·해지권'
+- '어닝콜 위험: 특정 경쟁사로 지배권이 바뀌면 고객이 계약을 위약금 없이 끝낼 수 있다(8-K)'
+evidence:
+- title: 3Q26 10-Q(2026-11-05)
+  url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000061/cloud-20260930.htm
+- title: FY2025 10-K(2026-02-26)
+  url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm
+- title: 8-K CPU 연산 인프라 계약(2026-12-14)
+  url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm
+- title: 보도자료 $8.6B 계약·가이던스 상향(8-K EX-99.1)
+  url: https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm
+- title: 2026 위임장(DEF 14A)
+  url: https://www.sec.gov/Archives/edgar/data/1477333/000119312526263809/d160227ddef14a.htm
+- title: Cloudflare IR
+  url: https://cloudflare.net
+- title: '애널리스트 추정·의견: Data provided by Zacks Investment Research, Inc.'
+  url: https://www.zacksdata.com
