@@ -1,0 +1,3144 @@
+{
+ "id": "us-mksi",
+ "name": "MKS",
+ "ticker": "MKSI",
+ "as_of": "2026-12-15",
+ "unit": "B$",
+ "industry": "semicap",
+ "region_mix": {
+  "US": 0.19,
+  "CN": 0.81
+ },
+ "tax": 0.17,
+ "profile": {
+  "price": 195.06,
+  "shares_basic": 0.067620475,
+  "shares_date": "2026-10-27",
+  "cash": 0.676,
+  "debt": 4.015,
+  "source": "가격 = 12/14 종가 $195.06(일봉). 주식 = 3Q26 10-Q 표지 2026-10-27 67,620,475주. 현금 = 9/30 현금·현금성 $676M(실적 보도자료). 차입 = 기간대출 $2.38B + 2030 전환사채 $1.40B + 리스 약 $238M = $4.02B(9/30, 10-Q)"
+ },
+ "dilution": {
+  "rsu": 0.0009,
+  "options": 0.0,
+  "warrants": 0.0,
+  "converts_shares": 0.0,
+  "potential_total": 0.0009,
+  "date": "2026-10-27",
+  "converts": [
+   {
+    "name": "1.25% 전환사채 2030",
+    "principal": 1.4,
+    "conv_price": 154.32,
+    "settlement": "net_share",
+    "in_debt": true
+   }
+  ],
+  "source": "3Q26 10-Q: 희석 가중 주식 72.5M − 기본 67.7M = 4.8M주(전환사채 순주식 결제분 포함). RSU 잔량 약 0.9M주(추정). 전환사채 $1.4B, 전환가 $154.32 — 원금은 현금, 초과분은 주식으로 결제(순주식). 주가가 전환가를 웃돌아 초과분이 희석된다(헤지·캡드콜 효과는 미반영)"
+ },
+ "financials": {
+  "rev_ttm": 4.772,
+  "ebit_ttm": 0.869,
+  "invested_capital": 6.625,
+  "capex_ttm": 0.178,
+  "da_ttm": 0.344,
+  "sbc_ttm": 0.058,
+  "rev_growth_ttm": 0.2456,
+  "basis": "GAAP",
+  "acq_ttm": 0.0,
+  "rnd_ttm": 0.314,
+  "note": "TTM = 4Q25~3Q26(SEC 공시). 매출 1,033+1,078+1,248+1,413 = $4.77B. GAAP 영업이익 143+149+251+326 = $869M(무형자산 상각 연 약 $250M 포함). 설비투자 $178M, 감가상각·상각 $344M, SBC $58M, 연구개발 $314M. 투하자본 = 자기자본 3,286 + 차입 3,777 + 리스 238 − 현금 676 = $6.63B(9/30)"
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 5.2345,
+   "FY2027": 6.4481
+  },
+  "rev_low": {
+   "FY2027": 6.226
+  },
+  "rev_high": {
+   "FY2027": 6.7677
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "ebit_margin": {
+   "FY2026": 0.215,
+   "FY2027": 0.262
+  },
+  "ebit_margin_note": "GAAP 영업이익률. FY26 = 1~3Q 실적 $726M + 4Q 가이던스 $420M ÷ $5.23B ≈ 21.9%에서 상각·일회성 여유를 둔 21.5%. FY27 = 조정 EPS $19.81에서 역산한 GAAP 영업이익(무형 상각 연 $250M 차감, 계산·추정)",
+  "n_analysts": 14,
+  "eps": {
+   "FY2026": 14.83,
+   "FY2027": 19.81
+  },
+  "eps_year": {
+   "FY2026": [
+    14.83,
+    14.33,
+    15.05
+   ],
+   "FY2027": [
+    19.81,
+    18.0,
+    21.3
+   ]
+  },
+  "revisions_90d": {
+   "eps_fy2026": 0.1292,
+   "eps_fy2027": 0.1319
+  },
+  "quarters_est": {
+   "2026Q4": 1.4957,
+   "2027Q1": 1.5135,
+   "2027Q2": 1.58,
+   "2027Q3": 1.64,
+   "2027Q4": 1.7146
+  },
+  "quarters_act": {
+   "2025-12": 1.033,
+   "2026-03": 1.078,
+   "2026-06": 1.248,
+   "2026-09": 1.413
+  },
+  "eps_quarters_est": {
+   "2026Q4": 5.06,
+   "2027Q1": 4.49,
+   "2027Q2": 4.85,
+   "2027Q3": 5.1,
+   "2027Q4": 5.37
+  },
+  "ratings": {
+   "strong_buy": 0,
+   "buy": 15,
+   "hold": 1,
+   "sell": 1,
+   "strong_sell": 0,
+   "as_of": "2026-12-15",
+   "source": "yfinance",
+   "target_mean": 333.43,
+   "target_high": 499,
+   "target_low": 195
+  },
+  "target_mean": 333.43,
+  "target_low": 195.0,
+  "target_high": 499.0,
+  "surprise": [
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 1413.0,
+    "est": 1363.8,
+    "basis": "gaap",
+    "earnings_date": "2026-11-04",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 4.18,
+    "est": 3.6346,
+    "basis": "non_gaap",
+    "earnings_date": "2026-11-04",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 1248.0,
+    "est": 1195.04,
+    "basis": "gaap",
+    "earnings_date": "2026-08-05",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 3.3,
+    "est": 2.9062,
+    "basis": "non_gaap",
+    "earnings_date": "2026-08-05",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 1078.0,
+    "est": 1045.56,
+    "basis": "gaap",
+    "earnings_date": "2026-05-06",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 2.3,
+    "est": 2.0437,
+    "basis": "non_gaap",
+    "earnings_date": "2026-05-06",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 1033.0,
+    "est": 1021.68,
+    "basis": "gaap",
+    "earnings_date": "2026-02-17",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 2.47,
+    "est": 2.4559,
+    "basis": "non_gaap",
+    "earnings_date": "2026-02-17",
+    "est_src": "yfinance"
+   }
+  ],
+  "revisions": {
+   "from_date": "2026-09-16",
+   "to_date": "2026-12-15",
+   "from_label": "90일 전",
+   "source": "AlphaVantage 평균 추정",
+   "rows": [
+    {
+     "period": "4Q26",
+     "metric": "EPS",
+     "from": 3.9132,
+     "to": 5.0623
+    },
+    {
+     "period": "FY2026",
+     "metric": "EPS",
+     "from": 13.1341,
+     "to": 14.8308
+    },
+    {
+     "period": "FY2027",
+     "metric": "EPS",
+     "from": 17.5036,
+     "to": 19.8128
+    }
+   ]
+  },
+  "price_window": {
+   "from": 235.28,
+   "to": 195.06,
+   "note": "리비전과 같은 구간 — 9/16 종가 $235.28 → 12/14 종가 $195.06(일봉)"
+  },
+  "source": "AlphaVantage 추정(12/15, 13~14명)·Easyconomics 개요(yfinance: 의견·목표가·분기 서프라이즈). Fiscal.ai 한도로 대체"
+ },
+ "guidance": {
+  "rev_fy0": [
+   5.189,
+   5.269
+  ],
+  "ebit_margin_fy0": 0.219,
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "source": "3Q26 실적 보도자료(2026-11-04) 4분기 가이던스: 매출 $1.49B ± $40M, 영업이익 $420M ± $29M, 조정 EPS $5.00 ± $0.38 + 1~3분기 실적 $3.74B",
+  "next": {
+   "period": "4Q26",
+   "rev": 1490.0,
+   "rev_cons": 1495.7,
+   "eps": 5.0,
+   "eps_cons": 5.06,
+   "unit": "$M",
+   "note": "회사 4Q 가이던스 중간값. 컨센서스는 AlphaVantage 평균(13명)"
+  }
+ },
+ "call": {
+  "date": "2026-11-04",
+  "prev_date": "2026-08-05",
+  "tone": "up",
+  "tone_score": 8.3,
+  "tone_delta": 0.4,
+  "guidance_direction": "raise",
+  "kpis": {
+   "rev_m": 1413,
+   "gross_margin": 0.477,
+   "op_margin_adj": 0.278,
+   "adj_ebitda_m": 434,
+   "adj_eps": 4.18,
+   "fcf_m": 243,
+   "net_leverage": 2.4
+  },
+  "guidance_changes": [
+   "4Q26 매출 $1.49B ± $40M(+44% YoY), 조정 EPS $5.00 ± $0.38",
+   "2026 반도체 매출 약 +40% — WFE(중반 30%대)보다 빠르다",
+   "전자·패키징 2026 약 +40%, 4Q AI 비중 약 1/3"
+  ],
+  "new_topics": [
+   "도체 식각 펄스 DC 전원 설계 채택(기존 공급사 대체)",
+   "주요 파운드리 첨단 로직에 용존 가스 솔루션 채택",
+   "화학 장비 캐파 2027년까지 매진·주문 2028년까지",
+   "광저우 화학 장비 공장 3Q27 가동 — 캐파 두 배",
+   "$500M 자사주 매입 승인",
+   "Ophir Optics를 TTM에 매각 합의(10/19)"
+  ],
+  "dropped_topics": [
+   "2026년 초 공급망 재가동 지연 설명 — 3Q엔 '가속' 단계로 바뀜",
+   "부채 상환 최우선 문구 — 자사주 선택권이 더해졌다"
+  ],
+  "risks": [
+   "업계 공급망 병목(다른 부품사 납품 차질)",
+   "화학 장비 믹스·증설 비용으로 단기 총마진 정체",
+   "AI 데이터센터 과잉투자",
+   "중국 현지 경쟁(화학 장비·레이저 드릴)"
+  ],
+  "qa_focus": [
+   "Cantor: 반도체 수요 가시성(주문 vs 전망), 2027 WFE 대비 초과 성장",
+   "TD Cowen: MFC·경성 PCB 드릴 점유율 기회",
+   "Deutsche Bank: 2027 총마진 요인",
+   "KeyBanc: 화학 장비 캐파 제약과 소모품 매출 시차",
+   "Needham: 화학 매출 중 신규 장비 몫",
+   "Mizuho: 2027~28 성장 지속성·가격 인상",
+   "Citi: 반도체 vs 전자·패키징 2027 성장 비교",
+   "Morgan Stanley: 경성 PCB 레이저 드릴 기회",
+   "Wells Fargo: 증분 총마진 50% 이상 경로·자사주",
+   "Goldman Sachs: 업계 공급 제약이 MKS 출하를 막을 위험",
+   "BofA: 중국 경쟁·펄스 DC 콘텐츠"
+  ],
+  "answer": "질문은 2027 성장 지속성·총마진 경로·공급망 병목·점유율 확대에 몰렸다. 경영진은 수요 가시성이 2028년까지 이어지고 증분 총마진을 단기 50%, 장기 50% 이상으로 본다고 답했다",
+  "source": "3Q26 콜(2026-11-04)·2Q26 콜(2026-08-05) 전사 요지 + 실적 보도자료(8-K EX-99.1)",
+  "script": {
+   "kind": "전문",
+   "source": "easyconomics",
+   "date": "2026-11-04",
+   "url": "https://investor.mks.com"
+  },
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "4Q 매출 가이던스",
+    "label": "4Q 매출 $1.49B 제시",
+    "prior": "3Q 가이던스 $1.36B 안팎",
+    "latest": "4Q $1.49B ± $40M(+44% YoY)",
+    "driver": "rev0",
+    "shift": 0.02,
+    "confidence": 0.8,
+    "source": "3Q26 콜(2026-11-04)"
+   },
+   {
+    "id": "F2",
+    "kind": "신규",
+    "item": "화학 장비 캐파 매진",
+    "label": "화학 장비 2027 매진",
+    "prior": "언급 없음",
+    "latest": "2026 화학 장비 $300M 초과, 캐파 2027년까지 매진·주문 2028년까지",
+    "driver": "growth_start",
+    "shift": 0.02,
+    "confidence": 0.8,
+    "source": "3Q26 콜(2026-11-04)"
+   },
+   {
+    "id": "F3",
+    "kind": "업데이트",
+    "item": "영업이익률",
+    "label": "영업이익률 27.8%",
+    "prior": "2Q 조정 영업이익률 약 25%",
+    "latest": "3Q 27.8%(8년 넘어 최고), 4Q 28% 초과 가이던스",
+    "driver": "margin_m0",
+    "shift": 0.02,
+    "confidence": 1.0,
+    "source": "3Q26 콜(2026-11-04)"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "펄스 DC 도체 식각 설계 채택",
+    "label": "펄스 DC 신규 채택",
+    "prior": "유전체 식각만",
+    "latest": "도체 식각에서 기존 공급사 대체(금액 비공개)",
+    "driver": "growth_end",
+    "shift": 0.005,
+    "confidence": 0.5,
+    "source": "3Q26 콜(2026-11-04)"
+   },
+   {
+    "id": "F5",
+    "kind": "업데이트",
+    "item": "순레버리지",
+    "label": "순레버리지 2.4배",
+    "prior": "2Q 약 2.7배",
+    "latest": "2.4배, 연초 이후 원금 $450M+ 조기 상환, 10월 $100M 추가",
+    "driver": "net_debt",
+    "shift": -0.1,
+    "confidence": 1.0,
+    "source": "3Q26 콜(2026-11-04)"
+   },
+   {
+    "id": "F6",
+    "kind": "부정",
+    "item": "단기 총마진",
+    "label": "총마진 47.5% 정체",
+    "prior": "47% 이상 목표",
+    "latest": "4Q 47.5% ± 100bp — 화학 장비 믹스·증설 비용, 관세 환급 30bp 소멸",
+    "driver": "margin_target",
+    "shift": -0.005,
+    "confidence": 0.8,
+    "source": "3Q26 콜(2026-11-04)"
+   }
+  ]
+ },
+ "peers": [
+  {
+   "ticker": "AEIS",
+   "rev": 2.0378,
+   "ebit_margin": 0.1321,
+   "mcap": 8.8936,
+   "pb": 6.02,
+   "debt": 1.377,
+   "cash": 1.3965,
+   "ev_sales": 4.71,
+   "ev_ebitda": 28.94,
+   "growth": 0.246,
+   "pe_fwd": 12.37,
+   "ev_ebitda_fwd": 11.53,
+   "ntm_ebit_margin": 0.2658,
+   "ntm_growth": 0.3876,
+   "pe_fwd2": 9.86,
+   "ev_ebitda_fwd2": 9.37,
+   "pe_fwd3": 8.33,
+   "ev_ebitda_fwd3": 8.08,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 28.22,
+     "ev_ebitda_fwd": 20.9
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 38.82,
+     "ev_ebitda_fwd": 29.65
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 39.92,
+     "ev_ebitda_fwd": 31.83
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 20.75,
+     "ev_ebitda_fwd": 16.48
+    }
+   ],
+   "name": "Advanced Energy",
+   "why": "플라즈마 전원 — 같은 장비사에 같은 종류의 서브시스템을 파는 직접 경쟁사"
+  },
+  {
+   "ticker": "ICHR",
+   "rev": 1.0138,
+   "ebit_margin": -0.0237,
+   "mcap": 1.457,
+   "pb": 1.69,
+   "debt": 0.1541,
+   "cash": 0.2565,
+   "ev_sales": 1.47,
+   "ev_ebitda": 178.6,
+   "growth": 0.091,
+   "pe_fwd": 8.49,
+   "ev_ebitda_fwd": 5.84,
+   "ntm_ebit_margin": 0.101,
+   "ntm_growth": 0.3889,
+   "pe_fwd2": 6.17,
+   "ev_ebitda_fwd2": 4.35,
+   "pe_fwd3": 5.14,
+   "ev_ebitda_fwd3": 3.68,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 28.35,
+     "ev_ebitda_fwd": 13.39
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 29.88,
+     "ev_ebitda_fwd": 18.78
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 53.89,
+     "ev_ebitda_fwd": 36.88
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 20.85,
+     "ev_ebitda_fwd": 13.57
+    }
+   ],
+   "name": "Ichor",
+   "why": "가스·유체 공급 서브시스템 — 같은 장비사 고객, 같은 설비투자 주기"
+  },
+  {
+   "ticker": "UCTT",
+   "rev": 2.444,
+   "ebit_margin": 0.068,
+   "mcap": 1.794,
+   "pb": 2.47,
+   "debt": 0.635,
+   "cash": 0.271,
+   "ev_sales": 0.883,
+   "growth": 0.158,
+   "ntm_growth": 0.4812,
+   "ntm_ebit_margin": 0.0977,
+   "goodwill": 0.114,
+   "intangibles": 0.136,
+   "pe_fwd": 6.61,
+   "ev_ebitda_fwd": 6.34,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 19.94,
+     "ev_ebitda_fwd": 8.11
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 25.59,
+     "ev_ebitda_fwd": 12.61
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 40.05,
+     "ev_ebitda_fwd": 23.19
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 14.15,
+     "ev_ebitda_fwd": 10.15
+    }
+   ],
+   "pe_fwd2": 5.35,
+   "ev_ebitda_fwd2": 5.16,
+   "pe_fwd3": 4.14,
+   "ev_ebitda_fwd3": 4.09,
+   "name": "Ultra Clean",
+   "why": "가스 공급·세정 서브시스템 — 같은 장비사 고객, 같은 설비투자 주기"
+  },
+  {
+   "ticker": "ENTG",
+   "rev": 3.5247,
+   "ebit_margin": 0.1821,
+   "mcap": 23.5908,
+   "pb": 5.44,
+   "debt": 3.361,
+   "cash": 0.3565,
+   "ev_sales": 7.79,
+   "ev_ebitda": 27.95,
+   "growth": 0.094,
+   "pe_fwd": 28.54,
+   "ev_ebitda_fwd": 22.11,
+   "ntm_ebit_margin": 0.2789,
+   "ntm_growth": 0.1871,
+   "pe_fwd2": 24.7,
+   "ev_ebitda_fwd2": 20.1,
+   "pe_fwd3": 20.72,
+   "ev_ebitda_fwd3": 17.58,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 26.32,
+     "ev_ebitda_fwd": 16.94
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 32.48,
+     "ev_ebitda_fwd": 21.53
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 45.39,
+     "ev_ebitda_fwd": 28.78
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 32.17,
+     "ev_ebitda_fwd": 22.33
+    }
+   ],
+   "name": "Entegris",
+   "why": "공정 소재·소모품 — 인수 차입이 남은 반복 매출 사업(소재 부문과 닮음)"
+  }
+ ],
+ "peers_basis": "ntm",
+ "peers_source": "동종 배수 = 11/30~12/1 수집 다음 4개 분기 추정 기준 배수에 12/4 종가를 반영(원천 한도로 12/14 가격 미반영 — 12/4 이후 반도체 장비주 등락 ±5% 안팎). 동종 = 같은 장비사에 서브시스템·소재를 파는 4곳(Advanced Energy·Ichor·Ultra Clean·Entegris). 고객인 장비사(AMAT·LRCX)는 규모가 20배 넘어 동종에서 뺐다",
+ "multiples_now": {
+  "pe_fwd": 10.0,
+  "pe_fwd2": 7.48,
+  "pe_fwd3": 5.76,
+  "ev_ebitda_fwd": 8.5,
+  "ev_ebitda_fwd2": 7.0,
+  "ev_ebitda_fwd3": 5.9,
+  "growth": 0.2318,
+  "note": "Fwd 1Y = 다음 4개 분기(4Q26~3Q27) 조정 EPS 컨센서스 $19.50(5.06+4.49+4.85+5.10, 2~3Q27은 FY27에서 나눈 추정). Fwd 2Y·3Y EPS($26.08·$33.87)는 11/30 수집 추정 그대로. EV/EBITDA = EV $16.53B ÷ 다음 4개 분기 조정 EBITDA 약 $1.94B(추정)"
+ },
+ "forward": {
+  "as_of": "2026-12-14",
+  "ntm": {
+   "eps": 19.5,
+   "revenue": 6229000000.0,
+   "rev_ttm": 4772000000.0
+  },
+  "horizons": {
+   "2": {
+    "eps": 26.08,
+    "ext": 0
+   },
+   "3": {
+    "eps": 33.87,
+    "ext": 0
+   }
+  },
+  "guided": {
+   "eps": true,
+   "ebitda": true
+  },
+  "src": {
+   "pe_fwd": "alphavantage",
+   "ev_ebitda_fwd": "계산"
+  },
+  "source": "다음 4개 분기 = 4Q26~3Q27 컨센서스(AlphaVantage 12/15) — Fwd 2Y·3Y는 11/30 수집 추정"
+ },
+ "history": {
+  "pe_fwd": [
+   {
+    "date": "2025-12-31",
+    "value": 19.31
+   },
+   {
+    "date": "2026-03-31",
+    "value": 21.85
+   },
+   {
+    "date": "2026-06-30",
+    "value": 31.3
+   },
+   {
+    "date": "2026-09-30",
+    "value": 15.79
+   }
+  ],
+  "ev_ebitda_fwd": [
+   {
+    "date": "2025-12-31",
+    "value": 14.81
+   },
+   {
+    "date": "2026-03-31",
+    "value": 16.3
+   },
+   {
+    "date": "2026-06-30",
+    "value": 22.65
+   },
+   {
+    "date": "2026-09-30",
+    "value": 11.81
+   }
+  ]
+ },
+ "main_metric": "eps",
+ "main_metric_why": "회사가 분기마다 비GAAP EPS 범위를 가이던스하고 컨센서스도 EPS로 맞춘다",
+ "multiple_view": {
+  "adj": 0.0,
+  "why": "조정 없음 — 화학 소모품 반복 매출 프리미엄과 차입·사이클 할인이 상쇄된다",
+  "evidence": [
+   "부착률 85% 초과(3Q 콜)",
+   "순레버리지 2.4배(3Q 보도자료)"
+  ]
+ },
+ "moat": {
+  "summary": "해자는 장비 공정과 함께 인증되는 서브시스템(바꾸려면 재인증)과, 장비에 묶인 전용 도금 화학(부착률 85% 초과)이다. 다만 경쟁사(Advanced Energy·일본 MFC 업체·중국 현지 업체)가 분야마다 있다",
+  "items": [
+   {
+    "kind": "장비와 전용 화학의 결합",
+    "verdict": "강함",
+    "claim": "도금 장비를 깔면 그 장비에 맞춘 화학이 따라 팔리고, 공정이 복잡할수록 바꾸기 어렵다",
+    "evidence": "3Q26 콜 — 설치 장비 전용 화학 부착률 85% 초과",
+    "quant": "부착률 85% 초과",
+    "falsifier": "부착률 하락"
+   },
+   {
+    "kind": "장비 공정 인증 고착",
+    "verdict": "보통",
+    "claim": "전원·가스·압력 서브시스템은 장비 공정과 함께 인증되고 바꾸면 재인증이 필요하다",
+    "evidence": "10-K — 고객 인증 기간이 길다(위험 요인), 3Q 콜 펄스 DC 기존 공급사 대체",
+    "quant": "상위 10개 고객 매출 35%(FY25)",
+    "falsifier": "반도체 매출 성장이 WFE를 밑돈다"
+   },
+   {
+    "kind": "규모·공급 실행력",
+    "verdict": "보통",
+    "claim": "재고·공장에 먼저 투자할 수 있는 규모가 공급 부족기에 점유율을 만든다",
+    "evidence": "3Q 콜 — 수천 개 공급사·말레이시아 슈퍼센터",
+    "quant": "재고 $1.16B(9/30, 1년 전보다 증가)",
+    "falsifier": "납기 지연·점유율 하락"
+   }
+  ]
+ },
+ "narrative": {
+  "as_of": "2026-12-15",
+  "stage": "확산",
+  "crowding": "보통",
+  "summary": "AI가 반도체 장비(WFE)와 AI 서버용 PCB·기판 투자를 동시에 끌어올리면서, 장비 서브시스템과 도금 화학을 모두 가진 MKS의 이익이 1년 새 두 배가 된 이야기다. 반대 축은 반도체 장비 사이클 정점 논쟁과 차입 $3.8B다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "의견 분포",
+      "Buy 15 · Hold 1 · Sell 1(17명)",
+      "매수 88%",
+      "12/15"
+     ],
+     [
+      "목표가 평균",
+      "$333(범위 $195~499)",
+      "현재가 대비 +71%",
+      "12/15"
+     ],
+     [
+      "추정 변화",
+      "FY27 EPS 90일 $17.50 → $19.81(+13%)",
+      "상향 10건·하향 0건(30일)",
+      "12/15"
+     ]
+    ],
+    "read": "셀사이드는 거의 모두 매수이고 추정은 3Q 뒤 13% 올랐다. GS는 12/3 목표가를 $250 → $320으로 올렸고 Citi($430 → $350)·Needham($390 → $300)은 내렸다 — 이익은 오르는데 목표 배수는 내려갔다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "유통 주식 대비 109%(yfinance)",
+      "높다",
+      "12/15"
+     ],
+     [
+      "공매도",
+      "유통 주식 8.2%",
+      "다소 높다",
+      "12/15"
+     ],
+     [
+      "내부자",
+      "12개월 장내 매도 37건 $35.7M, 매수 0건",
+      "사전 계획 20건",
+      "12/15"
+     ]
+    ],
+    "read": "기관 보유가 매우 높고 공매도 비중도 8%대라 사이클 정점에 건 숏이 있다. 13F 증감은 원천 한도로 미확인"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "24시간 언급 없음, 7일 50(Weak)",
+      "관심 낮음",
+      "12/15"
+     ]
+    ],
+    "read": "리테일 관심이 낮다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "AI 칩 수요·이미 반영 논쟁·Ophir 매각",
+      "",
+      "10~12월"
+     ]
+    ],
+    "read": "'177% 올랐다 → 이미 반영됐나'와 '저평가' 시각이 엇갈린다"
+   }
+  },
+  "factors": [
+   {
+    "name": "WFE 초과 성장",
+    "thesis": "공급망 재가동 뒤 반도체 매출이 WFE보다 빠르다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "3Q 반도체 +54% YoY, 2026 약 +40% vs WFE 중반 30%대",
+    "status": "강화",
+    "falsifier": "1H27 반도체 매출 성장이 WFE 아래로",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm"
+   },
+   {
+    "name": "AI PCB·기판 화학 소모품",
+    "thesis": "장비 설치 뒤 고마진 화학이 20~30개월 시차로 따라온다",
+    "inputs": "이익률·반복 매출",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "화학 장비 2026 $300M 초과(과거 최고 $200M), 부착률 85% 초과, 4Q 전자·패키징 AI 비중 약 1/3",
+    "status": "강화",
+    "falsifier": "화학 유기 성장률 하락",
+    "source": "3Q26 콜(2026-11-04)"
+   },
+   {
+    "name": "이익 레버리지·차입 축소",
+    "thesis": "매출 증가가 이익률과 순레버리지 하락으로 바로 이어진다",
+    "inputs": "EPS·할인율",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "조정 EPS 3Q25 $1.93 → 3Q26 $4.18, 순레버리지 3.9배 → 2.4배",
+    "status": "강화",
+    "falsifier": "순레버리지 재상승",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm"
+   },
+   {
+    "name": "점유율 확대(공급 제약의 수혜)",
+    "thesis": "일본 경쟁사 공급 제약으로 MFC·경성 PCB 드릴 점유율을 가져온다",
+    "inputs": "장기 성장",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "경영진 '2026 작다, 2027 의미 있는 규모'(수치 없음)",
+    "status": "유지",
+    "falsifier": "2027 콜에서 점유율 언급 소멸",
+    "source": "3Q26 콜(2026-11-04)"
+   },
+   {
+    "name": "반대 — 사이클 정점·과잉투자",
+    "thesis": "반도체 장비·AI CAPEX가 2027~28 정점을 지나면 이익이 꺾인다",
+    "inputs": "멀티플",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "주가 6/30 $444.80 → 12/14 $195.06(−56%), 같은 기간 FY27 EPS 추정은 상승",
+    "status": "강화",
+    "falsifier": "2027 WFE 전망 상향·장비사 수주 증가",
+    "source": "일봉·AlphaVantage"
+   }
+  ],
+  "lead": {
+   "summary": "MKS는 반도체 식각·증착 장비 안에 들어가는 가스 유량·압력·전원·플라즈마 부품과, AI 서버용 PCB·기판을 만드는 도금 화학·장비·레이저 드릴을 판다. 3Q26 매출 $1.41B(+43%), 조정 EPS $4.18(두 배 이상), 영업이익률 27.8%다. 차입은 $3.8B, 순레버리지 2.4배다",
+   "value_story": "기업가치는 반도체 장비 사이클이 2027~28년까지 이어지는지와, 2026년에 깐 화학 장비가 2027년부터 고마진 소모품 매출로 돌아오는지가 정한다. Fwd P/E 10.0배로 서브시스템 동종 4곳 중앙값(약 10.4배)과 비슷하고, 6월 31배에서 3분의 1로 내려왔다",
+   "premium": {
+    "multiple": "Fwd P/E 10.0배, 동종 4곳 중앙값(약 10.4배)과 비슷 — 화학 소모품 프리미엄이 붙지 않았다",
+    "eps": "FY27 EPS 컨센서스 90일 사이 $17.50 → $19.81(+13%)"
+   },
+   "why_excited": "2025-12-15 종가 $159.31에서 AI 반도체·PCB 수요와 연속 실적 상회로 2026-06-30 종가 고점 $444.80까지 179% 올랐다. 이후 반도체 장비주 전반의 배수 축소로 12/14 종가 $195.06, 고점 대비 −56%다. 같은 기간 FY27 EPS 추정은 올랐다 — 하락은 이익이 아니라 배수에서 왔다(일봉)",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "반도체 장비 서브시스템",
+     "what": "가스 유량·압력 제어, RF·펄스 DC 전원, 원격 플라즈마, 진공 계측, 레이저·광학",
+     "use": "식각·증착 장비 안에 들어가는 핵심 부품(장비사·칩 제조사)",
+     "money": "장비사 주문 단위 판매·서비스",
+     "rev_share": 0.452,
+     "rev_share_prev": 0.419,
+     "mix_basis": "3Q26 반도체 매출 $638M(+54% YoY) — 3Q25는 성장률로 역산 $414M(계산)",
+     "name_en": "Semiconductor equipment subsystems",
+     "what_en": "Rack-mounted RF power generator and a mass flow controller module beside a wafer etch chamber",
+     "bom": [
+      {
+       "item": "전력 반도체·고주파 부품",
+       "share": [
+        0.2,
+        0.3
+       ],
+       "basis": "추정",
+       "source": "10-K(전원 제품 설명)",
+       "pass_through": "미확인",
+       "why": "RF·DC 전원 핵심",
+       "input": "discrete_semi"
+      },
+      {
+       "item": "정밀 기계·밸브 부품",
+       "share": [
+        0.2,
+        0.3
+       ],
+       "basis": "추정",
+       "source": "10-K(유량·밸브 기술)",
+       "pass_through": "미확인",
+       "why": "MFC·밸브",
+       "input": "valve"
+      },
+      {
+       "item": "센서·전자 제어 기판",
+       "share": [
+        0.15,
+        0.25
+       ],
+       "basis": "추정",
+       "source": "10-K(계측·제어)",
+       "pass_through": "미확인",
+       "why": "압력·유량 측정",
+       "input": "process_sensors"
+      }
+     ]
+    },
+    {
+     "kind": "제품",
+     "name": "전자·패키징(화학·장비·레이저 드릴)",
+     "what": "PCB·패키지 기판용 도금 화학, 도금 장비, 레이저 비아 드릴",
+     "use": "AI 서버 고다층 PCB·패키지 기판 제조사",
+     "money": "장비 판매 뒤 전용 화학 소모품 반복 판매(부착률 85% 초과)",
+     "rev_share": 0.294,
+     "rev_share_prev": 0.294,
+     "mix_basis": "3Q26 $415M(+43% YoY) — 3Q25는 성장률로 역산 $290M(계산)",
+     "name_en": "Electronics and packaging plating chemistry and equipment",
+     "what_en": "Horizontal electroplating line for printed circuit boards with chemical tanks and a laser via drilling machine",
+     "bom": [
+      {
+       "item": "팔라듐·구리 등 금속 원료",
+       "share": [
+        0.25,
+        0.4
+       ],
+       "basis": "추정",
+       "source": "3Q 콜(팔라듐 가격 전가)",
+       "pass_through": 0.8,
+       "why": "도금 화학 원료 — 팔라듐 가격은 고객에게 전가(3Q 콜), 비율 0.8은 추정",
+       "input": "copper"
+      },
+      {
+       "item": "특수 화학 원료",
+       "share": [
+        0.2,
+        0.3
+       ],
+       "basis": "추정",
+       "source": "10-K(화학 제조)",
+       "pass_through": "미확인",
+       "why": "첨가제·용액"
+      },
+      {
+       "item": "장비 기계·레이저 광원",
+       "share": [
+        0.2,
+        0.3
+       ],
+       "basis": "추정",
+       "source": "10-K(장비·레이저)",
+       "pass_through": "미확인",
+       "why": "도금 장비·드릴",
+       "input": "laser_diode"
+      }
+     ]
+    },
+    {
+     "kind": "제품",
+     "name": "특수 산업",
+     "what": "레이저·광학·정밀 모션·진동 제어",
+     "use": "데이터통신 광모듈, 일반 산업, 자동차, 연구",
+     "money": "부품·장비 판매",
+     "rev_share": 0.255,
+     "rev_share_prev": 0.286,
+     "mix_basis": "3Q26 $360M(+27% YoY) — 3Q25 역산 $283M(계산). Ophir 매각 뒤 줄어든다",
+     "name_en": "Specialty industrial photonics",
+     "what_en": "Industrial laser head, precision optics and a motion stage on an optical table",
+     "bom": [
+      {
+       "item": "광학 소재·렌즈",
+       "share": [
+        0.2,
+        0.3
+       ],
+       "basis": "추정",
+       "source": "10-K(광학)",
+       "pass_through": "미확인",
+       "why": "광학 부품",
+       "input": "optical_lens"
+      },
+      {
+       "item": "레이저 다이오드·광원",
+       "share": [
+        0.2,
+        0.3
+       ],
+       "basis": "추정",
+       "source": "10-K(레이저)",
+       "pass_through": "미확인",
+       "why": "레이저",
+       "input": "laser_diode"
+      },
+      {
+       "item": "모터·정밀 기구",
+       "share": [
+        0.15,
+        0.25
+       ],
+       "basis": "추정",
+       "source": "10-K(모션 제어)",
+       "pass_through": "미확인",
+       "why": "모션"
+      }
+     ]
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "Atotech 인수 뒤 반도체 장비 + 소모품 화학 두 축 — 사이클 완충과 교차 판매",
+     "evidence": "10-K",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "화학 매출 성장 정체"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "AI 관련 화학·장비 비중 확대, 단기엔 장비 믹스가 총마진을 누르고 2027부터 화학이 끌어올린다",
+     "evidence": "3Q26 콜(2026-11-04)",
+     "drives": "revision",
+     "status": "진행",
+     "falsifier": "2027 총마진 47% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "도체 식각 펄스 DC 채택, 첨단 로직 용존 가스, 80층급 PCB용 화학",
+     "evidence": "3Q26 콜(2026-11-04)",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "설계 채택 매출화 지연"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "화학 장비 주문→매출 6~8개월 제작, 화학 매출은 주문 뒤 20~30개월",
+     "evidence": "3Q26 콜(2026-11-04)",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "리드타임 연장",
+     "lead_time": {
+      "now": [
+       6,
+       8
+      ],
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": [
+       {
+        "name": "Advanced Energy(주문→출하)",
+        "value": "미확인"
+       }
+      ],
+      "unit": "개월",
+      "basis": "화학 장비 제작 기간(3Q 콜)"
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "Ophir Optics를 TTM에 매각 합의(10/19, 금액은 8-K 참조) — 비핵심 정리·차입 상환 재원",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526424709/mksi-20261019.htm",
+     "drives": "both",
+     "status": "진행",
+     "falsifier": "매각 종결 지연"
+    },
+    {
+     "lens": "재정정책",
+     "change": "해당 없음(정부 직접 매출 미미) — 고객 팹의 CHIPS 보조금·미중 수출 규제가 간접 요인",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "대중 장비 수출 규제 강화"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "반도체·PCB 고객의 설비투자(CAPEX)와 PCB 생산량에 붙는 소모품(OPEX)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "WFE 감소",
+     "budgets": [
+      {
+       "business": "반도체 장비 서브시스템",
+       "budget": "CAPEX",
+       "line": "장비사 생산·칩 제조사 팹 투자",
+       "share": 0.45,
+       "driver": "WFE",
+       "evidence": "3Q 반도체 $638M"
+      },
+      {
+       "business": "전자·패키징 화학",
+       "budget": "OPEX",
+       "line": "PCB·기판 생산 소모품",
+       "share": 0.18,
+       "driver": "PCB 생산 면적·층수",
+       "evidence": "화학 유기 +26%(3Q 콜)"
+      },
+      {
+       "business": "전자·패키징 장비·레이저",
+       "budget": "CAPEX",
+       "line": "PCB·기판 증설",
+       "share": 0.11,
+       "driver": "AI 서버 PCB 증설",
+       "evidence": "화학 장비 2026 $300M+"
+      },
+      {
+       "business": "특수 산업",
+       "budget": "혼합",
+       "line": "산업·통신 설비·부품 구매",
+       "share": 0.25,
+       "driver": "산업 경기·데이터통신",
+       "evidence": "3Q 특수 산업 $360M"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(정부 매출 미미)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "해당 의결 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "미국 대중 반도체 장비 수출 규제·IEEPA 관세 — 해외 매출 81%, 3Q 관세 환급 30bp",
+     "evidence": "3Q26 콜(2026-11-04)",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "규제 확대",
+     "house": {
+      "level": 1,
+      "why": "행정 조치 — 의회 의결 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "CHIPS 법(시행 중) — 미국 내 고객 팹 투자를 간접 지원",
+     "evidence": "공개 법률",
+     "drives": "revision",
+     "status": "시행",
+     "falsifier": "보조금 집행 지연"
+    }
+   }
+  }
+ },
+ "raw": {
+  "retrieved_at": "2026-12-15T09:40+09:00",
+  "fiscal_profile": {
+   "companyKey": "NASDAQ_MKSI",
+   "price": 195.06,
+   "market_cap": 13.19,
+   "total_cash": 0.676,
+   "total_debt": 4.015,
+   "shares_outstanding": 0.067620475,
+   "as_of": "2026-12-14",
+   "balance_date": "2026-09-30",
+   "note": "대체 원천(Fiscal.ai·TradingView 한도 12:08까지): 가격·현금·차입 = Easyconomics 개요(yfinance), 시총 = 가격 × 표지 주식(계산, 개요 $13.19B와 일치)"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025-12": 1.033,
+    "2026-03": 1.078,
+    "2026-06": 1.248,
+    "2026-09": 1.413
+   },
+   "op_income": {
+    "2025-12": 0.143,
+    "2026-03": 0.149,
+    "2026-06": 0.251,
+    "2026-09": 0.326
+   }
+  },
+  "quarters_adj": {
+   "eps": {
+    "2025-12": 2.47,
+    "2026-03": 2.3,
+    "2026-06": 3.3,
+    "2026-09": 4.18
+   }
+  },
+  "estimates_sales_m": {
+   "2026_1Q": 1078.0,
+   "2026_2Q": 1248.0,
+   "2026_3Q": 1413.0,
+   "2026_4Q": 1496.0,
+   "2027_1Q": 1513.5,
+   "2027_2Q": 1580.0,
+   "2027_3Q": 1640.0,
+   "2027_4Q": 1714.6
+  },
+  "estimates_note": "2026 1~3Q 실적, 4Q26·1Q27 = AlphaVantage 분기 평균(13명·11명). 2~4Q27 = FY27 평균 $6.448B(14명)에서 1Q를 빼고 완만한 증가로 나눈 값(계산·추정)",
+  "shares_cover_implied": 0.067620475,
+  "balance_2026_09_30": {
+   "equity": 3.286,
+   "debt_current": 0.051,
+   "debt_lt": 3.726,
+   "lease_current": 0.035,
+   "lease_lt": 0.203,
+   "cash": 0.676,
+   "st_investments": 0.0,
+   "goodwill": 2.6,
+   "inventories": 1.162,
+   "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526449631/mksi-20260930.htm",
+   "note": "차입 = 기간대출 $2.38B + 전환사채 $1.40B(유동 $51M은 10-K 만기표 기준 추정 배분). 리스 = 10-K 운영 $202M + 금융 $75M 중 운영 리스를 9/30 $238M으로 근사"
+  },
+  "sec": {
+   "antidilutive_2026_09_30": 0.0009,
+   "cik": "1049502",
+   "note": "XBRL 반희석 수량 미공시 — RSU 잔량 근사"
+  }
+ },
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-12-31",
+   "2024-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     1669.0,
+     1507.0
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   859.0,
+   736.0
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     2574.0,
+     2479.0
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     3721.0,
+     3721.0
+    ],
+    "accum": [
+     1350.0,
+     1103.0
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 97.0,
+    "amort": 247.0
+   },
+   {
+    "year": 2024,
+    "dep": 103.0,
+    "amort": 245.0
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "da": 87.0,
+    "ppe_net": 770.0,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 86.0,
+    "ppe_net": 771.0,
+    "ppe_gross": 1507.0
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 85.0,
+    "ppe_net": 774.0,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 87.0,
+    "ppe_net": 801.0,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 85.0,
+    "ppe_net": 769.0,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 86.0,
+    "ppe_net": 810.0,
+    "ppe_gross": 1669.0
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 85.0,
+    "ppe_net": 795.0,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 85.0,
+    "ppe_net": 798.0,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 88.0,
+    "ppe_net": 820.0,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 3Q26",
+    "TTM 3Q25"
+   ],
+   "rev": [
+    4772.0,
+    3831.0
+   ],
+   "ebit": [
+    869.0,
+    520.0
+   ],
+   "acq_amort": [
+    247.0,
+    245.0
+   ],
+   "tax_rate": 0.17,
+   "lease_liab": [
+    null,
+    null,
+    null
+   ],
+   "lease_rate": 0.038,
+   "impairment_cum": 1886.217,
+   "capital": {
+    "nwc": [
+     1586.0,
+     1380.0,
+     1431.0
+    ],
+    "ppe": [
+     820.0,
+     769.0,
+     770.0
+    ],
+    "rou": [
+     259.0,
+     275.0,
+     247.0
+    ],
+    "goodwill": [
+     2600.0,
+     2563.0,
+     2567.0
+    ],
+    "intangibles": [
+     1973.0,
+     2196.0,
+     2443.0
+    ],
+    "other": [
+     346.0,
+     287.0,
+     202.0
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "4Q22",
+    "end": "2022-12-31",
+    "rev": 1086.0,
+    "ebit": 163.0,
+    "cogs": 601.0,
+    "capex": 55.0,
+    "da": 96.0,
+    "amort": 69.0,
+    "bal": {
+     "ar": 720.0,
+     "inv": 977.0,
+     "prepaid": 187.0,
+     "ap": 426.0,
+     "accrued": null,
+     "deferred_rev": 94.0,
+     "ppe": 800.0,
+     "rou": 234.0,
+     "goodwill": 4308.0,
+     "intangibles": 3173.0,
+     "other": 96.0
+    },
+    "lease": 26.0
+   },
+   {
+    "q": "1Q23",
+    "end": "2023-03-31",
+    "rev": 794.0,
+    "ebit": 1.0,
+    "cogs": 459.0,
+    "capex": 17.0,
+    "da": 107.0,
+    "amort": 81.0,
+    "bal": {
+     "ar": 572.0,
+     "inv": 1058.0,
+     "prepaid": 237.0,
+     "ap": 372.0,
+     "accrued": null,
+     "deferred_rev": 96.0,
+     "ppe": 794.0,
+     "rou": 240.0,
+     "goodwill": 4327.0,
+     "intangibles": 3108.0,
+     "other": 55.0
+    },
+    "lease": 28.0
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-06-30",
+    "rev": 1003.0,
+    "ebit": -1696.0,
+    "cogs": 533.0,
+    "capex": 18.0,
+    "da": 101.0,
+    "amort": 76.0,
+    "bal": {
+     "ar": 631.0,
+     "inv": 1036.0,
+     "prepaid": 303.0,
+     "ap": 314.0,
+     "accrued": null,
+     "deferred_rev": 85.0,
+     "ppe": 777.0,
+     "rou": 237.0,
+     "goodwill": 2575.0,
+     "intangibles": 2728.0,
+     "other": 92.0
+    },
+    "lease": 28.0
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-09-30",
+    "rev": 932.0,
+    "ebit": 118.0,
+    "cogs": 506.0,
+    "capex": 18.0,
+    "da": 93.0,
+    "amort": 68.0,
+    "bal": {
+     "ar": 618.0,
+     "inv": 1009.0,
+     "prepaid": 288.0,
+     "ap": 309.0,
+     "accrued": null,
+     "deferred_rev": 80.0,
+     "ppe": 761.0,
+     "rou": 227.0,
+     "goodwill": 2540.0,
+     "intangibles": 2614.0,
+     "other": 126.0
+    },
+    "lease": 28.0
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-12-31",
+    "rev": 892.0,
+    "ebit": 24.0,
+    "cogs": null,
+    "capex": 34.0,
+    "da": 96.0,
+    "amort": 70.0,
+    "bal": {
+     "ar": 603.0,
+     "inv": 991.0,
+     "prepaid": 227.0,
+     "ap": 327.0,
+     "accrued": null,
+     "deferred_rev": 77.0,
+     "ppe": 784.0,
+     "rou": 225.0,
+     "goodwill": 2554.0,
+     "intangibles": 2619.0,
+     "other": 134.0
+    },
+    "lease": 30.0
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-03-31",
+    "rev": 868.0,
+    "ebit": 106.0,
+    "cogs": null,
+    "capex": 18.0,
+    "da": 88.0,
+    "amort": 62.0,
+    "bal": {
+     "ar": 576.0,
+     "inv": 971.0,
+     "prepaid": 268.0,
+     "ap": 290.0,
+     "accrued": null,
+     "deferred_rev": 68.0,
+     "ppe": 766.0,
+     "rou": 227.0,
+     "goodwill": 2511.0,
+     "intangibles": 2501.0,
+     "other": 151.0
+    },
+    "lease": 29.0
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "rev": 887.0,
+    "ebit": 127.0,
+    "cogs": null,
+    "capex": 27.0,
+    "da": 86.0,
+    "amort": 61.0,
+    "bal": {
+     "ar": 597.0,
+     "inv": 938.0,
+     "prepaid": 262.0,
+     "ap": 291.0,
+     "accrued": null,
+     "deferred_rev": 65.0,
+     "ppe": 759.0,
+     "rou": 229.0,
+     "goodwill": 2495.0,
+     "intangibles": 2418.0,
+     "other": 190.0
+    },
+    "lease": 37.0
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "rev": 896.0,
+    "ebit": 128.0,
+    "cogs": null,
+    "capex": 22.0,
+    "da": 87.0,
+    "amort": 61.0,
+    "bal": {
+     "ar": 609.0,
+     "inv": 940.0,
+     "prepaid": 258.0,
+     "ap": 306.0,
+     "accrued": null,
+     "deferred_rev": 70.0,
+     "ppe": 770.0,
+     "rou": 247.0,
+     "goodwill": 2567.0,
+     "intangibles": 2443.0,
+     "other": 202.0
+    },
+    "lease": 35.0
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 934.0,
+    "ebit": 136.0,
+    "cogs": null,
+    "capex": 51.0,
+    "da": 86.0,
+    "amort": 61.0,
+    "bal": {
+     "ar": 615.0,
+     "inv": 893.0,
+     "prepaid": 252.0,
+     "ap": 341.0,
+     "accrued": 62.0,
+     "deferred_rev": 71.0,
+     "ppe": 771.0,
+     "rou": 238.0,
+     "goodwill": 2479.0,
+     "intangibles": 2272.0,
+     "other": 207.0
+    },
+    "lease": 31.0
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "rev": 936.0,
+    "ebit": 111.0,
+    "cogs": null,
+    "capex": 18.0,
+    "da": 85.0,
+    "amort": 60.0,
+    "bal": {
+     "ar": 639.0,
+     "inv": 894.0,
+     "prepaid": 238.0,
+     "ap": 323.0,
+     "accrued": 62.0,
+     "deferred_rev": 70.0,
+     "ppe": 774.0,
+     "rou": 239.0,
+     "goodwill": 2496.0,
+     "intangibles": 2238.0,
+     "other": 223.0
+    },
+    "lease": 31.0
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "rev": 973.0,
+    "ebit": 135.0,
+    "cogs": null,
+    "capex": 29.0,
+    "da": 87.0,
+    "amort": 62.0,
+    "bal": {
+     "ar": 649.0,
+     "inv": 918.0,
+     "prepaid": 243.0,
+     "ap": 355.0,
+     "accrued": 62.0,
+     "deferred_rev": 78.0,
+     "ppe": 801.0,
+     "rou": 283.0,
+     "goodwill": 2570.0,
+     "intangibles": 2267.0,
+     "other": 251.0
+    },
+    "lease": 31.0
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "rev": 988.0,
+    "ebit": 138.0,
+    "cogs": null,
+    "capex": 51.0,
+    "da": 85.0,
+    "amort": 63.0,
+    "bal": {
+     "ar": 611.0,
+     "inv": 934.0,
+     "prepaid": 294.0,
+     "ap": 382.0,
+     "accrued": null,
+     "deferred_rev": 77.0,
+     "ppe": 769.0,
+     "rou": 275.0,
+     "goodwill": 2563.0,
+     "intangibles": 2196.0,
+     "other": 287.0
+    },
+    "lease": 31.0
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 1033.0,
+    "ebit": 143.0,
+    "cogs": null,
+    "capex": 50.0,
+    "da": 86.0,
+    "amort": 63.0,
+    "bal": {
+     "ar": 651.0,
+     "inv": 921.0,
+     "prepaid": 263.0,
+     "ap": 407.0,
+     "accrued": 78.0,
+     "deferred_rev": 79.0,
+     "ppe": 810.0,
+     "rou": 270.0,
+     "goodwill": 2574.0,
+     "intangibles": 2140.0,
+     "other": 361.0
+    },
+    "lease": 202.0
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "rev": 1078.0,
+    "ebit": 149.0,
+    "cogs": null,
+    "capex": 25.0,
+    "da": 85.0,
+    "amort": 63.0,
+    "bal": {
+     "ar": 775.0,
+     "inv": 949.0,
+     "prepaid": 252.0,
+     "ap": 448.0,
+     "accrued": 83.0,
+     "deferred_rev": 101.0,
+     "ppe": 795.0,
+     "rou": 267.0,
+     "goodwill": 2565.0,
+     "intangibles": 2065.0,
+     "other": 355.0
+    },
+    "lease": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "rev": 1248.0,
+    "ebit": 251.0,
+    "cogs": null,
+    "capex": 54.0,
+    "da": 85.0,
+    "amort": 62.0,
+    "bal": {
+     "ar": 830.0,
+     "inv": 1033.0,
+     "prepaid": 300.0,
+     "ap": 534.0,
+     "accrued": 83.0,
+     "deferred_rev": 109.0,
+     "ppe": 798.0,
+     "rou": 265.0,
+     "goodwill": 2580.0,
+     "intangibles": 2015.0,
+     "other": 352.0
+    },
+    "lease": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "rev": 1413.0,
+    "ebit": 326.0,
+    "cogs": null,
+    "capex": 49.0,
+    "da": 88.0,
+    "amort": 62.0,
+    "bal": {
+     "ar": 902.0,
+     "inv": 1162.0,
+     "prepaid": 318.0,
+     "ap": 591.0,
+     "accrued": 77.0,
+     "deferred_rev": 128.0,
+     "ppe": 820.0,
+     "rou": 259.0,
+     "goodwill": 2600.0,
+     "intangibles": 1973.0,
+     "other": 346.0
+    },
+    "lease": null
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2008,
+     72.753
+    ],
+    [
+     2009,
+     50.212
+    ],
+    [
+     2010,
+     62.689
+    ],
+    [
+     2011,
+     61.033
+    ],
+    [
+     2012,
+     60.118
+    ],
+    [
+     2013,
+     63.57
+    ],
+    [
+     2014,
+     62.888
+    ],
+    [
+     2015,
+     68.305
+    ],
+    [
+     2016,
+     110.579
+    ],
+    [
+     2017,
+     132.555
+    ],
+    [
+     2018,
+     135.7
+    ],
+    [
+     2019,
+     164.1
+    ],
+    [
+     2020,
+     173.0
+    ],
+    [
+     2021,
+     200.0
+    ],
+    [
+     2022,
+     241.0
+    ],
+    [
+     2023,
+     288.0
+    ],
+    [
+     2024,
+     271.0
+    ],
+    [
+     2025,
+     299.0
+    ]
+   ],
+   "sga": [
+    [
+     2008,
+     120.618
+    ],
+    [
+     2009,
+     100.429
+    ],
+    [
+     2010,
+     119.841
+    ],
+    [
+     2011,
+     128.015
+    ],
+    [
+     2012,
+     127.185
+    ],
+    [
+     2013,
+     142.014
+    ],
+    [
+     2014,
+     131.828
+    ],
+    [
+     2015,
+     129.087
+    ],
+    [
+     2016,
+     227.932
+    ],
+    [
+     2017,
+     290.056
+    ],
+    [
+     2018,
+     298.1
+    ],
+    [
+     2019,
+     330.3
+    ],
+    [
+     2020,
+     353.0
+    ],
+    [
+     2021,
+     385.0
+    ],
+    [
+     2022,
+     488.0
+    ],
+    [
+     2023,
+     675.0
+    ],
+    [
+     2024,
+     674.0
+    ],
+    [
+     2025,
+     724.0
+    ]
+   ]
+  },
+  "missing": [
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "1049502",
+  "as_of": "2026-12-15",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526133378/mksi-20260331.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-02-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm"
+  },
+  "form4_12m": {
+   "filings": 60,
+   "read": 40,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 37,
+   "sell_usd": 35675277,
+   "sell_planned_n": 20
+  }
+ },
+ "region_why": "FY25 해외 매출 81%(10-K, 출하지 기준 — 중국·한국·싱가포르·대만·일본). 해외 몫은 중화권 위험으로 보수적으로 대신한다",
+ "sbc_pct_rev": 0.012,
+ "sbc_why": "TTM SBC $58M ÷ 매출 $4.77B = 1.2%(계산)",
+ "quarters_hist": {
+  "source": "SEC 10-Q·10-K XBRL·실적 보도자료(분기) — Fiscal.ai 한도로 SEC 원문",
+  "key": "NASDAQ_MKSI",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2025-03-31",
+    "rev": 936000000.0,
+    "cogs": 492000000.0,
+    "gp": 444000000.0,
+    "sga": 185000000.0,
+    "rd": 70000000.0,
+    "da": 84000000.0,
+    "other": 78000000.0,
+    "op": 111000000.0
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 973000000.0,
+    "cogs": 520000000.0,
+    "gp": 453000000.0,
+    "sga": 175000000.0,
+    "rd": 76000000.0,
+    "da": 84000000.0,
+    "other": 67000000.0,
+    "op": 135000000.0
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 988000000.0,
+    "cogs": 527000000.0,
+    "gp": 461000000.0,
+    "sga": 180000000.0,
+    "rd": 76000000.0,
+    "da": 85000000.0,
+    "other": 67000000.0,
+    "op": 138000000.0
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 1033000000.0,
+    "cogs": 554000000.0,
+    "gp": 479000000.0,
+    "sga": 192000000.0,
+    "rd": 77000000.0,
+    "da": 86000000.0,
+    "other": 67000000.0,
+    "op": 143000000.0
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 1078000000.0,
+    "cogs": 571000000.0,
+    "gp": 507000000.0,
+    "sga": 190000000.0,
+    "rd": 81000000.0,
+    "da": 85000000.0,
+    "other": 87000000.0,
+    "op": 149000000.0
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 1248000000.0,
+    "cogs": 653000000.0,
+    "gp": 595000000.0,
+    "sga": 200000000.0,
+    "rd": 76000000.0,
+    "da": 85000000.0,
+    "other": 68000000.0,
+    "op": 251000000.0
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 1413000000.0,
+    "cogs": 739000000.0,
+    "gp": 674000000.0,
+    "sga": 201000000.0,
+    "rd": 80000000.0,
+    "da": 88000000.0,
+    "other": 67000000.0,
+    "op": 326000000.0
+   }
+  ],
+  "note": "other = 무형자산 상각 + 구조조정·기타. 4Q25 판관비는 매출총이익 − 영업이익 − 연구개발 − 상각으로 계산"
+ },
+ "next_event": {
+  "date": "2027-02-16",
+  "tag": "4Q26 실적·1Q27 가이던스(예상 — 작년 2/17 기준). 화학 장비 램프·반도체 성장 지속 여부"
+ },
+ "terms": {
+  "MFC": "질량 유량 제어기(공정 가스 양을 재는 부품)",
+  "RF": "고주파 전원(플라즈마를 켜는 전력)",
+  "펄스 DC": "짧게 끊어 주는 직류 전원(식각 정밀도용)",
+  "WFE": "웨이퍼 팹 장비 투자액",
+  "VSD": "MKS 진공 솔루션 사업부",
+  "PSD": "MKS 포토닉스 솔루션 사업부",
+  "MSD": "MKS 소재 솔루션 사업부(옛 Atotech)",
+  "Atotech": "MKS가 2022년 인수한 도금 화학·장비 회사",
+  "Ophir": "MKS 적외선·레이저 광학 사업(TTM에 매각 합의)",
+  "HDI": "고밀도 배선 PCB",
+  "MLB": "다층 PCB",
+  "PCB": "인쇄회로기판",
+  "IEEPA": "미국 국제긴급경제권한법(관세 근거법)",
+  "OEM": "장비 완성품 제조사",
+  "EBITDA": "이자·세금·감가상각 전 이익",
+  "FCF": "잉여현금흐름",
+  "SBC": "주식 보상 비용",
+  "RSU": "양도 제한 주식",
+  "NAND": "낸드 플래시 메모리",
+  "DRAM": "D램",
+  "AI": "인공지능",
+  "CEO": "최고경영자",
+  "CFO": "최고재무책임자",
+  "LD": "하원 로비 공개 보고서",
+  "SOTP": "사업부별 가치 합산",
+  "CHIPS": "미국 반도체 지원법",
+  "DC": "직류 전원"
+ },
+ "names": [
+  "MKS",
+  "MKSI",
+  "Atotech",
+  "Ophir",
+  "TTM",
+  "TTMI",
+  "Advanced Energy",
+  "AEIS",
+  "Ichor",
+  "ICHR",
+  "Ultra Clean",
+  "UCTT",
+  "Entegris",
+  "ENTG",
+  "Applied Materials",
+  "AMAT",
+  "Lam Research",
+  "LRCX",
+  "Horiba",
+  "Cantor",
+  "TD Cowen",
+  "Deutsche Bank",
+  "KeyBanc",
+  "Needham",
+  "Mizuho",
+  "Citi",
+  "Citigroup",
+  "Morgan Stanley",
+  "Wells Fargo",
+  "Goldman Sachs",
+  "BofA",
+  "Bank of America",
+  "John Lee",
+  "Ram Mayampurath",
+  "Andover",
+  "Penang",
+  "Guangzhou",
+  "Yangzhou",
+  "Bangkok",
+  "Berlin",
+  "Nasdaq",
+  "Kioxia",
+  "Samsung",
+  "SK hynix",
+  "TSMC",
+  "GS"
+ ],
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "customers": {
+  "as_of": "2025-12-31",
+  "period": "FY2025",
+  "summary": "10% 넘는 단일 고객은 없다. 상위 10개 고객이 FY25 매출의 35%(FY24 32%), 반도체 시장 매출이 43%다(10-K). 고객 이름은 공시하지 않는다 — 반도체 장비사가 핵심으로 추정",
+  "items": [
+   {
+    "name": "상위 10개 고객(이름 미공시, 반도체 장비사·칩 제조사·PCB 제조사)",
+    "alias": "10-K 'top ten customers'",
+    "share": 0.35,
+    "prior": 0.32,
+    "basis": "공시",
+    "buys": "서브시스템·화학·장비",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
+    "why": "FY25 10-K 집중도 공시 — 개별 이름은 추정하지 않는다"
+   },
+   {
+    "name": "나머지 고객(수천 곳)",
+    "alias": "10-K",
+    "share": 0.65,
+    "prior": 0.68,
+    "basis": "공시",
+    "buys": "표준 제품·소모품",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
+    "why": "상위 10개 외 나머지(계산)"
+   }
+  ]
+ },
+ "pipeline": {
+  "none": "개별 수주·잔고를 공시하지 않는다(10-K: 주문은 취소·일정 변경 가능, 잔고는 매출 지표가 아니다). 화학 장비 주문이 2028년 납품까지 차 있다는 콜 발언만 있다"
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "GAAP",
+  "summary": "3Q26 GAAP 매출원가는 매출의 52.3%로 1년 전 53.3%보다 낮다. 판관비 14.2%(1년 전 18.2%), 연구개발 5.7%(7.7%)로 매출 증가가 고정비를 덮었다",
+  "periods": [
+   {
+    "period": "3Q25",
+    "rev": 0.988,
+    "cogs": 0.527,
+    "rd": 0.076,
+    "sga": 0.18,
+    "other": 0.067
+   },
+   {
+    "period": "3Q26",
+    "rev": 1.413,
+    "cogs": 0.739,
+    "rd": 0.08,
+    "sga": 0.201,
+    "other": 0.067
+   }
+  ],
+  "costs": [
+   {
+    "name": "원재료·부품(금속·전자·기계)",
+    "stage": "매출원가",
+    "pct_rev": 0.33,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "부품 단가·팔라듐",
+    "basis": "추정",
+    "source": "3Q 콜(팔라듐 전가)",
+    "input": "copper"
+   },
+   {
+    "name": "제조 인건비·간접비·감가상각",
+    "stage": "매출원가",
+    "pct_rev": 0.193,
+    "prior_pct": "미확인",
+    "fixed": 0.6,
+    "driver": "공장 가동률·증설",
+    "basis": "추정",
+    "source": "3Q 콜(증설 비용)"
+   },
+   {
+    "name": "연구개발",
+    "stage": "연구개발",
+    "pct_rev": 0.0566,
+    "prior_pct": 0.0769,
+    "fixed": 0.8,
+    "driver": "엔지니어 인건비",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm"
+   },
+   {
+    "name": "판매·일반관리",
+    "stage": "판관비",
+    "pct_rev": 0.1423,
+    "prior_pct": 0.1822,
+    "fixed": 0.7,
+    "driver": "영업 인력",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm"
+   },
+   {
+    "name": "무형자산 상각·기타",
+    "stage": "기타",
+    "pct_rev": 0.0474,
+    "prior_pct": 0.0678,
+    "fixed": 1.0,
+    "driver": "Atotech 인수 무형자산",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526449631/mksi-20260930.htm"
+   }
+  ],
+  "products": [
+   {
+    "name": "반도체 장비 서브시스템",
+    "rev_share": 0.452,
+    "rev_share_basis": "공시(최종시장 매출)",
+    "gpm": 0.46,
+    "gpm_basis": "제품군 총마진 미공시 — 전사 47.7%로 추정",
+    "bom": [
+     {
+      "item": "전력 반도체·고주파 부품",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K(전원 제품 설명)",
+      "pass_through": "미확인",
+      "why": "RF·DC 전원 핵심",
+      "input": "discrete_semi"
+     },
+     {
+      "item": "정밀 기계·밸브 부품",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K(유량·밸브 기술)",
+      "pass_through": "미확인",
+      "why": "MFC·밸브",
+      "input": "valve"
+     },
+     {
+      "item": "센서·전자 제어 기판",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "10-K(계측·제어)",
+      "pass_through": "미확인",
+      "why": "압력·유량 측정",
+      "input": "process_sensors"
+     }
+    ]
+   },
+   {
+    "name": "전자·패키징(화학·장비·레이저 드릴)",
+    "rev_share": 0.294,
+    "rev_share_basis": "공시(최종시장 매출)",
+    "gpm": 0.52,
+    "gpm_basis": "화학은 전사 평균보다 '상당히 높다'(3Q 콜), 장비 믹스로 희석 — 추정",
+    "bom": [
+     {
+      "item": "팔라듐·구리 등 금속 원료",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "3Q 콜(팔라듐 가격 전가)",
+      "pass_through": 0.8,
+      "why": "도금 화학 원료 — 팔라듐 가격은 고객에게 전가(3Q 콜), 비율 0.8은 추정",
+      "input": "copper"
+     },
+     {
+      "item": "특수 화학 원료",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K(화학 제조)",
+      "pass_through": "미확인",
+      "why": "첨가제·용액"
+     },
+     {
+      "item": "장비 기계·레이저 광원",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K(장비·레이저)",
+      "pass_through": "미확인",
+      "why": "도금 장비·드릴",
+      "input": "laser_diode"
+     }
+    ]
+   },
+   {
+    "name": "특수 산업",
+    "rev_share": 0.255,
+    "rev_share_basis": "공시(최종시장 매출)",
+    "gpm": 0.45,
+    "gpm_basis": "미공시 — 추정",
+    "bom": [
+     {
+      "item": "광학 소재·렌즈",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K(광학)",
+      "pass_through": "미확인",
+      "why": "광학 부품",
+      "input": "optical_lens"
+     },
+     {
+      "item": "레이저 다이오드·광원",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K(레이저)",
+      "pass_through": "미확인",
+      "why": "레이저",
+      "input": "laser_diode"
+     },
+     {
+      "item": "모터·정밀 기구",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "10-K(모션 제어)",
+      "pass_through": "미확인",
+      "why": "모션"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-09-30",
+  "summary": "수천 개 공급사에서 부품을 사고 일부는 단일·한정 공급원이다(10-K). 경영진은 자사 공급망은 통제되고 있지만 업계 다른 부품사의 수율·납기 차질이 장비 출하를 막을 수 있다고 본다",
+  "links": [
+   {
+    "item": "전력 반도체·고주파 부품",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "전원용 반도체",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "3Q 콜: 일부 원자재 부족 보고",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 6,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "아시아·미국(추정)",
+    "secured": "복수구매",
+    "why": "단일·한정 공급원 위험(10-K)",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
+    "input": "discrete_semi"
+   },
+   {
+    "item": "팔라듐·구리 등 금속 원료",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "도금 화학 원료",
+      "status": "회사 발표",
+      "source": "3Q26 콜(2026-11-04)"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "균형",
+    "capacity_basis": "팔라듐 가격은 고객에게 전가(3Q 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "글로벌",
+    "secured": "현물",
+    "why": "가격 변동",
+    "relief": "미확인",
+    "source": "3Q26 콜(2026-11-04)",
+    "input": "copper"
+   },
+   {
+    "item": "화학 장비 생산 캐파",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "MKS 자체(광저우 신공장 3Q27)",
+      "role": "도금 장비 조립",
+      "status": "회사 발표",
+      "source": "3Q26 콜(2026-11-04)"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "3Q 콜: 2027년까지 매진",
+    "lead_weeks": [
+     26,
+     35
+    ],
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 1.0,
+    "region_share": "미확인",
+    "region": "중국",
+    "secured": "내재화",
+    "why": "자체 공장 한 곳 계열이 유일한 공급원 — 캐파가 성장의 상한",
+    "relief": "미확인",
+    "source": "3Q26 콜(2026-11-04)"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-09-30",
+  "unit": "회사는 명목 캐파를 공시하지 않는다(화학 장비만 '광저우 완공 시 두 배')",
+  "summary": "말레이시아 페낭 슈퍼센터 가동 확대, 중국 광저우 화학 장비 공장 3Q27 가동(장비 캐파 두 배), 양저우·방콕 공장 건설 중이다. CAPEX 목표는 매출의 3~5%(TTM $178M, 3.7%)",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "캐파 공시 없음 — 화학 장비는 2027년까지 매진",
+   "source": "3Q26 콜(2026-11-04)"
+  },
+  "plans": [
+   {
+    "name": "광저우 화학 장비 공장",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "2027-09",
+    "capex": "미확인",
+    "blocker": "건설 일정(앞당기기 시도)",
+    "source": "3Q26 콜(2026-11-04)"
+   },
+   {
+    "name": "말레이시아 페낭 슈퍼센터",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "2026~2027",
+    "capex": "미확인",
+    "blocker": "인력 훈련·고객 재인증",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm"
+   },
+   {
+    "name": "중국 양저우·태국 방콕 공장",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "비용 상승·이전 재인증",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2025",
+    "capex": 0.148,
+    "rev": 3.93,
+    "kind": "실적"
+   },
+   {
+    "period": "TTM 3Q26",
+    "capex": 0.178,
+    "rev": 4.772,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 0.2094,
+    "rev": 5.2345,
+    "kind": "가이던스"
+   }
+  ],
+  "facilities": {
+   "count": 8,
+   "count_basis": "10-K 위험 요인·콜에서 이름이 나온 생산·본사 거점(Item 2 표의 전체 시설 수는 미확인)",
+   "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm",
+   "items": [
+    {
+     "name": "본사",
+     "location": "미국 매사추세츠 Andover",
+     "owned": "미확인",
+     "use": "본사·연구개발",
+     "capacity": "미확인",
+     "capacity_basis": "사무·연구",
+     "status": "가동"
+    },
+    {
+     "name": "말레이시아 슈퍼센터",
+     "location": "말레이시아 Penang",
+     "owned": "미확인",
+     "use": "반도체 서브시스템 생산",
+     "capacity": "미확인",
+     "capacity_basis": "램프 중",
+     "status": "증설 중"
+    },
+    {
+     "name": "화학 장비 공장(신규)",
+     "location": "중국 Guangzhou",
+     "owned": "미확인",
+     "use": "도금 장비",
+     "capacity": "미확인",
+     "capacity_basis": "완공 시 장비 캐파 2배(3Q 콜)",
+     "status": "건설 중"
+    },
+    {
+     "name": "양저우 공장",
+     "location": "중국 Yangzhou",
+     "owned": "미확인",
+     "use": "생산",
+     "capacity": "미확인",
+     "capacity_basis": "건설 중(10-K)",
+     "status": "건설 중"
+    },
+    {
+     "name": "방콕 공장",
+     "location": "태국 Bangkok",
+     "owned": "미확인",
+     "use": "생산",
+     "capacity": "미확인",
+     "capacity_basis": "건설 중(10-K)",
+     "status": "건설 중"
+    },
+    {
+     "name": "멕시코 생산 거점",
+     "location": "멕시코",
+     "owned": "미확인",
+     "use": "생산",
+     "capacity": "미확인",
+     "capacity_basis": "10-K 비용 상승 거점",
+     "status": "가동"
+    },
+    {
+     "name": "루마니아 생산 거점",
+     "location": "루마니아",
+     "owned": "미확인",
+     "use": "생산",
+     "capacity": "미확인",
+     "capacity_basis": "10-K 비용 상승 거점",
+     "status": "가동"
+    },
+    {
+     "name": "Atotech 화학 본부",
+     "location": "독일 Berlin",
+     "owned": "미확인",
+     "use": "화학 연구·생산",
+     "capacity": "미확인",
+     "capacity_basis": "10-K 거점",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "시설 좌표·건물 윤곽 등록 전 — 위성 판독은 다음 회차(광저우 공장 위치 확인 필요)"
+ },
+ "pq": {
+  "none": "출하량·평균 단가를 공시하지 않는다"
+ },
+ "sync": {
+  "none": "매출이 출하지 기준이고 생산이 미국·말레이시아·중국·유럽에 흩어져 한 나라 무역 지표와 맞지 않는다 — 대신 WFE·PCB 생산이 동인"
+ },
+ "recurring": {
+  "share": 0.25,
+  "kind": "소모품(도금 화학)·서비스",
+  "base": "화학 장비 설치 기반(대수 미공시) — 전용 화학 부착률 85% 초과(3Q 콜)",
+  "years_to_recurring": 2,
+  "source": "3Q 콜 — 화학 매출은 주문 뒤 20~30개월. 비중 25%는 전자·패키징 화학 + 서비스 몫 추정(추정)"
+ },
+ "midterm": {
+  "sub": "semicap",
+  "etf": "NASDAQ:SMH",
+  "why": "반도체 장비 — 대중 수출 규제·관세 노출(해외 매출 81%)"
+ },
+ "ma": {
+  "none": "최근 3년 안 인수 없음(Atotech 인수는 2022-08 종결) — 10/19 Ophir Optics를 TTM에 매각 합의(8-K)는 매각이라 시너지 모델 대상이 아니다"
+ },
+ "leaders": {
+  "as_of": "2026-12-15",
+  "summary": "John Lee가 2019년부터 CEO로 Atotech 인수(2022)와 차입 축소를 이끌었다. CFO Ram Mayampurath는 2024년 10월 합류했다",
+  "people": [
+   {
+    "name": "John Lee",
+    "role": "사장·CEO",
+    "since": "2019",
+    "profile": "Atotech 인수·반도체+전자 두 축 전략",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526133378/mksi-20260331.htm"
+   },
+   {
+    "name": "Ram Mayampurath",
+    "role": "CFO",
+    "since": "2024-10",
+    "profile": "차입 조기 상환·자사주 승인",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "반도체 장비사·칩 제조사 장기 관계",
+    "strength": 3,
+    "exposure": "미확인",
+    "basis": "회사 발표",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526066820/mksi-20251231.htm"
+   }
+  ]
+ },
+ "social": {
+  "as_of": "2026-12-15",
+  "summary": "리테일 언급이 적다(Quantral 7일 50·Weak, 월간 요약 없음). 셀사이드는 매수 일색이다",
+  "narratives": [
+   {
+    "channel": "셀사이드",
+    "theme": "AI가 WFE와 PCB를 동시에 끈다",
+    "expectation": "상향",
+    "vs_fact": "확인 — 3Q 매출 +43%, 4Q 가이던스 +44%",
+    "share": 0.6
+   },
+   {
+    "channel": "언론",
+    "theme": "177% 올랐다 — 이미 반영?",
+    "expectation": "혼재",
+    "vs_fact": "확인 — 고점 대비 −56%로 이미 되돌림",
+    "share": 0.4
+   }
+  ],
+  "turn": "6/30 종가 고점 $444.80 뒤 반도체 장비주 배수 축소로 하락, 3Q 실적 다음 날 −9.3%",
+  "views": [
+   {
+    "side": "강세",
+    "claim": "이익 추정이 오르는데 배수가 10배로 내려와 싸다",
+    "basis": "Yahoo Finance 요약 기사",
+    "source": "Yahoo Finance",
+    "date": "2026-11-08",
+    "check": "확인"
+   },
+   {
+    "side": "약세",
+    "claim": "AI 칩 수요 호재가 이미 가격에 들어갔다",
+    "basis": "Yahoo Finance 요약 기사",
+    "source": "Yahoo Finance",
+    "date": "2026-12-03",
+    "check": "사실관계 미확인"
+   }
+  ],
+  "few": true
+ },
+ "events": [
+  {
+   "date": "2026-02-17",
+   "tag": "4Q25 실적",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-05-06",
+   "tag": "1Q26 실적",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-05",
+   "tag": "2Q26 실적",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-19",
+   "tag": "Ophir 매각 합의(8-K)",
+   "kind": "ma"
+  },
+  {
+   "date": "2026-11-04",
+   "tag": "3Q26 실적·$500M 자사주 승인",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "GS 목표가 $320 상향",
+   "kind": "rating"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-17",
+   "kind": "실적",
+   "tag": "4Q25 실적",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-06",
+   "kind": "실적",
+   "tag": "1Q26 실적",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-08-05",
+   "kind": "실적",
+   "tag": "2Q26 실적",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-04",
+   "kind": "실적",
+   "tag": "3Q26 실적·4Q 가이던스 $1.49B",
+   "q": "3Q26",
+   "session": "after"
+  }
+ ],
+ "guru": {
+  "horizon_years": 5,
+  "target_multiple": 2,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "매출 컨센서스 FY26 $5.23B → FY27 $6.45B(+23%), 회사는 2028 WFE 약 $300B 대비 캐파를 준비 중",
+    "evidence": "3Q 콜·보도자료 https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "TTM GAAP 영업이익 $869M ÷ 투하자본 $6.6B ≈ 13% — 인수 영업권 $2.6B가 수익률을 누른다(조정 기준은 더 높다)",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/1049502/000119312526449631/mksi-20260930.htm"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "CAPEX는 매출의 3~5%로 낮고 잉여현금흐름(3Q $243M)을 차입 상환에 쓰며 순레버리지를 3.9배 → 2.4배로 낮췄다",
+    "evidence": "3Q 보도자료 https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "CEO가 Atotech 통합 뒤 차입을 줄이며 2년 만에 이익을 두 배로 — 단 12개월 내부자 매도 37건 $35.7M·매수 0건(절반 이상 사전 계획)",
+    "evidence": "Form 4·위임장 https://www.sec.gov/Archives/edgar/data/1049502/000119312526133378/mksi-20260331.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "4분기 연속 컨센서스 상회, 영업이익률 8년 넘어 최고, FY27 EPS 추정 90일 +13%",
+    "evidence": "3Q 보도자료 https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "Fwd P/E 10.0배는 동종 중앙값 약 10.4배와 비슷해 상대적으로 싸지 않다 — 다만 6월 31배에서 내려와 절대 수준은 낮다",
+    "evidence": "knowledge/models/companies/us-mksi/datapack.json peers"
+   }
+  },
+  "dissent": {
+   "view": "moat_returns",
+   "why": "인수 영업권 때문에 GAAP 자본수익률이 낮고 사이클 하강기엔 차입이 다시 부담이 된다"
+  },
+  "hold": {
+   "kpis": [
+    "반도체 매출 성장률 vs WFE",
+    "화학 유기 성장률",
+    "순레버리지"
+   ],
+   "rule": "가격만 빠지고 지표가 살아 있으면 판단을 유지한다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익은 두 배, 배수는 절반",
+    "claim": "조정 EPS 3Q25 $1.93 → 3Q26 $4.18, Fwd P/E 6월 말 31배 → 10배",
+    "evidence": "보도자료·배수 이력",
+    "variant": "시장은 지금 이익을 정점으로 본다",
+    "proof": "2027 WFE 전망",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm"
+   },
+   {
+    "title": "화학은 시차를 두고 온다",
+    "claim": "화학 장비 2026 $300M+, 화학 매출은 20~30개월 뒤",
+    "evidence": "3Q26 콜(2026-11-04)",
+    "variant": "2027 하반기 마진 상향",
+    "proof": "1H27 화학 유기 성장",
+    "source": "3Q26 콜(2026-11-04)"
+   },
+   {
+    "title": "차입이 줄어든다",
+    "claim": "순레버리지 2.4배, 연초 이후 $450M+ 상환",
+    "evidence": "3Q 보도자료",
+    "variant": "주주 환원 단계 진입",
+    "proof": "자사주 집행",
+    "source": "https://www.sec.gov/Archives/edgar/data/1049502/000119312526447410/mksi-20261102.htm"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-08-05",
+    "status": "완료",
+    "kind": "생성",
+    "event": "2Q 실적 상회",
+    "reaction": "하락",
+    "check": "완료"
+   },
+   {
+    "date": "2026-11-04",
+    "status": "완료",
+    "kind": "생성",
+    "event": "3Q 상회·4Q $1.49B 가이던스",
+    "reaction": "하락",
+    "check": "완료"
+   },
+   {
+    "date": "2027-02-16",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·1Q27 가이던스(예상)",
+    "reaction": "미정",
+    "check": "반도체 성장·총마진"
+   },
+   {
+    "date": "2027-05-05",
+    "status": "예정",
+    "kind": "확인",
+    "event": "1Q27 실적(예상)",
+    "reaction": "미정",
+    "check": "화학 소모품 가속"
+   }
+  ],
+  "trade": {
+   "watch": "11/5 종가 저점 $176.82·11/25 $183.82",
+   "confirm": "1Q27 가이던스 반도체 성장 유지",
+   "invalid": "WFE 전망 하향·반도체 매출 감소",
+   "trim": "목표주가 근처",
+   "style": "실적일 변동 ±10%"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "이익 두 배인데 배수 10배 — 화학 소모품이 2027 마진을 올린다",
+    "evidence": [
+     "Fwd P/E 10.0배",
+     "부착률 85%"
+    ],
+    "falsifier": "2027 WFE 감소"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "4분기 연속 상회·차입 축소",
+    "evidence": [
+     "순레버리지 2.4배"
+    ],
+    "falsifier": "가이던스 하향"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "사이클 정점이 가까워 배수가 낮은 게 맞다",
+    "evidence": [
+     "주가 −56%에도 추정 상향"
+    ],
+    "falsifier": "2027 WFE 전망 상향"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "차입 $3.8B·영업권이 하강기에 부담",
+    "evidence": [
+     "GAAP ROIC 약 13%"
+    ],
+    "falsifier": "순레버리지 2배 아래"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "AI CAPEX 과잉투자 붕괴 시 장비·PCB 동시 타격",
+    "evidence": [
+     "해외 매출 81%"
+    ],
+    "falsifier": "데이터센터 수익성 지속"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "EPS는 1년에 두 배, 배수는 3분의 1이 됐다"
+     },
+     {
+      "seat": "Buy",
+      "text": "네 분기 연속 상회했다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "정점 이익엔 낮은 배수가 맞다"
+     },
+     {
+      "seat": "Sell",
+      "text": "차입 $3.8B가 남았다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "AI CAPEX가 꺾이면 두 사업이 함께 빠진다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "화학 매출 성장의 대부분은 기존 설치분이다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "순레버리지는 1년에 1.5배 내려갔다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "총마진은 47.5%에서 멈췄다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "경영진은 데이터센터가 가동되고 수익을 낸다고 확인했다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Neutral",
+      "text": "공매도 8%가 정점에 걸었다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "중국 현지 경쟁이 화학 장비 가격을 누른다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "NAND 그린필드는 2028년에 시작한다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "목표가 하향이 이어졌다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "자사주 $500M 승인은 현금 여유의 신호다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "증분 마진 50%는 이미 컨센서스에 있다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "유지",
+      "moved": "Strong Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "유지",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Neutral",
+      "text": "추정 상향 폭을 보고 Buy로",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Sell",
+      "text": "차입 감소 확인 전 중립",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "사이클 위험은 남는다",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Strong Buy",
+    "Buy": "Buy",
+    "Neutral": "Buy",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "배수는 사이클 정점 할인을 이미 크게 반영했고, 남은 쟁점은 2027 WFE와 화학 마진 전환이다"
+  }
+ },
+ "unknown_hunt": [
+  {
+   "item": "13F 기관 증감",
+   "tried": [
+    "Fiscal.ai holders(한도)",
+    "Easyconomics 개요",
+    "SEC 13G 목록"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "시설별 캐파·소유 구분",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "고객 이름",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "부품 리드타임·공급사 몫",
+   "tried": [
+    "10-K",
+    "콜",
+    "보도"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "Ophir 매각 금액·종결 시점",
+   "tried": [
+    "8-K 목록",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "경영진 정치·학연 연결",
+   "tried": [
+    "위임장",
+    "10-K",
+    "8-K"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "투자자 설명회 일정",
+   "tried": [
+    "8-K 목록",
+    "콜",
+    "뉴스"
+   ],
+   "found": "없음"
+  }
+ ],
+ "overrides": {
+  "margin_base": {
+   "target": 0.27,
+   "lr": 0.24
+  },
+  "why": "GAAP 영업이익률이 3Q 23%, 4Q 가이던스 28%(조정)이고 무형 상각 연 $250M이 GAAP를 누른다. 2년차 27%(FY27 컨센서스 역산 약 26%), 장기 24%로 사이클 평균을 반영(추정)"
+ }
+}
