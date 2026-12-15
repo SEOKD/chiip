@@ -4,7 +4,8 @@ Report 피드처럼 엔진이 조립한다. 모델은 내용만 JSON으로 쓴�
 입력(outputs/article/sources/<YYYYMMDD_HHMM>_feed.json):
   {"time": "16:24", "items": [{"icon": "⚡", "name": "Alphabet", "code": "GOOGL", "event": "사건 한 줄", "biz": "사업 1줄",
      "view": "판단 한 문장", "insight": 7, "conviction": 8, "basis": "1차 서류", "why": ["근거 줄"], "against": "다른 해석 → 가를 자료",
-     "next": "다음 확인", "links": [["8-K 원문", "https://..."]], "read": "https://… 모델이 실제로 열어 읽은 원문 주소"}],
+     "next": "다음 확인", "links": [["8-K 원문", "https://..."]], "read": "https://… 모델이 실제로 열어 읽은 원문 주소",
+     "need": ["(🧾 제품 문서만, 선택) 요구 조건 줄"], "new": ["(선택) 새로 나온 것 줄"]}],
    "brief": [{"name": "삼성전자", "code": "005930", "line": "결론 한 마디", "link": ["보도", "https://..."]}],
    "empty": ["미보도 원문"], "zacks": false}
   본문 확인 관문(2026-11-14 마스터 지시 "본문을 반드시 확인하는 구조"): items·brief마다 "read"에 실제로 열어 읽은 원문 주소를 쓴다
@@ -87,7 +88,12 @@ def block(n, x):
     icon = icon_for(x)   # 번호(①②…)는 쓰지 않는다(2026-11-20 마스터 지시)
     head = f"**{icon} {x['name']} {x['code']}｜{x['event']}**" if x.get("code") else f"**{icon} {x['name']}｜{x['event']}**"
     # 양식(마스터 지시 2026-11-27): ■기업 문단으로 분리, ■ 뒤 공백 없음, 결론도 · 줄
-    parts = [head, f"**■기업**\n· {x['biz']}", f"**■결론**\n· **{x['view']}**", "**■근거**\n" + "\n".join(f"· {w}" for w in (x.get("why") or [])[:MAX_WHY])]
+    parts = [head, f"**■기업**\n· {x['biz']}"]
+    # 🧾 제품 문서 해설(2026-12-16 마스터 지시 "팔로업 기업 공식 웹사이트의 제품 설명서도 해설해 텔레그램 피드로") — 요구 조건 → 새로 나온 것 → 결론(의미)
+    for key, title in (("need", "요구 조건"), ("new", "새로 나온 것")):
+        if x.get(key):
+            parts.append(f"**■{title}**\n" + "\n".join(f"· {w}" for w in x[key][:MAX_WHY]))
+    parts += [f"**■결론**\n· **{x['view']}**", "**■근거**\n" + "\n".join(f"· {w}" for w in (x.get("why") or [])[:MAX_WHY])]
     chk = ([f"· 반대: {x['against']}"] if x.get("against") else []) + ([f"· 다음: {x['next']}"] if x.get("next") else [])
     if chk:   # 반대·다음 확인은 한 문단으로(2026-11-25 마스터 지시 "직관적으로 읽히게 간결하게")
         parts.append("**■반대·다음 확인**\n" + "\n".join(chk))
@@ -108,9 +114,10 @@ def wordy(d):
         for k in ("event", "biz", "view", "against", "next"):
             if len(str(x.get(k) or "")) > LIMITS[k]:
                 bad.append((nm, k, len(str(x[k])), LIMITS[k]))
-        for w in x.get("why") or []:
-            if len(w) > LIMITS["why"]:
-                bad.append((nm, "why", len(w), LIMITS["why"]))
+        for k in ("why", "need", "new"):   # 제품 문서 칸(need·new)도 근거 줄과 같은 한도
+            for w in x.get(k) or []:
+                if len(w) > LIMITS["why"]:
+                    bad.append((nm, k, len(w), LIMITS["why"]))
         if len(x.get("why") or []) > MAX_WHY:
             bad.append((nm, "why 줄 수", len(x["why"]), MAX_WHY))
     for b in d.get("brief") or []:

@@ -202,6 +202,21 @@ def gather(now):
             ir[key] = {"counterparty": cp, "src": "IR 문서·공시(공급망 상대방)" if cp else "IR 문서·공시", "at": t.isoformat(timespec="minutes"), "name": it.get("title"), "ids": list(it.get("entities_matched") or []),
                        "event": f"{it.get('period') or ''} 실적 자료 · 발표 {dd}", "insight": 4, "primary": True, "basis": it.get("source_id"), "docs": [f"{it.get('kind') or it.get('tier')}: {doc}"]}
     cands += list(ir.values())
+    # ③-b 팔로업 기업 공식 사이트 제품·기술 문서(2026-12-16 마스터 지시 "제품 설명서 관련 내용도 업데이트되면 해설해 텔레그램 피드로. 아니면 기사 소재로 다뤄")
+    # 회사 제품 문서는 사양·출시 시점·적용처가 보도자료보다 구체적이고 국내 보도가 늦다(삼성전기 4단자 Low ESL MLCC 2Q27 출시 — 증권사 채널이 먼저 퍼 날랐다)
+    for day in {now.strftime("%Y%m%d"), (now - timedelta(days=1)).strftime("%Y%m%d")}:
+        for f in (ROOT / "radar" / "inbox" / day).glob("src-product-docs_*.json") if (ROOT / "radar" / "inbox" / day).exists() else []:
+            it = _load(f, {})
+            try:
+                t = datetime.fromisoformat(str(it.get("saved_at") or it.get("detected_at")))
+            except ValueError:
+                continue
+            if t < since:
+                continue
+            cands.append({"src": "제품 문서", "at": t.isoformat(timespec="minutes"), "name": it.get("title"), "ids": list(it.get("entity_ids") or it.get("entities_matched") or []),
+                          "event": f"{it.get('company') or ''} {it.get('doc_kind') or '제품 문서'} 새 글", "view": str(it.get("snippet") or "")[:300], "insight": 4, "primary": True,
+                          "basis": "회사 공식 제품·기술 문서(1차)", "links": [["원문", it.get("url")]],
+                          "why": "제품 문서 → 매출은 금지표 — 출시 일정·고객 채택·양산 여부를 따로 확인"})
     # ④ 오늘 리포트
     for f in (ROOT / "outputs" / "industry").glob(now.strftime("%Y%m%d") + "_*.json"):
         d = _load(f, {})

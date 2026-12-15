@@ -1761,3 +1761,18 @@
   terms_note: "2026-12-13 마스터 지시(애니칼라 등 일본 상장사 로그미 로그인 구간 자동 접근). 로그인은 마스터가 직접(구글 계정), 세션 쿠키는 D:\\local-only\\secrets\\cookies\\logmi.txt만. 利用規約 제5조·제6조 확인(크롤링 금지 조항 없음), robots는 일부 봇만 차단. 요청 사이 2초. 전사 원문은 radar/inbox/jp_qa(git 제외)에만, 산출물은 요지·15단어 이하 인용·링크"
   reliability_default: C(제3자 전사)
   enabled: true
+- id: src-product-docs
+  name: 팔로업 기업 공식 사이트 제품·기술 문서 새 글(삼성전기 Component Center·삼성전자 반도체·마이크론·바이코·폼팩터)
+  category: P-보도자료
+  module: product_docs
+  entry: poll
+  method: html
+  endpoint_doc: "config/product_docs.yaml — 목록 페이지(list) 또는 사이트맵 처음 보는 주소(sitemap)"
+  auth: none
+  scope: [T0, T1, T2, 글로벌]
+  interval_min: 60
+  run_on: local
+  doc_type: 제품 문서
+  terms_note: "2026-12-16 마스터 지시 '팔로업하는 기업의 공식 웹사이트의 세일즈 매뉴얼이나 설명서, 제품 설명서 관련 내용도 업데이트되면 해설해 텔레그램 피드로. 아니면 기사 소재로'. robots.txt 확인(5곳 모두 허용, 마벨은 403이라 제외), 회사 공식 공개 페이지, 제목·링크·본문 앞 700자 요약만"
+  reliability_default: 1차(회사 공식 제품 문서)
+  enabled: true

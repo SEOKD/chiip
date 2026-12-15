@@ -1,0 +1,51 @@
+# 팔로업 기업 공식 사이트 제품·기술 문서 감시 — radar/pollers/product_docs.py (src-product-docs)
+# 마스터 지시 2026-12-16: "내가 팔로업하는 기업의 공식 웹사이트의 세일즈 매뉴얼이나 설명서, 제품 설명서 관련 내용도
+# 업데이트되면 위처럼 해설해 텔레그램 피드로 보내줘. 아니면 기사 소재로 다뤄"
+# 대상: 감시 목록(config/watchlist.csv)·포트폴리오(config/portfolio.yaml) 종목 중 robots가 허용하고 목록·사이트맵이 읽히는 사이트.
+# 추가 절차: robots.txt 확인 → 목록 페이지(list) 또는 사이트맵(sitemap) 선택 → 한 줄 추가. 첫 회차는 기준선만 잡는다.
+# 막힌 곳(2026-12-16 확인): 마벨 marvell.com 403(자동 접근 거부) — 넣지 않는다.
+per_site_max: 5      # 회차당 회사별 최대 건수
+bulk_guard: 25       # 한 회차 새 주소가 이보다 많으면 사이트 개편으로 보고 내지 않는다
+
+sites:
+  - id: co-semco
+    name: 삼성전기 Component Center
+    language: ko
+    mode: list
+    lists:
+      - {url: "https://product.samsungsem.com/product-news/list.do?language=kr", section: product-news, kind: 제품 뉴스}
+      - {url: "https://product.samsungsem.com/technical-articles/list.do?language=kr", section: technical-articles, kind: 기술 문서}
+    item_rx: 'goView\((?P<id>\d+)\)">\s*<div class="txt_area">\s*<h3>(?P<title>.*?)</h3>\s*<span>(?P<date>[\d.]+)</span>'
+    view: "https://product.samsungsem.com/{section}/view.do?idx={id}&language=kr"
+    body_marker: 'class="view_content_box_inner"'
+
+  - id: co-samsung
+    name: 삼성전자 반도체
+    mode: sitemap
+    sitemaps: ["https://semiconductor.samsung.com/sitemap.xml"]
+    # 기술 블로그 + 메모리·스토리지·로직 제품 페이지(새 제품 페이지 = 새 제품 공개)
+    path: '/news-events/tech-blog/|/(dram|hbm|ssd|cxl-memory|processor|foundry|image-sensor|power-ic|display-ic)/'
+    skip: '/part-number/|/support/|/compare/|/(kr|cn|jp)/'
+    kind: 제품·기술 페이지
+
+  - id: co-micron
+    name: Micron
+    mode: sitemap
+    sitemaps: ["https://www.micron.com/sitemap.xml"]
+    path: '/about/blog/|/products/(memory|storage|multichip-packages)/'
+    skip: '/products/obsolete/|/part-catalog/'
+    kind: 제품·기술 페이지
+
+  - id: co-vicor
+    name: Vicor
+    mode: sitemap
+    sitemaps: ["https://www.vicorpower.com/sites/vicor/sitemap-lang.xml"]
+    path: '/resource-library/(articles|white-papers|application-notes?|case-studies)/|/products/'
+    kind: 기술 문서
+
+  - id: co-formfactor
+    name: FormFactor
+    mode: sitemap
+    sitemaps: ["https://www.formfactor.com/sitemap.xml"]
+    path: '/blog/|/product/|/applications/'
+    kind: 제품·기술 페이지
