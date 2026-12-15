@@ -1,0 +1,118 @@
+auto: true
+id: asia-tw-8299
+name: Phison Electronics
+ticker: '8299'
+unit: BTWD
+unit_usd: 30257186.0
+industry: semiconductor
+region_mix:
+  TW: 0.2
+  ASIA: 0.45
+  US: 0.25
+  EU: 0.1
+tax: 0.15
+horizon: 10
+as_of: '2026-12-15'
+market:
+  date: '2026-12-15'
+  price: 1495.0
+  shares: 0.229939
+  net_debt: -1.928
+  source: 가격 = 2026-12-14 종가 NT$1,495(공개 시세 개요(Easyconomics company_profile, yfinance,
+    2026-12-14 종가 기준)). 주식 221,439천 주 = 9/30 자본금 NT$2.2144B ÷ 액면 NT$10(TPEx 공개 재무
+    API 1~3Q26 누계 손익·재무상태표 https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci).
+    현금 = 현금 + 당기손익 공정가치 금융자산(유동) NT$27.707B(파이슨 3Q26 연결 재무보고 공시(2026-11-06) https://www.phison.com/wp-content/uploads/2026/11/20261106_PHISON-8299_3Q26-Consolidated-Financial-Report-Announcement_Eng_Official.pdf).
+    차입 NT$25.78B = 공개 시세 개요 총차입 — 2026-05 발행 해외 전환사채 $800M(약 NT$25.6B)와 같은 규모(해외 전환사채
+    $800M 발행(설리번 앤 크롬웰 발표, 2026-06) https://www.sullcrom.com/About/News-and-Events/Highlights/2026/June/SC-Advises-Initial-Purchaser-Phison-Electronics-800-Million-Convertible-Bond-Offering)
+rev0: 286.632
+ic0: 117.591
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.36
+      end: 0.03
+      decay: 0.25
+    margin:
+      m0: 0.33
+      target: 0.15
+      year_target: 5
+      lr: 0.3
+      lam: 0.35
+      anchors:
+      - 0.24
+    s2c: 1.8
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.504
+      end: 0.034999999999999996
+      decay: 0.3
+    margin:
+      m0: 0.33
+      target: 0.2115
+      year_target: 5
+      lr: 0.3
+      lam: 0.25
+      anchors:
+      - 0.24
+    s2c: 2.07
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.216
+      end: 0.024999999999999998
+      decay: 0.3
+    margin:
+      m0: 0.33
+      target: 0.0885
+      year_target: 5
+      lr: 0.3
+      lam: 0.5
+      anchors:
+      - 0.24
+    s2c: 1.53
+mc:
+  sigma_growth: 0.072
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 286.632
+  growth: 컨센서스 1년차 37.9% → 덮어쓰기 1년차 36.0%
+  margin: 1년차 컨센서스 24.0% 고정 → 목표 15%(5년차, 덮어쓰기) → 장기 수렴 30%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.852 → 덮어쓰기 1.8
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.25, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +28.8% 아래·강세 +43.2% 위 확률. 내부 관점(컨센서스 +36.0%, σ 14.0%: 추정 범위 없음 — 5% + 0.25
+    × |성장률|) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: '1년차 성장 36%: FY2027 매출 추정 NT$395.3B ÷ FY2026 NT$286.7B(1곳 추정). 감쇠 0.25
+    — BofA는 NAND 판가 2027년 소폭 하락·2028년 −10~20%를 본다. 출발 이익률 33%: FY2026 영업이익률 36%에서
+    3Q 매출총이익률 하락을 반영(판단). 장기 15%는 2019~2025년 파이슨 영업이익률(대체로 10~15%, FY25 11.4%)에 AI
+    모듈 비중 상승 몫을 조금 더한 판단 — 지금 38%를 영구값으로 두지 않는다. 증분 매출/투하자본 1.8은 재고 중심 운전자본 사업(재고일수
+    274일)을 반영한 판단'
+  shares: 완전 희석 = 기본 0.221439(2026-09-30) + 옵션·RSU·워런트·전환 0.0085 — 해외 전환사채 $800M(2031
+    만기, 무이표, 두 트랜치) — 전환가 미확인. 발행 당시(2026-05)
+notes:
+- 자동 생성(build_drivers) 2026-12-15 — 데이터 묶음 2026-12-15
+- '어닝콜 위험: NAND 가격 상승이 PC·스마트폰 고객의 구매를 줄인다(CEO 12월 발언, 메리츠 정리)'
+- '어닝콜 위험: 재고 NT$111.8B·재고일수 274일 — NAND 가격이 꺾이면 평가손 위험'
+- '어닝콜 위험: 증권사 FY2027 EPS 하향(9월 414 → 11월 중앙값 361)·매출총이익률 44% 전망'
+evidence:
+- 파이슨 3Q26 연결 재무보고 공시(2026-11-06) https://www.phison.com/wp-content/uploads/2026/11/20261106_PHISON-8299_3Q26-Consolidated-Financial-Report-Announcement_Eng_Official.pdf
+- 파이슨 4Q25 연결 재무보고 공시(2026-03-06) https://www.phison.com/images/ir_financial_report/20260306_PHISON%20(8299)_4Q25%20Consolidated%20Financial%20Report%20and%20Feb%20Revenue%20Announcement_Eng_Official.pdf
+- 파이슨 2Q25 연결 재무보고 공시(2025-08-14) https://www.phison.com/images/IR/20250814_PHISON%20(8299)_2Q25%20Consolidated%20Financial%20Report%20%20Announcement_Eng_Official.pdf
+- TPEx 공개 재무 API 1~3Q26 누계 손익·재무상태표 https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+- TPEx 월매출 공시(10·11월) https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+- 파이슨 11월 매출 공시(2026-12-08) https://www.phison.com/wp-content/uploads/2026/12/20261208_PHISON-8299_November-2026-Revenue-Announcement_Eng_Official.pdf
+- 3Q26 실적 설명회 정리(디지털타임즈 대만 bnext, 2026-11) https://www.bnext.com.tw/article/92966/phison-2026q3-earnings-call-ks-pua
+- 3Q26 설명회 기사(UAnalyze) https://uanalyze.com.tw/articles/1094458598
+- 3Q26 매출총이익률·컨센서스 대비 기사(TechNews, 2026-11-09) https://finance.technews.tw/2026/11/09/phisons-third-quarter-gross-margin-declined-as-low-priced-inventory-ran-out/
+- 증권사 추정 변경 보도(공상시보 왕리, 2026-11-19) https://wantrich.chinatimes.com/news/20261119900005-420101
+- 증권사 2027 추정 보도(경제일보, 2026-11) https://money.udn.com/money/amp/story/5607/9575139
+- 해외 전환사채 $800M 발행(설리번 앤 크롬웰 발표, 2026-06) https://www.sullcrom.com/About/News-and-Events/Highlights/2026/June/SC-Advises-Initial-Purchaser-Phison-Electronics-800-Million-Convertible-Bond-Offering
+- 한국 공개 텔레그램 채널(본루팡) 파이슨 CEO 인터뷰 정리(2026-11-20) https://t.me/bornlupin/21208
+- 메리츠증권 공개 텔레그램 11월 매출 정리(2026-12-09) https://t.me/merITz_tech/19842
+- 공개 시세 개요(Easyconomics company_profile, yfinance, 2026-12-14 종가 기준)
+- BofA 글로벌 메모리 연말 주간 요지(노션 IB Report, 2026-12-11, 라이선스 자료 — 외부 공유 금지)
+- BofA 글로벌 메모리 2027 전망 요지(노션 IB Report, 2026-12-05, 라이선스 자료 — 외부 공유 금지)
