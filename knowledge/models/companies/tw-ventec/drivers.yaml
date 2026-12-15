@@ -1,0 +1,84 @@
+auto: false
+id: tw-ventec
+name: Ventec International
+ticker: '6672'
+unit: BTWD
+unit_usd: 30267260
+industry: electronics
+tax: 0.21
+horizon: 10
+as_of: '2026-12-15'
+region_mix:
+  ASIA: 0.65
+  EU: 0.2
+  US: 0.15
+market:
+  date: '2026-12-14'
+  price: 327.5
+  shares: 0.084312
+  net_debt: -1.419
+  source: 가격 = TradingView TWSE:6672 2026-12-14 종가 NT$327.5. 완전 희석 주식 = 기본 82,311,633주(2026-09-30) + 전환사채 잔액 추정 0.0020B주(datapack dilution, 근거 약함).
+    순차입 = 총차입 NT$0.181B − 현금 NT$1.6B(공개 시세 개요 최근 분기, datapack profile)
+rev0: 9.1
+ic0: 5.385
+scenarios:
+  base:
+    prob: 0.4
+    growth:
+      start: 0.45
+      end: 0.035
+      decay: 0.55
+    margin:
+      m0: 0.206
+      target: 0.22
+      year_target: 2
+      lr: 0.15
+      lam: 0.4
+    s2c: 1.7
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.7
+      end: 0.04
+      decay: 0.65
+    margin:
+      m0: 0.206
+      target: 0.27
+      year_target: 2
+      lr: 0.18
+      lam: 0.3
+    s2c: 2.0
+  bear:
+    prob: 0.35
+    growth:
+      start: 0.1
+      end: 0.025
+      decay: 0.5
+    margin:
+      m0: 0.206
+      target: 0.14
+      year_target: 2
+      lr: 0.1
+      lam: 0.5
+    s2c: 1.4
+mc:
+  sigma_growth: 0.08
+  sigma_margin: 0.035
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: FY2026 약 NT$91억 = 1~11월 누계 NT$78.14억(MOPS·TWSE 월매출) + 12월 NT$12.9억(11월 수준 가정)
+  growth: 10~12월 연율 약 NT$150억(FY26의 1.6배)보다 낮게 기본 +45%, 강세 +70%, 약세 +10%. 컨센서스 미입력
+  margin: 출발 20.6%(9개월 영업이익 NT$11.00억 ÷ 매출 NT$53.52억, TWSE) → 3Q 27.5%(법인설명회 보도)를 반영해 기본 22%·강세 27%·약세 14%
+  s2c: 매출 91 ÷ 투하자본(자본 NT$53.85억) = 1.7. 총자본 기준이라 현금 포함 — 근거 약함
+  probs: '확률은 엔진 규칙(scenario_prob)이 계산한다 — 위 입력값은 계산 불가 때의 대비값(가격 효과 의존·AI 고급품 인증 전)'
+  shares: 기본 주식 수. 희석 증권 미확인
+notes:
+- '2026-12-11 신규 작성(알파 6.45). 근거 약함: 컨센서스 미입력, 현금·차입·희석 주식 미확인'
+- '커뮤니티 관심: 집계 없음'
+- '내러티브: 확산·과밀 중간 — 월매출이 숫자로 확인, M7~M9 인증은 2027년 1분기 이후. 부족 해소 시 마진 반전을 약세에 반영'
+- '맥락: 한국 11월 반도체 수출 +265% — AI 수요의 방증일 뿐 동인 숫자 아님'
+evidence:
+- TWSE 손익·재무상태 https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci
+- 월매출 https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv
+- 법인설명회 보도 https://www.ctee.com.tw/news/20261114700151-439901
