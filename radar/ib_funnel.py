@@ -1152,7 +1152,7 @@ def card_text(r, today):
         st = surprise_streak(f["sur"])
         changed.append(f"EPS 서프라이즈 {f['sur'][0]:+.1f}%(" + (f"{abs(st)}분기 연속 {'상회' if st > 0 else '하회'}" if abs(st) >= 2 else "연속 아님") + ")")
     rc = rec_change(f)
-    if rc is not None:
+    if rc is not None and abs(rc) >= 0.05:   # 5%p 미만 변화는 카드에 쓰지 않는다(잡음)
         changed.append(f"순매수 의견 비중 3개월 {rc * 100:+.0f}%p(애널리스트 {f['n_an']}명)")
     ages = [(today - _d(x["date"])).days for x in r["ideas"] if x["family"] not in ("CAL", "FILL") and _d(x.get("date"))]
     now = [f"단서 {min(ages)}일 전" if ages else "명부 순환(탐색)"]
@@ -1174,7 +1174,7 @@ def card_text(r, today):
         priced.append(f"13주 {f['r13']:+.0%}")
     risk = [w for w, _ in r["penalties"]] or ["적신호 없음"]
     return {"changed": " · ".join(changed), "why_now": " · ".join(now), "priced_in": " · ".join(priced) or "미확인(자료 없음)", "risk": ", ".join(risk),
-            "thesis": "·".join(r.get("archetypes") or []) or "미분류"}
+            "thesis": " / ".join(r.get("archetypes") or []) or "미분류"}   # 유형 이름 안에 '·'가 있어 ' / '로 나눈다
 
 
 def record(today, picks=None, rejects=None):
