@@ -19,3 +19,26 @@ fin_min_quarters: 4        # 분기 손익 4개 이상이면 '재무 제공'
 call_max_age_days: 400     # 가장 최근 전문이 이 안이면 '스크립트 제공'
 # 기존 목록 종목 이벤트 → 알파 재산정(scripts/valuation/v2/alpha_watch.py event_rescore) 하루 상한 — 모델 부담(Valuation Queue 회차) 상한
 rescore_daily_max: 15
+# IB식 발굴 깔때기(radar/ib_funnel.py, ADR-055) — 2026-12-15 마스터 지시 "종목 발굴 알고리즘을 IB 리서치 하우스의 접근 방식과 사고 논리,
+# 의사결정 체제를 참조해 고도화하라. 지금 알고리즘보다 더 세분화해라". enabled: false면 2026-12-13 판(daily_new.ranked·pick)으로 돌아간다.
+# 값은 모두 사전값(등록부 prm-funnel-*) — 성적표(py radar/ib_funnel.py --attrib)가 30건 이상 쌓인 뒤 표본 외 검정으로만 바꾼다.
+funnel:
+  enabled: true             # 2026-12-15 켬(시험 tests/test_ib_funnel.py 통과)
+  event_days: 3              # 사건(알림·대기열) 몇 일 안
+  lead_days: 45              # 단서 장부(leads.csv) 몇 일 안 — 수급·특수 상황은 반감기로 줄인다
+  readacross_per_event: 3    # 리드어크로스: 대장주 실적 1건당 같은 세부 산업 동종사
+  fill_pool: 400             # 명부 순환(탐색) 후보 수 — GICS 구성 종목 먼저
+  prefetch: {from_hour: 6, budget_s: 120, ttl_days: 7, top_k: 80, calls_per_min: 48}   # 미국 상위 후보 Finnhub 무료 지표(4회/종목) 미리 받기 — 회차당 시간 예산, 분당 상한 55(다른 기능과 나눔) 아래
+  gate:                      # 유니버스·투자 가능성(자료가 없으면 통과 + 핵심 빈칸으로 점수 상한)
+    mcap_min_usd: 3.0e+8     # 시가총액 하한(기관 커버리지 유니버스)
+    mcap_min_conv_usd: 1.0e+8   # 서로 다른 계열 2개 이상이 겹치면 낮춘 하한
+    adv_min_usd: 1.0e+6      # 10일 평균 거래대금 하한
+    price_min: 2.0           # 주가 하한(달러)
+    dilution_kill_below_usd: 1.0e+9   # 8-K 3.02 미등록 증권 발행 — 이 시가총액 밑이면 탈락, 위면 감점(인수 대가 주식·전환사채일 수 있음 — 12/15 Expro)
+    model_mismatch: true     # 스팩·리츠·은행 지주·우선주·신탁 제외(Fwd 이익 배수·어닝콜 기준 밖) — 사건 종목에도 적용
+  weights: {delta: 0.14, timing: 0.07, expectations: 0.13, quality: 0.11, growth: 0.11, edge: 0.07, convergence: 0.10, sector: 0.10, investability: 0.07, track: 0.10}
+  missing_cap: {max_missing: 2, cap: 5.9}   # 핵심 5항목(변화·기대·질·성장·투자 가능성) 빈칸이 2개를 넘으면 점수 상한
+  tiers: {high: 7.0, core: 5.0, high_min_families: 2, high_min_delta: 6.0, high_max_penalty: 0.5}
+  slate: {per_sector_max: 4, family_max_share: 0.6, micro_max: 4, micro_usd: 1.0e+9, explore_slots: 3, explore_min_samples: 30}
+  prior: {p0: 0.08, k_type: 20, k_sector: 10, logit_slope: 0.9, logit_center: 5.0, refresh_days: 7}
+  half_life_days: {EVT: 3, REV: 5, ATT: 2, TOP: 3, FLOW: 21, SPEC: 30, QNT: 14, CAL: 30, FILL: 3650}

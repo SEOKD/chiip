@@ -216,6 +216,11 @@ def cfg():
     return common.load_yaml("config/daily_new.yaml") or {}
 
 
+def _funnel_on():
+    """IB식 발굴 깔때기(radar/ib_funnel.py, ADR-055, 2026-12-15) — config/daily_new.yaml funnel.enabled"""
+    return bool((cfg().get("funnel") or {}).get("enabled"))
+
+
 EVENT_CATS = [   # 마스터가 든 사건 종류(2026-12-13 "어닝, 프레스, 콘퍼런스, MOU, M&A, 내러티브, 테마")
     ("어닝", r"실적|어닝|earnings|決算|業績|가이던스|guidance|上方修正|下方修正|results|trading.?update|pre.?close|interim|half.?year|full.?year|잠정"),   # 8-K 자체는 어닝이 아니다(항목 2.02만 '실적')
     ("프레스", r"보도자료|press|newsroom|IR 자료"),   # 8-K 항목 7.01(공정 공시 자료)은 프레스로 센다
@@ -377,6 +382,9 @@ def tier(i, cov=None, seed=None, today=None):
 
 def ranked(today):
     """사건 수렴·가중치로 묶고 → (A·U 먼저, 사건 → 명부 순환, 등급, 점수) 순서. 이미 알파를 매겼거나 할당된 종목은 뺀다"""
+    if _funnel_on():   # 2026-12-15 IB식 깔때기(ADR-055) — 아래 2026-12-13 판은 funnel.enabled: false일 때
+        import ib_funnel
+        return ib_funnel.ranked(today)
     seen = seen_ids()
     seen_tk = {ticker(x) for x in seen}
     agg, order = {}, []
@@ -413,6 +421,9 @@ def ranked(today):
 
 def pick(today, n=None):
     """하루 n종목 — 시장 할당(config/daily_new.yaml quota) 안에서 순위대로. 본토 중국은 넣지 않는다"""
+    if _funnel_on():   # 2026-12-15 IB식 깔때기 — 위원회 규칙(시장 할당·등급·섹터·계열·초소형 상한·탐색 몫)
+        import ib_funnel
+        return [{k: v for k, v in r.items() if k not in ("ideas", "best", "feat", "subs", "penalties", "kills")} for r in ib_funnel.slate(today, n)]
     c = cfg()
     n = n or int(c.get("n", DAILY_N))
     q = c.get("quota") or {}
@@ -515,7 +526,7 @@ def status(today=None):
     return {"today": today.isoformat(), "allocated": st.get("date") == today.isoformat(), "n": st.get("n") if st.get("date") == today.isoformat() else 0,
             "markets": st.get("markets"), "tiers": st.get("tiers"),
             "cov_pending": len(st.get("cov_keys") or []) if st.get("cov_pending") == today.isoformat() else 0,
-            "deadline_hour": int(cfg().get("cov_deadline_hour", 11))}
+            "deadline_hour": int(cfg().get("cov_deadline_hour", 11)), "funnel": _funnel_on(), "conv": st.get("conv") if st.get("date") == today.isoformat() else None}
 
 
 def run(today=None, dry=False, force=False):
@@ -523,6 +534,13 @@ def run(today=None, dry=False, force=False):
     st = common.load_state(STATE, {})
     if st.get("date") == today.isoformat() and not dry:
         return ("오늘 할당 끝", 0)
+    if _funnel_on() and not dry:   # IB식 깔때기 — 할당 전 회차마다 미국 상위 후보 심사 자료(Finnhub 무료 지표)를 시간 예산 안에서 미리 받는다
+        try:
+            import ib_funnel
+            if common.now_kst().hour >= int(ib_funnel.fcfg()["prefetch"]["from_hour"]):
+                ib_funnel.prefetch(today)
+        except Exception as exc:
+            common.record_health("src-funnel-prefetch", False, f"{type(exc).__name__}: {exc}"[:200])
     if common.now_kst().hour < 8 and not dry:
         return ("08시 전", 0)
     if not dry and not force:   # ⓑ 스크립트 제공 확인 대기 — 마감 전이면 Pulse가 확인할 때까지 기다린다
@@ -552,13 +570,20 @@ def run(today=None, dry=False, force=False):
         if new_file:
             w.writeheader()
         for r in rows:
-            tag = f" [{r.get('market', '')}·{r.get('tier', '')}{('·' + '/'.join(r['events'])) if r.get('events') else ''}]" if r.get("market") else ""
+            tag = f" [{r.get('market', '')}·{r.get('tier', '')}{('·' + r['conv'] + ' ' + str(r.get('composite'))) if r.get('conv') else ''}{('·' + '/'.join(r['events'])) if r.get('events') else ''}]" if r.get("market") else ""
             w.writerow({"date": today.isoformat(), "id": r["id"], "name": r["name"], "why": (r["why"] + tag)[:300]})
     mk = {}
     for r in rows:
         mk[r.get("market", "?")] = mk.get(r.get("market", "?"), 0) + 1
     st.update({"date": today.isoformat(), "n": len(rows), "markets": mk, "tiers": {t: sum(1 for r in rows if r.get("tier") == t) for t in "AUBN"},
                "cov_pending": None, "cov_keys": []})
+    if _funnel_on():   # 피치 카드·기각 장부·슬레이트 문서·사전값(7일마다)
+        try:
+            import ib_funnel
+            ib_funnel.record(today)
+            st["conv"] = dict(ib_funnel.LAST.get("funnel", {}).get("picked_tiers") or {})
+        except Exception as exc:
+            common.record_health("src-funnel-record", False, f"{type(exc).__name__}: {exc}"[:200])
     common.save_state(STATE, st)
     return (f"신규 {len(rows)}종목 할당 · 시장 {mk} · 대기열 {q_new}", 0)
 
