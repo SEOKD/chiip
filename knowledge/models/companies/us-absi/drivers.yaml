@@ -1,0 +1,117 @@
+auto: true
+id: us-absi
+name: Absci
+ticker: ABSI
+unit: B$
+unit_usd: 1000000000.0
+industry: biotech
+region_mix:
+  US: 1.0
+tax: 0.21
+horizon: 10
+as_of: '2026-12-15'
+market:
+  date: '2026-12-15'
+  price: 7.93
+  shares: 0.199243
+  net_debt: -0.170441
+  source: 가격 = 12/15 정규장 장중 09:45 ET 무렵 TradingView 시세(미확정). 주식 = 3Q26 10-Q 표지 10/30
+    172,745,810주. 현금 = 9/30 현금 $13.4M + 유가증권 $160.4M = $173.7M(장기 제한 현금 $1.1M 제외).
+    차입 = 장기차입 $0.06M + 운용리스 $3.2M
+rev0: 0.001137
+ic0: 0.048236
+scenarios:
+  base:
+    prob: 0.55
+    growth:
+      start: -0.1205
+      end: 0.035
+      decay: 0.7
+    margin:
+      m0: -118.5
+      target: 0.15
+      year_target: 7
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - -140.0
+      - -130.0
+      - -12.0
+      - -2.0
+      - -0.2
+      - 0.15
+    s2c: 0.5
+  bull:
+    prob: 0.15
+    growth:
+      start: 2.518
+      end: 0.04
+      decay: 0.75
+    margin:
+      m0: -118.5
+      target: 0.23
+      year_target: 7
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - -140.0
+      - -130.0
+      - -12.0
+      - -2.0
+      - -0.2
+      - 0.15
+    s2c: 0.575
+  bear:
+    prob: 0.3
+    growth:
+      start: -0.7361
+      end: 0.030000000000000002
+      decay: 0.6
+    margin:
+      m0: -118.5
+      target: 0.07
+      year_target: 7
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - -140.0
+      - -130.0
+      - -12.0
+      - -2.0
+      - -0.2
+      - 0.15
+    s2c: 0.425
+mc:
+  sigma_growth: 0.12
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 0.001137
+  growth: 컨센서스 1년차 -12.0%, 2년차 0.0%
+  margin: 1~6년차 컨센서스 -14000.0%, -13000.0%, -1200.0%, -200.0%, -20.0%, 15.0% 고정 → 목표
+    15%(7년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.5
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -73.6%~251.8%
+  probs: '근거 계산 {''bear'': 0.3, ''base'': 0.55, ''bull'': 0.15} — 다음 해 매출 성장 분포로 계산
+    — 약세 -42.8% 아래·강세 +119.9% 위 확률. 내부 관점(컨센서스 -12.0%, σ 149.8%: 범위 325.4% ÷ d2(13)
+    × 1.5) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: '완전 희석 = 기본 0.17274581(2026-10-30) + 옵션·RSU·워런트·전환 0.0265 — 3Q26 10-Q 주석
+    9(9/30 잔량): 옵션 22,357,227주·RSU 4,139,782주. 워런트·'
+notes:
+- 자동 생성(build_drivers) 2026-12-15 — 데이터 묶음 2026-12-15
+- '어닝콜 위험: 26주 비교는 투여 7명 대 위약 2명 — 통계적 검정이 없다'
+- '어닝콜 위험: 134일째(투여 26명·위약 13명)에는 비연모 위약 보정이 −2.2개/cm²(계산)로 위약과 차이가 없었다'
+- '어닝콜 위험: 안전성은 맹검 통합 자료 — 투여군과 위약군을 아직 나누지 않았다'
+evidence:
+- https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/exhibit991-26x12x15pr.htm
+- https://www.sec.gov/Archives/edgar/data/1672688/000167268826000156/finalabsciheadlineinteri.htm
+- https://www.sec.gov/Archives/edgar/data/1672688/000167268826000150/exhibit991-2026q310xqpr.htm
+- https://www.sec.gov/Archives/edgar/data/1672688/000167268826000152/absi-20260930.htm
+- https://www.sec.gov/Archives/edgar/data/1672688/000167268826000068/absi-20251231.htm
+- https://www.sec.gov/Archives/edgar/data/1672688/000167268826000078/absi-20260422.htm
+- https://www.sec.gov/Archives/edgar/data/1672688/000119312526281143/d139233d8k.htm
+- https://www.sec.gov/Archives/edgar/data/1672688/000119312526457130/d154240ds3asr.htm
+- https://clinicaltrials.gov/study/NCT07317544
+- https://pubmed.ncbi.nlm.nih.gov/9777765/
+- https://pubmed.ncbi.nlm.nih.gov/12196747/
