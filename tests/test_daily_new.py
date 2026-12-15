@@ -13,7 +13,8 @@ class T(unittest.TestCase):
     def test_pick_skips_seen(self):
         cands = [("us-aaa", "A", "x"), ("co-bbb", "B", "x"), ("us-bbb", "B2", "x"), ("us-ccc", "C", "x")]
         with mock.patch.object(D, "candidates", return_value=cands), mock.patch.object(D, "seen_ids", return_value={"us-aaa", "co-bbb"}), \
-                mock.patch.object(D, "ticker", side_effect=lambda i: {"co-bbb": "us:BBB"}.get(i, "us:" + i[3:].upper())):
+                mock.patch.object(D, "ticker", side_effect=lambda i: {"co-bbb": "us:BBB"}.get(i, "us:" + i[3:].upper())), \
+                mock.patch.object(D, "_funnel_on", return_value=False):   # 12/13 판 시험 — 2026-12-15 IB식 깔때기(ADR-055)가 켜져 있어도
             got = [r["id"] for r in D.pick(date(2026, 12, 7), n=5)]
         self.assertEqual(got, ["us-ccc"])
 

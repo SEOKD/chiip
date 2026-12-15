@@ -91,6 +91,7 @@ class TFlagsGates(unittest.TestCase):
             b = {**a, "name": "BLUE SKY ACQUISITION CORP"}
             self.assertTrue(any("모델 불일치" in g for g in F.gates(b, {}, ["EVT"], c)))
             self.assertTrue(any("모델 불일치" in g for g in F.gates(a, {"industry": "Real Estate"}, ["EVT"], c)))
+            self.assertTrue(any("모델 불일치" in g for g in F.gates(a, {"industry": "Banking"}, ["EVT"], c)))
 
 
 class TScorecard(unittest.TestCase):

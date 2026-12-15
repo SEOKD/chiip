@@ -641,12 +641,15 @@ def red_flags(a, f, c):
     return kills, pen
 
 
+MISMATCH_INDUSTRY = ("Real Estate", "Banking")   # 리츠·은행은 Fwd 이익 배수·DCF·어닝콜 틀 밖(12/13 명부 순환 규칙을 Finnhub 산업으로 넓힘 — 'BANCSHARES'가 이름에 없는 은행도)
+
+
 def gates(a, f, fams, c):
     """투자 가능성·모델 적합 — 탈락 사유 목록(자료가 없으면 통과시키고 '미확인'으로 남긴다)"""
     g = c["gate"]
     out = []
     code = (dn.ticker(a["id"]).split(":", 1) + [""])[1] if ":" in dn.ticker(a["id"]) else ""
-    if g.get("model_mismatch") and (dn._shell({"name": a["name"], "code": code}) or f.get("industry") == "Real Estate"):
+    if g.get("model_mismatch") and (dn._shell({"name": a["name"], "code": code}) or f.get("industry") in MISMATCH_INDUSTRY):
         out.append("모델 불일치(스팩·리츠·은행 지주·우선주·신탁·부동산)")
     mc, adv, px = f.get("mcap_usd"), f.get("adv_usd"), f.get("price")
     floor = float(g["mcap_min_conv_usd"] if len(fams) >= 2 else g["mcap_min_usd"])
