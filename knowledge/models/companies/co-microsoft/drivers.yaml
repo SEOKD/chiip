@@ -1,0 +1,109 @@
+auto: true
+id: co-microsoft
+name: Microsoft
+ticker: MSFT
+unit: B$
+unit_usd: 1000000000.0
+industry: software
+region_mix:
+  US: 0.536
+  Other: 0.464
+tax: 0.19
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-16'
+  price: 422.28
+  shares: 7.446195
+  net_debt: 69.422
+  source: 가격 = 2026-12-15 종가 $422.28(Finnhub·yfinance 일치). 주식 = FQ1 FY27 10-Q 표지 2026-10-22
+    7,426,194,552주. 현금 = 2026-09-30 현금 $20.281B + 단기투자 $44.228B = $64.509B. 차입 = 총차입
+    $133.931B(yfinance 총부채 — 단기 $4.391B·장기 $31.090B 회사채에 운용·금융 리스 부채를 더한 값, 리스 구성은
+    10-Q 리스 주석 기준 추정)
+rev0: 331.839
+ic0: 539.931
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.1732
+      end: 0.035
+      decay: 0.818
+    margin:
+      m0: 0.468
+      target: 0.464
+      year_target: 4
+      lr: 0.42
+      lam: 0.35
+      anchors:
+      - 0.466
+      - 0.463
+      - 0.464
+    s2c: 0.642
+  bull:
+    prob: 0.2
+    growth:
+      start: 0.2168
+      end: 0.04
+      decay: 0.868
+    margin:
+      m0: 0.468
+      target: 0.484
+      year_target: 4
+      lr: 0.42
+      lam: 0.25
+      anchors:
+      - 0.466
+      - 0.463
+      - 0.464
+    s2c: 0.738
+  bear:
+    prob: 0.55
+    growth:
+      start: 0.1604
+      end: 0.030000000000000002
+      decay: 0.718
+    margin:
+      m0: 0.468
+      target: 0.444
+      year_target: 4
+      lr: 0.42
+      lam: 0.5
+      anchors:
+      - 0.466
+      - 0.463
+      - 0.464
+    s2c: 0.546
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 331.839
+  growth: 컨센서스 1년차 17.3%, 2년차 14.8%
+  margin: 1~3년차 컨센서스 46.6%, 46.3%, 46.4% 고정 → 목표 46%(4년차, 덮어쓰기) → 장기 수렴 42%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.642
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 16.0%~21.7%
+  probs: '근거 계산 {''bear'': 0.55, ''base'': 0.25, ''bull'': 0.2} — 다음 해 매출 성장 분포로 계산
+    — 약세 +16.7% 아래·강세 +19.5% 위 확률. 내부 관점(컨센서스 +17.3%, σ 3.0%: 범위 5.6% ÷ d2(52) × 1.5)
+    70% + 외부 관점(같은 규모 >500억$ 실제 1년 성장, 중앙값 +3.6%) 30%'
+  overrides: 규칙의 장기 이익률 15%는 범용 하드웨어 기준이다. GAAP 영업이익률이 FY24 44.6%·FY25 45.6%·FY26
+    46.8%(10-K 계산)이고 동종 대형 3곳(Alphabet·Oracle·Meta)이 33% 안팎이다. 장기 수렴은 42%로 지금보다 5%p
+    낮춰 AI 인프라 감가상각 증가를 반영한다
+  shares: '완전 희석 = 기본 7.426194552(2026-10-22) + 옵션·RSU·워런트·전환 0.0200 — FQ1 FY27 10-Q(표지일
+    2026-10-22) — 같은 10-Q의 분기 희석 가중 주식 7,446M '
+notes:
+- 자동 생성(build_drivers) 2026-12-16 — 데이터 묶음 2026-12-16
+- '어닝콜 위험: 외부 GPU 용량 인도 지연(하반기로 이동)'
+- '어닝콜 위험: Azure 비중 확대로 Microsoft Cloud 매출총이익률 약 65%로 하락'
+- '어닝콜 위험: OpenAI 매출 집중 11%'
+evidence:
+- https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast
+- https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/
+- https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/
+- https://fiscal.ai/company/NasdaqGS-MSFT
+- Microsoft·OpenAI 재편 발표(2025-10-28)
+- Microsoft·NVIDIA·Anthropic 발표(2025-11-18)
+- Barclays 글로벌 기술 콘퍼런스(2026-12-09) 노트
+- '마스터 노션 IB 자료: JPM 2026-12-15 Microsoft Analyst Focus List 편입(요지만, 외부 공유 금지)'
