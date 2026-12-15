@@ -1,0 +1,110 @@
+auto: true
+id: us-camt
+name: Camtek
+ticker: CAMT
+unit: B$
+unit_usd: 1000000000.0
+industry: semicap
+region_mix:
+  CN: 0.492
+  APAC: 0.341
+  KR: 0.074
+  US: 0.058
+  EU: 0.035
+tax: 0.12
+horizon: 10
+as_of: '2026-12-15'
+market:
+  date: '2026-12-15'
+  price: 83.79
+  shares: 0.046945
+  net_debt: -0.387904
+  source: 주식 수 46,725,239주(3Q26 6-K 재무상태표, 2026-09-30). 현금 = 현금성 $280.6M + 단기 예금 $256.0M
+    + 유동 유가증권 $69.9M + 비유동 유가증권 $270.6M = $877.1M(회사 발표 '현금·예금·유가증권 $877.1M'과 같다).
+    차입 = 2030년 만기 0% 전환사채 장부가 $489.2M(액면 $500M, 전환가 $109.34 — 액면 $1,000당 9.1455주).
+    리스 부채는 6-K에 따로 적지 않아 0으로 둔다(사용권 자산 $9.9M)
+rev0: 0.595
+ic0: 0.366576
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.395
+      end: 0.03
+      decay: 0.446
+    margin:
+      m0: 0.2512
+      target: 0.2953
+      year_target: 3
+      lr: 0.24
+      lam: 0.35
+      anchors:
+      - 0.2822
+      - 0.2953
+    s2c: 1.485
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.5294
+      end: 0.034999999999999996
+      decay: 0.496
+    margin:
+      m0: 0.2512
+      target: 0.3174
+      year_target: 3
+      lr: 0.24
+      lam: 0.25
+      anchors:
+      - 0.2822
+      - 0.2953
+    s2c: 1.708
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.2689
+      end: 0.024999999999999998
+      decay: 0.346
+    margin:
+      m0: 0.2512
+      target: 0.2732
+      year_target: 3
+      lr: 0.24
+      lam: 0.5
+      anchors:
+      - 0.2822
+      - 0.2953
+    s2c: 1.262
+mc:
+  sigma_growth: 0.0651
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [0.595, 0.595] (3Q26 실적 보도자료(6-K, 2026-11-04) https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm
+    · 3Q 예비 실적·2027 전망(6-K, 2026-10-14) https://www.sec.gov/Archives/edgar/data/1109138/000117891326004767/zk2636225.htm
+    · 투자자 행사 자료(6-K, 2026-10-14) https://www.sec.gov/Archives/edgar/data/1109138/000117891326004769/zk2636226.htm)
+  growth: 컨센서스 1년차 39.5%, 2년차 19.3%
+  margin: 1~2년차 컨센서스 28.2%, 29.5% 고정 → 목표 30%(3년차, 덮어쓰기) → 장기 수렴 24%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.485
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 26.9%~52.9%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.25, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +33.2% 아래·강세 +46.2% 위 확률. 내부 관점(컨센서스 +39.5%, σ 14.5%: 범위 26.1% ÷ d2(7) ×
+    1.5) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  overrides: '장기 수렴 이익률 24%: FY2021~2025 GAAP 영업이익률 26.3%·25.4%·20.7%·25.2%·25.9%(투자자
+    행사 자료 조정표, 계산)의 평균 약 24.7%를 조금 낮춰 잡았다. 기본값 15%는 이 회사 5년 실적보다 10%p 낮다(판단)'
+  shares: '완전 희석 = 기본 0.046725239(2026-09-30) + 옵션·RSU·워런트·전환 0.0002 — 3Q26 희석 가중
+    주식 51,498천주 − 기본 46,705천주 = 4,793천주 중 전환사채 4,573천 · 전환사채 판정: 2030년 만기 0% 전환사채
+    외가격(전환가 109.34 > 가격 83.79) — 차입'
+notes:
+- 자동 생성(build_drivers) 2026-12-15 — 데이터 묶음 2026-12-15
+- '어닝콜 위험: 부품 부족·셰켈 강세로 매출총이익률 목표 미달(51.1% vs 연말 53~55%)'
+- '어닝콜 위험: 2027 전망은 초기 전망 — 추가 수주 시점·점유·가격 인상 불확실'
+- '어닝콜 위험: 중국 매출 비중(FY2025 49%)과 수출 통제'
+evidence:
+- https://www.sec.gov/Archives/edgar/data/1109138/000117891326005000/zk2636329.htm
+- https://www.sec.gov/Archives/edgar/data/1109138/000117891326004767/zk2636225.htm
+- https://www.sec.gov/Archives/edgar/data/1109138/000117891326004769/zk2636226.htm
+- https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm
+- https://www.sec.gov/Archives/edgar/data/1109138/000117891326005355/xslSCHEDULE_13D_X02/primary_doc.xml
+- https://www.sec.gov/Archives/edgar/data/1109138/000117891326003975/zk2635905.htm
+- https://www.tradingview.com/symbols/NASDAQ-CAMT/documents/
