@@ -1,0 +1,3237 @@
+{
+ "id": "us-inod",
+ "name": "Innodata",
+ "ticker": "INOD",
+ "unit": "B$",
+ "assets": {
+  "as_of": "4Q25",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-12-31",
+   "2024-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     25.928,
+     20.667
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   17.962,
+   16.566
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     2.079,
+     1.998
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     36.571,
+     33.019
+    ],
+    "accum": [
+     22.875,
+     19.16
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 6.889,
+    "amort": 0.0
+   },
+   {
+    "year": 2024,
+    "dep": 5.796,
+    "amort": 0.0
+   }
+  ],
+  "quarters": [
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "da": 1.535,
+    "ppe_net": 3.325,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "da": 1.577,
+    "ppe_net": 4.101,
+    "ppe_gross": 20.667
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "da": 1.563,
+    "ppe_net": 4.679,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "da": 1.601,
+    "ppe_net": 4.71,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "da": 1.749,
+    "ppe_net": 7.143,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 1.976,
+    "ppe_net": 7.966,
+    "ppe_gross": 25.928
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 2.176,
+    "ppe_net": 8.014,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 2.299,
+    "ppe_net": 8.392,
+    "ppe_gross": null
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 2.255,
+    "ppe_net": 8.367,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 4Q25",
+    "TTM 4Q24"
+   ],
+   "rev": [
+    251.663,
+    170.461
+   ],
+   "ebit": [
+    39.873,
+    24.336
+   ],
+   "acq_amort": [
+    2.728,
+    2.006
+   ],
+   "tax_rate": 0.25,
+   "lease_liab": [
+    4.43,
+    4.655
+   ],
+   "lease_rate": 0.0914,
+   "impairment_cum": 0.677,
+   "capital": {
+    "nwc": [
+     28.256,
+     16.648
+    ],
+    "ppe": [
+     7.966,
+     4.101
+    ],
+    "rou": [
+     4.094,
+     4.238
+    ],
+    "goodwill": [
+     2.079,
+     1.998
+    ],
+    "intangibles": [
+     13.983,
+     13.353
+    ],
+    "other": [
+     1.648,
+     1.267
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "1Q24",
+    "end": "2024-03-31",
+    "rev": 26.504,
+    "ebit": 1.33,
+    "cogs": null,
+    "capex": 1.339,
+    "da": 1.266,
+    "amort": null,
+    "bal": {
+     "ar": 14.064,
+     "inv": null,
+     "prepaid": 3.82,
+     "ap": 2.091,
+     "accrued": 3.185,
+     "deferred_rev": 6.668,
+     "ppe": 2.137,
+     "rou": 4.815,
+     "goodwill": 2.056,
+     "intangibles": 13.825,
+     "other": 2.018
+    },
+    "lease": 5.273
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-06-30",
+    "rev": 32.553,
+    "ebit": 0.331,
+    "cogs": null,
+    "capex": 2.728,
+    "da": 1.418,
+    "amort": null,
+    "bal": {
+     "ar": 18.162,
+     "inv": null,
+     "prepaid": 3.652,
+     "ap": 3.725,
+     "accrued": 5.354,
+     "deferred_rev": 4.77,
+     "ppe": 3.271,
+     "rou": 4.627,
+     "goodwill": 2.044,
+     "intangibles": 13.91,
+     "other": 2.048
+    },
+    "lease": 5.075
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-09-30",
+    "rev": 52.224,
+    "ebit": 11.421,
+    "cogs": null,
+    "capex": 1.455,
+    "da": 1.535,
+    "amort": null,
+    "bal": {
+     "ar": 23.186,
+     "inv": null,
+     "prepaid": 5.221,
+     "ap": 3.494,
+     "accrued": 4.198,
+     "deferred_rev": 6.5,
+     "ppe": 3.325,
+     "rou": 4.435,
+     "goodwill": 2.084,
+     "intangibles": 13.88,
+     "other": 1.771
+    },
+    "lease": 4.882
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-12-31",
+    "rev": 59.18,
+    "ebit": 11.254,
+    "cogs": null,
+    "capex": 2.219,
+    "da": 1.577,
+    "amort": null,
+    "bal": {
+     "ar": 28.013,
+     "inv": null,
+     "prepaid": 6.09,
+     "ap": 4.554,
+     "accrued": 4.891,
+     "deferred_rev": 8.01,
+     "ppe": 4.101,
+     "rou": 4.238,
+     "goodwill": 1.998,
+     "intangibles": 13.353,
+     "other": 1.267
+    },
+    "lease": 4.655
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-03-31",
+    "rev": 58.344,
+    "ebit": 8.272,
+    "cogs": null,
+    "capex": 2.35,
+    "da": 1.563,
+    "amort": null,
+    "bal": {
+     "ar": 29.577,
+     "inv": null,
+     "prepaid": 6.216,
+     "ap": 4.5,
+     "accrued": 5.729,
+     "deferred_rev": 8.028,
+     "ppe": 4.679,
+     "rou": 4.036,
+     "goodwill": 2.018,
+     "intangibles": 13.57,
+     "other": 1.276
+    },
+    "lease": 4.446
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-06-30",
+    "rev": 58.393,
+    "ebit": 8.911,
+    "cogs": null,
+    "capex": 1.708,
+    "da": 1.601,
+    "amort": null,
+    "bal": {
+     "ar": 34.124,
+     "inv": null,
+     "prepaid": 6.773,
+     "ap": 4.491,
+     "accrued": 5.144,
+     "deferred_rev": 6.485,
+     "ppe": 4.71,
+     "rou": 3.83,
+     "goodwill": 2.086,
+     "intangibles": 13.93,
+     "other": 1.342
+    },
+    "lease": 4.223
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-09-30",
+    "rev": 62.55,
+    "ebit": 11.759,
+    "cogs": null,
+    "capex": 4.228,
+    "da": 1.749,
+    "amort": null,
+    "bal": {
+     "ar": 39.44,
+     "inv": null,
+     "prepaid": 6.478,
+     "ap": 4.389,
+     "accrued": 12.297,
+     "deferred_rev": 7.025,
+     "ppe": 7.143,
+     "rou": 4.332,
+     "goodwill": 2.067,
+     "intangibles": 13.885,
+     "other": 1.524
+    },
+    "lease": 4.677
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 72.376,
+    "ebit": 10.931,
+    "cogs": null,
+    "capex": 2.818,
+    "da": 1.976,
+    "amort": null,
+    "bal": {
+     "ar": 46.51,
+     "inv": null,
+     "prepaid": 6.654,
+     "ap": 9.615,
+     "accrued": 7.8,
+     "deferred_rev": 7.493,
+     "ppe": 7.966,
+     "rou": 4.094,
+     "goodwill": 2.079,
+     "intangibles": 13.983,
+     "other": 1.648
+    },
+    "lease": 4.43
+   }
+  ],
+  "intangible_cap": {
+   "rd": [],
+   "sga": [
+    [
+     2009,
+     16.318
+    ],
+    [
+     2010,
+     15.659
+    ],
+    [
+     2011,
+     19.082
+    ],
+    [
+     2012,
+     22.189
+    ],
+    [
+     2013,
+     17.295
+    ],
+    [
+     2014,
+     16.412
+    ],
+    [
+     2015,
+     16.796
+    ],
+    [
+     2016,
+     19.539
+    ],
+    [
+     2017,
+     20.2
+    ],
+    [
+     2018,
+     15.846
+    ],
+    [
+     2019,
+     19.481
+    ],
+    [
+     2020,
+     18.662
+    ],
+    [
+     2021,
+     27.912
+    ],
+    [
+     2022,
+     37.94
+    ],
+    [
+     2023,
+     30.975
+    ],
+    [
+     2024,
+     42.738
+    ],
+    [
+     2025,
+     59.606
+    ]
+   ]
+  },
+  "missing": [
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "903651",
+  "as_of": "2026-12-13",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-04-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/903651/000110465926048201/tm261509d1_def14a.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm"
+  },
+  "form4_12m": {
+   "filings": 32,
+   "read": 32,
+   "buy_n": 1,
+   "buy_usd": 320900,
+   "sell_n": 75,
+   "sell_usd": 159429244,
+   "sell_planned_n": 0
+  }
+ },
+ "quarters_hist": {
+  "source": "SEC 공시 데이터(XBRL companyfacts) 분기 손익 — 4분기 = 연간 − 9개월, 매출원가 = 직접 운영비(DirectOperatingCosts), 2026년 영업이익 = 매출 − 직접 운영비 − 판관비(태그 미수록분 계산)",
+  "key": "NASDAQ_INOD",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2021-09-30",
+    "rev": 17450000,
+    "cogs": 10703000,
+    "rd": null,
+    "sga": 7262000,
+    "op": -515000,
+    "gp": 6747000,
+    "da": 684000,
+    "other": null
+   },
+   {
+    "period": "2021-12-31",
+    "rev": 19289000,
+    "cogs": 12286000,
+    "rd": null,
+    "sga": 8145000,
+    "op": -1142000,
+    "gp": 7003000,
+    "da": 815000,
+    "other": null
+   },
+   {
+    "period": "2022-03-31",
+    "rev": 21192000,
+    "cogs": 13414000,
+    "rd": null,
+    "sga": 10190000,
+    "op": -2412000,
+    "gp": 7778000,
+    "da": 873000,
+    "other": null
+   },
+   {
+    "period": "2022-06-30",
+    "rev": 19987000,
+    "cogs": 12992000,
+    "rd": null,
+    "sga": 10277000,
+    "op": -3282000,
+    "gp": 6995000,
+    "da": 951000,
+    "other": null
+   },
+   {
+    "period": "2022-09-30",
+    "rev": 18447000,
+    "cogs": 12389000,
+    "rd": null,
+    "sga": 9117000,
+    "op": -3059000,
+    "gp": 6058000,
+    "da": 1012000,
+    "other": null
+   },
+   {
+    "period": "2022-12-31",
+    "rev": 19375000,
+    "cogs": 12738000,
+    "rd": null,
+    "sga": 8356000,
+    "op": -1719000,
+    "gp": 6637000,
+    "da": 1053000,
+    "other": null
+   },
+   {
+    "period": "2023-03-31",
+    "rev": 18839000,
+    "cogs": 12874000,
+    "rd": null,
+    "sga": 7797000,
+    "op": -1832000,
+    "gp": 5965000,
+    "da": 1091000,
+    "other": null
+   },
+   {
+    "period": "2023-06-30",
+    "rev": 19655000,
+    "cogs": 12715000,
+    "rd": null,
+    "sga": 7574000,
+    "op": -634000,
+    "gp": 6940000,
+    "da": 1151000,
+    "other": null
+   },
+   {
+    "period": "2023-09-30",
+    "rev": 22169000,
+    "cogs": 13945000,
+    "rd": null,
+    "sga": 7401000,
+    "op": 823000,
+    "gp": 8224000,
+    "da": 1237000,
+    "other": null
+   },
+   {
+    "period": "2023-12-31",
+    "rev": 26112000,
+    "cogs": 15948000,
+    "rd": null,
+    "sga": 8203000,
+    "op": 318000,
+    "gp": 10164000,
+    "da": 1237000,
+    "other": null
+   },
+   {
+    "period": "2024-03-31",
+    "rev": 26504000,
+    "cogs": 16869000,
+    "rd": null,
+    "sga": 8305000,
+    "op": 1330000,
+    "gp": 9635000,
+    "da": 1266000,
+    "other": null
+   },
+   {
+    "period": "2024-06-30",
+    "rev": 32553000,
+    "cogs": 23202000,
+    "rd": null,
+    "sga": 9020000,
+    "op": 331000,
+    "gp": 9351000,
+    "da": 1418000,
+    "other": null
+   },
+   {
+    "period": "2024-09-30",
+    "rev": 52224000,
+    "cogs": 30893000,
+    "rd": null,
+    "sga": 9910000,
+    "op": 11421000,
+    "gp": 21331000,
+    "da": 1535000,
+    "other": null
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 59180000,
+    "cogs": 32423000,
+    "rd": null,
+    "sga": 15503000,
+    "op": 11254000,
+    "gp": 26757000,
+    "da": 1577000,
+    "other": null
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 58344000,
+    "cogs": 35092000,
+    "rd": null,
+    "sga": 14980000,
+    "op": 8272000,
+    "gp": 23252000,
+    "da": 1563000,
+    "other": null
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 58393000,
+    "cogs": 35370000,
+    "rd": null,
+    "sga": 14112000,
+    "op": 8911000,
+    "gp": 23023000,
+    "da": 1601000,
+    "other": null
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 62550000,
+    "cogs": 37046000,
+    "rd": null,
+    "sga": 13745000,
+    "op": 11759000,
+    "gp": 25504000,
+    "da": 1749000,
+    "other": null
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 72376000,
+    "cogs": 44676000,
+    "rd": null,
+    "sga": 16769000,
+    "op": 10931000,
+    "gp": 27700000,
+    "da": 1976000,
+    "other": null
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 90096000,
+    "cogs": 50304000,
+    "rd": null,
+    "sga": 22892000,
+    "op": 16900000,
+    "gp": 39792000,
+    "da": 2176000,
+    "other": null
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 92142000,
+    "cogs": 49682000,
+    "rd": null,
+    "sga": 26600000,
+    "op": 15860000,
+    "gp": 42460000,
+    "da": 2299000,
+    "other": null
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 95618000,
+    "cogs": 60081000,
+    "rd": null,
+    "sga": 26882000,
+    "op": 8655000,
+    "gp": 35537000,
+    "da": 2255000,
+    "other": null
+   }
+  ]
+ },
+ "call": {
+  "date": "2026-11-05",
+  "prev_date": "2026-08-06",
+  "tone": "up",
+  "tone_score": 5.5,
+  "tone_delta": -1.0,
+  "guidance_direction": "raise",
+  "kpis": {
+   "rev_m": 95.6,
+   "adj_gross_margin": 0.4,
+   "adj_ebitda_margin": 0.185,
+   "eps": 0.29,
+   "net_cash_m": 153.7
+  },
+  "guidance_changes": [
+   "FY26 매출 성장 '40% 이상' → '42% 이상'(4Q 약 $12M 공백을 흡수한 뒤)",
+   "FY27 가이던스는 4Q 실적 때 제시"
+  ],
+  "new_topics": [
+   "CEO 교체 후 첫 콜(라훌 싱갈 CEO, 잭 아부호프 의장) — 6대 성장 동인 프레임(피지컬 AI·RL 환경·신뢰·안전·사전학습~에이전트 엔드투엔드·엔터프라이즈·연방) 신규 제시",
+   "역사적 1위 고객의 10월 중순 프로그램 1건 종료와 4Q 약 $12M 매출 공백, 1Q27까지 대체 기대",
+   "2위였던 고객이 1위로 교체, 3Q $29M·4Q $18M 신규 계약",
+   "하이퍼스케일러 고객에서 5개 프로그램 수주, 2027 매출 $20M 초과 전망",
+   "'템테이션 짐'(지름길·보상 해킹을 드러내는 RL 환경) 신규 범주",
+   "CBRNE 위험 평가 약 $6M SOW 마무리 단계, 에이전트 안전 테스트 약 $2.5M 구두 약속"
+  ],
+  "dropped_topics": [
+   "49% 매출총이익률·'소프트웨어 같은 경제성'·운영 레버리지 강조 — 3Q에는 40% 목표로 회귀, 이익률 상향 언급 사라짐",
+   "최대 고객 비중 % 수치 공개(2Q 37%/34%) — 3Q에는 비중 미공개",
+   "역사적 1위 고객의 연간 YoY 성장 기대(2Q 발언) — 3Q에는 언급 없고 프로그램 종료로 대체",
+   "AI 사이버 트레이닝 스위트·드론 탐지 모델·공개 벤치마크 2건 등 2Q 연구 성과 강조 축소",
+   "하이퍼스케일러 CapEx 약 $700B 등 거시 논거"
+  ],
+  "risks": [
+   "고객 집중: 상위 2개 고객이 9M26 매출 약 73%(Zacks 집계) — 1건 종료가 분기 매출 약 13%를 흔듦",
+   "대체 프로그램 수주가 확정되지 않았다(BWS 질문에 시기 언급 거부) — 1Q27 회복은 가정",
+   "이익률 재설정: GM 40%·EBITDA 18.5%, 저마진 역량 구축형 프로그램을 계속 받겠다는 방침",
+   "EPS는 일회성 세금 혜택(누적 유효세율 12% vs 목표 23~25%)에 기댐",
+   "고객 내재화 우려(최대 고객이 AI 데이터 작업을 내부로 옮길 수 있다는 시장 우려, Tickeron 보도 — 미확인)",
+   "10월 말 감원 보도(약 550명, 인도·필리핀) — 회사 공식 확인 미확인, 공급 능력·수요 신호 해석 불확실"
+  ],
+  "qa_focus": [
+   "Craig-Hallum: 프로그램 종료 시 인력 재배치·재고용 구조, 피지컬 AI의 반복 매출화, 4Q 가이던스 반영 원칙(확정 수주만)·2027 가이던스 시점",
+   "Maxim Group: 매출총이익률 49→40% 하락 원인(믹스), 종료 프로그램과 대체 프로그램 마진 차이, 자본배분(유기적 투자 확대 의미)",
+   "BWS Financial: 대체 프로그램 수주 확정 여부·1Q 시점(회사: 시기 언급 안 함), 신규 3위 고객 매출 비중, 최대 고객 매출 추세"
+  ],
+  "answer": "질문은 프로그램 종료 뒤 인력 재배치, 매출총이익률 49% → 40% 하락의 원인, 대체 프로그램의 시기에 몰렸다. 경영진은 대체 시기를 말하지 않았다",
+  "source": "3Q26 콜(2026-11-05)·2Q26 콜(2026-08-06) 전문 요지 + 실적 보도자료(8-K EX-99.1)",
+  "script": {
+   "kind": "전문",
+   "source": "TradingView 문서(Quartr 전문 4480648)",
+   "date": "2026-11-05",
+   "via": "tradingview"
+  },
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "FY26 매출 성장 가이던스",
+    "label": "FY26 가이던스 +2%p",
+    "prior": "40% 이상",
+    "latest": "42% 이상",
+    "driver": "growth_start",
+    "shift": 0.02,
+    "confidence": 1.0,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F2",
+    "kind": "부정",
+    "item": "역사적 1위 고객 프로그램 종료",
+    "label": "1위 고객 공백 $12M",
+    "prior": "연간 YoY 성장 기대",
+    "latest": "10월 종료, 4Q 약 -$12M, 1Q27 대체 기대(미확정)",
+    "driver": "rev0",
+    "shift": -0.03,
+    "confidence": 0.8,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F3",
+    "kind": "부정",
+    "item": "조정 매출총이익률",
+    "label": "GM 49→40%",
+    "prior": "49%(목표 +9%p)",
+    "latest": "40%(목표 수준), 회사는 40% 계속 제시",
+    "driver": "margin_m0",
+    "shift": -0.09,
+    "confidence": 1.0,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F4",
+    "kind": "부정",
+    "item": "조정 EBITDA 이익률",
+    "label": "EBITDA률 재설정",
+    "prior": "27.5%",
+    "latest": "18.5%, 성장 동인 투자 지속 언급",
+    "driver": "margin_target",
+    "shift": -0.05,
+    "confidence": 0.8,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F5",
+    "kind": "신규",
+    "item": "신규 1위·하이퍼스케일러 수주",
+    "label": "신규 대형 수주",
+    "prior": "2위 고객 34%, 하이퍼스케일러 소규모",
+    "latest": "$29M+$18M 신규 계약, 하이퍼스케일러 2027 >$20M",
+    "driver": "growth_end",
+    "shift": 0.03,
+    "confidence": 0.5,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F6",
+    "kind": "업데이트",
+    "item": "고객 집중 완화",
+    "label": "집중도 소폭 완화",
+    "prior": "1위 37%·2위 34%",
+    "latest": "비슷한 규모 2개 + 3번째 성장, 상위2 9M 73%(Zacks)",
+    "driver": "wacc",
+    "shift": -0.005,
+    "confidence": 0.3,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F7",
+    "kind": "반복",
+    "item": "프로그램형 매출의 단절성",
+    "label": "매출 변동성 확인",
+    "prior": "공백(air gap)도 실패 아님(2Q 발언)",
+    "latest": "실제 4Q 공백 발생, 시기 미언급",
+    "driver": "growth_decay",
+    "shift": 0.05,
+    "confidence": 0.5,
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "id": "F8",
+    "kind": "반복",
+    "item": "현금 증가·무차입",
+    "label": "순현금 +$19M",
+    "prior": "$134M(선수금 제외)",
+    "latest": "$153.7M, ATM 미사용",
+    "driver": "net_debt",
+    "shift": -0.02,
+    "confidence": 1.0,
+    "source": "3Q 콜 11-05"
+   }
+  ]
+ },
+ "as_of": "2026-12-14",
+ "industry": "software",
+ "region_mix": {
+  "US": 0.89,
+  "EU": 0.11
+ },
+ "tax": 0.24,
+ "region_why": "3Q26 미국 외 매출 11%(10-Q). 인력·전달 거점은 필리핀·인도·스리랑카이지만 자본비용의 국가위험은 매출 소재지로 둔다",
+ "main_metric": "eps",
+ "main_metric_why": "흑자이고 순현금이라 P/E가 기본이다. 회사는 조정 EBITDA를 쓰지만 수치 가이던스는 매출 성장률뿐이다. 조정 EPS를 내지 않아 EPS는 GAAP이다",
+ "profile": {
+  "price": 29.3,
+  "shares_basic": 0.034412692,
+  "shares_date": "2026-10-30",
+  "cash": 0.164,
+  "debt": 0.0,
+  "source": "가격 = 12/11 종가(TradingView 실측 일봉). 주식 = 3Q26 10-Q 표지 10/30 34,412,692주. 현금 = 9/30 현금 $164.0M(고객 선수금 포함 — 회사 제시 선수금 제외 순현금 $153.7M). 차입 없음(Wells Fargo 한도 $50M 미사용, 리스 $3.5M 별도)"
+ },
+ "dilution": {
+  "potential_total": 0.002326,
+  "options": 0.00117365,
+  "rsu": 0.001152054,
+  "warrants": 0.0,
+  "converts_shares": 0.0,
+  "date": "2026-10-30",
+  "source": "3Q26 10-Q(9/30 잔량, 표지 날짜에 맞춤): 옵션 1,173,650주(구 플랜 831,770주 행사가 $1.63·2021 플랜 341,880주 $26.92), RSU 665,438·PSU 486,616주. ATM $300M(8/6 설정, 3Q 미사용)은 잠재 희석으로 본문에 적는다"
+ },
+ "financials": {
+  "rev_ttm": 0.350232,
+  "ebit_ttm": 0.052346,
+  "invested_capital": 0.0263,
+  "capex_ttm": 0.010532,
+  "da_ttm": 0.008706,
+  "sbc_ttm": 0.022753,
+  "rnd_ttm": 0.0,
+  "acq_ttm": 0.0,
+  "basis": "GAAP",
+  "note": "TTM = 4Q25~3Q26 분기 합(10-K·10-Q, 4Q25 = 연간 − 9개월). 투하자본 = 자기자본 $176.45M + 리스 $3.53M − 현금 $163.97M + 고객 선수금 약 $10.3M(9/30, 회사 제시 순현금 $153.7M과의 차이). 연구개발은 판관비 안에 있고 따로 공시하지 않는다(0으로 둔다). 인수 없음(2016년이 마지막)"
+ },
+ "sbc_pct_rev": 0.065,
+ "sbc_why": "TTM SBC $22.8M ÷ 매출 $350.2M = 6.5%(XBRL·보도자료, 계산). 회사는 조정 EPS를 내지 않아 EPS는 GAAP이다",
+ "raw": {
+  "retrieved_at": "2026-12-14T19:30:00+09:00",
+  "fiscal_profile": {
+   "companyKey": "NASDAQ_INOD",
+   "price": 29.3,
+   "market_cap": 1.0083,
+   "total_cash": 0.164,
+   "total_debt": 0.0,
+   "shares_outstanding": 0.034412692,
+   "as_of": "2026-12-11",
+   "balance_date": "2026-09-30",
+   "note": "대체 원천(Fiscal.ai 주간 예산 소진, 12/14 21:08까지): 가격 TradingView 12/11 종가, 시가총액 = 가격 × 표지 주식(계산, Easyconomics 개요 $1.008B와 일치). 현금·차입 = 3Q26 10-Q"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025-12": 0.072376,
+    "2026-03": 0.090096,
+    "2026-06": 0.092142,
+    "2026-09": 0.095618
+   },
+   "op_income": {
+    "2025-12": 0.010931,
+    "2026-03": 0.0169,
+    "2026-06": 0.01586,
+    "2026-09": 0.008655
+   }
+  },
+  "quarters_adj": {
+   "ebitda": {
+    "2025-12": 0.015742,
+    "2026-03": 0.024984,
+    "2026-06": 0.025355,
+    "2026-09": 0.017725
+   }
+  },
+  "estimates_sales_m": {
+   "2026_1Q": 90.096,
+   "2026_2Q": 92.142,
+   "2026_3Q": 95.618,
+   "2026_4Q": 80.133,
+   "2027_1Q": 92.452,
+   "2027_2Q": 106.0,
+   "2027_3Q": 121.0,
+   "2027_4Q": 133.0
+  },
+  "estimates_note": "2026 1~3Q 실적, 4Q26·1Q27 = AlphaVantage 분기 평균(3명). 2~4Q27은 FY27 평균 $452.5M(4명)에서 1Q를 빼고 회복 경로(신규 1위 고객·하이퍼스케일러 램프)로 나눈 값(계산·추정)",
+  "shares_cover_implied": 0.034412692,
+  "balance_2026_09_30": {
+   "equity": 0.17645,
+   "debt_current": 0.0,
+   "debt_lt": 0.0,
+   "lease_current": 0.001333,
+   "lease_lt": 0.002195,
+   "cash": 0.163967,
+   "goodwill": 0.002043,
+   "intangibles": 0.014356,
+   "receivables": 0.044399,
+   "accrued": 0.032999,
+   "customer_advances": 0.008607,
+   "deferred_revenue": 0.007887,
+   "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm",
+   "customer_deposits": 0.0103,
+   "customer_deposits_note": "회사 제시 선수금 제외 현금 $153.7M vs 현금 $164.0M의 차이(고객 선수금·통과 비용 재원)"
+  },
+  "sec": {
+   "cik": "903651",
+   "note": "3Q26 10-Q는 반희석 제외 증권을 공시하지 않는다. 옵션 1.2M·RSU 0.28M이 희석 EPS에 포함(자기주식법)"
+  }
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 0.358492,
+   "FY2027": 0.452471
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "ebit_margin": {
+   "FY2026": 0.132,
+   "FY2027": 0.17
+  },
+  "ebit_margin_note": "컨센서스 영업이익률 미공개 — FY26 = 9개월 GAAP 영업이익 $41.4M + 4Q 추정 약 $6M(EPS $0.15 역산) ÷ 매출 $358.5M. FY27 = EPS $1.88 × 희석 약 36M주 ÷ (1 − 세율 24%) − 이자수익 약 $5M을 매출 $452.5M로 나눈 값(계산·추정)",
+  "rev_low": {
+   "FY2027": 0.422185
+  },
+  "rev_high": {
+   "FY2027": 0.480854
+  },
+  "n_analysts": 4,
+  "revisions_90d": {
+   "eps_fy2026": -0.0825,
+   "eps_fy2027": -0.0984
+  },
+  "quarters_est": {
+   "2026Q4": 0.080133,
+   "2027Q1": 0.092452,
+   "2027Q2": 0.106,
+   "2027Q3": 0.121,
+   "2027Q4": 0.133
+  },
+  "quarters_act": {
+   "2025-12": 0.072376,
+   "2026-03": 0.090096,
+   "2026-06": 0.092142,
+   "2026-09": 0.095618
+  },
+  "eps_quarters_est": {
+   "2026Q4": 0.1475,
+   "2027Q1": 0.307,
+   "2027Q2": 0.47,
+   "2027Q3": 0.53,
+   "2027Q4": 0.575
+  },
+  "eps_year": {
+   "FY2026": [
+    1.5093,
+    1.198,
+    1.81
+   ],
+   "FY2027": [
+    1.8823,
+    1.61,
+    2.127
+   ]
+  },
+  "eps_year_note": "FY26 연간 평균 $1.51은 9개월 GAAP 실적 $1.12 + 4Q 추정 $0.15 = $1.27보다 높다 — 증권사 3명의 기준(GAAP·조정)이 섞였다(비교 주의). 분기 경로는 4Q26·1Q27 분기 평균과 FY27 연간 평균에 맞췄다",
+  "ratings": {
+   "buy": 5,
+   "hold": 0,
+   "sell": 0,
+   "as_of": "2026-12-11",
+   "source": "Easyconomics 개요(yfinance 집계)",
+   "target_mean": 90.75,
+   "target_high": 140,
+   "target_low": 37
+  },
+  "target_mean": 90.75,
+  "target_low": 37,
+  "target_high": 140,
+  "surprise": [
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 95.618,
+    "est": 83.322,
+    "basis": "gaap",
+    "earnings_date": "2026-11-05",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.29,
+    "est": 0.169,
+    "basis": "gaap",
+    "earnings_date": "2026-11-05",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 92.142,
+    "est": 86.3103,
+    "basis": "gaap",
+    "earnings_date": "2026-08-06",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.41,
+    "est": 0.213,
+    "basis": "gaap",
+    "earnings_date": "2026-08-06",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 90.096,
+    "est": 76.4652,
+    "basis": "gaap",
+    "earnings_date": "2026-05-07",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.42,
+    "est": 0.0788,
+    "basis": "gaap",
+    "earnings_date": "2026-05-07",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 72.376,
+    "est": 69.4633,
+    "basis": "gaap",
+    "earnings_date": "2026-02-26",
+    "est_src": "yfinance"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.25,
+    "est": 0.2108,
+    "basis": "gaap",
+    "earnings_date": "2026-02-26",
+    "est_src": "yfinance"
+   }
+  ],
+  "price_window": {
+   "from": 43.3,
+   "to": 29.3,
+   "note": "3Q 실적 발표(11/5 장 마감 후) 전 마지막 종가 11/4 $43.30 → 12/11 종가(TradingView 일봉)"
+  },
+  "revisions": {
+   "from_date": "2026-09-15",
+   "to_date": "2026-12-14",
+   "from_label": "90일 전",
+   "source": "AlphaVantage 평균 추정",
+   "rows": [
+    {
+     "period": "FY2026",
+     "metric": "EPS",
+     "from": 1.645,
+     "to": 1.5093
+    },
+    {
+     "period": "FY2027",
+     "metric": "EPS",
+     "from": 2.0877,
+     "to": 1.8823
+    },
+    {
+     "period": "4Q26",
+     "metric": "EPS",
+     "from": 0.3567,
+     "to": 0.1475
+    },
+    {
+     "period": "1Q27",
+     "metric": "EPS",
+     "from": 0.415,
+     "to": 0.307
+    }
+   ]
+  }
+ },
+ "guidance": {
+  "rev_fy0": [
+   0.3574,
+   0.3574
+  ],
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "source": "3Q26 실적 보도자료(2026-11-05): FY26 매출 성장 '42% 이상'(직전 40% 이상, 2월 35% 이상 → 5월 40% 이상). FY25 매출 $251.7M × 1.42 = 하한 $357.4M(계산). 이익률 수치 가이던스 없음(조정 매출총이익률 목표 40%만 언급)",
+  "next": {
+   "period": "4Q26",
+   "rev": 79.5,
+   "rev_cons": 80.1,
+   "unit": "$M",
+   "note": "4Q 매출 = 연간 하한 $357.4M − 9개월 $277.9M(계산 — 회사가 분기 가이던스를 내지 않는다). 최대 고객 프로그램 종료로 약 $12M 공백(콜)"
+  }
+ },
+ "next_event": {
+  "date": "2027-02-25",
+  "tag": "4Q26 실적·FY27 가이던스(예상 — 작년 2/26 기준, 회사 일정 공지 전). 종료 프로그램 대체 수주·2027 성장률"
+ },
+ "forward": {
+  "as_of": "2026-12-11",
+  "ntm": {
+   "eps": 1.4545,
+   "ebitda": 80000000.0,
+   "ebit": null,
+   "revenue": 399585000.0,
+   "rev_ttm": 350232000.0
+  },
+  "horizons": {
+   "2": {
+    "eps": 2.143,
+    "ext": 1
+   },
+   "3": {
+    "eps": 2.46,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "street",
+   "ev_ebitda_fwd": "street"
+  },
+  "source": "대체 원천(Fiscal.ai 주간 한도): 다음 4개 분기 EPS = 4Q26 $0.15·1Q27 $0.31(AlphaVantage 분기 평균, 2명) + 2·3Q27 $0.47·$0.53(FY27 평균 $1.88에서 배분, 추정). 5~8번째 분기 = 4Q27 $0.575 + 2028 1~3Q(2027 분기 +20% 가정), 9~12번째 = +15% 가정(외삽 추정). EBITDA = 다음 4개 분기 매출 $400M × 20%(3Q26 조정 EBITDA율 18.5%와 2Q 27.5% 사이, 추정)"
+ },
+ "multiples_now": {
+  "pe_fwd": 20.14,
+  "pe_fwd2": 13.67,
+  "pe_fwd3": 11.91,
+  "ev_ebitda_fwd": 10.6,
+  "growth": 0.141
+ },
+ "peers_basis": "ntm",
+ "peers_source": "Easyconomics 동종 비교(yfinance, 12/11 종가) — Fwd P/E·P/S·영업이익률·매출 성장. 동종 = AI 데이터·디지털 엔지니어링·CX 아웃소싱 8곳(ExlService·Genpact·EPAM·Globant·Concentrix·TTEC·Grid Dynamics·IBEX — 시총 0.2~5배 5곳). 상장 순수 AI 학습 데이터 기업이 없어(Scale AI 비상장) 인력 기반 데이터·IT 서비스로 묶었다. EV/매출은 P/S로 근사. Fwd 2Y·3Y·분기말 이력은 Fiscal.ai 한도로 미확인",
+ "peers": [
+  {
+   "ticker": "EXLS",
+   "key": "NASDAQ_EXLS",
+   "name": "ExlService",
+   "rev": 2.393,
+   "ebit_margin": 0.148,
+   "mcap": 6.7,
+   "pb": 7.2,
+   "ev_sales": 2.8,
+   "growth": 0.197,
+   "pe_fwd": 16.6,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 27.56
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 19.44
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 16.32
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 20.51
+    }
+   ]
+  },
+  {
+   "ticker": "G",
+   "key": "NYSE_G",
+   "name": "Genpact",
+   "rev": 5.286,
+   "ebit_margin": 0.149,
+   "mcap": 7.4,
+   "pb": 2.7,
+   "ev_sales": 1.4,
+   "growth": 0.073,
+   "pe_fwd": 9.7,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 14.95
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 11.46
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 8.19
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 9.51
+    }
+   ]
+  },
+  {
+   "ticker": "EPAM",
+   "key": "NYSE_EPAM",
+   "name": "EPAM",
+   "rev": 5.643,
+   "ebit_margin": 0.114,
+   "mcap": 7.9,
+   "pb": 2.2,
+   "ev_sales": 1.4,
+   "growth": 0.023,
+   "pe_fwd": 10.8,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 30.49
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 19.42
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 10.75
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 13.59
+    }
+   ]
+  },
+  {
+   "ticker": "GLOB",
+   "key": "NYSE_GLOB",
+   "name": "Globant",
+   "rev": 2.375,
+   "ebit_margin": 0.09,
+   "mcap": 1.9,
+   "pb": 0.9,
+   "ev_sales": 0.8,
+   "growth": -0.01,
+   "pe_fwd": 7.1,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 28.55
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 18.79
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 11.29
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 16.07
+    }
+   ]
+  },
+  {
+   "ticker": "CNXC",
+   "key": "NASDAQ_CNXC",
+   "name": "Concentrix",
+   "rev": 9.0,
+   "ebit_margin": 0.06,
+   "mcap": 1.8,
+   "pb": 1.0,
+   "ev_sales": 0.2,
+   "growth": -0.012,
+   "pe_fwd": 2.6,
+   "hist_q": [
+    {
+     "date": "2024-11-30",
+     "pe_ttm": 12.12
+    },
+    {
+     "date": "2025-02-28",
+     "pe_ttm": 10.83
+    },
+    {
+     "date": "2025-05-31",
+     "pe_ttm": 14.68
+    },
+    {
+     "date": "2025-08-31",
+     "pe_ttm": 10.62
+    }
+   ]
+  },
+  {
+   "ticker": "TTEC",
+   "key": "NASDAQ_TTEC",
+   "name": "TTEC",
+   "rev": 2.0,
+   "ebit_margin": 0.048,
+   "mcap": 0.2,
+   "pb": 2.8,
+   "ev_sales": 0.1,
+   "growth": -0.052,
+   "pe_fwd": 3.2,
+   "hist_q": [
+    {
+     "date": "2023-03-31",
+     "pe_ttm": 19.92
+    },
+    {
+     "date": "2023-06-30",
+     "pe_ttm": 24.87
+    },
+    {
+     "date": "2023-09-30",
+     "pe_ttm": 30.56
+    },
+    {
+     "date": "2023-12-31",
+     "pe_ttm": 120.39
+    }
+   ]
+  },
+  {
+   "ticker": "GDYN",
+   "key": "NASDAQ_GDYN",
+   "name": "Grid Dynamics",
+   "rev": 0.444,
+   "ebit_margin": 0.038,
+   "mcap": 1.2,
+   "pb": 2.2,
+   "ev_sales": 2.7,
+   "growth": 0.097,
+   "pe_fwd": 23.8,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 82.09
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 92.63
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 168.69
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 84.34
+    }
+   ]
+  },
+  {
+   "ticker": "IBEX",
+   "key": "NASDAQ_IBEX",
+   "name": "IBEX",
+   "rev": 0.667,
+   "ebit_margin": 0.093,
+   "mcap": 0.8,
+   "pb": 4.6,
+   "ev_sales": 1.2,
+   "growth": 0.159,
+   "pe_fwd": 14.2,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 12.54
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 8.36
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 9.7
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 13.14
+    }
+   ]
+  }
+ ],
+ "history": {
+  "pe_ttm": [
+   {
+    "date": "2025-12-31",
+    "value": 55.38
+   },
+   {
+    "date": "2026-03-31",
+    "value": 34.8
+   },
+   {
+    "date": "2026-06-30",
+    "value": 57.34
+   },
+   {
+    "date": "2026-09-30",
+    "value": 47.97
+   }
+  ],
+  "pe_ttm_source": "Fiscal.ai company_ratios LTM ratio_price_to_earnings"
+ },
+ "segments_hist": {
+  "segments": {
+   "AI 데이터 엔지니어링(DDS)": [
+    {
+     "period": "2023-09-30",
+     "rev": 16003000
+    },
+    {
+     "period": "2023-12-31",
+     "rev": 19647000
+    },
+    {
+     "period": "2024-03-31",
+     "rev": 19705000
+    },
+    {
+     "period": "2024-06-30",
+     "rev": 25410000
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 44694000
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 51288000
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 50831000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 50576000
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 54779000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 64639000
+    }
+   ],
+   "Synodex(의료 기록 데이터화)": [
+    {
+     "period": "2023-09-30",
+     "rev": 1728000
+    },
+    {
+     "period": "2023-12-31",
+     "rev": 1806000
+    },
+    {
+     "period": "2024-03-31",
+     "rev": 1871000
+    },
+    {
+     "period": "2024-06-30",
+     "rev": 1986000
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 1935000
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 2072000
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 2013000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 2065000
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 1653000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 1591000
+    }
+   ],
+   "Agility(PR·미디어 인텔리전스)": [
+    {
+     "period": "2023-09-30",
+     "rev": 4438000
+    },
+    {
+     "period": "2023-12-31",
+     "rev": 4659000
+    },
+    {
+     "period": "2024-03-31",
+     "rev": 4928000
+    },
+    {
+     "period": "2024-06-30",
+     "rev": 5157000
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 5595000
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 5820000
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 5500000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 5752000
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 6118000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 6146000
+    }
+   ]
+  },
+  "source": "10-K·10-Q 세그먼트 주석(3Q23~4Q25). 1Q26부터 단일 세그먼트 보고로 바뀌어 세그먼트 매출을 공시하지 않는다"
+ },
+ "terms": {
+  "DDS": "Innodata AI 데이터 엔지니어링 사업(옛 세그먼트명)",
+  "Synodex": "의료 기록을 구조화 데이터로 바꾸는 Innodata 플랫폼",
+  "Agility": "Innodata PR·미디어 모니터링 구독 소프트웨어",
+  "RL": "강화학습",
+  "SFT": "지도 미세조정",
+  "RLHF": "사람 피드백 강화학습",
+  "CBRNE": "화학·생물·방사능·핵·폭발물",
+  "SOW": "작업 명세서",
+  "MSA": "기본 서비스 계약",
+  "ATM": "시장가 수시 주식 발행",
+  "PSU": "성과 조건부 주식",
+  "RSU": "양도 제한 주식",
+  "SBC": "주식 보상 비용",
+  "FCF": "잉여현금흐름",
+  "CX": "고객 응대 아웃소싱",
+  "LLM": "대규모 언어 모델",
+  "AI": "인공지능",
+  "CEO": "최고경영자",
+  "CFO": "최고재무책임자",
+  "COO": "최고운영책임자",
+  "CRO": "최고매출책임자",
+  "NSA": "미국 국가안보국",
+  "USSOCOM": "미국 특수작전사령부",
+  "SaaS": "구독형 소프트웨어",
+  "GPU": "그래픽 처리 장치",
+  "IP": "지식재산",
+  "Vicon": "광학식 모션캡처 장비",
+  "Unitree G1": "중국 Unitree의 소형 휴머노이드 로봇",
+  "egocentric": "1인칭 시점 영상",
+  "API": "프로그램 연결 규격",
+  "GCP": "Google 클라우드",
+  "OCI": "Oracle 클라우드",
+  "IT": "정보기술",
+  "LD": "하원 로비 공개 보고서",
+  "PR": "홍보"
+ },
+ "names": [
+  "Innodata",
+  "INOD",
+  "Synodex",
+  "Agility",
+  "Meta",
+  "Microsoft",
+  "Google",
+  "Amazon",
+  "Anthropic",
+  "Databricks",
+  "Snowflake",
+  "Scale AI",
+  "ExlService",
+  "EXLS",
+  "Genpact",
+  "EPAM",
+  "Globant",
+  "GLOB",
+  "Concentrix",
+  "CNXC",
+  "TTEC",
+  "Craig-Hallum",
+  "Maxim Group",
+  "BWS Financial",
+  "Wedbush",
+  "Goldman Sachs",
+  "Wells Fargo",
+  "BlackRock",
+  "IBM",
+  "Mphasis",
+  "Rahul Singhal",
+  "Jack Abuhoff",
+  "Jayant Chauhan",
+  "Michael Rogers",
+  "Richard Clarke",
+  "Ridgefield Park",
+  "Mandaue",
+  "Nasdaq",
+  "Seeking Alpha",
+  "Zacks",
+  "Quartr",
+  "Unitree",
+  "Grid Dynamics",
+  "GDYN",
+  "IBEX",
+  "McGill"
+ ],
+ "narrative": {
+  "as_of": "2026-12-14",
+  "stage": "붕괴",
+  "crowding": "낮음",
+  "summary": "2024~2026 상반기 'Big Tech의 AI 학습 데이터 공급자'로 매출이 2년 새 세 배가 되며 주가가 열 배 넘게 올랐다. 하반기에는 최대 고객 프로그램 종료, 매출총이익률 49% → 40% 재설정, 감원 보도, 집단소송이 겹쳐 '고객 집중·프로그램 단절' 이야기로 뒤집혔다. 남은 강세 축은 신규 1위 고객·하이퍼스케일러 확대와 피지컬 AI·연방 사업이다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "의견 분포",
+      "Buy 5 · Hold 0(12/11, 5명)",
+      "매수 100%",
+      "12/11"
+     ],
+     [
+      "목표가 평균",
+      "$90.75(범위 $37~140)",
+      "현재가 대비 +210%",
+      "12/11"
+     ],
+     [
+      "추정 변화",
+      "FY27 EPS 평균 90일 $2.09 → $1.88(−10%)",
+      "하향",
+      "12/14"
+     ]
+    ],
+    "read": "셀사이드는 매수 의견을 유지했지만 추정과 목표가를 낮췄다(Craig-Hallum $120 → $75 보도). 커버리지가 3~5명으로 얇다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "공매도",
+      "유통 주식 15.0%",
+      "높다",
+      "12/11"
+     ],
+     [
+      "임원 매매",
+      "12개월 장내 매도 75건 약 $159M · 매수 1건 $0.32M",
+      "매도 우위",
+      "12/13"
+     ]
+    ],
+    "read": "공매도 비중이 높고 경영진 매도가 많았다. 11/19 이사 1명의 장내 매수는 1년 만의 첫 매수다. 13F 증감은 Fiscal.ai 한도로 미확인"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "24시간·7일 언급 없음 · 11월 73(Moderate, 5건)",
+      "관심 식음",
+      "12/14"
+     ]
+    ],
+    "read": "리테일 대화는 10월 감원 보도 뒤 급감했고 12월엔 저가 매수 논쟁 글이 간간이 나온다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "최대 고객 프로그램 종료·감원·집단소송",
+      "",
+      "10~12월"
+     ]
+    ],
+    "read": "AI 데이터 수혜주에서 고객 집중 위험 사례로 소개된다"
+   }
+  },
+  "factors": [
+   {
+    "name": "빅테크 AI 학습 데이터 수요",
+    "thesis": "프런티어 모델의 사전학습·평가 데이터 지출이 계속 커진다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "3Q26 매출 $95.6M(+53%), FY26 성장 가이던스 42% 이상",
+    "status": "유지",
+    "falsifier": "FY27 가이던스 성장률 15% 미만",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm"
+   },
+   {
+    "name": "고객 다변화(신규 1위·하이퍼스케일러)",
+    "thesis": "1년 전 매출 5% 미만이던 고객이 1위가 되고 하이퍼스케일러가 3번째 축이 된다",
+    "inputs": "집중도·성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "3Q 신규 계약 $29M + 4Q $18M, 하이퍼스케일러 2027 $20M 초과 전망(직전 12개월 $3.1M)",
+    "status": "강화",
+    "falsifier": "1Q27 매출이 4Q26보다 낮음",
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "name": "피지컬 AI·연방 사업",
+    "thesis": "로봇 학습 데이터(모션캡처 랩)·국방 데이터 라벨링이 새 성장 축",
+    "inputs": "장기 성장",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "연방 5년 연 약 $5M 구두 수주, 로봇 라벨링 62만 건(회사 발표) — 매출 기여 미공시",
+    "status": "유지",
+    "falsifier": "연방 계약 서명 지연",
+    "source": "3Q 콜 11-05"
+   },
+   {
+    "name": "반대 — 고객 집중·프로그램 단절",
+    "thesis": "상위 2개 고객이 매출의 74%이고 계약은 30~90일 통지로 끝난다",
+    "inputs": "멀티플",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "강"
+    },
+    "drives": "multiple",
+    "quant": "3Q26 고객 2곳 43%·31%(10-Q), 4Q 약 $12M 공백",
+    "status": "약화",
+    "falsifier": "3번째 고객 비중 10% 초과",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "name": "반대 — 이익률 재설정",
+    "thesis": "저마진 역량 구축 프로그램과 통과 비용으로 마진이 내려왔다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "revision",
+    "quant": "조정 매출총이익률 49% → 40%, 조정 EBITDA율 27.5% → 18.5%",
+    "status": "약화",
+    "falsifier": "조정 EBITDA율 25% 회복",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm"
+   }
+  ],
+  "lead": {
+   "summary": "Innodata는 빅테크·AI 연구소에 LLM 학습·평가 데이터와 모델 안전성 검증을 파는 데이터 엔지니어링 회사다. 필리핀·인도·스리랑카에 약 1만 명의 전달 인력을 둔다. 3Q26 매출 $95.6M(+53%), 조정 EBITDA $17.7M(18.5%), 희석 EPS $0.29다. 차입이 없고 선수금 제외 순현금이 $153.7M이다",
+   "value_story": "기업가치는 최대 고객 프로그램 종료 뒤 신규 고객이 매출 공백을 1~2분기 안에 메우는지, 매출총이익률이 40% 위에 머무는지가 정한다. Fwd P/E 약 20배로 인력 기반 데이터·IT 서비스 동종 중앙값 12.5배보다 높다 — 성장률 차이(INOD +53% vs 동종 한 자릿수)가 그 프리미엄의 근거다",
+   "premium": {
+    "multiple": "Fwd P/E 약 20배, 동종 중앙값 12.5배의 약 1.6배",
+    "eps": "FY27 EPS 컨센서스 평균 90일 사이 $2.09 → $1.88(−10%)"
+   },
+   "why_excited": "2024년 빅테크 학습 데이터 계약으로 매출이 급증해 2023-12 종가 $7대에서 2026-06-04 종가 고점 $121.50(장중 $125.14)까지 올랐다. 이후 경영진 대량 매도, 10/27 감원 보도(하루 −25%), 11/5 실적의 프로그램 종료·마진 하락이 겹쳐 12/11 종가 $29.30은 종가 고점 대비 −76%다(TradingView 일봉)",
+   "products": [
+    {
+     "kind": "서비스",
+     "name": "AI 데이터 엔지니어링(DDS)",
+     "what": "LLM 사전학습·미세조정 데이터, 모델 평가·안전성 검증, 로봇 학습 데이터",
+     "use": "빅테크·프런티어 AI 연구소의 모델 학습·평가",
+     "money": "프로그램별 작업 명세서(인력·데이터 단가)",
+     "rev_share": 0.88,
+     "rev_share_prev": 0.83,
+     "mix_basis": "FY25 DDS $220.8M ÷ 매출 $251.7M = 87.7%(10-K). 2026은 단일 세그먼트로 미공시 — FY24 83%",
+     "name_en": "AI training data and model evaluation services",
+     "what_en": "Large open-plan delivery center with rows of annotators at dual monitors labeling text and images for AI model training"
+    },
+    {
+     "kind": "제품",
+     "name": "Agility(PR·미디어 인텔리전스)",
+     "what": "보도자료 배포·미디어 모니터링·분석 구독 소프트웨어",
+     "use": "기업 홍보팀",
+     "money": "연간 구독",
+     "rev_share": 0.09,
+     "rev_share_prev": 0.13,
+     "mix_basis": "FY25 $23.5M ÷ $251.7M = 9.3%(10-K)",
+     "name_en": "Media intelligence and PR software",
+     "what_en": "Laptop dashboard showing media coverage charts and press monitoring feeds"
+    },
+    {
+     "kind": "제품",
+     "name": "Synodex(의료 기록 데이터화)",
+     "what": "의료 기록을 보험 심사용 구조화 데이터로 변환",
+     "use": "생명보험·헬스케어 심사",
+     "money": "건당·플랫폼 이용료",
+     "rev_share": 0.03,
+     "rev_share_prev": 0.05,
+     "mix_basis": "FY25 $7.3M ÷ $251.7M = 2.9%(10-K)",
+     "name_en": "Medical record data extraction platform",
+     "what_en": "Stack of scanned medical documents beside a screen showing structured data fields"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "단일 대형 고객(56~61%) 의존에서 비슷한 규모 2개 + 하이퍼스케일러 구조로 이동 중",
+     "evidence": "10-Q 고객 집중 공시",
+     "drives": "multiple",
+     "status": "진행",
+     "falsifier": "신규 1위 고객 발주 감소"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "평가·안전성·RL 환경·피지컬 AI로 확장하지만 3Q엔 저마진 사전학습 데이터·통과 비용이 커져 매출총이익률 40%",
+     "evidence": "3Q 콜·10-Q",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "조정 매출총이익률 45% 회복"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "RL 학습 환경·'템테이션 짐'·모션캡처 랩·1인칭 영상 데이터 수집",
+     "evidence": "3Q 콜",
+     "drives": "multiple",
+     "status": "진행",
+     "falsifier": "신규 범주 매출 미공개 지속"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "프로그램 착수가 빠르지만 종료도 빠르다 — 계약 30~90일 통지 해지, 대체는 '1Q27 기대'(시기 미확정)",
+     "evidence": "10-Q·3Q 콜",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "1Q27 대체 미확인",
+     "lead_time": {
+      "now": [
+       3,
+       5
+      ],
+      "prior": "미확인",
+      "prior_when": "2026-08",
+      "peers": [
+       {
+        "name": "ExlService(계약→매출)",
+        "value": "미확인"
+       },
+       {
+        "name": "Genpact(계약→매출)",
+        "value": "미확인"
+       }
+      ],
+      "unit": "개월",
+      "basis": "프로그램 종료(10월 중순) → 대체 프로그램 매출 기대 시점 1Q27(3Q 콜) — 종료 뒤 재가동까지 약 3~5개월. 회사는 계약→매출 기간을 공시하지 않는다"
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "2016년 이후 인수 없음. 3Q 콜에서 선별적 M&A 검토 언급, ATM $300M 설정",
+     "evidence": "8-K·3Q 콜",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "희석성 인수"
+    },
+    {
+     "lens": "재정정책",
+     "change": "연방 AI 데이터 라벨링(해군 자율체계 1단계)·연 약 $5M 5년 구두 수주 — 서명 전",
+     "evidence": "3Q 콜",
+     "drives": "revision",
+     "status": "진행",
+     "falsifier": "서명 지연"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "고객의 AI 모델 개발 예산(연구개발 OPEX)과 일부 학습 인프라 CAPEX",
+     "evidence": "10-K",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "빅테크 AI 지출 축소",
+     "budgets": [
+      {
+       "business": "AI 데이터 엔지니어링",
+       "budget": "OPEX",
+       "line": "AI 모델 학습·평가 연구개발비",
+       "share": 0.88,
+       "driver": "프런티어 모델 학습 주기",
+       "evidence": "10-K: 매출 대부분이 빅테크 AI 프로그램"
+      },
+      {
+       "business": "Agility·Synodex",
+       "budget": "OPEX",
+       "line": "홍보·보험 심사 운영비",
+       "share": 0.12,
+       "driver": "구독 갱신",
+       "evidence": "FY25 세그먼트 매출(10-K)"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "국방·정보기관 AI 예산 — 연방 데이터 라벨링 사업 진입 초기",
+     "evidence": "3Q 콜",
+     "drives": "revision",
+     "status": "진행",
+     "falsifier": "연방 계약 서명 무산",
+     "house": {
+      "level": 1,
+      "why": "회사 계약에 연결된 세출 의결 확인 못 함"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "AI 행정명령·연방 AI 조달 지침이 평가·안전성 검증 수요의 배경 — 회사 매출과 직접 연결은 미확인",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "AI 안전성 규정 완화",
+     "house": {
+      "level": 1,
+      "why": "행정부 조치"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(회사를 직접 겨냥한 법안 의결을 찾지 못했다. 하원 로비 공개 상위 표본에 없음)",
+     "evidence": "하원 LD",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "AI 학습 데이터 저작권 입법"
+    }
+   }
+  }
+ },
+ "moat": {
+  "summary": "해자는 빅테크·프런티어 연구소와 쌓은 납품 이력과 1만 명 규모의 전문 전달 인력, 빠른 프로그램 착수 능력이다. 다만 계약이 30~90일 통지로 끝나고 고객이 내재화하거나 경쟁사로 옮길 수 있어 해자는 얇다",
+  "items": [
+   {
+    "kind": "빅테크 납품 이력·신뢰",
+    "verdict": "보통",
+    "claim": "매그니피센트 7 중 5곳이 고객이고 신규 하이퍼스케일러가 5개 프로그램을 맡겼다",
+    "evidence": "10-K FY25·3Q 콜",
+    "quant": "하이퍼스케일러 2027 $20M 초과 전망",
+    "falsifier": "신규 고객 확대 중단"
+   },
+   {
+    "kind": "전문 전달 인력·규모",
+    "verdict": "약함",
+    "claim": "필리핀·인도·스리랑카 약 1만 명이 다국어·전문 분야 데이터를 만든다",
+    "evidence": "10-K(직원 10,107명)",
+    "quant": "프로그램 종료 때 인력이 유휴가 된다(10-Q 위험 요인)",
+    "falsifier": "단가 하락"
+   },
+   {
+    "kind": "전환 비용",
+    "verdict": "약함",
+    "claim": "고객이 30~90일 통지로 해지할 수 있고 실제로 최대 고객 프로그램이 끝났다",
+    "evidence": "10-Q 계약 조건",
+    "quant": "4Q 약 $12M 공백",
+    "falsifier": "다년 계약 공시"
+   }
+  ]
+ },
+ "multiple_view": {
+  "adj": 0,
+  "why": "조정 없음 — 고객 집중 위험은 약세 시나리오 확률과 내러티브 단계에 이미 들어갔다"
+ },
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "customers": {
+  "as_of": "2026-09-30",
+  "period": "3Q26",
+  "summary": "3Q26 고객 2곳이 매출의 43%·31%다(10-Q, 이름 미공시). 9개월 누계는 41%·32%. 1년 전엔 한 고객이 56%였다. 매출채권의 67%가 두 고객이다",
+  "items": [
+   {
+    "name": "고객 A(3Q 1위, 이름 미공시)",
+    "alias": "10-Q 'one customer' 43%",
+    "share": 0.43,
+    "prior": 0.05,
+    "basis": "공시",
+    "buys": "사전학습 데이터 프로그램",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm",
+    "why": "1년 전 매출 5% 미만에서 1위로(보도자료). 3Q 계약 $29M·4Q $18M"
+   },
+   {
+    "name": "고객 B(역사적 1위, 이름 미공시)",
+    "alias": "10-Q 'one customer' 31%",
+    "share": 0.31,
+    "prior": 0.56,
+    "basis": "공시",
+    "buys": "학습·평가 데이터 프로그램",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm",
+    "why": "3Q25 56% → 3Q26 31%. 10월 중순 프로그램 1건 종료(4Q 약 $12M)"
+   },
+   {
+    "name": "하이퍼스케일러 고객(이름 미공시)",
+    "alias": "3Q 콜 'large hyperscaler'",
+    "share": 0.01,
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "5개 프로그램",
+    "source": "3Q 콜 11-05",
+    "why": "직전 12개월 매출 $3.1M ÷ TTM $350M ≈ 1%(계산), 2027 $20M 초과 전망"
+   },
+   {
+    "name": "나머지 고객",
+    "alias": "계산",
+    "share": 0.25,
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "데이터·Agility·Synodex",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm",
+    "why": "1 − 43% − 31% − 1%(계산)"
+   }
+  ]
+ },
+ "pipeline": {
+  "none": "공식 수주잔고·잔여 이행 의무를 공시하지 않는다 — 계약이 30~90일 통지로 해지되는 프로그램 사업. 회사가 밝힌 신규 계약($29M·$18M)과 연방 구두 수주는 본문에 적는다"
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "GAAP",
+  "summary": "3Q26 직접 운영비는 매출의 62.8%로 1년 전 59.2%보다 높다. 늘어난 $23.0M 중 약 $21.0M이 고객에게 넘기는 콘텐츠 취득 통과 비용이다. 판관비 28.1%(1년 전 22.0%)",
+  "periods": [
+   {
+    "period": "3Q25",
+    "rev": 0.06255,
+    "cogs": 0.037046,
+    "rd": 0.0,
+    "sga": 0.013745,
+    "other": 0.0
+   },
+   {
+    "period": "3Q26",
+    "rev": 0.095618,
+    "cogs": 0.060081,
+    "rd": 0.0,
+    "sga": 0.026882,
+    "other": 0.0
+   }
+  ],
+  "costs": [
+   {
+    "name": "전달 인력 인건비(직접·간접)",
+    "stage": "매출원가",
+    "pct_rev": 0.36,
+    "prior_pct": "미확인",
+    "fixed": 0.5,
+    "driver": "인원·임금(필리핀·인도)",
+    "basis": "추정",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "name": "콘텐츠 취득(통과 비용)",
+    "stage": "매출원가",
+    "pct_rev": 0.22,
+    "prior_pct": 0.0,
+    "fixed": 0.0,
+    "driver": "사전학습 데이터 프로그램",
+    "basis": "추정",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "name": "클라우드·AI 구독·기타",
+    "stage": "매출원가",
+    "pct_rev": 0.0483,
+    "prior_pct": "미확인",
+    "fixed": 0.6,
+    "driver": "AWS·Azure·OCI·GCP",
+    "basis": "추정",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "name": "판매·일반관리",
+    "stage": "판관비",
+    "pct_rev": 0.2811,
+    "prior_pct": 0.2197,
+    "fixed": 0.7,
+    "driver": "영업·연구 인력·SBC",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm"
+   }
+  ],
+  "products": [
+   {
+    "name": "AI 데이터 엔지니어링(DDS)",
+    "rev_share": 0.88,
+    "gpm": 0.39,
+    "gpm_basis": "FY25 4Q DDS 조정 매출총이익률 39%(보도자료). 2026은 전사 조정 40%",
+    "bom": [
+     {
+      "item": "전달 인력",
+      "share": [
+       0.5,
+       0.65
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm",
+      "pass_through": "미확인",
+      "why": "10-K: 급여가 최대 비용"
+     },
+     {
+      "item": "콘텐츠 취득",
+      "share": [
+       0.2,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm",
+      "pass_through": 1.0,
+      "why": "고객 선수금으로 조달하는 통과 비용"
+     },
+     {
+      "item": "클라우드·AI 도구",
+      "share": [
+       0.05,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm",
+      "pass_through": "미확인",
+      "why": "AWS·Azure·OCI·GCP"
+     }
+    ]
+   },
+   {
+    "name": "Agility(PR·미디어 인텔리전스)",
+    "rev_share": 0.09,
+    "gpm": 0.67,
+    "gpm_basis": "4Q25 조정 매출총이익률 67%(보도자료)",
+    "bom": [
+     {
+      "item": "제3자 콘텐츠 라이선스",
+      "share": [
+       0.3,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm",
+      "pass_through": "미확인",
+      "why": "미디어 원천"
+     },
+     {
+      "item": "개발·운영 인력",
+      "share": [
+       0.3,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm",
+      "pass_through": "미확인",
+      "why": "캐나다 거점"
+     },
+     {
+      "item": "호스팅",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm",
+      "pass_through": "미확인",
+      "why": "클라우드"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-09-30",
+  "summary": "핵심 투입물은 전문 전달 인력과 고객용 원천 콘텐츠다. 인력은 필리핀·인도·스리랑카에 몰려 있고 콘텐츠는 제3자에게서 사 고객에게 넘긴다. 클라우드는 4대 사업자를 함께 쓴다",
+  "links": [
+   {
+    "item": "전달 인력",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "자체 고용 약 1만 명 + 제3자 전달 인력",
+      "role": "데이터 생성·라벨링·평가",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm"
+     }
+    ],
+    "qualified": 3,
+    "capacity": "여유",
+    "capacity_basis": "3Q에 감원(10-Q 인건비 +$0.6M) — 프로그램 종료로 유휴 인력",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 3,
+    "top_share": "미확인",
+    "region_share": 0.85,
+    "region": "필리핀·인도·스리랑카",
+    "secured": "자체 고용",
+    "why": "아시아 거점 집중(10-Q 'most operations in Asia')",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "item": "원천 콘텐츠(사전학습 데이터)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "제3자 콘텐츠 보유자(미공시)",
+      "role": "학습용 원천 데이터",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "3Q 콘텐츠 취득비 약 $21M 증가",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "현물",
+    "why": "고객 선수금으로 조달",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "item": "클라우드·AI 도구",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "Amazon·Microsoft·Oracle·Google",
+      "role": "호스팅·AI 구독",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+     }
+    ],
+    "qualified": 4,
+    "capacity": "여유",
+    "capacity_basis": "4대 클라우드 병행",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 3,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미국",
+    "secured": "장기계약",
+    "why": "Microsoft 라이선스 2029-02까지",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2025-12-31",
+  "unit": "명(직원 수) — 서비스 회사라 생산 캐파 대신 인력",
+  "summary": "모든 시설이 임차이고 합계 약 205,000 sq ft다. 본사는 뉴저지 Ridgefield Park, 전달 거점은 필리핀(Mandaue)·인도·스리랑카·이스라엘·독일, Agility는 캐나다다. 직원 10,107명(2025 말). CAPEX는 매출의 3%(TTM $10.5M, 소프트웨어 자본화 포함)",
+  "current": {
+   "nameplate": 10107,
+   "utilization": "미확인",
+   "basis": "직원 수(2025-12-31) — 가동률 미공시, 3Q에 감원",
+   "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm"
+  },
+  "plans": [
+   {
+    "name": "모션캡처·피지컬 AI 랩(Vicon)",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "2026-09",
+    "capex": 0.0,
+    "blocker": "매출 기여 미공시",
+    "source": "3Q 콜 11-05"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2025",
+    "capex": 0.0097,
+    "rev": 0.251663,
+    "kind": "실적"
+   },
+   {
+    "period": "TTM 3Q26",
+    "capex": 0.010532,
+    "rev": 0.350232,
+    "kind": "실적"
+   },
+   {
+    "period": "다음 12개월",
+    "capex": 0.01,
+    "rev": 0.3996,
+    "kind": "가이던스"
+   }
+  ],
+  "facilities": {
+   "count": 7,
+   "count_basis": "10-K Item 2 — 본사 1곳 + 국가별 임차 거점 6개국(국가 단위로만 공시, 시설별 면적 미공시)",
+   "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm",
+   "items": [
+    {
+     "name": "본사",
+     "location": "미국 뉴저지 Ridgefield Park",
+     "owned": "임차",
+     "use": "본사·전 사업",
+     "capacity": "미확인",
+     "capacity_basis": "사무 시설",
+     "status": "가동"
+    },
+    {
+     "name": "필리핀 전달 거점",
+     "location": "필리핀(Mandaue 포함)",
+     "owned": "임차",
+     "use": "AI 데이터 전달",
+     "capacity": "미확인",
+     "capacity_basis": "국가별 인원 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "인도 전달 거점",
+     "location": "인도",
+     "owned": "임차",
+     "use": "AI 데이터·Synodex",
+     "capacity": "미확인",
+     "capacity_basis": "국가별 인원 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "스리랑카 전달 거점",
+     "location": "스리랑카",
+     "owned": "임차",
+     "use": "AI 데이터·Synodex",
+     "capacity": "미확인",
+     "capacity_basis": "국가별 인원 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "이스라엘 거점",
+     "location": "이스라엘",
+     "owned": "임차",
+     "use": "AI 데이터",
+     "capacity": "미확인",
+     "capacity_basis": "국가별 인원 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "독일 거점",
+     "location": "독일",
+     "owned": "임차",
+     "use": "AI 데이터",
+     "capacity": "미확인",
+     "capacity_basis": "국가별 인원 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "캐나다 거점",
+     "location": "캐나다",
+     "owned": "임차",
+     "use": "Agility",
+     "capacity": "미확인",
+     "capacity_basis": "국가별 인원 미공시",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "모든 시설이 임차 사무 공간이라 위성으로 볼 증설 부지가 없다"
+ },
+ "pq": {
+  "none": "단가·물량(작업 시간·건수)을 공시하지 않는다"
+ },
+ "sync": {
+  "none": "매출이 빅테크 AI 프로그램 계약으로 정해져 무역·PPI 지표와 연결되지 않는다"
+ },
+ "recurring": {
+  "share": 0.09,
+  "kind": "구독(Agility)",
+  "base": "미확인",
+  "years_to_recurring": 0,
+  "source": "FY25 Agility $23.5M ÷ $251.7M = 9.3%(10-K) — 주력 DDS는 프로그램 단위 계약이라 반복 매출로 보지 않는다"
+ },
+ "midterm": {
+  "sub": "software",
+  "etf": "NASDAQ:IGV",
+  "why": "AI 데이터 서비스 — 연방 AI 조달·AI 규제 노출, 미국 매출 89%"
+ },
+ "ma": {
+  "none": "최근 3년 인수 없음(2016년이 마지막, 10-K·현금흐름표)"
+ },
+ "leaders": {
+  "as_of": "2026-12-14",
+  "summary": "2026-09-30 창업자 Jack Abuhoff가 의장으로 물러나고 IBM Watson 출신 Rahul Singhal이 CEO가 됐다. CFO는 7월 Mphasis M&A 출신 Jayant Chauhan, 이사회에 전 NSA 국장 Michael Rogers·전 특수작전사령관 Richard Clarke가 합류했다",
+  "people": [
+   {
+    "name": "Rahul Singhal",
+    "role": "사장·CEO",
+    "since": "2026-09",
+    "profile": "IBM Watson 플랫폼 API 담당, 2022년 CRO",
+    "business": "IBM",
+    "political": "미확인",
+    "alumni": "McGill MBA",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926048201/tm261509d1_def14a.htm"
+   },
+   {
+    "name": "Jack Abuhoff",
+    "role": "집행 의장(창업자, 지분 9.4%)",
+    "since": "1997",
+    "profile": "1997~2026 CEO, 변호사 출신",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "Columbia·Harvard Law",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926048201/tm261509d1_def14a.htm"
+   },
+   {
+    "name": "Michael Rogers",
+    "role": "이사(전 NSA 국장)",
+    "since": "2026-09",
+    "profile": "미 해군 제독 퇴역, 사이버사령관",
+    "business": "미확인",
+    "political": "공직 이력(NSA)",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926107790/tm2625393d1_ex99-1.htm"
+   },
+   {
+    "name": "Richard Clarke",
+    "role": "이사(전 특수작전사령관)",
+    "since": "2025-11",
+    "profile": "육군 대장 퇴역, General Dynamics 이사",
+    "business": "General Dynamics 이사회",
+    "political": "공직 이력(USSOCOM)",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465925108168/tm2530546d1_8k.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "정계",
+    "link": "전 NSA 국장·특수작전사령관 이사 영입 — 연방 AI 데이터 사업 진입",
+    "strength": 3,
+    "exposure": 0.0,
+    "basis": "회사 발표",
+    "evidence": "3Q 콜 11-05(연방 연 약 $5M 구두 수주, 매출 연결은 미확인)"
+   }
+  ]
+ },
+ "social": {
+  "as_of": "2026-12-14",
+  "summary": "리테일 언급은 거의 끊겼다(Quantral 24시간·7일 null, 11월 Moderate 73·5건). 셀사이드는 매수 유지·목표가 하향, 커뮤니티는 '두 차례 급락 뒤 진입점' 대 '고객 집중' 논쟁이다",
+  "narratives": [
+   {
+    "channel": "셀사이드",
+    "theme": "성장 지속·매수 유지, 단 목표가 하향(고객 집중·프로그램 시점 위험 반영)",
+    "expectation": "하향",
+    "vs_fact": "확인 — 3분기 매출 $95.6M(+53%), 연간 성장 가이던스 40%→42% 이상 상향은 회사 발표로 확인. 목표가 하향은 Craig-Hallum 1건만 2차 보도로 확인(원 노트 미확인)",
+    "share": 0.25
+   },
+   {
+    "channel": "리테일",
+    "theme": "피지컬 AI(로봇 학습 데이터·모션캡처 랩) 옵션 가치",
+    "expectation": "소진",
+    "vs_fact": "미확인 — 모션캡처 랩 개소·연구 계약 2건은 회사 발표 기반이나 매출 기여는 공개된 바 없음",
+    "share": 0.2
+   },
+   {
+    "channel": "리테일",
+    "theme": "감원 보도 = 고객 작업 축소, 투자 논리 훼손 가능성",
+    "expectation": "하향",
+    "vs_fact": "확인 — 최대 고객의 프로그램 종료와 4분기 약 $12M 공백은 회사가 콜에서 언급. 감원 인원(약 550명)은 보도·소송 주장으로 회사 확인 미확인",
+    "share": 0.25
+   },
+   {
+    "channel": "바이사이드",
+    "theme": "상위 2개 고객 매출 비중 약 73% — 집중 위험이 멀티플 할인 요인",
+    "expectation": "하향",
+    "vs_fact": "확인 — 2026년 1~9월 상위 2개 고객 비중 약 73%(Zacks 인용, 10-Q 원문 대조 필요)",
+    "share": 0.15
+   },
+   {
+    "channel": "언론",
+    "theme": "고평가(PER 40배대) + 매크로 부담, 저점 매수 논쟁",
+    "expectation": "혼재",
+    "vs_fact": "미확인 — PER 47배 언급은 방송 발언으로 기준 이익 기간 불명, 비교 불가",
+    "share": 0.15
+   }
+  ],
+  "turn": "1차 전환 2026-06 중순(주가 $108~114 고점, CEO 등 경영진 대량 매도 공시 연속) → 2차 전환 2026-10-27(인도·필리핀 감원 보도로 장중 -26%, 리테일 강세론자도 '투자 논리 훼손 후보'로 분류) → 확정 2026-11-05(3분기 콜에서 최대 고객 프로그램 종료·4분기 약 $12M 공백 언급, 다음 날 Craig-Hallum 목표가 $120→$75 보도). 12월 들어 저가 매수 논쟁으로 이동 중.",
+  "views": [
+   {
+    "side": "강세",
+    "claim": "최대 고객의 새 프로그램이 2027년 1분기에 공백을 메울 것",
+    "basis": "경영진 전망(가이던스 성격)",
+    "source": "Zacks",
+    "date": "2026-11-06",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "약세",
+    "claim": "매출이 53% 늘었지만 조정 EBITDA는 9%만 늘어 성장의 질이 떨어졌다",
+    "basis": "3분기 실적 수치 비교(작성자 해설)",
+    "source": "X",
+    "date": "2026-11-07",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "새 쟁점",
+    "claim": "프로그램 종료 후 주가 하락을 두고 주주 집단소송이 제기됐다",
+    "basis": "뉴저지 연방법원 소장(주장 단계, 미입증)",
+    "source": "Bloomberg Law",
+    "date": "2026-11-30",
+    "check": "사실관계 미확인"
+   },
+   {
+    "side": "약세",
+    "claim": "최대 고객 공백 탓에 연간 가이던스 상향 폭이 제한됐다",
+    "basis": "3분기 콜 경영진 발언",
+    "source": "X",
+    "date": "2026-11-06",
+    "check": "확인"
+   },
+   {
+    "side": "시장과 다른 점",
+    "claim": "이사의 1년 만의 첫 장내 매수(약 $0.32M, $32.09)",
+    "basis": "SEC Form 4",
+    "source": "SEC Form 4",
+    "date": "2026-11-20",
+    "check": "확인"
+   }
+  ],
+  "few": true
+ },
+ "events": [
+  {
+   "date": "2026-05-07",
+   "tag": "1Q26 실적(가이던스 40%로 상향)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-06",
+   "tag": "2Q26 실적·ATM $300M 설정",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-09-30",
+   "tag": "CEO 교체(Singhal)",
+   "kind": "company"
+  },
+  {
+   "date": "2026-10-27",
+   "tag": "감원 보도(회사 미확인)",
+   "kind": "news"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "3Q26 실적(최대 고객 프로그램 종료)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-19",
+   "tag": "이사 장내 매수 $0.32M",
+   "kind": "insider"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-26",
+   "kind": "실적",
+   "tag": "4Q25 실적",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-07",
+   "kind": "실적",
+   "tag": "1Q26 실적",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-08-06",
+   "kind": "실적",
+   "tag": "2Q26 실적",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-10-27",
+   "kind": "내러티브",
+   "tag": "감원 보도",
+   "q": "",
+   "session": "before"
+  },
+  {
+   "date": "2026-11-05",
+   "kind": "실적",
+   "tag": "3Q26 실적",
+   "q": "3Q26",
+   "session": "after"
+  }
+ ],
+ "sector_kpis": {
+  "lens": "software",
+  "as_of": "3Q26",
+  "kpis": [
+   {
+    "q": 1,
+    "name": "반복 매출 비중(Agility 구독)",
+    "value": 9.3,
+    "unit": "%",
+    "peer": null,
+    "period": "FY25",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm"
+   },
+   {
+    "q": 2,
+    "name": "순매출 유지율",
+    "value": null,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "q": 4,
+    "name": "잔여 계약 의무",
+    "value": null,
+    "unit": "$M",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "q": 5,
+    "name": "매출 성장 + FCF 이익률(TTM)",
+    "value": 64.0,
+    "unit": "%",
+    "peer": null,
+    "period": "TTM 3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "q": 5,
+    "name": "SBC/매출(TTM)",
+    "value": 6.5,
+    "unit": "%",
+    "peer": null,
+    "period": "TTM 3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm"
+   },
+   {
+    "q": 6,
+    "name": "AI 매출 비중(DDS)",
+    "value": 87.7,
+    "unit": "%",
+    "peer": null,
+    "period": "FY25",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926020655/inod-20251231x10k.htm"
+   },
+   {
+    "q": 7,
+    "name": "매출 성장률(YoY)",
+    "value": 53.0,
+    "unit": "%",
+    "peer": 4.6,
+    "period": "3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm"
+   }
+  ],
+  "edge_struct": {
+   "score": 4.0,
+   "why": "성장률은 동종보다 훨씬 높지만 계약이 짧고 고객이 집중돼 그 성장이 지속된다는 구조적 근거가 약하다"
+  },
+  "kill": "FY27 가이던스 성장률 15% 미만 또는 1Q27 매출이 4Q26 이하(2027-02·05)"
+ },
+ "unknown_hunt": [
+  {
+   "item": "고객 이름",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "3Q 콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "계약→매출 리드타임",
+   "tried": [
+    "10-Q",
+    "3Q 콜",
+    "2Q 콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "국가별 인원·시설 면적",
+   "tried": [
+    "10-K Item 2",
+    "10-Q",
+    "위임장"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "순매출 유지율·잔여 계약 의무",
+   "tried": [
+    "10-Q",
+    "보도자료",
+    "3Q 콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "동종 Fwd 2Y·3Y·배수 이력",
+   "tried": [
+    "Fiscal.ai(주간 한도)",
+    "Easyconomics 동종 비교",
+    "Finnhub·FMP"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "13F 기관 증감",
+   "tried": [
+    "Fiscal.ai holders(한도)",
+    "Easyconomics 개요",
+    "SEC 13G 목록"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "인건비 비중",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "3Q 콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "단가·물량",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "가동률",
+   "tried": [
+    "10-K",
+    "10-Q",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "경영진 정치·학연·사회 연결",
+   "tried": [
+    "위임장",
+    "8-K",
+    "보도자료"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "콘텐츠 공급사",
+   "tried": [
+    "10-Q",
+    "10-K",
+    "3Q 콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "기타",
+   "tried": [
+    "10-Q",
+    "보도자료",
+    "콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "커뮤니티 주장 사실관계(감원 인원·집단소송·Craig-Hallum 목표가)",
+   "tried": [
+    "8-K·10-Q",
+    "회사 보도자료",
+    "현지·영문 언론"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "시설별 생산능력(인원·면적)",
+   "tried": [
+    "10-K Item 2",
+    "10-Q",
+    "3Q 콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "리드타임 이전 값",
+   "tried": [
+    "2Q 콜",
+    "10-K",
+    "보도자료"
+   ],
+   "found": "없음"
+  }
+ ],
+ "overrides": {
+  "margin_base": {
+   "target": 0.17,
+   "lr": 0.16
+  },
+  "why": "규칙의 장기 이익률을 사업 구조에 맞춘다 — GAAP 영업이익률 TTM 14.9%, 3Q 9.1%, 2Q 17.2%(10-Q). 2년차 17%(FY27 컨센서스 역산)에서 장기 16%(인력 기반 서비스 동종 중앙 약 13~15%보다 약간 높게, 추정)"
+ },
+ "scenario_probs_why": "",
+ "guru": {
+  "horizon_years": 5,
+  "target_multiple": 3,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "FY26→FY27 컨센서스 매출 +26%로 5년 2배 경로(연 15%)를 넘는다 — 다만 4Q26 매출이 3Q보다 약 16% 줄어드는 단절이 반대 근거다",
+    "evidence": "3Q26 실적 보도자료 https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "계산 ROIC는 151%지만 현금·선수금을 뺀 투하자본이 작아서 생긴 숫자다. 계약이 30~90일 통지로 끝나 그 수익률을 지킬 해자가 약하다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "재투자율 4.6%(CAPEX·소프트웨어 자본화)로 낮고 인수가 없다 — 현금 $164M은 쌓이기만 했다",
+    "evidence": "3Q26 10-Q https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "12개월 장내 매도 75건 약 $159M 대 매수 1건 $0.32M, 9월 CEO 교체 직후다",
+    "evidence": "위임장 https://www.sec.gov/Archives/edgar/data/903651/000110465926048201/tm261509d1_def14a.htm · Form 4 32건"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "2년 뒤 EPS가 다음 12개월보다 +47%(컨센서스) — 단 다음 해 EPS 추정은 90일 사이 10% 내려갔다",
+    "evidence": "3Q26 실적 보도자료 https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "Fwd P/E 약 20배로 동종 중앙값 12.5배의 약 1.6배 — 낙폭이 커도 싸지 않다",
+    "evidence": "knowledge/models/companies/us-inod/datapack.json peers"
+   }
+  },
+  "dissent": {
+   "view": "moat_returns",
+   "why": "고객 한 곳의 결정으로 매출이 흔들리는 사업이라 높은 성장률이 이어진다는 근거가 약하다"
+  },
+  "hold": {
+   "kpis": [
+    "상위 1개 고객 비중",
+    "조정 매출총이익률",
+    "분기 매출 전분기 대비"
+   ],
+   "rule": "가격만 빠지고 지표가 살아 있으면 판단을 유지한다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "고객이 바뀌고 있다",
+    "claim": "1년 전 5% 미만 고객이 43%로 1위, 역사적 1위는 56% → 31%",
+    "evidence": "3Q26 10-Q",
+    "variant": "시장은 집중 위험만 본다",
+    "proof": "FY26 10-K 고객 공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123437/inod-20260930x10q.htm"
+   },
+   {
+    "title": "마진이 내려왔다",
+    "claim": "조정 매출총이익률 49% → 40%, 조정 EBITDA율 27.5% → 18.5%",
+    "evidence": "3Q 보도자료",
+    "variant": "통과 비용이 비율만 낮췄는지",
+    "proof": "4Q 조정 매출총이익률",
+    "source": "https://www.sec.gov/Archives/edgar/data/903651/000110465926123324/tm2628333d1_ex99-1.htm"
+   },
+   {
+    "title": "4Q는 공백 분기",
+    "claim": "최대 고객 프로그램 종료로 약 $12M, 4Q 매출 약 $80M(컨센서스)",
+    "evidence": "3Q 콜",
+    "variant": "1Q27 대체 여부",
+    "proof": "1Q27 매출",
+    "source": "3Q 콜 11-05"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-05-07",
+    "status": "완료",
+    "kind": "생성",
+    "event": "1Q26 실적·가이던스 40%로 상향",
+    "reaction": "급등",
+    "check": "완료"
+   },
+   {
+    "date": "2026-10-27",
+    "status": "완료",
+    "kind": "훼손",
+    "event": "감원 보도",
+    "reaction": "급락",
+    "check": "완료"
+   },
+   {
+    "date": "2026-11-05",
+    "status": "완료",
+    "kind": "훼손",
+    "event": "3Q 실적·최대 고객 프로그램 종료",
+    "reaction": "하락",
+    "check": "완료"
+   },
+   {
+    "date": "2027-02-25",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·FY27 가이던스(예상)",
+    "reaction": "미정",
+    "check": "FY27 성장률·대체 수주"
+   },
+   {
+    "date": "2027-05-07",
+    "status": "예정",
+    "kind": "확인",
+    "event": "1Q27 실적(예상)",
+    "reaction": "미정",
+    "check": "하이퍼스케일러 램프"
+   }
+  ],
+  "trade": {
+   "watch": "11/20 종가 저점 $28.12",
+   "confirm": "FY27 가이던스 성장 25% 이상",
+   "invalid": "1Q27 매출이 4Q26 이하",
+   "trim": "목표주가 근처",
+   "style": "실적일 변동 ±20%"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "AI 학습 데이터 수요·신규 고객",
+    "evidence": [
+     "매출 +53%",
+     "하이퍼스케일러 $20M"
+    ],
+    "falsifier": "FY27 성장 15% 미만"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "낙폭 76%·순현금",
+    "evidence": [
+     "순현금 $153.7M"
+    ],
+    "falsifier": "대체 수주 실패"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "성장은 맞지만 배수가 동종 두 배",
+    "evidence": [
+     "Fwd P/E 20배 vs 10.3배"
+    ],
+    "falsifier": "EPS 상향"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "마진 재설정·추정 하향",
+    "evidence": [
+     "EBITDA율 18.5%",
+     "EPS 추정 −10%"
+    ],
+    "falsifier": "마진 25% 회복"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "고객 집중·단기 계약",
+    "evidence": [
+     "상위 2곳 74%",
+     "30~90일 해지"
+    ],
+    "falsifier": "고객 분산"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "매출이 53% 늘었다"
+     },
+     {
+      "seat": "Buy",
+      "text": "주가가 고점에서 76% 빠졌다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "20배는 동종의 두 배다"
+     },
+     {
+      "seat": "Sell",
+      "text": "EBITDA율이 9%p 내려왔다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "두 고객이 74%다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "4Q 매출은 3Q보다 약 16% 줄어든다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "1년 전 56% 단일 의존이 둘로 나뉘었다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "낙폭이 아니라 추정이 10% 내려갔다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "마진 하락의 대부분은 통과 비용이다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Neutral",
+      "text": "해지 통지가 30~90일이다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "하이퍼스케일러 매출은 아직 $3.1M이다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "성장률이 동종의 열 배다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "순현금은 시총의 15%뿐이다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "신규 1위 고객 계약이 $47M이다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "ATM $300M이 열려 있다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "FY27 가이던스 확인 전엔 한 단계 낮춘다",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "대체 수주 확인 전 중립",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Neutral",
+      "text": "유지",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Sell",
+      "text": "유지",
+      "moved": "Sell"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "집중은 남는다",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Neutral",
+    "Neutral": "Neutral",
+    "Sell": "Sell",
+    "Strong Sell": "Sell"
+   },
+   "reason": "성장은 살아 있지만 4Q 공백과 마진 하락 뒤 동종 두 배 배수를 정당화할 가시성이 부족하다",
+   "dissent": "Strong Buy 자리는 하이퍼스케일러 램프로 Buy를 지켰다"
+  }
+ }
+}
