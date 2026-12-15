@@ -693,7 +693,7 @@ def assemble(d, dp, co, r, mm, sel, sec, esec, xs, entity):
     ib.update({"conviction": conv_label, "conviction_score": conv_score, "conviction_parts": conv_parts, "conviction_parts_ko": ib_view.ko_parts(conv_parts),
                "tactical": tact[0], "tactical_score": tact[1], "tactical_why": tact[2],
                "archetype": arch.get("key"), "archetype_label": arch.get("label"), "archetype_why": arch.get("why"), "band": band,
-               "checks": checks, "checks_skipped": skipped})
+               "checks": checks, "checks_skipped": skipped, "premium": sel.get("premium")})
     try:   # 요인 프로필(커버리지 대비 백분위, 참고 — ADR-056)
         ib["profile"] = ib_rating.factor_profile(dp)
     except Exception as exc:

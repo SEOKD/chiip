@@ -254,5 +254,38 @@ class TestRationalClip(unittest.TestCase):
         self.assertIn("1/3배", why_low)
 
 
+class TestPremiumEligibility(unittest.TestCase):
+    """텐배거 프리미엄 자격(2026-12-15 마스터 지시 "피어그룹 레인지든 중앙값이든 이를 벗어나는 멀티플을 부여받는 게 텐배거 종목으로서 자격")"""
+    def dp(self, **kw):
+        d = {"multiples_now": {"pe_fwd": 20.0, "pe_fwd2": 14.0, "pe_fwd3": 10.0}, "tax": 0.2,
+             "financials": {"ebit_ttm": 0.3, "invested_capital": 1.0},
+             "moat": {"items": [{"kind": "a", "verdict": "강함", "evidence": "10-K"}, {"kind": "b", "verdict": "강함", "evidence": "콜"}]},
+             "narrative": {"stage": "확산", "crowding": "보통"}, "consensus": {"revisions_90d": {"eps_fy2027": 0.1}},
+             "recurring": {"share": 0.7, "years_to_recurring": 0}, "guru": {"views": {k: {"verdict": "pass"} for k in "abcde"}}}
+        d.update(kw)
+        return d
+
+    peers = [{"pe_fwd": v, "pe_fwd2": v / 1.1, "roic": 0.1} for v in (12.0, 14.0, 16.0, 18.0, 20.0)]
+
+    def test_tiers_and_mandatory_growth(self):
+        import premium
+        cr = premium.criteria(self.dp(), "pe_fwd", self.peers)
+        self.assertTrue(cr["growth"][0])
+        self.assertEqual(premium.tier(cr)[0], 3)
+        slow = self.dp(multiples_now={"pe_fwd": 20.0, "pe_fwd2": 19.0})
+        self.assertEqual(premium.tier(premium.criteria(slow, "pe_fwd", self.peers))[0], 0)   # 성장 우위 없으면 다른 근거가 다 있어도 0
+        crowded = self.dp(narrative={"stage": "과밀", "crowding": "높음"})
+        self.assertLessEqual(premium.tier(premium.criteria(crowded, "pe_fwd", self.peers))[0], 1)
+
+    def test_apply_opens_upper_but_capped(self):
+        import premium
+        v, row, det = premium.apply(30.0, 16.0, 20.0, 0.15, self.dp(), "pe_fwd", self.peers, {"p75": 200.0}, 5)
+        self.assertGreater(v, 20.0 * 1.15)                 # 동종 최고 × 1.15를 넘을 수 있다
+        self.assertLessEqual(v, 16.0 * 3.0 + 1e-9)         # 정당화 배수는 동종 중앙 3배를 넘지 않는다
+        self.assertLessEqual(v, 20.0 * (1 + 1.20) + 1e-9)
+        v0, row0, det0 = premium.apply(30.0, 16.0, 20.0, 0.15, self.dp(multiples_now={"pe_fwd": 20.0, "pe_fwd2": 19.0}), "pe_fwd", self.peers, None, 5)
+        self.assertAlmostEqual(v0, 23.0)                   # 자격 없으면 옛 폭
+
+
 if __name__ == "__main__":
     unittest.main()

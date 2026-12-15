@@ -322,8 +322,11 @@ def valuation_score2(dcf_up, up, sel, moat, checks):
     try:
         prem = float(sel.get("anchor") or sel["value"]) / float(sel["peer_p50"]) - 1
         just = (moat or 0) * 5
+        pr = sel.get("premium") or {}
+        if pr.get("tier") and pr.get("justified"):   # 텐배거 프리미엄 자격(ADR-056 후속) — 자격이 정당화한 폭까지는 벌점이 아니다
+            just = max(just, float(pr["justified"]) / float(sel["peer_p50"]) - 1)
         parts.append((float(vc.get("w_premium", 0.25)), _clip((just - prem) / 0.3)))
-        why.append(f"선정 배수 동종 중앙 대비 {prem:+.0%}, 해자로 설명되는 폭 {just:+.0%}")
+        why.append(f"선정 배수 동종 중앙 대비 {prem:+.0%}, " + (f"자격 {pr['tier']}등급·해자로 설명되는 폭 {just:+.0%}" if pr.get("tier") else f"해자로 설명되는 폭 {just:+.0%}"))
     except (KeyError, TypeError, ValueError, ZeroDivisionError):
         pass
     xs = [x["signal"] for x in checks or [] if x.get("signal") is not None]

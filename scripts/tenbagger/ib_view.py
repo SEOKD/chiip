@@ -31,6 +31,13 @@ def blocks(v, ib, weights=None):
         rows = [[x["name"], x.get("value", ""), _sg(x.get("signal")), x.get("why", "")] for x in ck]
         rows += [[s.split(":")[0], "재료 없음", "—", s.split(":", 1)[1].strip() if ":" in s else s] for s in ib.get("checks_skipped") or []]
         out.append({"type": "table", "title": f"유형별 교차 점검 — {ib.get('archetype_label') or ''}(신호 −1 약세 ~ +1 강세)", "headers": ["점검", "값", "신호", "뜻"], "rows": rows})
+    pm = ib.get("premium") or {}
+    if pm.get("criteria"):   # 텐배거 프리미엄 자격(ADR-056 후속) — 동종 레인지·중앙값을 넘는 배수를 받을 자격
+        mark = {True: "통과", False: "미달", None: "미확인"}
+        names = {"growth": "C1 성장 우위(필수)", "roic": "C2 자본수익률", "moat": "C3 해자", "narrative": "C4 내러티브", "revisions": "C5 추정치 상향", "visibility": "C6 가시성", "guru": "C7 구루 교차"}
+        rows = [[names.get(k, k), mark.get(x.get("ok")), x.get("why", "")] for k, x in pm["criteria"].items()]
+        rows.append(["**자격 등급**", f"**{pm.get('tier', 0)}등급**", (pm.get("why_tier") or "") + (f" · 정당화 배수 {pm['justified']:.1f}배 — {pm.get('why_justified', '')}" if pm.get("justified") else f" · {pm.get('why_justified', '')}")])
+        out.append({"type": "table", "title": "텐배거 프리미엄 자격 — 동종 레인지·중앙값을 넘는 배수를 받을 근거(등급만큼 상한을 열고 배수 괴리를 더 오래 인정한다)", "headers": ["근거", "판정", "숫자"], "rows": rows})
     caps = ib.get("caps") or []
     ax = [["12개월 등급", f"**{v.get('rating')}**", f"종합 점수 {ib.get('score', 0):+.2f}(6요인 가중)" + (" · 걸린 점검: " + "; ".join(caps) if caps else "")],
           ["확신도", ib.get("conviction") or "미확인", f"점수 {ib.get('conviction_score', 0):.2f} — " + " · ".join(f"{k} {x:.2f}" for k, x in (ib.get("conviction_parts_ko") or {}).items())],

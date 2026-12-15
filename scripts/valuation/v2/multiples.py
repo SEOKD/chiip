@@ -345,7 +345,14 @@ def select_multiple(m, dp, cfg):
     conv, vis, bk_why = backlog_premium(dp, cfg)              # 수주 전환·가시성(2026-11-04)
     struct = clip(moat + rec + conv + vis, cfg.get("structure_cap", 1.0)) - moat   # 해자와 겹치는 몫(전환 비용 등)을 합쳐서 상한 — 이중 계산 방지
     raw = p50 * (1 + fund + moat + struct + narr + judge)
-    value = max(low, min(high * (1 + cfg["over_peer"]), raw))
+    prem_row, prem = None, None
+    try:   # 텐배거 프리미엄 자격(마스터 지시 2026-12-15 "피어그룹 레인지든 중앙값이든 이를 벗어나는 멀티플을 부여받는 게 텐배거 종목으로서 자격", ADR-056 후속) — 자격 등급만큼 동종 최고 위를 연다
+        import premium
+        v_p, prem_row, prem = premium.apply(raw, p50, high, cfg["over_peer"], dp, v["key"], m.get("peers") or [], v.get("rational"), n_sent)
+        value = max(low, v_p)
+    except Exception as exc:
+        value = max(low, min(high * (1 + cfg["over_peer"]), raw))
+        prem_row = ["텐배거 프리미엄 자격", "+0%", f"계산 실패 {type(exc).__name__} — 옛 폭(동종 최고 × {1 + cfg['over_peer']:.2f})"]
     # 배수 괴리 지속 — 12개월 안에 동종 앵커로 완전히 돌아간다고 보지 않는다(ADR-054: 동종 1.5배 넘는 32곳 중 88%가 업사이드 음수, 중앙 −31%).
     # 앵커와 '재평가 없을 때 12개월 뒤 배수'의 로그 괴리가 반감기(revert_halflife_years)로 줄어 12개월 뒤 0.5^(1/반감기)가 남는다.
     # 재평가 없을 때 12개월 뒤 배수 = 지금 Fwd 2Y 배수 × (1 + 자기자본비용 근사) — 오늘 가격이 2년 뒤 이익을 사는 값에 1년 요구수익만 붙인다.
@@ -353,6 +360,9 @@ def select_multiple(m, dp, cfg):
     # 이익이 0 가까워 배수가 왜곡되면(OUTLIER 위) 하지 않는다
     anchor, rev_row = value, None
     hl = cfg.get("revert_halflife_years")
+    if hl and (prem or {}).get("tier"):   # 프리미엄 자격 종목은 동종과의 배수 괴리가 더 오래 남는다(자격 등급별 반감기 배수, ADR-056 후속)
+        hm = (premium.cfg().get("halflife_mult") or {})
+        hl = float(hl) * float(hm.get(prem["tier"], hm.get(str(prem["tier"]), 1.0)))
     v2 = next((h for h in views if h["h"] == 2), None)
     drift = float(cfg.get("revert_drift", 0.10))
     now_ = dp.get("multiples_now") or {}
@@ -407,10 +417,11 @@ def select_multiple(m, dp, cfg):
             ["내러티브", pct(narr), f"단계 {n.get('stage') or '미확인'}"],
             ["사이클·실행 판단", pct(judge), (str(mv.get("why") or "조정 없음") + (f" — 근거: {mv['evidence']}" if judge_ok and mv.get("evidence") and judge else "")
                                            + (f" — 숫자·출처 근거(evidence)가 없어 {judge_raw:+.0%}를 쓰지 않음(위험은 약세 시나리오·확률에, ADR-054)" if judge_raw and not judge_ok else ""))],
+            *([prem_row] if prem_row else []),
             *([rev_row] if rev_row else []),
             ["**선정**", f"**{value:.1f}배**", f"지금 {v['current']:.1f}배"]]
     keys, labels = [h["key"] for h in views], [h["label"] for h in views]
-    return {"basis": m["basis"], "key": v["key"], "label": v["label"], "value": value, "anchor": anchor, "peer_p50": p50, "rows": rows, "keys": keys, "labels": labels, "now": [h["current"] for h in views]}
+    return {"basis": m["basis"], "key": v["key"], "label": v["label"], "value": value, "anchor": anchor, "peer_p50": p50, "rows": rows, "keys": keys, "premium": prem, "labels": labels, "now": [h["current"] for h in views]}
 
 
 def report_blocks(m, unit, mcap, name="대상"):

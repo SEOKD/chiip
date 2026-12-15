@@ -108,3 +108,18 @@ weekly:                          # Weekly Review '커버리지에서 무엇이 �
   lookback_days: 7
   max_rows: 12
   catalyst_days: 7
+
+premium:                         # 텐배거 프리미엄 자격 — 동종 레인지·중앙값을 넘는 목표 배수(scripts/valuation/v2/premium.py, 마스터 지시 2026-12-15 "피어그룹 레인지든 중앙값이든 이를 벗어나는 멀티플을 부여받는 게 텐배거 종목으로서 자격", ADR-056 후속)
+  growth_gap: 0.10               # C1 다음 해 성장이 동종 중앙보다 +10%p 이상(필수)
+  roic_min: 0.15                 # C2 ROIC 15% 이상이거나 동종 중앙 위
+  visibility_min: 0.5            # C6 반복 매출·잔고 커버리지
+  guru_min: 4                    # C7 구루 여섯 관점 통과 수(ADR-050 focus 기준과 같다)
+  tier_pass: {3: 6, 2: 5, 1: 4}  # 등급별 통과 수(7가지 중) — 3등급은 C3 해자도 필수, 과밀·소멸이면 상한 1
+  headroom: {1: 0.35, 2: 0.70, 3: 1.20}   # 상한 = 동종 최고 × (1 + 이 값)과 정당화 배수 중 낮은 값(자격 없으면 옛 over_peer 0.15)
+  pull: {1: 0.15, 2: 0.30, 3: 0.50}       # 선정 배수를 정당화 배수 쪽으로 끌어올리는 로그 비중(정당화 배수가 더 높을 때만)
+  growth_cap: 0.35               # 자기 성장(2년 평균 EPS 성장)을 이 값에서 자른다 — 정당화 배수가 한 해 급증으로 부풀지 않게
+  growth_shrink: 0.5             # 정당화 배수의 성장 = (1 − 이 값)·자기 성장 + 이 값·growth_anchor — 성장 지속은 약하다(Base Rate Book 자기상관 1년 0.30·3년 0.17)
+  growth_anchor: 0.08            # 기저율 쪽 성장(SEC 일괄 표본 출발 성장 20~50% 칸 5년 CAGR 중앙 7~11%의 가운데)
+  j_cap_x: 3.0                   # 정당화 배수 상한 = 동종 중앙 × 이 값(multiple_select.rational_band와 같은 값)
+  halflife_mult: {1: 1.5, 2: 2.0, 3: 3.0}   # 배수 괴리 지속 반감기(multiple_select.revert_halflife_years 1년) × 이 값 — 자격 종목의 프리미엄은 더 오래 남는다(가치 스프레드 지속, Cohen·Polk·Vuolteenaho 2003)
+  peg_tol: 0.25                  # 정당화 배수 = 동종 중앙 PEG × 자기 성장 × (1 + 이 값) — 성장 조정으로 동종보다 25%까지 비싼 것은 인정

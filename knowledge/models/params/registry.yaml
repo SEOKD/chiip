@@ -9627,3 +9627,19 @@ params:
     data: knowledge/models/tenbagger/rating_ledger.csv
     last_fit: null
     oos_metric: null
+- id: prm-ib-premium
+  model: valuation.premium
+  binding: config/ib_framework.yaml#premium
+  value: {growth_gap: 0.1, roic_min: 0.15, visibility_min: 0.5, guru_min: 4, tier_pass: {3: 6, 2: 5, 1: 4}, headroom: {1: 0.35, 2: 0.7, 3: 1.2}, pull: {1: 0.15, 2: 0.3, 3: 0.5}, growth_cap: 0.35, growth_shrink: 0.5, growth_anchor: 0.08, j_cap_x: 3.0, halflife_mult: {1: 1.5, 2: 2.0, 3: 3.0}, peg_tol: 0.25}
+  unit: 비율·등급
+  status: prior
+  prior:
+    value: {growth_gap: 0.1, roic_min: 0.15, visibility_min: 0.5, guru_min: 4, tier_pass: {3: 6, 2: 5, 1: 4}, headroom: {1: 0.35, 2: 0.7, 3: 1.2}, pull: {1: 0.15, 2: 0.3, 3: 0.5}, growth_cap: 0.35, growth_shrink: 0.5, growth_anchor: 0.08, j_cap_x: 3.0, halflife_mult: {1: 1.5, 2: 2.0, 3: 3.0}, peg_tol: 0.25}
+    basis: '텐배거 프리미엄 자격 — 동종 레인지·중앙값을 넘는 목표 배수를 7가지 근거(C1 성장 우위 필수·ROIC·해자·내러티브·추정치 상향·가시성·구루 교차)로 등급 0~3을 매겨, 등급만큼 상한을 동종 최고 위로 열고(headroom) 정당화 배수(성장 조정 동등선·합리적 멀티플 75분위 중 낮은 값, 동종 중앙 3배 상한) 쪽으로 끌어올리며(pull) 배수 괴리 반감기를 늘린다(halflife_mult). 반대 검증: 멀티배거 표본은 매수 시점 FCF/P·B/M(싼 쪽)이 가장 강했고 성장은 비유의(Yartseva 2025) — 자격은 허용 상한이지 싸다는 뜻이 아니다. 값은 Chiip 가정'
+    source: '마스터 지시 2026-12-15 "피어그룹 레인지든 중앙값이든 이를 벗어나는 멀티플을 부여받는 게 텐배거 종목으로서 자격"(ADR-056 후속); 가치 스프레드 지속 Cohen·Polk·Vuolteenaho(2003); 성장 지속 Base Rate Book(2016)·Chan·Karceski·Lakonishok(2003) [V]; Yartseva(2025, CAFE WP 33) [V]'
+  fit:
+    method: 자격 등급별 12개월 초과수익과 실제 배수 유지 비율(자격 종목의 12개월 뒤 배수 ÷ 동종 중앙)
+    target: 자격 등급별 초과수익
+    data: knowledge/models/tenbagger/rating_ledger.csv
+    last_fit: null
+    oos_metric: null
