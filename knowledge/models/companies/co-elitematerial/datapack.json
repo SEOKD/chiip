@@ -1,0 +1,2416 @@
+{
+ "id": "co-elitematerial",
+ "name": "Elite Material",
+ "ticker": "2383",
+ "as_of": "2026-12-15",
+ "unit": "BTWD",
+ "unit_usd": 30267260.0,
+ "currency_symbol": "NT$",
+ "usd_per_unit": 0.030267,
+ "industry": "electronics",
+ "industry_why": "AI 서버·스위치·스마트폰 PCB의 원판인 동박적층판(CCL)과 프리프레그를 만드는 전자 소재 회사 — 반도체가 아니라 전자부품 소재 업종으로 본다",
+ "region_mix": {
+  "TW": 0.2,
+  "ASIA": 0.7,
+  "US": 0.1
+ },
+ "region_why": "생산은 대만 관인·중국 쿤산·중산·황스·말레이시아 페낭이고, 고객은 대만·중국·동남아 PCB 업체다. 최종 수요(미국 클라우드·NVIDIA 서버)는 미국이지만 매출 인식은 아시아 PCB 업체 기준이라 미국 몫을 작게 둔다(지역 매출 미열람 — 추정)",
+ "tax": 0.23,
+ "main_metric": "eps",
+ "main_metric_why": "흑자 회사이고 감가상각(연 NT$2.8B 안팎)이 영업이익(9개월 NT$38.5B)의 10분의 1도 안 돼 EPS가 주요 지표다",
+ "profile": {
+  "price": 3550.0,
+  "shares_basic": 0.358321,
+  "shares_date": "2026-09-30",
+  "cash": 29.679,
+  "debt": 44.9,
+  "customer_deposits": 0.0,
+  "div_yield": 0.007,
+  "source": "가격 = 2026-12-15 종가 NT$3,550(TradingView TWSE:2383). 주식 358,321,100주 = 9/30 자본금 NT$3,583.2M ÷ 액면 NT$10(TWSE 재무상태표). 현금 NT$29.68B·총차입 NT$44.90B = 공개 시세 개요(최근 분기, 2026-09-30) — 분기 보고서 주석 미대조. 일부 성장형 고객이 선급금을 요청한다(3Q 설명회) — 선수금 금액 미공시라 0으로 둔다"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "date": "2026-09-30",
+  "source": "희석 증권 없음으로 둔다 — 전환사채 발행 공시를 찾지 못했고 공개 시세 개요의 주식 수가 자본금 ÷ 액면과 같다. 직원 신주인수권·제한주 잔량은 연차보고서 미열람(근거 약함)"
+ },
+ "financials": {
+  "rev_ttm": 166.154,
+  "ebit_ttm": 43.484,
+  "invested_capital": 88.665,
+  "capex_ttm": 21.5,
+  "da_ttm": 2.6,
+  "sbc_ttm": 0.0,
+  "acq_ttm": 0.0,
+  "rnd_ttm": null,
+  "basis": "대만 IFRS 연결",
+  "note": "TTM = 4Q25~3Q26. 매출 24.927 + 33.067 + 47.275 + 60.885 = NT$166.154B(공개 시세 개요 TTM과 같다). 영업이익: 3Q26 18.692(영업이익률 30.7%)·2Q26 12.717(26.9%)·1Q26 7.140(= TWSE 누계 38.549 − 2Q − 3Q)·4Q25 4.935(19.8%) = NT$43.484B(TTM 영업이익률 26.2%, 공개 시세 개요와 같다). 투하자본 = 자본 73.444 + 차입 44.900 − 현금 29.679(9/30). 설비투자 TTM은 추정 — 회사가 밝힌 2026년 약 NT$28B 중 4Q26 약 NT$9.5B를 빼고(1~3Q26 약 18.5) 4Q25 약 3.0을 더했다. 감가상각 = 3Q 약 NT$0.71B·연간 약 NT$2.8B(설명회) 기준 추정. 연구개발비는 영업비용에 묶여 분리값 미열람"
+ },
+ "leases": {
+  "liab": null,
+  "rate": null,
+  "in_debt": true,
+  "source": "리스 부채 분리값 미열람 — 총차입에 포함됐다고 본다(근거 약함)"
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 215.2,
+   "FY2027": 420.0
+  },
+  "ebit_margin": {
+   "FY2026": 0.287,
+   "FY2027": 0.31
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "n_analysts": 3,
+  "rev_low": {
+   "FY2027": 330.0
+  },
+  "rev_high": {
+   "FY2027": 430.0
+  },
+  "eps": {
+   "FY2026": 133.4,
+   "FY2027": 287.39
+  },
+  "eps_low": {
+   "FY2027": 204.85
+  },
+  "eps_high": {
+   "FY2027": 292.25
+  },
+  "quarters_est": {
+   "2026Q4": 74.0
+  },
+  "quarters_act": {
+   "2025Q4": 24.927,
+   "2026Q1": 33.067,
+   "2026Q2": 47.275,
+   "2026Q3": 60.885
+  },
+  "eps_quarters_est": {
+   "2026Q4": 50.5
+  },
+  "revisions_90d": {},
+  "ratings": {},
+  "note": "집계 컨센서스는 공개 시세 개요의 선행 EPS NT$287.39(FY2027)뿐이고 근거 애널리스트 수는 공개되지 않는다. 보도로 확인한 증권사 추정: 국내 투자자문사 A(10월 말) FY2026 NT$135.01·FY2027 NT$292.25, 국내 투자자문사 B(10월 초) FY2027 NT$204.85 — n_analysts 3은 이 세 값(공개 시세 포함)의 수다. FY2027 매출 NT$420B·영업이익률 31%는 EPS NT$287을 순이익/영업이익 0.776(3Q26 실적 비율)로 되돌린 근사(추정), 하단·상단 매출은 EPS 범위에 같은 비율을 쓴 근사. FY2026 = 1~3Q 실적 NT$141.23B + 4Q 추정 NT$74.0B(10월 24.47 + 11월 26.51 + 12월 약 23.0 — 회사 가이던스 +15~20%보다 10·11월이 이미 높다), EPS NT$133.4 = 1~3Q NT$82.92 + 4Q 추정 NT$50.5(영업이익률 31.5%, 순이익/영업이익 0.776)",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 24927,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2025Q4",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 10.45,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2025Q4",
+    "metric": "EBIT",
+    "unit": "NT$M",
+    "actual": 4935,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 33067,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 14.9,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "EBIT",
+    "unit": "NT$M",
+    "actual": 7140,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 47275,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 27.55,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "EBIT",
+    "unit": "NT$M",
+    "actual": 12717,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "매출",
+    "unit": "NT$M",
+    "actual": 60885,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EPS",
+    "unit": "NT$",
+    "actual": 40.47,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EBIT",
+    "unit": "NT$M",
+    "actual": 18692,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   }
+  ]
+ },
+ "guidance": {
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "rev_fy0": [
+   211.2,
+   214.3
+  ],
+  "long_term": "회사는 연간 숫자 가이던스를 내지 않는다. 3Q26 설명회(10/29)에서 4Q26 매출 전 분기 대비 +15~20%, 매출총이익률 38~39.5%, 인프라 +20%·모바일 보합·차량·산업 −5~10%, 제품 가격 5~20% 인상을 제시했다. 2027년 M7 이상 비중 70~80%, CCL 공급은 2년간 빠듯하고 가동률 100%, 장기 계약 물량이 신규 캐파 940만 장을 넘어 2028년까지 예약됐다고 했다. IC 기판 소재(BT·ABF 코어용)는 2027년 출하 시작, 매출총이익률 50% 이상 기대",
+  "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+  "capex_fy0": 28.0,
+  "next": {
+   "period": "4Q26",
+   "rev": 71540,
+   "rev_cons": 74000,
+   "unit": "NT$M"
+  },
+  "next_note": "rev_fy0 = 1~3Q 실적 NT$141.23B + 4Q 가이던스(3Q NT$60.885B × 1.15~1.20). 10·11월 월매출 합 NT$50.99B가 이미 4Q 가이던스 하단의 73%다"
+ },
+ "call": {
+  "date": "2026-10-29",
+  "prev_date": "2026-07-30",
+  "tone": "up",
+  "tone_delta": null,
+  "guidance_direction": "raise",
+  "script": null,
+  "kpis": {
+   "rev_3q_b": 60.885,
+   "gpm_3q": 0.377,
+   "opm_3q": 0.307,
+   "eps_3q": 40.47,
+   "m7_plus_share": 0.675,
+   "m7_plus_share_2025": 0.525,
+   "infra_share": 0.775,
+   "util": 1.0,
+   "capa_k_sheets_m": 5850,
+   "capex_2026_b": 28.0,
+   "q4_rev_guide_qoq": [
+    0.15,
+    0.2
+   ],
+   "q4_gpm_guide": [
+    0.38,
+    0.395
+   ]
+  },
+  "guidance_changes": [
+   "4Q 가이던스: 2Q 설명회의 3Q 가이던스(매출 +15~20%, 매출총이익률 35%±1.5%p)를 3Q 실적(+28.8%, 37.7%)이 넘었다 → 4Q 매출 +15~20%, 매출총이익률 38~39.5%로 한 단계 올렸다",
+   "가격: 1H '2Q부터 10% 이상 인상' → 4Q '제품 전반 5~20% 인상', 범용 등급 인상 폭이 더 크다(유리섬유포 부족)",
+   "증설: 2027년 말 945만 장 목표 → 연도별 표(2027년 900만·2028년 1,045만·2029년 1,195만·2030년 1,525만 장/월)로 구체화, 대만 관인 30만 장은 약 6개월 지연"
+  ],
+  "new_topics": [
+   "IC 기판 소재(BT·ABF 코어용) 2027년 출하 — 한 프로젝트 점유율 약 55%, 캐파 120만 장, 매출총이익률 50% 이상 기대",
+   "최종 고객 일부가 3년 이상 장기 계약(LTA)과 선급금을 요구 — 장기 계약 물량이 신규 캐파 940만 장을 넘는다",
+   "M9 2H26 양산(첫 사용처 NVIDIA), M10 1H27 소량·2H27 양산 목표",
+   "장비 리드타임 증가 — 전공정 장비 6개월 → 1년, 적층 프레스 1년 → 1.5~2년",
+   "원재료 재고 전 분기 대비 약 NT$3.4B 증가(고급 원료 확보)"
+  ],
+  "dropped_topics": [
+   "4Q25 설명회의 '스마트폰 AI 교체 수요로 2H26 HDI 소재 증가' 기대가 3Q에는 '모바일 보합'으로 바뀌었다",
+   "대만 관인 2027~2028년 60만 장 증설이 2029년으로 밀리면서 '2027년 말 945만 장'이라는 숫자가 '900만 장'으로 줄었다"
+  ],
+  "risks": [
+   "유리섬유포(E-glass) 대만 공급사가 두 곳뿐이고 중국산 반입이 막혀 있다 — 가격이 달마다 바뀐다",
+   "구리 가격 톤당 $14,000 이상 — 원가 상승 전가가 늦어지면 이익률이 눌린다",
+   "향후 2년 증설로 잉여현금흐름이 음수일 수 있다(회사) — 부채비율 62.1%, 65% 아래 유지 목표",
+   "고객사 비밀 유지로 고객별 매출을 밝히지 않는다 — 특정 고객 물량 경쟁 소문(10/27)에 해명이 없다"
+  ],
+  "qa_focus": [
+   "가격 인상 폭과 지속성",
+   "M9·M10 인증과 점유율",
+   "IC 기판 소재 매출 비중",
+   "캐파 증설 일정과 설비투자 규모",
+   "유리섬유포·구리 원가"
+  ],
+  "source": "콜 전문 없음(① 회사 IR 수집분 없음 ② Fiscal.ai 키 없음 ③ TradingView 문서 0건 ④ 텔레그램 Fundeasyearnings 글 없음) — 설명회 정리 보도로 썼다: 3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/ · 직전: 2Q26 실적·설명회 정리(富果 2026) https://blog.fugle.tw/post/earnings-call-2383-2026-08-27",
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "3Q 실적 vs 가이던스",
+    "label": "3Q 매출 +28.8%",
+    "prior": "3Q 가이던스 매출 +15~20%(2Q 설명회)",
+    "latest": "3Q 실적 +28.8%, NT$60.885B",
+    "driver": "rev0",
+    "shift": 0.04,
+    "confidence": 1.0,
+    "source": "3Q26 실적 보도(優分析 2026-10-28) https://uanalyze.com.tw/articles/1301857865"
+   },
+   {
+    "id": "F2",
+    "kind": "업데이트",
+    "item": "매출총이익률",
+    "label": "4Q GPM 38~39.5%",
+    "prior": "3Q 가이던스 35%±1.5%p",
+    "latest": "3Q 실적 37.7%, 4Q 가이던스 38~39.5%",
+    "driver": "margin_m0",
+    "shift": 0.02,
+    "confidence": 0.8,
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "id": "F3",
+    "kind": "업데이트",
+    "item": "가격 인상",
+    "label": "4Q 가격 5~20%↑",
+    "prior": "2Q부터 10% 이상 인상(4Q25 설명회)",
+    "latest": "4Q 제품 전반 5~20% 인상",
+    "driver": "margin_m0",
+    "shift": 0.01,
+    "confidence": 0.8,
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "id": "F4",
+    "kind": "신규",
+    "item": "IC 기판 소재",
+    "label": "기판 소재 2027 출하",
+    "prior": "언급 없음",
+    "latest": "2027년 출하, 한 프로젝트 점유율 약 55%, 매출총이익률 50% 이상 기대",
+    "driver": "margin_target",
+    "shift": 0.005,
+    "confidence": 0.5,
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "id": "F5",
+    "kind": "신규",
+    "item": "장기 계약",
+    "label": "LTA 2028년까지 예약",
+    "prior": "언급 없음",
+    "latest": "장기 계약 물량이 신규 캐파 940만 장을 넘어 2028년까지 예약",
+    "driver": "growth_decay",
+    "shift": 0.03,
+    "confidence": 0.5,
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "id": "F6",
+    "kind": "업데이트",
+    "item": "증설 일정",
+    "label": "2030년 1,525만 장",
+    "prior": "2027년 말 945만 장",
+    "latest": "2027년 900만·2030년 1,525만 장/월, 관인 30만 장 6개월 지연",
+    "driver": "growth_end",
+    "shift": 0.002,
+    "confidence": 0.8,
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "id": "F7",
+    "kind": "업데이트",
+    "item": "설비투자",
+    "label": "2026 CAPEX NT$28B",
+    "prior": "2026년 NT$13B(4Q25 설명회)",
+    "latest": "2026년 약 NT$28B, 이후 2년 약 NT$53B",
+    "driver": "s2c",
+    "shift": -0.2,
+    "confidence": 0.8,
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "id": "F8",
+    "kind": "부정",
+    "item": "모바일",
+    "label": "모바일 보합",
+    "prior": "2H26 AI폰 HDI 소재 증가 기대(4Q25 설명회)",
+    "latest": "4Q 모바일 보합, 3Q 비중 10~15%로 하락",
+    "driver": "growth_start",
+    "shift": -0.005,
+    "confidence": 0.8,
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   }
+  ]
+ },
+ "next_event": {
+  "date": "2027-01-10",
+  "tag": "12월 월매출 공시(매월 10일 전후) — 4Q 매출이 가이던스 상단(NT$73.1B)을 넘는지"
+ },
+ "peers_basis": "ntm",
+ "peers_source": "공개 시세 개요(yfinance, 2026-12-15 종가). 대만 CCL·동박 4곳 — 타이완유니온테크놀로지(TUC)·아이텍(ITEQ)·벤텍·코텍디벨롭먼트(동박). Fwd P/E = 가격 ÷ 선행 EPS(다음 회계연도 추정, 대상과 같은 기준). 파나소닉(전자재료는 일부 사업)·두산(지주회사 안 전자BG)·성이테크놀로지(중국 본토 상장)는 사업 범위가 다르거나 같은 기준 추정을 받을 수 없어 뺐다",
+ "peers": [
+  {
+   "ticker": "타이완유니온테크놀로지",
+   "key": "TPEX:6274",
+   "rev": 51.429,
+   "ebit_margin": 0.2342,
+   "mcap": 165.601,
+   "pb": 5.89,
+   "debt": 10.971,
+   "cash": 10.506,
+   "ev_sales": 3.299,
+   "growth": 1.226,
+   "pe_fwd": 6.15,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-12-15",
+     "pe_ttm": 28.48
+    }
+   ]
+  },
+  {
+   "ticker": "아이텍",
+   "key": "TWSE:6213",
+   "rev": 45.207,
+   "ebit_margin": 0.16,
+   "mcap": 155.613,
+   "pb": 6.01,
+   "debt": 9.771,
+   "cash": 3.812,
+   "ev_sales": 3.59,
+   "growth": 1.022,
+   "pe_fwd": 7.39,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-12-15",
+     "pe_ttm": 30.66
+    }
+   ]
+  },
+  {
+   "ticker": "벤텍",
+   "key": "TWSE:6672",
+   "rev": 6.454,
+   "ebit_margin": 0.1888,
+   "mcap": 25.681,
+   "pb": 4.77,
+   "debt": 0.181,
+   "cash": 1.6,
+   "ev_sales": 3.76,
+   "growth": 0.515,
+   "pe_fwd": 8.38,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-12-15",
+     "pe_ttm": 25.24
+    }
+   ]
+  },
+  {
+   "ticker": "코텍디벨롭먼트",
+   "key": "TPEX:8358",
+   "rev": 10.67,
+   "ebit_margin": 0.2416,
+   "mcap": 60.23,
+   "pb": 6.0,
+   "debt": 1.083,
+   "cash": 0.776,
+   "ev_sales": 5.85,
+   "growth": 0.596,
+   "pe_fwd": 11.31,
+   "ev_ebitda_fwd": null,
+   "hist_q": [
+    {
+     "date": "2026-12-15",
+     "pe_ttm": 31.1
+    }
+   ]
+  }
+ ],
+ "peers_hist_note": "동종 과거 분기 배수는 받지 않았다 — 12/15 후행 P/E 한 점만(공개 시세 개요). 벤텍 성장률은 TTM ÷ FY2025 − 1(근사)",
+ "multiples_now": {
+  "pe_fwd": 12.35,
+  "pe_fwd2": 10.76,
+  "pe_fwd3": 9.78
+ },
+ "forward": {
+  "as_of": "2026-12-15",
+  "ntm": {
+   "eps": 287.39,
+   "revenue": 420.0,
+   "rev_ttm": 166.154
+  },
+  "horizons": {
+   "2": {
+    "eps": 330.0,
+    "ext": 1
+   },
+   "3": {
+    "eps": 363.0,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "consensus"
+  },
+  "source": "Fwd 1Y = FY2027 EPS NT$287.39(공개 시세 개요 선행 EPS — 동종과 같은 기준, 보도된 증권사 추정 NT$204.85~292.25 안) → 12.35배(12/15 종가). FY2028 NT$330·FY2029 NT$363은 공개 추정이 없어 캐파 증가(2028년 +16%·2029년 +14%, 회사 계획)와 가격 정상화를 놓고 연 15%·10% 증가로 외삽(ext) — 근거가 약하다"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-31",
+    "value": 39.5
+   },
+   {
+    "date": "2026-03-31",
+    "value": 55.8
+   },
+   {
+    "date": "2026-06-30",
+    "value": 84.1
+   },
+   {
+    "date": "2026-09-30",
+    "value": 52.9
+   },
+   {
+    "date": "2026-12-15",
+    "value": 38.0
+   }
+  ],
+  "pe_ttm_note": "분기말 종가 ÷ 그 분기까지 4개 분기 기본 EPS 합: 4Q25 NT$41.67(FY2025)·1Q26 46.56(10.02 + 11.19 + 10.45 + 14.90)·2Q26 64.09·3Q26 93.37. 종가 1,645·2,600·5,390·4,935·3,550(TradingView). 1Q25 EPS 10.02 = FY2025 41.67 − 2Q25 10.02 − 3Q25 11.19 − 4Q25 10.45"
+ },
+ "multiple_view": {
+  "adj": 0.0,
+  "why": "조정 없음 — 동종 중 매출 규모·M7 이상 비중·영업이익률(3Q 30.7% vs 동종 16~24%)이 가장 높아 프리미엄 근거는 있지만, 그 차이는 펀더멘털·해자 단계가 이미 반영한다. 반대로 특정 고객 물량 경쟁 소문은 약세 시나리오 확률에 들어 있어 다시 빼지 않는다",
+  "evidence": []
+ },
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "scenario_probs_why": "조정 없음 — 계산된 확률을 그대로 쓴다",
+ "customers": {
+  "as_of": "2026-12-15",
+  "period": "3Q26",
+  "summary": "회사는 비밀 유지 계약으로 고객별 매출을 밝히지 않는다. 직접 고객은 PCB 제조사이고, 회사가 공개한 최종 용도 범위(3Q26 인프라 75~80% 안에서 AI 서버 55~65%)를 매출 몫으로 옮겼다. 최종 고객으로 이름이 나온 곳은 M9 첫 사용처 NVIDIA와 HDI 소재 공급처 애플뿐이다",
+  "items": [
+   {
+    "name": "AI 서버 PCB 고객(최종 NVIDIA GPU·클라우드 ASIC 진영)",
+    "share": 0.45,
+    "prior": 0.25,
+    "basis": "추정",
+    "buys": "M7~M9 초저손실 CCL·프리프레그",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "why": "3Q26 인프라 77.5% × AI 서버 55~65%(중앙값을 인프라 합 77.5%에 맞춰 정규화) ≈ 45%, 2025년 35~40%(4Q25 설명회)에서 상승. NVIDIA는 M9 첫 사용처로 회사가 언급 — 고객별 몫은 미공시"
+   },
+   {
+    "name": "범용 서버 PCB 고객",
+    "share": 0.13,
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "M4~M6 저손실 CCL",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "why": "인프라 77.5% × 범용 서버 15~20%(정규화) ≈ 13%"
+   },
+   {
+    "name": "스위치 PCB 고객(데이터센터 고속 스위치)",
+    "share": 0.13,
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "M7~M8 CCL",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "why": "인프라 77.5% × 스위치 15~20%(정규화) ≈ 13%"
+   },
+   {
+    "name": "저궤도 위성 PCB 고객",
+    "share": 0.065,
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "고주파·저손실 CCL",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "why": "인프라 77.5% × 저궤도 위성 5~15%(정규화) ≈ 6.5%. 2026년 위성 매출 +20% 이상 기대(4Q25 설명회)"
+   },
+   {
+    "name": "스마트폰 HDI 고객(최종 애플 등)",
+    "share": 0.125,
+    "prior": 0.225,
+    "basis": "추정",
+    "buys": "HDI·mSAP용 박형 CCL·프리프레그",
+    "source": "4Q25 법인설명회 정리(StockFeel, 2026-03-12 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2025q4-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "why": "모바일 10~15%(3Q26), 20~25%(2025). 애플 플래그십 HDI 소재 주요 공급사로 보도(4Q25 설명회 정리) — 고객별 몫 미공시"
+   },
+   {
+    "name": "차량·산업용 PCB 고객",
+    "share": 0.075,
+    "prior": 0.125,
+    "basis": "추정",
+    "buys": "고Tg·범용 CCL",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "why": "5~10%(3Q26), 10~15%(2025) — 고속 소재로 캐파를 옮기며 4Q −5~10% 가이던스"
+   }
+  ]
+ },
+ "pipeline": {
+  "none": "건별 수주를 공시하지 않는다 — 소재를 PCB 업체에 인증 뒤 월 주문으로 공급한다. 회사가 말한 장기 계약(LTA, 신규 캐파 940만 장 초과 물량, 2028년까지)은 계약 금액·고객·기간별 물량이 공개되지 않아 건으로 세지 않는다"
+ },
+ "backlog": {
+  "none": "수주잔고 미공시 — 장기 계약 물량은 장 수(940만 장 초과)로만 언급"
+ },
+ "recurring": {
+  "none": "반복 매출 사업이 아니다 — PCB 소재는 고객 PCB 생산량을 따라가는 소재 판매"
+ },
+ "ma": {
+  "none": "최근 3년 의미 있는 인수가 확인되지 않는다(공개 보도·중대 공시 기준)"
+ },
+ "midterm": {
+  "exposure": {
+   "tariff_codify": 0.1
+  },
+  "sub": "pcb",
+  "etf": "SMH",
+  "why": "미국 생산은 작고(판매 거점, 증설은 수요·정책에 따라 검토 — 회장 인터뷰) 대만·중국·말레이시아에서 만들어 아시아 PCB 업체로 판다. 관세 직접 노출은 작지만 최종 수요가 미국 클라우드 AI 서버라 미국 AI 투자 정책에는 간접 노출"
+ },
+ "sync": {
+  "why": "CCL 매출은 고객인 PCB 생산·가격과 원재료 구리 가격, 최종 수요인 서버 출하를 따라가야 한다",
+  "indicators": [
+   {
+    "label": "대만 PCB 생산자물가",
+    "source": "ppi",
+    "input": "pcb",
+    "country": "tw",
+    "segment": "AI 서버·스위치용 고속 CCL(M7 이상)",
+    "why": "고객 쪽 PCB 가격 — CCL 가격 전가 여지"
+   },
+   {
+    "label": "미국 구리 PPI",
+    "source": "ppi",
+    "input": "copper",
+    "country": "us",
+    "segment": "범용·M6 이하 CCL",
+    "why": "동박 원재료 가격"
+   },
+   {
+    "label": "서버 무역·물가",
+    "source": "ppi",
+    "input": "server",
+    "country": "us",
+    "segment": "AI 서버·스위치용 고속 CCL(M7 이상)",
+    "why": "최종 수요 — 서버 출하"
+   }
+  ]
+ },
+ "pq": {
+  "none": "회사가 출하 장수·평균 단가를 공시하지 않는다. 가격 인상(4Q 5~20%)과 캐파 100% 가동은 설명회 발언으로만 확인돼 가격·물량을 숫자로 나누지 않는다"
+ },
+ "events": [
+  {
+   "date": "2026-03-12",
+   "tag": "4Q25 실적·설명회(FY2025 EPS NT$41.67, 2Q부터 10% 이상 가격 인상)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-07-30",
+   "tag": "2Q26 실적·설명회(매출 +43% 전 분기 대비, EPS NT$27.55)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-07-19",
+   "tag": "NVIDIA 차세대 PTFE 소재 전환 소문 보도로 급락",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-08-17",
+   "tag": "종가 고점 NT$6,350(8/18 장중 NT$6,470)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-27",
+   "tag": "클라우드 ASIC 물량 경쟁 소문 보도 — −6.3%(5,070 → 4,750, 10/22 → 10/27)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-28",
+   "tag": "3Q26 실적(EPS NT$40.47)·NT$35B 신디케이트 대출 한도·4년 증설 계획 공시",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-29",
+   "tag": "3Q26 설명회(4Q 매출 +15~20%, 매출총이익률 38~39.5%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "경쟁사 대만 공장 화재 다음 날 CCL 업종 하한가 — −10.0%(4,555 → 4,100)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "11/16~11/20 5거래일 −33%(4,215 → 2,810) — CPO 우려 등 업종 동반 하락",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-03",
+   "tag": "반등 고점 종가 NT$4,595(11/20 대비 +64%)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-07",
+   "tag": "NVIDIA 분기 보고 지연 우려로 PCB·CCL 동반 하락 — −9.9%(4,470 → 4,025)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "11월 월매출 NT$26.51B(+226%) 공시·쿤산 자회사 공장 건설 공시",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-12-11",
+   "tag": "미국 AI 데이터센터 자금 조달 우려로 대만 증시 급락, CCL 업종 하한가 — −9.6%(3,970 → 3,590)",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-03-12",
+   "kind": "실적",
+   "tag": "4Q25 실적·가격 인상 예고",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-07-30",
+   "kind": "실적",
+   "tag": "2Q26 실적·M9 하반기 양산",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-10-28",
+   "kind": "실적",
+   "tag": "3Q26 실적·4Q 가이던스 상향",
+   "q": "3Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "내러티브",
+   "tag": "CPO·물량 경쟁 우려로 업종 급락",
+   "source": "CPO 우려 업종 급락 보도(經濟日報) https://money.udn.com/money/story/5607/9761249"
+  }
+ ],
+ "terms": {
+  "CCL": "PCB의 원판 — 유리섬유포에 수지를 먹이고 양면에 동박을 붙인 판",
+  "프리프레그": "수지를 먹인 유리섬유포 — PCB 층을 붙이는 접착 시트",
+  "M6": "고속 신호용 저손실 소재 등급 — 숫자가 클수록 손실이 적다",
+  "M7": "M6보다 신호 손실이 적은 AI 서버용 등급",
+  "M8": "AI 가속기 서버·스위치용 초저손실 등급",
+  "M9": "차세대 초저손실 등급 — 석영 섬유포·초저조도 동박을 쓴다",
+  "M10": "M9 다음 세대 등급(고객 인증 중)",
+  "HDI": "고밀도 배선 PCB",
+  "mSAP": "미세 회로를 만드는 반가산 공정",
+  "BT": "반도체 패키지 기판용 수지 소재",
+  "ABF": "반도체 패키지 기판의 절연 필름",
+  "CPO": "광 부품을 칩 옆에 함께 패키징하는 방식(광전 통합)",
+  "PTFE": "테플론 — 고주파 신호용 수지",
+  "LTA": "3년 이상 장기 공급 계약",
+  "HVLP": "표면이 매우 매끈한 고속용 동박",
+  "E-glass": "범용 전기 등급 유리섬유",
+  "Low-Dk": "유전율이 낮아 신호 손실이 적은 유리섬유",
+  "BTWD": "10억 대만 달러",
+  "TWSE": "대만증권거래소",
+  "TPEx": "대만 장외 주식시장(타이베이거래소)",
+  "IFRS": "국제회계기준",
+  "GPU": "그래픽 처리 장치 — AI 연산 칩",
+  "ASIC": "클라우드 회사가 자기 용도로 설계한 맞춤형 AI 칩",
+  "TPU": "구글이 설계한 AI 연산 칩",
+  "PPI": "생산자물가지수",
+  "LEO": "저궤도 위성",
+  "ASIA": "아시아",
+  "TW": "대만",
+  "LME": "런던금속거래소",
+  "PCB": "인쇄회로기판",
+  "IC": "집적회로(반도체 칩)",
+  "Trainium": "아마존이 설계한 AI 학습 칩",
+  "Rubin": "NVIDIA 차세대 GPU 플랫폼"
+ },
+ "names": [
+  "Elite Material",
+  "EMC",
+  "엘리트머티리얼즈",
+  "타이완유니온테크놀로지",
+  "TUC",
+  "아이텍",
+  "ITEQ",
+  "벤텍",
+  "Ventec",
+  "코텍디벨롭먼트",
+  "NVIDIA",
+  "Apple",
+  "애플",
+  "Amazon",
+  "Google",
+  "파나소닉",
+  "두산",
+  "Nittobo",
+  "닛토보",
+  "Nscale",
+  "Fubon",
+  "TradingView"
+ ],
+ "social": {
+  "few": true,
+  "summary": "Quantral 7일 점수 74(Moderate), 24시간 언급 없음. 추적 글은 6건(최근 2개월)뿐이고 월간 요약이 없다 — 영어권 X 몇 계정의 업종 테마 글과 월매출 공시가 전부다",
+  "views": [],
+  "turn": "미확인(월간 요약 없음)",
+  "as_of": "2026-12-15",
+  "narratives": []
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "대만 IFRS",
+  "summary": "1~3Q26 매출총이익률 34.5%, 영업비용률 7.2%, 영업이익률 27.3%. 분기로는 3Q26 매출총이익률 37.7%·영업이익률 30.7%로 FY2025(4Q25 28.6%·19.8%)보다 9%p·11%p 높다 — 가격 인상(4Q 5~20%)·M7 이상 믹스(52.5% → 67.5%)·가동률 100%가 함께 작용했다",
+  "periods": [
+   {
+    "period": "3Q26",
+    "rev": 60.885,
+    "cogs": 37.931,
+    "rd": null,
+    "sga": 4.262,
+    "other": 0.0
+   },
+   {
+    "period": "1~3Q26",
+    "rev": 141.227,
+    "cogs": 92.544,
+    "rd": null,
+    "sga": 10.134,
+    "other": 0.0
+   }
+  ],
+  "periods_note": "1~3Q26은 TWSE 누계 손익(매출원가 NT$92.544B·영업비용 NT$10.134B — 연구개발비 포함, 분리값 미열람). 3Q26은 매출총이익률 37.7%·영업이익률 30.7%(설명회 정리)로 되돌린 값",
+  "costs": [
+   {
+    "name": "동박",
+    "stage": "매출원가",
+    "pct_rev": 0.24,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "구리 가격(LME 톤당 $14,000 이상 — 3Q 설명회)과 고속용 HVLP 동박 가공비",
+    "basis": "추정",
+    "source": "CCL 원가 구조(업계 일반) — 회사 미공시",
+    "input": "copper"
+   },
+   {
+    "name": "유리섬유포",
+    "stage": "매출원가",
+    "pct_rev": 0.14,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "E-glass 대만 공급사 2곳·중국산 반입 불가, 가격이 달마다 바뀐다. M9는 석영 섬유포",
+    "basis": "추정",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "수지(저손실 특수 수지·에폭시)",
+    "stage": "매출원가",
+    "pct_rev": 0.13,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "고속 등급일수록 특수 수지 비중이 크다",
+    "basis": "추정",
+    "source": "CCL 원가 구조(업계 일반) — 회사 미공시"
+   },
+   {
+    "name": "제조 인건비·전력·감가상각",
+    "stage": "매출원가",
+    "pct_rev": 0.09,
+    "prior_pct": "미확인",
+    "fixed": 0.7,
+    "driver": "가동률 100% — 고정비 흡수가 최대. 감가상각 3Q 약 NT$0.71B(매출의 1.2%)",
+    "basis": "추정",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "기타 매출원가(포장·물류·불량)",
+    "stage": "매출원가",
+    "pct_rev": 0.055,
+    "prior_pct": "미확인",
+    "fixed": 0.3,
+    "driver": "나머지",
+    "basis": "추정",
+    "source": "TWSE 누계 손익(1~3Q26) https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci"
+   },
+   {
+    "name": "영업비용(판관·연구개발)",
+    "stage": "판관비",
+    "pct_rev": 0.072,
+    "prior_pct": "미확인",
+    "fixed": 0.6,
+    "driver": "1~3Q26 NT$10.134B ÷ 매출 NT$141.227B",
+    "basis": "공시",
+    "source": "TWSE 누계 손익(1~3Q26) https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci"
+   }
+  ],
+  "products": [
+   {
+    "name": "AI 서버·스위치용 고속 CCL(M7 이상)",
+    "rev_share": 0.675,
+    "rev_share_prev": 0.525,
+    "mix_basis": "3Q26 M7 이상 65~70%, 2025년 50~55%(설명회 정리)",
+    "gpm": 0.42,
+    "gpm_basis": "추정 — 등급별 매출총이익률 미공시, 전사 37.7%보다 높다고 본다",
+    "bom": [
+     {
+      "item": "동박",
+      "share": [
+       0.3,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "CCL 원가 구조(업계 일반) — 회사 미공시",
+      "pass_through": "미확인",
+      "why": "HVLP 초저조도 동박 — 고속 신호 손실을 줄인다",
+      "input": "copper"
+     },
+     {
+      "item": "유리섬유포",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+      "pass_through": "미확인",
+      "why": "Low-Dk·석영 섬유포 — M9 이상은 포 공급이 병목. 원가 상승 일부를 4Q 가격 인상으로 넘겼다(비율 미공시)"
+     },
+     {
+      "item": "수지(저손실 특수 수지·에폭시)",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "CCL 원가 구조(업계 일반) — 회사 미공시",
+      "pass_through": "미확인",
+      "why": "저유전 특수 수지 — 등급을 가르는 핵심 배합"
+     }
+    ]
+   },
+   {
+    "name": "범용·M6 이하 CCL",
+    "rev_share": 0.2,
+    "rev_share_prev": 0.25,
+    "mix_basis": "추정 — M6 이하 30~35%(3Q26)에서 모바일 HDI 몫(10~15%)을 뺀 근사",
+    "gpm": 0.3,
+    "gpm_basis": "추정 — 4Q 인상 폭이 범용 등급에서 더 크다(설명회)",
+    "bom": [
+     {
+      "item": "동박",
+      "share": [
+       0.35,
+       0.45
+      ],
+      "basis": "추정",
+      "source": "CCL 원가 구조(업계 일반) — 회사 미공시",
+      "pass_through": "미확인",
+      "why": "범용 동박",
+      "input": "copper"
+     },
+     {
+      "item": "유리섬유포",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+      "pass_through": "미확인",
+      "why": "E-glass — 대만 공급사 2곳뿐이라 부족"
+     },
+     {
+      "item": "수지(저손실 특수 수지·에폭시)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "CCL 원가 구조(업계 일반) — 회사 미공시",
+      "pass_through": "미확인",
+      "why": "에폭시 수지"
+     }
+    ]
+   },
+   {
+    "name": "스마트폰 HDI·mSAP 소재",
+    "rev_share": 0.125,
+    "rev_share_prev": 0.225,
+    "mix_basis": "모바일 10~15%(3Q26), 20~25%(2025) — 설명회 정리",
+    "gpm": 0.3,
+    "gpm_basis": "추정 — HDI·mSAP 소재 시장 점유율 약 70%(보도), 제품별 이익률 미공시",
+    "bom": [
+     {
+      "item": "동박",
+      "share": [
+       0.3,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "CCL 원가 구조(업계 일반) — 회사 미공시",
+      "pass_through": "미확인",
+      "why": "박형 동박",
+      "input": "copper"
+     },
+     {
+      "item": "유리섬유포",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+      "pass_through": "미확인",
+      "why": "박형 유리섬유포"
+     },
+     {
+      "item": "수지(저손실 특수 수지·에폭시)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "CCL 원가 구조(업계 일반) — 회사 미공시",
+      "pass_through": "미확인",
+      "why": "할로겐프리 수지"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-15",
+  "summary": "병목은 유리섬유포다 — 범용 E-glass는 대만 공급사가 두 곳뿐이고 중국산을 들여올 수 없으며, M9 이상은 석영 섬유포가 필요하다. 회사는 E-glass 부족이 2H27에 풀릴 수 있지만 CCL은 2년간 가동률 100%라고 봤다. 두 번째 병목은 장비다 — 적층 프레스 리드타임이 1년에서 1.5~2년으로 늘었다",
+  "links": [
+   {
+    "item": "유리섬유포",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(대만 E-glass 공급사 2곳·일본 Low-Dk·석영 섬유포 회사)",
+      "role": "CCL·프리프레그 보강재",
+      "status": "추정",
+      "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "부족",
+    "capacity_basis": "E-glass 대만 공급사 약 2곳, 중국산 반입 불가, 가격이 달마다 바뀐다(3Q 설명회). 공급사가 Low-Dk 캐파를 E-glass로 돌릴 수 있다",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 1.0,
+    "region_basis": "대만 공장 기준 — 중국산 E-glass 반입 불가로 대만 공급사만 쓴다(3Q 설명회). 중국 공장 조달 구성은 미공시",
+    "region": "대만·일본",
+    "secured": "복수구매",
+    "secured_basis": "대만 E-glass 공급사 2곳에서 산다. 원재료 재고를 전 분기 대비 약 NT$3.4B 늘렸다(고급 원료 확보)",
+    "why": "M7 이상 고속 소재는 포 공급사 인증이 있어야 물량을 받는다",
+    "relief": "미확인 — 회사는 2H27 완화 가능성만 언급",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "item": "동박",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(대만·일본 동박 회사 — 고속용 HVLP)",
+      "role": "CCL 구리층",
+      "status": "추정",
+      "source": "CCL 원가 구조(업계 일반) — 회사 미공시"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "설명회에서 동박 부족 언급은 없고 구리 가격(LME 톤당 $14,000 이상)만 언급",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "대만·일본",
+    "secured": "미확인",
+    "why": "원가에서 가장 큰 재료 — 구리 가격이 변수",
+    "relief": "미확인",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "input": "copper"
+   },
+   {
+    "item": "수지(저손실 특수 수지·에폭시)",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "절연 수지",
+      "status": "추정",
+      "source": "CCL 원가 구조(업계 일반) — 회사 미공시"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "부족 보도 없음",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "아시아",
+    "secured": "미확인",
+    "why": "고속 등급 배합의 핵심",
+    "relief": "미확인",
+    "source": "CCL 원가 구조(업계 일반) — 회사 미공시"
+   },
+   {
+    "item": "적층 프레스·코팅 장비",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시(장비 회사)",
+      "role": "증설 장비",
+      "status": "추정",
+      "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "부족",
+    "capacity_basis": "전공정 장비 리드타임 약 6개월 → 1년, 적층 프레스 약 1년 → 1.5~2년(3Q 설명회)",
+    "lead_weeks": 91,
+    "lead_normal": 52,
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "일본·대만·중국",
+    "secured": "미확인",
+    "why": "2027년 +315만 장 증설 일정이 장비 반입에 달렸다 — 대만 관인 30만 장은 이미 약 6개월 지연",
+    "relief": "미확인",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-12-15",
+  "unit": "CCL 장/월",
+  "summary": "월 585만 장(3Q26)을 100% 돌린다. 2027년 +315만 장(쿤산·중산 각 120만, 관인·황스 각 30만, 페낭 15만)으로 연말 900만 장, 2030년 1,525만 장 계획이다. 2026년 설비투자는 약 NT$28B(2025년 NT$9.9B의 약 2.8배)",
+  "current": {
+   "nameplate": 5850000,
+   "utilization": 1.0,
+   "basis": "3Q26 설명회 — 현재 월 585만 장, 3Q 가동률 100%",
+   "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+  },
+  "plans": [
+   {
+    "name": "2027년 증설(쿤산 120·중산 120·관인 30·황스 30·페낭 15만 장)",
+    "add": 3150000,
+    "stage": "발표",
+    "online": "2027년 중 순차 — 쿤산 일부는 2027년 1~2월 조기 가동 가능, 관인 30만 장은 약 6개월 지연",
+    "capex": "미확인",
+    "blocker": "적층 프레스 리드타임 1.5~2년, 유리섬유포 확보",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "2028년 증설(쿤산 55·중산 90만 장)",
+    "add": 1450000,
+    "stage": "발표",
+    "online": "2028년",
+    "capex": "미확인",
+    "blocker": "장비 반입·중산 토지(443무) 매입",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "2029년 증설(관인 60·중산 90만 장)",
+    "add": 1500000,
+    "stage": "발표",
+    "online": "2029년",
+    "capex": "미확인",
+    "blocker": "관인 2027~2028년 계획이 2029년으로 밀림",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "2030년 증설(쿤산 60·페낭 120·중산 150만 장)",
+    "add": 3300000,
+    "stage": "발표",
+    "online": "2030년",
+    "capex": "미확인",
+    "blocker": "수요 지속 여부",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "IC 기판 소재(BT·ABF 코어용) 캐파",
+    "add": 900000,
+    "stage": "발표",
+    "online": "2027년 출하 시작 — 쿤산 기존 30만 장 + 신규 약 90만 장",
+    "capex": "미확인",
+    "blocker": "고객 인증",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2025",
+    "capex": 9.9,
+    "rev": 94.261,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 28.0,
+    "rev": 215.2,
+    "kind": "가이던스"
+   },
+   {
+    "period": "FY2027",
+    "capex": 26.5,
+    "rev": 420.0,
+    "kind": "추정"
+   }
+  ],
+  "capex_note": "FY2025 실적·FY2026 약 NT$28B는 3Q 설명회. FY2027은 '향후 2년 약 NT$53B'를 2년 합계로 읽어 절반을 썼다 — 정리 글이 2년 합계인지 연간인지 엇갈린다고 적어 근거가 약하다(연간이면 FY2027 약 NT$53B). 4년 증설 예산 NT$98.6B(10/28 공시)",
+  "facilities": {
+   "count": 5,
+   "count_basis": "설명회에 이름이 나온 생산 거점만 센다(대만 관인·중국 쿤산·중산·황스·말레이시아 페낭). 미국 거점은 생산·판매 거점으로만 보도돼 세지 않았다",
+   "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+   "items": [
+    {
+     "name": "관인 공장",
+     "location": "대만 타오위안 관인",
+     "owned": "미확인",
+     "use": "CCL·프리프레그(대만 생산)",
+     "capacity": "미확인",
+     "capacity_basis": "공장별 캐파 미공시 — 2027년 +30만 장, 2029년 +60만 장 계획",
+     "status": "가동"
+    },
+    {
+     "name": "쿤산 공장",
+     "location": "중국 장쑤성 쿤산",
+     "owned": "미확인",
+     "use": "CCL·프리프레그, IC 기판 소재(현재 30만 장)",
+     "capacity": "미확인",
+     "capacity_basis": "공장별 캐파 미공시 — 2027년 +120만 장(일부 2027년 1~2월 조기 가동), 12/10 자회사 공장 건설 공시",
+     "status": "증설 중"
+    },
+    {
+     "name": "중산 공장",
+     "location": "중국 광둥성 중산",
+     "owned": "미확인",
+     "use": "CCL·프리프레그",
+     "capacity": "미확인",
+     "capacity_basis": "공장별 캐파 미공시 — 2027~2030년 +450만 장 계획, 토지 443무 매입 승인",
+     "status": "증설 중"
+    },
+    {
+     "name": "황스 공장",
+     "location": "중국 후베이성 황스",
+     "owned": "미확인",
+     "use": "CCL·프리프레그",
+     "capacity": "미확인",
+     "capacity_basis": "2026년 5월 가동 예정(4Q25 설명회), 2027년 +30만 장",
+     "status": "가동"
+    },
+    {
+     "name": "페낭 공장",
+     "location": "말레이시아 페낭",
+     "owned": "미확인",
+     "use": "CCL·프리프레그(중국 밖 생산)",
+     "capacity": "미확인",
+     "capacity_basis": "2026년 8월 가동 예정(4Q25 설명회), 2027년 +15만·2030년 +120만 장",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "시설 좌표를 1차 자료(연차보고서 설비 항목)로 확인하지 못해 위성 판독 등록을 하지 않았다"
+ },
+ "moat": {
+  "summary": "해자는 고속 등급 인증과 규모다 — M7 이상이 매출의 65~70%이고 M9 첫 양산 공급사이며, 월 585만 장으로 동종 가운데 가장 크다. 고객이 3년 이상 장기 계약을 요구하는 것은 대체가 어렵다는 신호다. 다만 등급마다 경쟁사 인증이 뒤따라 오고, 공급 부족이 만든 가격 몫은 해자가 아니다",
+  "items": [
+   {
+    "kind": "고속 등급 인증·선두(M8·M9)",
+    "verdict": "강함",
+    "claim": "AI 서버·스위치 초저손실 CCL에서 M8·M9 첫 공급사이고 M10도 인증 중이다",
+    "evidence": "3Q26 M7 이상 매출 비중 65~70%(2025년 50~55%), M9 2H26 양산·첫 사용처 NVIDIA, M10 1H27 소량 출하 계획(3Q26 설명회 정리 3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/)",
+    "quant": "3Q26 영업이익률 30.7% vs 동종 16~24%(공개 시세 개요 TTM)",
+    "falsifier": "M9·M10에서 경쟁사가 같은 시기에 같은 몫을 인증받는다는 회사·고객 발표"
+   },
+   {
+    "kind": "규모·장기 계약",
+    "verdict": "보통",
+    "claim": "월 585만 장으로 동종 최대이고, 장기 계약 물량이 2028년까지 신규 캐파를 넘는다",
+    "evidence": "장기 계약 물량이 신규 캐파 940만 장 초과·2028년까지 예약, 일부 고객 선급금 요청(3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/)",
+    "quant": "TTM 매출 NT$166.2B vs 동종 2위 NT$51.4B(공개 시세 개요)",
+    "falsifier": "장기 계약 물량·가격 조건 재협상 보도"
+   },
+   {
+    "kind": "자본수익률",
+    "verdict": "강함",
+    "claim": "증설 중에도 ROE가 높다",
+    "evidence": "3Q26 ROE 88.0%(설명회 정리), TTM 영업이익 NT$43.48B ÷ 투하자본 NT$88.67B = 세전 49%(TWSE 재무상태표 TWSE 재무상태표(2026-09-30) https://openapi.twse.com.tw/v1/opendata/t187ap07_L_ci)",
+    "quant": "세전 투하자본수익률 49%",
+    "falsifier": "설비투자가 늘며 투하자본수익률이 25% 아래로 내려간다"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-15",
+  "summary": "회장은 둥딩위(董定宇)다(2026년 3월 보도 사진 설명, 10월 회장 인터뷰). 3Q 설명회 발표는 대리 대변인 왕카이훙(王凱弘)이 했다. 총경리·지분·내부자 매매는 연차보고서 미열람으로 확인하지 못했다",
+  "people": [
+   {
+    "name": "둥딩위",
+    "role": "회장",
+    "since": "미확인",
+    "profile": "10월 인터뷰에서 AI 투자로 고급 CCL 호황이 2030년까지 간다고 말하고 대만·말레이시아·중국 증설과 미국 공장 확대 검토를 언급(언론 보도)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "회장 인터뷰 보도(2026-10-21, X 공개 계정이 전한 언론 보도) https://x.com/dnystedt/status/2112696384612905004"
+   },
+   {
+    "name": "왕카이훙",
+    "role": "대리 대변인",
+    "since": "미확인",
+    "profile": "3Q26 설명회 발표자",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "미확인 — 공개 자료에서 매출로 이어진 경영진 연결을 찾지 못했다",
+    "strength": 0,
+    "exposure": 0.0,
+    "basis": "공개 자료 없음",
+    "evidence": "미확인"
+   }
+  ]
+ },
+ "quarters_hist": {
+  "source": "TWSE 누계 손익(1~3Q26)·회사 설명회 정리(분기 매출총이익률·영업이익률)·실적 보도(FY2025·2Q25·3Q25). 1Q25 매출 = FY2025 94.261 − 2Q·3Q·4Q, 1Q26 = 누계 − 2Q − 3Q, 4Q24 = 4Q25 24.927 ÷ 1.343(전년 대비 +34.3%, 4Q25 설명회 정리)",
+  "key": "TWSE:2383",
+  "currency": "TWD",
+  "q": [
+   {
+    "period": "2024-12-31",
+    "rev": 18560000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": null
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 21680000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": null
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 22504000000.0,
+    "cogs": 15685000000.0,
+    "gp": 6819000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": null
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 25146000000.0,
+    "cogs": 17577000000.0,
+    "gp": 7569000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 4979000000.0
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 24927000000.0,
+    "cogs": 17798000000.0,
+    "gp": 7129000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 4935000000.0
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 33067000000.0,
+    "cogs": 23364000000.0,
+    "gp": 9703000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 7140000000.0
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 47275000000.0,
+    "cogs": 31249000000.0,
+    "gp": 16026000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 12717000000.0
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 60885000000.0,
+    "cogs": 37931000000.0,
+    "gp": 22954000000.0,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 18692000000.0
+   }
+  ]
+ },
+ "raw": {
+  "retrieved_at": "2026-12-15T18:30:00+09:00",
+  "source_note": "원자료 = TWSE OpenAPI 누계 손익·재무상태표·월매출(knowledge/models/tw_filings/2383.json), 공개 시세 개요(yfinance via Easyconomics company_profile, 12/15), TradingView 일봉, 설명회 정리. fiscal_profile 칸 이름을 쓰지만 Fiscal.ai 자료가 아니다(TWSE_2383 미수록)",
+  "fiscal_profile": {
+   "price": 3550.0,
+   "market_cap": 1272.04,
+   "total_cash": 29.679,
+   "total_debt": 44.9,
+   "shares_outstanding": 0.358321,
+   "as_of": "2026-12-15",
+   "balance_date": "2026-09-30",
+   "auditUrl": "https://openapi.twse.com.tw/"
+  },
+  "shares_cover_implied": 0.358321,
+  "quarters_gaap": {
+   "rev": {
+    "2025Q4": 24.927,
+    "2026Q1": 33.067,
+    "2026Q2": 47.275,
+    "2026Q3": 60.885
+   },
+   "op_income": {
+    "2025Q4": 4.935,
+    "2026Q1": 7.14,
+    "2026Q2": 12.717,
+    "2026Q3": 18.692
+   },
+   "note": "영업이익 = 영업이익률(설명회) × 매출, 1Q26 = TWSE 누계 38.549 − 2Q − 3Q"
+  },
+  "twse_ytd_3q26": {
+   "rev": 141.227,
+   "cogs": 92.544,
+   "gp": 48.683,
+   "opex": 10.134,
+   "op": 38.549,
+   "pretax": 38.683,
+   "net": 29.71,
+   "ni_parent": 29.713,
+   "eps": 82.92,
+   "source": "TWSE 누계 손익(1~3Q26) https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci"
+  },
+  "balance_2026_09_30": {
+   "assets": 193.743,
+   "current_assets": 141.326,
+   "liabilities": 120.299,
+   "current_liab": 92.976,
+   "equity": 73.444,
+   "equity_parent": 73.468,
+   "capital": 3.583,
+   "bvps": 205.03,
+   "cash": 29.679,
+   "debt_current": 44.9,
+   "debt_note": "현금·총차입은 공개 시세 개요(최근 분기) — 유동·비유동 분리 미확인이라 전액 유동 칸에 둔다",
+   "source": "TWSE 재무상태표(2026-09-30) https://openapi.twse.com.tw/v1/opendata/t187ap07_L_ci"
+  },
+  "monthly_rev": {
+   "2026-09": 21.532,
+   "2026-10": 24.473,
+   "2026-11": 26.512,
+   "ytd_2026_11": 192.212,
+   "yoy_2026_11": 2.261,
+   "source": "TWSE 월매출 공시 https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv"
+  },
+  "sec_checks": {
+   "note": "대만 상장사라 SEC 10-K·10-Q가 없다. ① 구매 약정 — 분기 보고서 주석 미열람(미확인), 원재료 재고 전 분기 대비 +NT$3.4B(설명회) ② 제한 현금 — 미확인 ③ 10% 초과 고객 — 연차보고서 미열람(미확인), 회사는 비밀 유지로 고객별 매출 비공개 ④ 정부 지원·전략 계약 — NT$35B 신디케이트 대출 한도(10/28 공시, 대만은행 주관, 5년)"
+  },
+  "estimates_sales_m": {
+   "2026Q1": 33067.0,
+   "2026Q2": 47275.0,
+   "2026Q3": 60885.0,
+   "2026Q4": 74000.0
+  },
+  "estimates_note": "1~3Q 실적 + 4Q 추정(10·11월 월매출 + 12월 약 NT$23.0B 가정)"
+ },
+ "sources": [
+  "TWSE 누계 손익(1~3Q26) https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci",
+  "TWSE 재무상태표(2026-09-30) https://openapi.twse.com.tw/v1/opendata/t187ap07_L_ci",
+  "TWSE 월매출 공시 https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv",
+  "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+  "4Q25 법인설명회 정리(StockFeel, 2026-03-12 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2025q4-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+  "2Q26 실적·설명회 정리(富果 2026) https://blog.fugle.tw/post/earnings-call-2383-2026-08-27",
+  "3Q26 실적 보도(優分析 2026-10-28) https://uanalyze.com.tw/articles/1301857865",
+  "FY2025 실적 보도(優分析 2026-03) https://uanalyze.com.tw/articles/5965248827",
+  "2Q25 실적 보도(中時新聞網 2025-07-31) https://wantrich.chinatimes.com/news/20250731900124-420101",
+  "10월 말 증권사 추정 보도(中時新聞網 2026-10-29) https://wantrich.chinatimes.com/news/20261029900167-420101",
+  "10월 초 증권사 추정 보도(中時新聞網 2026-11-11) https://wantrich.chinatimes.com/news/20261111900007-420101",
+  "11/5 업종 하한가 보도(今周刊 2026-11-05) https://www.businesstoday.com.tw/article/category/183008/post/202611050022/",
+  "CPO 우려 업종 급락 보도(經濟日報) https://money.udn.com/money/story/5607/9761249",
+  "12/11 업종 하한가 보도(中時新聞網 2026-12-11) https://wantrich.chinatimes.com/news/20261211900121-420101",
+  "10/27 Trainium 4 물량 경쟁 소문 보도(今周刊 2026-10-27) https://www.businesstoday.com.tw/article/category/183008/post/202610270044/",
+  "PTFE 경로 소문 보도(經濟日報 2026-07-19) https://money.udn.com/money/amp/story/5607/9635111",
+  "쿤산 자회사 공장 건설 공시(TWSE 중대 공시 2026-12-10) https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+  "신디케이트 대출 한도 공시(TWSE 중대 공시 2026-10-28) https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+  "회장 인터뷰 보도(2026-10-21, X 공개 계정이 전한 언론 보도) https://x.com/dnystedt/status/2112696384612905004",
+  "TradingView TWSE:2383 실측 일봉(2026-12-15)",
+  "회사 개요·공개 시세 개요(yfinance, 2026-12-15) — 동종 4곳 배수"
+ ],
+ "narrative": {
+  "as_of": "2026-12-15",
+  "stage": "컨센서스",
+  "crowding": "중간",
+  "summary": "AI 서버·스위치가 초저손실 CCL 등급을 M8에서 M9로 끌어올리며 엘리트머티리얼즈의 이익이 1년 만에 4배가 됐다. 시장은 그 숫자를 인정하면서도 고객 물량 경쟁·CPO·AI 자금 조달 우려로 배수를 깎았다 — 후행 P/E 84배(6월 말) → 38배(12/15)",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "보도된 FY2027 EPS 추정",
+      "NT$204.85~292.25",
+      "국내 투자자문사 2곳",
+      "10월"
+     ],
+     [
+      "선행 EPS(공개 시세)",
+      "NT$287.39",
+      "Fwd 1Y P/E 12.35배",
+      "12/15"
+     ],
+     [
+      "동종 Fwd P/E 중앙값",
+      "7.9배",
+      "4곳",
+      "12/15"
+     ]
+    ],
+    "read": "보도된 증권사 추정은 3Q 실적 전후로 FY2027 EPS NT$205~292에 흩어져 있다 — 위쪽은 4Q 가이던스와 증설을 그대로 이어 붙인 값이다. 대만 CCL 업종을 다룬 IB 자료(마스터 노션, 라이선스 자료 요지 — 외부 공유 금지)는 3Q 이익률이 사상 최고인데 선행 P/E가 6월 20배대 초반에서 10배대 초반으로 내려왔다는 점을 짚었다 — 업종 배수 하락이 회사 숫자보다 컸다는 시장 기대의 증거로만 쓴다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "47.0%",
+      "공개 시세 개요",
+      "12/15"
+     ],
+     [
+      "내부자·관계 보유",
+      "19.0%",
+      "공개 시세 개요",
+      "12/15"
+     ],
+     [
+      "일 평균 거래량",
+      "372만 주",
+      "최근 3개월",
+      "12/15"
+     ]
+    ],
+    "read": "기관 보유 47%는 동종(타이완유니온테크놀로지 38.6%·아이텍 9.8%)보다 높다 — 외국인·기관 중심 주식이라 미국 AI 투자 심리에 같이 움직인다. 펀드 서한·13F 같은 개별 보유 변화는 대만 종목이라 확인하지 못했다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral 7일 점수",
+      "74(Moderate)",
+      "추적 글 6건",
+      "12/14"
+     ],
+     [
+      "24시간 언급",
+      "없음",
+      "",
+      "12/15"
+     ]
+    ],
+    "read": "영어권 리테일 언급은 적다 — 업종 테마 글과 회장 인터뷰 전달 글 정도다. 대만 매체·텔레그램 채널은 월매출 표와 업종 급락 기사 위주다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "11월 매출 NT$26.51B(+226%)",
+      "",
+      ""
+     ],
+     [
+      "보도 초점",
+      "CCL 업종 동반 하한가(11/5·12/7·12/11)",
+      "",
+      ""
+     ],
+     [
+      "보도 초점",
+      "CPO·PTFE·물량 경쟁 소문",
+      "",
+      ""
+     ]
+    ],
+    "read": "대만 매체는 숫자(월매출·3Q 실적)는 호평하고, 급락은 업종 소문과 미국 AI 자금 조달 우려로 설명했다. 회사 고유 악재는 확인되지 않는다"
+   }
+  },
+  "factors": [
+   {
+    "name": "AI 서버 고속 CCL 등급 상승(M8 → M9)",
+    "thesis": "GPU·ASIC 세대가 바뀔 때마다 PCB 층수·등급이 올라 장당 단가가 뛴다 — 엘리트머티리얼즈가 M9 첫 공급사다",
+    "inputs": "EPS 리비전",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "M7 이상 비중 52.5% → 67.5%, 3Q 매출 +142% 전년 대비",
+    "status": "강화",
+    "falsifier": "M9 물량이 경쟁사와 반씩 나뉜다는 고객 발표",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "유리섬유포 부족과 가격 인상",
+    "thesis": "E-glass·석영 섬유포가 모자라 CCL 값이 오르고 가동률 100%가 유지된다",
+    "inputs": "EPS 리비전",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "revision",
+    "quant": "4Q 가격 5~20% 인상, 매출총이익률 28.6%(4Q25) → 37.7%(3Q26) → 4Q 가이던스 38~39.5%",
+    "status": "강화",
+    "falsifier": "2H27 유리섬유포 부족 해소와 가격 인하 보도",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "증설과 장기 계약",
+    "thesis": "2030년까지 캐파를 2.6배로 늘리고 2028년까지 장기 계약으로 채웠다",
+    "inputs": "EPS 리비전",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "585만 → 900만(2027) → 1,525만 장/월(2030), 2026년 CAPEX NT$28B",
+    "status": "유지",
+    "falsifier": "2027년 증설 추가 지연·장기 계약 재협상",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "IC 기판 소재 신사업",
+    "thesis": "BT·ABF 코어 소재로 패키지 기판 시장에 들어가 이익률을 더 올린다",
+    "inputs": "멀티플",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "한 프로젝트 점유율 약 55%·캐파 120만 장·매출총이익률 50% 이상 기대(회사)",
+    "status": "유지",
+    "falsifier": "2027년 상반기 출하가 시작되지 않는다",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   {
+    "name": "반대 내러티브 — 물량 경쟁·소재 전환·CPO",
+    "thesis": "클라우드 ASIC 물량을 경쟁사가 가져가고, 차세대 랙은 PTFE 혼성 소재·CPO로 바뀌어 고급 CCL 몫이 줄어든다",
+    "inputs": "멀티플",
+    "who": {
+     "sell": "약",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "10/27 −6.3%(물량 경쟁 소문), 11/16~20 −33%(업종), 후행 P/E 84배 → 38배",
+    "status": "유지",
+    "falsifier": "M9·M10 인증 결과와 2027년 1분기 월매출 성장 지속",
+    "source": "10/27 Trainium 4 물량 경쟁 소문 보도(今周刊 2026-10-27) https://www.businesstoday.com.tw/article/category/183008/post/202610270044/ · CPO 우려 업종 급락 보도(經濟日報) https://money.udn.com/money/story/5607/9761249 · PTFE 경로 소문 보도(經濟日報 2026-07-19) https://money.udn.com/money/amp/story/5607/9635111"
+   },
+   {
+    "name": "반대 내러티브 — AI 투자 자금 조달 우려",
+    "thesis": "AI 데이터센터 자금 조달이 막히면 서버 주문이 줄고 가장 많이 오른 공급망부터 판다",
+    "inputs": "멀티플",
+    "who": {
+     "sell": "약",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "12/7 −9.9%, 12/11 −9.6%(업종 하한가)",
+    "status": "강화",
+    "falsifier": "미국 클라우드 2027년 설비투자 가이던스 유지·상향",
+    "source": "12/11 업종 하한가 보도(中時新聞網 2026-12-11) https://wantrich.chinatimes.com/news/20261211900121-420101"
+   }
+  ],
+  "lead": {
+   "summary": "엘리트머티리얼즈(2383)는 AI 서버·스위치용 초저손실 동박적층판(CCL) 세계 1위권 회사다. 3Q26 매출 NT$60.9B(+142%)·영업이익률 30.7%·EPS NT$40.47로 사상 최고를 냈고, 11월 월매출 NT$26.5B(+226%)로 4Q도 가이던스(+15~20%)를 넘는 흐름이다. 주가는 8월 17일 종가 고점 NT$6,350에서 12/15 NT$3,550으로 44% 내렸다 — 회사 숫자가 아니라 업종 소문과 AI 자금 조달 우려가 배수를 깎았다",
+   "value_story": "기업가치는 두 숫자로 정해진다. 하나는 FY2027 EPS — 증설(월 585만 → 900만 장)·가격 인상·M9 믹스가 겹쳐 공개 선행 EPS가 NT$287(TTM NT$93.37의 3.1배)이다. 다른 하나는 그 이익에 얼마의 배수를 주느냐다 — Fwd 1Y P/E 12.35배는 동종 중앙값 7.9배보다 높지만, 동종 선행 EPS도 TTM의 3~4배라 업종 전체가 '이익 급증을 반쯤만 믿는' 가격이다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 12.35배, 동종 4곳 중앙값 7.9배(타이완유니온테크놀로지 6.2·아이텍 7.4·벤텍 8.4·코텍디벨롭먼트 11.3배) — 프리미엄 57%",
+    "eps": "기본 EPS TTM NT$93.37(4Q25~3Q26), FY2026 추정 NT$133.4, FY2027 선행 NT$287.39"
+   },
+   "why_excited": "2026년 상반기에 AI 서버 M8 물량과 가격 인상이 겹치며 분기 EPS가 NT$14.90 → 27.55 → 40.47로 뛰었고, 주가는 8월 17일 NT$6,350까지 1년 새 약 5배가 됐다. 식은 이유는 회사 숫자가 아니다 — 7월 PTFE 소재 전환 소문, 10월 말 클라우드 ASIC 물량 경쟁 소문, 11월 CPO 우려와 경쟁사 공장 화재, 12월 미국 AI 데이터센터 자금 조달 우려가 차례로 업종 배수를 깎았다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "AI 서버·스위치용 고속 CCL(M7 이상)",
+     "what": "신호 손실이 아주 적은 초저손실 동박적층판과 프리프레그 — M7·M8, 2H26부터 M9",
+     "use": "AI 가속기 서버 기판·데이터센터 고속 스위치 PCB",
+     "money": "장당 판매 — 등급이 오를수록 단가가 높다",
+     "rev_share": 0.675,
+     "rev_share_prev": 0.525,
+     "mix_basis": "3Q26 M7 이상 65~70%, 2025년 50~55%(설명회 정리)",
+     "name_en": "high speed low loss copper clad laminate panel",
+     "what_en": "A rigid ultra low loss laminate sheet with smooth copper foil on both faces and a fine glass cloth core",
+     "use_en": "stacked laminate panels for AI server and network switch circuit boards",
+     "bom": {
+      "as_of": "2026-12-15",
+      "items": [
+       {
+        "no": 1,
+        "part": "HVLP 초저조도 동박(양면)",
+        "part_en": "ultra smooth copper foil layers on both faces",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "외부 구매(미공시)",
+        "source": "회사 개요(공개 시세 개요 2026-12-15) — CCL 정의"
+       },
+       {
+        "no": 2,
+        "part": "Low-Dk·석영 유리섬유포",
+        "part_en": "low dielectric woven glass fiber cloth core",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "외부 구매(미공시)",
+        "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+       },
+       {
+        "no": 3,
+        "part": "저손실 특수 수지",
+        "part_en": "low loss resin matrix",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "외부 구매(미공시)",
+        "source": "회사 개요(공개 시세 개요 2026-12-15)"
+       },
+       {
+        "no": 4,
+        "part": "프리프레그(층간 접착)",
+        "part_en": "prepreg bonding sheet between layers",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "자체 생산",
+        "source": "회사 개요(공개 시세 개요 2026-12-15)"
+       },
+       {
+        "no": 5,
+        "part": "이형 필름",
+        "part_en": "release film interleaf sheets",
+        "kind": "소모품",
+        "confidence": "추정",
+        "supplier": "외부 구매(미공시)",
+        "source": "CCL 제조 공정(업계 일반)"
+       },
+       {
+        "no": 6,
+        "part": "적층 프레스 플레이트",
+        "part_en": "steel press plates for lamination",
+        "kind": "장치",
+        "confidence": "확인",
+        "supplier": "외부 구매(미공시)",
+        "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "범용·M6 이하 CCL",
+     "what": "범용·고Tg·저손실(M4~M6) 동박적층판 — 범용 서버·차량·산업 장비용",
+     "use": "범용 서버·차량·산업 PCB",
+     "money": "장당 판매(4Q 인상 폭이 가장 크다)",
+     "rev_share": 0.2,
+     "rev_share_prev": 0.25,
+     "mix_basis": "추정 — M6 이하 30~35%에서 모바일 HDI 몫을 뺀 근사",
+     "name_en": "standard copper clad laminate panel",
+     "what_en": "A rigid glass fiber epoxy laminate sheet with copper foil on both faces",
+     "use_en": "laminate panels for general purpose server and automotive circuit boards"
+    },
+    {
+     "kind": "제품",
+     "name": "스마트폰 HDI·mSAP 소재",
+     "what": "얇은 고밀도 배선 PCB용 박형 동박적층판·프리프레그",
+     "use": "플래그십 스마트폰 메인보드",
+     "money": "장당 판매",
+     "rev_share": 0.125,
+     "rev_share_prev": 0.225,
+     "mix_basis": "모바일 10~15%(3Q26), 20~25%(2025)",
+     "name_en": "thin core laminate for smartphone boards",
+     "what_en": "A very thin glass reinforced laminate sheet used for dense smartphone circuit boards",
+     "use_en": "thin laminate layers for smartphone main boards"
+    },
+    {
+     "kind": "신사업",
+     "name": "IC 기판 소재(BT·ABF 코어용)",
+     "what": "반도체 패키지 기판의 심재로 쓰는 코어 소재",
+     "use": "AI 칩 패키지 기판",
+     "money": "2027년 출하 시작 — 매출총이익률 50% 이상 기대(회사)",
+     "rev_share": 0.0,
+     "mix_basis": "2027년 출하 전 — 매출 비중 미공시",
+     "name_en": "package substrate core material",
+     "what_en": "A rigid core laminate sheet used inside semiconductor package substrates",
+     "use_en": "core layers for AI chip package substrates"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "범용 CCL 회사에서 AI 서버 고속 소재 회사로 — 인프라 매출 비중 65~70%(2025) → 75~80%(3Q26), 영업이익률 19.8%(4Q25) → 30.7%(3Q26)",
+     "evidence": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+     "drives": "both",
+     "status": "강화",
+     "falsifier": "4Q26 영업이익률 28% 미만"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "M7 이상 50~55%(2025) → 65~70%(3Q26) → 2027년 70~80% 목표, M9 2H26 양산, IC 기판 소재(매출총이익률 50% 이상 기대) 2027년 시작",
+     "evidence": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+     "drives": "revision",
+     "status": "강화",
+     "falsifier": "M7 이상 비중이 2027년 상반기 65% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "M9 첫 양산 공급사, M10 1H27 소량·2H27 양산 목표. 반대 쪽 쟁점은 차세대 랙의 PTFE 혼성 소재 전환 소문(7월)과 CPO",
+     "evidence": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/ · PTFE 경로 소문 보도(經濟日報 2026-07-19) https://money.udn.com/money/amp/story/5607/9635111",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "NVIDIA 차세대 랙에서 PTFE 계열 소재가 다른 공급사로 확정된다는 보도"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(주문→출하 납기를 회사가 공시하지 않는다) — 대신 증설 속도: 황스(2026-05)·페낭(2026-08) 가동 예정 뒤 2027년 +315만 장, 관인 30만 장은 약 6개월 지연 — 장비 리드타임이 1.5~2년으로 늘었다",
+     "evidence": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/ · 4Q25 법인설명회 정리(StockFeel, 2026-03-12 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2025q4-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "2027년 증설이 추가로 6개월 이상 밀린다",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": [
+       {
+        "name": "타이완유니온테크놀로지",
+        "value": "미확인"
+       }
+      ],
+      "unit": "주",
+      "basis": "주문→출하 납기는 회사·경쟁사 모두 공시하지 않는다"
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "해당 없음(최근 3년 의미 있는 인수 미확인)",
+     "evidence": "TWSE 중대 공시·공개 보도",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "CCL은 PCB 업체의 원재료비이고, 그 위의 최종 수요는 클라우드 데이터센터 서버·스위치(고객 CAPEX)가 매출의 약 3분의 2다",
+     "evidence": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+     "drives": "both",
+     "status": "강화",
+     "falsifier": "미국 클라우드 4사 2027년 설비투자 가이던스 하향",
+     "budgets": [
+      {
+       "business": "AI 서버·스위치용 고속 CCL(M7 이상)",
+       "budget": "CAPEX",
+       "line": "클라우드·AI 회사 데이터센터 서버·스위치 구매",
+       "share": 0.675,
+       "driver": "AI 서버·스위치 출하",
+       "evidence": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+      },
+      {
+       "business": "범용·M6 이하 CCL",
+       "budget": "혼합",
+       "line": "범용 서버·차량·산업 장비 생산",
+       "share": 0.2,
+       "driver": "범용 서버·차량 생산",
+       "evidence": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+      },
+      {
+       "business": "스마트폰 HDI·mSAP 소재",
+       "budget": "해당 없음",
+       "line": "소비자 스마트폰 구매(최종)",
+       "share": 0.125,
+       "driver": "플래그십 스마트폰 출하",
+       "evidence": "4Q25 법인설명회 정리(StockFeel, 2026-03-12 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2025q4-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음 — 이 회사를 겨냥한 미국·대만 재정정책 미확인. 최종 수요인 미국 데이터센터 투자는 민간 설비투자",
+     "evidence": "미확인",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "관련 논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음 — PCB 소재가 미국 수출통제·관세의 직접 대상이라는 근거 미확인",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "대만·말레이시아산 전자소재 관세 인상",
+     "house": {
+      "level": 1,
+      "why": "관련 행정명령·법안 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(회사를 겨냥한 법안 미확인)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    }
+   }
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익은 4배, 배수는 반 토막",
+    "claim": "분기 EPS가 1년 새 NT$11.19(3Q25) → NT$40.47(3Q26)로 늘었는데 후행 P/E는 84배(6월 말) → 38배(12/15)로 내려왔다",
+    "evidence": "TWSE 누계 손익·설명회 정리, TradingView 종가",
+    "variant": "시장은 CCL 업종을 소문마다 함께 판다. 제 판단은 하락의 대부분이 업종·AI 자금 우려이고 회사 숫자는 아직 꺾이지 않았다는 것이다 — 다만 지금 가격(Fwd 12.35배)이 동종보다 이미 비싸 배수 재평가 여지는 작다",
+    "proof": "12월 월매출 NT$23B 이상(2027-01-10 전후)",
+    "source": "TWSE 월매출 공시 https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv",
+    "kvd": "매출 성장",
+    "kpi": "월매출(12월·1월)",
+    "threshold": "12월 NT$23.0B 이상이면 4Q 가이던스 상단 초과, NT$20B 미만이면 둔화",
+    "by": "2027-01-10"
+   },
+   {
+    "title": "이익률 38%는 구조인가 부족의 산물인가",
+    "claim": "매출총이익률 28.6%(4Q25) → 37.7%(3Q26), 4Q 가이던스 38~39.5%",
+    "evidence": "M7 이상 비중 67.5%, 4Q 가격 5~20% 인상, 가동률 100%(설명회)",
+    "variant": "믹스(M8·M9) 몫은 남고 유리섬유포 부족이 만든 가격 몫은 2H27 이후 일부 되돌아간다고 본다",
+    "proof": "4Q26 매출총이익률 38% 이상(2027년 3월)",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "kvd": "이익률",
+    "kpi": "분기 매출총이익률",
+    "threshold": "4Q26 38% 이상 유지 / 1Q27 35% 미만이면 훼손",
+    "by": "4Q26 실적(2027-03)"
+   },
+   {
+    "title": "증설이 이익이 되는 속도",
+    "claim": "2027년 +315만 장(+54%) 증설, 2026년 CAPEX NT$28B",
+    "evidence": "3Q 설명회 연도별 캐파 표, 적층 프레스 리드타임 1.5~2년",
+    "variant": "FY2027 EPS NT$287은 증설이 제때 가동돼야 나온다 — 장비 지연이 가장 현실적인 하향 위험이다",
+    "proof": "2027년 1·2분기 월매출 전년 대비 +60% 이상",
+    "source": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/",
+    "kvd": "매출 성장",
+    "kpi": "분기 매출 성장률과 캐파 가동 발표",
+    "threshold": "1Q27 매출 NT$80B 이상",
+    "by": "1Q27 실적(2027-04)"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-03-12",
+    "status": "완료",
+    "kind": "생성",
+    "event": "4Q25 실적·가격 인상 예고",
+    "reaction": "+6.1%(2,450 → 2,600, 3/11 → 3/12)"
+   },
+   {
+    "date": "2026-07-30",
+    "status": "완료",
+    "kind": "확인",
+    "event": "2Q26 실적·M9 하반기 양산",
+    "reaction": "+5.2%(4,100 → 4,315, 7/29 → 7/30)"
+   },
+   {
+    "date": "2026-10-29",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q26 실적·4Q 가이던스",
+    "reaction": "−0.3%(5,025 → 5,010, 10/28 → 10/29)"
+   },
+   {
+    "date": "2026-12-10",
+    "status": "완료",
+    "kind": "확인",
+    "event": "11월 월매출 NT$26.51B(+226%)",
+    "reaction": "+1.4%(3,915 → 3,970, 12/9 → 12/10)"
+   },
+   {
+    "date": "2027-01-10(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "12월 월매출",
+    "check": "NT$23B 이상(4Q 매출 가이던스 상단 NT$73.1B 초과)",
+    "then": "넘으면 FY2026 EPS NT$133 확인·기본 시나리오 유지, NT$20B 미만이면 약세 쪽"
+   },
+   {
+    "date": "2027-03(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적·설명회",
+    "check": "매출총이익률 38% 이상, 1Q27 가이던스",
+    "then": "38% 이상이면 이익률 구조 논리 유지, 35% 미만이면 가격 몫 되돌림 시작"
+   },
+   {
+    "date": "2027 상반기(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "M10 소량 출하·IC 기판 소재 첫 출하",
+    "check": "회사 발표·설명회 언급",
+    "then": "나오면 등급 선두 유지, 밀리면 배수 하향 위험"
+   }
+  ],
+  "trade": {
+   "watch": "12/15 종가 NT$3,550은 11월 20일 종가 저점 NT$2,810과 12월 3일 반등 고점 NT$4,595 사이다",
+   "confirm": "12월 월매출 NT$23B 이상, 4Q 매출총이익률 38% 이상이 확인되면 이익 경로가 맞다",
+   "invalid": "월매출이 2개월 연속 전월보다 줄거나 M9 물량이 경쟁사와 나뉜다는 고객 발표가 나오면 투자 논리가 약해진다",
+   "trim": "Fwd 1Y P/E가 동종 중앙값의 1.5배를 넘는 구간은 배수 위험이 크다",
+   "style": "기관 보유 47%라 미국 AI 투자 심리에 같이 움직이고, 업종 급락일에 하한가가 반복됐다"
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "AI 서버·스위치가 세대마다 CCL 등급을 올리고 회사는 2030년까지 캐파를 2.6배로 늘린다 — 장기 계약이 2028년까지 신규 캐파를 넘는다",
+    "evidence": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "TTM 영업이익 NT$43.48B ÷ 투하자본 NT$88.67B = 세전 49%, 3Q ROE 88% — 증설 중에도 자본수익률이 높다",
+    "evidence": "TWSE 재무상태표(2026-09-30) https://openapi.twse.com.tw/v1/opendata/t187ap07_L_ci"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "2026년 설비투자 약 NT$28B는 TTM 영업이익의 약 64%이고, 4년 증설 예산 NT$98.6B를 고수익 사업에 다시 넣는다",
+    "evidence": "3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/"
+   },
+   "people": {
+    "verdict": "unknown",
+    "why": "회장·경영진 지분과 내부자 매매를 1차 자료(연차보고서)로 확인하지 못했다. 회장의 공개 발언(2030년까지 호황)은 방향만 준다",
+    "evidence": "회장 인터뷰 보도(2026-10-21, X 공개 계정이 전한 언론 보도) https://x.com/dnystedt/status/2112696384612905004"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "3개 분기 연속 매출·이익률이 올랐고 4Q 가이던스도 올렸다 — 11월 월매출 +226%",
+    "evidence": "TWSE 월매출 공시 https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "시가총액 NT$1.27T(약 $38.5B)에서 5년 5배는 FY2027 이익이 2배 넘게 더 커지고 배수도 유지돼야 한다 — 가격 몫이 되돌아가는 구간을 넘기 어렵다",
+    "evidence": "밸류에이션 계산(공개 시세 개요 12/15)"
+   }
+  },
+  "dissent": {
+   "view": "mispricing",
+   "why": "Fwd 1Y P/E가 이미 동종보다 57% 높고, 이익의 일부는 유리섬유포 부족이 만든 가격이라 2H27 이후 일부 되돌아갈 수 있다"
+  },
+  "hold": {
+   "kpis": [
+    "월매출(전년 대비·전월 대비)",
+    "분기 매출총이익률(38% 기준)",
+    "M7 이상 매출 비중(70% 기준)",
+    "캐파 가동 일정(2027년 +315만 장)"
+   ],
+   "years": 3,
+   "why": "M9·M10 선두가 유지되고 증설이 제때 돌아가면 투자 논리는 유지된다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "EPS가 1년 새 3배가 될 회사를 Fwd 12배에 준다 — 하락은 업종 소문이다",
+    "evidence": [
+     "FY2027 선행 EPS NT$287 vs TTM NT$93",
+     "11월 매출 +226%"
+    ],
+    "falsifier": "12월 월매출 NT$20B 미만"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "M9 첫 공급사와 장기 계약이 2028년까지 물량을 지킨다",
+    "evidence": [
+     "M7 이상 67.5%",
+     "장기 계약 > 신규 캐파 940만 장"
+    ],
+    "falsifier": "M9 물량 분할 발표"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "숫자는 좋지만 지금 배수가 이미 동종보다 57% 비싸다",
+    "evidence": [
+     "Fwd 12.35배 vs 동종 중앙값 7.9배",
+     "선행 EPS 범위 NT$205~292"
+    ],
+    "falsifier": "4Q 매출총이익률 40% 이상"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "이익률의 일부는 유리섬유포 부족이 만든 가격이라 2H27에 되돌아간다",
+    "evidence": [
+     "4Q 가격 5~20% 인상",
+     "E-glass 부족 2H27 완화 가능(회사)"
+    ],
+    "falsifier": "1Q27 추가 가격 인상"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "AI 자금 조달 우려와 경쟁사 추격 속에 증설 부담이 커진다",
+    "evidence": [
+     "2026년 CAPEX NT$28B·향후 2년 FCF 음수 가능(회사)",
+     "12/7·12/11 업종 하한가"
+    ],
+    "falsifier": "미국 클라우드 2027년 설비투자 상향"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "4Q 월매출 연율이 NT$300B를 넘는다. 영업이익률 30%면 연 EPS가 NT$200 안팎이다"
+     },
+     {
+      "seat": "Buy",
+      "text": "M9는 첫 사용처가 NVIDIA이고 M10도 인증 중이다. 등급 선두는 단가 선두다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "동종 선행 EPS도 TTM의 3~4배다. 업종 전체가 이익 급증을 가정하는데 이 회사만 배수가 높다"
+     },
+     {
+      "seat": "Sell",
+      "text": "4Q 인상 폭이 범용 등급에서 더 크다는 것은 부족이 가격을 만든다는 뜻이다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "향후 2년 현금흐름이 음수일 수 있다고 회사가 말했다. 수요가 꺾이면 캐파가 짐이 된다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "범용 인상분은 매출의 20%에만 걸린다. 이익의 중심은 M7 이상 67.5%다",
+      "to": "Sell"
+     },
+     {
+      "seat": "Buy",
+      "text": "장기 계약과 선급금 요청이 있다. 수요가 꺾이는 회사에 고객이 선급금을 내지 않는다",
+      "to": "Strong Sell"
+     },
+     {
+      "seat": "Neutral",
+      "text": "선급금 금액도 계약 조건도 공개되지 않았다. 숫자 없는 근거로 배수를 올릴 수 없다",
+      "to": "Buy"
+     },
+     {
+      "seat": "Sell",
+      "text": "Strong Buy의 연율은 12월 이후 가격이 그대로라는 가정이다",
+      "to": "Strong Buy"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "Buy가 말한 M9 선두는 PTFE·CPO 같은 소재 전환 앞에서 영원하지 않다",
+      "to": "Buy"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "CPO 보급은 2028년 이후라는 것이 업계 반론이다. 그때까지 증설분이 다 팔린다",
+      "to": "Strong Sell"
+     },
+     {
+      "seat": "Buy",
+      "text": "3분기 연속 가이던스를 넘었다. 4Q도 10·11월만으로 가이던스 하단의 73%다",
+      "to": "Neutral"
+     },
+     {
+      "seat": "Neutral",
+      "text": "가이던스를 넘는 것은 이미 선행 EPS NT$287에 들어 있다",
+      "to": "Buy"
+     },
+     {
+      "seat": "Sell",
+      "text": "매출총이익률 38~39.5% 가이던스는 3Q보다 1%p 남짓 높을 뿐이다 — 가격 인상 효과가 둔해지고 있다",
+      "to": "Buy"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "12월 두 번의 하한가는 기관 47% 주식이 AI 심리에 얼마나 민감한지 보여 준다",
+      "to": "Strong Buy"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "12월 월매출이 NT$23B를 넘으면 FY2026 EPS NT$133이 확인된다"
+     },
+     {
+      "seat": "Buy",
+      "text": "M9·M10 인증 결과가 배수를 지킨다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "이익 경로는 맞지만 배수는 이미 앞서 있다. 4Q 이익률을 본다"
+     },
+     {
+      "seat": "Sell",
+      "text": "유리섬유포 증설 소식이 가격 논리의 끝을 알린다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "AI 자금 조달 우려가 가라앉기 전에는 변동이 판단을 앞선다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "회사 숫자와 등급 선두는 확인됐지만 Fwd 배수가 동종보다 이미 57% 높고 선행 EPS 범위가 넓다 — 4Q 이익률과 12월 월매출 전에 한 방향으로 옮길 근거가 부족하다",
+   "dissent": "Strong Sell 자리: 향후 2년 현금흐름 음수 가능성과 AI 자금 조달 우려는 증설 부담을 키운다"
+  }
+ },
+ "overrides": {
+  "margin_base": {
+   "m0": 0.287,
+   "target": 0.31,
+   "year_target": 2,
+   "lr": 0.2,
+   "lam": 0.35
+  },
+  "why": "장기 수렴 이익률을 규칙값 26%에서 20%로 낮춘다 — 지금 영업이익률 30.7%(3Q26)는 유리섬유포 부족·가격 인상·가동률 100%가 겹친 값이다. 부족 전 이 회사 영업이익률은 19.8%(3Q25·4Q25)였고 동종 TTM은 16~24%다. 등급 선두(M9·M10)와 규모로 부족 전보다 조금 높은 20%를 장기값으로 둔다(판단). 1~2년차 31%는 컨센서스 그대로"
+ },
+ "unknown_hunt": [
+  {
+   "item": "미확인",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "미확인(월간 요약 없음)",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "미확인 — 회사는 2H27 완화 가능성만 언급",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "미확인 — 공개 자료에서 매출로 이어진 경영진 연결을 찾지 못했다",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "현금·총차입은 공개 시세 개요(최근 분기) — 유동·비유동 분리 미확인이라 전액 유동 칸에 둔다",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "대만 상장사라 SEC 10-K·10-Q가 없다. ① 구매 약정 — 분기 보고서 주석 미열람(미확인), 원재료 재고 전 분기 대비 +NT$3.4B(설명회) ② 제한 현금 — 미확인 ③ 10% 초과 고객 — 연차보고서 ",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "해당 없음(최근 3년 의미 있는 인수 미확인)",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "해당 없음 — 이 회사를 겨냥한 미국·대만 재정정책 미확인. 최종 수요인 미국 데이터센터 투자는 민간 설비투자",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "해당 없음 — PCB 소재가 미국 수출통제·관세의 직접 대상이라는 근거 미확인",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "관련 행정명령·법안 미확인",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  },
+  {
+   "item": "해당 없음(회사를 겨냥한 법안 미확인)",
+   "tried": [
+    "TWSE OpenAPI·MOPS 공시(누계 손익·재무상태표·월매출·중대 공시, knowledge/models/tw_filings/2383.json)",
+    "웹 검색(中時新聞網 wantrich·uanalyze·經濟日報·今周刊·StockFeel·富果, 2026-12-15)",
+    "회사 설명회 정리(3Q26 StockFeel·4Q25 StockFeel·2Q26 富果)",
+    "노션 자료실·IB Report 요지(대만 CCL 업종 자료 1건 — 회사별 항목 없음)"
+   ],
+   "found": "없음 — 공시·설명회 정리·보도·데이터 허브에서 찾지 못해 미확인으로 남긴다"
+  }
+ ]
+}

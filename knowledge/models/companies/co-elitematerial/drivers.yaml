@@ -1,0 +1,117 @@
+auto: true
+id: co-elitematerial
+name: Elite Material
+ticker: '2383'
+unit: BTWD
+unit_usd: 30267260.0
+industry: electronics
+region_mix:
+  TW: 0.2
+  ASIA: 0.7
+  US: 0.1
+tax: 0.23
+horizon: 10
+as_of: '2026-12-15'
+market:
+  date: '2026-12-15'
+  price: 3550.0
+  shares: 0.358321
+  net_debt: 15.221
+  source: 가격 = 2026-12-15 종가 NT$3,550(TradingView TWSE:2383). 주식 358,321,100주 = 9/30
+    자본금 NT$3,583.2M ÷ 액면 NT$10(TWSE 재무상태표). 현금 NT$29.68B·총차입 NT$44.90B = 공개 시세 개요(최근
+    분기, 2026-09-30) — 분기 보고서 주석 미대조. 일부 성장형 고객이 선급금을 요청한다(3Q 설명회) — 선수금 금액 미공시라 0으로
+    둔다
+rev0: 212.75
+ic0: 88.665
+scenarios:
+  base:
+    prob: 0.15
+    growth:
+      start: 0.9741
+      end: 0.03
+      decay: 0.45
+    margin:
+      m0: 0.287
+      target: 0.31
+      year_target: 2
+      lr: 0.2
+      lam: 0.35
+      anchors:
+      - 0.31
+    s2c: 1.874
+  bull:
+    prob: 0.35
+    growth:
+      start: 1.0212
+      end: 0.034999999999999996
+      decay: 0.5
+    margin:
+      m0: 0.287
+      target: 0.33
+      year_target: 2
+      lr: 0.2
+      lam: 0.25
+      anchors:
+      - 0.31
+    s2c: 2.155
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.5511
+      end: 0.024999999999999998
+      decay: 0.35
+    margin:
+      m0: 0.287
+      target: 0.29
+      year_target: 2
+      lr: 0.2
+      lam: 0.5
+      anchors:
+      - 0.31
+    s2c: 1.593
+mc:
+  sigma_growth: 0.1175
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [211.2, 214.3] (3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/)
+  growth: 컨센서스 1년차 97.4%
+  margin: 1년차 컨센서스 31.0% 고정 → 목표 31%(2년차, 덮어쓰기) → 장기 수렴 20%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.874
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 55.1%~102.1%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.15, ''bull'': 0.35} — 다음 해 매출 성장 분포로 계산
+    — 약세 +76.3% 아래·강세 +99.8% 위 확률. 내부 관점(컨센서스 +97.4%, σ 41.6%: 범위 47.0% ÷ d2(3) ×
+    1.5) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: 장기 수렴 이익률을 규칙값 26%에서 20%로 낮춘다 — 지금 영업이익률 30.7%(3Q26)는 유리섬유포 부족·가격 인상·가동률
+    100%가 겹친 값이다. 부족 전 이 회사 영업이익률은 19.8%(3Q25·4Q25)였고 동종 TTM은 16~24%다. 등급 선두(M9·M10)와
+    규모로 부족 전보다 조금 높은 20%를 장기값으로 둔다(판단). 1~2년차 31%는 컨센서스 그대로
+  shares: 완전 희석 = 기본 0.358321(2026-09-30) + 옵션·RSU·워런트·전환 0.0000 — 희석 증권 없음으로 둔다 —
+    전환사채 발행 공시를 찾지 못했고 공개 시세 개요의 주식 수가 자본금 ÷ 액면과
+notes:
+- 자동 생성(build_drivers) 2026-12-15 — 데이터 묶음 2026-12-15
+- '어닝콜 위험: 유리섬유포(E-glass) 대만 공급사가 두 곳뿐이고 중국산 반입이 막혀 있다 — 가격이 달마다 바뀐다'
+- '어닝콜 위험: 구리 가격 톤당 $14,000 이상 — 원가 상승 전가가 늦어지면 이익률이 눌린다'
+- '어닝콜 위험: 향후 2년 증설로 잉여현금흐름이 음수일 수 있다(회사) — 부채비율 62.1%, 65% 아래 유지 목표'
+evidence:
+- TWSE 누계 손익(1~3Q26) https://openapi.twse.com.tw/v1/opendata/t187ap06_L_ci
+- TWSE 재무상태표(2026-09-30) https://openapi.twse.com.tw/v1/opendata/t187ap07_L_ci
+- TWSE 월매출 공시 https://mopsfin.twse.com.tw/opendata/t187ap05_L.csv
+- 3Q26 법인설명회 정리(StockFeel, 2026-10-29 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2383-2026q3-%E6%B3%95%E8%AA%AA%E6%9C%83/
+- 4Q25 법인설명회 정리(StockFeel, 2026-03-12 설명회) https://www.stockfeel.com.tw/%E5%8F%B0%E5%85%89%E9%9B%BB-2025q4-%E6%B3%95%E8%AA%AA%E6%9C%83/
+- 2Q26 실적·설명회 정리(富果 2026) https://blog.fugle.tw/post/earnings-call-2383-2026-08-27
+- 3Q26 실적 보도(優分析 2026-10-28) https://uanalyze.com.tw/articles/1301857865
+- FY2025 실적 보도(優分析 2026-03) https://uanalyze.com.tw/articles/5965248827
+- 2Q25 실적 보도(中時新聞網 2025-07-31) https://wantrich.chinatimes.com/news/20250731900124-420101
+- 10월 말 증권사 추정 보도(中時新聞網 2026-10-29) https://wantrich.chinatimes.com/news/20261029900167-420101
+- 10월 초 증권사 추정 보도(中時新聞網 2026-11-11) https://wantrich.chinatimes.com/news/20261111900007-420101
+- 11/5 업종 하한가 보도(今周刊 2026-11-05) https://www.businesstoday.com.tw/article/category/183008/post/202611050022/
+- CPO 우려 업종 급락 보도(經濟日報) https://money.udn.com/money/story/5607/9761249
+- 12/11 업종 하한가 보도(中時新聞網 2026-12-11) https://wantrich.chinatimes.com/news/20261211900121-420101
+- 10/27 Trainium 4 물량 경쟁 소문 보도(今周刊 2026-10-27) https://www.businesstoday.com.tw/article/category/183008/post/202610270044/
+- PTFE 경로 소문 보도(經濟日報 2026-07-19) https://money.udn.com/money/amp/story/5607/9635111
+- 쿤산 자회사 공장 건설 공시(TWSE 중대 공시 2026-12-10) https://openapi.twse.com.tw/v1/opendata/t187ap04_L
+- 신디케이트 대출 한도 공시(TWSE 중대 공시 2026-10-28) https://openapi.twse.com.tw/v1/opendata/t187ap04_L
+- 회장 인터뷰 보도(2026-10-21, X 공개 계정이 전한 언론 보도) https://x.com/dnystedt/status/2112696384612905004
+- TradingView TWSE:2383 실측 일봉(2026-12-15)
+- 회사 개요·공개 시세 개요(yfinance, 2026-12-15) — 동종 4곳 배수
