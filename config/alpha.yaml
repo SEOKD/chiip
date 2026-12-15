@@ -4,6 +4,7 @@
 # 계산: scripts/alpha/score.py / 판단: 스킬 tenbagger-card '알파 점수' 절(주 1회 + 실적 후 해당 종목) / 소비: radar/markets/earnings_calendar.py
 threshold: 5.0
 min_components: 2
+sector_neutral_edge: true   # 알파 대상 전 섹터(마스터 지시 2026-12-15 "알파 대상을 전(全) 섹터로 확장하라", ADR-056) — AI 밖 섹터는 병목 칸에 구조적 우위(섹터 판단 틀 카드 → 판단 edge_struct → 병목 대체)를 넣는다(scripts/alpha/score.py sector_neutral, ADR-028 그림자 S1 채택)
 weights: {upside: 0.30, gap: 0.30, bottleneck: 0.20, asymmetry: 0.20, attention: 0.10}   # attention = 커뮤니티 관심 급증(radar/social_surge.py, 2026-11-07 마스터 지시) — 자료가 있는 종목만, 없으면 나머지로 재정규화
 components:
   upside: "상방 여지 — 실적이 컨센서스·가격 기대를 크게 넘을 경로(병목 수혜, 리비전 상향 초입, 사이클 초입, 신규 고객·제품 램프)"

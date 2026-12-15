@@ -48,7 +48,7 @@ b. `py radar/ib_conf.py --check` 목록의 티커마다: route easyconomics면 E
 c. fiscal_recheck가 true면 `py radar/ib_conf.py --fiscal-code`를 execute_code → 결과를 radar/inbox/ib_conf_fiscal.json 에 Write → `--fiscal-put radar/inbox/ib_conf_fiscal.json`.
 d. 정리: `py radar/ib_conf.py` 출력의 summarize 앞에서부터 최대 {n}건. Easyconomics company_ir_transcript(ticker, event_id — next_offset으로 끝까지)로 읽고 직전 어닝콜과 대조해
    노트 knowledge/models/conferences/notes/<회사 id>/<YYYY-MM-DD>_<주최>.md 를 쓰고, 피드 본문을 outputs/article/earnings/<YYYYMMDD>_<티커>_conf.txt 에 Write → `py radar/ib_conf.py --feed <그 파일>`.
-   새 사실이 없으면 노트만 쓰고 피드는 보내지 않는다. 알파 동인이 바뀌면 `py radar/ib_conf.py --alpha <id> "<한 줄>"`.
+   새 사실이 없으면 노트만 쓰고 피드는 보내지 않는다. 알파 동인이 바뀌면 `py radar/ib_conf.py --alpha <id> "<한 줄>"`. 전 섹터가 알파 대상이다(2026-12-15 마스터 지시) — 섹터를 이유로 "알파 대상 아님"이라 쓰지 말고 현재 알파 점수(knowledge/models/alpha/latest.json)를 적는다. 점수가 없거나 14일보다 오래됐으면 --alpha로 대기열에 넣고 "알파 산정 대기"로 쓴다.
    끝나면 `py radar/ib_conf.py --done <티커> <event_id> <노트 경로>`(피드 안 보냈으면 끝에 --no-feed "<이유>").
 규칙: 전사는 라이선스 자료 — 자기 말 요지, 인용 15단어 이하. 매매·비중·금액 지시 금지. 달러는 $25B·$340M. '테제' 대신 '투자 논리'. 견해는 1인칭. 대만·홍콩 회사명은 한국어 표기.
 Fiscal.ai가 한도로 막혀 있으면(훅이 거부) a·c는 건너뛰고 b·d만 한다(다음 작업자가 다시 본다).

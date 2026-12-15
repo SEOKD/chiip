@@ -480,6 +480,37 @@ def run():
     return {"brief": "보냄" if text else "일정 없음"}
 
 
+SCOPE_RX = r"대상\s*(아님|아니|밖|외)|대상이\s*아니|비대상"
+
+
+def fix_alpha_scope(text, ticker=None):
+    """'알파 영향' 줄이 섹터를 이유로 '알파 대상 아님'이라 쓰면 현재 알파로 바꾼다 — 전 섹터가 알파 대상(마스터 지시 2026-12-15
+    "알파 대상을 전(全) 섹터로 확장하라", 12/15 AT&T 피드 '알파 대상 아님(통신 서비스)'). 점수가 없거나 14일보다 오래됐으면 알파 산정 대기열에 넣는다"""
+    out = []
+    for ln in text.splitlines():
+        if "알파 영향" in ln and re.search(SCOPE_RX, ln):
+            cid, tot, day = None, None, None
+            try:
+                import ib_funnel
+                cid = ib_funnel.to_id("us", ticker) if ticker else None
+                r = ((json.loads((common.ROOT / "knowledge" / "models" / "alpha" / "latest.json").read_text(encoding="utf-8")).get("rows") or {}).get(cid) or {})
+                tot, day = r.get("total"), r.get("scored_on")
+            except Exception:  # noqa: BLE001
+                pass
+            fresh = tot is not None and day and (datetime.now(UTC).date() - datetime.strptime(str(day), "%Y%m%d").date()).days <= 14
+            if fresh:
+                ln = f"☞ 알파 영향: 동인 변화 없음 — 현재 알파 {tot:.2f}"
+            else:
+                if cid:
+                    try:
+                        alpha(cid, "IB 콘퍼런스 정리 — 알파 미산정·오래됨(전 섹터 대상, 2026-12-15)")
+                    except Exception:  # noqa: BLE001
+                        pass
+                ln = "☞ 알파 영향: 알파 산정 대기" + (f"(직전 {tot:.2f})" if tot is not None else "")
+        out.append(ln)
+    return "\n".join(out)
+
+
 def layout(text):
     """콘퍼런스 피드 문단(마스터 지시 2026-12-14 NTAP 예시): 제목 / 빈 줄 / ☞ 사업 + 행사 줄 / 빈 줄 / ■ 항목(사이 빈 줄 없음) /
     빈 줄 / ☞ Q&A 초점 / 빈 줄 / ☞ 알파 영향 / 빈 줄 / 고지"""
@@ -525,7 +556,9 @@ def main(argv):
         print(json.dumps(alpha(argv[i + 1], argv[i + 2]), ensure_ascii=False))
     elif "--feed" in argv:   # 정리 피드 한 통(전용 작업자 — 2026-12-13)
         import notify
-        print(notify.send(layout(Path(g("--feed")).read_text(encoding="utf-8")), "PULSE"))
+        fp = Path(g("--feed"))
+        tk = (re.match(r"\d{8}_([A-Za-z0-9.\-]+)_conf", fp.stem) or [None, None])[1]
+        print(notify.send(layout(fix_alpha_scope(fp.read_text(encoding="utf-8"), tk)), "PULSE"))
     elif "--fiscal-code" in argv:
         print(fiscal_code())
     elif "--fiscal-put" in argv:

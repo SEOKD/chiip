@@ -121,10 +121,52 @@ def _lynch():
         return None
 
 
+def sector_neutral(rows, c):
+    """알파 대상 전 섹터 확장(마스터 지시 2026-12-15 "알파 대상을 전(全) 섹터로 확장하라", ADR-056).
+    '병목'(20%)은 반도체식 정의(해결 기술 독점도·샘플→인증→양산)라 AI 밖 섹터가 구조적으로 낮았다(ADR-025·028).
+    AI 밖 섹터는 같은 칸에 '구조적 우위'(섹터 판단 틀 카드 edge → 판단 파일 edge_struct → 없으면 병목 대체)를 넣는다(ADR-028 그림자 S1 채택).
+    원래 병목 점수는 components에 남기고, 바꾼 값은 edge_struct·edge_src로 표시한다. AI 밸류체인·미분류는 그대로"""
+    try:
+        sys.path.insert(0, str(ROOT / "scripts" / "alpha"))
+        sys.path.insert(0, str(ROOT / "scripts" / "sectors"))
+        sys.path.insert(0, str(ROOT / "scripts" / "discovery"))
+        import sector_map
+        import sector_shadow
+        sc = sector_shadow.cfg()
+        try:
+            import sector_rotation
+            cards = sector_rotation.cards()
+        except Exception:  # noqa: BLE001
+            cards = {}
+        judged = sector_shadow.judged_edge()
+        ix = sector_map.index()
+    except Exception:  # noqa: BLE001 — 보정 재료가 없으면 원래 점수
+        return rows
+    w = c["weights"]
+    tag = lambda cid: ix["by_id"].get(cid) or (ix["by_ticker"].get(cid[3:].upper()) if cid.startswith("us-") else None)
+    for cid, r in rows.items():
+        comps = r.get("components") or {}
+        if r.get("total") is None:
+            continue
+        sec = tag(cid)
+        e, src = sector_shadow.edge_for(cid, sec, comps, cards, judged, sector_map.is_ai, sc["edge_sources"])
+        if src in ("bottleneck", "없음") or e is None:
+            continue
+        c2 = {k: v for k, v in comps.items() if k in w}
+        c2["bottleneck"] = e
+        ws = sum(w[k] for k in c2)
+        r["total_v1"] = r["total"]
+        r["total"] = round(sum(w[k] * v for k, v in c2.items()) / ws, 2)
+        r["edge_struct"], r["edge_src"], r["sector"] = e, src, sec
+    return rows
+
+
 def finalize():
     c = cfg()
     prev = json.loads(LATEST.read_text(encoding="utf-8")) if LATEST.exists() else {"rows": {}}
     rows = combine(load_judgments(), c)
+    if c.get("sector_neutral_edge"):
+        sector_neutral(rows, c)
     nm = names()
     lyn = _lynch()
     for cid, r in rows.items():
