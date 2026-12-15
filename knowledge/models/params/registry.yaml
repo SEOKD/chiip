@@ -9211,3 +9211,195 @@ params:
   fit:
     method: 왜곡 판정 종목의 목표주가 오차를 따로 집계
     target: 목표주가 로그 오차
+- id: prm-funnel-weights
+  model: discovery.funnel
+  binding: config/daily_new.yaml#funnel.weights
+  value: {delta: 0.13, timing: 0.06, expectations: 0.10, trend: 0.08, quality: 0.10, growth: 0.10, edge: 0.07, convergence: 0.10, sector: 0.10, investability: 0.06, track: 0.10}
+  unit: 가중(합 1, 빈칸은 나머지로 나눔)
+  status: prior
+  prior:
+    value: {delta: 0.13, timing: 0.06, expectations: 0.10, trend: 0.08, quality: 0.10, growth: 0.10, edge: 0.07, convergence: 0.10, sector: 0.10, investability: 0.06, track: 0.10}
+    basis: 'IB 분류 심사 6문(무엇이 바뀌었나·왜 지금·무엇이 반영됐나·사업의 질·정보 우위·누가 확인하나)을 11항목으로. 변화가 가장 크고, 가치(0.10)+추세(0.08)는 IB 정량 스크린의 가치·모멘텀 같은 비중(시티 Radar Screen, Asness·Moskowitz·Pedersen 2013 — 둘의 상관 약 −0.6, 섞으면 모든 시장에서 낫다), 질·성장·섹터 기저율·원천 적중률이 다음. 2026-12-07~14 신규 할당 93종목(Finnhub 자료 있는 것) 비교에서 알파 5.0 이상은 매출 성장 중앙 29% vs 9%, 영업이익률 15% vs 6%, Fwd P/E 15 vs 21, 최근 EPS 서프라이즈 12% vs 6%, 52주 범위 위치 0.07 vs 0.37 — 방향만 참고(표본 12건, 과적합 금지로 가중에 직접 쓰지 않음)'
+    source: 치입 운영 가정(ADR-055) — IB 절차 조사는 ADR-055 'IB 리서치 하우스에서 옮긴 것'
+  fit:
+    method: 카드 장부의 점수 vs 알파 5.0 이상(순위 AUC·로지스틱), 월 1회 walk-forward, scripts/fit/stepwise.py 중첩 표본 외 검정 통과 때만
+    target: 신규 할당 종목의 알파 5.0 이상 여부(보조 — 91일 초과수익)
+    data: knowledge/models/discovery/daily_new_cards.jsonl
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-type-strength
+  model: discovery.funnel
+  binding: null   # radar/ib_funnel.py TYPES(계열·이름·강도 튜플) — 리터럴 대조 불가라 위치만
+  value: {E1: 7.0, E2: 6.5, E3: 5.0, E4: 5.0, E5: 3.5, E0: 3.0, R1: 6.5, R2: 6.0, F1: 6.5, F2: 6.5, F3: 6.0, F4: 6.0, S1: 6.0, Q1: 5.5, Q2: 6.0, Q3: 6.0, T1: 5.0, T2: 4.0, A1: 4.0, A2: 3.0, C1: 4.0, Z1: 1.0}
+  unit: 점(0~10, 단서 장부 강도가 있으면 그 값)
+  status: prior
+  prior:
+    value: {E1: 7.0, E2: 6.5, E3: 5.0, E4: 5.0, E5: 3.5, E0: 3.0, R1: 6.5, R2: 6.0, F1: 6.5, F2: 6.5, F3: 6.0, F4: 6.0, S1: 6.0, Q1: 5.5, Q2: 6.0, Q3: 6.0, T1: 5.0, T2: 4.0, A1: 4.0, A2: 3.0, C1: 4.0, Z1: 1.0}
+    basis: '아이디어 유형별 기본 강도 — 실적·기업 행동·의견 변경·내부자 군집이 높고, 일반 공시·리테일 관심·명부 순환이 낮다. Pulse 알림은 P0 +2·P1 +1, 대기열(판정 전)은 −0.5, 금액·승인·수주 단어 +0.5'
+    source: 치입 운영 가정(ADR-055)
+  fit:
+    method: 유형별 알파 5.0 이상 비율(베타 축소, funnel_priors.json)이 30건 넘으면 강도 순서와 비교
+    target: 유형별 알파 5.0 이상 비율
+    data: knowledge/models/discovery/funnel_priors.json
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-half-life
+  model: discovery.funnel
+  binding: config/daily_new.yaml#funnel.half_life_days
+  value: {EVT: 3, REV: 5, ATT: 2, TOP: 3, FLOW: 21, SPEC: 30, QNT: 14, CAL: 30, FILL: 3650}
+  unit: 일(바닥 — 수급·특수 상황·정량 0.35, 그 밖 0.15)
+  status: prior
+  prior:
+    value: {EVT: 3, REV: 5, ATT: 2, TOP: 3, FLOW: 21, SPEC: 30, QNT: 14, CAL: 30, FILL: 3650}
+    basis: '사건·관심은 며칠 안에 가격에 반영되고, 수급(내부자·행동주의)·특수 상황은 수 주~수 달 표류한다(ADR-043 조사: 13D 탐지 뒤 +2~+20일, 기회형 내부자 월 82bp)'
+    source: 치입 운영 가정(ADR-055) — 표류 기간은 ADR-043 인용 문헌 기준
+  fit:
+    method: 단서 나이 구간별 알파 5.0 이상 비율
+    target: 신규 할당 종목의 알파 5.0 이상 여부
+    data: knowledge/models/discovery/daily_new_cards.jsonl
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-gate-mcap-min
+  model: discovery.funnel
+  binding: config/daily_new.yaml#funnel.gate.mcap_min_usd
+  value: 300000000
+  unit: 달러(서로 다른 계열 2개 이상 겹치면 mcap_min_conv_usd 1억 달러)
+  status: prior
+  prior:
+    value: 300000000
+    basis: '기관 커버리지 유니버스 하한 — 12/14 할당은 시가총액 미확인 초소형 8-K 종목(증권 발행 동반)이 대부분이었고 알파 5.0 이상 0건. 초소형주는 종목 수의 다수지만 시가총액은 작고 이상현상 재검정 실패가 많다(ADR-043 조사 B)'
+    source: 치입 운영 가정(ADR-055)
+  fit:
+    method: 시가총액 구간별 알파 5.0 이상 비율(성적표 mcap 구간)
+    target: 신규 할당 종목의 알파 5.0 이상 여부
+    data: knowledge/models/discovery/funnel_priors.json
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-gate-adv-min
+  model: discovery.funnel
+  binding: config/daily_new.yaml#funnel.gate.adv_min_usd
+  value: 1000000
+  unit: 달러/일(10일 평균 거래량 × 주가)
+  status: prior
+  prior:
+    value: 1000000
+    basis: 투자 가능성 하한 — 거래대금이 이보다 작으면 기관이 담을 수 없고 가격 신호도 잡음이 크다
+    source: 치입 운영 가정(ADR-055)
+  fit:
+    method: 거래대금 구간별 알파 5.0 이상 비율
+    target: 신규 할당 종목의 알파 5.0 이상 여부
+    data: knowledge/models/discovery/daily_new_cards.jsonl
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-dilution-kill
+  model: discovery.funnel
+  binding: config/daily_new.yaml#funnel.gate.dilution_kill_below_usd
+  value: 1000000000
+  unit: 달러
+  status: prior
+  prior:
+    value: 1000000000
+    basis: '8-K 3.02(미등록 증권 발행) — 이 시가총액 밑이면 희석으로 보고 탈락, 위면 인수 대가 주식·전환사채일 수 있어 감점 1.0(12/15 Expro — BKR 사업 인수 대가 주식). 12/14 할당 20종목 중 5종목이 3.02 동반'
+    source: 치입 운영 가정(ADR-055)
+  fit:
+    method: 3.02 동반 사건 종목의 이후 알파·91일 초과수익(기각 장부 후회 측정)
+    target: 기각 종목 이후 성과
+    data: knowledge/models/discovery/daily_new_rejects.jsonl
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-tier-high
+  model: discovery.funnel
+  binding: config/daily_new.yaml#funnel.tiers
+  value: {high: 7.0, core: 5.0, high_min_families: 2, high_min_delta: 6.0, high_max_penalty: 0.5}
+  unit: 점·계열 수
+  status: prior
+  prior:
+    value: {high: 7.0, core: 5.0, high_min_families: 2, high_min_delta: 6.0, high_max_penalty: 0.5}
+    basis: '확신(H) = 점수 7.0 이상 + 서로 다른 계열 2개 이상 수렴 + 변화 6.0 이상 + 감점 0.5 이하 + 핵심 빈칸 1개 이하. 표준(C) = 5.0 이상, 나머지 탐색(X). 등급이 정보를 주려면 H > C > X 순으로 적중률이 갈려야 한다'
+    source: 치입 운영 가정(ADR-055)
+  fit:
+    method: 등급별 알파 5.0 이상 비율 단조성(H > C > X) 확인, 아니면 문턱 재조정
+    target: 등급별 알파 5.0 이상 비율
+    data: knowledge/models/discovery/funnel_priors.json
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-slate
+  model: discovery.funnel
+  binding: config/daily_new.yaml#funnel.slate
+  value: {per_sector_max: 4, family_max_share: 0.6, micro_max: 4, micro_usd: 1000000000, explore_slots: 3, explore_min_samples: 30}
+  unit: 종목 수·비율
+  status: prior
+  prior:
+    value: {per_sector_max: 4, family_max_share: 0.6, micro_max: 4, micro_usd: 1000000000, explore_slots: 3, explore_min_samples: 30}
+    basis: '위원회 규칙 — 같은 섹터 4개·한 계열 60%·시가총액 $1B 미만 4개 상한(쏠림 방지), 20자리 중 3자리(15%)는 표본 30건 미만 원천의 탐색 몫(새 채널 적중률을 배우는 자리). 시장 할당만 끝까지 지키고 나머지 상한은 자리가 모자라면 푼다'
+    source: 치입 운영 가정(ADR-055)
+  fit:
+    method: 탐색 자리 적중률 vs 본선, 섹터 상한 전후 슬레이트 적중률 비교
+    target: 신규 할당 종목의 알파 5.0 이상 여부
+    data: knowledge/models/discovery/daily_new_cards.jsonl
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-prior
+  model: discovery.funnel
+  binding: config/daily_new.yaml#funnel.prior
+  value: {p0: 0.08, k_type: 20, k_sector: 10, logit_slope: 0.9, logit_center: 5.0, refresh_days: 7}
+  unit: 확률·의사 표본 수·로짓 기울기
+  status: prior
+  prior:
+    value: {p0: 0.08, k_type: 20, k_sector: 10, logit_slope: 0.9, logit_center: 5.0, refresh_days: 7}
+    basis: '원천 적중률 사전값 p0 0.08(12/7~14 신규 할당 5% ~ 알파 판단 전체 14% 사이), 베타 축소 의사 표본 유형 20·섹터 10. P(알파≥5.0) = 로지스틱(logit p0 + 0.9 × (점수 − 5.0)) — 미보정, 브라이어 점수로 월 1회 보정'
+    source: 치입 운영 가정(ADR-055)
+  fit:
+    method: 카드 장부 P(알파≥5.0) 브라이어 점수 vs 기후값(전체 적중률), 로지스틱 재추정은 60건 이상에서
+    target: 신규 할당 종목의 알파 5.0 이상 여부
+    data: knowledge/models/discovery/daily_new_cards.jsonl
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-drift-days
+  model: discovery.funnel
+  binding: radar/ib_funnel.py#DRIFT_DAYS
+  value: 105
+  unit: 일(분기 말부터)
+  status: prior
+  prior:
+    value: 105
+    basis: '분기 말 → 발표 약 45일 + 발표 뒤 표류 약 60거래일. 이 창 밖의 서프라이즈는 지금 바뀐 것이 아니다. 초소형주 밖 PEAD는 2006년 무렵 사라졌다는 정리(UCLA Anderson, 2차)가 있어 서프라이즈 몫은 변화 항목 안의 한 부분으로만 둔다'
+    source: 치입 운영 가정(ADR-055) — Loh·Warachka 2012(연속 서프라이즈와 표류)
+  fit:
+    method: 서프라이즈 나이 구간별 알파 5.0 이상 비율
+    target: 신규 할당 종목의 알파 5.0 이상 여부
+    data: knowledge/models/discovery/daily_new_cards.jsonl
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-surprise-streak
+  model: discovery.funnel
+  binding: null   # radar/ib_funnel.py sub_delta 안의 점수 구간
+  value: {streak2: 6.0, per_extra_quarter: 1.0, size_bonus_max: 1.0, broke_negative_run: 4.5, broke_positive_run: 3.0, negative_streak: 1.5, no_current_e1: 0.8}
+  unit: 점(0~10)·배수
+  status: prior
+  prior:
+    value: {streak2: 6.0, per_extra_quarter: 1.0, size_bonus_max: 1.0, broke_negative_run: 4.5, broke_positive_run: 3.0, negative_streak: 1.5, no_current_e1: 0.8}
+    basis: '같은 방향 연속을 잇는 발표 뒤 표류가 크고 연속을 깨면 거의 0 — 연속성이 표류의 약 절반을 설명(Loh·Warachka 2012). 크기 가점은 서프라이즈 20%에서 1점 상한. 지금 실적 사건이 없으면 지난 발표의 여진이라 0.8배'
+    source: Loh·Warachka(2012, Management Science) — 점수 구간은 치입 가정(ADR-055)
+  fit:
+    method: 연속 길이별 알파 5.0 이상 비율·91일 초과수익
+    target: 신규 할당 종목의 알파 5.0 이상 여부
+    data: knowledge/models/discovery/daily_new_cards.jsonl
+    last_fit: null
+    oos_metric: null
+- id: prm-funnel-trend
+  model: discovery.funnel
+  binding: null   # radar/ib_funnel.py sub_trend 안의 구간
+  value: {near_high_lo: 0.5, near_high_hi: 1.0, r26_lo: -0.30, r26_hi: 0.40, gradual_band: [0.25, 0.75], gradual_bonus: 0.5, japan_shrink: 0.5}
+  unit: 비율·점
+  status: prior
+  prior:
+    value: {near_high_lo: 0.5, near_high_hi: 1.0, r26_lo: -0.30, r26_hi: 0.40, gradual_band: [0.25, 0.75], gradual_bonus: 0.5, japan_shrink: 0.5}
+    basis: '52주 고점 근접(주가/고점 0.5 → 2점, 1.0 → 9점)이 이후 수익을 예측하고 장기 반전이 없다(George·Hwang 2004). 26주 수익 −30% → 2점, +40% → 9점. 정보가 조금씩 들어온 모멘텀이 지속되므로(Da·Gurun·Warachka 2014) 13주가 26주의 25~75%면 +0.5(구간은 가정). 일본은 모멘텀이 무의미해(Asness·Moskowitz·Pedersen 2013) 5점 쪽으로 절반'
+    source: George·Hwang(2004)·Da·Gurun·Warachka(2014)·Asness·Moskowitz·Pedersen(2013) — 구간은 치입 가정(ADR-055)
+  fit:
+    method: 추세 점수 오분위별 알파 5.0 이상 비율·91일 초과수익(알파 모델의 낙폭 선호와 충돌하는지 따로 본다)
+    target: 신규 할당 종목의 알파 5.0 이상 여부·91일 초과수익
+    data: knowledge/models/discovery/daily_new_cards.jsonl
+    last_fit: null
+    oos_metric: null
