@@ -1,0 +1,111 @@
+auto: true
+id: us-tsem
+name: Tower Semiconductor
+ticker: TSEM
+unit: B$
+unit_usd: 1000000000.0
+industry: semiconductor
+region_mix:
+  US: 0.42
+  JP: 0.13
+  ASIA: 0.39
+  EU: 0.06
+tax: 0.14
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-16'
+  price: 123.18
+  shares: 0.114657
+  net_debt: -1.319145
+  source: 가격 = 2026-12-15 종가 $123.18 · 발행 주식 113,517,666주(Easyconomics 회사 개요) · 현금
+    = 현금 $250.7M + 단기예금 $1,222.1M, 차입 = 단기 $13.5M + 장기 $140.3M(3Q26 6-K 재무상태표 2026-09-30)
+    https://www.sec.gov/Archives/edgar/data/928876/000117891326004949/exhibit_99-1.htm
+rev0: 1.999871
+ic0: 1.888979
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.6001
+      end: 0.035
+      decay: 0.436
+    margin:
+      m0: 0.202
+      target: 0.29
+      year_target: 2
+      lr: 0.22
+      lam: 0.35
+      anchors:
+      - 0.29
+    s2c: 0.974
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.8501
+      end: 0.04
+      decay: 0.486
+    margin:
+      m0: 0.202
+      target: 0.334
+      year_target: 2
+      lr: 0.22
+      lam: 0.25
+      anchors:
+      - 0.29
+    s2c: 1.12
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.3501
+      end: 0.030000000000000002
+      decay: 0.33599999999999997
+    margin:
+      m0: 0.202
+      target: 0.246
+      year_target: 2
+      lr: 0.22
+      lam: 0.5
+      anchors:
+      - 0.29
+    s2c: 0.828
+mc:
+  sigma_growth: 0.12
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [1.969871, 2.029871] (3Q26 실적 보도자료(6-K EX-99.1, 2026-11-02) https://www.sec.gov/Archives/edgar/data/928876/000117891326004949/exhibit_99-1.htm
+    · 3Q26 어닝콜(2026-11-02) · 2Q26 어닝콜(2026-08-04))
+  growth: 컨센서스 1년차 60.0%, 2년차 28.1%
+  margin: 1년차 컨센서스 29.0% 고정 → 목표 29%(2년차, 덮어쓰기) → 장기 수렴 22%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.974
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 35.0%~85.0%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.25, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +47.5% 아래·강세 +72.5% 위 확률. 내부 관점(컨센서스 +60.0%, σ 26.3%: 범위 50.0% ÷ d2(8) ×
+    1.5) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: 장기 수렴 영업이익률 15%는 범용 반도체 규칙값이다 — 이 회사는 3Q26 GAAP 영업이익률 24.2%, 2027년 컨센서스
+    31%, 회사 2028 모델 순이익률 33%(매출 $3.6B·순이익 $1.2B)이고, 성숙 공정 동종 UMC TTM 21.5%·GlobalFoundries
+    11.7%다. 캐파 약정·선수금이 있는 특수 파운드리라 UMC 수준 22%로 둔다(판단)
+  shares: 완전 희석 = 기본 0.11351767(2026-09-30) + 옵션·RSU·워런트·전환 0.0011 — 3Q26 희석 가중 주식
+    114,463천 − 기본 113,324천 = RSU·PSU 약 1,139천 주(6-
+notes:
+- 자동 생성(build_drivers) 2026-12-16 — 데이터 묶음 2026-12-16
+- '어닝콜 위험: SiPho 경쟁 — STMicro·GlobalFoundries·TSMC가 SiPho 파운드리에 들어오고 있다(10월 커뮤니티에서
+  경쟁 우려 보고서가 돌았다)'
+- '어닝콜 위험: GlobalFoundries 특허 소송(2026년 3월, ITC 수입금지 청구 포함) — 회사는 다툼 중'
+- '어닝콜 위험: Intel 뉴멕시코 300mm 캐파 협약 불이행 — 조정 절차 중'
+evidence:
+- Tower 3Q26 실적 보도자료(6-K EX-99.1, 2026-11-02) https://www.sec.gov/Archives/edgar/data/928876/000117891326004949/exhibit_99-1.htm
+- Tower 2Q26 실적 보도자료(6-K EX-99.1, 2026-08-04) https://www.sec.gov/Archives/edgar/data/928876/000117891326003776/exhibit_99-1.htm
+- Tower 20-F FY2025(2026-04-30) https://www.sec.gov/Archives/edgar/data/928876/000117891326002318/zk2635149.htm
+- Semtech SiGe 캐파 계약(6-K, 2026-10-13) https://www.sec.gov/Archives/edgar/data/928876/000117891326004752/zk2636221.htm
+- Innolight NPO(6-K, 2026-11-03) https://www.sec.gov/Archives/edgar/data/928876/000117891326004972/zk2636316.htm
+- NewPhotonics 양산 출하(6-K, 2026-09-17) https://www.sec.gov/Archives/edgar/data/928876/000117891326004535/zk2636128.htm
+- 일본 300mm 증설·TPSCo 재편(6-K, 2026-03-25) https://www.sec.gov/Archives/edgar/data/928876/000117891326001695/zk2634949.htm
+  · https://www.sec.gov/Archives/edgar/data/928876/000117891326001693/zk2634948.htm
+- 투자자 콘퍼런스 일정(6-K, 2026-12-01) https://www.sec.gov/Archives/edgar/data/928876/000117891326005440/zk2636521.htm
+- 3Q26·2Q26 어닝콜 전사
+- TradingView 일봉(NASDAQ:TSEM)
+- Quantral 커뮤니티 집계(TSEM, 2026-09~12)
+- SEC Form 4(COO 2026-12-09 제출·사장 2026-12-14 제출) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000928876&type=4
