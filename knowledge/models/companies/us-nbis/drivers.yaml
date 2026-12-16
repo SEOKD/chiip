@@ -1,0 +1,114 @@
+auto: true
+id: us-nbis
+name: Nebius Group
+ticker: NBIS
+unit: B$
+unit_usd: 1000000000.0
+industry: datacenter
+region_mix:
+  US: 0.7
+  EU: 0.25
+  ROW: 0.05
+tax: 0.22
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-16'
+  price: 85.57
+  shares: 0.312338
+  net_debt: 15.0966
+  source: 가격 = 2026-12-15 종가 $85.57(TradingView 실측). 기본 주식 = 3Q26 6-K 재무제표 Class A
+    259.597M + Class B 33.305M(2026-09-30). 현금 $7.43B, 차입(리스 포함) $16.10B = 전환사채·담보
+    대출 $14.19B + 운영 리스 비유동 $1.77B + 유동 약 $0.14B(총차입 − 나머지, 계산). 고객 선수금(이연매출 $9.41B)이
+    현금보다 커서 현금 $7.43B 전액을 선수금 몫으로 보고 순현금에서 뺀다(납품으로 소진될 돈) — https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm
+rev0: 3.1
+ic0: 28.3958
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 3.0323
+      end: 0.035
+      decay: 0.322
+    margin:
+      m0: -0.1366
+      target: 0.2
+      year_target: 4
+      lr: 0.2
+      lam: 0.35
+      anchors:
+      - 0.0538
+    s2c: 0.55
+  bull:
+    prob: 0.15
+    growth:
+      start: 3.3806
+      end: 0.04
+      decay: 0.372
+    margin:
+      m0: -0.1366
+      target: 0.28
+      year_target: 4
+      lr: 0.2
+      lam: 0.25
+      anchors:
+      - 0.0538
+    s2c: 0.632
+  bear:
+    prob: 0.55
+    growth:
+      start: 2.871
+      end: 0.030000000000000002
+      decay: 0.3
+    margin:
+      m0: -0.1366
+      target: 0.12
+      year_target: 4
+      lr: 0.2
+      lam: 0.5
+      anchors:
+      - 0.0538
+    s2c: 0.468
+mc:
+  sigma_growth: 0.12
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [3.0, 3.2] (3Q26 실적·콜(2026-11-12): 2026년 매출 $3.0~3.2B(종전 $3.0~3.4B
+    — 상단 하향, 제3자 부지 일부가 2027년 2분기로 이동), 조정 EBITDA 이익률 약 40% 유지, CAPEX 약 $27B(종전 $20~25B),
+    연말 계약 전력 5GW. 2027년 매출 $12~13B(약 4배)·CAPEX $40~45B·4Q27 세전 손익분기·선수금 $17~20B)'
+  growth: 컨센서스 1년차 303.2%, 2년차 100.0%
+  margin: 1년차 컨센서스 5.4% 고정 → 목표 20%(4년차, 덮어쓰기) → 장기 수렴 20%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.5 → 덮어쓰기 0.55
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 287.1%~338.1%
+  probs: '근거 계산 {''bear'': 0.55, ''base'': 0.3, ''bull'': 0.15} — 다음 해 매출 성장 분포로 계산
+    — 약세 +295.2% 아래·강세 +320.6% 위 확률. 내부 관점(컨센서스 +303.2%, σ 25.7%: 범위 51.0% ÷ d2(9)
+    × 1.5) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: 컨센서스 영업이익이 FY27까지만 있어 규칙이 1년차 5.4%를 목표로 잡는다. 3Q AI 클라우드 EBITDA 이익률 53%에서
+    서버 5년 감가(매출의 약 30%)를 뺀 20%를 4년차 목표·장기 수렴으로 둔다(가정 — CoreWeave 장기 목표와 비슷). 매출 ÷
+    투하자본은 TTM 0.08이 램프 초기 값이라 쓰지 않고, 선수금이 CAPEX를 덮는 구조를 반영해 0.55(가정)
+  shares: '완전 희석 = 기본 0.292902(2026-09-30) + 옵션·RSU·워런트·전환 0.0194 — 20-F(2026-04-30):
+    2025-06·2025-09·2026-03 전환사채 합계 전환 시 약 66M · 전환사채 판정: 2025-06 전환사채(2029·2031)
+    내가격 — 주식 0.0194, 원금 1.0 차입에서 뺌 · 2025-09·2026-03 전환사채 외가격(전환가 143.0 > 가격 85.57)
+    — 차입 · 2026-08 전환사채(2030·2034) 외가격(전환가 318.0 > 가격 85.57) — 차입'
+notes:
+- 자동 생성(build_drivers) 2026-12-16 — 데이터 묶음 2026-12-16
+- '어닝콜 위험: 제3자 코로케이션 부지 인도 지연(뉴저지 Vineland)'
+- '어닝콜 위험: 2027년 CAPEX $40~45B 조달 — 선수금·담보 차입 75~85%, 나머지 외부 자본'
+- '어닝콜 위험: 비경상 매출 $325M로 3Q 이익률이 부풀었다'
+evidence:
+- name: 3Q26 6-K 재무제표(EX-99.2)
+  url: https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm
+- name: 3Q26 6-K 경영진 분석(EX-99.1)
+  url: https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d1.htm
+- name: 2025 20-F
+  url: https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm
+- name: 3Q26 어닝콜 전문(2026-11-12)
+  url: TradingView 문서 urn:transcripts:quartr.com:4590385
+- name: UBS 기술·AI 콘퍼런스(2026-12-02)
+  url: TradingView 문서 urn:transcripts:quartr.com:5001937
+- name: 2025-06 전환사채 발행 보도자료
+  url: https://nebius.com/newsroom/nebius-group-announces-private-placement-of-1-billion-in-aggregate-principal-amount-of-convertible-notes
+- name: 2026-08 전환사채 발행 보도자료
+  url: https://nebius.com/newsroom/nebius-group-announces-pricing-of-upsized-private-offering-of-5-0-billion-of-convertible-senior-notes
