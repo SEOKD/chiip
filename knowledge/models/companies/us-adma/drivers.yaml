@@ -1,0 +1,61 @@
+id: us-adma
+name: ADMA Biologics
+ticker: ADMA
+unit: B$
+unit_usd: 1000000000
+industry: biotech
+region_mix: {US: 1.0}
+tax: 0.24
+horizon: 10
+as_of: '2026-12-10'
+market:
+  date: '2026-12-09'
+  price: 12.92
+  shares: 0.2258
+  net_debt: 0.078
+  source: >-
+    가격 = 12/9 종가 $12.92(Fiscal.ai). 주식 수 = 3Q26 희석 가중평균 225.82M(10/30 발행주식 221.85M).
+    순차입 = 장·단기 차입 $195.9M + 리스 $7.0M − 현금 $124.6M(2026-09-30 재무상태표)
+rev0: 0.534
+ic0: 0.44   # 매출채권 169 + 재고 266 + 기타유동 16 + 유형·무형·영업권 77 − 매입채무 36 − 미지급 54 (백만 달러, 9/30). 기타 장기자산 80(이연법인세 추정)은 뺐다
+fy_end: '12-31'
+scenarios:
+  bear:
+    prob: 0.3
+    growth: {start: 0.07, end: 0.02, decay: 0.6}
+    margin: {m0: 0.46, target: 0.38, year_target: 3, lr: 0.28, lam: 0.3}
+    s2c: 1.0
+  base:
+    prob: 0.5
+    growth: {start: 0.17, end: 0.035, decay: 0.72}
+    margin: {m0: 0.47, target: 0.47, year_target: 3, lr: 0.38, lam: 0.2}
+    s2c: 1.3
+  bull:
+    prob: 0.2
+    growth: {start: 0.23, end: 0.045, decay: 0.82}
+    margin: {m0: 0.47, target: 0.50, year_target: 3, lr: 0.45, lam: 0.15}
+    s2c: 1.7
+mc:
+  sigma_growth: 0.05
+  sigma_margin: 0.03
+  sigma_s2c: 0.2
+  sigma_wacc: 0.007
+provenance:
+  rev0: '컨센서스 FY2026 매출 $533~534M(Fiscal.ai 추정 534·Zacks 2명 532.9). 회사 가이던스 최소 $530M(11/4)'
+  growth: '1년차: 컨센서스 FY2027 $625~629M(+17~18%, Zacks 2명 600~658). 강세 +23% = 최고 추정, 약세 +7% = 일반 면역글로불린 가격 경쟁 지속·ASCENIV 둔화 가정(추정)'
+  margin: 'TTM 영업이익(세전이익에서 영업외 제외) 약 $248M ÷ 매출 $519M = 48%. 3Q26 약 50%, 4Q는 R&D 약 $10M 예고. 장기 38%는 경쟁·단일 제품 의존을 반영한 추정(근거 약함)'
+  s2c: '재무 재구성 매출÷투하자본 약 1.2 → 기본 1.3(수율 개선 공정), 약세 1.0, 강세 1.7 — 추정'
+  probs: '판단값(25/50/25 아님): 2026 매출 가이던스가 하단 유지·BIVIGAM 감소·1Q26 미스로 약세를 강세보다 높게 둠'
+notes:
+- '1차 판정(미검증). 컨센서스 미입력(manual_consensus.csv에 없음) — Fiscal.ai 추정·Zacks로 대조: 기본 1년차 성장은 컨센서스와 같음. Data provided by Zacks Investment Research, Inc., www.zacksdata.com'
+- '계속가치 RONIC은 ronic_spread 미지정(해자 판정 자료 없음 → WACC). ASCENIV 해자(고역가 혈장 선별·수직 계열화)가 확인되면 올릴 수 있다 — 근거 약함'
+- '반대 근거: 2026 매출 가이던스 하단, 매출채권 증가로 현금 전환 둔화(3Q 영업현금 $17M, 순이익 $50M), 일반 IG(BIVIGAM) 가격 압박'
+- '업종 설정 biotech(부채 포함 베타 1.14, 자기자본 비중 0.78은 다른 회사 값) — ADMA 실제 부채 비중으로 재부채화된다'
+- '자사주: 2026년 $200M 이상 목표(9월까지 $180M) — 주식 수 추가 감소는 반영하지 않음'
+- '커뮤니티 관심: 집계 없음'
+- '확률은 파일의 판단값(30·50·20)을 엔진이 근거 계산(ADR-035)으로 덮어쓴다 — 12/10 계산 약세 35·기본 30·강세 35(추정 범위 자료 없음, 외부 관점 30%)'
+- '가정 점검: Zacks FY2027 EBIT $223M(1명, 이익률 36%)은 Fiscal.ai $295M(47%)보다 낮다 — 기본 목표 이익률을 36%로 낮추면 지금 가치/시총 1.15 → 0.87'
+evidence:
+- https://finviz.com/news/415883/adma-biologics-reports-third-quarter-2026-financial-results-and-provides-business-update
+- https://fiscal.ai/company/NasdaqGM-ADMA
+- 'ADMA 3Q26 어닝콜 전문(2026-11-04, Fiscal.ai) · Fiscal.ai 표준화 재무 2026-09-30'
