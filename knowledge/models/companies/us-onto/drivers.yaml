@@ -1,0 +1,127 @@
+auto: true
+id: us-onto
+name: Onto Innovation
+ticker: ONTO
+unit: B$
+unit_usd: 1000000000.0
+industry: semicap
+region_mix:
+  TW: 0.348
+  KR: 0.235
+  US: 0.19
+  JP: 0.061
+  CN: 0.059
+  ROW: 0.107
+tax: 0.15
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-16'
+  price: 165.15
+  shares: 0.049568
+  net_debt: 0.221708
+  source: 주식 수 49,084,327주(3Q26 10-Q 표지, 2026-10-30). 현금 = 현금성 $400.7M + 유가증권 $850.8M
+    = $1,251.5M(2026-09-30). 차입 = 2031년 만기 0% 전환사채 장부가 $1,473.2M(액면 $1.5B, 공정가치 $1,673.2M).
+    전환가 $381.80(액면 $1,000당 2.6192주) — 주가 $165.15(12/15)는 전환가의 43%라 전환권은 외가격. $254.53은
+    전환가가 아니라 발행일(2026-05-18) 종가이자 동시 자사주 매입 단가다. 전환 시 원금은 현금, 넘는 몫만 현금·주식 중 회사 선택(순주식
+    결제형). 캡드콜(상한 $509.06, 약 3.9M주 대상)로 $381.80~$509.06 구간 희석을 막는다. 2026-09-30 기준 조기
+    전환 조건 미충족. 운용리스 부채 $17.5M은 2026-01-03 값(10-K) — 10-Q는 리스를 따로 적지 않는다. 별도로 Rigaku
+    지분 27% 공정가치 $678.7M(비영업 자산, 현금에 넣지 않음)
+rev0: 1.485
+ic0: 2.218481
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.4141
+      end: 0.03
+      decay: 0.3
+    margin:
+      m0: 0.2848
+      target: 0.3398
+      year_target: 3
+      lr: 0.315
+      lam: 0.35
+      anchors:
+      - 0.3368
+      - 0.3398
+    s2c: 0.591
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.6027
+      end: 0.034999999999999996
+      decay: 0.35
+    margin:
+      m0: 0.2848
+      target: 0.3673
+      year_target: 3
+      lr: 0.315
+      lam: 0.25
+      anchors:
+      - 0.3368
+      - 0.3398
+    s2c: 0.68
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.1987
+      end: 0.024999999999999998
+      decay: 0.3
+    margin:
+      m0: 0.2848
+      target: 0.3123
+      year_target: 3
+      lr: 0.315
+      lam: 0.5
+      anchors:
+      - 0.3368
+      - 0.3398
+    s2c: 0.502
+mc:
+  sigma_growth: 0.101
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [1.475, 1.495] (3Q26 실적 보도자료(8-K EX-99.1, 2026-11-09) https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-ex99_1.htm
+    · 3Q26 어닝콜(Fiscal.ai 전문))
+  growth: 컨센서스 1년차 41.4%, 2년차 14.0%
+  margin: 1~2년차 컨센서스 33.7%, 34.0% 고정 → 목표 34%(3년차) → 장기 수렴 32%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.591
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 19.9%~60.3%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.25, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +30.6% 아래·강세 +50.8% 위 확률. 내부 관점(컨센서스 +41.4%, σ 22.4%: 범위 40.4% ÷ d2(7) ×
+    1.5) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  shares: '완전 희석 = 기본 0.049084327(2026-10-30) + 옵션·RSU·워런트·전환 0.0005 — RSU 잔량 484천주(10-K,
+    2026-01-03 — 2026-09-30 잔량은 10-Q 미기재, 3Q2 · 전환사채 판정: 2031년 만기 0% 전환사채 외가격(전환가
+    381.8 > 가격 165.15) — 차입'
+notes:
+- 자동 생성(build_drivers) 2026-12-16 — 데이터 묶음 2026-12-16
+- '어닝콜 위험: 메모리 등 부품 원가 상승 — 경영진은 원가 압력이 없었으면 마진 개선 폭이 더 컸다고 언급(수치 미공개)'
+- '어닝콜 위험: 4Q 첨단 노드 매출 감소(3Q $135M 대비, 회사는 계획된 흐름이라 설명)'
+- '어닝콜 위험: HBM 주문 연기·사양 하향 보도, 데이터센터 투자 불확실성 — 회사는 주문 변화 없다고 답변(미검증)'
+evidence:
+- 3Q26 10-Q https://www.sec.gov/Archives/edgar/data/704532/000119312526453859/onto-20260930.htm
+- 2Q26 10-Q https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm
+- 1Q26 10-Q https://www.sec.gov/Archives/edgar/data/704532/000119312526206707/onto-20260331.htm
+- FY2025 10-K https://www.sec.gov/Archives/edgar/data/704532/000119312526066937/onto-20260103.htm
+- FY2024 10-K https://www.sec.gov/Archives/edgar/data/704532/000095017025026729/onto-20241228.htm
+- 3Q25 10-Q https://www.sec.gov/Archives/edgar/data/704532/000119312525270040/onto-20250927.htm
+- 2Q25 10-Q https://www.sec.gov/Archives/edgar/data/704532/000095017025105161/onto-20250628.htm
+- 1Q25 10-Q https://www.sec.gov/Archives/edgar/data/704532/000095017025066934/onto-20250329.htm
+- 3Q24 10-Q https://www.sec.gov/Archives/edgar/data/704532/000095017024119668/onto-20240928.htm
+- 3Q26 실적 보도자료 https://www.sec.gov/Archives/edgar/data/704532/000119312526453582/onto-ex99_1.htm
+- 2Q26 실적 보도자료 https://www.sec.gov/Archives/edgar/data/704532/000119312526337990/onto-ex99_1.htm
+- 1Q26 실적 보도자료 https://www.sec.gov/Archives/edgar/data/704532/000119312526206365/onto-ex99_1.htm
+- 4Q25 실적 보도자료 https://www.sec.gov/Archives/edgar/data/704532/000119312526059380/onto-ex99_1.htm
+- 8-K 2026-11-16 자사주 https://www.sec.gov/Archives/edgar/data/704532/000119312526462318/onto-ex99_1.htm
+- 8-K 2026-08-10 Rigaku 완료 https://www.sec.gov/Archives/edgar/data/704532/000119312526341337/d125405dex991.htm
+- 8-K 2026-05-21 전환사채 가격 https://www.sec.gov/Archives/edgar/data/704532/000119312526234610/d17904dex991.htm
+- 8-K 2026-05-18 전환사채 계획 https://www.sec.gov/Archives/edgar/data/704532/000119312526227915/d147805dex991.htm
+- 8-K 2026-04-21 Rigaku 계약 https://www.sec.gov/Archives/edgar/data/704532/000119312526164529/d75499dex991.htm
+- 8-K 2026-04-16 Dragonfly G5 https://www.sec.gov/Archives/edgar/data/704532/000119312526158081/onto-ex99_1.htm
+- 8-K 2025-11-17 Semilab 완료 https://www.sec.gov/Archives/edgar/data/704532/000119312525283980/onto-ex99_1.htm
+- 8-K 2025-10-09 Semilab 수정 https://www.sec.gov/Archives/edgar/data/704532/000119312525236464/onto-20251009.htm
+- 8-K 2025-06-30 Semilab 계약 https://www.sec.gov/Archives/edgar/data/704532/000119312525152097/d28444dex991.htm
+- SEC XBRL companyfacts https://data.sec.gov/api/xbrl/companyfacts/CIK0000704532.json
