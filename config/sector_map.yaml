@@ -59,7 +59,7 @@ quota:                        # 섹터 할당량 — 점수순으로 고르되 �
   analysis_window_days: 7     # Analysis: 최근 7일 리포트의 AI 밖 비율이 non_ai_min 아래면 다음 1건은 AI 밖 알파 5.0 이상에서
 
 pulse:                        # Pulse 섹터 확장 — 감시 이름 사전에 안 걸린 AI 밖 지도 종목의 1차 사건(보도자료·공시)
-  per_run_max: 4              # 회차당 '섹터 확장' 원본 상한
+  per_run_max: 6              # 회차당 '섹터 확장' 원본 상한(2026-12-17 4 → 6, Non-AI 팔로업)
   per_sector_max: 2           # 그중 같은 섹터 상한
   general_events: 'contract|award|order|backlog|guidance|raises|record|acquisition|acquire|merger|approval|launch|partnership|agreement|results|quarter'
   sector_events:              # 섹터 고유 사건 어휘(대소문자 무시)
@@ -76,6 +76,27 @@ pulse:                        # Pulse 섹터 확장 — 감시 이름 사전에 
     utilities: 'rate case|PPA|data center'
     materials: 'price increase|capacity|offtake'
     shipbuild: 'order|vessel|LNG carrier|frigate'
+    # 2026-12-17 Non-AI 밸류체인 팔로업(마스터 지시 "Non-AI 밸류체인도 잘 팔로업하라") — 어휘가 없던 섹터 20곳
+    defense: 'contract|task order|IDIQ|\bLRIP\b|full-rate|Foreign Military Sales|\bFMS\b|procurement|framework agreement|call-off|munition|missile'
+    space: 'launch|satellite|constellation|spectrum|\bNASA\b|Space Force|\bSDA\b|payload|direct-to-device'
+    software: '\bARR\b|net retention|\bNRR\b|\bRPO\b|bookings|subscription|cloud revenue|price increase'
+    cyber: '\bARR\b|\bRPO\b|breach|FedRAMP|platformization'
+    info_tech: 'bookings|\bRPO\b|backlog|cloud'
+    industrials: 'backlog|orders|book-to-bill|price increase|capacity|plant|aftermarket'
+    infra_build: 'backlog|award|project|\bIIJA\b|permit|aggregates|cement price'
+    robotics: 'orders|deployment|humanoid|units shipped|pilot'
+    media_ent: 'subscribers|\bARPU\b|box office|attendance|ticket|tour|media rights|broadcast rights|renewal|price increase|streaming|bookings|daily active|sports betting|iGaming|legaliz'
+    comm: 'subscribers|\bARPU\b|churn|net adds|fiber|spectrum|\bFWA\b'
+    luxury: 'organic growth|price increase|comparable|China demand'
+    cons_staples: 'organic sales|volume|price|\bmix\b'
+    life_tools: 'orders|book-to-bill|bioprocessing|instrument|consumables'
+    nuclear: '\bNRC\b|license|construction permit|uranium|enrichment|\bSMR\b|offtake|fuel'
+    chemicals: 'price increase|volume|spread|capacity|plant'
+    shipping: 'charter|day rate|\bTCE\b|fleet|vessel|rates'
+    solar: 'module|bookings|backlog|tariff|\b45X\b|\bITC\b'
+    autos: 'deliveries|production|tariff|\bEV\b|recall'
+    real_estate: 'occupancy|leasing|\bFFO\b|\bNOI\b|acquisition'
+    trading_houses: 'buyback|stake|investment|mid-term plan'
 
 # 감시 목록(config/valuation.yaml universe·config/earnings_watch.yaml extra)의 sub 칸 → 섹터. 없는 sub는 미분류(모르면 미확인)
 watch_sub: {power_infra: power_infra, power_epc: power_infra, power_services: power_infra, energy_storage: power_infra, battery_systems: power_infra, geothermal_power: power_infra,

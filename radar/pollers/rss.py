@@ -100,17 +100,48 @@ def focus7_entries(names, sites=NEWS7_SITES, stats=None, window="1d"):
     return out
 
 
+NEWS_GENERIC = {"Cohort", "Shark"}   # 기사 질의에 쓰면 일반어로 오탐하는 이름(영국 방산 Cohort plc 등)
+
+
+def non_ai_follow():
+    """9개 매체 뉴스 질의에 더할 발굴 감시 종목 — watch 테마(엔터·원자력·산업 부품 등)·방위 지도 상장사·소비재 지도.
+    2026-12-17 점검: 이 종목들은 SEC 공시·이름 인식은 받았지만 매체 질의 명단(valuation universe + earnings_watch extra)에 없어
+    미국 엔터 22·방위 71·소비재 30곳의 기사를 직접 묻지 않았다. 영문 매체 질의라 영문 이름(aliases 첫째)이 있는 종목만"""
+    out = []
+    for u in common.edge_watch_entries():
+        out.append({"id": u["id"], "name": u["name"], "aliases": u.get("aliases") or [u["name"]]})
+    for u in common.defense_companies():
+        if u.get("listed") is False:
+            continue
+        out.append({"id": u["id"], "name": u["name"], "aliases": u.get("aliases") or [u["name"]]})
+    for u in common.consumer_companies():
+        en = [a for a in (u.get("aliases") or [u.get("name")]) if a and a.isascii()]
+        if en:
+            out.append({"id": u["id"], "name": en[0], "aliases": en})
+    res = []
+    for u in out:   # 기사에 실제로 쓰이는 짧은 이름 — 'Roku, Inc.'·'Comcast Corporation' 같은 정식명 그대로 묶으면 정확 일치가 안 걸린다
+        cand = [re.sub(r",?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|PLC|plc|Ltd\.?|N\.V\.|S\.A\.|AG|SE)$", "", a.strip()) for a in u["aliases"] if a]
+        cand = [a for a in cand if a.isascii() and len(a) >= 4 and a not in common.GENERIC_NAMES and a not in NEWS_GENERIC]
+        long_ = [a for a in cand if len(a) >= 6]   # 6자 이상을 먼저 — 'Shark' 같은 일반어 별칭을 피한다
+        if cand:
+            res.append(dict(u, aliases=[min(long_ or cand, key=len)]))
+    return res
+
+
 def focus7_urls(src, chunk=8):
     from . import gate
     focus, _ = gate.focus_state()
     uni = list((common.load_yaml("config/valuation.yaml") or {}).get("universe", []))
     uni += (common.load_yaml("config/earnings_watch.yaml") or {}).get("extra") or []   # 알파·마스터 Stocks·레이더 테마 종목도
+    extra = non_ai_follow()   # Non-AI 밸류체인 팔로업(2026-12-17 마스터 지시 "Non-AI 밸류체인도 잘 팔로업하라") — 포커스 관문과 무관
+    uni += extra
+    xid = {u["id"] for u in extra}
     names, seen = [], set()
     for u in uni:
         if u["id"] in seen:
             continue
         seen.add(u["id"])
-        if focus is not None and u["id"] not in focus:
+        if focus is not None and u["id"] not in focus and u["id"] not in xid:
             continue
         if u.get("region") == "KR":  # 영문 매체 검색엔 영문명이 필요 — 한국 종목은 universe의 en 또는 lexicon 영문명
             lex = common.load_yaml(f"config/lexicon/{u['id']}.yaml") or {}

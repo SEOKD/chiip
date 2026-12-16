@@ -286,7 +286,7 @@ themes:
       - {id: us-mtn, name: Vail Resorts, aliases: ["Vail Resorts, Inc.", "Vail Resorts"], market: us, code: "MTN", edge: 4, why: "스키 리조트·시즌권 — 시즌권 판매 수와 단가 확인(1차 판정)"}
       - {id: us-cnk, name: Cinemark, aliases: ["Cinemark Holdings", "Cinemark"], market: us, code: "CNK", edge: 4, why: "극장 체인 — 박스오피스 회복과 1인당 매점 지출 확인(1차 판정)"}
       - {id: us-amc, name: AMC Entertainment, aliases: ["AMC Entertainment Holdings", "AMC Theatres"], market: us, code: "AMC", edge: 3, why: "극장 체인 — 부채 만기와 희석 확인(1차 판정)"}
-      - {id: us-luck, name: Lucky Strike Entertainment, aliases: ["Lucky Strike Entertainment", "Bowlero"], market: us, code: "LUCK", edge: 3, why: "볼링·체험 공연장 — 동일점 매출 확인(1차 판정)"}
+      - {id: us-luck, name: Lucky Strike Entertainment, aliases: ["Lucky Strike Entertainment"], market: us, code: "LUCK", edge: 3, why: "볼링·체험 공연장 — 동일점 매출 확인(1차 판정)"}
       - {id: us-play, name: Dave & Buster's Entertainment, aliases: ["Dave & Buster's Entertainment", "Dave & Buster's"], market: us, code: "PLAY", edge: 3, why: "식음·게임 체험 매장 — 동일점 매출과 리모델 효과 확인(1차 판정)"}
   # >>> tradingview — radar/tv_sync.py가 만든다. 손으로 고치지 않는다(종목은 TradingView에서 고친다)
   - id: "tv_1_us_미분류"
