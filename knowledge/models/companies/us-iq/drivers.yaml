@@ -1,0 +1,93 @@
+auto: true
+id: us-iq
+name: iQIYI
+ticker: IQ
+unit: B$
+unit_usd: 1000000000.0
+industry: media_streaming
+region_mix:
+  CN: 0.95
+  ROW: 0.05
+tax: 0.25
+horizon: 10
+as_of: '2026-12-17'
+market:
+  date: '2026-12-17'
+  price: 0.4501
+  shares: 1.003611
+  net_debt: 1.45621
+  source: 가격 = 12/16 종가. 주식 = 3Q26 가중평균 보통주 6,411,517,266주 ÷ 7 = ADS 915.93M(6-K —
+    분기말 발행 주식 수 미공시, 3월 이후 자사주 64.2M ADS 매입이라 실제 유통 주식은 이보다 적을 수 있다). 현금 = 9/30 현금
+    CN¥3,324M + 제한 현금 CN¥30M + 단기 투자 CN¥690M = CN¥4,045M. 차입 = 단기 차입 CN¥1,670M + 장기
+    차입 유동분 CN¥2,134M + 장기 차입 CN¥10,005M(전환사채 CN¥6.59B 포함, 리스 제외). PAG 대여금 $636.6M(비유동
+    선급·기타 자산)은 현금에 넣지 않았다. 환율 CN¥6.7045/$ https://www.sec.gov/Archives/edgar/data/1722608/000119312526462100/d123902dex991.htm
+rev0: 3.7139
+ic0: 3.32001
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.0362
+      end: 0.03
+      decay: 0.7
+    margin:
+      m0: -0.0039
+      target: 0.0112
+      year_target: 2
+      lr: 0.0771
+      lam: 0.35
+      anchors:
+      - 0.0112
+    s2c: 1.137
+  bull:
+    prob: 0.4
+    growth:
+      start: 0.1165
+      end: 0.034999999999999996
+      decay: 0.75
+    margin:
+      m0: -0.0039
+      target: 0.0312
+      year_target: 2
+      lr: 0.0771
+      lam: 0.25
+      anchors:
+      - 0.0112
+    s2c: 1.308
+  bear:
+    prob: 0.35
+    growth:
+      start: -0.0642
+      end: 0.024999999999999998
+      decay: 0.6
+    margin:
+      m0: -0.0039
+      target: -0.0088
+      year_target: 2
+      lr: 0.0771
+      lam: 0.5
+      anchors:
+      - 0.0112
+    s2c: 0.966
+mc:
+  sigma_growth: 0.0452
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2027 3.7139
+  growth: 컨센서스 1년차 3.6%
+  margin: 1년차 컨센서스 1.1% 고정 → 목표 1%(2년차) → 장기 수렴 8%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.137
+  range: 컨센서스 최저·최고 추정(FY2028) → 1년차 성장 -6.4%~11.6%
+  probs: '근거 계산 {''bear'': 0.35, ''base'': 0.25, ''bull'': 0.4} — 다음 해 매출 성장 분포로 계산
+    — 약세 -1.4% 아래·강세 +7.6% 위 확률. 내부 관점(컨센서스 +3.6%, σ 13.2%: 범위 18.1% ÷ d2(4) × 1.5)
+    70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  shares: '완전 희석 = 기본 0.915931(2026-09-30) + 옵션·RSU·워런트·전환 0.0877 — FY2025 20-F 주식보상
+    주석: 옵션 잔량 613,795,401주(보통주, 가중 행사가 $0.25/주 '
+notes:
+- 자동 생성(build_drivers) 2026-12-17 — 데이터 묶음 2026-12-17
+- '어닝콜 위험: 매출 −10%·회원 −6%가 이어짐(숏드라마·만화 드라마로 이용 시간 이동)'
+- '어닝콜 위험: 콘텐츠 유통 −38%'
+- '어닝콜 위험: 옛 고비용 콘텐츠 상각이 원가 절감을 늦춤'
+evidence: []
