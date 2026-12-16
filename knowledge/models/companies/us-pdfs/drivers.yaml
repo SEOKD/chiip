@@ -1,0 +1,112 @@
+auto: true
+id: us-pdfs
+name: PDF Solutions
+ticker: PDFS
+unit: B$
+unit_usd: 1000000000.0
+industry: software
+region_mix:
+  US: 0.43
+  JP: 0.19
+  CN: 0.15
+  Other: 0.23
+tax: 0.21
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-16'
+  price: 33.92
+  shares: 0.043022
+  net_debt: -0.03349
+  source: 가격 = 2026-12-15 종가(TradingView 실측 일봉). 기본 주식 = 10-Q 재무상태표 유통 42.239M주(2026-09-30,
+    표지 11/2 42.25M주). 현금 $107.1M, 차입 = 장부가 $65.33M(원금 $66.25M − 미상각 비용 $0.92M) + 리스
+    $8.3M(2026-09-30, 10-Q)
+rev0: 0.2628
+ic0: 0.3495
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.1948
+      end: 0.035
+      decay: 0.837
+    margin:
+      m0: 0.148
+      target: 0.175
+      year_target: 3
+      lr: 0.3298
+      lam: 0.35
+      anchors:
+      - 0.163
+      - 0.175
+    s2c: 0.722
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.2861
+      end: 0.04
+      decay: 0.887
+    margin:
+      m0: 0.148
+      target: 0.195
+      year_target: 3
+      lr: 0.3298
+      lam: 0.25
+      anchors:
+      - 0.163
+      - 0.175
+    s2c: 0.83
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.0845
+      end: 0.030000000000000002
+      decay: 0.737
+    margin:
+      m0: 0.148
+      target: 0.155
+      year_target: 3
+      lr: 0.3298
+      lam: 0.5
+      anchors:
+      - 0.163
+      - 0.175
+    s2c: 0.614
+mc:
+  sigma_growth: 0.0504
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.2628, 0.2628] (3Q26 실적 보도자료·콜(2026-11-05): 2026년 매출 +20% 목표
+    재확인(2025년 $219.0M × 1.2 = $262.8M). 장기 목표 모델 비GAAP 매출총이익률 77%·영업이익률 27%. 연말 수주잔고
+    $271M 초과 기대)'
+  growth: 컨센서스 1년차 19.5%, 2년차 16.9%
+  margin: 1~2년차 컨센서스 16.3%, 17.5% 고정 → 목표 18%(3년차) → 장기 수렴 33%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.722
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 8.4%~28.6%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.3, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +14.0% 아래·강세 +24.0% 위 확률. 내부 관점(컨센서스 +19.5%, σ 10.2%: 범위 20.2% ÷ d2(9) ×
+    1.5) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: '완전 희석 = 기본 0.042239(2026-09-30) + 옵션·RSU·워런트·전환 0.0008 — 3Q26 10-Q 주당이익
+    주석: 희석 가중평균 42.976M − 기본 42.193M = 0.783M주(옵션'
+notes:
+- 자동 생성(build_drivers) 2026-12-16 — 데이터 묶음 2026-12-16
+- '어닝콜 위험: 수주잔고 $271M → $247M 첫 분기 감소(대형 계약 시점)'
+- '어닝콜 위험: 고객 3곳이 2025년 매출 53%'
+- '어닝콜 위험: eProbe 제작 CAPEX 증가로 연간 FCF 흑자 여부가 경계선'
+evidence:
+- name: 3Q26 10-Q
+  url: https://www.sec.gov/Archives/edgar/data/1120914/000143774926035296/pdfs20260930_10q.htm
+- name: 2025 10-K
+  url: https://www.sec.gov/Archives/edgar/data/1120914/000143774926005366/pdfs20251231d_10k.htm
+- name: 3Q26 실적 8-K(Item 2.02)
+  url: https://www.sec.gov/Archives/edgar/data/1120914/000143774926035288/pdfs20260810_8k.htm
+- name: 2026-05 증자 설명서(424B5)
+  url: https://www.sec.gov/Archives/edgar/data/1120914/000119312526224240/d110879d424b5.htm
+- name: 신용계약 개정 8-K(2026-04-23)
+  url: https://www.sec.gov/Archives/edgar/data/1120914/000143774926013337/pdfs20260423_8k.htm
+- name: 3Q26 어닝콜 전문(2026-11-05)
+  url: https://www.pdf.com
+- name: 위임장(DEF 14A, 2026-04-29)
+  url: https://www.sec.gov/Archives/edgar/data/1120914/000143774926013857/pdfs20260410_def14a.htm
