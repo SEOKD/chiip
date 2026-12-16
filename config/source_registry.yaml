@@ -1762,7 +1762,7 @@
   reliability_default: C(제3자 전사)
   enabled: true
 - id: src-product-docs
-  name: 팔로업 기업 공식 사이트 제품·기술 문서 새 글(18곳 — 삼성전기 Component Center·삼성전자 반도체·마이크론·엔비디아 기술 블로그·브로드컴·AMD·ASML·TEL·이비덴 등, config/product_docs.yaml)
+  name: 팔로업 기업 공식 사이트 제품·기술 문서 새 글(26곳 — 한미반도체·리노공업·ISC·LG이노텍·TSMC·난야·TTM·TOWA 메뉴 링크 포함, 삼성전기 Component Center·삼성전자 반도체·마이크론·엔비디아 기술 블로그·브로드컴·AMD·ASML·TEL·이비덴 등, config/product_docs.yaml)
   category: P-보도자료
   module: product_docs
   entry: poll

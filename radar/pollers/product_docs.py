@@ -91,6 +91,24 @@ def list_items(site, lst):
     return out
 
 
+def link_items(site):
+    """메뉴·목록 페이지의 링크 → [(주소, 글자, "", 주소)] — 사이트맵이 없는 국내 소부장·TSMC 등(2026-12-16 마스터 지시 "붙여라").
+    메뉴에 새 제품 링크가 생기면 새 제품 공개로 본다(한미반도체 TC 본더 라인업, 리노공업 제품 목록). 같은 주소는 가장 긴 글자를 제목으로"""
+    rx = re.compile(site["link_rx"], re.I)
+    skip = re.compile(site["skip"], re.I) if site.get("skip") else None
+    best = {}
+    for page in site["pages"]:
+        raw = common.http_get(page, timeout=25).decode("utf-8", "ignore")
+        for m in re.finditer(r'<a\b[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', raw, re.S | re.I):
+            url = urllib.parse.urljoin(page, html.unescape(m.group(1)).strip())
+            if not rx.search(url) or (skip and skip.search(url)):
+                continue
+            text = re.sub(r"\s+", " ", html.unescape(TAG_RE.sub(" ", m.group(2)))).strip(" ·-")
+            if len(text) >= len(best.get(url, "")):
+                best[url] = text
+    return [(u, t, "", u) for u, t in best.items()]
+
+
 def feed_items(site):
     """RSS·Atom 피드 → [(링크, 제목, 날짜, 링크)]. title_rx가 있으면 제목이 맞는 글만(엔비디아 기술 블로그는 소프트웨어 글이 대부분)"""
     raw = common.http_get(site["feed"], timeout=25).decode("utf-8", "ignore")
@@ -145,6 +163,10 @@ def poll(env=None, now=None):
                     if not _robots_ok(lst["url"]):
                         raise PermissionError("robots")
                     found += [(f"{lst.get('section', '')}:{i}", t, d, u, lst.get("kind", "제품 문서")) for i, t, d, u in list_items(s, lst)]
+            elif s.get("mode") == "links":
+                if not all(_robots_ok(pg) for pg in s["pages"]):
+                    raise PermissionError("robots")
+                found = [(u, t, d, v, s.get("kind", "제품 페이지")) for u, t, d, v in link_items(s)]
             elif s.get("mode") == "feed":
                 if not _robots_ok(s["feed"]):
                     raise PermissionError("robots")
@@ -167,11 +189,14 @@ def poll(env=None, now=None):
                         try:
                             raw = common.http_get(url, timeout=25)
                             snippet = text_of(raw, marker=s.get("body_marker"))
-                            if s.get("mode") == "sitemap" or not s.get("mode"):   # 사이트맵은 제목이 주소 끝 단어라 페이지 제목으로 바꾼다
+                            if s.get("mode") == "sitemap" or not s.get("mode") or (s.get("mode") == "links" and len(title) < 4):   # 주소 끝 단어·빈 링크 글자면 페이지 제목으로
                                 title = page_title(raw) or title
                         except Exception:
                             pass
                     items.append(_item(s, kind, uid, title, date, url, snippet))
+                    # 낸 기록 — 시험·수동 실행으로 inbox에 안 들어간 건도 나중에 찾을 수 있게(2026-12-16: 기준선 점검 중 AMD 1건을 놓침)
+                    st.setdefault("log", []).append({"site": s["id"], "key": uid, "title": title, "url": url, "at": common.iso(common.now_kst())})
+                    st["log"] = st["log"][-300:]
             st["seen"][s["id"]] = sorted(set(prev or []) | set(keys))[-8000:]
         except Exception as exc:
             errors.append(f"{s['id']}: {type(exc).__name__}")

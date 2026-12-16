@@ -65,6 +65,17 @@ class TFeedNested(unittest.TestCase):
             self.assertEqual(pd.locs("https://b.com/sitemap.xml"), ["https://b.com/blog/x", "https://b.com/blog/x"])
 
 
+class TLinks(unittest.TestCase):
+    def test_link_items_longest_text(self):
+        page = b"""<a href="?module=Html&amp;action=SiteProduct&amp;sSubNo=2&amp;sNo=6">TC BONDER 4.5 GRIFFIN</a>
+        <a href="?module=Html&amp;action=SiteProduct&amp;sSubNo=2&amp;sNo=6"><img/></a><a href="/company/">Company</a>"""
+        with mock.patch.object(pd.common, "http_get", return_value=page):
+            rows = pd.link_items({"pages": ["https://www.hanmisemi.com"], "link_rx": r"action=SiteProduct&sSubNo=\d+&sNo=\d+"})
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0][1], "TC BONDER 4.5 GRIFFIN")
+        self.assertTrue(rows[0][0].startswith("https://www.hanmisemi.com"))
+
+
 class TPoll(unittest.TestCase):
     def run_poll(self, state, list_html):
         saved = {}

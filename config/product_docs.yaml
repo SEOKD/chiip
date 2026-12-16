@@ -148,8 +148,68 @@ sites:
     path: '/elect/ko/'
     kind: 제품 페이지
 
-# 넣지 못한 곳(2026-12-16 점검) — 목록 페이지(list) 방식 수작업이 필요하거나 막힘:
-#   사이트맵 없음·못 읽음: LG이노텍·원익IPS·주성·이오테크닉스·ISC·리노공업·심텍·이수페타시스·한미반도체(index.php 목록)·SK하이닉스 제품 사이트·
-#     TSMC·Applied Materials·Lam Research·Nanya·TTM·ACM Research·SanDisk·TOWA·CECO
+  # ===== 2026-12-16 목록·메뉴 링크 방식(mode: links, 마스터 지시 "붙여라") — 사이트맵이 없는 곳. 메뉴에 새 제품 링크가 생기면 새 제품 공개 =====
+  - id: co-hanmisemi
+    name: 한미반도체
+    language: ko
+    mode: links
+    pages: ["https://www.hanmisemi.com"]
+    link_rx: 'action=SiteProduct&sSubNo=\d+&sNo=\d+|/product/sub_view\d+'
+    kind: 제품 라인업
+
+  - id: co-leeno
+    name: 리노공업
+    mode: links
+    pages: ["https://www.leeno.com"]
+    link_rx: 'leeno\.com/products/[^/]+/'
+    kind: 제품 라인업
+
+  - id: co-isc
+    name: ISC
+    mode: links
+    pages: ["https://www.isc21.kr/product/test-socket/iSC"]
+    link_rx: 'isc21\.kr/product/'
+    kind: 제품 라인업
+
+  - id: co-lginnotek
+    name: LG이노텍
+    language: ko
+    mode: links
+    pages: ["https://www.lginnotek.com/main/main.do"]
+    link_rx: 'lginnotek\.com/product/'
+    kind: 제품 라인업
+
+  - id: co-tsmc
+    name: TSMC
+    mode: links
+    pages: ["https://www.tsmc.com/english"]
+    link_rx: 'tsmc\.com/english/dedicatedFoundry/(technology|services)/'
+    kind: 기술·서비스 페이지
+
+  - id: tw-2408
+    name: 난야테크놀로지
+    mode: links
+    pages: ["https://www.nanya.com/en"]
+    link_rx: 'nanya\.com/en/Product/'
+    kind: 제품 라인업
+
+  - id: co-ttm
+    name: TTM Technologies
+    mode: links
+    pages: ["https://www.ttm.com/en/blog"]
+    link_rx: 'ttm\.com/en/blog/[^/?]+'
+    kind: 기술 블로그
+
+  - id: jp-towa
+    name: TOWA
+    language: ja
+    mode: links
+    pages: ["https://www.towajapan.co.jp/jp/products/", "https://www.towajapan.co.jp/jp/news/?genre=info"]
+    link_rx: 'towajapan\.co\.jp/jp/(products/[^/]+/|news/info_\w+/)'
+    kind: 제품·소식
+
+# 넣지 못한 곳(2026-12-16 점검, "붙여라" 뒤 갱신):
+#   자동 접근 거부(403): Applied Materials·CECO·마벨  |  페이지가 스크립트로만 그려짐(본문 수백 바이트): Lam Research·원익IPS·SK하이닉스 제품 사이트·ACM Research·SanDisk(링크 없음)
+#   인증서 오류(검증을 끄지 않는다): 주성엔지니어링  |  응답 없음: 이수페타시스  |  주소 없음(404): 이오테크닉스  |  robots 전체 차단: 심텍
 #   제품 문서 경로 거의 없음: Cohu(Tignis 블로그뿐)·INNIO(뉴스뿐)·Agility Robotics·Valmont·PSI·Nittobo
 #   제품 회사가 아님(설명서 없음): Oracle·Riot·FTAI·ProPetro·Hallador·Sterling·Primoris·Infinity Natural Resources·Forgent
