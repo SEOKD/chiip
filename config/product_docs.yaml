@@ -49,3 +49,107 @@ sites:
     sitemaps: ["https://www.formfactor.com/sitemap.xml"]
     path: '/blog/|/product/|/applications/'
     kind: 제품·기술 페이지
+
+  # ===== 2026-12-16 확대(마스터 지시 "넓혀라") — scripts/ops/product_docs_probe.py로 robots·사이트맵 점검 후 =====
+  - id: co-nvidia
+    name: NVIDIA 기술 블로그
+    mode: feed
+    feed: "https://developer.nvidia.com/blog/feed/"
+    # 소프트웨어 튜토리얼이 대부분 — 하드웨어·시스템·데이터센터 글만
+    title_rx: 'liquid.cool|co-packaged|photonic|power delivery|800 ?VDC|cooling|rack-scale|\bNVL\d+\b|NVLink|Spectrum-X|Quantum-X|ConnectX|BlueField|\bCPO\b|\bHBM\d?\b|GB\d00|Kyber|DSX POD|MLPerf|SuperPOD'
+    kind: 기술 블로그
+
+  - id: co-broadcom
+    name: Broadcom
+    mode: sitemap
+    sitemaps: ["https://www.broadcom.com/sitemap.xml"]
+    path: '/products/(ethernet-connectivity|fiber-optic-modules-components|pcie-switches-retimers|storage|application-specific|embedded-and-networking|broadband|wireless)[^/]*/|/blog/'
+    skip: '/support/|/company/news/'
+    kind: 제품·기술 페이지
+
+  - id: co-amd
+    name: AMD
+    mode: sitemap
+    sitemaps: ["https://www.amd.com/en.sitemap.xml"]
+    path: '/en/(products/(accelerators|processors/server|networking|adaptive-socs-and-fpgas|system-on-modules)|blogs|resources/(white-papers|technical-articles|product-briefs))/'
+    kind: 제품·기술 페이지
+
+  - id: co-asml
+    name: ASML
+    mode: sitemap
+    sitemaps: ["https://www.asml.com/sitemap.xml"]
+    path: '/en/(products|technology|news/stories)/'
+    kind: 제품·기술 페이지
+
+  - id: co-tel
+    name: Tokyo Electron
+    language: ja
+    mode: sitemap
+    sitemaps: ["https://www.tel.com/sitemap.xml"]
+    path: '/(news/product|blog/all)/'
+    kind: 제품 뉴스·블로그
+
+  - id: co-ibiden
+    name: Ibiden
+    language: ja
+    mode: sitemap
+    sitemaps: ["https://www.ibiden.com/sitemap.xml"]
+    path: '/(product|tech)/'
+    kind: 제품·기술 페이지
+
+  - id: co-coherent
+    name: Coherent
+    mode: sitemap
+    sitemaps: ["https://www.coherent.com/media/sitemap.xml"]
+    path: '/(datacenter-and-communications|datacenter-communications-applications|networking|optics|catalog)/'
+    kind: 제품·기술 페이지
+
+  - id: co-celestica
+    name: Celestica
+    mode: sitemap
+    sitemaps: ["https://www.celestica.com/sitemap.xml"]
+    path: '/blog/'
+    kind: 기술 블로그
+
+  - id: us-simo
+    name: Silicon Motion
+    mode: sitemap
+    sitemaps: ["https://www.siliconmotion.com/sitemap.xml"]
+    path: '/(product|products)/'
+    skip: '/(jp|kr|cht|chs)/'
+    kind: 제품 페이지
+
+  - id: us-mxl
+    name: MaxLinear
+    mode: sitemap
+    sitemaps: ["https://www.maxlinear.com/sitemap.xml"]
+    path: '/(product|products)/'
+    kind: 제품 페이지
+
+  - id: us-aaoi
+    name: Applied Optoelectronics
+    mode: sitemap
+    sitemaps: ["https://ao-inc.com/sitemap.xml"]
+    path: '/products/'
+    kind: 제품 페이지
+
+  - id: co-generac
+    name: Generac 산업용
+    mode: sitemap
+    sitemaps: ["https://www.generac.com/sitemap.xml"]
+    path: '/industrial/(tools-resources|microgrid-solutions|industry-expertise)/'
+    kind: 기술 자료
+
+  - id: co-hdhyundaielec
+    name: HD현대일렉트릭
+    language: ko
+    mode: sitemap
+    sitemaps: ["https://www.hd-hyundaielectric.com/elect/ko/sitemap.xml"]
+    path: '/elect/ko/'
+    kind: 제품 페이지
+
+# 넣지 못한 곳(2026-12-16 점검) — 목록 페이지(list) 방식 수작업이 필요하거나 막힘:
+#   사이트맵 없음·못 읽음: LG이노텍·원익IPS·주성·이오테크닉스·ISC·리노공업·심텍·이수페타시스·한미반도체(index.php 목록)·SK하이닉스 제품 사이트·
+#     TSMC·Applied Materials·Lam Research·Nanya·TTM·ACM Research·SanDisk·TOWA·CECO
+#   제품 문서 경로 거의 없음: Cohu(Tignis 블로그뿐)·INNIO(뉴스뿐)·Agility Robotics·Valmont·PSI·Nittobo
+#   제품 회사가 아님(설명서 없음): Oracle·Riot·FTAI·ProPetro·Hallador·Sterling·Primoris·Infinity Natural Resources·Forgent

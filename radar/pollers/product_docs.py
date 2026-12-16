@@ -61,7 +61,8 @@ def locs(sitemap, depth=1):
     """사이트맵 URL 목록 — 이름공간이 틀린 사이트맵(바이코: w3.org 이름공간)도 읽도록 정규식으로 뽑는다. 색인이면 한 단계 아래까지"""
     raw = common.http_get(sitemap, timeout=30).decode("utf-8", "ignore")
     urls = [html.unescape(u).strip() for u in re.findall(r"<loc>\s*([^<]+?)\s*</loc>", raw)]
-    if re.search(r"<sitemapindex", raw) and depth > 0:
+    nested = urls and sum(u.lower().split("?")[0].endswith(".xml") for u in urls) >= len(urls) * 0.8   # urlset 안에 사이트맵만 나열한 사이트(브로드컴)
+    if (re.search(r"<sitemapindex", raw) or nested) and depth > 0:
         out = []
         for u in urls:
             try:
@@ -87,6 +88,23 @@ def list_items(site, lst):
         title = re.sub(r"\s+", " ", html.unescape(TAG_RE.sub("", g.get("title") or ""))).strip()
         url = site["view"].format(id=g["id"], section=lst.get("section", ""))
         out.append((g["id"], title, (g.get("date") or "").strip(), url))
+    return out
+
+
+def feed_items(site):
+    """RSS·Atom 피드 → [(링크, 제목, 날짜, 링크)]. title_rx가 있으면 제목이 맞는 글만(엔비디아 기술 블로그는 소프트웨어 글이 대부분)"""
+    raw = common.http_get(site["feed"], timeout=25).decode("utf-8", "ignore")
+    rx = re.compile(site["title_rx"], re.I) if site.get("title_rx") else None
+    out = []
+    for blk in re.findall(r"<(?:item|entry)\b.*?</(?:item|entry)>", raw, re.S):
+        t = re.search(r"<title[^>]*>(.*?)</title>", blk, re.S)
+        title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", t.group(1)))).strip() if t else ""
+        lk = re.search(r'<link[^>]*href="([^"]+)"', blk) or re.search(r"<link>\s*([^<]+?)\s*</link>", blk)
+        if not lk or (rx and not rx.search(title)):
+            continue
+        d = re.search(r"<(?:published|updated|pubDate)>([^<]+)<", blk)
+        url = html.unescape(lk.group(1)).strip()
+        out.append((url, title, "", url))
     return out
 
 
@@ -127,6 +145,10 @@ def poll(env=None, now=None):
                     if not _robots_ok(lst["url"]):
                         raise PermissionError("robots")
                     found += [(f"{lst.get('section', '')}:{i}", t, d, u, lst.get("kind", "제품 문서")) for i, t, d, u in list_items(s, lst)]
+            elif s.get("mode") == "feed":
+                if not _robots_ok(s["feed"]):
+                    raise PermissionError("robots")
+                found = [(u, t, d, v, s.get("kind", "기술 문서")) for u, t, d, v in feed_items(s)]
             else:
                 if not all(_robots_ok(sm) for sm in s["sitemaps"]):
                     raise PermissionError("robots")
@@ -145,7 +167,7 @@ def poll(env=None, now=None):
                         try:
                             raw = common.http_get(url, timeout=25)
                             snippet = text_of(raw, marker=s.get("body_marker"))
-                            if s.get("mode") != "list":   # 사이트맵은 제목이 주소 끝 단어라 페이지 제목으로 바꾼다
+                            if s.get("mode") == "sitemap" or not s.get("mode"):   # 사이트맵은 제목이 주소 끝 단어라 페이지 제목으로 바꾼다
                                 title = page_title(raw) or title
                         except Exception:
                             pass

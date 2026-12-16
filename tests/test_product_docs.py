@@ -50,6 +50,21 @@ class TParse(unittest.TestCase):
             self.assertEqual(pd.locs("https://x.com/sitemap.xml"), ["https://x.com/resource-library/white-papers/a"])
 
 
+class TFeedNested(unittest.TestCase):
+    def test_feed_items_filter(self):
+        atom = b"""<feed><entry><title>Manage Liquid-Cooled AI Factories</title><link rel="alternate" href="https://d/blog/a/"/></entry>
+        <entry><title>Speed Up Image Generation</title><link href="https://d/blog/b/"/></entry></feed>"""
+        with mock.patch.object(pd.common, "http_get", return_value=atom):
+            rows = pd.feed_items({"feed": "https://d/feed", "title_rx": "liquid.cool"})
+        self.assertEqual([r[0] for r in rows], ["https://d/blog/a/"])
+
+    def test_locs_urlset_of_sitemaps(self):
+        top = b"<urlset><url><loc>https://b.com/products/sitemap.xml</loc></url><url><loc>https://b.com/blog/sitemap.xml</loc></url></urlset>"
+        child = b"<urlset><url><loc>https://b.com/blog/x</loc></url></urlset>"
+        with mock.patch.object(pd.common, "http_get", side_effect=lambda u, timeout=30: top if u.endswith("/sitemap.xml") and u.count("/") == 3 else child):
+            self.assertEqual(pd.locs("https://b.com/sitemap.xml"), ["https://b.com/blog/x", "https://b.com/blog/x"])
+
+
 class TPoll(unittest.TestCase):
     def run_poll(self, state, list_html):
         saved = {}
