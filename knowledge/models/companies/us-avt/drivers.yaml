@@ -1,0 +1,93 @@
+auto: true
+id: us-avt
+name: Avnet
+ticker: AVT
+unit: B$
+unit_usd: 1000000000.0
+industry: industrial_distribution
+region_mix:
+  US: 0.22
+  EU: 0.26
+  TW: 0.52
+tax: 0.23
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-16'
+  price: 71.89
+  shares: 0.086395
+  net_debt: 4.1868
+  source: 가격 = 12/15 종가(TradingView 실측 일봉). 주식 = 1Q27 10-Q 표지 10/31 82,234,900주. 현금
+    $236.8M·차입 $4,167.9M(장부가) + 리스 $255.7M(10/3 재무상태표)
+rev0: 42.794
+ic0: 9.4708
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.0424
+      end: 0.03
+      decay: 0.7
+    margin:
+      m0: 0.0472
+      target: 0.045
+      year_target: 2
+      lr: 0.04
+      lam: 0.35
+      anchors:
+      - 0.0432
+    s2c: 3.427
+  bull:
+    prob: 0.35
+    growth:
+      start: 0.1302
+      end: 0.034999999999999996
+      decay: 0.75
+    margin:
+      m0: 0.0472
+      target: 0.065
+      year_target: 2
+      lr: 0.04
+      lam: 0.25
+      anchors:
+      - 0.0432
+    s2c: 3.941
+  bear:
+    prob: 0.35
+    growth:
+      start: -0.0759
+      end: 0.024999999999999998
+      decay: 0.6
+    margin:
+      m0: 0.0472
+      target: 0.025
+      year_target: 2
+      lr: 0.04
+      lam: 0.5
+      anchors:
+      - 0.0432
+    s2c: 2.913
+mc:
+  sigma_growth: 0.0515
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2027 42.794
+  growth: 컨센서스 1년차 4.2%
+  margin: 1년차 컨센서스 4.3% 고정 → 목표 4%(2년차, 덮어쓰기) → 장기 수렴 4%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 3.427
+  range: 컨센서스 최저·최고 추정(FY2028) → 1년차 성장 -7.6%~13.0%
+  probs: '근거 계산 {''bear'': 0.35, ''base'': 0.3, ''bull'': 0.35} — 다음 해 매출 성장 분포로 계산
+    — 약세 -1.7% 아래·강세 +8.6% 위 확률. 내부 관점(컨센서스 +4.2%, σ 15.0%: 범위 20.6% ÷ d2(4) × 1.5)
+    70% + 외부 관점(같은 규모 100~500억$ 실제 1년 성장, 중앙값 +3.4%) 30%'
+  overrides: 규칙의 장기 이익률을 유통 사업 구조에 맞춘다 — 조정 영업이익률 1Q27 4.65%, FY26 3.1%, 직전 정점(FY23)
+    약 4.5%(보도자료). 2년차 4.5%(FY28 컨센서스 역산), 장기 4.0%(사이클 평균, 추정)
+  shares: '완전 희석 = 기본 0.0822349(2026-10-31) + 옵션·RSU·워런트·전환 0.0042 — 10-K(6/27 잔량,
+    표지 날짜에 맞춤): 옵션 0.6M주, RSU·PSU 1.4M주. 1Q27 10-Q'
+notes:
+- 자동 생성(build_drivers) 2026-12-16 — 데이터 묶음 2026-12-16
+- '어닝콜 위험: 성장 운전자본 수요로 현금 소진·부채 증가 지속, 레버리지 3배 목표 재지연 가능성'
+- '어닝콜 위험: 이자비용 분기 $92M — EPS에 QoQ -$0.23, 추가 조달 시 비용 상승'
+- '어닝콜 위험: 메모리 가격 효과가 재고·매출에 섞여 있어, 가격 반전 시 재고 평가·매출 역풍(가격 전가 구조라 마진율보다 금액 영향)'
+evidence: []
