@@ -256,6 +256,38 @@ themes:
       - {id: us-lyv, name: Live Nation Entertainment, aliases: ["Live Nation Entertainment", "Live Nation", "Ticketmaster"], market: us, code: "LYV", edge: 6, why: "공연 기획·티켓마스터·공연장 — 관객 수·티켓 단가와 반독점 소송 결과 확인(1차 판정)"}
       - {id: us-tko, name: TKO Group Holdings, aliases: ["TKO Group Holdings", "UFC", "WWE"], market: us, code: "TKO", edge: 7, why: "UFC·WWE IP — 중계권 재계약 단가와 신규 스포츠 사업 확인(1차 판정)"}
       - {id: us-sphr, name: Sphere Entertainment, aliases: ["Sphere Entertainment"], market: us, code: "SPHR", edge: 6, why: "라스베이거스 Sphere 공연장 — 회당 매출·가동률과 추가 공연장 계획 확인(1차 판정)"}
+  # 미국 엔터테인먼트 전반(2026-12-16 마스터 지시 "Live Nation Entertainment, Inc 같은 미국 엔터테인먼트 종목들도 발굴 종목군에 넣어라")
+  # 스트리밍·스튜디오·음악·게임·관람·테마파크·스포츠 구단·베팅. 넷플릭스·디즈니·폭스·IMAX·테이크투·식스플래그·StubHub는 TradingView 테마에 이미 있어 중복 등록하지 않는다.
+  # 제외(2026-12-16 시세 확인 실패): EA(비상장 전환 추정)·MSGS·PSKY — 티커 재확인 후 추가.
+  - id: us_entertainment
+    name: 미국 엔터테인먼트(스트리밍·스튜디오·음악·게임·관람·테마파크·스포츠·베팅)
+    watch: true
+    sector: consumer
+    bottleneck: "구조적 우위 = 복제가 어려운 IP(음원 카탈로그·게임·스포츠 리그·캐릭터)와 공연장·파크 같은 희소 자산 — 가격 인상이 이탈 없이 통하는지가 관건(1차 판정)"
+    driver: "가입자·이용자 × ARPU + 관객·방문객 × 1인당 지출 + 라이선스·중계권 단가"
+    evidence: ["가입자·이용자 수와 ARPU", "관객·방문객 수와 1인당 지출", "중계권·라이선스 재계약 단가", "콘텐츠 비용 대비 매출"]
+    candidates:
+      - {id: us-wbd, name: Warner Bros. Discovery, aliases: ["Warner Bros. Discovery", "Warner Bros"], market: us, code: "WBD", edge: 5, why: "스튜디오·HBO Max·케이블 — 매각·분할 진행 상황과 스트리밍 이익 확인(1차 판정)"}
+      - {id: us-roku, name: Roku, aliases: ["Roku, Inc.", "Roku"], market: us, code: "ROKU", edge: 5, why: "TV 운영체제·광고 플랫폼 — 스트리밍 시간과 광고 단가 확인(1차 판정)"}
+      - {id: us-spot, name: Spotify Technology, aliases: ["Spotify Technology", "Spotify"], market: us, code: "SPOT", edge: 6, why: "음원 스트리밍 1위 — 요금 인상 뒤 이탈률·총이익률 확인(1차 판정)"}
+      - {id: us-cmcsa, name: Comcast, aliases: ["Comcast Corporation", "Comcast", "NBCUniversal"], market: us, code: "CMCSA", edge: 4, why: "케이블·NBCU·유니버설 테마파크 — 파크 방문객과 Peacock 손익 확인(1차 판정)"}
+      - {id: us-siri, name: Sirius XM, aliases: ["Sirius XM Holdings", "SiriusXM"], market: us, code: "SIRI", edge: 3, why: "위성 라디오·팟캐스트 — 가입자 감소 속도 확인(1차 판정)"}
+      - {id: us-wmg, name: Warner Music Group, aliases: ["Warner Music Group"], market: us, code: "WMG", edge: 6, why: "음원 카탈로그·퍼블리싱 — 스트리밍 단가 인상 분배 확인(1차 판정)"}
+      - {id: us-rblx, name: Roblox, aliases: ["Roblox Corporation", "Roblox"], market: us, code: "RBLX", edge: 6, why: "이용자 제작 게임 플랫폼 — 일간 이용자·예약 매출(bookings)·안전 규제 확인(1차 판정)"}
+      - {id: us-has, name: Hasbro, aliases: ["Hasbro, Inc.", "Hasbro"], market: us, code: "HAS", edge: 5, why: "완구·디지털 게임(Wizards of the Coast) — 게임 부문 이익 비중 확인(1차 판정)"}
+      - {id: us-mat, name: Mattel, aliases: ["Mattel Inc", "Mattel"], market: us, code: "MAT", edge: 4, why: "완구·IP 영화화 — IP 라이선스 매출 확인(1차 판정)"}
+      - {id: us-llyvk, name: Liberty Live Holdings, aliases: ["Liberty Live Holdings", "Liberty Live"], market: us, code: "LLYVK", edge: 5, why: "라이브네이션 지분 트래킹 — LYV 대비 할인율 확인(1차 판정)"}
+      - {id: us-msge, name: Madison Square Garden Entertainment, aliases: ["Madison Square Garden Entertainment"], market: us, code: "MSGE", edge: 5, why: "MSG 공연장·크리스마스 스펙태큘러 — 공연장 가동률·좌석 단가 확인(1차 판정)"}
+      - {id: us-batrk, name: Atlanta Braves Holdings, aliases: ["Atlanta Braves Holdings", "Atlanta Braves"], market: us, code: "BATRK", edge: 5, why: "MLB 구단·복합 개발 — 지역 중계권 재편과 부동산 매출 확인(1차 판정)"}
+      - {id: us-manu, name: Manchester United, aliases: ["Manchester United PLC", "Manchester United"], market: us, code: "MANU", edge: 4, why: "프리미어리그 구단 — 중계권·유럽 대항전 진출·구장 재건 비용 확인(1차 판정)"}
+      - {id: us-chdn, name: Churchill Downs, aliases: ["Churchill Downs Incorporated", "Churchill Downs"], market: us, code: "CHDN", edge: 5, why: "켄터키 더비·역사 경마 게임기 — 더비 티켓 단가와 HRM 확장 확인(1차 판정)"}
+      - {id: us-dkng, name: DraftKings, aliases: ["DraftKings Inc.", "DraftKings"], market: us, code: "DKNG", edge: 5, why: "스포츠 베팅·아이게이밍 — 주별 합법화와 보유율(hold) 확인(1차 판정)"}
+      - {id: us-prks, name: United Parks & Resorts, aliases: ["United Parks & Resorts", "SeaWorld"], market: us, code: "PRKS", edge: 4, why: "씨월드·부시가든 — 방문객·1인당 지출 확인(1차 판정)"}
+      - {id: us-mtn, name: Vail Resorts, aliases: ["Vail Resorts, Inc.", "Vail Resorts"], market: us, code: "MTN", edge: 4, why: "스키 리조트·시즌권 — 시즌권 판매 수와 단가 확인(1차 판정)"}
+      - {id: us-cnk, name: Cinemark, aliases: ["Cinemark Holdings", "Cinemark"], market: us, code: "CNK", edge: 4, why: "극장 체인 — 박스오피스 회복과 1인당 매점 지출 확인(1차 판정)"}
+      - {id: us-amc, name: AMC Entertainment, aliases: ["AMC Entertainment Holdings", "AMC Theatres"], market: us, code: "AMC", edge: 3, why: "극장 체인 — 부채 만기와 희석 확인(1차 판정)"}
+      - {id: us-luck, name: Lucky Strike Entertainment, aliases: ["Lucky Strike Entertainment", "Bowlero"], market: us, code: "LUCK", edge: 3, why: "볼링·체험 공연장 — 동일점 매출 확인(1차 판정)"}
+      - {id: us-play, name: Dave & Buster's Entertainment, aliases: ["Dave & Buster's Entertainment", "Dave & Buster's"], market: us, code: "PLAY", edge: 3, why: "식음·게임 체험 매장 — 동일점 매출과 리모델 효과 확인(1차 판정)"}
   # >>> tradingview — radar/tv_sync.py가 만든다. 손으로 고치지 않는다(종목은 TradingView에서 고친다)
   - id: "tv_1_us_미분류"
     name: "TradingView 1_US 미분류"
