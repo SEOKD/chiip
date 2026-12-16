@@ -1,0 +1,114 @@
+auto: true
+id: tw-ingentec
+name: 에이블프린트(Ableprint)
+ticker: '7734'
+unit: BTWD
+unit_usd: 30324165.0
+industry: semicap
+region_mix:
+  TW: 0.6
+  ASIA: 0.15
+  US: 0.15
+  EU: 0.1
+tax: 0.21
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-16'
+  price: 1585.0
+  shares: 0.02775
+  net_debt: -5.943
+  source: 가격 = 2026-12-16 TPEx 종가 NT$1,585(공개 시세 일봉). 주식 27,750,000주 = 발행 28,000,000주(액면
+    NT$10 기준) − 자기주식 250,000주(9/30 재무상태표 https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap07_O_ci).
+    액면 NT$2.5 변경(1주 → 4주) 등기는 12/14 완료됐지만 새 주식 거래는 1Q27 목표라 가격·주식·EPS는 모두 분할 전 기준이다.
+    현금 NT$6.335B·총차입 NT$0.392B = 공개 시세 개요(2026-12-16 조회)(최근 분기) — 분기 보고서 주석 미대조
+rev0: 4.383
+ic0: 1.356
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.4
+      end: 0.03
+      decay: 0.55
+    margin:
+      m0: 0.535
+      target: 0.5
+      year_target: 3
+      lr: 0.3
+      lam: 0.4
+      anchors:
+      - 0.52
+    s2c: 1.8
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.56
+      end: 0.034999999999999996
+      decay: 0.6000000000000001
+    margin:
+      m0: 0.535
+      target: 0.52
+      year_target: 3
+      lr: 0.3
+      lam: 0.25
+      anchors:
+      - 0.52
+    s2c: 2.07
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.24
+      end: 0.024999999999999998
+      decay: 0.45000000000000007
+    margin:
+      m0: 0.535
+      target: 0.48
+      year_target: 3
+      lr: 0.3
+      lam: 0.5
+      anchors:
+      - 0.52
+    s2c: 1.53
+mc:
+  sigma_growth: 0.08
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 4.383
+  growth: 컨센서스 1년차 33.7% → 덮어쓰기 1년차 40.0%
+  margin: 1년차 컨센서스 52.0% 고정 → 목표 50%(3년차, 덮어쓰기) → 장기 수렴 30%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 2.496 → 덮어쓰기 1.8
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.3, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +32.0% 아래·강세 +48.0% 위 확률. 내부 관점(컨센서스 +40.0%, σ 15.0%: 추정 범위 없음 — 5% + 0.25
+    × |성장률|) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  overrides: '1년차 매출 성장 40%: FY2026 추정 NT$4.38B → FY2027 선행 EPS가 가정하는 NT$5.86B(+34%)와,
+    2027년 캐파 2배·유럽 고객 앞당김(+)을 놓고 1H27에 출하가 몰린 뒤 2H27이 비는 위험(−)을 반영했다. 출발 영업이익률 53.5%
+    = 1~3Q26 54.5%와 4Q 추정의 가중. 3년차 50%는 3·4세대 고가 장비 비중이 늘지만(ASP 2~4배) 경쟁 장비 진입과 증설
+    고정비로 조금 내려간다고 봤다(판단). 장기 수렴 30%는 대만 패키징 장비 동종 영업이익률(15~30%)의 상단 — 독점적 지위가 영구라고
+    두지 않는다. 증분 매출/투하자본 1.8은 TTM 2.5(3.38 ÷ 1.36)보다 낮게 — 증설·신제품 개발에 자본이 더 든다고 봤다'
+  shares: 완전 희석 = 기본 0.02775(2026-09-30) + 옵션·RSU·워런트·전환 0.0000 — 전환사채·워런트 없음 — 9/30
+    총차입 NT$0.39B는 소액이고 전환사채 상장 보도가 없다. 직원 주식보
+notes:
+- 자동 생성(build_drivers) 2026-12-16 — 데이터 묶음 2026-12-16
+- '어닝콜 위험: 장비 매출 인식 시점이 출렁인다 — 2026년 월매출이 NT$0.23B(6월)~0.57B(11월), 8월은 전년보다 −1.3%'
+- '어닝콜 위험: 유럽 고객의 앞당김은 2H27 공백이 될 수 있다'
+- '어닝콜 위험: 배선 인력 부족으로 출하가 밀릴 수 있다'
+evidence:
+- https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap06_O_ci
+- https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap07_O_ci
+- https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap05_O
+- https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O
+- 월매출 이력(공개 시세 2026-12-16 조회) https://tw.stock.yahoo.com/quote/7734.TWO/revenue
+- 분기 EPS 이력(공개 시세 2026-12-16 조회) https://tw.stock.yahoo.com/quote/7734.TWO/eps
+- 업적발표회 보도(自由時報 2026-11-30) https://ec.ltn.com.tw/article/breakingnews/5658630
+- 3Q26 실적 보도(財報狗 2026-11-11) https://statementdog.com/news/18038
+- 2Q26 법인설명회 정리(富果 2026-08-27) https://blog.fugle.tw/post/earnings-call-7734-2026-08-27
+- 액면 분할·지분 투자 보도(財報狗 2026-10) https://statementdog.com/news/17864
+- 증설 보도(優分析·鉅亨網 2026-08-09) https://uanalyze.com.tw/articles/1648053050
+- 2월 실적·제품 세대 보도(工商時報 2026-04-08) https://www.ctee.com.tw/news/20260408700245-430502
+- 제품·EPS 칼럼(經濟日報·萬寶週刊 2026-04-04) https://money.udn.com/money/story/5607/9419589
+- 공개 시세 일봉(2026-12-16)
+- 공개 시세 개요(yfinance, 2026-12-16) — 동종 5곳 배수
