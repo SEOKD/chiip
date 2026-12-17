@@ -211,6 +211,18 @@ def _source_titles(src):
     return {story_ledger.norm_url(s.get("url")): (s.get("title") or "", s.get("entities_matched") or []) for s in d.get("sources") or [] if s.get("url")}
 
 
+def _alert_judgment_urls(src):
+    """같은 회차 원천 중 '속보 판단'(이미 보낸 실시간 알림을 판단하는 원본)의 주소 — 알림 자신과는 겹쳐도 된다"""
+    stamp = src.stem.removesuffix("_feed").removesuffix("_tg")
+    f = Path(__file__).resolve().parent / "pulse" / f"{stamp}.json"
+    try:
+        d = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:
+        return set()
+    import story_ledger
+    return {story_ledger.norm_url(s.get("url")) for s in d.get("sources") or [] if s.get("url") and s.get("source_class") == "속보 판단"}
+
+
 def original_only(x, kind):
     """출처 링크에서 재인용·요약·사본 매체를 뺀다(2026-11-24 마스터 지시 "소식은 오리지널 소스만", radar/source_origin.py).
     남는 링크가 없으면 (None, 뺀 매체). 'read'(본문 확인 주소)는 증빙이라 그대로 둔다 → (건, 뺀 매체)"""
@@ -234,6 +246,7 @@ def dedupe(d, src, now=None):
     import story_ledger
     feed = src.stem.removesuffix("_feed")
     titles = _source_titles(src)
+    judged = _alert_judgment_urls(src)
     keep, drop, rows = {"items": [], "brief": []}, [], []
     for kind in ("items", "brief"):
         for x in d.get(kind) or []:
@@ -246,7 +259,10 @@ def dedupe(d, src, now=None):
             head = x.get("event") or x.get("line") or ""
             texts = [head] + [t for t, _ in src_t]
             name = f"{x.get('name')} {x.get('code') or ''}".strip()
-            m = story_ledger.match(codes, texts, urls, now, skip_feed=feed)
+            # 속보 판단(2026-10-29 "속보는 판단까지")은 그 알림 자신과 겹치는 게 당연하다 — 이전 Pulse와만 대조한다
+            # (2026-12-18 마스터 승인 "적용하라": 알림 장부와 대조하면 12시간 뒤에야 판단이 나갔다)
+            alert_judgment = bool(judged & {story_ledger.norm_url(u) for u in urls})
+            m = story_ledger.match(codes, texts, urls, now, skip_feed=feed, only="pulse" if alert_judgment else None)
             if m:   # 같은 사건은 한 번만 — 갱신·심층 판단으로도 다시 보내지 않는다(2026-11-24 마스터 지시 "Pulse로 중복된 소식을 전달하지 마라")
                 drop.append((name, f"{m['why']} — {(m.get('at') or '')[11:16]} {'Pulse' if m['ch'] == 'pulse' else '실시간 알림'} '{str(m.get('text') or '')[:40]}'"))
                 continue

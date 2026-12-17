@@ -970,8 +970,13 @@ def run(now=None, peek=False):
     sources.sort(key=lambda x: (-round(x["score"] * 2) / 2, _rank(x), -x["score"]))
     try:   # 이미 보낸 원문(실시간 알림·이전 Pulse)은 모델에 다시 넘기지 않는다(2026-11-22 마스터 지시 "Pulse가 중복된 정보를 여러 번 …", radar/story_ledger.py).
         import story_ledger   # IR 질의응답·실적은 제 장부가 따로 있어 그대로 둔다. 속보 판단(이미 보낸 알림)도 다시 싣지 않는다(2026-11-24 마스터 지시 "Pulse로 중복된 소식을 전달하지 마라")
-        sent_urls = {u for e in story_ledger.recent(now) for u in e.get("urls") or []}
-        sources = [s for s in sources if s.get("source_class") in ("IR 질의응답", "실적") or story_ledger.norm_url(s.get("url")) not in sent_urls]
+        sent = story_ledger.recent(now)
+        sent_urls = {u for e in sent for u in e.get("urls") or []}
+        # 속보 판단은 실시간 알림 자신의 주소라 알림 장부로 거르면 12시간(HOURS) 뒤에야 판단된다 — 이전 Pulse가 이미 판단·발송한 주소만 거른다
+        # (2026-12-18 마스터 승인 "적용하라": 판단은 새 소식이 아니라 해석이므로 11-24 중복 금지와 부딪히지 않는다, TODO_MASTER 속보 판단 지연)
+        pulse_urls = {u for e in sent if e.get("ch") == "pulse" for u in e.get("urls") or []}
+        sources = [s for s in sources if s.get("source_class") in ("IR 질의응답", "실적")
+                   or story_ledger.norm_url(s.get("url")) not in (pulse_urls if s.get("source_class") == "속보 판단" else sent_urls)]
     except Exception as exc:
         errors.append(f"보낸 사건 장부: {type(exc).__name__}")
     try:   # 오리지널 소스만(2026-11-24 마스터 지시 "소식은 오리지널 소스만 가져오도록 하라", radar/source_origin.py) — 재인용·요약·사본 매체 원천은 모델에 넘기지 않는다
