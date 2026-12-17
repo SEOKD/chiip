@@ -1,0 +1,109 @@
+auto: true
+id: us-hsai
+name: Hesai Group
+ticker: HSAI
+unit: B$
+unit_usd: 1000000000.0
+industry: electronics
+region_mix:
+  CN: 0.83
+  US: 0.11
+  EU: 0.06
+tax: 0.15
+horizon: 10
+as_of: '2026-12-17'
+market:
+  date: '2026-12-17'
+  price: 14.38
+  shares: 0.164599
+  net_debt: -0.89966
+  source: 가격 = 12/16 종가. 주식 = 홍콩 월간 보고(11/30) 발행 주식 A형 215,990,888 + B형 1,045,146,800
+    = 1,261,137,688주 ÷ 8 = ADS 환산 157.64M https://www.sec.gov/Archives/edgar/data/1861737/000110465926134559/tm2631289d1_ex99-1.htm
+    · 현금 = 9/30 현금 CN¥3,135.2M + 제한 현금 CN¥13.3M + 단기 투자 CN¥3,858.0M = CN¥7,006.5M
+    · 차입 = 단기 CN¥667.9M + 장기 CN¥247.2M + 운용 리스 비유동 CN¥59.7M = CN¥974.7M(유동 리스는 기타
+    부채에 섞여 미분리) https://www.sec.gov/Archives/edgar/data/1861737/000110465926125142/tm2629463d1_ex99-1.htm
+rev0: 0.557034
+ic0: 0.445844
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.1138
+      end: 0.03
+      decay: 0.9
+    margin:
+      m0: 0.044
+      target: 0.16
+      year_target: 4
+      lr: 0.1042
+      lam: 0.35
+      anchors:
+      - 0.0966
+      - 0.0965
+    s2c: 1.208
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.4589
+      end: 0.034999999999999996
+      decay: 0.9
+    margin:
+      m0: 0.044
+      target: 0.1811
+      year_target: 4
+      lr: 0.1042
+      lam: 0.25
+      anchors:
+      - 0.0966
+      - 0.0965
+    s2c: 1.389
+  bear:
+    prob: 0.4
+    growth:
+      start: -0.0478
+      end: 0.024999999999999998
+      decay: 0.8
+    margin:
+      m0: 0.044
+      target: 0.1389
+      year_target: 4
+      lr: 0.1042
+      lam: 0.5
+      anchors:
+      - 0.0966
+      - 0.0965
+    s2c: 1.027
+mc:
+  sigma_growth: 0.12
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.553305, 0.560763] (3Q26 실적 발표(6-K EX-99.1, 2026-11-10): 4Q26
+    매출 CN¥1,100~1,150M. 콜: 2026 SGI 매출 CN¥200~300M 유지, 2027 SGI 약 $100M·손익분기 목표, 2026
+    연간 매출총이익률 40% 안팎, 2026 영업비용 약 +20% https://www.sec.gov/Archives/edgar/data/1861737/000110465926125142/tm2629463d1_ex99-1.htm)'
+  growth: 컨센서스 1년차 11.4%, 2년차 10.6%
+  margin: 1~2년차 컨센서스 9.7%, 9.7% 고정 → 목표 16%(4년차, 덮어쓰기) → 장기 수렴 10%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.208
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -4.8%~45.9%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.3, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +3.3% 아래·강세 +28.6% 위 확률. 내부 관점(컨센서스 +11.4%, σ 36.9%: 범위 50.7% ÷ d2(4) × 1.5)
+    70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  overrides: 출발 이익률 = TTM GAAP 영업이익률 4.4%($23.6M ÷ $538.5M). 4년차 목표 16% = 3Q26 라이다
+    부문 영업이익률 14.9%(SGI 제외, GAAP)에 SGI 2027 손익분기 목표(회사)를 더한 수준 — 라이다 블렌디드 ASP −25%(3Q
+    YoY)와 완성차 협상력 때문에 그 위로 올리지 않는다
+  shares: '완전 희석 = 기본 0.157642(2026-11-30) + 옵션·RSU·워런트·전환 0.0070 — 홍콩 월간 보고(11/30):
+    2021 계획 미행사 옵션 55,659,664주 ÷ 8 = ADS 6.96M '
+notes:
+- 자동 생성(build_drivers) 2026-12-17 — 데이터 묶음 2026-12-17
+- '어닝콜 위험: 자동차 수요 둔화 — 고객 완성차 판매 목표 하향'
+- '어닝콜 위험: SGI 매출 대부분이 특수관계자(Sharpa, CEO 공동 창업) — 3Q 특수관계 매출 CN¥90.3M'
+- '어닝콜 위험: SGI 영업손실 CN¥82.9M(3Q)'
+evidence:
+- 3Q26 실적 발표(6-K EX-99.1, 2026-11-10) https://www.sec.gov/Archives/edgar/data/1861737/000110465926125142/tm2629463d1_ex99-1.htm
+- FY2025 20-F(2026-04-24) https://www.sec.gov/Archives/edgar/data/1861737/000110465926048025/hsai-20251231x20f.htm
+- 홍콩 월간 주식 보고(11/30, 6-K 2026-12-04) https://www.sec.gov/Archives/edgar/data/1861737/000110465926134559/tm2631289d1_ex99-1.htm
+- 주식 분할·ADS 비율 변경(6-K 2026-07-10) https://www.sec.gov/Archives/edgar/data/1861737/000110465926082432/tm2620203d1_6k.htm
+- 임시 주총 일정 변경(6-K 2026-12-11) https://www.sec.gov/Archives/edgar/data/1861737/000110465926136412/tm2631748d1_ex99-1.htm
+- 3Q26 어닝콜 전문(2026-11-10) · 2Q26 어닝콜 전문(2026-08-18)
+- Form 4(SEC) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001861737&type=4
