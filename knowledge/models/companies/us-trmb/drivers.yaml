@@ -1,0 +1,65 @@
+auto: false
+id: us-trmb
+name: Trimble
+ticker: TRMB
+unit: B$
+unit_usd: 1000000000
+industry: software
+region_mix:
+  US: 0.6
+  EU: 0.4
+tax: 0.18
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-15'
+  price: 51.6
+  shares: 0.2325
+  net_debt: -1.389
+  why: >-
+    순차입 -1.389는 프로포마(자체추론): 차입 1.5335 - 현금 0.2145 - T&L 매각 세후 대금 2.1(2027 상반기 종결 예정) - 지분법 투자 0.6084. datapack 1.319는 매각 전 연결 재무상태표 기준(차입-현금). 매출 rev0 3.38도 T&L 제외 프로포마라 같은 기준으로 맞췄다. 주식 수 = 표지 229.243M + 잠재 3.3M(10-Q)
+  source: >-
+    가격 = 12/15 종가(FMP·Finnhub). 주식 = 10-Q 표지 229.243M(10/30) + 희석 약 0.8M. 순차입(프로포마, 자체추론) =
+    차입 $1.5335B - 현금 $0.2145B - 매각 세후 대금 $2.1B(2027 상반기 종결 예정) - 지분법 투자 $0.6084B.
+    https://www.sec.gov/Archives/edgar/data/864749/000086474926000121/trmb-20261002.htm
+rev0: 3.38
+ic0: 3.9  # 근거 약함: 자기자본 4.976+차입 1.534-현금 0.215-지분법 0.608 = 5.687에서 T&L 장부가를 약 1.8로 추정해 뺐다(미공시)
+scenarios:
+  base:
+    prob: 0.5
+    growth: {start: 0.085, end: 0.04, decay: 0.88}
+    margin: {m0: 0.22, target: 0.26, year_target: 4, lr: 0.2, lam: 0.3, anchors: [0.235, 0.247]}
+    s2c: 2.0
+  bull:
+    prob: 0.2
+    growth: {start: 0.115, end: 0.04, decay: 0.91}
+    margin: {m0: 0.22, target: 0.30, year_target: 4, lr: 0.2, lam: 0.25, anchors: [0.245, 0.265]}
+    s2c: 2.6
+  bear:
+    prob: 0.3
+    growth: {start: 0.045, end: 0.03, decay: 0.82}
+    margin: {m0: 0.22, target: 0.21, year_target: 4, lr: 0.2, lam: 0.5, anchors: [0.22, 0.215]}
+    s2c: 1.4
+mc:
+  sigma_growth: 0.025
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 'FY26 가이던스 중간 $3.925B(11/04) - T&L 후행 12개월 매출 $0.545B(12/15 보도자료). 계속사업 프로포마, 자체추론'
+  growth: '3Q 유기 매출 +7%·ARR +11%. 매각 뒤 건설 비중 상승으로 기본 8.5% 출발(근거 약함)'
+  margin: '3Q GAAP 영업이익률 14.7% + 인수 무형상각 4.5% + 구조조정 2.6% 약 22%(주식보상은 비용으로 남김). 비GAAP 27.2%. 연환산 절감 $85M'
+  s2c: '근거 약함: 인수 포함 소프트웨어 재투자 가정'
+  probs: '실행 때 확률은 근거 계산(scenario_prob — 성장률 폭·같은 규모 기저율)이 정한다. 파일의 prob은 계산 불가 때의 작성자 값'
+notes:
+- 1차 판정(미검증) 2026-12-16 신규 작성 — 12/15 T&L 매각 발표 반영한 계속사업 프로포마. 종결 전이라 매각·자사주는 가정이다
+- 'manual_consensus 컨센서스 미입력. 참고: Fiscal.ai 수록 추정 FY27 매출 $4.15B·EBITDA $1.245B는 T&L 포함 여부 미확인'
+- '자사주 $1.7B는 순현금에서 주식 수로 옮겨갈 뿐이라 따로 넣지 않았다'
+- '내러티브: 태동 — 건설 기술 전업 재평가 vs ARR 둔화·AI 대체 우려'
+- '커뮤니티 관심: 집계 없음'
+- '미국 11월 CPI·PPI는 이 회사 동인에 직접 닿는 품목 없음(맥락 생략)'
+- '점검: 기본 가치/시총 0.86은 증권가 목표가(기대 증거)보다 낮다. 원인은 주식보상 비용 처리·WACC 10.4%·계속가치 RONIC=WACC — 반복 매출 해자(ronic_spread)는 순유지율 근거를 확인하지 않아 주지 않았다'
+evidence:
+- https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/trimbletodivesttlpressrele.htm
+- https://www.sec.gov/Archives/edgar/data/864749/000086474926000119/a2026q3-8kex991.htm
+- https://www.sec.gov/Archives/edgar/data/864749/000086474926000121/trmb-20261002.htm
