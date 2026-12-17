@@ -1,0 +1,60 @@
+auto: false
+id: us-ktos
+name: Kratos Defense
+ticker: KTOS
+unit: B$
+unit_usd: 1000000000
+industry: aerospace_defense
+region_mix:
+  US: 0.75
+  EU: 0.25
+tax: 0.21
+horizon: 10
+as_of: '2026-12-16'
+market:
+  date: '2026-12-15'
+  price: 32.49
+  shares: 0.191
+  net_debt: -1.158
+  source: >-
+    가격 = 12/15 종가(FMP·Finnhub). 주식 = 10-Q 표지 188.27M(10/30) + 희석 약 2.7M(추정). 순차입 = 금융리스 $0.190B + 운용리스
+    $0.056B - 현금 $1.404B(9/27). https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm
+rev0: 1.795
+ic0: 2.293  # 자기자본 3.451 + 리스 0.246 - 현금 1.404. 영업권 0.854·무형 0.233 포함
+scenarios:
+  base:
+    prob: 0.45
+    growth: {start: 0.2, end: 0.04, decay: 0.88}
+    margin: {m0: 0.034, target: 0.095, year_target: 4, lr: 0.2, lam: 0.3, anchors: [0.047, 0.063]}
+    s2c: 1.8
+  bull:
+    prob: 0.25
+    growth: {start: 0.25, end: 0.045, decay: 0.91}
+    margin: {m0: 0.034, target: 0.13, year_target: 4, lr: 0.2, lam: 0.25, anchors: [0.055, 0.085]}
+    s2c: 2.2
+  bear:
+    prob: 0.3
+    growth: {start: 0.12, end: 0.03, decay: 0.82}
+    margin: {m0: 0.034, target: 0.065, year_target: 4, lr: 0.2, lam: 0.5, anchors: [0.04, 0.05]}
+    s2c: 1.2
+mc:
+  sigma_growth: 0.045
+  sigma_margin: 0.018
+  sigma_s2c: 0.25
+  sigma_wacc: 0.006
+provenance:
+  rev0: 'FY26 가이던스 $1.78~1.81B 중간(11/05 보도자료)'
+  growth: '2027 초기 전망 $2.1~2.2B(+18~22%, 회사). 유기 성장 3Q 23.2%, 잔고 $2.650B'
+  margin: 'FY26 조정 EBITDA $178M - 감가 $50M - 주식보상 $67M = 약 3.4%(인수상각 제외). FY27 EBITDA $230~240M에서 4.7% 안팎(자체추론). 9~13% 목표는 방산 업종 마진 가정, 근거 약함'
+  s2c: '근거 약함: 선투자(FY26 4Q capex $100~110M)·미청구채권 증가를 감안'
+  probs: '실행 때 확률은 근거 계산(scenario_prob — 성장률 폭·같은 규모 기저율)이 정한다. 파일의 prob은 계산 불가 때의 작성자 값'
+notes:
+- 1차 판정(미검증) 2026-12-16 신규 작성 — 3Q26 10-Q·11/05 가이던스 기준
+- 'manual_consensus 컨센서스 미입력. 참고: Fiscal.ai 수록 추정 FY27 매출 $2.15B·EBITDA $0.235B(회사 전망 중간과 같은 수준), FY28 $2.59B — 기본 2년차 성장은 이보다 비슷하거나 낮음'
+- 'Prometheus(RAFAEL 50:50 고체로켓 합작) 양사 합산 최대 $175M 출자 약정 — 별도 가치 미반영'
+- '내러티브: 확산 — 방산 재무장 수혜 vs 지속결의안·현금 소모'
+- '커뮤니티 관심: 집계 없음'
+- '맥락: 거시 지표 중 이 회사 동인에 직접 닿는 PPI·CPI·한국 수출 줄 없음'
+evidence:
+- https://www.sec.gov/Archives/edgar/data/1069258/000106925826000085/ktos202609278kexhibit991.htm
+- https://www.sec.gov/Archives/edgar/data/1069258/000106925826000088/ktos-20260927.htm
