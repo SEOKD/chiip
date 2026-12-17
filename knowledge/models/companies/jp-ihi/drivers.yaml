@@ -1,0 +1,113 @@
+auto: true
+id: jp-ihi
+name: IHI
+ticker: '7013'
+unit: BJPY
+unit_usd: 6165228.0
+industry: aerospace_defense
+region_mix:
+  JP: 0.42
+  US: 0.3
+  EU: 0.1
+  ASIA: 0.18
+tax: 0.3
+horizon: 10
+as_of: '2026-12-17'
+market:
+  date: '2026-12-17'
+  price: 2375.5
+  shares: 1.060904
+  net_debt: 426.289
+  source: 가격 = 12/17 종가 ¥2,375.5(카부요호·Easyconomics 개요 대조). 주식 = 발행 1,082,759,678 −
+    자기주식 21,855,844(2Q 결산단신). 현금 ¥137.0B·사채·차입금 ¥425.8B(유동 ¥196.8B + 비유동 ¥228.9B)
+    = 2Q 결산단신 요약 중간 연결 재무상태표. 리스 부채 ¥137.5B는 leases로 따로 · 차입 = 사채·차입금 ¥425.8B + 리스
+    부채 ¥137.5B = ¥563.3B(원자료 개요와 같은 리스 포함 기준)
+rev0: 1880.0
+ic0: 1174.914
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.05
+      end: 0.04
+      decay: 0.6
+    margin:
+      m0: 0.1436
+      target: 0.13
+      year_target: 6
+      lr: 0.12
+      lam: 0.3
+      anchors:
+      - 0.1252
+    s2c: 1.5
+  bull:
+    prob: 0.35
+    growth:
+      start: 0.07
+      end: 0.025
+      decay: 0.65
+    margin:
+      m0: 0.1436
+      target: 0.15
+      year_target: 6
+      lr: 0.12
+      lam: 0.25
+      anchors:
+      - 0.1252
+    s2c: 1.725
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.03
+      end: 0.015
+      decay: 0.5
+    margin:
+      m0: 0.1436
+      target: 0.11
+      year_target: 6
+      lr: 0.12
+      lam: 0.5
+      anchors:
+      - 0.1252
+    s2c: 1.275
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [1880.0, 1880.0] (https://www.ihi.co.jp/ir/library/statements/_cms_conf01/__icsFiles/afieldfile/2026/11/04/2026-2Q-ks_1.pdf)
+  growth: 컨센서스 1년차 4.1% → 덮어쓰기 1년차 5.0%
+  margin: 1년차 컨센서스 12.5% 고정 → 목표 13%(6년차, 덮어쓰기) → 장기 수렴 12%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.455 → 덮어쓰기 1.5
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.15, ''bull'': 0.4} → 모델 조정 {''bear'':
+    0.4, ''base'': 0.25, ''bull'': 0.35}(계산값(약세 45·기본 15·강세 40)은 다음 해 매출 컨센서스 범위가
+    없어 기본 구간이 ±1%p로 좁게 잘린 결과다. 회사가 FY3/27 가이던스를 두 번 올렸고 수주잔고 ¥1,712.0B가 1년차 매출을 받쳐
+    기본을 +10%p, 약세·강세를 각각 −5%p) — 다음 해 매출 성장 분포로 계산 — 약세 +4.0% 아래·강세 +6.0% 위 확률. 내부
+    관점(컨센서스 +5.0%, σ 6.2%: 추정 범위 없음 — 5% + 0.25 × |성장률|) 70% + 외부 관점(같은 규모 100~500억$
+    실제 1년 성장, 중앙값 +3.4%) 30%'
+  overrides: FY3/27 매출 +14%는 이미 가이던스·컨센서스에 있다. 그 뒤는 회사 장기 목표(매출 CAGR 5%+, FY2025~2035)와
+    씨티 FY3/28 +5.3%를 따라 5%에서 4%로 줄인다. 장기 영업이익률 13%는 회사 3단계 목표 15%+보다 낮게 — 부동산 매각 이익이
+    빠지는 FY3/28 이후 실력 이익률(FY3/27 매각 제외 9.4%)에서 출발해 항공 비중 상승분만 더한 값
+  shares: 완전 희석 = 기본 1.060903834(2026-09-30) + 옵션·RSU·워런트·전환 0.0000 — 2Q 결산단신 — 기본
+    EPS ¥80.17 vs 희석 ¥80.16(차이 0.01%). 신주예약권 잔액 ¥52
+notes:
+- 자동 생성(build_drivers) 2026-12-18 — 데이터 묶음 2026-12-17
+- '어닝콜 위험: 부품 공급 부족으로 민간 엔진 상향을 보수적으로 둔다고 회사가 말했다'
+- '어닝콜 위험: 새 엔진 출하가 늘면 마진이 내려간다(새 엔진 −¥7.0B 감익 요인 유지)'
+- '어닝콜 위험: PW1100G-JM 추가 검사 프로그램 관련 지출(1H −¥15.2B)'
+evidence:
+- '2Q FY3/27 결산단신(2026-11-04): https://www.ihi.co.jp/ir/library/statements/_cms_conf01/__icsFiles/afieldfile/2026/11/04/2026-2Q-KT_1.pdf'
+- '2Q FY3/27 결산 설명자료(2026-11-04): https://www.ihi.co.jp/ir/library/statements/_cms_conf01/__icsFiles/afieldfile/2026/11/04/2026-2Q-ks_1.pdf'
+- '2Q 결산 설명회 질의응답 요지(2026-11-10): https://www.ihi.co.jp/ir/event/statements_meeting/_cms_conf01/__icsFiles/afieldfile/2026/11/10/2026-2Q-QA.pdf'
+- '1Q 결산 설명회 질의응답 요지(2026-08-11): https://www.ihi.co.jp/ir/event/statements_meeting/_cms_conf01/__icsFiles/afieldfile/2026/08/11/QA_j.pdf'
+- '1Q FY3/27 결산단신(2026-08-05): https://www.ihi.co.jp/ir/library/statements/_cms_conf01/__icsFiles/afieldfile/2026/08/05/2027_3_1Q_KT_1.pdf'
+- 'FY3/26 결산단신(정정판): https://www.ihi.co.jp/ir/library/statements/_cms_conf01/__icsFiles/afieldfile/2026/05/25/FY2025_KT_c.pdf'
+- '3Q FY3/26 결산단신(2026-02-10): https://www.ihi.co.jp/ir/library/statements/_cms_conf01/__icsFiles/afieldfile/2026/02/10/2026-3Q-KT_1.pdf'
+- '중장기 방향(2026-05-08): https://www.ihi.co.jp/ir/library/management_plan/_cms_conf01/__icsFiles/afieldfile/2026/05/08/FY2026-management_1.pdf'
+- '품질 관리 시스템 인증 일시 정지(2026-12-16): https://www.ihi.co.jp/all_news/2026/aeroengine_space_defense/1202307_13805.html'
+- '고정자산 양도·양도 이익(2026-11-20): https://www.ihi.co.jp/ir/news/2026/__icsFiles/afieldfile/2026/11/20/notice_261120_1.pdf'
+- '주요 주주 이동(2026-12-03): https://www.ihi.co.jp/ir/news/2026/__icsFiles/afieldfile/2026/12/03/notice_261203_1.pdf'
+- '컨센서스·목표가(카부요호, 2026-12-17): https://kabuyoho.jp/reportAnalyst?bcode=7013 · https://kabuyoho.jp/reportTarget?bcode=7013'
+- '시세(TradingView): https://www.tradingview.com/symbols/TSE-7013/'
