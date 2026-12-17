@@ -1,0 +1,108 @@
+auto: true
+id: us-roc
+name: Rank One Computing
+ticker: ROC
+unit: B$
+unit_usd: 1000000000.0
+industry: software
+region_mix:
+  US: 1.0
+tax: 0.21
+horizon: 10
+as_of: '2026-12-17'
+market:
+  date: '2026-12-17'
+  price: 3.28
+  shares: 0.030063
+  net_debt: -0.007473
+  source: 가격 = 2026-12-16 종가 $3.28(일봉, 실제 고가·저가). 주식 수 = 3Q26 10-Q 재무상태표 발행 주식 19,560,771주(9/30).
+    현금 $7.47M, 차입 0(신용한도 $2.5M 미사용) https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm
+rev0: 0.02127
+ic0: 0.013127
+scenarios:
+  base:
+    prob: 0.1
+    growth:
+      start: 0.2078
+      end: 0.035
+      decay: 0.394
+    margin:
+      m0: -0.2
+      target: 0.1
+      year_target: 4
+      lr: 0.2
+      lam: 0.35
+      anchors:
+      - -0.288
+      - -0.29
+    s2c: 1.458
+  bull:
+    prob: 0.4
+    growth:
+      start: 0.2909
+      end: 0.04
+      decay: 0.444
+    margin:
+      m0: -0.2
+      target: 0.132
+      year_target: 4
+      lr: 0.2
+      lam: 0.25
+      anchors:
+      - -0.288
+      - -0.29
+    s2c: 1.677
+  bear:
+    prob: 0.5
+    growth:
+      start: 0.1247
+      end: 0.030000000000000002
+      decay: 0.3
+    margin:
+      m0: -0.2
+      target: 0.068
+      year_target: 4
+      lr: 0.2
+      lam: 0.5
+      anchors:
+      - -0.288
+      - -0.29
+    s2c: 1.239
+mc:
+  sigma_growth: 0.0416
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 0.02127
+  growth: 컨센서스 1년차 20.8%, 2년차 10.3%
+  margin: 1~2년차 컨센서스 -28.8%, -29.0% 고정 → 목표 10%(4년차, 덮어쓰기) → 장기 수렴 20%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.458
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.1, ''bull'': 0.4} — 다음 해 매출 성장 분포로 계산
+    — 약세 +16.6% 아래·강세 +24.9% 위 확률. 내부 관점(컨센서스 +20.8%, σ 22.1%: 범위 16.6% ÷ d2(2) ×
+    1.5) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  overrides: 규칙이 Fiscal 모델 추정(FY2027 이익률 −29%)을 장기 −24%로 이어 붙여 소프트웨어 사업을 잘못 그린다. 매출총이익률
+    90%(2개 분기)·3Q 영업이익률 +7.5%(10-Q), 흑자 동종 Mitek 17%·Intellicheck 12.5%(LTM), 거리 컨센서스
+    FY2027 4Q EPS +$0.01을 근거로 1년차 −20% → 4년차 +10% → 장기 20%로 둔다(추정). 인력 증원·Evidence
+    서비스 비중 때문에 목표를 동종 흑자 중앙보다 낮게 잡았다
+  shares: '완전 희석 = 기본 0.019560771(2026-09-30) + 옵션·RSU·워런트·전환 0.0105 — 3Q26 10-Q:
+    옵션 9,656,082주(평균 행사가 $2.28, 행사 가능 6,254,372주) · R'
+notes:
+- 자동 생성(build_drivers) 2026-12-17 — 데이터 묶음 2026-12-17
+- '어닝콜 위험: 정부 조달 시기(연속 결의·예산 통과)'
+- '어닝콜 위험: ROC Evidence 초기 서비스 비중 → 이익률 하락'
+- '어닝콜 위험: 고객 2곳이 3Q 매출의 50%'
+evidence:
+- 3Q26 10-Q(2026-11-13) https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm
+- 3Q26 실적 보도자료(8-K EX-99.1, Item 2.02, 2026-11-12) https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm
+- 3Q26 실적 콜(2026-11-12) — 회사 IR 녹취
+- DOJ EOUSA 계약 8-K(Item 1.01, 2026-09-30) https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm
+- CFO 사임 8-K(Item 5.02, 2026-11-18) https://www.sec.gov/Archives/edgar/data/2077709/000121390026121637/ea0312699-8k_rank.htm
+- CFO 퇴직 합의 8-K(Item 1.01, 2026-12-09) https://www.sec.gov/Archives/edgar/data/2077709/000121390026128060/ea0314986-8k_rank.htm
+- 경영진 자발적 보호예수 연장 8-K(2026-08-19) https://www.sec.gov/Archives/edgar/data/2077709/000121390026091418/ea0302662-8k_rank.htm
+- Anil Jain 이사 선임 8-K(2026-10-06) https://www.sec.gov/Archives/edgar/data/2077709/000121390026107208/ea0307850-8k_rank.htm
+- ZTC 인수 8-K(Item 2.01, 2026-09-02) https://www.sec.gov/Archives/edgar/data/2077709/000121390026096446/ea0304344-8k_rankone.htm
+- FY2025 10-K(2026-03-31) https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm
+- Fiscal.ai 재무·추정·동종 배수 https://fiscal.ai/company/NasdaqCM-ROC
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com

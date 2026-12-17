@@ -1,0 +1,2762 @@
+{
+ "id": "us-roc",
+ "name": "Rank One Computing",
+ "ticker": "ROC",
+ "as_of": "2026-12-17",
+ "unit": "B$",
+ "industry": "software",
+ "industry_why": "생체인식(얼굴·지문·홍채)·영상 AI 소프트웨어 라이선스와 정부 R&D 계약 — 소프트웨어 업종",
+ "region_mix": {
+  "US": 0.94,
+  "other": 0.06
+ },
+ "region_why": "3Q26 매출 중 미국 $7.55M(94.3%)·해외 $0.46M(5.7%)(10-Q 지역별 매출). 해외는 중동 등 파이프라인(10-K)",
+ "tax": 0.21,
+ "multiples_now": {
+  "pe_fwd": null,
+  "ev_ebitda_fwd": null,
+  "pe_fwd2": null,
+  "ev_ebitda_fwd2": null,
+  "pe_fwd3": null,
+  "ev_ebitda_fwd3": null,
+  "ev_sales": 3.02,
+  "ev_sales_fwd": 2.32
+ },
+ "forward": {
+  "as_of": "2026-12-16",
+  "ntm": {
+   "eps": -0.3599285,
+   "ebitda": -6787987,
+   "ebit": -8125177,
+   "revenue": 24949647,
+   "rev_ttm": 19133637
+  },
+  "horizons": {
+   "2": {
+    "eps": -0.3992046,
+    "ebitda": -7461496,
+    "ext": 0
+   },
+   "3": {
+    "eps": null,
+    "ebitda": null,
+    "ext": 0
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": null,
+   "ev_ebitda_fwd": null
+  },
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "ev_sales": []
+ },
+ "quarters_hist": {
+  "source": "Fiscal.ai company_financials_standardized",
+  "key": "NASDAQ_ROC",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2024-12-31",
+    "rev": 2642924,
+    "cogs": 278914,
+    "gp": 2364010,
+    "sga": 1222970,
+    "rd": 1054581,
+    "da": null,
+    "other": null,
+    "op": 86459
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 3173522,
+    "cogs": 659738,
+    "gp": 2513784,
+    "sga": 1976717,
+    "rd": 1554246,
+    "da": null,
+    "other": null,
+    "op": -1017179
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 4968922,
+    "cogs": 974427,
+    "gp": 3994495,
+    "sga": 1821576,
+    "rd": 1349326,
+    "da": null,
+    "other": null,
+    "op": 823593
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 5349990,
+    "cogs": 1143475,
+    "gp": 4206515,
+    "sga": 2363822,
+    "rd": 1907815,
+    "da": null,
+    "other": null,
+    "op": -65122
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 3487245,
+    "cogs": 1090658,
+    "gp": 2396587,
+    "sga": 2176701,
+    "rd": 1960227,
+    "da": null,
+    "other": null,
+    "op": -1740341
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 2548642,
+    "cogs": 542994,
+    "gp": 2005648,
+    "sga": 2933221,
+    "rd": 2087767,
+    "da": null,
+    "other": null,
+    "op": -3015340
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 5092982,
+    "cogs": 526273,
+    "gp": 4566709,
+    "sga": 3272434,
+    "rd": 2069768,
+    "da": null,
+    "other": null,
+    "op": -775493
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 8004768,
+    "cogs": 814755,
+    "gp": 7190013,
+    "sga": 3914393,
+    "rd": 2677311,
+    "da": null,
+    "other": null,
+    "op": 598309
+   }
+  ]
+ },
+ "consensus": {
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 3.487,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-03-31"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": -0.118,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-03-31"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 2.549,
+    "est": 5.9,
+    "est_src": "yfinance",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-05-14"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": -0.18,
+    "est": -0.05,
+    "est_src": "yfinance",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-05-14"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 5.093,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-08-13"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": -0.04,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-08-13"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 8.005,
+    "est": 5.5,
+    "est_src": "yfinance",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-11-12"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.03,
+    "est": -0.07,
+    "est_src": "yfinance",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-11-12"
+   }
+  ],
+  "ratings": {
+   "strong_buy": 0,
+   "buy": 2,
+   "hold": 0,
+   "sell": 0,
+   "strong_sell": 0,
+   "as_of": "2026-12-17",
+   "source": "yfinance",
+   "target_mean": 7.25,
+   "target_high": 8,
+   "target_low": 6.5
+  },
+  "rev": {
+   "FY2026": 0.02127,
+   "FY2027": 0.02569,
+   "FY2028": 0.02834
+  },
+  "rev_low": {
+   "FY2026": 0.02127,
+   "FY2027": 0.02569,
+   "FY2028": 0.02834
+  },
+  "rev_high": {
+   "FY2026": 0.0222,
+   "FY2027": 0.02745,
+   "FY2028": 0.03
+  },
+  "eps": {
+   "FY2026": -0.272,
+   "FY2027": -0.369,
+   "FY2028": -0.408
+  },
+  "eps_low": {
+   "FY2026": -0.272,
+   "FY2027": -0.369
+  },
+  "eps_high": {
+   "FY2026": -0.24,
+   "FY2027": -0.17
+  },
+  "ebit_margin": {
+   "FY2026": -0.226,
+   "FY2027": -0.288,
+   "FY2028": -0.29
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "n_analysts": 2,
+  "quarters_est": {
+   "2026-12-31": 0.005625,
+   "2027-03-31": 0.005236,
+   "2027-06-30": 0.006429,
+   "2027-09-30": 0.00766
+  },
+  "eps_quarters_est": {
+   "2026-12-31": -0.082,
+   "2027-03-31": -0.075,
+   "2027-06-30": -0.092,
+   "2027-09-30": -0.11
+  },
+  "quarters_note": "분기 추정 = Fiscal.ai 모델(신뢰 낮음, 2026-12-09). 2순위 거리 컨센서스(2명): 4Q26 매출 $6.55M·EPS −$0.05, FY2027 분기 매출 $5.75M·$5.80M·$7.55M·$8.35M(합 $27.45M), EPS −0.08·−0.08·−0.02·+0.01(합 −$0.17)",
+  "ebit_margin_note": "선행 EBIT 이익률 = Fiscal.ai EPS 추정 × 약 2,000만 주 ÷ 매출(계산, 추정). FY2026 9M 영업손실 −$3.19M + 4Q 추정 −$1.6M ≈ −$4.8M ÷ $21.27M = −22.6%. 거리 컨센서스 기준 FY2027은 약 −12%로 덜 나쁘다",
+  "source": "Fiscal.ai 자체 추정(model, 2026-12-09) 1순위 · 2순위 Zacks·yfinance(애널리스트 2명) — 두 값이 달라 상·하단으로 적는다",
+  "revisions_90d": {},
+  "price_window": {
+   "from": 3.49,
+   "to": 3.28,
+   "note": "3Q 발표일(11/12) 종가 $3.49 → 12/16 $3.28(일봉)"
+  }
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "2077709",
+  "as_of": "2026-12-17",
+  "annual": {
+   "form": "10-K",
+   "date": "2026-03-31",
+   "url": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm"
+  },
+  "form4_12m": {
+   "filings": 20,
+   "read": 20,
+   "buy_n": 1,
+   "buy_usd": 17435,
+   "sell_n": 1,
+   "sell_usd": 4104000,
+   "sell_planned_n": 0
+  }
+ },
+ "profile": {
+  "price": 3.28,
+  "shares_basic": 0.019560771,
+  "shares_date": "2026-09-30",
+  "cash": 0.007473,
+  "debt": 0.0,
+  "customer_deposits": 0.0,
+  "div_yield": 0.0,
+  "source": "가격 = 2026-12-16 종가 $3.28(일봉, 실제 고가·저가). 주식 수 = 3Q26 10-Q 재무상태표 발행 주식 19,560,771주(9/30). 현금 $7.47M, 차입 0(신용한도 $2.5M 미사용) https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+ },
+ "dilution": {
+  "potential_total": 0.010501788,
+  "options": 0.009656082,
+  "rsu": 0.00029078,
+  "warrants": 0.000284093,
+  "restricted": 0.000270833,
+  "converts_shares": 0.0,
+  "date": "2026-09-30",
+  "option_strike_avg": 2.28,
+  "warrant_strike": 7.5,
+  "source": "3Q26 10-Q: 옵션 9,656,082주(평균 행사가 $2.28, 행사 가능 6,254,372주) · RSU 290,780 · 주간사 워런트 284,093주(행사가 $7.50) · ZTC 인수 제한주 270,833주. 3Q 희석 가중평균 22,881,629주(옵션·워런트 효과 3,718,365주) https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+ },
+ "leases": {
+  "liab": 0.000992,
+  "rate": null,
+  "in_debt": false,
+  "source": "운영 리스 부채 유동 $312K + 비유동 $679K(10-Q 9/30) — 할인율 미대조"
+ },
+ "financials": {
+  "rev_ttm": 0.019134,
+  "ebit_ttm": -0.004933,
+  "invested_capital": 0.013127,
+  "capex_ttm": 0.0035,
+  "da_ttm": 0.00079,
+  "sbc_ttm": 0.0009,
+  "rev_growth_ttm": 0.186,
+  "rnd_ttm": 0.008795,
+  "acq_ttm": 9.1e-05,
+  "basis": "GAAP",
+  "note": "TTM = 4Q25~3Q26. 매출 $3.487M+$2.549M+$5.093M+$8.005M = $19.134M, 영업이익 −$1.740M−$3.015M−$0.775M+$0.598M = −$4.933M. 전년 같은 기간 매출 $16.98M(1Q~4Q25 합은 $16.98M — 4Q24~3Q25 $16.13M 대비 +18.6%; rev_growth_ttm은 4Q24~3Q25 대비 = 19.134/16.135−1 ≈ 18.6%). 투하자본 = 자본 $19.608M + 리스 $0.992M − 현금 $7.473M = $13.127M. CAPEX = 9M26 유형자산 $1.572M + 소프트웨어 자본화 $1.654M + 4Q25 추정 약 $0.27M(추정). 감가상각 TTM = 분기 현금흐름표 합 $0.79M. 주식보상 TTM 약 $0.9M(9M 옵션 비용 $0.684M + 4Q25·RSU 추정 — 추정). 연구개발 TTM $8.795M. 인수 지출 = ZTC 현금(순) $0.091M"
+ },
+ "raw": {
+  "retrieved_at": "2026-12-17T23:35:00+09:00",
+  "shares_cover_implied": 0.019592457,
+  "fiscal_profile": {
+   "price": 3.28,
+   "market_cap": 0.064263,
+   "total_cash": 0.007473,
+   "total_debt": 0.0,
+   "balance_date": "2026-09-30",
+   "source": "Fiscal.ai calculated_market_cap $64.26M(주식 19.59M주 기준), 재무상태표 2026-09-30 https://fiscal.ai/company/NasdaqCM-ROC"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025Q4": 0.003487,
+    "2026Q1": 0.002549,
+    "2026Q2": 0.005093,
+    "2026Q3": 0.008005
+   },
+   "op_income": {
+    "2025Q4": -0.00174,
+    "2026Q1": -0.003015,
+    "2026Q2": -0.000775,
+    "2026Q3": 0.000598
+   }
+  },
+  "balance_2026_09_30": {
+   "cash": 0.007473,
+   "ar": 0.011098,
+   "debt_current": 0.0,
+   "debt_lt": 0.0,
+   "lease_current": 0.000312,
+   "lease_lt": 0.000679,
+   "equity": 0.019608,
+   "deferred_revenue": 0.001848,
+   "goodwill": 0.000115,
+   "intangibles": 0.000689,
+   "capitalized_software": 0.00215,
+   "ppe": 0.001664,
+   "restricted_cash": 0.0,
+   "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+  },
+  "sec_10q_2026_09_30": {
+   "url": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+   "rpo": 0.001825,
+   "rpo_12m_share": 0.46,
+   "rpo_24m_share": 0.8,
+   "loc_limit": 0.0025,
+   "loc_drawn": 0.0,
+   "ipo_net": 0.021482,
+   "ipo_shares": 0.004058477,
+   "ipo_price": 6.0,
+   "ipo_date": "2026-02-23",
+   "uninsured_cash": 0.0072,
+   "rev_by_product_q3": {
+    "ROC SDK": 2.611483,
+    "ROC Watch": 0.792386,
+    "ROC ABIS": 2.159725,
+    "ROC Enroll": 0.05892,
+    "ROC Evidence": 0.06281,
+    "R&D Contracts": 2.153588,
+    "Service Contracts": 0.165856
+   },
+   "rev_by_product_q3_prev": {
+    "ROC SDK": 1.721238,
+    "ROC Watch": 2.521647,
+    "ROC ABIS": 0.286556,
+    "ROC Enroll": 0.038113,
+    "ROC Evidence": 0.0,
+    "R&D Contracts": 0.782436,
+    "Service Contracts": 0.0
+   },
+   "rev_us_q3": 7.54629,
+   "rev_intl_q3": 0.458478,
+   "unit_note": "rev_by_product 단위 $M"
+  },
+  "contractual": {
+   "purchase_orders": "공시 없음(소규모 보고 회사 — 계약상 의무 표 생략, 10-Q 확인)",
+   "restricted_cash": 0.0,
+   "lc": "신용한도 $2.5M 미사용",
+   "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+  },
+  "customers_10q": {
+   "customer_a": {
+    "q3_share": 0.23,
+    "9m_share": 0.29,
+    "ar_share": 0.27
+   },
+   "customer_b": {
+    "q3_share": 0.27,
+    "9m_share": 0.14,
+    "ar_share": 0.25
+   },
+   "customer_c_2025": {
+    "q3_2025_share": 0.41,
+    "9m_2025_share": 0.28
+   },
+   "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+  },
+  "gov_contracts": [
+   {
+    "name": "미 법무부 EOUSA 디지털 증거 검토 플랫폼(DERP)",
+    "date": "2026-09-14",
+    "base": 0.007414,
+    "ceiling": 0.0643,
+    "term": "기본 1년(2026-09-22~2027-09-21) + 1년 옵션 7회",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm"
+   },
+   {
+    "name": "연방 ROC ABIS 계약(기관명 미공개)",
+    "date": "2026-08",
+    "base": 0.0025,
+    "ceiling": 0.0051,
+    "term": "5년",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm"
+   }
+  ],
+  "lockup": {
+   "holders_share": 0.54,
+   "until": "2027-02-23",
+   "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026091418/ea0302662-8k_rank.htm"
+  },
+  "cfo_change": {
+   "date": "2026-11-16",
+   "note": "CFO Cody Barnes 개인 사유 사임, COO J. Blake Moore 임시 CFO 겸임 — 12/7 퇴직 합의(12주 급여 $55K)",
+   "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026121637/ea0312699-8k_rank.htm"
+  },
+  "estimates_sales_m": {
+   "2026-03-31": 2.549,
+   "2026-06-30": 5.093,
+   "2026-09-30": 8.005,
+   "2026-12-31": 5.625,
+   "2027-03-31": 5.236,
+   "2027-06-30": 6.429,
+   "2027-09-30": 7.66,
+   "2027-12-31": 6.369
+  }
+ },
+ "basis_rev": "gaap",
+ "sbc_pct_rev": 0.047,
+ "sbc_why": "주식보상 TTM 약 $0.9M ÷ 매출 $19.13M ≈ 4.7%(추정). 회사는 GAAP 실적만 내고 컨센서스도 GAAP EPS라 이익률은 GAAP 기준 — 엔진 SBC 처리 참고용",
+ "main_metric": "eps",
+ "main_metric_why": "회사는 조정 EBITDA를 가이던스로 내지 않고 컨센서스도 GAAP EPS다. 다만 선행 EPS·EBITDA가 모두 적자라 엔진이 EV/매출로 내려간다",
+ "guidance": {
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "source": "회사는 숫자 가이던스를 내지 않는다(3Q26 콜). 정성 가이던스: DOJ 기본분 매출 4Q26부터 3Q27까지 인식, ROC Watch 앵커 계약 1H27 목표, 90% 매출총이익률은 유지되지 않을 수 있음 https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm",
+  "next": {
+   "period": "4Q26",
+   "rev": null,
+   "rev_cons": 6.55,
+   "unit": "$M",
+   "basis": "숫자 가이던스 없음 — 거리 컨센서스 4Q26 매출 $6.55M(Fiscal 모델 $5.62M)"
+  },
+  "history": [
+   {
+    "date": "2026-11-12",
+    "rev": "숫자 가이던스 없음",
+    "eps": "DOJ 매출 4Q26 본격 인식, 3Q27까지 기본분",
+    "source": "3Q26 콜"
+   },
+   {
+    "date": "2026-08-13",
+    "rev": "숫자 가이던스 없음",
+    "eps": "하반기 정부 조달 회복 기대",
+    "source": "2Q26 콜"
+   }
+  ]
+ },
+ "next_event": {
+  "date": "2027-03-31",
+  "tag": "4Q26·FY2026 실적(예상 — 전년 10-K 3/31 제출 기준, 회사 일정 미공지)"
+ },
+ "peers_basis": "ttm",
+ "peers_source": "ttm — Fiscal.ai company_ratios·LTM 손익·재무상태표(2026-09-30), 다음 4개 분기 추정(2026-12-16). 직접 경쟁(생체인식 SDK): Aware·Intellicheck, 영상 AI·보안: Rekor·Evolv, 신원확인 SaaS: Mitek. 정부 AI 분석·공항 생체인식 탑승(veriScan): BigBear.ai. authID(시총 $5M)·Duos(현금 미확인)는 재료 부족으로 뺐다",
+ "peers": [
+  {
+   "ticker": "MITK",
+   "key": "NASDAQ_MITK",
+   "name": "Mitek Systems",
+   "rev": 0.200642,
+   "ebit_margin": 0.174,
+   "mcap": 0.793818,
+   "pb": 3.09,
+   "debt": 0.04875,
+   "cash": 0.11711,
+   "ev_sales": 3.63,
+   "ev_sales_fwd": 3.38,
+   "growth": 0.073
+  },
+  {
+   "ticker": "IDN",
+   "key": "NASDAQ_IDN",
+   "name": "Intellicheck",
+   "rev": 0.023839,
+   "ebit_margin": 0.125,
+   "mcap": 0.031648,
+   "pb": 1.34,
+   "debt": 0.0,
+   "cash": 0.013172,
+   "ev_sales": 0.78,
+   "growth": -0.056
+  },
+  {
+   "ticker": "AWRE",
+   "key": "NASDAQ_AWRE",
+   "name": "Aware",
+   "rev": 0.01572,
+   "ebit_margin": -0.559,
+   "mcap": 0.019805,
+   "pb": 0.99,
+   "debt": 0.0,
+   "cash": 0.015375,
+   "ev_sales": 0.52,
+   "ev_sales_fwd": 0.49,
+   "growth": 0.056
+  },
+  {
+   "ticker": "REKR",
+   "key": "NASDAQ_REKR",
+   "name": "Rekor Systems",
+   "rev": 0.046528,
+   "ebit_margin": -0.386,
+   "mcap": 0.019762,
+   "pb": 0.62,
+   "debt": 0.01508,
+   "cash": 0.005347,
+   "ev_sales": 0.67,
+   "ev_sales_fwd": 0.67,
+   "growth": -0.009
+  },
+  {
+   "ticker": "EVLV",
+   "key": "NASDAQ_EVLV",
+   "name": "Evolv Technologies",
+   "rev": 0.17593,
+   "ebit_margin": -0.235,
+   "mcap": 0.995806,
+   "pb": 9.24,
+   "debt": 0.028811,
+   "cash": 0.066861,
+   "ev_sales": 5.51,
+   "ev_sales_fwd": 4.67,
+   "growth": 0.2
+  },
+  {
+   "ticker": "BBAI",
+   "key": "NYSE_BBAI",
+   "name": "BigBear.ai",
+   "rev": 0.142065,
+   "ebit_margin": -1.642,
+   "mcap": 0.746637,
+   "pb": 1.1,
+   "debt": 0.016685,
+   "cash": 0.287477,
+   "ev_sales": 3.39,
+   "ev_sales_fwd": 2.64,
+   "growth": 0.19
+  }
+ ],
+ "sources": [
+  "3Q26 10-Q(2026-11-13) https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+  "3Q26 실적 보도자료(8-K EX-99.1, Item 2.02, 2026-11-12) https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm",
+  "3Q26 실적 콜(2026-11-12) — 회사 IR 녹취",
+  "DOJ EOUSA 계약 8-K(Item 1.01, 2026-09-30) https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm",
+  "CFO 사임 8-K(Item 5.02, 2026-11-18) https://www.sec.gov/Archives/edgar/data/2077709/000121390026121637/ea0312699-8k_rank.htm",
+  "CFO 퇴직 합의 8-K(Item 1.01, 2026-12-09) https://www.sec.gov/Archives/edgar/data/2077709/000121390026128060/ea0314986-8k_rank.htm",
+  "경영진 자발적 보호예수 연장 8-K(2026-08-19) https://www.sec.gov/Archives/edgar/data/2077709/000121390026091418/ea0302662-8k_rank.htm",
+  "Anil Jain 이사 선임 8-K(2026-10-06) https://www.sec.gov/Archives/edgar/data/2077709/000121390026107208/ea0307850-8k_rank.htm",
+  "ZTC 인수 8-K(Item 2.01, 2026-09-02) https://www.sec.gov/Archives/edgar/data/2077709/000121390026096446/ea0304344-8k_rankone.htm",
+  "FY2025 10-K(2026-03-31) https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm",
+  "Fiscal.ai 재무·추정·동종 배수 https://fiscal.ai/company/NasdaqCM-ROC",
+  "Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+ ],
+ "exchange": "NASDAQ",
+ "call": {
+  "script": {
+   "kind": "전문",
+   "source": "Fiscal.ai company_ir_events_transcript q3-2026",
+   "date": "2026-11-12",
+   "via": "fiscal"
+  },
+  "date": "2026-11-12",
+  "prev_date": "2026-08-13",
+  "tone": "up",
+  "tone_score": 7.5,
+  "tone_delta": 1.5,
+  "guidance_direction": "maintain",
+  "source": "3Q26 어닝콜(2026-11-12) 전문 · 2Q26 어닝콜(2026-08-13) · 10-Q",
+  "kpis": {
+   "rev_q_m": 8.0,
+   "rev_yoy": 0.5,
+   "rev_qoq": 0.57,
+   "gpm_q": 0.9,
+   "product_rev_m": 5.7,
+   "product_share": 0.71,
+   "abis_rev_m": 2.2,
+   "sdk_rev_m": 2.6,
+   "watch_rev_m": 0.79,
+   "rnd_contract_rev_m": 2.2,
+   "net_income_m": 0.6,
+   "eps_q": 0.03,
+   "cash_m": 7.5,
+   "ar_m": 11.1,
+   "doj_base_m": 7.4,
+   "doj_ceiling_m": 64.3
+  },
+  "guidance_changes": [
+   "숫자 가이던스 없음 — DOJ 기본분($7.4M) 매출을 4Q26부터 3Q27까지 인식한다고 처음 밝힘",
+   "'90% 매출총이익률을 기대하지 말라'(ROC Evidence 초기 서비스 비중)"
+  ],
+  "new_topics": [
+   "DOJ 디지털 증거 계약 — 회사 사상 최대(상한 $64.3M/8년)",
+   "연방 ROC ABIS 첫 계약($5.1M 상한, $2.5M 확정)",
+   "IPO 뒤 첫 분기 흑자(순이익 $0.6M)",
+   "ZTC 인수(8/31) — 디지털 포렌식 인력",
+   "첫 SaaS(나이 추정 API) 출시"
+  ],
+  "dropped_topics": [
+   "2Q 콜의 '연방 조달 둔화' 우려가 '조달 가속'으로 바뀜"
+  ],
+  "analyst_focus": [
+   "StoneX — 연방 조달 주기·DOJ·ABIS 교차 판매·현금 소요",
+   "Craig-Hallum — DOJ 수주 경쟁 요인·매출 인식 일정·서비스 비중"
+  ],
+  "qa_focus": [
+   "StoneX — 90% 이익률 지속 여부와 추가 자금 조달 필요성",
+   "Craig-Hallum — DOJ 1년 기본분 $7.4M 중 서비스 비중"
+  ],
+  "answer": "현금 $7.5M·운전자본 $14.8M·미사용 신용한도 $2.5M으로 현 계획은 충분하다고 답했다. 9월 이후 이익률은 Evidence 서비스 비중 때문에 낮아질 수 있다고 했다",
+  "risks": [
+   "정부 조달 시기(연속 결의·예산 통과)",
+   "ROC Evidence 초기 서비스 비중 → 이익률 하락",
+   "고객 2곳이 3Q 매출의 50%",
+   "CFO 사임(11/16)",
+   "경영진 보호예수 만료(2027-02-23)"
+  ],
+  "tone_note": "첫 흑자·사상 최대 계약 2건 = up. 숫자 가이던스는 없고 이익률 하락 예고가 붙었다",
+  "deltas": [
+   {
+    "id": "D1",
+    "kind": "신규",
+    "item": "DOJ EOUSA 디지털 증거 플랫폼 계약(기본 1년 $7.41M, 옵션 7년 포함 상한 $64.3M)",
+    "label": "DOJ 증거 계약",
+    "prior": "없음(2Q 콜: 파이프라인)",
+    "latest": "계약(9/14), 4Q26부터 매출 인식",
+    "driver": "growth_start",
+    "shift": 0.15,
+    "confidence": 1.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm"
+   },
+   {
+    "id": "D2",
+    "kind": "신규",
+    "item": "연방 ROC ABIS 5년 계약($2.5M 확정, 상한 $5.1M) — 3Q ABIS 매출 $2.2M 중 약 $2M",
+    "label": "연방 ABIS 첫 계약",
+    "prior": "없음",
+    "latest": "3Q 인도",
+    "driver": "rev0",
+    "shift": 0.002,
+    "confidence": 1.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm"
+   },
+   {
+    "id": "D3",
+    "kind": "업데이트",
+    "item": "분기 영업이익 −$0.78M(2Q) → +$0.60M(3Q), IPO 뒤 첫 흑자",
+    "label": "첫 분기 흑자",
+    "prior": "−$0.78M",
+    "latest": "+$0.60M",
+    "driver": "margin_m0",
+    "shift": 0.04,
+    "confidence": 1.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   {
+    "id": "D4",
+    "kind": "부정",
+    "item": "ROC Evidence 초기 서비스 비중 → '90% 매출총이익률 지속 기대 말라'",
+    "label": "이익률 하락 예고",
+    "prior": "매출총이익률 90%(2Q)",
+    "latest": "하락 예고(수치 없음)",
+    "driver": "margin_target",
+    "shift": -0.03,
+    "confidence": 0.8,
+    "source": "3Q26 어닝콜(2026-11-12)"
+   },
+   {
+    "id": "D5",
+    "kind": "업데이트",
+    "item": "ROC Watch 매출 $0.25M(2Q) → $0.79M(3Q), 앵커 계약 1H27 목표",
+    "label": "Watch 앵커 목표",
+    "prior": "$0.25M",
+    "latest": "$0.79M · 1H27 앵커 목표",
+    "driver": "growth_end",
+    "shift": 0.01,
+    "confidence": 0.5,
+    "source": "3Q26 어닝콜(2026-11-12)"
+   },
+   {
+    "id": "D6",
+    "kind": "부정",
+    "item": "CFO 사임(11/16), COO 임시 겸임",
+    "label": "CFO 사임",
+    "prior": "CFO Cody Barnes",
+    "latest": "임시 CFO J. Blake Moore",
+    "driver": "wacc",
+    "shift": 0.005,
+    "confidence": 1.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026121637/ea0312699-8k_rank.htm"
+   }
+  ]
+ },
+ "narrative": {
+  "as_of": "2026-12-17",
+  "stage": "태동",
+  "crowding": "낮음",
+  "summary": "'미국산 생체인식·영상 AI가 외국산(IDEMIA·NEC) 정부 시스템을 대체한다'는 이야기다. 2월 공모가 $6에서 시작해 3월 $7.31(종가 고점)까지 올랐다가, 1Q 매출 미스(5월)와 조달 지연으로 $3대로 내려왔다. 3Q에 계약 두 건과 첫 흑자가 나왔지만 주가는 $3.2~3.5에 머문다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "커버리지",
+      "2명(Craig-Hallum·StoneX)"
+     ],
+     [
+      "의견",
+      "Strong Buy 2"
+     ],
+     [
+      "목표주가 평균",
+      "$7.25($6.5~$8)"
+     ],
+     [
+      "FY2027 매출 추정",
+      "$25.7M~$27.5M"
+     ]
+    ],
+    "read": "커버리지 2명 모두 최상위 의견이고 목표주가 평균은 지금 가격의 2.2배다. 표본이 2명이라 기대의 증거로만 쓴다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "내부자·주요 주주",
+      "약 75.7%(10-K, 공모 전 기준)"
+     ],
+     [
+      "경영진 보호예수",
+      "발행 주식의 54%, 2027-02-23까지"
+     ],
+     [
+      "13G",
+      "2026-08·11 제출(기관명 미대조)"
+     ]
+    ],
+    "read": "유통 주식이 적고 경영진이 보호예수를 6개월 자발적으로 연장했다. 2/23 만료가 수급의 가장 큰 날이다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "커뮤니티 언급",
+      "9/16 이후 없음"
+     ],
+     [
+      "평균 거래량",
+      "약 3.4만 주"
+     ]
+    ],
+    "read": "리테일 관심이 거의 없다 — 거래대금이 하루 $0.1M 안팎이라 작은 매매에도 가격이 흔들린다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "DOJ $64M 계약"
+     ],
+     [
+      "보도 초점",
+      "CFO 사임"
+     ]
+    ],
+    "read": "회사 보도자료 중심이고 독립 보도는 적다"
+   }
+  },
+  "factors": [
+   {
+    "name": "미국산 생체인식 대체",
+    "thesis": "외국산 생체인식 시스템을 쓰는 연방기관이 계약 만료 때 미국산으로 바꾼다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "both",
+    "quant": "연방 ABIS 첫 계약 $5.1M 상한, FBI·DHS 입찰 공고(콜)",
+    "status": "강화",
+    "falsifier": "2027년 대형 ABIS 입찰에서 기존 공급사 연장",
+    "source": "3Q26 어닝콜(2026-11-12)"
+   },
+   {
+    "name": "DOJ 디지털 증거 플랫폼",
+    "thesis": "DOJ 계약이 Evidence를 연방 표준 후보로 만든다",
+    "inputs": "EPS 리비전",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "revision",
+    "quant": "기본분 $7.41M = TTM 매출의 39%",
+    "status": "강화",
+    "falsifier": "옵션 1년차(2027-09) 미행사",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm"
+   },
+   {
+    "name": "소프트웨어 이익률",
+    "thesis": "라이선스 비중이 커지면 영업 레버리지가 난다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "매출총이익률 90%(2개 분기), 3Q 영업이익률 +7.5%",
+    "status": "유지",
+    "falsifier": "4Q·1Q 영업적자 복귀와 이익률 80% 아래",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   {
+    "name": "정부 조달 주기",
+    "thesis": "2026년 예산이 컸고 이월분이 집행된다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "미확인"
+    },
+    "drives": "revision",
+    "quant": "R&D 계약 매출 +175%",
+    "status": "유지",
+    "falsifier": "연속 결의안으로 1H27 신규 발주 정지",
+    "source": "3Q26 어닝콜(2026-11-12)"
+   },
+   {
+    "name": "반대 — 초소형·고객 집중·희석",
+    "thesis": "고객 2곳이 매출 절반이고 옵션 965만 주가 기본 주식의 49%다",
+    "inputs": "배수",
+    "who": {
+     "sell": "약",
+     "buy": "강",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "고객 A·B 3Q 매출 23%·27%, 옵션 평균 행사가 $2.28",
+    "status": "유지",
+    "falsifier": "고객 수 확대·현금흐름 흑자",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   }
+  ],
+  "lead": {
+   "summary": "Rank One Computing(ROC)은 얼굴·지문·홍채 인식과 영상 AI 소프트웨어를 미국 정부·기업에 파는 2026년 2월 상장사다. 3Q26 매출 $8.0M(+50%)·매출총이익률 90%·순이익 $0.6M으로 상장 뒤 첫 흑자를 냈고, 9월 DOJ 디지털 증거 계약(기본 1년 $7.41M, 상한 $64.3M)을 땄다. 시가총액은 약 $64M, 후행 EV/매출 약 3.0배다",
+   "value_story": "가치는 '정부 계약 몇 건이 매출 규모를 두 배로 바꿀 수 있나'로 정해진다. TTM 매출이 $19.1M인 회사에 DOJ 기본분 $7.4M, ABIS $2.5M이 더해진다. 다만 선행 이익이 적자이고(추정 FY2027 EPS −$0.17~−$0.37), 고객 집중과 옵션 희석이 배수를 누른다",
+   "premium": {
+    "multiple": "후행 EV/매출 약 3.0배(선행 2.3배) vs 동종 중앙 약 0.8배(Intellicheck 0.78·Aware 0.52·Rekor 0.67·Mitek 3.63·Evolv 5.51) — 흑자 소형 동종보다 비싸고 성장 동종보다 싸다",
+    "eps": "FY2026 EPS 추정 −$0.24~−$0.27, FY2027 −$0.17~−$0.37 — 이익 배수는 쓸 수 없다"
+   },
+   "why_excited": "공모 직후 '미국산 AI 생체인식'과 FBI 출신 CEO가 관심을 모아 3월 $7대까지 올랐다. 5월 1Q 매출이 $2.5M(추정 $5.9M)으로 반 토막 나며 식었고, 3Q 계약·흑자 뒤에도 거래가 적어 반등이 하루(+13.8%)에 그쳤다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "ROC SDK",
+     "what": "얼굴·지문·홍채 인식 알고리즘 개발 키트",
+     "use": "보안·출입통제·신원확인 업체가 자기 제품에 넣는다",
+     "money": "라이선스·유지보수",
+     "rev_share": 0.326,
+     "rev_share_prev": 0.322,
+     "mix_basis": "3Q26 $2.611M ÷ 매출 $8.005M, 1년 전 $1.721M ÷ $5.350M(10-Q)",
+     "name_en": "biometric face recognition software development kit",
+     "what_en": "A laptop screen showing face recognition bounding boxes on a crowd, abstract software interface without any text",
+     "part_en": "face matching algorithm"
+    },
+    {
+     "kind": "제품",
+     "name": "ROC ABIS",
+     "what": "수백만 건 생체 기록을 검색·대조하는 자동 생체인식 시스템",
+     "use": "연방·주 정부 신원 확인, 범죄 수사",
+     "money": "플랫폼 라이선스·지원",
+     "rev_share": 0.27,
+     "rev_share_prev": 0.054,
+     "mix_basis": "3Q26 $2.160M ÷ $8.005M, 1년 전 $0.287M ÷ $5.350M",
+     "name_en": "automated biometric identification system server room",
+     "what_en": "Server racks in a secure government data center with fingerprint and face record icons, no text",
+     "part_en": "biometric matching server"
+    },
+    {
+     "kind": "제품",
+     "name": "ROC Watch",
+     "what": "실시간 영상 감시·위협(무기) 탐지 플랫폼",
+     "use": "정부·기업 보안 관제",
+     "money": "라이선스·배치 서비스",
+     "rev_share": 0.099,
+     "rev_share_prev": 0.471,
+     "mix_basis": "3Q26 $0.792M ÷ $8.005M, 1년 전 $2.522M ÷ $5.350M(대형 일회성 배치 종료)",
+     "name_en": "real-time video analytics security monitoring",
+     "what_en": "Security operations room with multiple camera feeds and detection boxes, no readable text",
+     "part_en": "video analytics workstation"
+    },
+    {
+     "kind": "제품",
+     "name": "ROC Evidence",
+     "what": "휴대폰·영상·메시지 등 디지털 증거를 모아 검색·분석하는 플랫폼",
+     "use": "검찰·수사기관 증거 검토",
+     "money": "기본 라이선스 + 처리 건수·저장량 과금 + 구축 서비스",
+     "rev_share": 0.008,
+     "rev_share_prev": 0.0,
+     "mix_basis": "3Q26 $0.063M — DOJ 계약 2주분",
+     "name_en": "digital evidence review platform",
+     "what_en": "Investigator workstation reviewing phone and video evidence files on screens, no text",
+     "part_en": "evidence review screen"
+    },
+    {
+     "kind": "서비스",
+     "name": "R&D 계약",
+     "what": "정부·주계약자 연구개발 과제(라이선스 + 맞춤 개발)",
+     "use": "국방·정보기관 시험·평가",
+     "money": "고정가·시간 단가",
+     "rev_share": 0.269,
+     "rev_share_prev": 0.146,
+     "mix_basis": "3Q26 $2.154M ÷ $8.005M, 1년 전 $0.782M ÷ $5.350M"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "R&D·일회성 배치 회사 → 대형 정부 플랫폼 라이선스 회사",
+     "evidence": "3Q 제품 매출 71%, ABIS +654%, DOJ 8년 계약 https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+     "drives": "multiple",
+     "status": "태동",
+     "falsifier": "4Q26·1Q27 매출이 $6M 아래로 복귀"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "라이선스 비중 확대(매출총이익률 79% → 90%)",
+     "evidence": "3Q25 79% → 3Q26 90% https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+     "drives": "revision",
+     "status": "확산",
+     "falsifier": "Evidence 서비스 비중으로 80% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "NIST 평가 상위권 정확도·연산 효율 — 같은 정확도를 적은 서버로",
+     "evidence": "회사 주장(10-K) — NIST 순위 원자료는 이번 회차 미대조 https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "NIST 평가 순위 하락"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(소프트웨어 — 계약에서 가동까지 걸리는 기간을 회사·동종 모두 공시하지 않는다. 확인된 것은 DOJ 서명 8일 뒤 착수뿐)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "DOJ 구축 일정 지연"
+    },
+    {
+     "lens": "M&A",
+     "change": "ZTC 인수($1.3M + 성과 연동 최대 $7M/7년) — 디지털 포렌식 인력 확보",
+     "evidence": "10-Q Note 3 https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "ZTC 핵심 인력 이탈"
+    },
+    {
+     "lens": "재정정책",
+     "change": "연방 법집행·국토안보 예산 — 2026년 예산이 컸고 이월분 집행 중(CEO)",
+     "evidence": "3Q26 어닝콜(2026-11-12)",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "연속 결의안 장기화"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "고객 돈은 정부 기관의 운영 예산(OPEX: 소프트웨어 라이선스·IT 서비스)과 연구개발 예산에서 나온다",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "연방 IT 예산 삭감",
+     "budgets": [
+      {
+       "business": "ROC ABIS·Evidence",
+       "budget": "OPEX",
+       "line": "연방 법집행 기관 IT·수사 지원 운영비",
+       "share": 0.28,
+       "driver": "기관 시스템 교체 주기",
+       "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm"
+      },
+      {
+       "business": "R&D 계약",
+       "budget": "혼합",
+       "line": "국방·정보기관 연구개발 예산(RDT&E)",
+       "share": 0.27,
+       "driver": "연구 과제 수주",
+       "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+      },
+      {
+       "business": "ROC SDK·Watch",
+       "budget": "혼합",
+       "line": "보안 업체 제품 원가·기업 보안 운영비",
+       "share": 0.43,
+       "driver": "보안 장비 출하·관제 도입",
+       "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "연방 법집행·국토안보 세출이 ABIS·증거 플랫폼 발주 재원이다",
+     "evidence": "3Q26 어닝콜(2026-11-12)",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "FY2027 세출 연속 결의",
+     "house": {
+      "level": 1,
+      "why": "이 회사 프로그램을 특정한 세출 조항 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음 — 이 회사를 직접 겨냥한 행정명령 미확인",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "관련 행정명령 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(외국산 생체인식 조달 제한 법안 — 이번 회차 법안 번호 미확인)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    }
+   }
+  }
+ },
+ "moat": {
+  "summary": "해자는 ① 연방 수사·신원 시스템 경험(FBI 출신 CEO, FBI 증거 플랫폼을 만든 인력·ZTC)과 ② 미국산·외국 부품 없는 알고리즘이라는 조달 적격성이다. 둘 다 숫자로 증명된 것은 계약 두 건뿐이라 '보통' 이하로 본다",
+  "items": [
+   {
+    "kind": "연방 수사 시스템 경험·인력",
+    "verdict": "보통",
+    "claim": "FBI 디지털 증거 플랫폼을 만든 팀과 ZTC 포렌식 인력이 DOJ 경쟁 입찰을 이기게 했다",
+    "evidence": "DOJ EOUSA 계약 기본 $7.41M·상한 $64.3M(8-K 9/30) https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm",
+    "quant": "DOJ 기본분 = TTM 매출의 39%",
+    "falsifier": "옵션 1년차(2027-09) 미행사"
+   },
+   {
+    "kind": "미국산 알고리즘 조달 적격성",
+    "verdict": "약함",
+    "claim": "외국산(IDEMIA·NEC) 시스템 교체 수요에서 미국산이 가점을 받는다",
+    "evidence": "10-K 경쟁 서술·연방 ABIS 첫 계약 $5.1M https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm",
+    "quant": "연방 ABIS 매출 3Q $2.0M",
+    "falsifier": "2027년 FBI·DHS 대형 ABIS 입찰에서 기존 공급사 연장"
+   },
+   {
+    "kind": "알고리즘 정확도·연산 효율",
+    "verdict": "미확인",
+    "claim": "NIST 평가 상위권 정확도를 적은 서버로 낸다",
+    "evidence": "회사 주장(10-K) — NIST 원자료 미대조",
+    "quant": "미확인",
+    "falsifier": "NIST 순위 하락"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "GAAP",
+  "summary": "3Q26 매출원가는 매출의 10.2%(1년 전 21.4%)로 라이선스 비중이 커진 덕이다. 연구개발 33.4%, 판관비 48.9%로 영업이익률 +7.5%. 1년 전은 −1.2%",
+  "periods": [
+   {
+    "period": "3Q25",
+    "rev": 0.00535,
+    "cogs": 0.001143,
+    "rd": 0.001908,
+    "sga": 0.002364,
+    "other": 0.0
+   },
+   {
+    "period": "3Q26",
+    "rev": 0.008005,
+    "cogs": 0.000815,
+    "rd": 0.002677,
+    "sga": 0.003914,
+    "other": 0.0
+   }
+  ],
+  "periods_note": "10-Q 손익계산서 그대로. 감가상각은 각 비용에 배분돼 있다",
+  "costs": [
+   {
+    "name": "R&D 계약·서비스 인력 원가",
+    "stage": "매출원가",
+    "pct_rev": 0.06,
+    "prior_pct": "미확인",
+    "fixed": 0.5,
+    "driver": "R&D 계약·ZTC 서비스 매출 비중",
+    "basis": "추정",
+    "source": "매출원가 10.2% 중 서비스 몫(제품별 원가 미공시) https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   {
+    "name": "하드웨어·제3자 라이선스·배치 원가",
+    "stage": "매출원가",
+    "pct_rev": 0.022,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "Watch·ABIS 배치 하드웨어",
+    "basis": "추정",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+    "input": "server"
+   },
+   {
+    "name": "자본화 소프트웨어 상각·호스팅",
+    "stage": "매출원가",
+    "pct_rev": 0.02,
+    "prior_pct": "미확인",
+    "fixed": 0.9,
+    "driver": "자본화 소프트웨어 $2.15M 상각",
+    "basis": "추정",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   {
+    "name": "연구개발 인력(엔지니어)",
+    "stage": "연구개발",
+    "pct_rev": 0.334,
+    "prior_pct": 0.357,
+    "fixed": 0.85,
+    "driver": "엔지니어 인건비·연산 인프라",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   {
+    "name": "판관비(영업·관리·상장 비용·ZTC 인수 수수료)",
+    "stage": "판관비",
+    "pct_rev": 0.489,
+    "prior_pct": 0.442,
+    "fixed": 0.8,
+    "driver": "인력 증원·상장사 비용",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   }
+  ],
+  "products": [
+   {
+    "name": "ROC SDK",
+    "rev_share": 0.326,
+    "gpm": 0.95,
+    "gpm_basis": "추정 — 제품별 원가 미공시. 라이선스라 전사 3Q 매출총이익률 90%보다 높게 둔다",
+    "bom": [
+     {
+      "item": "알고리즘 개발 엔지니어(상각된 개발비)",
+      "share": [
+       0.02,
+       0.06
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "라이선스 원가는 대부분 고정 개발비"
+     },
+     {
+      "item": "지원·유지보수 인력",
+      "share": [
+       0.02,
+       0.05
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "PCS 의무"
+     },
+     {
+      "item": "학습 데이터·연산 인프라",
+      "share": [
+       0.01,
+       0.03
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "모델 재학습 비용",
+      "input": "server"
+     }
+    ]
+   },
+   {
+    "name": "ROC ABIS",
+    "rev_share": 0.27,
+    "gpm": 0.92,
+    "gpm_basis": "추정 — 3Q 플랫폼 라이선스 인도로 원가가 낮았다(콜), 구축 서비스가 붙으면 내려간다",
+    "bom": [
+     {
+      "item": "플랫폼 라이선스(자체 개발)",
+      "share": [
+       0.0,
+       0.05
+      ],
+      "basis": "추정",
+      "source": "3Q 콜 — ABIS 플랫폼 라이선스가 원가를 낮췄다",
+      "pass_through": "미확인",
+      "why": "라이선스 일시 인도"
+     },
+     {
+      "item": "구축·통합 서비스 인력",
+      "share": [
+       0.05,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "기관 시스템 연동"
+     },
+     {
+      "item": "서버 하드웨어(고객 조달 또는 재판매)",
+      "share": [
+       0.0,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "배치 방식에 따라 다르다",
+      "input": "server"
+     }
+    ]
+   },
+   {
+    "name": "R&D 계약",
+    "rev_share": 0.269,
+    "gpm": 0.75,
+    "gpm_basis": "추정 — 인력 위주 계약이라 라이선스보다 낮다. 전사 90%와 맞추면 서비스·R&D가 70~80%대여야 한다(계산)",
+    "bom": [
+     {
+      "item": "연구 인력 인건비",
+      "share": [
+       0.3,
+       0.6
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "시간 단가·고정가 계약"
+     },
+     {
+      "item": "시험·평가 장비",
+      "share": [
+       0.02,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "과제별"
+     },
+     {
+      "item": "하도급·여비",
+      "share": [
+       0.02,
+       0.08
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "주계약자 경유 과제"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-09-30",
+  "summary": "소프트웨어 회사라 부품 병목은 작다. 약한 고리는 보안 인가를 가진 엔지니어·포렌식 인력과 정부 조달 일정이다",
+  "links": [
+   {
+    "item": "보안 인가 엔지니어·포렌식 인력",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "자체 채용·ZTC 인수 인력",
+      "role": "연방 프로젝트 수행",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "10-K 위험 요인: 인가 인력 확보·시설 인가 유지",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 1.0,
+    "region": "미국",
+    "secured": "내재화",
+    "why": "DOJ 구축·ABIS 배치 속도를 정한다",
+    "relief": "진행 중 — ZTC 인수(8/31)",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm",
+    "qualified_basis": "연방 프로젝트는 회사가 직접 고용한 인가 인력만 수행할 수 있다(10-K 위험 요인) — 외부 공급처 대체가 어렵다",
+    "secured_basis": "직접 고용 + ZTC 인수(8/31)로 내재화",
+    "region_share_basis": "미국 시민·보안 인가 요건(10-K)"
+   },
+   {
+    "item": "연산 인프라(GPU 서버·클라우드)",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미확인",
+      "role": "모델 학습·추론 서버",
+      "status": "추정",
+      "source": "업계 구조(미확인)"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "여유",
+    "capacity_basis": "회사: 연산 효율이 높아 적은 서버로 돈다(10-K 주장)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미국",
+    "secured": "미확인",
+    "why": "학습·평가 비용",
+    "relief": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm",
+    "input": "server"
+   },
+   {
+    "item": "정부 조달 경로(주계약자·계약 차량)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시 주계약자",
+      "role": "R&D·ZTC 하도급 계약 경로",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "연속 결의안 때 신규 발주 정지(2Q 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미국",
+    "secured": "미확인",
+    "why": "매출 시점을 정부 예산이 정한다",
+    "relief": "미확인",
+    "source": "3Q26 어닝콜(2026-11-12)"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-09-30",
+  "unit": "임차 사무 공간(평방피트)",
+  "summary": "생산 설비가 없는 소프트웨어 회사다. 임차 사무실 3곳(웨스트버지니아 모건타운·콜로라도 덴버·미시간 그랜드래피즈)과 ZTC(버지니아 헌던)가 있다. 캐파는 사람(엔지니어) 수로 정해진다",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "직원 수 이번 회차 미대조(10-K Human Capital 항목)",
+   "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm"
+  },
+  "plans": [
+   {
+    "name": "ZTC 인수로 포렌식 인력 확보",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "2026-08-31",
+    "capex": 0.0013,
+    "blocker": "핵심 인력 유지(성과 연동 7년)",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   }
+  ],
+  "capex": [
+   {
+    "period": "9M25",
+    "capex": 0.000491,
+    "rev": 0.013492,
+    "kind": "실적"
+   },
+   {
+    "period": "9M26",
+    "capex": 0.003226,
+    "rev": 0.015646,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2027",
+    "capex": 0.00222,
+    "rev": 0.02569,
+    "kind": "컨센서스"
+   }
+  ],
+  "capex_source": "실적 = 유형자산 취득 + 소프트웨어 자본화(10-Q 현금흐름표). FY2027 = Fiscal.ai 모델 추정",
+  "sites_none": "소유 시설 없음 — 임차 사무실만이라 위성 판독 대상 아님",
+  "facilities": {
+   "count": 3,
+   "count_basis": "3Q26 10-Q Note 7 리스(임차 사무실 3곳). ZTC 헌던 사무실은 리스 주석에 따로 없어 세지 않았다",
+   "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+   "items": [
+    {
+     "name": "모건타운 사무실",
+     "location": "미국 웨스트버지니아주 모건타운",
+     "owned": "임차",
+     "use": "연구개발·사무",
+     "capacity": "미확인",
+     "capacity_basis": "사무 공간 — 생산 캐파 개념 없음(인력 수 미공시)",
+     "status": "가동",
+     "area_sqft": 6600,
+     "note": "2029-11 만료"
+    },
+    {
+     "name": "덴버 사무실",
+     "location": "미국 콜로라도주 덴버",
+     "owned": "임차",
+     "use": "본사·사무",
+     "capacity": "미확인",
+     "capacity_basis": "사무 공간 — 생산 캐파 개념 없음(인력 수 미공시)",
+     "status": "가동",
+     "area_sqft": 5892,
+     "note": "2029-06 만료"
+    },
+    {
+     "name": "그랜드래피즈 사무실",
+     "location": "미국 미시간주 그랜드래피즈",
+     "owned": "임차",
+     "use": "사무",
+     "capacity": "미확인",
+     "capacity_basis": "사무 공간 — 생산 캐파 개념 없음(인력 수 미공시)",
+     "status": "가동",
+     "area_sqft": 1546,
+     "note": "2027-02 만료"
+    }
+   ]
+  }
+ },
+ "customers": {
+  "as_of": "2026-09-30",
+  "period": "3Q26",
+  "summary": "고객 2곳이 3Q 매출의 50%다(A 23%·B 27%). 1년 전 최대 고객 C(41%)는 이번 분기 10% 미만 — 대형 일회성 Watch 배치가 끝났다. 고객 이름은 공시하지 않는다",
+  "items": [
+   {
+    "name": "Customer A(미공시)",
+    "alias": "Customer A",
+    "share": 0.23,
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "미확인 — 9개월 29%로 가장 큰 고객, R&D 계약 고객일 가능성(가설)",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+    "why": "10-Q 고객 집중 표",
+    "prior_basis": "3Q25 10% 미만(10-Q 표 *)"
+   },
+   {
+    "name": "Customer B(미공시)",
+    "alias": "Customer B",
+    "share": 0.27,
+    "prior": 0.0,
+    "basis": "공시",
+    "buys": "미확인 — 3Q에 새로 10%를 넘었다. 연방 ABIS 인도($2.0M)와 시기가 겹친다(가설)",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+    "why": "10-Q 고객 집중 표"
+   },
+   {
+    "name": "Customer C(미공시)",
+    "alias": "Customer C",
+    "share": "미확인",
+    "prior": 0.41,
+    "basis": "공시",
+    "buys": "1년 전 대형 Watch 배치 고객(가설)",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+    "why": "3Q26 10% 미만"
+   },
+   {
+    "name": "그 밖 고객(국내외)",
+    "share": 0.5,
+    "basis": "추정",
+    "buys": "SDK 라이선스·기타",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+    "why": "100% − A − B. 해외 매출 3Q $0.46M(5.7%)",
+    "prior": "미확인"
+   }
+  ]
+ },
+ "pipeline": {
+  "as_of": "2026-12-17",
+  "reported_backlog": null,
+  "backlog_label": "잔여 이행 의무(RPO) $1.83M — 해지 편의 조항 계약·옵션 제외",
+  "summary": "공시 RPO는 $1.83M뿐이다(해지 편의 조항이 있는 정부 계약·옵션 제외). 확정 계약은 DOJ 기본분 $7.41M과 연방 ABIS 확정분 $2.5M이고, 옵션 포함 상한은 $64.3M·$5.1M이다. FBI·DHS 대형 ABIS 입찰은 아직 기회 단계다",
+  "items": [
+   {
+    "name": "DOJ EOUSA 디지털 증거 플랫폼 — 기본 1년",
+    "short": "DOJ 기본분",
+    "kind": "contract",
+    "status": "확정",
+    "total": 0.007414,
+    "progress": 0.01,
+    "progress_basis": "3Q 인식 $0.063M ÷ $7.414M",
+    "margin": "미확인",
+    "margin_kind": "매출총이익",
+    "margin_basis": "초기 서비스 비중이 높다(콜)",
+    "start": "2026-09-22",
+    "end": "2027-09-21",
+    "speed": "서명 8일 만에 착수",
+    "blockers": [
+     "구축 일정",
+     "데이터 처리량 과금 실적"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm"
+   },
+   {
+    "name": "DOJ 옵션 7년(상한 포함 $64.3M)",
+    "short": "DOJ 옵션",
+    "kind": "option",
+    "status": "조건부",
+    "total": 0.0569,
+    "no_sum": true,
+    "progress": 0.0,
+    "margin": "미확인",
+    "start": "2027-09-22",
+    "end": "2034-09-21",
+    "speed": "연 1회 행사",
+    "blockers": [
+     "정부의 옵션 미행사",
+     "예산"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm",
+    "note": "정부 재량 옵션 — 상한은 매출이 아니다(금지표)"
+   },
+   {
+    "name": "연방 ROC ABIS 5년 계약(확정 $2.5M, 상한 $5.1M)",
+    "short": "연방 ABIS",
+    "kind": "contract",
+    "status": "확정",
+    "total": 0.0025,
+    "progress": 0.8,
+    "progress_basis": "3Q ABIS 매출 중 약 $2.0M 인식(콜) ÷ 확정 $2.5M",
+    "margin": "미확인",
+    "start": "2026-08",
+    "end": "2031-08",
+    "speed": "수주 분기에 대부분 인도",
+    "blockers": [
+     "옵션 행사"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526458738/roc-ex99_1.htm"
+   },
+   {
+    "name": "ROC Watch 앵커 계약(1H27 목표)",
+    "short": "Watch 앵커",
+    "kind": "pipeline",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": 0.0,
+    "margin": "미확인",
+    "start": "2027-01",
+    "end": "미확인",
+    "speed": "회사 목표 1H27",
+    "blockers": [
+     "시범 → 본계약 전환"
+    ],
+    "source": "3Q26 어닝콜(2026-11-12)"
+   },
+   {
+    "name": "FBI·DHS·국무부·국방부 대형 ABIS 교체 입찰",
+    "short": "대형 ABIS 입찰",
+    "kind": "pipeline",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": 0.0,
+    "margin": "미확인",
+    "start": "2027(예상)",
+    "end": "미확인",
+    "speed": "공고·RFI 단계(콜)",
+    "blockers": [
+     "기존 공급사 연장",
+     "입찰 일정 미공개"
+    ],
+    "source": "3Q26 어닝콜(2026-11-12)"
+   }
+  ]
+ },
+ "backlog": {
+  "conversion_months": 5.8,
+  "coverage_next_fy": 0.33,
+  "book_to_bill": null,
+  "rpo_12m_share": 0.46,
+  "revenue_growth": 0.186,
+  "top_customer_share": 0.27,
+  "cancel_rate": null,
+  "source": "(RPO $1.825M + DOJ 기본분 $7.414M) ÷ 월평균 매출(TTM $19.134M ÷ 12) ≈ 5.8개월(계산). 다음 해 커버 = (DOJ 잔여 약 $7.35M + RPO 12개월분 $0.84M) ÷ FY2027 매출 추정 $25.7M ≈ 0.33(계산). 수주(B/B) 미공시"
+ },
+ "recurring": {
+  "share": null,
+  "kind": "유지보수(PCS)·기간 라이선스·SaaS(나이 추정 API)·Evidence 사용량 과금",
+  "base": "미확인(설치 기반 공시 없음)",
+  "base_growth": null,
+  "retention": null,
+  "years_to_recurring": 3,
+  "source": "10-Q 매출 인식 정책(PCS·기간 라이선스·SaaS) — 반복 매출 비중은 공시하지 않는다. DOJ 옵션이 행사되면 Evidence가 반복 매출이 된다(추정) https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+ },
+ "ma": {
+  "none": "ZTC 인수(2026-08-31, 대가 $1.3M + 성과 연동 최대 $7.0M/7년)는 인력 확보형 소형 인수다 — 회사가 시너지 규모를 밝히지 않았고 성과 연동분은 보상비로 처리된다"
+ },
+ "midterm": {
+  "sub": "defense",
+  "exposure": {
+   "defense_budget": 0.5
+  },
+  "why": "3Q 매출의 94%가 미국(10-Q), 고객 A·B와 R&D 계약 대부분이 연방 기관·주계약자로 보인다 — 연방 매출 몫은 미공시라 노출 0.5는 가정. 법집행 세출은 국방 예산 채널로 대신 잰다(가정)"
+ },
+ "sync": {
+  "none": "매출이 정부 계약 수주·인도 시점으로 움직인다(분기 $2.5M~$8.0M) — 무역·물가 지표와 시차를 맞출 성질이 아니다"
+ },
+ "pq": {
+  "none": "소프트웨어 라이선스·계약 매출이라 가격과 물량을 나눌 공시(라이선스 수·단가)가 없다"
+ },
+ "pricing": [],
+ "sector_kpis": {
+  "lens": "software",
+  "as_of": "3Q26",
+  "kpis": [
+   {
+    "q": 1,
+    "name": "반복 매출 비중",
+    "value": null,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   {
+    "q": 2,
+    "name": "순매출 유지율(NRR)",
+    "value": null,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   {
+    "q": 3,
+    "name": "최대 고객 매출 비중",
+    "value": 27,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   {
+    "q": 4,
+    "name": "잔여 이행 의무(RPO)",
+    "value": 1.83,
+    "unit": "$M",
+    "peer": null,
+    "period": "2026-09-30",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   {
+    "q": 5,
+    "name": "Rule of 40(TTM 매출 성장 + FCF 이익률)",
+    "value": -48,
+    "unit": "",
+    "peer": null,
+    "period": "TTM 3Q26",
+    "source": "매출 +18.6% + FCF 이익률 약 −67%(영업현금 −$9.3M − CAPEX $3.5M ÷ 매출 $19.1M, 계산)"
+   },
+   {
+    "q": 6,
+    "name": "사용량 과금 계약(Evidence 처리 건수·저장량)",
+    "value": "DOJ 계약에 포함",
+    "unit": "",
+    "peer": null,
+    "period": "2026-09",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm"
+   },
+   {
+    "q": 7,
+    "name": "매출총이익률",
+    "value": 90,
+    "unit": "%",
+    "peer": null,
+    "period": "3Q26",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   }
+  ],
+  "edge_struct": {
+   "score": 5.0,
+   "why": "매출총이익률 90%(2개 분기)는 소프트웨어 상위권이지만 라이선스 일시 인도 영향이 있고, 반복 매출·NRR이 미공시라 지속성은 미확인"
+  },
+  "kill": "4Q26·1Q27 매출총이익률 80% 아래 + 분기 매출 $6M 아래(2027-05 1Q 실적까지)"
+ },
+ "photos": [],
+ "social": {
+  "as_of": "2026-12-17",
+  "few": true,
+  "summary": "Quantral 24시간·7일 언급 없음(마지막 점수 9/16), 월간 요약 없음. 공개 텔레그램 채널에도 이 종목 글이 없다",
+  "narratives": [],
+  "views": [],
+  "turn": "언급이 적어 기대가 바뀐 시점을 판단할 수 없다"
+ },
+ "events": [
+  {
+   "date": "2026-05-15",
+   "tag": "1Q26 실적(8-K 5/15 장중) — 매출 $2.5M(추정 $5.9M), 5/14 → 5/18 −20%(6.05 → 4.86)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-06-24",
+   "tag": "ZTC 인수 계약 8-K — 거래량 195만 주, 3거래일 +37%(4.35 → 5.97)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-08-14",
+   "tag": "2Q26 실적(8-K 8/14 장 시작 전) — 당일 −3.3%(4.49 → 4.34)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-19",
+   "tag": "경영진 보호예수 2027-02-23까지 자발 연장(발행 주식 54%)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-09-30",
+   "tag": "DOJ 디지털 증거 계약 8-K — 당일 +2.3%",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-10-06",
+   "tag": "생체인식 석학 Anil Jain 사외이사 선임",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-12",
+   "tag": "3Q26 실적(장 마감 후)·첫 흑자 — 다음 날 +13.8%(3.49 → 3.97)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-18",
+   "tag": "CFO 사임 8-K(11/16 효력) — 당일 +0.3%",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "−8.8%(3.51 → 3.20), 거래량 19만 주 — 12/3 Form 4 6건 제출(내용 미대조), 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-09",
+   "tag": "CFO 퇴직 합의 8-K",
+   "kind": "8-K"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-03-31",
+   "kind": "실적",
+   "tag": "FY2025 실적·10-K",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-15",
+   "kind": "실적",
+   "tag": "1Q26 실적 — 매출 $2.5M(추정 $5.9M)",
+   "q": "1Q26",
+   "session": "during"
+  },
+  {
+   "date": "2026-08-14",
+   "kind": "실적",
+   "tag": "2Q26 실적",
+   "q": "2Q26",
+   "session": "before"
+  },
+  {
+   "date": "2026-09-30",
+   "kind": "내러티브",
+   "tag": "DOJ $64.3M 상한 계약 공시"
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "실적",
+   "tag": "3Q26 실적·첫 흑자",
+   "q": "3Q26",
+   "session": "after"
+  }
+ ],
+ "terms": {
+  "ABIS": "수백만 건 생체 기록을 검색·대조하는 자동 생체인식 시스템",
+  "SDK": "다른 회사가 자기 제품에 넣어 쓰는 개발 키트",
+  "EOUSA": "미 법무부 연방검사국 사무국",
+  "DERP": "DOJ 디지털 증거 검토 플랫폼 사업",
+  "PCS": "라이선스 판매 뒤 업데이트·유지보수 지원",
+  "RPO": "아직 매출로 잡지 않은 계약 금액(잔여 이행 의무)",
+  "NIST": "미국 국립표준기술연구소 — 얼굴인식 정확도 평가 기관",
+  "CJIS": "FBI 범죄사법정보 보안 기준",
+  "ZTC": "ROC가 2026년 8월 인수한 디지털 포렌식 컨설팅 회사(Zuccaro Technical Consulting)",
+  "ROC SDK": "ROC의 생체인식 알고리즘 개발 키트",
+  "ROC ABIS": "ROC의 대규모 생체 대조 시스템",
+  "ROC Watch": "ROC의 실시간 영상 위협 탐지 플랫폼",
+  "ROC Evidence": "ROC의 디지털 증거 분석 플랫폼",
+  "ROC Enroll": "ROC의 원격 신원 확인 제품",
+  "RFI": "정부의 사전 정보 요청(입찰 전 단계)",
+  "Rule of 40": "매출 성장률 + 잉여현금흐름 이익률",
+  "SaaS": "인터넷으로 구독·사용량 과금하는 소프트웨어",
+  "FBI": "미국 연방수사국",
+  "DHS": "미국 국토안보부",
+  "DOJ": "미국 법무부",
+  "R&D 계약": "정부·주계약자 연구개발 과제 매출",
+  "Representative's Warrants": "공모 주간사에 준 신주인수권",
+  "IT": "정보기술",
+  "NRR": "기존 고객 매출 유지·확대율",
+  "RDT&E": "국방 연구·개발·시험·평가 예산",
+  "RDT": "국방 연구·개발·시험 예산(RDT&E)"
+ },
+ "names": [
+  "Rank One Computing",
+  "ROC",
+  "Mitek",
+  "Mitek Systems",
+  "MITK",
+  "Intellicheck",
+  "IDN",
+  "Aware",
+  "AWRE",
+  "Rekor",
+  "Rekor Systems",
+  "REKR",
+  "Evolv",
+  "Evolv Technologies",
+  "EVLV",
+  "IDEMIA",
+  "NEC",
+  "Tech 5",
+  "Paravision",
+  "Noblis",
+  "Craig-Hallum",
+  "StoneX",
+  "The Benchmark Company",
+  "Benchmark",
+  "Zuccaro Technical Consulting",
+  "Amazon",
+  "Michigan State University",
+  "BofA"
+ ],
+ "leaders": {
+  "as_of": "2026-12-17",
+  "summary": "CEO B. Scott Swann은 FBI에서 18년 일했고(국가정보장실 근무 포함), 공동 창업자 Brendan Klare(이사회 의장)는 생체인식 연구 기관 Noblis 출신이다. 임원·주요 주주가 발행 주식의 약 75.7%(10-K)를 갖고 경영진은 보호예수를 2027-02-23까지 스스로 연장했다. CFO가 11/16 사임했다",
+  "people": [
+   {
+    "name": "B. Scott Swann",
+    "role": "CEO",
+    "since": "미확인",
+    "profile": "FBI 18년 — 국장실 과학기술 담당 특별보좌관, 국가정보장실 집행관, CJIS 부서 팀장(10-K)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm"
+   },
+   {
+    "name": "Brendan Klare",
+    "role": "공동 창업자·이사회 의장",
+    "since": "2015(창업)",
+    "profile": "Noblis 얼굴인식 연구팀 출신, 2013 보스턴 마라톤 테러 얼굴인식 사례 연구 참여(10-K)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm"
+   },
+   {
+    "name": "J. Blake Moore",
+    "role": "COO·임시 CFO",
+    "since": "2024-10(COO), 2026-11-16(임시 CFO)",
+    "profile": "IDEMIA National Security Solutions 신제품 도입 담당 등(8-K)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026121637/ea0312699-8k_rank.htm"
+   },
+   {
+    "name": "Anil Jain",
+    "role": "사외이사",
+    "since": "2026-10-05",
+    "profile": "미시간주립대 석좌교수, 미국 공학한림원 회원, 국방과학위원회 활동(8-K)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026107208/ea0307850-8k_rank.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "FBI·정보기관 경력 경영진 — 연방 수사기관 고객 이해",
+    "strength": 3,
+    "exposure": 0.3,
+    "basis": "연방 매출 몫 미공시 — 노출 30%는 가정. 경력이 계약을 만들었다고 볼 근거는 없다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026037484/ea0283745-10k_rankone.htm"
+   }
+  ]
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "TTM 매출 $19.1M인데 DOJ 상한 $64.3M·연방 ABIS 교체 입찰(FBI·DHS 공고, 콜)이 열려 있다 — 다만 상한은 매출이 아니다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "TTM 영업이익 −$4.9M ÷ 투하자본 $13.1M으로 자본수익률이 음수다(계산) — 해자를 숫자로 보여 준 분기는 3Q 하나",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "연구개발 TTM $8.8M(매출의 46%)을 자기 현금흐름이 아니라 공모 자금($21.5M)으로 댄다 — 영업현금 9M −$9.5M",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "임원·주요 주주 75.7% 보유, 경영진이 보호예수를 6개월 자발 연장 — 반대 근거: 12개월 Form 4 장내 매도 1건 약 $4.1M(신고자 미대조)과 CEO·법무책임자 10b5-1 매도 계획",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026091418/ea0302662-8k_rank.htm"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "분기 매출 $2.5M(1Q) → $8.0M(3Q), 영업이익 −$3.0M → +$0.6M, 사상 최대 계약 — 방향이 좋아졌다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "후행 EV/매출 3.0배는 흑자 소형 동종(Intellicheck 0.78배)·적자 동종(Aware·Rekor 0.5~0.7배)보다 비싸다 — 싸서 오르는 구도가 아니다",
+    "evidence": "이 리포트의 동종 배수 계산"
+   }
+  },
+  "dissent": {
+   "view": "moat_returns",
+   "why": "흑자는 한 분기이고 고객 두 곳이 매출 절반이다 — 4Q·1Q에 영업적자로 돌아가면 '소프트웨어 레버리지'가 아니라 계약 시점 효과였다는 뜻이다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 매출 $6M 이상 유지(4Q26·1Q27)",
+    "매출총이익률 80% 이상",
+    "DOJ 옵션 1년차 행사(2027-09)"
+   ],
+   "rule": "가격만 빠지고 분기 매출·이익률·DOJ 진척이 살아 있으면 투자 논리는 유지된다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "DOJ 계약이 매출 바닥을 올린다",
+    "claim": "DOJ 기본분 $7.41M이 4Q26~3Q27에 인식돼 TTM 매출 $19.1M에 약 39%를 더한다",
+    "evidence": "8-K: 기본 1년 의무 지급 $7,414,144, 3Q 인식 $0.063M",
+    "variant": "매출 추정(FY2027 $25.7M~$27.5M)은 DOJ 기본분을 넣은 값으로 보인다 — 가를 것은 옵션 1년차 행사와 사용량 과금이 기본분을 넘는지다",
+    "proof": "4Q26·1Q27 Evidence 매출 분기 $1.5M 이상",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026105218/ea0307150-8k_rankone.htm",
+    "kvd": "매출 성장",
+    "kpi": "분기 ROC Evidence 매출",
+    "threshold": "분기 $1.5M 이상(기본분 ÷ 4 ≈ $1.85M의 80%)",
+    "by": "1Q27 실적(2027-05)"
+   },
+   {
+    "title": "90% 이익률은 지속되지 않는다고 회사가 먼저 말했다",
+    "claim": "라이선스 일시 인도(ABIS) 덕의 90%가 Evidence 서비스 비중으로 내려간다",
+    "evidence": "3Q 매출총이익률 90%(1년 전 79%), CEO '90% 지속 기대 말라'",
+    "variant": "시장은 첫 흑자를 보지만, 4Q 영업이익은 이익률 하락과 인력 증가로 다시 적자일 수 있다(추정 4Q EPS −$0.05~−$0.08)",
+    "proof": "4Q26 매출총이익률 80% 이상·영업손실 $1M 이내",
+    "source": "3Q26 어닝콜(2026-11-12)",
+    "kvd": "이익률",
+    "kpi": "분기 매출총이익률·영업이익",
+    "threshold": "매출총이익률 80% 이상 + 영업손실 $1M 이내",
+    "by": "4Q26 실적(2027-03 예상)"
+   },
+   {
+    "title": "2/23 보호예수 만료가 수급을 가른다",
+    "claim": "발행 주식 54%를 가진 경영진 보호예수가 2027-02-23에 끝난다",
+    "evidence": "8-K(8/19): 자발 연장, 일평균 거래량 약 3.4만 주",
+    "variant": "유통 주식이 적어 만료 전후 매물이 가격을 크게 움직일 수 있다 — 반대로 매도 없이 지나가면 오버행이 풀린다",
+    "proof": "2/23 뒤 4주 동안 Form 4 매도 규모",
+    "source": "https://www.sec.gov/Archives/edgar/data/2077709/000121390026091418/ea0302662-8k_rank.htm",
+    "kvd": "위험 해소",
+    "kpi": "보호예수 만료 뒤 4주 내부자 매도(Form 4)",
+    "threshold": "발행 주식의 2%(약 40만 주) 미만",
+    "by": "2027-03 말"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-05-14",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "1Q26 매출 $2.5M(추정 $5.9M) 미스",
+    "reaction": "2거래일 −20%(6.05 → 4.86)"
+   },
+   {
+    "date": "2026-06-24",
+    "status": "완료",
+    "kind": "생성",
+    "event": "ZTC 인수 계약 발표",
+    "reaction": "3거래일 +37%(4.35 → 5.97)"
+   },
+   {
+    "date": "2026-11-12",
+    "status": "완료",
+    "kind": "생성",
+    "event": "3Q26 첫 흑자·DOJ 계약",
+    "reaction": "다음 날 +13.8%(3.49 → 3.97), 이후 되돌림"
+   },
+   {
+    "date": "2027-02-23",
+    "status": "예정",
+    "kind": "확인",
+    "event": "경영진 보호예수 만료",
+    "check": "Form 4 매도 규모",
+    "then": "매도 적으면 기본, 대량 매도면 약세"
+   },
+   {
+    "date": "2027-03(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 실적",
+    "check": "매출 $6M 이상·매출총이익률 80% 이상",
+    "then": "충족이면 기본~강세, 미달이면 약세"
+   },
+   {
+    "date": "2027-1H(회사 목표)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "ROC Watch 앵커 계약",
+    "check": "계약 발표·금액",
+    "then": "나오면 강세 쪽"
+   }
+  ],
+  "trade": {
+   "watch": "지금 가격 아래 일봉 지지 구간 — 12월 저점 $3.12~$3.20이다",
+   "confirm": "4Q26 매출 $6M 이상과 보호예수 만료 뒤 대량 매도 없음",
+   "invalid": "분기 매출 $5M 아래 복귀 또는 추가 증자",
+   "trim": "목표주가 부근은 EV/매출이 동종 상단(Mitek 3.6배)을 넘는다",
+   "style": "하루 거래대금 약 $0.1M인 초소형주 — 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "DOJ 기본분만으로 매출이 39% 늘고, 옵션이 이어지면 8년 $64M이다",
+    "evidence": [
+     "DOJ 기본 $7.41M",
+     "3Q 첫 흑자"
+    ],
+    "falsifier": "옵션 1년차 미행사"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "연방 ABIS 첫 계약이 대형 교체 입찰의 자격을 만들었다",
+    "evidence": [
+     "연방 ABIS $5.1M 상한",
+     "FBI·DHS 공고(콜)"
+    ],
+    "falsifier": "2027년 대형 입찰 탈락"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "좋은 분기 하나 — 매출은 계약 시점에 따라 $2.5M~$8.0M을 오간다",
+    "evidence": [
+     "1Q $2.5M, 3Q $8.0M",
+     "고객 2곳이 매출 50%"
+    ],
+    "falsifier": "4Q·1Q 연속 $6M 이상"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "선행 이익이 적자이고 EV/매출이 적자 동종의 4~5배다",
+    "evidence": [
+     "EV/매출 3.0배 vs Aware 0.52배·Rekor 0.67배",
+     "FY2027 EPS 추정 적자"
+    ],
+    "falsifier": "FY2027 흑자 전환 추정"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "옵션 965만 주(기본 주식의 49%)와 2/23 보호예수 만료가 주당 가치를 누른다",
+    "evidence": [
+     "옵션 평균 행사가 $2.28",
+     "경영진 54% 보호예수 만료"
+    ],
+    "falsifier": "만료 뒤 매도 미미"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "TTM 매출 $19.1M에 DOJ 기본분 $7.4M — 확정된 계약이다"
+     },
+     {
+      "seat": "Buy",
+      "text": "연방 ABIS 레퍼런스가 생겼다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "1Q $2.5M을 잊으면 안 된다"
+     },
+     {
+      "seat": "Sell",
+      "text": "선행 이익 적자에 EV/매출 3배"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "옵션이 기본 주식의 절반이다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "상한 $64.3M은 옵션이다 — 의무는 $7.4M뿐"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "기본분만으로도 매출 바닥이 올라간다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "ABIS 확정분은 $2.5M이고 대부분 3Q에 인식됐다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "옵션은 행사가 $2.28이라 행사되면 현금이 들어온다 — 순희석은 약 300만 주"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "300만 주도 15% 희석이다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Sell",
+      "text": "성장 동종 Evolv는 5.5배다 — 3배가 비싸다고 단정할 수 없다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "4Q Evidence 매출이 가른다",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "대형 입찰 일정이 나와야 한다",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Neutral",
+      "text": "두 분기 더 본다",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Sell",
+      "text": "흑자 전환 추정이 나오면 바꾼다",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "보호예수 만료 뒤 판단",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "살아남은 논거는 둘이다 — DOJ 기본분이 매출 바닥을 올린다는 것과, 선행 이익 적자·희석·보호예수 만료가 배수를 누른다는 것. 계약 시점 효과인지 레버리지인지는 4Q·1Q 실적이 가른다",
+   "dissent": "Buy 자리: 연방 ABIS 레퍼런스가 대형 입찰로 이어지면 지금 매출 규모가 몇 배로 바뀐다"
+  }
+ },
+ "ladder": {
+  "exit": {
+   "ev_sales": 3.0,
+   "net_margin": 0.15,
+   "opm": 0.2,
+   "basis": "출구 EV/매출 3배 = 지금 배수와 Mitek(3.6배) 사이, 성숙기 소프트웨어 영업이익률 20%·순이익률 15% 가정(추정)"
+  },
+  "base": {
+   "opm": -0.258,
+   "eps": -0.313,
+   "basis": "TTM 영업이익률 −25.8%(영업이익 −$4.93M ÷ 매출 $19.13M). EPS = 4Q25 −0.118 + 1Q26 −0.18 + 2Q26 −0.04 + 3Q26 +0.03 = −$0.31(분기 합)",
+   "cagr_from": null
+  },
+  "refs": [
+   {
+    "label": "FY2027 매출 추정($M)",
+    "value": 25.7
+   },
+   {
+    "label": "DOJ 기본분($M)",
+    "value": 7.41
+   },
+   {
+    "label": "DOJ 상한($M)",
+    "value": 64.3
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "시가총액 약 $130M — 매출 약 $40M에 EV/매출 3배, 또는 매출 $30M·영업이익률 흑자 전환",
+    "outlook": "DOJ 옵션 행사와 연방 ABIS 추가 계약 1~2건이 함께 필요하다"
+   },
+   "3": {
+    "verdict": "조건부",
+    "path": "시가총액 약 $190M — 매출 약 $60M",
+    "outlook": "FBI·DHS급 대형 ABIS 교체 입찰 1건 수주가 필요하다"
+   },
+   "5": {
+    "verdict": "경로 미확인",
+    "path": "시가총액 약 $320M — 매출 약 $100M",
+    "outlook": "대형 입찰 다수와 Watch·Evidence 상업 확장이 필요 — 공개 근거 없음"
+   },
+   "10": {
+    "verdict": "경로 미확인",
+    "path": "시가총액 약 $640M — 매출 약 $200M",
+    "outlook": "Mitek 규모(매출 $200M) — 공개 근거 없음"
+   }
+  },
+  "summary": "시가총액 약 $64M이라 사다리는 2·3·5·10배다. 10배는 희귀 사건이다"
+ },
+ "multiple_view": {
+  "adj": -0.05,
+  "why": "−5%: 고객 2곳이 3Q 매출의 50%(10-Q)이고 CFO가 11/16 사임해 공시 신뢰 위험이 있다. 희석(옵션)은 주식 수로 이미 반영되므로 다시 빼지 않는다",
+  "evidence": [
+   "10-Q 고객 집중 A 23%·B 27% https://www.sec.gov/Archives/edgar/data/2077709/000119312526459575/roc-20260930.htm",
+   "CFO 사임 8-K https://www.sec.gov/Archives/edgar/data/2077709/000121390026121637/ea0312699-8k_rank.htm"
+  ]
+ },
+ "target_view": {
+  "adj": 0.0,
+  "why": "요인에 없는 조정은 하지 않는다"
+ },
+ "scenario_probs": {
+  "bear": 0.45,
+  "base": 0.2,
+  "bull": 0.35
+ },
+ "scenario_probs_why": "다음 해 매출 성장 범위가 애널리스트 2명 추정이라 좁게 잡혀 기본 구간 확률이 10%로 낮다 — DOJ 기본분($7.41M)이 확정 계약이라 기본 경로 가능성을 10%p 올리고 강세 −5%p·약세 −5%p",
+ "unknown_hunt": [
+  {
+   "item": "고객 A·B 이름",
+   "tried": [
+    "3Q26 10-Q 고객 집중 표",
+    "3Q26 어닝콜",
+    "FY2025 10-K"
+   ],
+   "found": "없음 — Customer A·B로만 공시"
+  },
+  {
+   "item": "반복 매출 비중·NRR",
+   "tried": [
+    "10-Q 매출 인식 정책",
+    "10-K",
+    "3Q26 어닝콜"
+   ],
+   "found": "없음 — 공시하지 않는다"
+  },
+  {
+   "item": "수주(B/B)",
+   "tried": [
+    "10-Q(RPO만)",
+    "어닝콜",
+    "8-K 계약 공시"
+   ],
+   "found": "없음 — 건별 계약만 공시"
+  },
+  {
+   "item": "제품별 매출총이익률",
+   "tried": [
+    "10-Q 부문 정보(단일 부문)",
+    "어닝콜",
+    "보도자료"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "직원 수",
+   "tried": [
+    "10-Q",
+    "3Q 콜",
+    "보도자료"
+   ],
+   "found": "없음 — 10-K Human Capital 원문은 이번 회차 미대조"
+  },
+  {
+   "item": "12/4 −8.8% 원인",
+   "tried": [
+    "SEC 제출 목록(12/3 Form 4 6건)",
+    "회사 보도자료",
+    "뉴스 검색"
+   ],
+   "found": "없음 — Form 4 내용 미대조, 원인 미확인"
+  },
+  {
+   "item": "Form 4 $4.1M 매도 신고자",
+   "tried": [
+    "people_pack Form 4 요약",
+    "SEC 제출 목록",
+    "10-Q 10b5-1 공시"
+   ],
+   "found": "없음 — 요약만 확보, 신고자 미대조"
+  },
+  {
+   "item": "NIST 평가 순위",
+   "tried": [
+    "10-K",
+    "3Q 콜",
+    "회사 IR"
+   ],
+   "found": "없음 — 회사 주장만, NIST 원자료 미대조"
+  },
+  {
+   "item": "리드타임(주문→가동)",
+   "tried": [
+    "DOJ 8-K",
+    "3Q 콜",
+    "10-Q"
+   ],
+   "found": "없음 — DOJ 착수 8일만 확인"
+  },
+  {
+   "item": "이 회사 프로그램을 특정한 세출 조항",
+   "tried": [
+    "3Q26 어닝콜",
+    "FY2025 10-K 정부 규제 절",
+    "3Q26 10-Q 위험 요인"
+   ],
+   "found": "없음 — 세출 법안 번호·조항 미확인"
+  },
+  {
+   "item": "이 회사를 직접 겨냥한 행정명령",
+   "tried": [
+    "FY2025 10-K",
+    "3Q26 어닝콜",
+    "SEC 8-K 목록(2026)"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "외국산 생체인식 조달 제한 법안 번호",
+   "tried": [
+    "FY2025 10-K 경쟁·규제 절",
+    "3Q26 어닝콜",
+    "3Q26 10-Q"
+   ],
+   "found": "없음 — 회사가 법안을 특정하지 않는다"
+  },
+  {
+   "item": "제품별 원가 구성(BOM 몫)",
+   "tried": [
+    "3Q26 10-Q 매출원가",
+    "FY2025 10-K",
+    "3Q26 어닝콜"
+   ],
+   "found": "없음 — 단일 부문, 원가 분해 미공시 → 업계 구조 추정 범위로 둠"
+  },
+  {
+   "item": "설치 기반(고객 수·라이선스 수)",
+   "tried": [
+    "3Q26 10-Q",
+    "FY2025 10-K",
+    "3Q26 어닝콜"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "배수 사다리 5·10배 경로",
+   "tried": [
+    "DOJ 계약 8-K",
+    "3Q26 어닝콜 파이프라인 설명",
+    "Fiscal.ai·거리 컨센서스 FY2028"
+   ],
+   "found": "없음 — 대형 입찰 금액·일정 미공개"
+  },
+  {
+   "item": "연산 인프라 공급사·클라우드 계약",
+   "tried": [
+    "FY2025 10-K",
+    "3Q26 10-Q",
+    "3Q26 어닝콜"
+   ],
+   "found": "없음"
+  }
+ ],
+ "assets": {
+  "as_of": "3Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2025-12-31",
+   "2024-12-31"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     0.786,
+     0.786
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   0.517,
+   0.382
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     0.0,
+     0.0
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   },
+   {
+    "name": "무형자산 합계(항목 미분해)",
+    "kind": "finite",
+    "gross": [
+     0.008,
+     0.011
+    ],
+    "accum": [
+     0.005,
+     0.004
+    ],
+    "acquired": true,
+    "split": false
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2025,
+    "dep": 0.136,
+    "amort": 0.002
+   },
+   {
+    "year": 2024,
+    "dep": 0.136,
+    "amort": 0.002
+   }
+  ],
+  "quarters": [
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "da": 0.034,
+    "ppe_net": 0.269,
+    "ppe_gross": 0.786
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "da": 0.039,
+    "ppe_net": 0.445,
+    "ppe_gross": 1.001
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "da": 0.064,
+    "ppe_net": 1.03,
+    "ppe_gross": 1.651
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "da": 0.254,
+    "ppe_net": 1.664,
+    "ppe_gross": 2.358
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "hist": [
+   {
+    "q": "4Q25",
+    "end": "2025-12-31",
+    "rev": 3.487,
+    "ebit": -1.74,
+    "cogs": 1.091,
+    "capex": null,
+    "da": 0.034,
+    "amort": 0.0,
+    "bal": {
+     "ar": null,
+     "inv": 0.027,
+     "prepaid": 0.421,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 1.211,
+     "ppe": 0.269,
+     "rou": 1.088,
+     "goodwill": 0.0,
+     "intangibles": 0.002,
+     "other": 0.03
+    },
+    "lease": 1.218
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-03-31",
+    "rev": 2.549,
+    "ebit": -3.015,
+    "cogs": 0.543,
+    "capex": null,
+    "da": 0.039,
+    "amort": 0.0,
+    "bal": {
+     "ar": null,
+     "inv": 0.034,
+     "prepaid": 0.473,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 0.509,
+     "ppe": 0.445,
+     "rou": 1.018,
+     "goodwill": 0.0,
+     "intangibles": 0.005,
+     "other": 0.038
+    },
+    "lease": 1.144
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-06-30",
+    "rev": 5.093,
+    "ebit": -0.775,
+    "cogs": 0.526,
+    "capex": null,
+    "da": 0.064,
+    "amort": 0.0,
+    "bal": {
+     "ar": null,
+     "inv": 0.034,
+     "prepaid": 0.695,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 0.509,
+     "ppe": 1.03,
+     "rou": 0.946,
+     "goodwill": 0.0,
+     "intangibles": 0.005,
+     "other": 0.027
+    },
+    "lease": 1.068
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-09-30",
+    "rev": 8.005,
+    "ebit": 0.598,
+    "cogs": 0.815,
+    "capex": 0.707,
+    "da": 0.254,
+    "amort": 0.009,
+    "bal": {
+     "ar": null,
+     "inv": 0.376,
+     "prepaid": 0.839,
+     "ap": null,
+     "accrued": null,
+     "deferred_rev": 0.509,
+     "ppe": 1.664,
+     "rou": 0.873,
+     "goodwill": 0.115,
+     "intangibles": 0.685,
+     "other": 0.033
+    },
+    "lease": 0.992
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2024,
+     5.684
+    ],
+    [
+     2025,
+     6.772
+    ]
+   ],
+   "sga": [
+    [
+     2024,
+     7.543
+    ],
+    [
+     2025,
+     8.339
+    ]
+   ]
+  },
+  "missing": [
+   "분기 감가상각·유형자산(순액) 9분기",
+   "분기 매출·영업이익 8분기",
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "overrides": {
+  "margin_base": {
+   "m0": -0.2,
+   "target": 0.1,
+   "year_target": 4,
+   "lr": 0.2,
+   "lam": 0.35
+  },
+  "why": "규칙이 Fiscal 모델 추정(FY2027 이익률 −29%)을 장기 −24%로 이어 붙여 소프트웨어 사업을 잘못 그린다. 매출총이익률 90%(2개 분기)·3Q 영업이익률 +7.5%(10-Q), 흑자 동종 Mitek 17%·Intellicheck 12.5%(LTM), 거리 컨센서스 FY2027 4Q EPS +$0.01을 근거로 1년차 −20% → 4년차 +10% → 장기 20%로 둔다(추정). 인력 증원·Evidence 서비스 비중 때문에 목표를 동종 흑자 중앙보다 낮게 잡았다"
+ }
+}
