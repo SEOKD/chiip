@@ -1,0 +1,2229 @@
+{
+ "id": "jp-mitsuikinzoku",
+ "name": "미쓰이금속",
+ "ticker": "5706",
+ "as_of": "2026-12-17",
+ "unit": "BJPY",
+ "currency_symbol": "¥",
+ "unit_usd": 6451612.9,
+ "industry": "nonferrous_materials",
+ "industry_why": "매출의 약 절반이 아연·납·구리 제련(금속)이고 영업이익의 대부분은 동박·촉매(기능재료)에서 나온다 — 업종 베타는 비철 소재 추정값(등록부 nonferrous_materials, 미대조)을 쓴다",
+ "region_mix": {
+  "JP": 0.4,
+  "ASIA": 0.5,
+  "US": 0.1
+ },
+ "region_why": "지역별 매출은 결산설명자료에 없다 — 동박은 대만·한국·중국 기판·CCL 회사, 촉매는 인도·인도네시아 이륜차, 금속은 일본 내 판매가 많다는 사업 구조로 나눈 추정(유가증권보고서 지역 정보 미열람)",
+ "tax": 0.31,
+ "main_metric": "eps",
+ "main_metric_why": "흑자 회사이고 감가상각이 EBITDA의 약 17%(TTM 감가 약 ¥29B ÷ EBITDA 약 ¥178B)라 EPS가 주요 지표다. 회사도 순이익·배당(DOE)으로 가이던스를 낸다",
+ "profile": {
+  "price": 1183.0,
+  "shares_basic": 0.57213858,
+  "shares_date": "2026-09-30",
+  "cash": 61.45,
+  "debt": 125.932,
+  "customer_deposits": 0.0,
+  "source": "가격 = TradingView 12/16 종가 ¥1,183(10:1 분할 뒤). 주식 = 발행 574,203,890 − 자기주식 2,065,310(2Q 결산단신). 현금 ¥61.45B·차입 ¥125.93B(단기 44.93 + CP 13 + 1년 내 사채 10 + 사채 30 + 장기 28.00) = 2Q 결산단신 중간 연결 재무상태표, 리스 부채는 차입에 넣지 않음"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "options": 0.0,
+  "rsu": 0,
+  "warrants": 0,
+  "converts_shares": 0.0,
+  "date": "2026-09-30",
+  "source": "2Q 결산단신 1쪽 '잠재주식 조정 후 1주당 중간순이익' 칸이 비어 있다(희석 증권 없음)"
+ },
+ "financials": {
+  "rev_ttm": 825.3,
+  "ebit_ttm": 148.7,
+  "invested_capital": 513.8,
+  "capex_ttm": 34.0,
+  "da_ttm": 29.3,
+  "sbc_ttm": 0.0,
+  "basis": "일본 기준(J-GAAP) 연결",
+  "note": "TTM = 3Q·4Q FY3/26 + 1Q·2Q FY3/27. 매출 177.9+216.3+201.6+229.5 = ¥825.3B, 영업이익 32.0+59.2+21.0+36.5 = ¥148.7B(2Q 결산설명자료 25쪽 분기표). 투하자본 = 자기자본 440.42 + 비지배지분 8.86 + 차입 125.93 − 현금 61.45. 감가상각 TTM = FY3/26 ¥29.8B − 상반기분 약 ¥14.5B(추정) + 1H FY3/27 ¥14.0B. 설비투자 TTM은 FY3/26 실적 약 ¥31.4B에 1H FY3/27 ¥16.7B를 반영한 추정(분기 설비투자 미공시)"
+ },
+ "peers_basis": "ntm",
+ "peers_source": "일본 비철·동박 상장사 5곳. Fwd 1Y P/E = 카부요호 '12개월 뒤 예상 EPS'(12/16 컨센서스) 기준, 매출·이익률·현금·차입·성장은 yfinance 개요(Easyconomics 12/17), 시가총액 = 12/16 종가 × 발행 주식",
+ "peers": [
+  {
+   "ticker": "JX금속",
+   "key": "TSE:5016",
+   "rev": 1019.7,
+   "ebit_margin": 0.113,
+   "mcap": 1637.0,
+   "pb": 2.42,
+   "debt": 464.8,
+   "cash": 79.0,
+   "ev_sales": 1.98,
+   "growth": 0.32,
+   "pe_fwd": 9.8,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "후루카와전기",
+   "key": "TSE:5801",
+   "rev": 1434.6,
+   "ebit_margin": 0.071,
+   "mcap": 1389.8,
+   "pb": 3.06,
+   "debt": 333.1,
+   "cash": 79.0,
+   "ev_sales": 1.15,
+   "growth": 0.175,
+   "pe_fwd": 9.5,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "미쓰비시머티리얼",
+   "key": "TSE:5711",
+   "rev": 2261.5,
+   "ebit_margin": 0.073,
+   "mcap": 472.7,
+   "pb": 0.56,
+   "debt": 636.8,
+   "cash": 163.3,
+   "ev_sales": 0.42,
+   "growth": 0.632,
+   "pe_fwd": 4.6,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "스미토모금속광산",
+   "key": "TSE:5713",
+   "rev": 2014.3,
+   "ebit_margin": 0.114,
+   "mcap": 1583.8,
+   "pb": 0.75,
+   "debt": 683.1,
+   "cash": 135.0,
+   "ev_sales": 1.06,
+   "growth": 0.278,
+   "pe_fwd": 8.6,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "DOWA홀딩스",
+   "key": "TSE:5714",
+   "rev": 923.3,
+   "ebit_margin": 0.071,
+   "mcap": 430.5,
+   "pb": 0.9,
+   "debt": 106.2,
+   "cash": 46.8,
+   "ev_sales": 0.53,
+   "growth": 0.539,
+   "pe_fwd": 7.6,
+   "ev_ebitda_fwd": null
+  }
+ ],
+ "scenario_probs": {
+  "bear": 0.4,
+  "base": 0.2,
+  "bull": 0.4
+ },
+ "scenario_probs_why": "계산값(약세 45·기본 10·강세 45)은 다음 해 매출 컨센서스 범위가 없어 기본 구간이 ±1%p로 좁게 잘린 결과다. 회사 가이던스(매출 ¥875B)와 반기 계획이 1년차를 좁혀 주므로 기본을 +10%p, 약세·강세를 각각 −5%p",
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "multiple_view": {
+  "adj": 0.0,
+  "why": "동종 중앙값(8.6배)은 금속 가격에 이익이 흔들리는 제련사 무리다. 미쓰이금속은 영업이익의 약 87%(1H 기능재료 ¥46.4B ÷ 전사 ¥57.5B)를 동박·촉매에서 벌어 무리보다 이익의 질이 높지만, 그 차이는 해자·성장 조정에서 이미 잰다 — 판단 조정은 두지 않는다",
+  "evidence": []
+ },
+ "next_event": {
+  "date": "2027-02-12",
+  "tag": "3Q FY3/27 결산 발표(예상 — 전년 2/13, 회사 IR 달력 미게시) — MicroThin 판매량이 월 4,290k㎡ 계획을 지키는지, 추가 판가 인상이 들어갔는지"
+ },
+ "guidance": {
+  "rev_fy0": [
+   875.0,
+   875.0
+  ],
+  "op_fy0": 99.0,
+  "ni_fy0": 78.0,
+  "eps_fy0": 136.33,
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "long_term": "25중계(2025~2030): 2030년도 경상이익 ¥150B(기능재료 ¥130B). 동박 영업이익은 FY2025 대비 2030년도 3.2배, 2033년도 5.5배를 상정(2Q 설명자료 7쪽, 2026-11-10)",
+  "history": "FY3/27 가이던스: 5/13 첫 제시 → 8/7 매출 ¥850.0B·영업이익 ¥94.0B·경상 ¥100.0B·순이익 ¥80.0B → 11/10 매출 ¥875.0B·영업이익 ¥99.0B·경상 ¥104.0B·순이익 ¥78.0B(퇴직급여 제도 종료손 ¥6.4B로 순이익만 −¥2.0B). 연간 배당 ¥24.5 → ¥32(DOE 3.5% → 4.0%)",
+  "source": "2Q 결산단신·결산설명자료(2026-11-10) https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060",
+  "next": {
+   "period": "3Q27",
+   "rev": 221950,
+   "rev_cons": 207752,
+   "eps": 33.6,
+   "unit": "¥M",
+   "note": "회사는 하반기 합계(매출 ¥443.9B·영업이익 ¥41.5B·순이익 ¥38.5B)만 밝혔다 — 3Q 값은 하반기 ÷ 2 근사. 분기 매출 컨센서스 = FY3/27 컨센서스 ¥846.6B − 1H 실적 ¥431.1B를 3Q·4Q에 반씩"
+  }
+ },
+ "raw": {
+  "retrieved_at": "2026-12-17T09:30:00+09:00",
+  "fiscal_profile": {
+   "companyKey": "TSE:5706",
+   "price": 1183.0,
+   "market_cap": 676.84,
+   "total_cash": 61.45,
+   "total_debt": 125.932,
+   "shares_outstanding": 0.57213858,
+   "as_of": "2026-12-16",
+   "balance_date": "2026-09-30",
+   "note": "Fiscal.ai는 미쓰이금속을 다루지 않는다(TSE_5706·OTC_MMSMY 'Company not found', 12/17). 원자료 개요는 yfinance(Easyconomics company_profile jp: 가격 ¥1,183·시총 ¥676.84B·현금 ¥61.45B·차입 ¥125.93B)와 2Q 결산단신으로 대조",
+   "auditUrl": "https://www.tradingview.com/symbols/TSE-5706/"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2026Q3": 177.9,
+    "2026Q4": 216.3,
+    "2027Q1": 201.6,
+    "2027Q2": 229.5
+   },
+   "op_income": {
+    "2026Q3": 32.0,
+    "2026Q4": 59.2,
+    "2027Q1": 21.0,
+    "2027Q2": 36.5
+   },
+   "note": "회계연도 분기(3월 결산): 2027Q1 = 2026년 4~6월. 2Q 결산설명자료 25쪽 분기표(억 엔 → ¥B)"
+  },
+  "balance_2026_09_30": {
+   "equity": 449.28,
+   "debt_current": 67.929,
+   "debt_lt": 58.003,
+   "cash": 61.45,
+   "st_investments": 0.0,
+   "inventory": 254.106,
+   "total_assets": 743.5,
+   "source": "2Q 결산단신 중간 연결 재무상태표: 현금·예금 ¥61.45B, 단기차입 ¥44.93B·CP ¥13.0B·1년 내 상환 사채 ¥10.0B, 사채 ¥30.0B·장기차입 ¥28.0B, 순자산 ¥449.28B(자기자본 ¥440.42B + 비지배 ¥8.86B), 재고(제품 ¥74.97B·재공품 ¥69.79B·원재료 ¥109.35B)"
+  },
+  "estimates_sales_m": {
+   "2027Q1(실적)": 201600,
+   "2027Q2(실적)": 229500,
+   "2027Q3": 207752,
+   "2027Q4": 207752
+  },
+  "consensus_sources": {
+   "FY3/27": "카부요호 12/16: 매출 ¥846,604M·영업이익 ¥104,514M·경상 ¥109,887M·순이익 ¥80,859M. 경상이익 컨센서스 4주 전 ¥115,017M → 1주 전 ¥113,087M → ¥109,887M(−4.5%)",
+   "NTM": "카부요호 12/16: 12개월 뒤 예상 EPS ¥147.6, 목표주가 평균 ¥2,882(전주 대비 −29.7%), 레이팅 4.89(강세 8·다소 강세 1, 9명)",
+   "FY3/28": "컨센서스 미확인(공개 페이지에 다음 해 행 없음, 12/17 확인). Fwd 2Y·3Y EPS는 25중계 2030년 경상이익 ¥150B 경로로 보간한 외삽"
+  },
+  "source_coverage": {
+   "fiscal": "미지원(TSE_5706 없음)",
+   "easyconomics": "company_profile(jp) — yfinance 경유 개요",
+   "zacks": "미지원",
+   "tradingview": "시세·일봉·월봉(실측 고가·저가), 문서·전사 없음",
+   "kabuyoho": "컨센서스·12개월 선행 EPS·목표가·레이팅(9명)",
+   "company": "결산단신·결산설명자료·결산설명회 의사록(1Q·2Q)"
+  },
+  "rf_local": {
+   "JP10Y": 0.02694,
+   "as_of": "2026-12-16",
+   "source": "drivers.yaml 값 유지(TradingView TVC:JP10Y 12/16 조회분)"
+  },
+  "shares_cover_implied": 0.57213858,
+  "sec_checks": {
+   "note": "일본 상장사라 SEC 10-K·10-Q가 없다. R-20261031-01 네 곳 대응: ① 구매 약정 — 결산단신·설명자료에 없음(유가증권보고서 미열람), 말레이시아 신공장 투자 결정 ¥190B(토지 ¥14B·건물 ¥32B·설비 ¥144B)는 이사회 결의 ② 제한 현금 — 결산단신에 없음 ③ 10% 초과 고객 — 결산 자료에 없음 ④ 정부 지원 — 하반기 조성금 수입 ¥5.6B(특별이익) 예상(설명자료 12쪽, 내용 미기재)"
+  },
+  "trailing_pe_note": "후행 P/E = 분기말 월봉 종가 ÷ 그 분기까지 4개 분기 순이익 ÷ 2026-09 말 주식 수(분할 뒤 572.1M주로 통일)"
+ },
+ "consensus": {
+  "rev": {
+   "FY2027": 846.604
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "ebit_margin": {
+   "FY2027": 0.1235
+  },
+  "n_analysts": 9,
+  "revisions_90d": {
+   "ordinary_income_4w": -0.0446
+  },
+  "quarters_est": {
+   "2027Q3": 207.752,
+   "2027Q4": 207.752
+  },
+  "quarters_act": {
+   "2026Q3": 177.9,
+   "2026Q4": 216.3,
+   "2027Q1": 201.6,
+   "2027Q2": 229.5
+  },
+  "eps_quarters_est": {},
+  "ratings": {
+   "strong_buy": 8,
+   "buy": 1,
+   "hold": 0,
+   "sell": 0,
+   "strong_sell": 0,
+   "as_of": "2026-12-16",
+   "source": "카부요호 9명: 강세 8·다소 강세 1, 목표주가 평균 ¥2,882(12/16 종가 대비 +144%, 전주 대비 −29.7%)"
+  },
+  "note": "Fiscal.ai·Zacks 미지원. 컨센서스는 카부요호(12/16). FY3/27 컨센서스 매출 ¥846.6B는 회사 가이던스 ¥875.0B보다 낮고 영업이익 ¥104.5B·순이익 ¥80.9B는 가이던스(¥99.0B·¥78.0B)보다 높다",
+  "surprise": [
+   {
+    "period": "2026Q3",
+    "metric": "매출",
+    "unit": "백만 엔",
+    "actual": 177900,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 52.43,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q4",
+    "metric": "매출",
+    "unit": "백만 엔",
+    "actual": 216300,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q4",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 73.76,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2027Q1",
+    "metric": "매출",
+    "unit": "백만 엔",
+    "actual": 201600,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2027Q1",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 29.36,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2027Q2",
+    "metric": "매출",
+    "unit": "백만 엔",
+    "actual": 229500,
+    "est": 212400,
+    "est_src": "시세 원천",
+    "basis": "gaap"
+   },
+   {
+    "period": "2027Q2",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 39.71,
+    "est": 48.26,
+    "est_src": "시세 원천",
+    "basis": "gaap"
+   }
+  ],
+  "price_window": {
+   "from": 1752.5,
+   "to": 1183.0,
+   "note": "2Q 발표일 11/10 종가 ¥1,752.5(TradingView 일봉) → 12/16 ¥1,183"
+  }
+ },
+ "call": {
+  "date": "2026-11-10",
+  "prev_date": "2026-08-07",
+  "tone": "up",
+  "tone_delta": null,
+  "guidance_direction": "raise",
+  "kpis": {
+   "rev_1h_b": 431.1,
+   "op_1h_b": 57.5,
+   "op_2h_plan_b": 41.5,
+   "microthin_2q_kk_m2_month": 4440,
+   "microthin_pkg_2q": 3800,
+   "vsp_2q_t_month": 730,
+   "optical_microthin_fy_k_m2_month": ">700",
+   "fcf_1h_b": 0.5,
+   "inventory_up_1h_b": 42.6
+  },
+  "guidance_changes": [
+   "FY3/27 매출 ¥850.0B → ¥875.0B, 영업이익 ¥94.0B → ¥99.0B, 경상 ¥100.0B → ¥104.0B",
+   "순이익 ¥80.0B → ¥78.0B(퇴직급여 제도 종료손 ¥6.4B)",
+   "DOE 3.5% → 4.0%, 연간 배당 ¥24.5 → ¥32(분할 뒤 기준)",
+   "하반기 은 가격 전제 $65 → $55/oz — 금속 부문 하반기 영업이익 −¥3.3B"
+  ],
+  "new_topics": [
+   "말레이시아 동박 신공장 ¥190B 결정 — 2031년 4월부터 가동, MicroThin 월 10,000k㎡·VSP 월 2,000t(2단계 2033년 12,000k㎡·2,600t)",
+   "동박 영업이익 FY2025 대비 2030년도 3.2배·2033년도 5.5배 상정",
+   "광트랜시버용 MicroThin FY3/27 월 700k㎡ 초과(FY3/26 월 100~150k㎡)",
+   "MicroThin 과년도 매출 정산 ¥2.8B(2Q 일회성)",
+   "하반기 추가 판가 인상 검토",
+   "FaradFlex 판매량 실수 공개"
+  ],
+  "dropped_topics": [
+   "1Q에 말한 'VSP 말레이시아 고객 인증 지연' — 2Q에는 '영향 없음, 이미 해소'로 바뀌었다"
+  ],
+  "risks": [
+   "하반기 재고 요인 −¥13.3B(상반기 플러스 소멸 + 하반기 마이너스)",
+   "1H 재고 +¥42.6B로 영업현금흐름 ¥14.9B·FCF ¥0.5B",
+   "은·아연 가격 하락 시 금속 부문 이익 감소(아연 ±$100/t = 경상 ±¥1.48B)",
+   "MicroThin 2Q 출하가 시기 차이로 계획을 밑돌았다"
+  ],
+  "qa_focus": [
+   "애널리스트(증권사명 비공개): 말레이시아 ¥190B 자금 조달·감가상각 연수",
+   "VSP·MicroThin 2030년 이후 가동률",
+   "1Q → 2Q 기능재료 실력 이익 +¥6.0B의 이유",
+   "HVLP4 점유율·경쟁사 잠식 여부",
+   "광트랜시버용 MicroThin 비중"
+  ],
+  "answer": "쟁점(동박 투자 부담과 수요 지속성)에 회사는 '부채 여력이 ¥300~400B라 ¥190B는 그 안에서 영업현금흐름 우선·부족분 차입으로 댄다', '투자로 ROIC가 일시 내려가도 2024년도 수준 아래로는 안 간다', 'MicroThin은 양산하는 경쟁사가 없고 HVLP 상위 등급에서 점유율을 잃는 움직임도 없다'고 답했다. 데이터센터 투자 지속성 자체에 대한 질문·답은 의사록에 없다",
+  "source": "2Q 결산설명회 의사록(회사 공개, 2026-11-17) https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060",
+  "tone_note": "통기 매출·영업이익 상향 + 동박 대형 증설 = up(순이익 하향은 일회성 특별손실)",
+  "deltas": [
+   {
+    "id": "F1",
+    "kind": "업데이트",
+    "item": "통기 매출 가이던스",
+    "label": "매출 가이던스 ¥875B",
+    "prior": "¥850.0B(8/7)",
+    "latest": "¥875.0B(11/10)",
+    "driver": "rev0",
+    "shift": 0.029,
+    "confidence": 0.8,
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060"
+   },
+   {
+    "id": "F2",
+    "kind": "신규",
+    "item": "말레이시아 동박 신공장",
+    "label": "말레이시아 ¥190B 증설",
+    "prior": "2030년까지 ¥42B 증강(8/7)",
+    "latest": "¥190B 추가, 2031~2033년 MicroThin·VSP 능력 1.5~2배",
+    "driver": "growth_end",
+    "shift": 0.005,
+    "confidence": 0.5,
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   },
+   {
+    "id": "F3",
+    "kind": "업데이트",
+    "item": "VSP 고객 인증",
+    "label": "VSP 인증 지연 해소",
+    "prior": "말레이시아 VSP 고객 인증 지연(8/7)",
+    "latest": "영향 없음, 판매량 상회(11/10)",
+    "driver": "growth_start",
+    "shift": 0.01,
+    "confidence": 0.8,
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   },
+   {
+    "id": "F4",
+    "kind": "업데이트",
+    "item": "광트랜시버용 MicroThin",
+    "label": "광모듈용 월 70만㎡",
+    "prior": "월 600k㎡ 초과(8/7)",
+    "latest": "월 700k㎡ 초과(11/10)",
+    "driver": "growth_start",
+    "shift": 0.005,
+    "confidence": 0.8,
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   },
+   {
+    "id": "F5",
+    "kind": "부정",
+    "item": "금속 부문 하반기",
+    "label": "은 가격 전제 하향",
+    "prior": "은 $65/oz·금속 경상 ¥26.5B",
+    "latest": "은 $55/oz·금속 경상 ¥24.5B",
+    "driver": "margin_m0",
+    "shift": -0.003,
+    "confidence": 0.8,
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   },
+   {
+    "id": "F6",
+    "kind": "신규",
+    "item": "동박 추가 판가 인상",
+    "label": "추가 판가 인상 검토",
+    "prior": "MicroThin 추가 인상 예정 없음(8/7)",
+    "latest": "하반기 추가 인상 구체 검토(11/10)",
+    "driver": "margin_target",
+    "shift": 0.005,
+    "confidence": 0.3,
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   }
+  ],
+  "script": {
+   "kind": "녹취 요약",
+   "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060",
+   "date": "2026-11-17",
+   "via": "company"
+  }
+ },
+ "customers": {
+  "none": "회사는 동박·촉매 고객 이름과 10% 초과 고객을 결산단신·설명자료·의사록에서 밝히지 않는다. 의사록은 '모든 CCL 회사와 거래하지는 않지만 상위 등급 동박을 쓰는 CCL 회사는 대부분 덮는다'고만 했다 — 패키지 기판 회사·CCL 회사 이름은 공시 확인 전 가설이라 몫을 적지 않는다"
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "J-GAAP",
+  "summary": "1H 매출총이익률 23.1%(전년 21.9%), 판관비 9.8%(전년 11.0%), 영업이익률 13.3%(전년 10.9%). 동박의 판가 인상·믹스 개선과 금속 가격 상승에 따른 재고 이익이 겹쳤다 — 하반기는 재고 요인이 −¥13.3B로 돌아 영업이익률 9.3% 계획",
+  "periods": [
+   {
+    "period": "1H FY3/26",
+    "rev": 364.3,
+    "cogs": 284.5,
+    "rd": 0.0,
+    "sga": 40.1,
+    "other": 0.0
+   },
+   {
+    "period": "1H FY3/27",
+    "rev": 431.1,
+    "cogs": 331.4,
+    "rd": 0.0,
+    "sga": 42.1,
+    "other": 0.0
+   }
+  ],
+  "costs": [
+   {
+    "name": "제련 원료(아연·납 정광, 구리 원료)",
+    "stage": "매출원가",
+    "pct_rev": 0.42,
+    "prior_pct": 0.4,
+    "fixed": 0.0,
+    "driver": "LME 아연·납·구리 가격, 제련 수수료(TC)",
+    "basis": "추정",
+    "source": "금속 부문 매출 비중과 제련 마진 구조로 역산(원료비 미공시)",
+    "input": "zinc"
+   },
+   {
+    "name": "동박용 구리 원료",
+    "stage": "매출원가",
+    "pct_rev": 0.07,
+    "prior_pct": 0.06,
+    "fixed": 0.0,
+    "driver": "LME 구리 가격(콜: 원료비 악화 1H −¥4.0B)",
+    "basis": "추정",
+    "source": "2Q 의사록 — 동박 원료비 악화 액수",
+    "input": "copper"
+   },
+   {
+    "name": "촉매용 귀금속(팔라듐·로듐)",
+    "stage": "매출원가",
+    "pct_rev": 0.07,
+    "prior_pct": 0.07,
+    "fixed": 0.0,
+    "driver": "귀금속 가격(촉매 귀금속 가격 영향 1H +¥1.6B)",
+    "basis": "추정",
+    "source": "2Q 설명자료 14쪽"
+   },
+   {
+    "name": "에너지(전력·코크스)",
+    "stage": "매출원가",
+    "pct_rev": 0.05,
+    "prior_pct": 0.05,
+    "fixed": 0.3,
+    "driver": "전력 단가 — 금속 부문 에너지 비용 1H −¥1.1B",
+    "basis": "추정",
+    "source": "2Q 설명자료 16쪽"
+   },
+   {
+    "name": "인건비",
+    "stage": "매출원가",
+    "pct_rev": 0.07,
+    "prior_pct": 0.08,
+    "fixed": 0.9,
+    "driver": "인원·임금",
+    "basis": "추정",
+    "source": "종업원 8,188명(yfinance 개요) × 업계 평균 임금 가정"
+   },
+   {
+    "name": "감가상각",
+    "stage": "매출원가",
+    "pct_rev": 0.032,
+    "prior_pct": 0.04,
+    "fixed": 1.0,
+    "driver": "설비 투자(FY3/27 계획 ¥55.0B)",
+    "basis": "공시",
+    "source": "2Q 결산단신 현금흐름표 감가상각 ¥14.0B ÷ 매출 ¥431.1B"
+   },
+   {
+    "name": "판관비",
+    "stage": "판관비",
+    "pct_rev": 0.098,
+    "prior_pct": 0.11,
+    "fixed": 0.7,
+    "driver": "본부 비용·사업 추진 비용",
+    "basis": "공시",
+    "source": "2Q 설명자료 8쪽 손익계산서"
+   },
+   {
+    "name": "기타 매출원가",
+    "stage": "매출원가",
+    "pct_rev": 0.057,
+    "prior_pct": 0.071,
+    "fixed": 0.5,
+    "driver": "보조 재료·외주·물류·재고 평가",
+    "basis": "추정",
+    "source": "매출원가 76.9%에서 위 항목을 뺀 나머지"
+   }
+  ],
+  "products": [
+   {
+    "name": "동박(MicroThin·VSP·FaradFlex)",
+    "rev_share": 0.21,
+    "mix_basis": "1H 동박 매출 ¥90.5B(41.0+49.5) ÷ 연결 매출 ¥431.1B(설명자료 27쪽, 부문 간 조정 전)",
+    "gpm": 0.45,
+    "gpm_basis": "추정 — 제품별 이익률 미공시. 기능재료 영업이익의 대부분이 동박이라는 설명(1H 동박 경상이익 증가 +¥18.3B)으로 본 추정",
+    "bom": [
+     {
+      "item": "구리 원료",
+      "share": [
+       0.35,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "2Q 의사록 — 원료비 악화 −¥4.0B(1H)",
+      "pass_through": "미확인",
+      "why": "판가 인상으로 일부 전가한다고 회사가 설명했지만 계약 연동 조항은 공시되지 않았다. 전해 동박은 구리를 황산에 녹여 드럼 위에 석출한다 — 원가의 가장 큰 몫",
+      "input": "copper"
+     },
+     {
+      "item": "전해 전력",
+      "share": [
+       0.08,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "업계 공정 구조(전해 석출)",
+      "pass_through": "미확인",
+      "why": "석출은 전기로 한다"
+     },
+     {
+      "item": "표면 처리·캐리어 부재",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "2Q 의사록 — 설비의 큰 몫이 표면 처리 설비",
+      "pass_through": "미확인",
+      "why": "MicroThin은 캐리어 동박 위에 극박을 붙여 판다"
+     },
+     {
+      "item": "설비 감가상각(전해 드럼·전해조)",
+      "share": [
+       0.08,
+       0.12
+      ],
+      "basis": "추정",
+      "source": "2Q 의사록 — 감가상각 기본 8년",
+      "pass_through": "미확인",
+      "why": "증설이 이어져 비중이 오른다"
+     }
+    ]
+   },
+   {
+    "name": "아연·납 제련",
+    "rev_share": 0.34,
+    "mix_basis": "1H 아연·납 매출 ¥146.7B(67.0+79.7) ÷ ¥431.1B(부문 간 조정 전)",
+    "gpm": 0.12,
+    "gpm_basis": "추정 — 금속 부문 1H 영업이익률 7.4%(¥15.7B ÷ ¥211.5B)에서 판관비를 더한 추정",
+    "bom": [
+     {
+      "item": "아연·납 정광",
+      "share": [
+       0.6,
+       0.75
+      ],
+      "basis": "추정",
+      "source": "제련 사업 구조 — 정광 가격 = LME − TC",
+      "pass_through": 0.9,
+      "why": "정광 값은 LME에서 제련 수수료(TC, FY2026 $85/t)를 뺀 값이라 대부분 판가에 연동된다(0.9는 구조상 추정). 제련사는 LME와 TC의 차이로 번다",
+      "input": "zinc"
+     },
+     {
+      "item": "에너지(전력·코크스)",
+      "share": [
+       0.08,
+       0.12
+      ],
+      "basis": "추정",
+      "source": "2Q 설명자료 16쪽 에너지 비용 −¥1.1B",
+      "pass_through": "미확인",
+      "why": "전해 아연은 전력 집약적이다"
+     },
+     {
+      "item": "인건비·정비",
+      "share": [
+       0.08,
+       0.12
+      ],
+      "basis": "추정",
+      "source": "대정기 수리 비용 −¥2.0B(1Q)",
+      "pass_through": "미확인",
+      "why": "대정기 수리 해에 비용이 커진다"
+     }
+    ]
+   },
+   {
+    "name": "배기가스 정화 촉매",
+    "rev_share": 0.175,
+    "mix_basis": "1H 촉매 매출 ¥75.4B(36.1+39.3) ÷ ¥431.1B",
+    "gpm": 0.18,
+    "gpm_basis": "추정 — 미공시",
+    "bom": [
+     {
+      "item": "귀금속(팔라듐·로듐)",
+      "share": [
+       0.4,
+       0.6
+      ],
+      "basis": "추정",
+      "source": "설명자료 21쪽 귀금속 가격 표",
+      "pass_through": "미확인",
+      "why": "이륜·사륜 촉매의 활성 금속"
+     },
+     {
+      "item": "세라믹 담체·워시코트",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "업계 구조",
+      "pass_through": "미확인",
+      "why": "촉매를 바르는 바탕"
+     },
+     {
+      "item": "가공·인건비",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "인도·인도네시아 생산(설명자료 13쪽 판매처)",
+      "pass_through": "미확인",
+      "why": "현지 생산"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-17",
+  "summary": "동박의 약한 고리는 원료가 아니라 자기 설비다 — MicroThin 가동률 약 82%(2Q 판매 4,440k㎡ ÷ 능력 5,200k㎡ 월), VSP 약 87%(730t ÷ 840t)로 회사가 증설을 앞당기고 있다. 구리 원료는 시장 조달이라 병목이 아니고 가격 위험이다. 제련은 해외 정광 조달과 대정기 수리가 병목이다",
+  "links": [
+   {
+    "item": "구리 원료",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "공시 없음(시장 조달)",
+      "role": "전기동·구리 원료",
+      "status": "추정",
+      "source": "2Q 의사록(원료비 언급)"
+     }
+    ],
+    "qualified": 3,
+    "capacity": "여유",
+    "capacity_basis": "구리는 거래소 상품 — 물량보다 가격 위험",
+    "lead_weeks": 4,
+    "lead_normal": 4,
+    "requal_months": 3,
+    "top_share": 0.3,
+    "region_share": 0.5,
+    "region": "일본·남미 정광 기반(추정)",
+    "secured": "복수구매",
+    "why": "동박 원가의 가장 큰 몫 — 가격은 판가 인상으로 일부 전가",
+    "relief": "해당 없음",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060",
+    "input": "copper"
+   },
+   {
+    "item": "전해 드럼·표면 처리 설비",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "공시 없음",
+      "role": "전해 드럼·전해조·표면 처리 설비",
+      "status": "추정",
+      "source": "2Q 의사록(설비 구성)"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "부족",
+    "capacity_basis": "회사가 상오 사업소 증강을 하반기로 앞당겼고(10/30) 말레이시아 신공장을 결정 — 설비 반입 전에는 풀렸다고 보지 않는다",
+    "lead_weeks": 52,
+    "lead_normal": 26,
+    "requal_months": 12,
+    "top_share": 0.6,
+    "region_share": 0.7,
+    "region": "일본(추정)",
+    "secured": "장기계약",
+    "why": "새 라인은 고객 인증까지 걸린다(1Q에 말레이시아 VSP 인증 지연 사례)",
+    "relief": "증설 발표 — 장비 반입·가동 미확인",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   },
+   {
+    "item": "아연·납 정광",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "해외 광산(공시 없음)",
+      "role": "정광",
+      "status": "추정",
+      "source": "설명자료 16쪽 TC 조건"
+     }
+    ],
+    "qualified": 5,
+    "capacity": "보통",
+    "capacity_basis": "TC FY2026 $85/t(전년 $80) — 정광 수급이 극단적으로 빡빡하지는 않다",
+    "lead_weeks": 8,
+    "lead_normal": 8,
+    "requal_months": 6,
+    "top_share": 0.3,
+    "region_share": 0.4,
+    "region": "남미·호주(추정)",
+    "secured": "장기계약",
+    "why": "제련 마진은 TC가 정한다",
+    "relief": "해당 없음",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060",
+    "input": "zinc"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-11-10",
+  "unit": "MicroThin k㎡/월 · VSP t/월",
+  "summary": "MicroThin 능력 월 4,900k㎡(FY2025) → 5,200k㎡(FY2026) → 8,000k㎡(FY2030) → 12,000k㎡(FY2033), VSP 720t → 840t → 1,400t → 2,600t. 2031년 이후 몫은 말레이시아 신공장(¥190B, 2031년 4월 가동)이다. 단계는 '발표'이고 장비 반입은 확인 전이다",
+  "current": {
+   "nameplate": 5200,
+   "utilization": 0.82,
+   "basis": "MicroThin 능력 월 5,200k㎡(FY2026, 설명자료 7쪽), 2Q 판매 월 4,440k㎡ = 85%, 상반기 평균 4,250k㎡ = 82%",
+   "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060"
+  },
+  "plans": [
+   {
+    "name": "상오 사업소 MicroThin 증강 앞당김",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2027",
+    "capex": "미확인",
+    "blocker": "설비 납기·고객 인증",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   },
+   {
+    "name": "2030년까지 동박 3품목 증강(¥42B)",
+    "add": 2400,
+    "stage": "발표",
+    "online": "2030",
+    "capex": 42.0,
+    "blocker": "수요가 연 8~10%씩 따라와야 가동률 70~80% 유지",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=Ch79AESSq6A%3d&tabid=144&mid=1060"
+   },
+   {
+    "name": "말레이시아 동박 신공장 1단계(¥190B 중 대부분)",
+    "add": 2000,
+    "stage": "발표",
+    "online": "2031-04",
+    "capex": 190.0,
+    "blocker": "2027년도까지 토지 취득 뒤 건물·설비 — 단계 투자, 2029~2030년 다음 판단",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY3/26",
+    "capex": 31.4,
+    "rev": 758.5,
+    "kind": "실적"
+   },
+   {
+    "period": "1H FY3/27",
+    "capex": 16.7,
+    "rev": 431.1,
+    "kind": "실적"
+   },
+   {
+    "period": "FY3/27",
+    "capex": 55.0,
+    "rev": 846.6,
+    "kind": "가이던스"
+   }
+  ],
+  "facilities": {
+   "count": 3,
+   "count_basis": "결산설명회 의사록·설명자료에서 이름이 나온 동박 거점만 센다(상오 사업소·말레이시아 동박·말레이시아 신공장). 제련소·촉매 공장은 유가증권보고서 설비 항목을 열지 못해 세지 않았다",
+   "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060",
+   "items": [
+    {
+     "name": "상오(上尾) 사업소",
+     "location": "일본 사이타마현 아게오",
+     "owned": "미확인",
+     "use": "MicroThin 생산",
+     "capacity": "미확인",
+     "capacity_basis": "회사는 품목 합계 능력만 밝힌다",
+     "status": "가동"
+    },
+    {
+     "name": "말레이시아 동박(기존)",
+     "location": "말레이시아",
+     "owned": "미확인",
+     "use": "VSP 등 전해 동박",
+     "capacity": "미확인",
+     "capacity_basis": "품목 합계만 공시",
+     "status": "가동"
+    },
+    {
+     "name": "말레이시아 동박 신공장",
+     "location": "말레이시아",
+     "owned": "소유",
+     "use": "MicroThin·VSP(토지 취득 예정 — 투자 내역에 토지 ¥14B)",
+     "capacity": {
+      "value": 2000,
+      "unit": "MicroThin k㎡/월(1단계 증분)",
+      "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060"
+     },
+     "capacity_basis": "설명자료 7쪽 — 1단계 MicroThin +2,000k㎡·VSP +600t",
+     "status": "계획"
+    }
+   ]
+  },
+  "sites_none": "의사록·설명자료는 거점 이름만 주고 좌표·부지 면적을 밝히지 않는다 — 유가증권보고서 설비 항목 확인 뒤 위성 판독 등록"
+ },
+ "pipeline": {
+  "none": "수주 사업이 아니다 — 동박·촉매·금속을 시장·계약 가격으로 판매하며 수주잔고를 공시하지 않는다"
+ },
+ "moat": {
+  "summary": "해자는 캐리어 부착 극박 동박(MicroThin)의 양산 기술이다. 회사는 '양산하는 경쟁사가 없다'고 말하고, 동박 ROIC는 FY2025 52%(질의자 인용, 회사 목표 2030년 64%)다. VSP(HVLP 상위 등급)는 강하지만 대만·한국 경쟁사가 있는 시장이다. 제련은 해자가 아니라 사이클이다",
+  "items": [
+   {
+    "kind": "MicroThin 양산 기술",
+    "verdict": "강함",
+    "claim": "패키지 기판·광모듈용 캐리어 극박 동박을 양산할 수 있는 회사가 사실상 하나다",
+    "evidence": "2Q 의사록 — '제조 난도가 매우 높아 양산품으로 만들어 내는 경쟁사가 없는 상황은 변하지 않았다'. MicroThin 판매 월 4,440k㎡(2Q)",
+    "quant": "PKG용 MicroThin 판매 월 2,590k㎡(1Q FY3/26) → 3,800k㎡(2Q FY3/27), +47%",
+    "falsifier": "다른 회사의 캐리어 극박 동박이 주요 기판 회사 인증을 받는다는 공시·발표"
+   },
+   {
+    "kind": "HVLP 상위 등급 동박(VSP)",
+    "verdict": "보통",
+    "claim": "AI 서버 기판용 저조도 동박에서 HVLP4 이상 상위 등급 비중을 늘린다",
+    "evidence": "1Q 의사록 — HVLP4 이상 비중 상반기 약 45%(이전 예상 40%), 2Q 의사록 — 경쟁사가 점유율을 가져가는 움직임 없음",
+    "quant": "VSP 판매 월 730t(2Q), 능력 840t",
+    "falsifier": "VSP 판가 인하 또는 상위 등급 비중 하락"
+   },
+   {
+    "kind": "동박 자본수익률",
+    "verdict": "강함",
+    "claim": "동박 사업은 투자해도 높은 자본수익률을 유지한다",
+    "evidence": "1Q 의사록 — 동박 ROIC FY2025 실적 52%, 2030년 목표 64%(질의자 인용, 회사가 '목표와 손색없는 수준 유지'라고 답함)",
+    "quant": "ROIC 52%",
+    "falsifier": "말레이시아 투자 뒤 동박 ROIC가 2024년도 수준 아래로"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-17",
+  "summary": "2026년 4월 1일 이케노부 세이지(池信省爾)가 사장이 됐고 전임 노 다케시(納武士)는 대표권 없는 회장으로 물러났다(코퍼레이트 거버넌스 보고서 2026-06-26). 사장은 1995년 입사 내부 승진이다. 경영진의 정치·동문 연결은 공개 기록에서 찾지 못했다",
+  "people": [
+   {
+    "name": "이케노부 세이지(池信省爾)",
+    "role": "대표이사 사장",
+    "since": "2026-04-01",
+    "profile": "1995년 입사, 2021년 집행임원, 2023년 이사, 2024년 상무, 2025년 대표이사 부사장을 거쳐 사장(보도·거버넌스 보고서)",
+    "business": "공개 기록 없음",
+    "political": "공개 기록 없음",
+    "alumni": "공개 기록 없음",
+    "social": "공개 기록 없음",
+    "source": "https://www.mitsui-kinzoku.com/Portals/0/images/toushi/management/governance/cghoukokusyo_20260626.pdf"
+   },
+   {
+    "name": "노 다케시(納武士)",
+    "role": "이사회 회장(대표권 없음)",
+    "since": "2026-04-01",
+    "profile": "전 사장 — 25중계·동박 증강 결정을 이끌었다",
+    "business": "공개 기록 없음",
+    "political": "공개 기록 없음",
+    "alumni": "공개 기록 없음",
+    "social": "공개 기록 없음",
+    "source": "https://www.mitsui-kinzoku.com/Portals/0/images/toushi/management/governance/cghoukokusyo_20260626.pdf"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "공개 연결 기록 없음",
+    "strength": 0,
+    "exposure": 0.0,
+    "basis": "공개 자료에 없음",
+    "evidence": "거버넌스 보고서·결산 자료"
+   }
+  ]
+ },
+ "sync": {
+  "why": "동박 매출은 기판·CCL 회사의 구매가, 제련 매출은 금속 가격이 정한다 — 일본 동박 수출과 구리·아연 물가가 같은 방향으로 움직이는지 본다. 상관은 인과가 아니다",
+  "indicators": [
+   {
+    "label": "일본 동박 수출(HS 741011)",
+    "source": "hs",
+    "reporter": "jp",
+    "flow": "export",
+    "hs": "741011",
+    "segment": "동박(MicroThin·VSP·FaradFlex)",
+    "why": "전해 동박은 HS 7410.11 — 일본 동박 회사의 해외 출하 대용"
+   },
+   {
+    "label": "일본 구리 PPI",
+    "source": "ppi",
+    "input": "copper",
+    "country": "jp",
+    "segment": "동박(MicroThin·VSP·FaradFlex)",
+    "why": "동박 원료·판가 방향"
+   },
+   {
+    "label": "미국 1차 비철금속 PPI(아연 대용)",
+    "source": "ppi",
+    "input": "zinc",
+    "country": "us",
+    "segment": "아연·납 제련",
+    "why": "제련 매출은 LME 아연에 연동"
+   }
+  ]
+ },
+ "pq": {
+  "none": "회사가 동박 판매량은 공시하지만 평균 판가는 밝히지 않고, 금속 가격·재고 요인이 섞여 가격·물량 분해의 오차가 크다 — 판가 인상 액수(1H +¥3.5B)만 의사록에 있다"
+ },
+ "ma": {
+  "none": "최근 3년 안 인수가 없다. 반대로 자동차 도어록 자회사(三井金属アクト)를 2025-11 매각했다(매출 감소 요인) — 시너지 분석 대상 아님"
+ },
+ "midterm": {
+  "exposure": {
+   "tariff_codify": 0.03,
+   "export_control": 0.03
+  },
+  "sub": "materials",
+  "etf": "SMH",
+  "why": "미국 직접 매출은 작다(지역 추정 10%). 동박은 대만·한국·중국 기판 회사를 거쳐 미국 AI 서버로 가므로 관세보다 미국 AI 투자 경로에 노출된다(가설)"
+ },
+ "events": [
+  {
+   "date": "2026-05-13",
+   "tag": "FY3/26 결산·종가 고점 ¥5,490",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-05-14",
+   "tag": "결산 다음 날 −7.7%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-10",
+   "tag": "1Q 결산(8/7) 뒤 첫 거래일 −13.5%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-15",
+   "tag": "닛케이 급락일 −13.1%(이비덴·키옥시아 동반 하락, 회사 공시 없음)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-30",
+   "tag": "MicroThin 증강 앞당김 발표",
+   "kind": "회사"
+  },
+  {
+   "date": "2026-11-10",
+   "tag": "2Q 결산·말레이시아 ¥190B 신공장 +9.2%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-19",
+   "tag": "구리 선물 급락으로 비철주 동반 하락",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "코어위브·네비우스 급락 뒤 데이터센터 투자 지속성 우려 −13.3%",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-11",
+   "tag": "−8.5%(원인 미확인)",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-05-13",
+   "kind": "실적",
+   "tag": "FY3/26 결산·첫 가이던스",
+   "q": "4Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-08-07",
+   "kind": "실적",
+   "tag": "1Q27 결산·통기 상향·동박 ¥42B 증강",
+   "q": "1Q27",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "실적",
+   "tag": "2Q27 결산·통기 상향·말레이시아 신공장",
+   "q": "2Q27",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "내러티브",
+   "tag": "데이터센터 투자 지속성 우려(보도)"
+  }
+ ],
+ "sources": [
+  "2Q FY3/27 결산단신(2026-11-10): https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=a04qpr3xVYM%3d&tabid=142&mid=1060",
+  "2Q FY3/27 결산설명자료(2026-11-10): https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060",
+  "2Q 결산설명회 의사록(2026-11-17): https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060",
+  "1Q 결산설명회 의사록(2026-08-21): https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=Ch79AESSq6A%3d&tabid=144&mid=1060",
+  "컨센서스·목표가(카부요호, 2026-12-16): https://kabuyoho.jp/reportAnalyst?bcode=5706 · https://kabuyoho.jp/reportTarget?bcode=5706",
+  "코퍼레이트 거버넌스 보고서(2026-06-26): https://www.mitsui-kinzoku.com/Portals/0/images/toushi/management/governance/cghoukokusyo_20260626.pdf",
+  "주가 급락 보도(2026-11-20): https://minkabu.jp/news/4669656",
+  "시세·일봉(TradingView): https://www.tradingview.com/symbols/TSE-5706/"
+ ],
+ "overrides": {
+  "growth_base": {
+   "start": 0.05,
+   "end": 0.03,
+   "decay": 0.6
+  },
+  "margin_base": {
+   "target": 0.12,
+   "year_target": 4,
+   "lr": 0.12,
+   "lam": 0.3
+  },
+  "s2c": 1.6,
+  "why": "FY3/27 매출 가이던스 +15%는 금속 가격·전년 매각분이 섞인 값이다. 동박 증강(2030년까지 능력 +60%)이 성장의 몸통이지만 금속 부문이 매출의 절반이라 전사 출발 성장은 5%로 둔다. 장기 이익률 12%는 동박 비중 상승(회사 계획 동박 이익 2030년 3.2배)과 제련 이익률 평균을 섞은 값"
+ },
+ "multiples_now": {
+  "pe_fwd": 8.01,
+  "pe_fwd2": 7.39,
+  "pe_fwd3": 6.88
+ },
+ "forward": {
+  "as_of": "2026-12-16",
+  "ntm": {
+   "eps": 147.6,
+   "ebitda": 137.0,
+   "ebit": 106.0,
+   "revenue": 880.0,
+   "rev_ttm": 825.3
+  },
+  "horizons": {
+   "2": {
+    "eps": 160.0,
+    "ext": 1
+   },
+   "3": {
+    "eps": 172.0,
+    "ext": 1
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "street_news"
+  },
+  "source": "NTM EPS ¥147.6 = 카부요호 12개월 뒤 애널리스트 평균(12/16). NTM 매출 ¥880B·영업이익 ¥106B·EBITDA ¥137B = 하반기 가이던스(¥443.9B·¥41.5B)에 다음 상반기를 1H FY3/27 수준으로 더한 추정. Fwd 2Y ¥160·3Y ¥172 = 25중계 2030년 경상이익 ¥150B(순이익 약 ¥105B, EPS 약 ¥183)로 가는 직선 보간 외삽 — 컨센서스 아님"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2026-03-31",
+    "value": 17.6
+   },
+   {
+    "date": "2026-06-30",
+    "value": 21.4
+   },
+   {
+    "date": "2026-09-30",
+    "value": 11.7
+   }
+  ]
+ },
+ "quarters_hist": {
+  "source": "결산설명자료 분기표 — FY3/26 결산설명자료 23쪽(1Q FY3/25~4Q FY3/26)·2Q FY3/27 설명자료 25쪽(억 엔). 분기 매출원가·판관비는 미공시(반기만). FY3/25에는 2025-11 매각한 자동차 도어록 자회사 매출이 들어 있다",
+  "key": "TSE:5706",
+  "currency": "JPY",
+  "q": [
+   {
+    "period": "2024-06-30",
+    "rev": 169900000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 23500000000.0
+   },
+   {
+    "period": "2024-09-30",
+    "rev": 178300000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 15300000000.0
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 177800000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 17400000000.0
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 186500000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 18500000000.0
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 169000000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 11400000000.0
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 195300000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 28300000000.0
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 177900000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 32000000000.0
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 216300000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 59200000000.0
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 201600000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 21000000000.0
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 229500000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 36500000000.0
+   }
+  ]
+ },
+ "segments_hist": {
+  "segments": {
+   "동박(MicroThin·VSP·FaradFlex)": [
+    {
+     "period": "2024-06-30",
+     "rev": 23300000000.0
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 25100000000.0
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 22200000000.0
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 22500000000.0
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 29900000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 34100000000.0
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 34600000000.0
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 36400000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 41000000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 49500000000.0
+    }
+   ],
+   "아연·납 제련": [
+    {
+     "period": "2024-06-30",
+     "rev": 51400000000.0
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 58200000000.0
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 54900000000.0
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 65700000000.0
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 48000000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 60100000000.0
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 59200000000.0
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 79700000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 67000000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 79700000000.0
+    }
+   ],
+   "배기가스 정화 촉매": [
+    {
+     "period": "2024-06-30",
+     "rev": 23000000000.0
+    },
+    {
+     "period": "2024-09-30",
+     "rev": 23000000000.0
+    },
+    {
+     "period": "2024-12-31",
+     "rev": 23500000000.0
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 23200000000.0
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 26200000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 28700000000.0
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 31500000000.0
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 34300000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 36100000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 39300000000.0
+    }
+   ]
+  },
+  "source": "FY3/26 결산설명자료·2Q FY3/27 결산설명자료 제품별 매출(부문 간 조정 전, 억 엔)"
+ },
+ "terms": {
+  "MicroThin": "미쓰이금속의 캐리어 부착 극박 동박 — 반도체 패키지 기판·광모듈 기판의 미세 배선용",
+  "VSP": "미쓰이금속의 고주파 기판용 저조도 전해 동박 — AI 서버 기판(CCL)에 쓴다",
+  "FaradFlex": "미쓰이금속의 기판 내장 커패시터 소재 — AI 서버 스위치 기판에 쓴다",
+  "HVLP": "표면을 아주 매끄럽게 만든 저조도 동박 등급 — 숫자가 클수록 신호 손실이 적다",
+  "HVLP4": "HVLP 4세대 등급의 저조도 동박",
+  "CCL": "동박을 입힌 기판 원판(동박 적층판)",
+  "PKG": "반도체 패키지 기판",
+  "HDI": "스마트폰·PC 메인보드용 고밀도 기판",
+  "MSAP": "극박 동박을 바탕으로 미세 배선을 만드는 기판 공법",
+  "SAP": "동박 없이 무전해 도금으로 배선을 만드는 기판 공법",
+  "DOE": "자기자본 대비 배당 비율",
+  "TC": "제련사가 정광을 가공해 받는 제련 수수료",
+  "LME": "런던금속거래소",
+  "25중계": "미쓰이금속의 2025~2030년 중기 경영계획",
+  "결산단신": "일본 상장사의 분기 실적 속보 공시(決算短信)",
+  "J-GAAP": "일본 회계기준",
+  "CP": "기업어음",
+  "BJPY": "십억 엔 단위",
+  "JP": "일본",
+  "ASIA": "일본 밖 아시아",
+  "PPI": "생산자물가지수",
+  "HS": "국제 품목 분류 코드",
+  "CAR": "누적 초과수익률(시장 대비)",
+  "AR": "자기회귀(AR) 통계 모형",
+  "HP": "호드릭-프레스콧 추세 필터",
+  "GP": "매출총이익",
+  "IR": "투자자 관계",
+  "AP": "미국 AP 통신",
+  "PDF": "문서 파일 형식",
+  "SMH": "반도체 업종 ETF",
+  "ROIC": "투하자본이익률",
+  "EVA": "경제적 부가가치",
+  "HRDP": "미쓰이금속의 차세대 반도체 패키지용 유리 캐리어 소재",
+  "EDINET": "일본 금융청 전자 공시 시스템",
+  "API": "프로그램끼리 데이터를 주고받는 접속 규약",
+  "KEY": "접속 인증 키"
+ },
+ "names": [
+  "JX",
+  "DOWA",
+  "JX금속",
+  "후루카와전기",
+  "미쓰비시머티리얼",
+  "스미토모금속광산",
+  "DOWA홀딩스",
+  "미쓰이금속",
+  "Mitsui Kinzoku",
+  "카부요호",
+  "TradingView",
+  "Easyconomics",
+  "yfinance",
+  "닛케이",
+  "미나비부",
+  "모건스탠리",
+  "노무라증권"
+ ],
+ "social": {
+  "none": "Quantral 미수록"
+ },
+ "narrative": {
+  "as_of": "2026-12-17",
+  "stage": "붕괴",
+  "crowding": "낮음",
+  "summary": "AI 서버 기판·HBM 패키지·광모듈이 MicroThin·VSP 동박을 더 많이 쓰고, 경쟁사가 따라오지 못하니 동박 이익이 2030년 3.2배가 된다는 이야기다. 5월에는 이 이야기로 종가 ¥5,490까지 갔다. 지금은 '데이터센터 투자가 이어지나'와 '금속 가격 정점'이라는 두 의심에 눌려 주가가 고점의 22%다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "의견 분포",
+      "강세 8·다소 강세 1(9명)",
+      "카부요호",
+      "2026-12-16"
+     ],
+     [
+      "목표가 평균",
+      "¥2,882",
+      "전주 대비 −29.7%",
+      "2026-12-16"
+     ],
+     [
+      "경상이익 컨센서스",
+      "¥109.9B",
+      "4주 −4.5%",
+      "2026-12-16"
+     ]
+    ],
+    "read": "의견은 거의 전원 강세인데 목표가가 한 주에 30% 내려갔다 — 증권사가 결론은 지키고 배수를 깎는 중이다. 경상이익 컨센서스는 회사 가이던스(¥104.0B)보다 아직 높아 추가 하향 여지가 있다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "60.0%",
+      "yfinance 개요",
+      "2026-12-17"
+     ],
+     [
+      "대량보유",
+      "노무라증권 보유 비율 감소 보고",
+      "가부탄 제목",
+      "2026-12-04"
+     ]
+    ],
+    "read": "일본은 13F 같은 분기 보유 변화 자료가 없어 기관 흐름은 미확인. 노무라 보유 감소 보고는 자기 계정·신탁 구분이 없어 매도 의도로 읽지 않는다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "텔레그램 공개 채널",
+      "직접 언급 0건",
+      "tg_channels",
+      "2026-12-17"
+     ],
+     [
+      "일 거래량",
+      "260일 평균 약 1,800만 주",
+      "TradingView",
+      "2026-12-16"
+     ]
+    ],
+    "read": "한국 공개 채널에서는 거의 다루지 않는다. 거래량은 고점 구간보다 줄었다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "데이터센터 투자 지속성 불안·구리 선물 급락",
+      "미나비부",
+      "2026-11-20"
+     ]
+    ],
+    "read": "일본 시황 매체는 11월 하락을 데이터센터 투자 의심과 비철 시황으로 묶었다 — 회사 실적 숫자 자체를 문제 삼은 보도는 찾지 못했다"
+   }
+  },
+  "factors": [
+   {
+    "name": "AI 기판 동박 독점",
+    "thesis": "MicroThin은 양산 경쟁사가 없고 PKG·광모듈 수요가 늘어 동박 이익이 2030년 3.2배가 된다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "PKG MicroThin 월 3,800k㎡(2Q, 전년 +34%), 동박 매출 2Q ¥49.5B(+45%)",
+    "status": "약화",
+    "falsifier": "3Q MicroThin 판매 월 4,000k㎡ 미만",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060"
+   },
+   {
+    "name": "광트랜시버 신수요",
+    "thesis": "800G·1.6T 광모듈도 MicroThin을 쓰고 공법이 바뀌지 않는다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "광모듈용 월 700k㎡ 초과(FY3/27), 전년 100~150k㎡",
+    "status": "강화",
+    "falsifier": "광모듈 기판이 SAP 공법으로 바뀐다는 고객 발표",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   },
+   {
+    "name": "판가 결정력",
+    "thesis": "수급이 빡빡해 구리값 상승을 넘는 판가 인상을 받는다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "1H 판가 인상 +¥3.5B·전해 동박 단가 +¥4.0B vs 원료비 −¥4.0B",
+    "status": "유지",
+    "falsifier": "추가 인상 불발 또는 VSP 판가 인하",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   },
+   {
+    "name": "데이터센터 투자 의심(반대)",
+    "thesis": "하이퍼스케일러 투자가 꺾이면 기판 재고 조정이 동박 주문을 먼저 끊는다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "약",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "11/20 −13.3%, 5월 고점 대비 −78%",
+    "status": "강화",
+    "falsifier": "3Q 동박 판매량 전 분기 대비 증가",
+    "source": "https://minkabu.jp/news/4669656"
+   },
+   {
+    "name": "금속 가격 정점(반대)",
+    "thesis": "아연·은·구리 가격이 꺾이면 재고 이익이 손실로 돈다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "하반기 재고 요인 −¥13.3B, 금속 부문 하반기 영업이익 ¥5.8B(상반기 ¥15.7B)",
+    "status": "강화",
+    "falsifier": "하반기 금속 실력 이익이 계획(¥9.0B)을 넘음",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060"
+   }
+  ],
+  "lead": {
+   "summary": "미쓰이금속(5706)은 도쿄의 비철 소재 회사다. 매출은 아연·납 제련(1H 매출의 34%, 부문 간 조정 전)이 가장 크지만 영업이익의 약 87%는 동박·촉매를 하는 기능재료(1H ¥46.4B ÷ ¥57.5B)에서 나온다. 동박 중 MicroThin은 반도체 패키지 기판·광모듈용 캐리어 극박 동박으로 회사가 '양산 경쟁사가 없다'고 말하는 제품이다",
+   "value_story": "Fwd 1Y P/E 8.0배(12개월 선행 EPS ¥147.6)로 일본 비철 동종 5곳 중앙값 8.6배보다 낮다. 시장은 이 회사를 'AI 동박 회사'가 아니라 '금속 가격에 흔들리는 제련사'로 값을 매기고 있다. 기업가치는 동박 이익이 2030년 3.2배로 가는 동안 제련 이익이 얼마나 덜 흔들리는가가 정한다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 8.0배, 동종 5곳 중앙값 8.6배(JX금속 9.8 · 후루카와전기 9.5 · 스미토모금속광산 8.6 · DOWA 7.6 · 미쓰비시머티리얼 4.6). 2026-06 말 후행 P/E 21.4배 → 9월 말 11.7배 → 지금 6.1배",
+    "eps": "TTM EPS ¥195 → FY3/27 회사 예상 ¥136(재고 이익 소멸·퇴직급여 손실) → 12개월 선행 ¥148. 이익 하락의 대부분은 금속 부문(영업이익 ¥70.8B → ¥21.5B)이고 기능재료는 ¥67.5B → ¥86.5B로 오른다"
+   },
+   "why_excited": "2025년 하반기~2026년 5월 AI 서버·HBM 패키지 기판 수요와 동박 판가 인상으로 1년 만에 약 10배가 됐다(분할 보정 2025-05 ¥400대 → 2026-05-13 종가 ¥5,490). 그 뒤 6월부터 AI 소재주와 함께 꺾였고, 11월에는 동박 대형 증설(¥190B)·데이터센터 투자 의심·구리 선물 급락이 겹쳐 ¥1,100대까지 내려갔다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "동박(MicroThin·VSP·FaradFlex)",
+     "what": "캐리어 극박 동박·저조도 전해 동박·내장 커패시터 소재",
+     "use": "반도체 패키지 기판·AI 서버 기판·광모듈",
+     "money": "㎡·톤당 판매, 판가 인상",
+     "rev_share": 0.21,
+     "rev_share_prev": 0.175,
+     "mix_basis": "1H 동박 ¥90.5B ÷ ¥431.1B, 전년 1H ¥64.0B ÷ ¥364.3B",
+     "name_en": "ultra-thin carrier copper foil roll",
+     "what_en": "A large roll of ultra-thin electrodeposited copper foil bonded to a thicker carrier foil, shown in a clean factory",
+     "use_en": "copper foil roll being unwound for semiconductor package substrate production",
+     "bom": {
+      "as_of": "2026-12-17",
+      "items": [
+       {
+        "no": 1,
+        "part": "극박 동박층",
+        "part_en": "ultra-thin copper layer",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "미쓰이금속 내제",
+        "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+       },
+       {
+        "no": 2,
+        "part": "캐리어 동박",
+        "part_en": "carrier copper foil",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "미쓰이금속 내제",
+        "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060"
+       },
+       {
+        "no": 3,
+        "part": "박리층",
+        "part_en": "release layer",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "미쓰이금속 내제",
+        "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060"
+       },
+       {
+        "no": 4,
+        "part": "표면 처리층",
+        "part_en": "surface treatment layer",
+        "kind": "소재",
+        "confidence": "확인",
+        "supplier": "미쓰이금속 내제",
+        "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+       },
+       {
+        "no": 5,
+        "part": "전해 드럼",
+        "part_en": "electrolytic drum",
+        "kind": "설비",
+        "confidence": "확인",
+        "supplier": "공시 없음",
+        "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+       },
+       {
+        "no": 6,
+        "part": "전해조",
+        "part_en": "electrolytic cell",
+        "kind": "설비",
+        "confidence": "확인",
+        "supplier": "공시 없음",
+        "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "아연·납 제련",
+     "what": "아연·납 정광을 제련해 지금·화학품으로 판다",
+     "use": "도금 강판·배터리·화학",
+     "money": "LME 가격 − 제련 수수료, 부산물",
+     "rev_share": 0.34,
+     "rev_share_prev": 0.296,
+     "mix_basis": "1H ¥146.7B ÷ ¥431.1B, 전년 ¥108.1B ÷ ¥364.3B",
+     "name_en": "zinc ingots at a smelter",
+     "what_en": "Stacks of refined zinc ingots in a smelter warehouse",
+     "use_en": "zinc ingots ready for shipment"
+    },
+    {
+     "kind": "제품",
+     "name": "배기가스 정화 촉매",
+     "what": "이륜·사륜차 배기가스 정화 촉매",
+     "use": "인도·인도네시아 이륜차",
+     "money": "개당 판매, 귀금속 가격 연동(추정)",
+     "rev_share": 0.175,
+     "rev_share_prev": 0.151,
+     "mix_basis": "1H ¥75.4B ÷ ¥431.1B, 전년 ¥54.9B ÷ ¥364.3B",
+     "name_en": "motorcycle exhaust catalyst",
+     "what_en": "A honeycomb exhaust catalyst for motorcycles",
+     "use_en": "catalyst unit before installation"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "영업이익의 무게가 제련에서 동박으로 옮겨 간다 — 기능재료 영업이익 비중 FY3/26 52%(¥67.5B ÷ ¥130.9B) → FY3/27 계획 87%(¥86.5B ÷ ¥99.0B)",
+     "evidence": "2Q 설명자료 10쪽",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "기능재료 영업이익이 계획 ¥86.5B 미달"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "HVLP4 이상 비중 상반기 약 45%, 하반기 약 60%(1Q 의사록), 광모듈용 MicroThin 월 700k㎡ 초과",
+     "evidence": "1Q·2Q 의사록",
+     "drives": "revision",
+     "status": "강화",
+     "falsifier": "상위 등급 비중 하락"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "MicroThin은 1.6T·2.4T 광모듈에서도 MSAP 공법이 유지돼 계속 쓰인다고 회사가 봤다",
+     "evidence": "1Q 의사록",
+     "drives": "revision",
+     "status": "정황",
+     "falsifier": "광모듈 기판의 SAP 전환"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(소재를 계약·월별 물량으로 연속 공급해 주문~인도 리드타임을 공시하지 않는다. 대신 증설 결정 → 가동은 약 4~5년 — 말레이시아 2026-11 결정 → 2031-04 가동)",
+     "evidence": "2Q 설명자료 7쪽",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "가동 시점 지연 공시"
+    },
+    {
+     "lens": "M&A",
+     "change": "해당 없음(인수 없음). 자동차 도어록 자회사 매각(2025-11)과 JX금속·미쓰비시머티리얼과의 제련 신회사 설립 재연기(2027-04, 닛케이 12/15 제목)",
+     "evidence": "설명자료 29쪽·닛케이 제목",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "제련 신회사 설립 무산"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "동박은 고객(기판·CCL 회사) 원재료 구매지만 그 끝은 하이퍼스케일러 AI 서버 CAPEX다. 제련은 도금 강판·배터리 회사의 원재료(OPEX)",
+     "budgets": [
+      {
+       "business": "동박",
+       "budget": "CAPEX",
+       "line": "하이퍼스케일러 AI 서버·네트워크 투자(최종 수요)",
+       "share": 0.21,
+       "driver": "AI 서버·HBM 패키지·광모듈 출하",
+       "evidence": "2Q 의사록"
+      },
+      {
+       "business": "아연·납 제련",
+       "budget": "OPEX",
+       "line": "고객 원재료 구매",
+       "share": 0.34,
+       "driver": "LME 가격",
+       "evidence": "2Q 설명자료"
+      },
+      {
+       "business": "촉매",
+       "budget": "OPEX",
+       "line": "이륜차 회사 부품 구매",
+       "share": 0.175,
+       "driver": "인도·인도네시아 이륜차 생산",
+       "evidence": "2Q 설명자료 13쪽"
+      }
+     ],
+     "evidence": "2Q 설명자료·의사록",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "하이퍼스케일러 CAPEX 가이던스 하향"
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(회사를 겨냥한 미국 재정정책 없음). 일본 정부의 해저 희토류 정련 지원 구상(닛케이, 3월)은 회사 매출로 잇지 않는다",
+     "evidence": "딘스티커 2026-03-16(닛케이 인용)",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "관련 미국 의회 논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "미국의 반도체 소재 수출통제는 동박을 대상으로 하지 않는다(1차 자료에 없음)",
+     "evidence": "정책 0단계 — 대상 품목 아님",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "동박이 수출 규제 품목에 추가",
+     "house": {
+      "level": 1,
+      "why": "관련 행정명령 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(회사를 겨냥한 미국·일본 법안 없음)",
+     "evidence": "법안 검색 결과 없음",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    }
+   }
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "Fwd 1Y P/E 8배에 동박 독점 — 금속을 빼면 동박만으로 지금 시가총액을 설명한다",
+    "evidence": [
+     "기능재료 영업이익 계획 ¥86.5B",
+     "시가총액 ¥676.8B"
+    ],
+    "falsifier": "3Q MicroThin 판매 월 4,000k㎡ 미만"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "이익 하락은 금속 재고 요인이고 동박은 오른다 — 컨센서스가 가이던스보다 높다",
+    "evidence": [
+     "하반기 재고 요인 −¥13.3B",
+     "컨센서스 영업이익 ¥104.5B vs 가이던스 ¥99.0B"
+    ],
+    "falsifier": "3Q 기능재료 영업이익 ¥19B 미만"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "싸지만 동종도 싸다 — 비철 무리 중앙값 8.6배와 차이가 없다",
+    "evidence": [
+     "동종 중앙값 8.6배",
+     "목표가 평균 −29.7%(1주)"
+    ],
+    "falsifier": "동종 대비 할인 10% 이상 확대"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "금속 가격이 꺾이는 해에 ¥190B 증설 — FCF가 비었다",
+    "evidence": [
+     "1H FCF ¥0.5B",
+     "재고 +¥42.6B"
+    ],
+    "falsifier": "하반기 영업현금흐름 ¥40B 이상"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "데이터센터 투자가 꺾이면 동박이 가장 먼저 꺾인다 — 고점 대비 −78%는 시작이다",
+    "evidence": [
+     "11/20 −13.3%",
+     "MicroThin 2Q 출하 시기 차이로 계획 하회"
+    ],
+    "falsifier": "3Q 동박 판매량 전 분기 대비 증가"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "기능재료 영업이익 계획 ¥86.5B에 동종 배수 8.6배를 세후로 곱해도 지금 시가총액에 가깝다. 제련은 공짜다"
+     },
+     {
+      "seat": "Buy",
+      "text": "회사 예상 EPS ¥136은 재고 이익 소멸과 퇴직급여 손실 ¥6.4B가 낀 숫자다. 12개월 선행은 ¥148이다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "동종 무리가 모두 8배 안팎이다. 시장은 일본 비철 전체를 같이 깎고 있다"
+     },
+     {
+      "seat": "Sell",
+      "text": "1H 영업현금흐름 ¥14.9B, FCF ¥0.5B다. 재고가 ¥42.6B 늘었다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "주가는 이익보다 먼저 움직인다. 고점 대비 −78%는 동박 주문 둔화의 선행 신호일 수 있다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "기능재료에는 촉매·박막도 있다. 동박 단독 이익은 공시되지 않는다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "재고 증가는 금속 가격 상승에 따른 평가액 증가가 크다. 회사는 하반기 재고 관리로 영업현금흐름 개선을 목표로 한다고 했다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "2Q 의사록에서 PKG 메모리용·광모듈용이 매우 좋다고 했다. 출하 시기 차이는 하반기에 더 늘린다는 계획과 함께 나왔다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "컨센서스 경상이익은 4주 동안 −4.5%다. 높은 컨센서스는 아직 덜 내려온 숫자일 수 있다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Neutral",
+      "text": "동종이 싸다는 것이 위안이 되지 않는다. 같은 이유로 같이 깎이고 있다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Sell",
+      "text": "부채 여력 ¥300~400B 안에서 ¥190B는 단계 투자다. 2027년도까지는 토지·건물이 먼저다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "11월 하락의 원인은 보도상 업종 의심과 구리 선물이다. 회사 숫자가 꺾인 증거는 없다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "증거가 나올 때는 이미 늦다. 기판 재고 조정은 분기 결산보다 빠르다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "동박 ROIC 52%는 투자 전 값이다. 말레이시아 이후 ROIC가 내려간다고 회사도 인정했다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "회사는 2024년도 ROIC 아래로는 가지 않는다고 했다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "3Q 동박 판매량이 늘면 할인이 풀린다"
+     },
+     {
+      "seat": "Buy",
+      "text": "가격이 이미 금속 정점을 반영했다 — 남은 쟁점은 동박 수요다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "동종 대비 할인이 없어 배수 재평가는 동박 숫자가 먼저다"
+     },
+     {
+      "seat": "Sell",
+      "text": "하반기 현금흐름을 보고 판단하겠다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "데이터센터 투자 경로가 확인될 때까지 할인이 맞다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Buy",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "회사 숫자(동박 판매·판가·가이던스 상향)는 꺾이지 않았고 가격은 금속 정점과 업종 의심을 이미 크게 반영했다는 반박이 살아남았다. 현금흐름과 동박 주문의 지속성은 3Q에서 확인해야 한다",
+   "dissent": "Strong Sell 자리: 기판 재고 조정은 결산보다 빨라 지금 숫자는 늦은 지표다"
+  }
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "회사는 동박 영업이익을 FY2025 대비 2030년도 3.2배, 2033년도 5.5배로 상정하고 능력을 MicroThin 4,900 → 12,000k㎡/월로 늘린다 — 반대 근거: 금속 부문이 매출의 절반이라 전사 성장은 금속 가격에 묶인다",
+    "evidence": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "MicroThin은 양산 경쟁사가 없다고 회사가 말하고 동박 ROIC는 FY2025 52%다 — 반대 근거: ROIC는 질의자가 인용한 회사 수치이고 사업별 투하자본은 공시되지 않는다",
+    "evidence": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=Ch79AESSq6A%3d&tabid=144&mid=1060"
+   },
+   "reinvestment": {
+    "verdict": "pass",
+    "why": "TTM 재투자율 4.6%는 증설 전 값이다 — 동박에 2030년까지 ¥42B, 말레이시아에 ¥190B를 넣고 회사는 투자 뒤에도 ROIC가 2024년도 아래로 가지 않는다고 했다 — 반대 근거: 1H FCF ¥0.5B로 재투자 재원은 차입에 기댄다",
+    "evidence": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "결산설명회 의사록을 매 분기 공개하고 DOE를 3.5% → 4.0%로 올렸다. 2026년 4월 내부 승진 사장 체제 — 반대 근거: 경영진 지분·보상 구조는 유가증권보고서를 열지 못해 확인하지 못했다",
+    "evidence": "https://www.mitsui-kinzoku.com/Portals/0/images/toushi/management/governance/cghoukokusyo_20260626.pdf"
+   },
+   "change": {
+    "verdict": "fail",
+    "why": "통기 가이던스는 두 번 올랐지만 경상이익 컨센서스는 4주 동안 −4.5%, 목표가 평균은 한 주에 −29.7%로 시장 기대가 내려가는 중이다",
+    "evidence": "https://kabuyoho.jp/reportAnalyst?bcode=5706 · https://kabuyoho.jp/reportTarget?bcode=5706"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배는 시가총액 약 ¥3.4T로 5월 고점(약 ¥3.1T)보다 위다 — 2030년 순이익 약 ¥105B(25중계 경로)에 P/E 32배가 필요하다. 회사 계획 안에서는 닫힌 경로다",
+    "evidence": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060"
+   }
+  },
+  "dissent": {
+   "view": "change",
+   "why": "회사 숫자는 오르는데 시장 기대는 내려가는 중이다 — 방향이 바뀌는 확인 사건(3Q 동박 판매량)이 아직 없다"
+  },
+  "hold": {
+   "kpis": [
+    "MicroThin 분기 판매량(월 4,290k㎡ 계획)",
+    "VSP 분기 판매량(월 730t 계획)",
+    "기능재료 분기 영업이익(하반기 ¥40.1B 계획)"
+   ],
+   "rule": "가격만 빠지고 동박 판매량·판가가 계획대로면 논리 유지, MicroThin 판매가 2분기 연속 월 4,000k㎡ 아래면 논리 훼손"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "동박이 이익의 몸통이 됐다",
+    "claim": "FY3/27 영업이익의 87%가 기능재료에서 나오고 그 중심은 동박이다",
+    "evidence": "기능재료 영업이익 FY3/26 ¥67.5B → FY3/27 계획 ¥86.5B, 금속 ¥70.8B → ¥21.5B. 1H 동박 매출 ¥90.5B(+41%)",
+    "variant": "Fwd 1Y P/E 8.0배는 비철 동종 중앙값 8.6배 아래다 — 시장은 이익 구성이 바뀐 것을 배수에 넣지 않았다",
+    "proof": "3Q 기능재료 영업이익 ¥19B 이상(2027-02)",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=q3r8oPU2SFw%3d&tabid=144&mid=1060",
+    "kvd": "배수 재평가",
+    "kpi": "기능재료 분기 영업이익",
+    "threshold": "3Q ¥19B 이상(하반기 계획 ¥40.1B ÷ 2 근사)",
+    "by": "3Q27 실적(2027-02)",
+    "status": "확인 대기"
+   },
+   {
+    "title": "MicroThin 수요는 계획대로 늘었다",
+    "claim": "PKG 메모리용·광모듈용이 MicroThin 판매를 끌어 하반기에도 판매량이 유지된다",
+    "evidence": "MicroThin 판매 월 4,070k㎡(1Q) → 4,440k㎡(2Q), 하반기 계획 4,290k㎡, 광모듈용 월 700k㎡ 초과",
+    "variant": "11/20 −13.3%는 데이터센터 투자 의심 보도였다 — 시장은 동박 주문이 먼저 꺾일 쪽에 무게를 둔다. 제 판단은 회사 숫자가 꺾인 증거가 아직 없다는 쪽이다",
+    "proof": "3Q MicroThin 판매 월 4,200k㎡ 이상",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060",
+    "kvd": "매출 성장",
+    "kpi": "MicroThin 분기 평균 판매량",
+    "threshold": "3Q 월 4,200k㎡ 이상(맞음) · 4,000k㎡ 미만(틀림)",
+    "by": "3Q27 실적(2027-02)",
+    "status": "확인 대기"
+   },
+   {
+    "title": "판가가 원가를 넘는다",
+    "claim": "추가 판가 인상이 들어가면 구리값 상승을 넘어 동박 이익률이 지켜진다",
+    "evidence": "1H 동박: 판가 인상 +¥3.5B·전해 동박 단가 +¥4.0B vs 원료비 −¥4.0B, 하반기 추가 인상 검토",
+    "variant": "컨센서스 경상이익은 4주 −4.5%로 내려가는 중이다 — 시장은 판가 결정력을 의심한다",
+    "proof": "3Q 결산에서 추가 판가 인상 반영 언급",
+    "source": "https://www.mitsui-kinzoku.com/LinkClick.aspx?fileticket=QPgPd9lfPB4%3d&tabid=144&mid=1060",
+    "kvd": "이익률",
+    "kpi": "동박 판가 인상 효과(결산 설명)",
+    "threshold": "하반기 추가 인상 반영 확인(맞음) · VSP 판가 인하(틀림)",
+    "by": "3Q27 실적(2027-02)",
+    "status": "확인 대기"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-05-13",
+    "status": "완료",
+    "kind": "생성",
+    "event": "FY3/26 결산(경상이익 ¥136.7B) — 종가 고점 ¥5,490",
+    "reaction": "+8.0%"
+   },
+   {
+    "date": "2026-08-07",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "1Q 결산·통기 상향·동박 ¥42B 증강 — VSP 인증 지연 언급",
+    "reaction": "-13.5%"
+   },
+   {
+    "date": "2026-11-10",
+    "status": "완료",
+    "kind": "확인",
+    "event": "2Q 결산·통기 상향·말레이시아 ¥190B 신공장",
+    "reaction": "+9.2%"
+   },
+   {
+    "date": "2026-11-20",
+    "status": "완료",
+    "kind": "매크로",
+    "event": "데이터센터 투자 지속성 우려 보도·구리 선물 급락",
+    "reaction": "-13.3%"
+   },
+   {
+    "date": "2027-01 하순(예상)",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "하이퍼스케일러 4Q 실적·2027년 CAPEX 가이던스",
+    "check": "2027년 CAPEX 가이던스가 2026년보다 높은지",
+    "then": "높으면 데이터센터 의심이 풀려 배수 회복, 낮으면 동박 주문 둔화 우려 확대"
+   },
+   {
+    "date": "2027-02-12(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "3Q FY3/27 결산",
+    "check": "MicroThin 월 4,200k㎡ 이상·기능재료 영업이익 ¥19B 이상",
+    "then": "맞으면 기본 시나리오, 못 미치면 약세 시나리오"
+   }
+  ],
+  "trade": {
+   "watch": "5월 고점 대비 −78% 구간은 회사 숫자가 꺾이지 않았는데 업종 의심으로 빠진 자리다",
+   "confirm": "3Q MicroThin 판매 월 4,200k㎡ 이상과 기능재료 영업이익 ¥19B 이상(2027년 2월)",
+   "invalid": "MicroThin 판매 2분기 연속 월 4,000k㎡ 미만 또는 통기 가이던스 하향",
+   "trim": "목표주가 근처에서는 Fwd 1Y P/E가 동종 중앙값 위로 올라선다 — 그 위는 데이터센터 투자 지속의 물증이 필요하다",
+   "style": "결산 다음 날 −13.5%·+9.2%, 하루 ±13%가 잦은 종목이다. 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ },
+ "unknown_hunt": [
+  {
+   "item": "FY3/28 매출·EPS 컨센서스와 범위",
+   "tried": [
+    "카부요호 컨센서스·목표가 페이지(12/16)",
+    "yfinance 개요(Easyconomics company_profile jp, 12/17)",
+    "Fiscal.ai company_profile(TSE_5706·OTC_MMSMY 미수록)"
+   ],
+   "found": "없음 — 카부요호는 당기 행만, yfinance forward EPS(¥601)는 분할 전·기간 미표기라 쓰지 않음"
+  },
+  {
+   "item": "판가 연동 조항·시설 소유 구분·시설별 능력·상오 증강 규모와 투자액",
+   "tried": [
+    "2Q 결산단신(회사 IR, 2026-11-10)",
+    "2Q 결산설명자료(회사 IR)",
+    "2Q 결산설명회 의사록(회사 IR)",
+    "1Q 결산설명회 의사록(회사 IR)"
+   ],
+   "found": "없음 — 결산 자료는 품목 합계 능력과 말레이시아 투자 내역만 밝힌다(유가증권보고서 설비 항목은 이번 회차에 열지 못함)"
+  },
+  {
+   "item": "동박 증설 장비 반입·가동",
+   "tried": [
+    "2Q 결산설명자료(회사 IR)",
+    "2Q 결산설명회 의사록(회사 IR)",
+    "레이더 수집함 21일(거래소 공시·보도 제목)"
+   ],
+   "found": "없음 — 발표 단계(2031-04 가동 예정)"
+  },
+  {
+   "item": "12/11 −8.5% 원인",
+   "tried": [
+    "일본어 웹 검색(보도 제목, 12/17)",
+    "레이더 수집함 21일(거래소 공시·보도 제목)",
+    "카부요호 컨센서스·목표가 페이지(12/16)"
+   ],
+   "found": "없음 — 수집함에 트레이더스웹 '전장 코멘트' 제목만 있고 본문 미수집"
+  },
+  {
+   "item": "기관 보유 변화",
+   "tried": [
+    "yfinance 개요(Easyconomics company_profile jp, 12/17)",
+    "Fiscal.ai company_profile(TSE_5706·OTC_MMSMY 미수록)",
+    "레이더 수집함 21일(거래소 공시·보도 제목)"
+   ],
+   "found": "없음 — 일본은 분기 보유 공시가 없고 노무라 변경보고서 제목만 확인"
+  }
+ ],
+ "people_pack": {
+  "route": "edinet",
+  "note": "키 대기(EDINET_API_KEY) — 유가증권보고서 '役員の状況'은 모델이 회사 IR 자료실로 본다"
+ }
+}
