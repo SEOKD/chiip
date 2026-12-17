@@ -1,0 +1,112 @@
+auto: true
+id: 기타-cphn
+name: CPH Group
+ticker: CPHN
+unit: BCHF
+unit_usd: 1262600000.0
+industry: specialty_chemicals
+region_mix:
+  EU: 0.47
+  US: 0.28
+  other: 0.25
+tax: 0.2
+horizon: 10
+as_of: '2026-12-18'
+market:
+  date: '2026-12-18'
+  price: 59.4
+  shares: 0.005995
+  net_debt: 0.025436
+  source: 가격 = 2026-12-17 SIX 종가 CHF 59.40(일봉, 실제 고가·저가). 주식 수 = 발행 6,000,000주 − 자사주(유통
+    5,995,036주, 1H26 반기 보고). 현금 CHF 32.96M, 차입 = 단기 50.18M + 장기 8.22M(1H26 재무상태표,
+    순차입 25.4M). 운용 리스는 Swiss GAAP FER상 부채 미계상. 배당 CHF 2.00(수익률 3.4%)
+rev0: 0.3408
+ic0: 0.235709
+scenarios:
+  base:
+    prob: 0.55
+    growth:
+      start: 0.0211
+      end: 0.03
+      decay: 0.7
+    margin:
+      m0: 0.097
+      target: 0.117
+      year_target: 3
+      lr: 0.12
+      lam: 0.35
+      anchors:
+      - 0.111
+      - 0.117
+    s2c: 1.442
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.1385
+      end: 0.034999999999999996
+      decay: 0.75
+    margin:
+      m0: 0.097
+      target: 0.137
+      year_target: 3
+      lr: 0.12
+      lam: 0.25
+      anchors:
+      - 0.111
+      - 0.117
+    s2c: 1.658
+  bear:
+    prob: 0.2
+    growth:
+      start: -0.0962
+      end: 0.024999999999999998
+      decay: 0.6
+    margin:
+      m0: 0.097
+      target: 0.097
+      year_target: 3
+      lr: 0.12
+      lam: 0.5
+      anchors:
+      - 0.111
+      - 0.117
+    s2c: 1.226
+mc:
+  sigma_growth: 0.0587
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.3375, 0.3441] (1H26 보고(2026-07-21)·투자자의 날(2026-11-09): FY2026
+    순매출·EBITDA ''전년보다 소폭 높음'', EBIT·순이익 ''전년(EBIT CHF 32.8M) 수준''. 숫자 범위는 회사가 내지 않아
+    순매출 334.1M의 +1~3%로 해석(계산). 중기 목표 매출 성장 5~8%/년·EBITDA 마진 16~18%·FCF 마진 8~10%·배당
+    성향 40~60%)'
+  growth: 컨센서스 1년차 2.1%, 2년차 2.3%
+  margin: 1~2년차 컨센서스 11.1%, 11.7% 고정 → 목표 12%(3년차) → 장기 수렴 12%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.442
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -9.6%~13.8%
+  probs: '근거 계산 {''bear'': 0.2, ''base'': 0.55, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 -3.8% 아래·강세 +8.0% 위 확률. 내부 관점(컨센서스 +2.1%, σ 5.5%: 추정 범위 없음 — 5% + 0.25 ×
+    |성장률|) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: '완전 희석 = 기본 0.005995036(2026-06-30) + 옵션·RSU·워런트·전환 0.0000 — 2025 연차보고서
+    기업지배구조 2.7: 전환사채·옵션 없음. 경영진 보상 일부는 자사주로 지급(연 4,50'
+notes:
+- 자동 생성(build_drivers) 2026-12-18 — 데이터 묶음 2026-12-18
+- '어닝콜 위험: Zeochem 리튬 분자체 가격 경쟁'
+- '어닝콜 위험: 중수소 화합물 재고 조정 장기화'
+- '어닝콜 위험: 블리스터 필름 업계 증설에 따른 가격 압력'
+evidence:
+- CPH 2025 연차보고서(2026-02-18) https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf
+- CPH 1H26 반기 보고(2026-07-21) https://fiscal.ai/company/SWX-CPHN/audit-filings/?file=https%253A%252F%252Fapi.fiscal.ai%252Fv1%252Ffiling%252F0000000738-26-16376159%252Fpdf%253Fticker%253DCPHN%2526exchange%253DXSWX&pageNumber=3
+- 회사 거점 https://cph.ch/cph-group/global-presence/
+- 회사 재무 일정 https://cph.ch/investors/financial-calendar/
+- 1H26 결과 요약(Research Dynamics, 회사 후원) https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm
+- FY2025 결과 요약(Research Dynamics, 회사 후원) https://www.finanznachrichten.de/nachrichten-2026-02/67760912-research-dynamics-report-on-cph-group-fy2025-earnings-update-023.htm
+- 투자자의 날(2026-11-09) 요약(Research Dynamics, 회사 후원) https://www.placera.se/pressmeddelanden/research-dynamics-report-on-cphn-investor-day-update-20261111
+- Quartr 1H26 요약 https://quartr.com/events/cph-group-ag-cphn-h1-2026_FsL92AFW
+- 노션 IB Report — 취리히 칸톤은행(ZKB) CPH 그룹 심층(2026-12-14, Market Perform) 요지 — 라이선스 자료,
+  외부 공유 금지
+- '대체 원천: 일봉 = Easyconomics(yfinance) — TradingView 일일 한도, 회사 개요·선행 EPS = Easyconomics(yfinance),
+  재무·추정·배수 = Fiscal.ai'
+- '보강 적용: D-20261216-01, R-20261126-01, X-20261121-01, R-20261107-01, R-20261103-01,
+  R-20261031-01(SEC 해당 없음 — 연차보고서로 대신), R-20261030-01'

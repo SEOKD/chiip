@@ -1,0 +1,2632 @@
+{
+ "id": "기타-cphn",
+ "name": "CPH Group",
+ "ticker": "CPHN",
+ "exchange": "SIX",
+ "as_of": "2026-12-18",
+ "unit": "BCHF",
+ "currency_symbol": "CHF ",
+ "unit_usd": 1262600000.0,
+ "industry": "specialty_chemicals",
+ "industry_why": "스위스 특수화학(Zeochem: 분자체·크로마토그래피 겔·중수소 화합물, 매출 34%)과 제약 1차 포장(Perlen Packaging: PVC/PVdC 블리스터 필름·LOG 바이알·용기, 66%) — 2025 연차보고서 부문 정보",
+ "region_mix": {
+  "EU": 0.47,
+  "US": 0.28,
+  "other": 0.25
+ },
+ "region_why": "2025 지역별 매출: 유럽 CHF 158.4M(47.4%)·미주 95.0M(28.4%)·아시아 73.0M(21.9%)·기타 7.7M(2.3%)(연차보고서 주석 2). 미주를 US로 둔다(브라질 포함, 근사)",
+ "tax": 0.2,
+ "main_metric": "eps",
+ "main_metric_why": "회사는 EBITDA 마진을 중기 목표로 쓰지만 선행 EPS가 흑자이고 감가상각이 EBITDA의 약 3분의 1이라 P/E가 기본이다. Swiss GAAP FER로 영업권을 자본에서 바로 상계해 상각이 없어 EPS가 동종 IFRS 회사보다 깨끗하게 나온다",
+ "basis_rev": "gaap",
+ "profile": {
+  "price": 59.4,
+  "shares_basic": 0.005995036,
+  "shares_date": "2026-06-30",
+  "cash": 0.03296,
+  "debt": 0.058396,
+  "customer_deposits": 0.0,
+  "div_yield": 0.0337,
+  "source": "가격 = 2026-12-17 SIX 종가 CHF 59.40(일봉, 실제 고가·저가). 주식 수 = 발행 6,000,000주 − 자사주(유통 5,995,036주, 1H26 반기 보고). 현금 CHF 32.96M, 차입 = 단기 50.18M + 장기 8.22M(1H26 재무상태표, 순차입 25.4M). 운용 리스는 Swiss GAAP FER상 부채 미계상. 배당 CHF 2.00(수익률 3.4%)"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "date": "2026-06-30",
+  "source": "2025 연차보고서 기업지배구조 2.7: 전환사채·옵션 없음. 경영진 보상 일부는 자사주로 지급(연 4,500주 매입 수준) — 희석 0으로 둔다"
+ },
+ "leases": {
+  "liab": null,
+  "rate": null,
+  "in_debt": false,
+  "source": "Swiss GAAP FER — 운용 리스 부채를 재무상태표에 올리지 않는다(주석의 미래 리스 지급액은 이번 회차 미대조)"
+ },
+ "financials": {
+  "rev_ttm": 0.33993,
+  "ebit_ttm": 0.029834,
+  "invested_capital": 0.235709,
+  "capex_ttm": 0.020323,
+  "da_ttm": 0.018537,
+  "sbc_ttm": 0.0,
+  "rev_growth_ttm": 0.0084,
+  "rnd_ttm": null,
+  "acq_ttm": 0.013946,
+  "basis": "Swiss GAAP FER(GAAP)",
+  "note": "TTM = 2H25 + 1H26(반기 보고). 매출(기타 영업수익 포함 총수익) 163.675 + 176.255 = CHF 339.93M, EBIT 10.855 + 18.979 = 29.834M, 감가상각 9.199 + 9.338 = 18.537M, 설비투자 = 유형 9.772 + 무형 2.371 + 유형 8.180 = 20.323M, 인수 지출 13.946M(SiliCycle). 투하자본 = 자기자본 210.273 + 차입 58.396 − 현금 32.960 = 235.709M(1H26). 영업권은 자본에서 상계돼 투하자본에 없다 — 이론적 영업권 장부가 19.5M(2025 주석)을 더하면 255M. 주식보상은 자사주 지급분만 있어 0으로 둔다. 연구개발비는 따로 공시하지 않는다"
+ },
+ "sbc_pct_rev": 0.0,
+ "sbc_why": "옵션·RSU 없음(연차보고서). 경영진 주식 보상은 자사주 지급 — 매출 대비 무시할 크기",
+ "raw": {
+  "retrieved_at": "2026-12-18T06:40:00+09:00",
+  "shares_cover_implied": 0.005995036,
+  "fiscal_profile": {
+   "price": 59.4,
+   "market_cap": 0.356105,
+   "total_cash": 0.03296,
+   "total_debt": 0.058396,
+   "balance_date": "2026-06-30",
+   "source": "Fiscal.ai calculated_market_cap CHF 356.1M(2026-12-17), 재무상태표 2026-06-30 https://fiscal.ai/company/SWX-CPHN/audit-filings/?file=https%253A%252F%252Fapi.fiscal.ai%252Fv1%252Ffiling%252F0000000738-26-16376159%252Fpdf%253Fticker%253DCPHN%2526exchange%253DXSWX&pageNumber=3"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025Q3": 0.0818375,
+    "2025Q4": 0.0818375,
+    "2026Q1": 0.0881275,
+    "2026Q2": 0.0881275
+   },
+   "op_income": {
+    "2025Q3": 0.0054275,
+    "2025Q4": 0.0054275,
+    "2026Q1": 0.0094895,
+    "2026Q2": 0.0094895
+   },
+   "note": "반기 ÷ 2"
+  },
+  "halves_gaap": {
+   "rev": {
+    "2024H2": 0.151842,
+    "2025H1": 0.173575,
+    "2025H2": 0.163675,
+    "2026H1": 0.176255
+   },
+   "op_income": {
+    "2024H2": 0.015647,
+    "2025H1": 0.02191,
+    "2025H2": 0.010855,
+    "2026H1": 0.018979
+   },
+   "net_income": {
+    "2025H1": 0.017117,
+    "2025H2": 0.006307,
+    "2026H1": 0.01431
+   }
+  },
+  "balance_2026_06_30": {
+   "cash": 0.03296,
+   "ar": 0.072882,
+   "inventory": 0.083342,
+   "debt_current": 0.050181,
+   "debt_lt": 0.008215,
+   "equity": 0.210273,
+   "total_assets": 0.392855,
+   "source": "https://fiscal.ai/company/SWX-CPHN/audit-filings/?file=https%253A%252F%252Fapi.fiscal.ai%252Fv1%252Ffiling%252F0000000738-26-16376159%252Fpdf%253Fticker%253DCPHN%2526exchange%253DXSWX&pageNumber=3"
+  },
+  "bs_prev_2025_12_31": {
+   "cash": 0.027042,
+   "ar": 0.065192,
+   "inventory": 0.08008,
+   "ppe": 0.15431,
+   "intangibles": 0.008261,
+   "debt_current": 0.043151,
+   "debt_lt": 0.010075,
+   "equity": 0.203869,
+   "net_debt": 0.0262,
+   "theoretical_goodwill": 0.019523,
+   "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+  },
+  "segments_2025": {
+   "Zeochem": {
+    "rev": 0.114676,
+    "ebitda": 0.023853,
+    "ebit": 0.01512
+   },
+   "Perlen Packaging": {
+    "rev": 0.219386,
+    "ebitda": 0.025869,
+    "ebit": 0.0171
+   },
+   "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf 주석 1"
+  },
+  "segments_2024": {
+   "Zeochem": {
+    "rev": 0.117294,
+    "ebitda": 0.022829,
+    "ebit": 0.014885
+   },
+   "Perlen Packaging": {
+    "rev": 0.205959,
+    "ebitda": 0.033256,
+    "ebit": 0.026577
+   },
+   "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf 주석 1"
+  },
+  "segments_1h26": {
+   "Zeochem": {
+    "rev": 0.0576,
+    "ebitda": 0.01,
+    "ebit": 0.0053
+   },
+   "Perlen Packaging": {
+    "rev": 0.1185,
+    "ebitda": 0.0182,
+    "ebit": 0.0135
+   },
+   "source": "1H26 반기 보고(2026-07-21) 수치 — 2차 요약 https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm"
+  },
+  "segments_1h25_calc": {
+   "Zeochem": {
+    "rev": 0.05754,
+    "ebitda": 0.01221,
+    "ebit": 0.00803
+   },
+   "Perlen Packaging": {
+    "rev": 0.11838,
+    "ebitda": 0.01784,
+    "ebit": 0.01365
+   },
+   "note": "1H26 값과 전년 대비 증감률로 역산(계산)"
+  },
+  "estimates_sales_m": {
+   "2026-03-31": 88.13,
+   "2026-06-30": 88.13,
+   "2026-09-30": 81.87,
+   "2026-12-31": 81.87,
+   "2027-03-31": 88.83,
+   "2027-06-30": 86.22,
+   "2027-09-30": 85.96,
+   "2027-12-31": 87.0
+  },
+  "currency_mix_2025": {
+   "sales_eur": 0.48,
+   "sales_usd": 0.35,
+   "costs_eur": 0.41,
+   "costs_usd": 0.18,
+   "costs_chf": 0.18,
+   "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+  },
+  "contractual": {
+   "purchase_orders": "미공시(스위스 회사 — 구매 약정 표 없음)",
+   "restricted_cash": "미공시",
+   "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+  },
+  "shareholders": {
+   "anchor_group": 0.336,
+   "swiss_industrial_finance": 0.148,
+   "elly_schnorf_schmid_foundation": 0.188,
+   "jsafra_sarasin_funds": 0.06,
+   "ubs_funds": 0.032,
+   "free_float": 0.572,
+   "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf 기업지배구조 1.2"
+  }
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 0.34,
+   "FY2027": 0.348,
+   "FY2028": 0.356
+  },
+  "rev_low": {
+   "FY2026": 0.31,
+   "FY2027": 0.308,
+   "FY2028": 0.308
+  },
+  "rev_high": {
+   "FY2026": 0.37,
+   "FY2027": 0.388,
+   "FY2028": 0.404
+  },
+  "eps": {
+   "FY2026": 4.1,
+   "FY2027": 4.5,
+   "FY2028": 4.8
+  },
+  "eps_low": {
+   "FY2026": 2.9,
+   "FY2027": 2.8,
+   "FY2028": 2.7
+  },
+  "eps_high": {
+   "FY2026": 5.3,
+   "FY2027": 6.1,
+   "FY2028": 6.8
+  },
+  "ebit_margin": {
+   "FY2026": 0.101,
+   "FY2027": 0.111,
+   "FY2028": 0.117
+  },
+  "ebitda": {
+   "FY2026": 0.0464,
+   "FY2027": 0.0476,
+   "FY2028": 0.0494
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "n_analysts": null,
+  "quarters_est": {
+   "2026-09-30": 0.08187,
+   "2026-12-31": 0.08187,
+   "2027-03-31": 0.08883,
+   "2027-06-30": 0.08622,
+   "2027-09-30": 0.08596,
+   "2027-12-31": 0.087
+  },
+  "eps_quarters_est": {
+   "2026-09-30": 0.865,
+   "2026-12-31": 0.865,
+   "2027-03-31": 1.162,
+   "2027-06-30": 1.113,
+   "2027-09-30": 1.109,
+   "2027-12-31": 1.128
+  },
+  "quarters_note": "반기 보고 회사 — 분기 추정은 Fiscal.ai 자체 추정(Agentic Consensus·모델, 2026-12-18 조회)을 반기 ÷ 2로 나눈 값. 2H26 매출 추정 CHF 163.7M",
+  "ebit_margin_note": "EBIT 이익률 = Fiscal.ai EBIT 추정 34.5M ÷ 매출 340M 등(계산). 회사는 조정 실적을 내지 않는다 — GAAP와 같다. FY2026 EBIT는 회사 가이던스 '전년(32.8M) 수준'과 맞는다",
+  "ratings": {},
+  "ratings_note": "Zacks·yfinance 커버리지 없음(애널리스트 0명). 노션 IB Report: 취리히 칸톤은행 Market Perform(목표가 미확인, 2017-05 이후 의견 유지). 회사 후원 리서치(Research Dynamics) 내재가치 CHF 87.4 — 둘 다 기대의 증거로만",
+  "surprise": [
+   {
+    "period": "2025Q3",
+    "report_date": "2025-09-30",
+    "metric": "매출",
+    "unit": "CHF M",
+    "actual": 81.84,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-02-18",
+    "note": "반기 보고 — 분기 값은 반기 ÷ 2"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "CHF M",
+    "actual": 81.84,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-02-18",
+    "note": "반기 보고 — 분기 값은 반기 ÷ 2"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "CHF M",
+    "actual": 88.13,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-07-21",
+    "note": "반기 보고 — 분기 값은 반기 ÷ 2"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "CHF M",
+    "actual": 88.13,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-07-21",
+    "note": "반기 보고 — 분기 값은 반기 ÷ 2"
+   },
+   {
+    "period": "2025Q3",
+    "report_date": "2025-09-30",
+    "metric": "EPS",
+    "unit": "CHF",
+    "actual": 0.525,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-02-18",
+    "note": "반기 보고 — 분기 값은 반기 ÷ 2"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EPS",
+    "unit": "CHF",
+    "actual": 0.525,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-02-18",
+    "note": "반기 보고 — 분기 값은 반기 ÷ 2"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EPS",
+    "unit": "CHF",
+    "actual": 1.19,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-07-21",
+    "note": "반기 보고 — 분기 값은 반기 ÷ 2"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EPS",
+    "unit": "CHF",
+    "actual": 1.19,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-07-21",
+    "note": "반기 보고 — 분기 값은 반기 ÷ 2"
+   }
+  ],
+  "surprise_note": "발표 전 고정 추정 없음(Fiscal.ai 발표 전 추정·Zacks·yfinance 모두 없음) — 실적만 적는다",
+  "revisions_90d": {},
+  "price_window": {
+   "from": 57.0,
+   "to": 59.4,
+   "note": "1H26 발표일(7/21) 종가 CHF 57.00 → 12/17 CHF 59.40(일봉)"
+  },
+  "source": "Fiscal.ai 자체 추정(company_estimates, Agentic Consensus·모델, 2026-12-18) — Zacks·yfinance 커버리지 없음(easyconomics company_profile: 애널리스트 0명, 선행 EPS 4.91)"
+ },
+ "guidance": {
+  "rev_fy0": [
+   0.3375,
+   0.3441
+  ],
+  "ebit_margin_fy0": 0.097,
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "source": "1H26 보고(2026-07-21)·투자자의 날(2026-11-09): FY2026 순매출·EBITDA '전년보다 소폭 높음', EBIT·순이익 '전년(EBIT CHF 32.8M) 수준'. 숫자 범위는 회사가 내지 않아 순매출 334.1M의 +1~3%로 해석(계산). 중기 목표 매출 성장 5~8%/년·EBITDA 마진 16~18%·FCF 마진 8~10%·배당 성향 40~60%",
+  "next": {
+   "period": "2H26",
+   "rev": null,
+   "rev_cons": 163.7,
+   "unit": "CHF M",
+   "basis": "숫자 가이던스 없음 — 2H26 매출 추정 CHF 163.7M(Fiscal.ai 모델, 반기)"
+  },
+  "history": [
+   {
+    "date": "2026-02-18",
+    "rev": "FY2026 순매출 증가",
+    "eps": "EBITDA·EBIT·순이익 모두 2025보다 높음, Zeochem EBITDA 증가",
+    "source": "2025 연차보고서·실적 발표 https://www.finanznachrichten.de/nachrichten-2026-02/67760912-research-dynamics-report-on-cph-group-fy2025-earnings-update-023.htm"
+   },
+   {
+    "date": "2026-07-21",
+    "rev": "순매출 소폭 증가",
+    "eps": "EBITDA 소폭 증가, EBIT·순이익 전년 수준으로 하향, Zeochem EBITDA 소폭 감소",
+    "source": "1H26 반기 보고 https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm"
+   },
+   {
+    "date": "2026-11-09",
+    "rev": "변경 없음",
+    "eps": "변경 없음 — 중기 목표 재확인, 스위스·독일 포장 공장 거의 풀가동",
+    "source": "투자자의 날 https://www.placera.se/pressmeddelanden/research-dynamics-report-on-cphn-investor-day-update-20261111"
+   }
+  ]
+ },
+ "next_event": {
+  "date": "2027-02-18",
+  "tag": "FY2026 실적·연차보고서 발표(회사 재무 일정)"
+ },
+ "peers_basis": "ntm",
+ "peers_source": "ntm — Fiscal.ai 다음 4개 분기 추정·Forward 배수(2026-12-17). 금액은 CHF로 환산(EUR 0.93·USD 0.79, 2025년 말 환율 — 연차보고서, 추정 환산). 직접 경쟁사 Klöckner Pentaplast·Liveo Research·Honeywell UOP·Grace는 비상장·대형 복합사라 제외",
+ "peers": [
+  {
+   "name": "SCHOTT Pharma",
+   "ticker": "1SXP",
+   "key": "XETR_1SXP",
+   "rev": 1.023,
+   "ebit_margin": 0.181,
+   "growth": 0.043,
+   "mcap": 2.934,
+   "pb": 3.02,
+   "debt": 0.255,
+   "cash": 0.025,
+   "why": "제약 1차 포장(유리 바이알·주사기) — LOG Pharma 바이알과 겹치는 고부가 동종",
+   "pe_fwd": 21.19,
+   "ev_ebitda_fwd": 11.25,
+   "pe_fwd2": 18.92,
+   "ev_ebitda_fwd2": 10.25,
+   "pe_fwd3": 16.99,
+   "ev_ebitda_fwd3": 9.38,
+   "ntm_ebit_margin": 0.1809,
+   "ntm_growth": 0.0433,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 15.25
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 14.23
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 19.01
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 25.2
+    }
+   ]
+  },
+  {
+   "name": "Gerresheimer",
+   "ticker": "GXI",
+   "key": "XETR_GXI",
+   "rev": 1.75,
+   "ebit_margin": 0.015,
+   "growth": -0.148,
+   "mcap": 1.216,
+   "pb": 1.37,
+   "debt": 2.17,
+   "cash": 0.188,
+   "why": "제약 용기·바이알 — 구조조정 중이라 Fwd P/E가 왜곡(64배)",
+   "pe_fwd": 64.14,
+   "ev_ebitda_fwd": 7.27,
+   "pe_fwd2": 15.58,
+   "ev_ebitda_fwd2": 7.47,
+   "pe_fwd3": 11.58,
+   "ev_ebitda_fwd3": 6.2,
+   "ntm_ebit_margin": 0.0153,
+   "ntm_growth": -0.1477,
+   "hist_q": [
+    {
+     "date": "2024-11-30",
+     "pe_ttm": 31.39
+    },
+    {
+     "date": "2025-02-28",
+     "pe_ttm": 54.16
+    },
+    {
+     "date": "2025-05-31",
+     "pe_ttm": 60.91
+    },
+    {
+     "date": "2025-08-31",
+     "pe_ttm": 63.78
+    }
+   ]
+  },
+  {
+   "name": "Amcor",
+   "ticker": "AMCR",
+   "key": "NYSE_AMCR",
+   "rev": 19.67,
+   "ebit_margin": 0.121,
+   "growth": 0.042,
+   "mcap": 14.78,
+   "pb": 1.59,
+   "debt": 11.66,
+   "cash": 0.657,
+   "why": "의료·제약 필름 포장 포함 대형 연포장",
+   "pe_fwd": 9.57,
+   "ev_ebitda_fwd": 9.31,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 48.66,
+     "ev_ebitda_fwd": 8.66,
+     "pe_ttm": 28.32
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 9.05,
+     "ev_ebitda_fwd": 8.35,
+     "pe_ttm": 26.33
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 10.02,
+     "ev_ebitda_fwd": 8.89,
+     "pe_ttm": 18.21
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 10,
+     "ev_ebitda_fwd": 8.8,
+     "pe_ttm": 17.89
+    }
+   ],
+   "pe_fwd2": 8.84,
+   "ev_ebitda_fwd2": 8.83,
+   "pe_fwd3": 8.33,
+   "ev_ebitda_fwd3": 8.49,
+   "ntm_ebit_margin": 0.1215,
+   "ntm_growth": 0.0423
+  },
+  {
+   "name": "Arkema",
+   "ticker": "AKE",
+   "key": "XPAR_AKE",
+   "rev": 8.8,
+   "ebit_margin": 0.067,
+   "growth": 0.043,
+   "mcap": 3.765,
+   "pb": 0.56,
+   "debt": 2.687,
+   "cash": 1.46,
+   "why": "분자체 경쟁사 CECA를 가진 특수화학",
+   "pe_fwd": 11.17,
+   "ev_ebitda_fwd": 5.66,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 14.29,
+     "ev_ebitda_fwd": 4.46,
+     "pe_ttm": 102.26
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 15.92,
+     "ev_ebitda_fwd": 4.9,
+     "pe_ttm": 106.95
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 15.01,
+     "ev_ebitda_fwd": 4.89,
+     "pe_ttm": 69.92
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 15.05,
+     "ev_ebitda_fwd": 5.16,
+     "pe_ttm": 100.91
+    }
+   ],
+   "pe_fwd2": 9.07,
+   "ev_ebitda_fwd2": 5.31,
+   "pe_fwd3": 8.56,
+   "ev_ebitda_fwd3": 5.04,
+   "ntm_ebit_margin": 0.0669,
+   "ntm_growth": 0.0426
+  },
+  {
+   "name": "Clariant",
+   "ticker": "CLN",
+   "key": "XSWX_CLN",
+   "rev": 3.981,
+   "ebit_margin": 0.122,
+   "growth": 0.049,
+   "mcap": 3.292,
+   "pb": 1.51,
+   "debt": 1.674,
+   "cash": 0.634,
+   "why": "스위스 특수화학·흡착제(촉매·흡착 소재)",
+   "pe_fwd": 17.81,
+   "ev_ebitda_fwd": 7.17,
+   "hist_q": [
+    {
+     "date": "2024-12-31",
+     "pe_ttm": 13.64
+    },
+    {
+     "date": "2025-03-31",
+     "pe_ttm": 16.77
+    },
+    {
+     "date": "2025-06-30",
+     "pe_ttm": 21.2
+    },
+    {
+     "date": "2025-09-30",
+     "pe_ttm": 53.53
+    },
+    {
+     "date": "2025-12-30",
+     "pe_fwd": 7.78,
+     "ev_ebitda_fwd": 4.57
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 8.08,
+     "ev_ebitda_fwd": 4.71
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 7.09,
+     "ev_ebitda_fwd": 4.45
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 10.37,
+     "ev_ebitda_fwd": 5.75
+    }
+   ],
+   "pe_fwd2": 11.75,
+   "ev_ebitda_fwd2": 6.15,
+   "pe_fwd3": 9.3,
+   "ev_ebitda_fwd3": 5.94,
+   "ntm_ebit_margin": 0.1224,
+   "ntm_growth": 0.0493
+  }
+ ],
+ "quarters_hist": {
+  "source": "Fiscal.ai company_financials_standardized(반기 보고 — 분기 값은 반기 ÷ 2). cogs = 재료비(성격별 손익), 기타 = 인건비 등 나머지",
+  "key": "XSWX_CPHN",
+  "currency": "CHF",
+  "q": [
+   {
+    "period": "2025-03-31",
+    "rev": 86787500,
+    "cogs": 44561000,
+    "gp": 42226500,
+    "sga": 19237000,
+    "rd": null,
+    "da": 4151500,
+    "other": 7883000,
+    "op": 10955000
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 86787500,
+    "cogs": 44561000,
+    "gp": 42226500,
+    "sga": 19237000,
+    "rd": null,
+    "da": 4151500,
+    "other": 7883000,
+    "op": 10955000
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 81837500,
+    "cogs": 42709500,
+    "gp": 39128000,
+    "sga": 20521500,
+    "rd": null,
+    "da": 4599500,
+    "other": 8579500,
+    "op": 5427500
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 81837500,
+    "cogs": 42709500,
+    "gp": 39128000,
+    "sga": 20521500,
+    "rd": null,
+    "da": 4599500,
+    "other": 8579500,
+    "op": 5427500
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 88127500,
+    "cogs": 44949500,
+    "gp": 43178000,
+    "sga": 20284000,
+    "rd": null,
+    "da": 4669000,
+    "other": 8735500,
+    "op": 9489500
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 88127500,
+    "cogs": 44949500,
+    "gp": 43178000,
+    "sga": 20284000,
+    "rd": null,
+    "da": 4669000,
+    "other": 8735500,
+    "op": 9489500
+   }
+  ]
+ },
+ "halves_hist": [
+  {
+   "period": "2024H2",
+   "end": "2024-12-31",
+   "rev": 151842000,
+   "eps": -0.67
+  },
+  {
+   "period": "2025H1",
+   "end": "2025-06-30",
+   "rev": 173575000,
+   "eps": 2.85
+  },
+  {
+   "period": "2025H2",
+   "end": "2025-12-31",
+   "rev": 163675000,
+   "eps": 1.05
+  },
+  {
+   "period": "2026H1",
+   "end": "2026-06-30",
+   "rev": 176255000,
+   "eps": 2.38
+  }
+ ],
+ "halves_note": "Fiscal.ai company_financials_standardized semi-annual(희석 EPS, Swiss GAAP FER). 2H24 EPS −0.67은 제지 부문 분사(2024-06) 회계 영향 — 계속 사업 기준과 다르다",
+ "segments_hist": {
+  "segments": {
+   "Perlen Packaging": [
+    {
+     "period": "2024-12-31",
+     "rev": 205959000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 118380000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 101006000
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 118500000
+    }
+   ],
+   "Zeochem": [
+    {
+     "period": "2024-12-31",
+     "rev": 117294000
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 57540000
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 57136000
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 57600000
+    }
+   ]
+  },
+  "source": "연차보고서 2025 주석 1(연간)·1H26 반기 보고(2차 요약 수치). 1H25는 1H26과 전년 대비 증감률로 역산, 2H25 = 연간 − 1H25(계산). 2024-12-31 행은 연간 값. Fiscal.ai 부문 데이터 없음",
+  "note": "반기·연간이 섞여 있어 Mix 비교만 쓴다"
+ },
+ "call": {
+  "script": {
+   "kind": "없음",
+   "source": "콜 원천 없음(①②③ 확인) — Fiscal.ai 전문 없음(IR 이벤트는 반기 보고서·보도자료·발표 자료만), TradingView 일일 한도, Fundeasyearnings 글 없음. 반기 보고서·발표 자료·투자자의 날 보도로 쓴다",
+   "date": "2026-07-21",
+   "via": "company"
+  },
+  "date": "2026-07-21",
+  "prev_date": "2026-02-18",
+  "tone": "down",
+  "tone_score": 4.5,
+  "tone_delta": -0.5,
+  "guidance_direction": "cut",
+  "source": "1H26 반기 보고·발표(2026-07-21), 2025 연차 발표(2026-02-18), 투자자의 날(2026-11-09) — 전문 미제공, 회사 자료와 2차 요약",
+  "kpis": {
+   "rev_1h26_m": 176.1,
+   "rev_growth": 0.001,
+   "organic_growth": 0.0,
+   "ebitda_1h26_m": 28.3,
+   "ebitda_margin": 0.161,
+   "ebit_1h26_m": 19.0,
+   "net_1h26_m": 14.3,
+   "fcf_1h26_m": 12.8,
+   "net_debt_m": 25.4,
+   "equity_ratio": 0.535,
+   "zeochem_ebitda_margin": 0.173,
+   "perlen_ebitda_margin": 0.153
+  },
+  "guidance_changes": [
+   "FY2026 EBIT·순이익: '2025보다 높음'(2월) → '전년 수준'(7월)",
+   "Zeochem EBITDA: '증가'(2월) → '소폭 감소'(7월) — 리튬 분자체 경쟁·중수소 화합물 일시 둔화",
+   "배당 성향 목표 25~50% → 40~60%(7월)"
+  ],
+  "new_topics": [
+   "중수소 화합물 고객 재고 조정(일시 포화)",
+   "리튬 분자체·산소 분자체 아시아 경쟁 심화",
+   "스위스·독일 포장 공장 거의 풀가동(11월 투자자의 날)",
+   "LOG Pharma 수익성 회복이 계획보다 느림"
+  ],
+  "dropped_topics": [
+   "2월의 'Zeochem 사상 최대 EBITDA' 자신감이 사라짐"
+  ],
+  "analyst_focus": [
+   "미확인 — 질의응답 전문 없음"
+  ],
+  "qa_focus": [
+   "미확인 — 질의응답 전문 없음"
+  ],
+  "answer": "질의응답 미공개",
+  "risks": [
+   "Zeochem 리튬 분자체 가격 경쟁",
+   "중수소 화합물 재고 조정 장기화",
+   "블리스터 필름 업계 증설에 따른 가격 압력",
+   "스위스 프랑 강세(매출 48% 유로·35% 달러)",
+   "LOG Pharma 회복 지연"
+  ],
+  "tone_note": "매출 정체·이익 감소에 가이던스가 낮아졌지만 현금흐름 개선과 배당 성향 상향을 함께 내놓았다 = down(가이던스 하향이 주)",
+  "deltas": [
+   {
+    "id": "D1",
+    "kind": "부정",
+    "item": "FY2026 EBIT·순이익 가이던스 하향(증가 → 전년 수준)",
+    "label": "이익 가이던스 하향",
+    "prior": "EBIT·순이익 2025보다 높음",
+    "latest": "전년(EBIT CHF 32.8M) 수준",
+    "driver": "margin_m0",
+    "shift": -0.008,
+    "confidence": 0.8,
+    "source": "https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm"
+   },
+   {
+    "id": "D2",
+    "kind": "부정",
+    "item": "Zeochem EBITDA 가이던스 소폭 감소 — 리튬 분자체 경쟁·중수소 일시 둔화",
+    "label": "Zeochem 둔화",
+    "prior": "Zeochem 매출·EBITDA 증가",
+    "latest": "매출 증가·EBITDA 소폭 감소, 1H EBITDA 마진 21.2% → 17.3%",
+    "driver": "growth_start",
+    "shift": -0.01,
+    "confidence": 0.8,
+    "source": "https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm"
+   },
+   {
+    "id": "D3",
+    "kind": "업데이트",
+    "item": "현금흐름 개선 — 1H 잉여현금 CHF 12.8M(전년 −1.8M), 운전자본 증가 둔화",
+    "label": "현금흐름 개선",
+    "prior": "FY25 FCF 16.4M(−53%)",
+    "latest": "1H26 FCF 12.8M",
+    "driver": "s2c",
+    "shift": 0.1,
+    "confidence": 1.0,
+    "source": "https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm"
+   },
+   {
+    "id": "D4",
+    "kind": "신규",
+    "item": "배당 성향 목표 40~60%로 상향",
+    "label": "배당 성향 상향",
+    "prior": "25~50%",
+    "latest": "40~60%",
+    "driver": "net_debt",
+    "shift": 0.0,
+    "confidence": 1.0,
+    "source": "https://www.placera.se/pressmeddelanden/research-dynamics-report-on-cphn-investor-day-update-20261111"
+   },
+   {
+    "id": "D5",
+    "kind": "신규",
+    "item": "스위스·독일 포장 공장 거의 풀가동, 고부가 블리스터 필름 믹스",
+    "label": "포장 풀가동",
+    "prior": "업계 증설로 가격 압력(FY25)",
+    "latest": "Perlen 1H EBITDA 마진 15.0% → 15.3%",
+    "driver": "margin_target",
+    "shift": 0.005,
+    "confidence": 0.5,
+    "source": "https://www.placera.se/pressmeddelanden/research-dynamics-report-on-cphn-investor-day-update-20261111"
+   },
+   {
+    "id": "D6",
+    "kind": "반복",
+    "item": "중기 목표 재확인(매출 5~8%/년·EBITDA 마진 16~18%)",
+    "label": "중기 목표 유지",
+    "prior": "같음",
+    "latest": "같음",
+    "driver": "growth_end",
+    "shift": 0.0,
+    "confidence": 0.5,
+    "source": "https://www.placera.se/pressmeddelanden/research-dynamics-report-on-cphn-investor-day-update-20261111"
+   }
+  ]
+ },
+ "customers": {
+  "as_of": "2025-12-31",
+  "period": "FY25",
+  "summary": "고객별 매출 몫은 공시하지 않는다. 제약 시장이 매출의 약 76%이고, 나머지는 가스 정제·산소 농축(산업)과 OLED 등이다. 고객 유형으로 나눈다",
+  "items": [
+   {
+    "name": "제약사(블리스터 포장 필름 고객)",
+    "share": [
+     0.55,
+     0.62
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "PVC·PVdC 코팅 블리스터 필름, 모노블리스터",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+    "why": "Perlen 매출 66%에서 LOG(바이알·용기) 약 24.5M을 뺀 몫(계산, 추정)"
+   },
+   {
+    "name": "제약사·CDMO(바이알·용기·크로마토그래피 겔·중수소 용매)",
+    "share": [
+     0.14,
+     0.2
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "LOG 바이알·용기, 크로마토그래피 겔, 중수소 용매",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+    "why": "제약 시장 약 76%(연차보고서)에서 블리스터 몫을 뺀 나머지(추정)"
+   },
+   {
+    "name": "산업 가스·에너지(분자체 고객)",
+    "share": [
+     0.18,
+     0.24
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "천연가스·에탄올 정제용 분자체, 리튬 분자체(산업·의료 산소 농축기)",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+    "why": "Zeochem 매출 34% 중 분자체 몫 — 응용별 매출 그림만 있고 숫자 미공시(추정)"
+   },
+   {
+    "name": "디스플레이·분석(OLED 중수소 화합물)",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "OLED용 중수소 재료, 분석용 중수소 용매",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+    "why": "중수소 사업 5년 연평균 +21%(연차보고서) — 매출 금액 미공시"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-06-30",
+  "basis": "Swiss GAAP FER",
+  "summary": "성격별 손익이다. 1H26 재료비는 매출의 51.0%(1H25 51.3%), 인건비 23.0%(22.2%), 기타 영업비 9.9%(9.1%), 감가상각 5.3%(4.8%). EBIT 이익률 10.8%로 1년 전 12.6%보다 1.8%p 낮다 — 인수로 늘어난 인건비·감가상각과 Zeochem 마진 하락 탓",
+  "periods": [
+   {
+    "period": "1H25",
+    "rev": 0.173575,
+    "cogs": 0.089122,
+    "rd": 0.0,
+    "sga": 0.05424,
+    "other": 0.008303
+   },
+   {
+    "period": "1H26",
+    "rev": 0.176255,
+    "cogs": 0.089899,
+    "rd": 0.0,
+    "sga": 0.058039,
+    "other": 0.009338
+   }
+  ],
+  "periods_note": "Swiss GAAP FER 성격별 손익(Fiscal.ai 표준화 반기). cogs = 재료·상품비, sga = 인건비 + 기타 영업비, other = 감가상각. 1H26 EBIT 18.979M·1H25 21.910M과 맞는다",
+  "costs": [
+   {
+    "name": "원재료(PVC 필름·PVdC·알루미늄·규산염·리튬·중수)",
+    "stage": "매출원가",
+    "pct_rev": 0.51,
+    "prior_pct": 0.513,
+    "fixed": 0.0,
+    "driver": "PVC·PVdC 수지·리튬 가격(리튬 하락분은 고객에 넘김)",
+    "basis": "공시",
+    "source": "https://fiscal.ai/company/SWX-CPHN/audit-filings/?file=https%253A%252F%252Fapi.fiscal.ai%252Fv1%252Ffiling%252F0000000738-26-16376159%252Fpdf%253Fticker%253DCPHN%2526exchange%253DXSWX&pageNumber=3"
+   },
+   {
+    "name": "인건비",
+    "stage": "판관비",
+    "pct_rev": 0.23,
+    "prior_pct": 0.222,
+    "fixed": 0.8,
+    "driver": "인수로 인원 959 → 1,244명, 스위스·독일 임금(1H26 인건비 CHF 40.6M)",
+    "basis": "공시",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   {
+    "name": "에너지·운송·기타 영업비",
+    "stage": "판관비",
+    "pct_rev": 0.099,
+    "prior_pct": 0.091,
+    "fixed": 0.5,
+    "driver": "에너지·운송·판매·관리비(1H26 CHF 17.5M)",
+    "basis": "공시",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   {
+    "name": "감가상각",
+    "stage": "판관비",
+    "pct_rev": 0.053,
+    "prior_pct": 0.048,
+    "fixed": 1.0,
+    "driver": "인수 설비 편입",
+    "basis": "공시",
+    "source": "https://fiscal.ai/company/SWX-CPHN/audit-filings/?file=https%253A%252F%252Fapi.fiscal.ai%252Fv1%252Ffiling%252F0000000738-26-16376159%252Fpdf%253Fticker%253DCPHN%2526exchange%253DXSWX&pageNumber=3"
+   }
+  ],
+  "products": [
+   {
+    "name": "Perlen Packaging",
+    "rev_share": 0.672,
+    "gpm": 0.49,
+    "gpm_basis": "부문 매출총이익 미공시 — 회사 1H26 매출총이익률 49.0%(매출 − 재료비) 사용. 부문 EBITDA 마진 15.3%·EBIT 11.4%",
+    "bom": [
+     {
+      "item": "PVC 필름",
+      "share": [
+       0.4,
+       0.55
+      ],
+      "basis": "추정",
+      "source": "업계 구조 추정(블리스터 필름은 PVC 기재 + PVdC 코팅 — Perlen 제품 목록)",
+      "pass_through": "미확인",
+      "why": "PVC 수지 가격"
+     },
+     {
+      "item": "PVdC 코팅 수지",
+      "share": [
+       0.2,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "업계 구조 추정",
+      "pass_through": "미확인",
+      "why": "PVdC 공급사 소수(이번 회차 공급사 미확인)"
+     },
+     {
+      "item": "에너지·코팅 공정",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+      "pass_through": "미확인",
+      "why": "스위스·독일 전력·가스 가격"
+     }
+    ]
+   },
+   {
+    "name": "Zeochem",
+    "rev_share": 0.328,
+    "gpm": 0.49,
+    "gpm_basis": "부문 매출총이익 미공시 — 회사 1H26 매출총이익률 49.0% 사용. 부문 EBITDA 마진 17.3%·EBIT 9.2%",
+    "bom": [
+     {
+      "item": "규산염·알루미나 원료",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "업계 구조 추정(제올라이트 합성)",
+      "pass_through": "미확인",
+      "why": "규산나트륨·수산화알루미늄 가격"
+     },
+     {
+      "item": "리튬 화합물",
+      "share": [
+       0.1,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+      "pass_through": 1.0,
+      "why": "리튬 가격 — 연차보고서: 리튬 원가 하락분을 고객에 넘겨 매출이 줄었다"
+     },
+     {
+      "item": "중수(D2O)",
+      "share": [
+       0.1,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "업계 구조 추정",
+      "pass_through": "미확인",
+      "why": "중수 공급(캐나다·인도 등 소수)"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-06-30",
+  "summary": "공급 병목은 작다. 원료(PVC·PVdC·규산염·리튬)는 범용 화학품이고 2025년엔 공급이 넉넉해 가격이 내렸다. 약한 고리는 PVdC 코팅 수지와 중수 같은 소수 공급 품목이다 — 공급사 이름은 공시하지 않는다",
+  "links": [
+   {
+    "item": "PVC 필름",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공개",
+      "role": "블리스터 기재 필름",
+      "status": "추정",
+      "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "여유",
+    "capacity_basis": "연차보고서: 2025년 원재료 가격은 공급이 좋아 내리는 경향",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 12,
+    "requal_basis": "추정 — 의약품 포장재 변경은 고객 안정성 시험·허가 변경이 필요(업계 관행, 회사 공시 아님)",
+    "top_share": 0.1,
+    "top_share_basis": "추정 — PVC 수지는 세계 생산이 여러 대형 화학사에 분산(1위 점유율 약 10% 가정, 미대조)",
+    "region_share": "미확인",
+    "region": "유럽",
+    "secured": "복수구매",
+    "secured_basis": "추정 — 범용 수지라 복수 구매로 본다(공급 계약 미공시)",
+    "why": "범용 수지 — 대체 공급이 쉽다(추정). 병목은 원료가 아니라 고객 재인증 기간이다",
+    "relief": "해당 없음(병목 아님)",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   {
+    "item": "PVdC 코팅 수지",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공개",
+      "role": "고차단 코팅",
+      "status": "추정",
+      "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "공시 없음",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "미확인",
+    "why": "제약 포장 변경은 고객 재인증이 필요해 원료 교체가 느리다(추정)",
+    "relief": "미확인",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   {
+    "item": "리튬 화합물",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "미공개",
+      "role": "리튬 분자체 원료",
+      "status": "추정",
+      "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "여유",
+    "capacity_basis": "연차보고서: 2025년 리튬 원가 추가 하락",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "미확인",
+    "why": "가격 하락 국면 — 원가는 고객에 넘긴다",
+    "relief": "해당 없음(공급 여유)",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2025-12-31",
+  "unit": "공시 없음(필름 톤·분자체 톤 미공시)",
+  "summary": "생산 거점 13곳(연차보고서). 회사는 거점별 캐파를 공시하지 않는다. 2025년 Zeochem의 스위스·중국·인도 공장은 '잘 가동', 2026-11 투자자의 날 기준 스위스·독일 포장 공장은 거의 풀가동이다",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "숫자 미공시 — 정성: 스위스·독일 포장 거의 풀가동(투자자의 날 2026-11-09), Zeochem 스위스·중국·인도 '잘 가동'(연차보고서)",
+   "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+  },
+  "plans": [
+   {
+    "name": "Perlen·Müllheim 포장 캐파·효율 투자",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "2025",
+    "capex": 0.0133,
+    "blocker": "업계 증설로 가격 압력",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   {
+    "name": "Zeochem Rüti·Louisville 효율 확장",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "2025",
+    "capex": 0.0079,
+    "blocker": "리튬 분자체 경쟁",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2024",
+    "capex": 0.02,
+    "rev": 0.323253,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2025",
+    "capex": 0.0212,
+    "rev": 0.334062,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 0.02,
+    "rev": 0.34,
+    "kind": "추정"
+   },
+   {
+    "period": "FY2027",
+    "capex": 0.02,
+    "rev": 0.348,
+    "kind": "추정"
+   }
+  ],
+  "capex_source": "실적 = 연차보고서 투자액(2025 CHF 21.2M, 매출의 6.3% — 42% 캐파·33% 효율·15% 교체·10% 개발). FY2026·27 = Fiscal.ai 추정",
+  "sites_none": "위성 판독 등록 생략 — 공장 13곳 모두 캐파 공시가 없고 이번 회차에 시설 좌표·윤곽을 확인하지 못했다",
+  "facilities": {
+   "count": 13,
+   "count_basis": "2025 연차보고서 '13개 생산 거점'(스위스·미국·독일·보스니아·브라질·인도·중국·헝가리·이스라엘·캐나다). 아래는 회사 거점 페이지에서 생산으로 읽히는 곳만 이름을 적었다",
+   "source": "https://cph.ch/cph-group/global-presence/",
+   "items": [
+    {
+     "name": "Perlen 포장 공장",
+     "location": "스위스 Perlen",
+     "owned": "미확인",
+     "use": "PVC·PVdC 블리스터 필름",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음 — 거의 풀가동(투자자의 날)",
+     "status": "가동"
+    },
+    {
+     "name": "Müllheim 포장 공장",
+     "location": "독일 Müllheim",
+     "owned": "미확인",
+     "use": "블리스터 필름",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음 — 거의 풀가동(투자자의 날)",
+     "status": "가동"
+    },
+    {
+     "name": "Suzhou 포장 공장",
+     "location": "중국 쑤저우",
+     "owned": "미확인",
+     "use": "블리스터 필름",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음",
+     "status": "가동"
+    },
+    {
+     "name": "Anápolis 포장 공장",
+     "location": "브라질 Anápolis",
+     "owned": "미확인",
+     "use": "블리스터 필름",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음 — 2025 자동 포장 설비 가동",
+     "status": "가동"
+    },
+    {
+     "name": "LOG 공장",
+     "location": "이스라엘 Ashdot Ya'acov Ichud",
+     "owned": "미확인",
+     "use": "고차단 바이알·용기",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음",
+     "status": "가동"
+    },
+    {
+     "name": "LOG Plasticon 공장",
+     "location": "헝가리 Tököl",
+     "owned": "미확인",
+     "use": "바이알·용기",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음",
+     "status": "가동"
+    },
+    {
+     "name": "Zeochem Rüti",
+     "location": "스위스 Rüti(취리히주)",
+     "owned": "미확인",
+     "use": "분자체·중수소 화합물",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음",
+     "status": "가동"
+    },
+    {
+     "name": "Zeochem Louisville",
+     "location": "미국 켄터키주 Louisville",
+     "owned": "미확인",
+     "use": "분자체",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음 — 2025 효율 확장",
+     "status": "가동"
+    },
+    {
+     "name": "Zeochem Zvornik",
+     "location": "보스니아 헤르체고비나 Zvornik",
+     "owned": "미확인",
+     "use": "크로마토그래피 겔·실리카",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음",
+     "status": "가동"
+    },
+    {
+     "name": "Jiangsu Zeochem",
+     "location": "중국 롄윈강 둥하이",
+     "owned": "미확인",
+     "use": "분자체",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음",
+     "status": "가동"
+    },
+    {
+     "name": "Zeochem India(Sorbchem)",
+     "location": "인도 바도다라",
+     "owned": "미확인",
+     "use": "분자체·크로마토그래피 겔",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음",
+     "status": "가동"
+    },
+    {
+     "name": "Zeochem Silica Materials(SiliCycle)",
+     "location": "캐나다 퀘벡시티",
+     "owned": "미확인",
+     "use": "유도체화 크로마토그래피 겔",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음",
+     "status": "가동"
+    }
+   ]
+  }
+ },
+ "pipeline": {
+  "none": "개별 수주를 공시하지 않는 소재·포장 공급사 — 수주 잔고·계약 금액 미공시. 1H에 포장 주문이 가득 찼다는 말(2H 정상화 예상)만 있다"
+ },
+ "backlog": {
+  "book_to_bill": null,
+  "revenue_growth": 0.001,
+  "conversion_months": null,
+  "source": "수주 잔고 미공시 — 1H26 포장 주문 '가득'(반기 보고)"
+ },
+ "recurring": {
+  "share": null,
+  "kind": "제약 포장 반복 주문(의약품 허가에 포장재가 묶여 교체가 느림)·소모성 흡착제 교체",
+  "base": "미확인",
+  "base_growth": null,
+  "retention": null,
+  "years_to_recurring": 0,
+  "source": "반복 매출 비중 미공시 — 제약 포장은 의약품 허가 서류에 포장재가 기재돼 교체 비용이 크다(업계 구조, 추정)"
+ },
+ "moat": {
+  "summary": "해자는 '제약 허가에 묶인 포장재 전환 비용'과 '세 틈새 모두 세계 3위 안의 공정 노하우'다. 다만 2025년 블리스터 업계 증설과 아시아 분자체 경쟁으로 가격이 눌려 이익률이 떨어졌다 — 해자는 보통 수준",
+  "items": [
+   {
+    "kind": "제약 허가 전환 비용",
+    "verdict": "보통",
+    "claim": "의약품 포장재는 허가 서류에 기재돼 바꾸려면 안정성 시험이 다시 필요하다 — 고객이 쉽게 공급사를 바꾸지 않는다",
+    "evidence": "Perlen은 PVdC 코팅 고차단 필름 세계 1위, 블리스터 시장(CHF 2B) 3대 공급사(2025 연차보고서 https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf)",
+    "quant": "제약 시장 매출 약 76%",
+    "falsifier": "2026~27년 Perlen EBITDA 마진 12% 아래 재하락"
+   },
+   {
+    "kind": "틈새 화학 공정 노하우",
+    "verdict": "보통",
+    "claim": "리튬 분자체 세계 1위, 크로마토그래피 겔·중수소 화합물 각각 세계 3위권",
+    "evidence": "연차보고서: 분자체 시장 CHF 500~700M 3대 공급사, 겔 시장 150~250M(연 5~10% 성장), 중수소 100~150M(연 10%) https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+    "quant": "Zeochem FY25 EBITDA 마진 20.8%(사상 최고)",
+    "falsifier": "Zeochem EBITDA 마진 15% 아래 지속"
+   },
+   {
+    "kind": "규모·비용 우위",
+    "verdict": "약함",
+    "claim": "매출 CHF 334M의 소형사라 원료 구매 협상력이 약하다",
+    "evidence": "노션 IB Report 요지: 소재 원료(PVC·리튬) 구매 협상력 약함",
+    "quant": "1H EBIT 이익률 10.8%(Schott Pharma 18%)",
+    "falsifier": "해당 없음"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-18",
+  "summary": "2025년 4월 Zeochem을 15년 이끈 Alois Waldburg-Zeil이 그룹 CEO가 됐다. 이사회 의장 Peter Schaub(2010~)는 앵커 주주 그룹(지분 33.6%)을 대표한다. 정계 연결은 공개 기록상 미확인",
+  "people": [
+   {
+    "name": "Alois Waldburg-Zeil",
+    "role": "CEO(그룹 경영위원회 의장)·Zeochem 대표",
+    "since": "2025-04-01(CEO), 2010(Zeochem)",
+    "profile": "법학 박사, Süd-Chemie(현 Clariant) 출신 — 제올라이트 사업 대표 역임",
+    "business": "Canexis Pharma 이사",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   {
+    "name": "Peter Schaub",
+    "role": "이사회 의장",
+    "since": "2010",
+    "profile": "변호사, Swiss Industrial Finance 대주주 가문 쪽 — 앵커 주주 대표",
+    "business": "Mobimo·Scobag Privatbank 의장, Perlen Industrieholding 이사",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   {
+    "name": "Gerold Brütsch",
+    "role": "CFO",
+    "since": "2022",
+    "profile": "Starrag 그룹 CFO 21년",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   {
+    "name": "Marc Haller",
+    "role": "Perlen Packaging 대표",
+    "since": "2022",
+    "profile": "Sulzer Mixpac CEO 등 Sulzer 13년",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "앵커 주주(Schaub 가문·Schnorf-Schmid 재단) 33.6% 주주 약정 — 장기 소유 구조",
+    "strength": 3,
+    "exposure": 0.0,
+    "basis": "매출과 연결되지 않는다 — 지배구조 안정성",
+    "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   }
+  ]
+ },
+ "narrative": {
+  "as_of": "2026-12-18",
+  "stage": "소멸",
+  "crowding": "낮음(하루 거래 약 2,400주·CHF 0.14M, 커버리지 1곳)",
+  "summary": "'분자체 현금으로 고성장 틈새(크로마토그래피 겔·중수소)와 고차단 포장을 산다'는 이야기다. 2025년 세 건 인수로 매출은 늘었지만 이익은 줄었고, 2026년엔 Zeochem 둔화로 이익 가이던스가 낮아졌다. 주가는 1년 동안 −8%(배당 제외)다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "커버리지",
+      "취리히 칸톤은행 1곳(Market Perform, 2017-05 이후 유지) + 회사 후원 리서치 1곳"
+     ],
+     [
+      "목표가",
+      "미확인(ZKB) · 후원 리서치 내재가치 CHF 87.4"
+     ],
+     [
+      "FY2027 EPS 추정",
+      "CHF 4.5(범위 2.8~6.1, Fiscal.ai)"
+     ]
+    ],
+    "read": "독립 커버리지는 한 곳이고 의견은 중립이다. 후원 리서치의 내재가치는 기대의 증거로만 본다. 노션 IB Report — 취리히 칸톤은행(ZKB) CPH 그룹 심층(2026-12-14, Market Perform) 요지 — 라이선스 자료, 외부 공유 금지"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "앵커 주주",
+      "33.6%(Swiss Industrial Finance 14.8%·Schnorf-Schmid 재단 18.8%)"
+     ],
+     [
+      "기관",
+      "J. Safra Sarasin 펀드 6.0%·UBS 펀드 3.2%"
+     ],
+     [
+      "유통 주식",
+      "57.2%"
+     ]
+    ],
+    "read": "앵커 주주 약정으로 지배 구조가 안정적이고, 스위스 소형주 펀드가 주요 기관이다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "커뮤니티 언급",
+      "Quantral 미수록·공개 텔레그램 채널 언급 없음"
+     ],
+     [
+      "거래대금",
+      "하루 약 CHF 0.14M(60일 평균 2,400주)"
+     ]
+    ],
+    "read": "리테일 관심이 거의 없다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "스위스 경제지(cash.ch 등) 실적 기사, 후원 리서치 보도자료"
+     ]
+    ],
+    "read": "독립 보도는 실적 요약 수준이다"
+   }
+  },
+  "factors": [
+   {
+    "name": "고성장 틈새로 믹스 전환",
+    "thesis": "분자체(연 2~3% 성장) 현금으로 크로마토그래피 겔(연 5~10%)·중수소(연 10%)를 키운다",
+    "inputs": "매출 성장·이익률",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "both",
+    "quant": "중수소 5년 연평균 +21%, SiliCycle·Sorbchem 인수",
+    "status": "약화",
+    "falsifier": "2H26 Zeochem EBITDA 마진 17% 아래 지속",
+    "source": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   {
+    "name": "경구 GLP-1·제네릭 고차단 포장",
+    "thesis": "경구 비만약이 높은 차단 성능을 요구하고, 제네릭 출시 때 알루미늄 포장에서 PVdC 필름으로 바뀐다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "미확인",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "정량 없음 — 리포트도 알루미늄 선호를 인정",
+    "status": "유지",
+    "falsifier": "경구 GLP-1 주요 제품이 알루미늄 포장 유지",
+    "source": "노션 IB Report — 취리히 칸톤은행(ZKB) CPH 그룹 심층(2026-12-14, Market Perform) 요지 — 라이선스 자료, 외부 공유 금지"
+   },
+   {
+    "name": "중기 목표(EBITDA 마진 16~18%) 회복",
+    "thesis": "LOG 회복·원가 절감·믹스로 마진이 15.0%에서 목표 범위로 돌아온다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "revision",
+    "quant": "FY25 15.0% → 1H26 16.1%(목표 하단 근처)",
+    "status": "유지",
+    "falsifier": "FY26 EBITDA 마진 15% 미만",
+    "source": "https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm"
+   },
+   {
+    "name": "배당·현금 수익",
+    "thesis": "배당 성향 40~60%·FCF 수익률 약 6%가 주가 바닥을 받친다",
+    "inputs": "현금흐름",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "배당 CHF 2.00(수익률 3.4%)",
+    "status": "강화",
+    "falsifier": "배당 감액",
+    "source": "https://www.placera.se/pressmeddelanden/research-dynamics-report-on-cphn-investor-day-update-20261111"
+   },
+   {
+    "name": "반대: 저성장 소형 복합사 할인",
+    "thesis": "유기적 성장 0%, 인수로만 매출이 늘고 이익은 줄었다 — 할인이 정당하다",
+    "inputs": "배수",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "1H26 유기 성장 0.0%, FY25 −1.0%",
+    "status": "강화",
+    "falsifier": "2027년 유기 성장 3% 이상",
+    "source": "https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm"
+   }
+  ],
+  "lead": {
+   "summary": "CPH Group(1818년 설립, 스위스 Perlen)은 제약 블리스터 포장 필름(Perlen Packaging, 매출 66%)과 분자체·크로마토그래피 겔·중수소 화합물(Zeochem, 34%)을 만드는 스위스 소형 산업재 회사다. 2024년 제지 부문을 떼어내고 2024~25년 인도·이스라엘(헝가리 공장)·캐나다 회사를 샀다. 매출은 CHF 334M로 늘었지만 유기 성장은 0% 안팎이고 이익은 줄었다. 주가를 정하는 것은 '고마진 틈새와 고차단 포장으로 EBITDA 마진이 16~18% 목표로 돌아오느냐'다",
+   "value_story": "가치는 이익률 회복으로 정해진다. 매출이 CHF 340M 안팎에서 정체하면, EBITDA 마진 1%p는 EBITDA CHF 3.4M — EPS 약 CHF 0.37(9%)에 해당한다(계산). 회사 목표 16~18%에 닿으면 EPS가 4.5 → 5.2~6.0으로 바뀌고, 못 닿으면 지금 P/E 14.8배가 상한이다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 14.8배 vs 동종 4곳 중앙 14.5배(Gerresheimer 제외) — 거의 같다(+2%). 동종 범위가 9.6~21.2배로 넓어 구성에 민감하다",
+    "eps": "FY2026 EPS 추정 CHF 4.10, FY2027 4.50(+10%) — 이익은 2024년 5.74(계속 사업)보다 낮다"
+   },
+   "why_excited": "2025년 초 인수 발표와 '사상 최대 Zeochem EBITDA'로 주가가 CHF 69~70(2025-12-30 종가 고점 69.20)까지 갔다. 2026년 이익 가이던스가 낮아지자 4/7 54.2까지 −22% 내렸고, 배당 성향 상향·현금흐름 개선 뒤 59 안팎에서 멈췄다 — 열기는 식었다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "Perlen Packaging",
+     "what": "PVC·PVdC 코팅 블리스터 필름, LOG 바이알·용기",
+     "use": "제약사가 알약을 습기·산소에서 보호하는 1차 포장",
+     "money": "필름 톤당 판매",
+     "rev_share": 0.672,
+     "rev_share_prev": 0.672,
+     "mix_basis": "1H26 CHF 118.5M ÷ 176.1M, 1H25 118.4M ÷ 176.0M(계산)",
+     "name_en": "pharmaceutical blister packaging film",
+     "what_en": "A roll of transparent coated plastic film being thermoformed into blister cavities holding white tablets, sealed with aluminium lidding, abstract industrial setting, no text",
+     "part_en": "PVdC coated PVC film",
+     "use_en": "blister film being thermoformed into tablet cavities on a pharmaceutical packaging line",
+     "bom": {
+      "as_of": "2026-12-18",
+      "items": [
+       {
+        "no": 1,
+        "part": "PVC 기재 필름",
+        "part_en": "rigid PVC base film",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "Perlen 내제(PERLALUX Mono) — 수지 공급사 미공개",
+        "source": "https://www.perlenpackaging.com/en/products/product-overview"
+       },
+       {
+        "no": 2,
+        "part": "PE 중간층",
+        "part_en": "polyethylene intermediate layer",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "공급사 미공개(PERLALUX Tristar 구조)",
+        "source": "https://www.perlenpackaging.com/en/products/product-overview"
+       },
+       {
+        "no": 3,
+        "part": "PVdC 코팅층",
+        "part_en": "PVdC barrier coating",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "Perlen 코팅(PERLALUX Tristar ultra·Ultra protect) — 분산액 공급사 미공개",
+        "source": "https://www.perlenpackaging.com/en/products/product-overview"
+       },
+       {
+        "no": 4,
+        "part": "PCTFE 차단층",
+        "part_en": "PCTFE barrier layer",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "공급사 미공개(PERLALUX PCTFE)",
+        "source": "https://www.perlenpackaging.com/en/products/product-overview"
+       },
+       {
+        "no": 5,
+        "part": "알루미늄 라미네이트(콜드폼)",
+        "part_en": "aluminium laminate for cold-form blister",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "공급사 미공개(PERLALUX 60µm 콜드폼용)",
+        "source": "https://www.perlenpackaging.com/en/products/product-overview"
+       },
+       {
+        "no": 6,
+        "part": "PP/COC/PP 무할로겐 필름",
+        "part_en": "halogen-free PP/COC/PP film",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "Perlen 제품 — 수지 공급사 미공개",
+        "source": "https://www.perlenpackaging.com/en/products/product-overview"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품",
+     "name": "Zeochem",
+     "what": "분자체·크로마토그래피 겔·중수소 화합물",
+     "use": "가스 정제·의료 산소 농축, 의약품 분리·정제, OLED·분석",
+     "money": "톤·kg당 소재 판매",
+     "rev_share": 0.327,
+     "rev_share_prev": 0.327,
+     "mix_basis": "1H26 CHF 57.6M ÷ 176.1M, 1H25 57.5M ÷ 176.0M(계산)",
+     "name_en": "zeolite molecular sieve beads and silica chromatography gel",
+     "what_en": "Close-up of small spherical zeolite molecular sieve beads next to a glass chromatography column packed with white silica gel, laboratory setting, no text",
+     "part_en": "zeolite molecular sieve beads"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "제지 분사(2024) 뒤 제약 포장·특수화학 2개 부문 회사로 바뀌었다 — 제약 시장 매출 약 76%",
+     "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+     "drives": "multiple",
+     "status": "확산",
+     "falsifier": "제약 비중 하락"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "모노블리스터·고차단 PVdC 필름, 크로마토그래피 겔·중수소로 믹스 이동",
+     "evidence": "Perlen 1H EBITDA 마진 15.0% → 15.3%, 중수소 5년 연평균 +21% https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "Perlen EBITDA 마진 하락 반전"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "해당 없음(이유: 신기술보다 기존 공정·제품 확장 — 연구개발비 미공시)",
+     "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(이유: 주문→출하 리드타임을 회사·동종 모두 공시하지 않는다)",
+     "evidence": "미확인",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": {}
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "Sorbchem India(2024, CHF 33.2M)·LOG Pharma(2025-02, 20.1M)·SiliCycle(2025-07, 14.4M) 인수",
+     "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf 주석 31",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "LOG 회복 지연이 2027년까지"
+    },
+    {
+     "lens": "재정정책",
+     "change": "해당 없음(이유: 스위스 회사 — 미국 재정정책과 직접 연결 없음, 미국 관세는 간접)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "고객 돈은 제약사의 제품 원가(포장재)와 가스·화학 회사의 운영 소모품에서 나온다 — 설비 투자 예산 의존은 작다",
+     "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "제약 재고 조정",
+     "budgets": [
+      {
+       "business": "Perlen Packaging",
+       "budget": "OPEX",
+       "line": "제약사 제품 원가(포장재)",
+       "share": 0.67,
+       "driver": "의약품 판매량·제네릭 출시",
+       "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+      },
+      {
+       "business": "Zeochem 분자체",
+       "budget": "혼합",
+       "line": "가스 정제 설비 초기 충전(CAPEX)·교체(OPEX)",
+       "share": 0.2,
+       "driver": "천연가스·산소 농축 프로젝트",
+       "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+      },
+      {
+       "business": "Zeochem 겔·중수소",
+       "budget": "OPEX",
+       "line": "제약 정제·OLED 재료 구매",
+       "share": 0.13,
+       "driver": "펩타이드·OLED 패널 생산",
+       "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음 — 이 회사를 겨냥한 재정정책 없음",
+     "evidence": "미확인",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "관련 세출 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음 — 미국 의약품·포장재 관세 행정명령은 간접 노출(미주 매출 28%)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음",
+     "house": {
+      "level": 1,
+      "why": "관련 행정명령 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(이 회사 관련 법안 미확인)",
+     "evidence": "미확인",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "해당 없음"
+    }
+   }
+  }
+ },
+ "social": {
+  "none": "Quantral 미수록 — 레딧·X 관심 집계 없음(공개 텔레그램 채널 언급도 없음)"
+ },
+ "sector_kpis": {
+  "none": "섹터 판단 틀 미분류(원천 장부 sector_data '해당 없음') — 특수화학·제약 포장 틀 없음"
+ },
+ "sync": {
+  "none": "반기 보고라 매출 시계열이 짧고(반기 4개), 연결할 무역·PPI 품목을 이번 회차에 config에서 확인하지 못했다"
+ },
+ "pq": {
+  "none": "출하량·평균 판매가 미공시 — 연차보고서는 리튬 원가 하락의 가격 전가만 정성으로 적는다"
+ },
+ "pricing": [],
+ "midterm": {
+  "exposure": {},
+  "sub": null,
+  "etf": null,
+  "why": "스위스 회사 — 미국 정책은 미주 매출(28%)의 관세를 통해서만 간접적으로 닿는다"
+ },
+ "ma": {
+  "deals": [
+   {
+    "target": "LOG Pharma",
+    "closed": "2025-02-05",
+    "price": 0.0201,
+    "target_rev": 0.0245,
+    "financing": {
+     "cash": 0.0101,
+     "debt": 0.01,
+     "rate": 0.025,
+     "new_shares": 0
+    },
+    "synergies": [
+     {
+      "type": "매출",
+      "name": "동유럽·제약 고객 교차 판매",
+      "run_rate": 0.005,
+      "full_year": 2028,
+      "prob": 0.4,
+      "margin": 0.15,
+      "mechanism": "Perlen 필름 고객에 바이알·용기를 함께 판다",
+      "source": "회사 발표(금액 미공시) — 추정"
+     }
+    ]
+   },
+   {
+    "target": "SiliCycle",
+    "closed": "2025-07-15",
+    "price": 0.0144,
+    "target_rev": 0.0108,
+    "financing": {
+     "cash": 0.0144,
+     "debt": 0.0,
+     "rate": 0.025,
+     "new_shares": 0
+    },
+    "synergies": [
+     {
+      "type": "원가",
+      "name": "생산·글로벌 판매 통합",
+      "run_rate": 0.001,
+      "full_year": 2027,
+      "prob": 0.4,
+      "mechanism": "Zeochem 겔 생산·판매망 공유",
+      "source": "연차보고서 '생산·글로벌 판매 시너지'(금액 미공시) — 추정"
+     }
+    ]
+   }
+  ],
+  "acquirer": {
+   "eps": 4.5,
+   "shares": 0.005995,
+   "tax": 0.2,
+   "year0": 2026
+  },
+  "note": "인수가·순자산은 연차보고서 주석 31. LOG 2025 매출 = 인수 후 22.7M + 이전 1.8M. SiliCycle = 6.9M + 3.9M(반기만). 대상 EBITDA·시너지 금액 미공시 — 시너지는 추정, 확률 0.4"
+ },
+ "events": [
+  {
+   "date": "2025-12-30",
+   "tag": "종가 고점 CHF 69.20(1년)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-02-18",
+   "tag": "FY2025 실적 — 순이익 −32%, 2026 이익 증가 가이던스",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-03-17",
+   "tag": "주총 — 배당 CHF 2.00",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-03-19",
+   "tag": "배당락(CHF 2.00) — 64.4 → 61.0",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-04-07",
+   "tag": "종가 저점 CHF 54.20(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-21",
+   "tag": "1H26 실적 — 이익 가이던스 하향, 배당 성향 상향",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-09",
+   "tag": "투자자의 날 — 중기 목표 재확인",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-18",
+   "kind": "실적",
+   "tag": "FY2025 실적·2026 가이던스",
+   "q": "2H25",
+   "session": "before"
+  },
+  {
+   "date": "2026-07-21",
+   "kind": "실적",
+   "tag": "1H26 실적·이익 가이던스 하향",
+   "q": "1H26",
+   "session": "before"
+  },
+  {
+   "date": "2026-11-09",
+   "kind": "내러티브",
+   "tag": "투자자의 날 중기 목표 재확인"
+  }
+ ],
+ "terms": {
+  "블리스터": "알약을 하나씩 담는 플라스틱 성형 포장",
+  "모노블리스터": "알약 한 알씩 떼는 단위 포장 블리스터",
+  "PVdC": "습기·산소를 막는 염화비닐리덴 코팅 수지",
+  "PVC": "블리스터 기재로 쓰는 폴리염화비닐 필름",
+  "분자체": "기공 크기로 기체 분자를 걸러내는 제올라이트 흡착제",
+  "크로마토그래피 겔": "의약품 성분을 분리·정제하는 실리카 충전재",
+  "중수소 화합물": "수소를 무거운 동위원소로 바꾼 화합물 — 분석 용매·OLED·신약에 쓴다",
+  "제올라이트": "규소·알루미늄 산화물의 다공성 결정",
+  "OLED": "유기 발광 다이오드 디스플레이",
+  "GLP-1": "비만·당뇨 치료제 계열(경구제는 습기에 약해 고차단 포장이 필요)",
+  "Swiss GAAP FER": "스위스 회계 기준(영업권을 자본에서 바로 상계)",
+  "Perlen Packaging": "CPH의 제약 포장 부문",
+  "Zeochem": "CPH의 특수화학 부문",
+  "LOG Pharma": "CPH가 2025년 인수한 이스라엘 바이알·용기 회사",
+  "SiliCycle": "CPH가 2025년 인수한 캐나다 크로마토그래피 겔 회사",
+  "Sorbchem India": "CPH가 2024년 인수한 인도 분자체·겔 회사",
+  "CDMO": "의약품 위탁 개발·생산 회사",
+  "FCF": "잉여현금흐름",
+  "SIX": "스위스 증권거래소",
+  "CHF": "스위스 프랑",
+  "D2O": "중수(중수소로 된 물)",
+  "FER": "스위스 회계·보고 권고 기준",
+  "BCHF": "십억 스위스 프랑"
+ },
+ "names": [
+  "CPH Group",
+  "CPH",
+  "CPHN",
+  "Perlen Packaging",
+  "Zeochem",
+  "LOG Pharma",
+  "SiliCycle",
+  "Sorbchem India",
+  "SCHOTT Pharma",
+  "Gerresheimer",
+  "Amcor",
+  "Arkema",
+  "Clariant",
+  "Klöckner Pentaplast",
+  "Liveo Research",
+  "Honeywell",
+  "UOP",
+  "CECA",
+  "Grace",
+  "Qingdao Haiwan",
+  "CIL",
+  "Otsuka",
+  "Sigma Aldrich",
+  "Merck",
+  "Colorcon",
+  "Bormioli Pharma",
+  "Mitsubishi Gas Chemical",
+  "Süd-Chemie",
+  "Sulzer",
+  "Starrag",
+  "Swiss Industrial Finance",
+  "J. Safra Sarasin",
+  "UBS",
+  "Research Dynamics",
+  "Quartr",
+  "Mobimo",
+  "Scobag Privatbank",
+  "Perlen Industrieholding",
+  "Canexis Pharma",
+  "IQVIA",
+  "LOG",
+  "AWP",
+  "취리히 칸톤은행",
+  "ZKB"
+ ],
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "주력 시장 성장이 느리다 — 블리스터 시장 CHF 2B(가치 연 3~6%), 분자체 연 2~3%. 고성장 겔·중수소 시장은 합쳐 CHF 250~400M뿐이라 회사 매출을 크게 바꾸기 어렵다(계산)",
+    "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "투하자본이익률 11.8%(2025, 2024 16.1%, 회사 공시) — 자본비용(약 8~9%)을 넘는다. 반대 근거: 영업권을 자본에서 상계해 투하자본이 작게 잡혀 IFRS 동종보다 높게 보인다",
+    "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "2024~25년 인수 3건에 CHF 67.7M을 썼지만 2025 유기 성장 −1.0%, EBIT −16% — 재투자가 아직 이익 성장으로 이어지지 않았다",
+    "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "앵커 주주 33.6%가 주주 약정으로 장기 소유, 15년 Zeochem 대표가 CEO가 됐다 — 반대 근거: 내부자 장내 매매 기록은 이번 회차 미대조",
+    "evidence": "https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf"
+   },
+   "change": {
+    "verdict": "fail",
+    "why": "FY26 이익 가이던스가 '증가'에서 '전년 수준'으로 내려갔고 1H 유기 성장 0%다",
+    "evidence": "https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "Fwd P/E 14.8배는 동종 4곳 중앙 14.5배와 같다 — FCF 수익률 약 6%·배당 3.4%는 있지만 시장이 모르는 숫자가 보이지 않는다",
+    "evidence": "knowledge/models/companies/기타-cphn/datapack.json(multiples_now·peers, Fiscal.ai Forward 배수 2026-12-17)"
+   }
+  },
+  "dissent": {
+   "view": "runway",
+   "why": "세 틈새 모두 시장이 작다 — 이익률을 목표로 올려도 매출이 연 5~8% 넘게 크기 어렵고, 그 성장도 인수에 기댄다"
+  },
+  "hold": {
+   "kpis": [
+    "그룹 EBITDA 마진 16% 이상(FY2026·1H27)",
+    "Zeochem EBITDA 마진 18% 이상 회복",
+    "유기 매출 성장 3% 이상"
+   ],
+   "rule": "가격만 빠지고 마진·현금흐름이 목표 범위를 유지하면 투자 논리는 유지된다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "EBITDA 마진 회복이 이익을 가른다",
+    "claim": "1H26 그룹 EBITDA 마진 16.1%로 중기 목표 하단에 붙었다(FY25 15.0%)",
+    "evidence": "1H26 EBITDA CHF 28.3M ÷ 매출 176.1M",
+    "variant": "FY27 EPS 4.5 추정은 마진 회복을 일부만 넣은 값이다 — 16~18%가 이어지면 EPS 5 이상",
+    "proof": "FY2026 EBITDA 마진 16% 이상",
+    "source": "https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm",
+    "kvd": "이익률",
+    "kpi": "그룹 EBITDA 마진",
+    "threshold": "FY2026 16.0% 이상(미달이면 훼손)",
+    "by": "FY2026 실적(2027-02-18)"
+   },
+   {
+    "title": "Zeochem 둔화가 일시적인가",
+    "claim": "Zeochem 1H EBITDA 마진이 21.2%에서 17.3%로 내려갔다 — 리튬 분자체 경쟁과 중수소 재고 조정",
+    "evidence": "1H26 Zeochem EBITDA CHF 10.0M(−18.1%)",
+    "variant": "회사는 중수소 둔화를 '일시 포화'라고 본다 — 확인은 2H26",
+    "proof": "2H26 Zeochem EBITDA 마진 18% 이상",
+    "source": "https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm",
+    "kvd": "이익률",
+    "kpi": "Zeochem EBITDA 마진",
+    "threshold": "2H26 18% 이상",
+    "by": "FY2026 실적(2027-02-18)"
+   },
+   {
+    "title": "배당·현금이 바닥을 받친다",
+    "claim": "1H 잉여현금 CHF 12.8M, 배당 성향 40~60%로 상향",
+    "evidence": "1H26 FCF 12.8M(전년 −1.8M), 배당 CHF 2.00",
+    "variant": "FCF 마진 8~10%를 지키면 배당 CHF 2.00 이상 유지",
+    "proof": "FY2026 FCF 마진 8% 이상",
+    "source": "https://www.placera.se/pressmeddelanden/research-dynamics-report-on-cphn-investor-day-update-20261111",
+    "kvd": "현금흐름·자본",
+    "kpi": "FCF 마진(인수 전)",
+    "threshold": "FY2026 8% 이상",
+    "by": "FY2026 실적(2027-02-18)"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-02-18",
+    "status": "완료",
+    "kind": "생성",
+    "event": "FY25 실적·2026 이익 증가 가이던스",
+    "reaction": "2/17 64.4 → 2/19 65.0(+0.9%)"
+   },
+   {
+    "date": "2026-04-07",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "1년 저점 CHF 54.20(원인 미확인)",
+    "reaction": "고점 대비 −22%"
+   },
+   {
+    "date": "2026-07-21",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "1H26 — 이익 가이던스 하향·배당 성향 상향",
+    "reaction": "7/20 56.8 → 7/21 57.0(+0.4%)"
+   },
+   {
+    "date": "2026-11-09",
+    "status": "완료",
+    "kind": "확인",
+    "event": "투자자의 날 — 중기 목표 재확인",
+    "reaction": "11/6 57.4 → 11/9 59.6(+3.8%)"
+   },
+   {
+    "date": "2027-02-18",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY2026 실적 — 그룹·Zeochem 마진, 2027 가이던스",
+    "check": "그룹 EBITDA 마진 16% 이상·Zeochem 2H 18% 이상",
+    "then": "충족 → 기본~강세 / 미달 → 약세(EPS 3.3)"
+   },
+   {
+    "date": "2027-03-16",
+    "status": "예정",
+    "kind": "확인",
+    "event": "주총 — 배당 성향 40~60% 첫 적용",
+    "check": "배당 CHF 2.00 이상",
+    "then": "유지·증액 → 현금 수익 논리 확인 / 감액 → 셀온 조건"
+   }
+  ],
+  "trade": {
+   "watch": "지금 가격 아래 지지 구간 — 4월 저점 CHF 54.2 부근",
+   "confirm": "FY2026 EBITDA 마진 16% 이상과 Zeochem 마진 회복",
+   "invalid": "FY2026 EBIT가 CHF 30M 아래 또는 배당 감액",
+   "trim": "목표주가 부근은 Fwd P/E가 동종 범위 중간 위로 올라간다",
+   "style": "하루 거래대금 약 CHF 0.14M인 초소형·저유동 주식 — 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "FCF 수익률 약 6%·배당 3.4%의 세 틈새 3위권 회사 — 마진이 목표로 돌아오면 이익과 배수가 함께 오른다",
+    "evidence": [
+     "1H EBITDA 마진 16.1%",
+     "후원 리서치 내재가치 CHF 87.4"
+    ],
+    "falsifier": "FY26 EBITDA 마진 15% 미만"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "Perlen 마진이 바닥을 지났고 포장 공장이 풀가동이다",
+    "evidence": [
+     "Perlen 1H EBITDA 마진 15.3%",
+     "스위스·독일 공장 거의 풀가동"
+    ],
+    "falsifier": "2H Perlen 주문 정상화가 가격 하락으로"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "배수는 동종 수준인데 성장이 없다 — 유기 성장 0%, 이익 가이던스는 전년 수준",
+    "evidence": [
+     "1H 유기 성장 0.0%",
+     "EBIT 전년 수준 가이던스"
+    ],
+    "falsifier": "2027년 유기 성장 3% 이상"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "Zeochem 고마진 사업이 경쟁에 밀리고 인수 효과가 안 나온다",
+    "evidence": [
+     "Zeochem 1H EBIT −34%",
+     "LOG 회복 지연"
+    ],
+    "falsifier": "2H Zeochem 마진 18% 회복"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "스위스 프랑 강세와 블리스터 증설이 마진을 구조적으로 누른다",
+    "evidence": [
+     "매출 48% 유로·35% 달러",
+     "2025 블리스터 업계 증설"
+    ],
+    "falsifier": "FY26 EBITDA 증가"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "FCF 수익률 약 6%에 배당 3.4%다 — 현금이 받친다"
+     },
+     {
+      "seat": "Buy",
+      "text": "Perlen 마진은 1H에 15.3%로 올랐다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "유기 성장 0%에 이익 가이던스는 전년 수준이다"
+     },
+     {
+      "seat": "Sell",
+      "text": "Zeochem EBIT가 1H에 34% 줄었다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "프랑 강세가 매출을 3.7% 깎았다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "Fwd P/E는 동종 4곳 중앙과 같다 — 싸다는 근거가 없다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "마진 1%p가 EPS 9%다 — 성장 없이도 이익이 오를 수 있다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "중수소 둔화는 고객 재고 조정이라 일시적이다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "리튬 분자체 경쟁은 재고가 아니라 구조적 가격 문제다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "후원 리서치 내재가치는 독립 의견이 아니다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "순차입 CHF 25M·배당 성향 상향 — 재무 위험은 작다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "마진 회복이 확인되면 이익 추정이 오른다"
+     },
+     {
+      "seat": "Buy",
+      "text": "포장은 바닥을 지났다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "2027-02 실적에서 마진·유기 성장을 보고 판단한다"
+     },
+     {
+      "seat": "Sell",
+      "text": "Zeochem이 회복하지 못하면 EPS는 4 아래다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "환율이 이익을 계속 깎는다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "살아남은 논거는 둘이다 — 현금흐름이 좋아지고 배당이 주가를 받친다는 것과, 유기 성장 0%·Zeochem 둔화로 이익이 늘지 않는다는 것. 2H26 마진이 가른다",
+   "dissent": "Buy 자리: 포장 공장 풀가동과 Perlen 마진 반등이 2H에 이어지면 EPS 추정이 오른다"
+  }
+ },
+ "ladder": {
+  "exit": {
+   "pe": 16.0,
+   "net_margin": 0.085,
+   "opm": 0.12,
+   "basis": "출구 P/E 16배 = 지금(14.8배)보다 조금 높은 성숙 소재·포장주 배수(동종 범위 9.6~21.2배 안). 영업이익률 12%·순이익률 8.5%는 중기 EBITDA 마진 16~18%에서 감가상각 약 5.5%를 뺀 값(계산, 추정)"
+  },
+  "base": {
+   "opm": 0.088,
+   "eps": 3.43,
+   "basis": "TTM 영업이익률 8.8%(EBIT 29.8M ÷ 매출 339.9M). EPS = 2H25 1.05 + 1H26 2.38 = CHF 3.43",
+   "cagr_from": null
+  },
+  "refs": [
+   {
+    "label": "FY2027 EPS 추정(CHF)",
+    "value": 4.5
+   },
+   {
+    "label": "중기 EBITDA 마진 목표 하단(%)",
+    "value": 16
+   },
+   {
+    "label": "FY2025 순매출(CHF M)",
+    "value": 334.1
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "경로 미확인",
+    "path": "시가총액 약 CHF 710M — 매출 약 CHF 520M·순이익률 8.5%에 P/E 16배",
+    "outlook": "연 5~8% 성장으로는 10년 가까이 걸린다 — 대형 인수가 필요(공개 근거 없음)"
+   },
+   "3": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 CHF 1.07B — 매출 약 CHF 780M",
+    "outlook": "세 틈새 시장 합계(약 CHF 2.9B)의 27% 점유 — 근거 없음"
+   },
+   "5": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 CHF 1.78B — 매출 약 CHF 1.3B",
+    "outlook": "주력 시장 규모를 넘어선다"
+   },
+   "10": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 CHF 3.6B — 매출 약 CHF 2.6B",
+    "outlook": "주력 시장 규모를 넘어선다 — 10배는 희귀 사건이고 이 회사엔 경로가 없다"
+   }
+  },
+  "summary": "시가총액 약 CHF 356M이라 사다리는 2·3·5·10배다. 10배 경로는 없다"
+ },
+ "multiple_view": {
+  "adj": -0.05,
+  "why": "−5%: 하루 거래대금 약 CHF 0.14M의 저유동 소형주이고 독립 커버리지가 1곳이다(노션 IB Report 요지도 저유동을 할인 이유로 든다). 성장 정체·Zeochem 둔화는 약세 시나리오에 넣었으므로 다시 빼지 않는다",
+  "evidence": [
+   "60일 평균 거래량 2,400주 × CHF 59 ≈ CHF 0.14M(일봉 계산)",
+   "노션 IB Report — 취리히 칸톤은행(ZKB) CPH 그룹 심층(2026-12-14, Market Perform) 요지 — 라이선스 자료, 외부 공유 금지"
+  ]
+ },
+ "target_view": {
+  "adj": 0.0,
+  "why": "요인에 없는 조정은 하지 않는다"
+ },
+ "scenario_probs": {},
+ "scenario_probs_why": "계산값 그대로 — 조정 이유 없음",
+ "overrides": {},
+ "photos": [],
+ "people_pack": {
+  "route": "none",
+  "as_of": "2026-12-18",
+  "note": "해당 없음(스위스 상장 — SEC Form 4 없음). 스위스 경영진 거래 공시(SIX Management Transactions)는 이번 회차 미대조"
+ },
+ "unknown_hunt": [
+  {
+   "item": "고객별 매출 몫",
+   "tried": [
+    "2025 연차보고서 주석·사업 보고",
+    "1H26 반기 보고 요약(Research Dynamics)",
+    "노션 IB Report 요지(ZKB)"
+   ],
+   "found": "없음 — 고객 집중 공시 없음"
+  },
+  {
+   "item": "거점별 생산능력·가동률",
+   "tried": [
+    "2025 연차보고서 전략·사업 보고",
+    "회사 거점 페이지 cph.ch/global-presence",
+    "투자자의 날 보도(Research Dynamics)"
+   ],
+   "found": "없음 — 정성 표현(풀가동)만"
+  },
+  {
+   "item": "공급사 이름(PVC·PVdC·리튬·중수)",
+   "tried": [
+    "2025 연차보고서",
+    "1H26 반기 보고 요약",
+    "노션 IB Report 요지"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "연구개발비",
+   "tried": [
+    "2025 연차보고서 손익(성격별)",
+    "Fiscal.ai 표준화 손익",
+    "Easyconomics 회사 개요"
+   ],
+   "found": "없음 — 성격별 손익이라 따로 없다"
+  },
+  {
+   "item": "부문 매출총이익·제품별 BOM 몫",
+   "tried": [
+    "연차보고서 주석 1",
+    "1H26 반기 보고 요약",
+    "Quartr 1H26 요약"
+   ],
+   "found": "없음 — 부문은 EBITDA·EBIT만"
+  },
+  {
+   "item": "리드타임",
+   "tried": [
+    "연차보고서",
+    "투자자의 날 보도",
+    "Quartr 요약"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "애널리스트 질의응답",
+   "tried": [
+    "Fiscal.ai IR 이벤트(전문 없음)",
+    "TradingView 문서(일일 한도)",
+    "텔레그램 Fundeasyearnings"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "인수 대상 EBITDA·시너지 금액",
+   "tried": [
+    "연차보고서 주석 31",
+    "FY2025 리서치 요약",
+    "투자자의 날 보도"
+   ],
+   "found": "없음 — 매출·인수가만"
+  },
+  {
+   "item": "운용 리스 부채",
+   "tried": [
+    "연차보고서 회계 정책",
+    "Fiscal.ai 재무상태표",
+    "Easyconomics 개요"
+   ],
+   "found": "없음 — Swiss GAAP FER로 부채 미계상"
+  },
+  {
+   "item": "공장 소유·임차 구분",
+   "tried": [
+    "연차보고서 유형자산 주석",
+    "회사 거점 페이지",
+    "Easyconomics 개요"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "취리히 칸톤은행 목표주가",
+   "tried": [
+    "노션 IB Report 요지(ZKB 심층)",
+    "Fiscal.ai 애널리스트 의견(Zacks 미수록)",
+    "Easyconomics 회사 개요(목표가 없음)"
+   ],
+   "found": "없음 — 의견만 공개"
+  },
+  {
+   "item": "경영진 정계 연결",
+   "tried": [
+    "2025 연차보고서 이사·경영진 이력",
+    "회사 웹사이트",
+    "스위스 언론 보도 검색"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "미국 행정명령·법안 노출",
+   "tried": [
+    "midterm 원천(정책 채널 0)",
+    "연차보고서 위험 요인",
+    "투자자의 날 보도"
+   ],
+   "found": "없음 — 관세 간접 노출만"
+  },
+  {
+   "item": "2026-04-07 저점 원인",
+   "tried": [
+    "회사 보도자료·재무 일정",
+    "TradingView 뉴스(일일 한도로 못 봄)",
+    "스위스 경제지 검색(cash.ch)"
+   ],
+   "found": "없음 — 회사 사건 없음, 4월 초 시장 전반 하락과 겹침(추정)"
+  }
+ ],
+ "sources": [
+  "CPH 2025 연차보고서(2026-02-18) https://cph.ch/wp-content/uploads/2026/11/Geschaeftsbericht_gesamt_2025_en.pdf",
+  "CPH 1H26 반기 보고(2026-07-21) https://fiscal.ai/company/SWX-CPHN/audit-filings/?file=https%253A%252F%252Fapi.fiscal.ai%252Fv1%252Ffiling%252F0000000738-26-16376159%252Fpdf%253Fticker%253DCPHN%2526exchange%253DXSWX&pageNumber=3",
+  "회사 거점 https://cph.ch/cph-group/global-presence/",
+  "회사 재무 일정 https://cph.ch/investors/financial-calendar/",
+  "1H26 결과 요약(Research Dynamics, 회사 후원) https://www.finanznachrichten.de/nachrichten-2026-07/69102719-research-dynamics-report-on-cph-group-hy26-results-cph-group-lifts-payout-ratio-to-40-60-on-improved-cash-generation-023.htm",
+  "FY2025 결과 요약(Research Dynamics, 회사 후원) https://www.finanznachrichten.de/nachrichten-2026-02/67760912-research-dynamics-report-on-cph-group-fy2025-earnings-update-023.htm",
+  "투자자의 날(2026-11-09) 요약(Research Dynamics, 회사 후원) https://www.placera.se/pressmeddelanden/research-dynamics-report-on-cphn-investor-day-update-20261111",
+  "Quartr 1H26 요약 https://quartr.com/events/cph-group-ag-cphn-h1-2026_FsL92AFW",
+  "노션 IB Report — 취리히 칸톤은행(ZKB) CPH 그룹 심층(2026-12-14, Market Perform) 요지 — 라이선스 자료, 외부 공유 금지",
+  "대체 원천: 일봉 = Easyconomics(yfinance) — TradingView 일일 한도, 회사 개요·선행 EPS = Easyconomics(yfinance), 재무·추정·배수 = Fiscal.ai",
+  "보강 적용: D-20261216-01, R-20261126-01, X-20261121-01, R-20261107-01, R-20261103-01, R-20261031-01(SEC 해당 없음 — 연차보고서로 대신), R-20261030-01"
+ ],
+ "multiples_now": {
+  "pe_fwd": 14.83,
+  "ev_ebitda_fwd": 9.05,
+  "pe_fwd2": 12.8,
+  "ev_ebitda_fwd2": 7.9,
+  "pe_fwd3": 11.94,
+  "ev_ebitda_fwd3": 7.59
+ },
+ "forward": {
+  "as_of": "2026-12-17",
+  "ntm": {
+   "eps": 4.005,
+   "ebitda": 42180766,
+   "ebit": 25778347,
+   "revenue": 338791783,
+   "rev_ttm": 339930000
+  },
+  "horizons": {
+   "2": {
+    "eps": 4.64,
+    "ebitda": 48305279,
+    "ext": 0
+   },
+   "3": {
+    "eps": 4.974,
+    "ebitda": 50295477.590179995,
+    "ext": 2
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "fiscal",
+   "ev_ebitda_fwd": "fiscal"
+  },
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com | CPH EPS: 조정 EPS 분기 추정이 비어 GAAP EPS 분기 추정(Fiscal.ai 모델)으로 다음 4개 분기 합을 만듦 — 회사는 조정 실적을 내지 않아 GAAP와 같다(Fwd 1Y 4.005 = 14.83배와 일치). Fwd 3Y는 2개 분기를 연 6.7% 성장으로 연장"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-09-30",
+    "value": 16.05
+   },
+   {
+    "date": "2025-12-31",
+    "value": 17.74
+   },
+   {
+    "date": "2026-03-31",
+    "value": 15.88
+   },
+   {
+    "date": "2026-06-30",
+    "value": 16.09
+   }
+  ],
+  "pe_ttm_source": "Fiscal.ai company_ratios LTM ratio_price_to_earnings(분기말 가격 ÷ 최근 4개 분기 GAAP EPS)"
+ }
+}
