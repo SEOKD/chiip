@@ -1,0 +1,111 @@
+auto: true
+id: us-feim
+name: Frequency Electronics
+ticker: FEIM
+unit: B$
+unit_usd: 1000000000.0
+industry: aerospace_defense
+region_mix:
+  US: 1.0
+tax: 0.21
+horizon: 10
+as_of: '2026-12-17'
+market:
+  date: '2026-12-17'
+  price: 88.4
+  shares: 0.011586
+  net_debt: -0.075838
+  source: 가격 = 2026-12-16 종가(TradingView 일봉). 주식 수 = 2Q FY27 10-Q 표지 11,274,628주(2026-12-09).
+    현금 = 현금 $18.345M + 미국 국채 $64.955M = $83.300M(10/31 재무상태표). 은행 차입 없음 — 차입 칸은 운용리스
+    부채 $1.963M + $5.499M = $7.462M https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm
+rev0: 0.097
+ic0: 0.062962
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.2371
+      end: 0.035
+      decay: 0.9
+    margin:
+      m0: 0.2537
+      target: 0.29
+      year_target: 3
+      lr: 0.24
+      lam: 0.35
+      anchors:
+      - 0.275
+      - 0.29
+    s2c: 1.252
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.4433
+      end: 0.04
+      decay: 0.9
+    margin:
+      m0: 0.2537
+      target: 0.31
+      year_target: 3
+      lr: 0.24
+      lam: 0.25
+      anchors:
+      - 0.275
+      - 0.29
+    s2c: 1.44
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.0309
+      end: 0.030000000000000002
+      decay: 0.8
+    margin:
+      m0: 0.2537
+      target: 0.27
+      year_target: 3
+      lr: 0.24
+      lam: 0.5
+      anchors:
+      - 0.275
+      - 0.29
+    s2c: 1.064
+mc:
+  sigma_growth: 0.1031
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2027 0.097
+  growth: 컨센서스 1년차 23.7%, 2년차 23.3%
+  margin: 1~2년차 컨센서스 27.5%, 29.0% 고정 → 목표 29%(3년차) → 장기 수렴 24%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.252
+  range: 컨센서스 최저·최고 추정(FY2028) → 1년차 성장 3.1%~44.3%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.2, ''bull'': 0.35} → 모델 조정 {''bear'':
+    0.4, ''base'': 0.3, ''bull'': 0.3}(애널리스트 2명의 추정 범위(FY2028 매출 $100~140M)가 넓어 계산
+    분포가 지나치게 퍼졌다(σ 55%). 자금 확보 잔고 $123M 중 12개월 인식분 약 $82M이 다음 해 매출 하단을 받쳐 기본 +10%p,
+    약세·강세 각 −5%p로 조정) — 다음 해 매출 성장 분포로 계산 — 약세 +13.4% 아래·강세 +34.0% 위 확률. 내부 관점(컨센서스
+    +23.7%, σ 54.8%: 범위 41.2% ÷ d2(2) × 1.5) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값
+    +8.4%) 30%'
+  shares: '완전 희석 = 기본 0.011274628(2026-12-09) + 옵션·RSU·워런트·전환 0.0003 — 2Q FY27 10-Q:
+    희석 효과 310,601주(RSU·PSU, 반희석 제외 0주) — 표지 주식 날짜에'
+notes:
+- 자동 생성(build_drivers) 2026-12-17 — 데이터 묶음 2026-12-17
+- '어닝콜 위험: B/B 미공개 — 2Q 잔고가 $129M → $123M로 줄어 수주가 매출보다 적었다(계산상 B/B 약 0.74)'
+- '어닝콜 위험: 10-Q: 2Q 매출총이익률에 계약 원가 추정·간접비 흡수·재고 충당 순 유리 조정 $1.5M(+6%p)이 들어 있다'
+- '어닝콜 위험: 고객 3곳(Lockheed·L3Harris·Boeing)이 각 10% 넘는 프라임 의존'
+evidence:
+- 2Q FY27 10-Q(2026-12-15) https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm
+- 2Q FY27 실적 8-K(2026-12-09) https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/
+- FY2026 10-K(2026-07-17) https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm
+- 3Q FY26 10-Q(2026-03-17) https://www.sec.gov/Archives/edgar/data/39020/000118518526000893/feim10q013126.htm
+- 위임장 DEF 14A(2026-08-28) https://www.sec.gov/Archives/edgar/data/39020/000118518526003746/feimdef14a082526.htm
+- CFO 교체 8-K(2026-10-21) https://www.sec.gov/Archives/edgar/data/39020/000118518526004889/feim8k102126.htm
+- 2Q FY27 어닝콜 전문(2026-12-09)
+- 1Q FY27 어닝콜 전문(2026-09-10)
+- 회사 보도자료 — $19M 수주(2026-12-16) https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html
+- 회사 보도자료 — 달 임무 $8M(2026-07-27) https://www.globenewswire.com/news-release/2026/07/27/3333404/7746/en/Frequency-Electronics-Inc-Announces-Space-Mission-Contract-Award-Valued-at-Approximately-8-million.html
+- 회사 보도자료 — 공모 가격(2026-07-29) https://www.globenewswire.com/news-release/2026/07/29/3334929/7746/en/frequency-electronics-announces-pricing-of-public-offering.html
+- 회사 보도자료 — FY2026 실적(2026-07-15) https://www.globenewswire.com/news-release/2026/07/15/3328093/7746/en/frequency-electronics-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results.html
+- 회사 보도자료 — $18M 수주(2026-07-23)·$12M 수주(2026-10-28)·CFO 교체(2026-10-21)
+- Form 4(SEC) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000039020&type=4
+- 로비 공시 3Q26 https://lda.gov/filings/public/filing/b90f84ce-20aa-440e-972f-5554d0c47a44/print/

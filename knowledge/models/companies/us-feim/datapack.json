@@ -1,0 +1,4374 @@
+{
+ "id": "us-feim",
+ "name": "Frequency Electronics",
+ "ticker": "FEIM",
+ "as_of": "2026-12-17",
+ "unit": "B$",
+ "industry": "aerospace_defense",
+ "region_mix": {
+  "US": 1.0
+ },
+ "tax": 0.21,
+ "call": {
+  "script": {
+   "kind": "전문",
+   "source": "https://api.fiscal.ai/v1/company/ir-events/transcript/q2-2027?companyKey=NASDAQ_FEIM",
+   "date": "2026-12-09",
+   "via": "fiscal"
+  },
+  "date": "2026-12-09",
+  "prev_date": "2026-09-10",
+  "tone": "up",
+  "tone_score": 8.0,
+  "tone_delta": 0.5,
+  "guidance_direction": "maintain",
+  "source": "2Q FY27 어닝콜(2026-12-09) 전문 · 8-K https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/",
+  "kpis": {
+   "rev_q_m": 23.1,
+   "rev_yoy": 0.348,
+   "gpm_q": 0.56,
+   "opm_q": 0.272,
+   "eps_q": 0.45,
+   "backlog_m": 123,
+   "backlog_yoy": 0.5,
+   "ocf_q_m": 9.8,
+   "fcf_q_m": 9.2,
+   "cash_m": 83.3,
+   "satellite_share": 0.51,
+   "dow_share": 0.47,
+   "fy29_rev_target_m": 150
+  },
+  "guidance_changes": [
+   "숫자 가이던스 없음 — FY2029 매출 $150M 이상·매출총이익률 50%·영업이익률 30% 목표 유지",
+   "목표를 2.5년 일찍 넘긴 매출총이익률 — 목표 상향을 '재검토'하겠다고만 했다",
+   "잔고는 내년에 걸쳐 늘 것이라 했다(시점 미제시)"
+  ],
+  "new_topics": [
+   "매출총이익률 56%·영업이익률 27% — 회사 사상 최고",
+   "러시아 핵 탑재 위성 보도를 들어 우주 방어 수요 강조",
+   "Golden Dome은 이름이 바뀌어도 필요 요소는 남는다(중간선거 뒤 국방 예산 논쟁 대응)",
+   "새 CFO(Leidos·Lockheed 출신) 첫 콜",
+   "2027년 드론 탑재 자력계 시험 비행·3월 양자 센싱 서밋"
+  ],
+  "dropped_topics": [
+   "1Q 콜의 '증자 자금으로 캐파 확장 → $150M을 더 일찍·더 크게'는 2Q 콜에서 '현 시설로 $150M 가능, 일부 CAPEX 증가'로 낮춰 말했다",
+   "1Q 콜의 보안 통신 1,000대 생산·월 생산 +50% 요청, 수은 이온 시계 잠수함 용도, GPS III-F DRAFS는 2Q 준비 발언에서 빠졌다"
+  ],
+  "analyst_focus": [
+   "Craig-Hallum — 우주 근접 작전·우주전 기회와 수주 경쟁, 매출총이익률 급등의 구성(물량·효율·믹스), 임시 예산 영향",
+   "Big Rock Research — 다음 단계 핵심 프로그램(대체 PNT·확산형 위성·양자 센서), 인수 여력, 미사일 방어 수요의 자금 확보"
+  ],
+  "qa_focus": [
+   "Craig-Hallum — 56% 이익률이 믹스 일회성인지: 회사는 '사업 성장과 넓어진 프로그램 믹스, 효율화'라고 답했다(10-Q의 일회성 조정 $1.5M·6%p는 언급하지 않음)",
+   "개인 투자자 — B/B를 묻자 '나중에 답하겠다'",
+   "개인 투자자 — $150M까지 필요한 투자: 현 시설로 가능"
+  ],
+  "risks": [
+   "B/B 미공개 — 2Q 잔고가 $129M → $123M로 줄어 수주가 매출보다 적었다(계산상 B/B 약 0.74)",
+   "10-Q: 2Q 매출총이익률에 계약 원가 추정·간접비 흡수·재고 충당 순 유리 조정 $1.5M(+6%p)이 들어 있다",
+   "고객 3곳(Lockheed·L3Harris·Boeing)이 각 10% 넘는 프라임 의존",
+   "우주 인증 부품 공급사 소수 의존(10-K)",
+   "국방 예산·임시 예산(CR) 지연"
+  ],
+  "deltas": [
+   {
+    "id": "D1",
+    "kind": "업데이트",
+    "label": "매출총이익률 56%",
+    "item": "분기 매출총이익률 45.8% → 56.0%(일회성 유리 조정 약 6%p 포함)",
+    "prior": "45.8%(1Q FY27)",
+    "latest": "56.0%(2Q FY27)",
+    "driver": "margin_m0",
+    "shift": 0.03,
+    "confidence": 1.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   },
+   {
+    "id": "D2",
+    "kind": "업데이트",
+    "label": "영업이익률 27%",
+    "item": "분기 영업이익률 22% → 27%(GAAP)",
+    "prior": "22%",
+    "latest": "27%",
+    "driver": "margin_target",
+    "shift": 0.01,
+    "confidence": 0.8,
+    "source": "2Q FY27 어닝콜(2026-12-09)"
+   },
+   {
+    "id": "D3",
+    "kind": "부정",
+    "label": "잔고 $129M→$123M",
+    "item": "자금 확보 잔고가 처음 줄었다 — 분기 수주 약 $17M(계산)",
+    "prior": "$129M(사상 최고)",
+    "latest": "$123M",
+    "driver": "growth_start",
+    "shift": -0.02,
+    "confidence": 1.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   },
+   {
+    "id": "D4",
+    "kind": "신규",
+    "label": "$19M 위성 수주",
+    "item": "확산형 위성 구조용 정밀 시간·주파수 장비 약 $19M 수주(12/16, 10월 말 잔고 밖)",
+    "prior": "없음",
+    "latest": "약 $19M",
+    "driver": "growth_start",
+    "shift": 0.01,
+    "confidence": 1.0,
+    "source": "https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html"
+   },
+   {
+    "id": "D5",
+    "kind": "반복",
+    "label": "FY29 $150M 목표",
+    "item": "FY2029 매출 $150M 이상 목표 — '맞추거나 넘는다' 확신 유지",
+    "prior": "$150M 이상",
+    "latest": "$150M 이상(현 시설로 가능)",
+    "driver": "growth_end",
+    "shift": 0.0,
+    "confidence": 0.5,
+    "source": "2Q FY27 어닝콜(2026-12-09)"
+   },
+   {
+    "id": "D6",
+    "kind": "업데이트",
+    "label": "분기 FCF $9.2M",
+    "item": "분기 영업현금흐름 $9.8M·FCF $9.2M — 연간 FCF 흑자 기대 유지",
+    "prior": "1Q 영업현금흐름 $2.6M",
+    "latest": "$9.8M",
+    "driver": "s2c",
+    "shift": 0.0,
+    "confidence": 1.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   }
+  ]
+ },
+ "quarters_hist": {
+  "source": "Fiscal.ai company_financials_standardized",
+  "key": "NASDAQ_FEIM",
+  "currency": "USD",
+  "q": [
+   {
+    "period": "2016-01-31",
+    "rev": 13498000,
+    "cogs": 8773000,
+    "gp": 4725000,
+    "sga": 3151000,
+    "rd": 1302000,
+    "da": null,
+    "other": null,
+    "op": 272000
+   },
+   {
+    "period": "2016-04-30",
+    "rev": 14212000,
+    "cogs": 9499000,
+    "gp": 4713000,
+    "sga": 3138000,
+    "rd": 1534000,
+    "da": null,
+    "other": null,
+    "op": 41000
+   },
+   {
+    "period": "2016-07-31",
+    "rev": 11562000,
+    "cogs": 7737000,
+    "gp": 3825000,
+    "sga": 2832000,
+    "rd": 1401000,
+    "da": null,
+    "other": null,
+    "op": -408000
+   },
+   {
+    "period": "2016-10-31",
+    "rev": 12914000,
+    "cogs": 8801000,
+    "gp": 4113000,
+    "sga": 3272000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": -1347000
+   },
+   {
+    "period": "2017-01-31",
+    "rev": 12496000,
+    "cogs": 8772000,
+    "gp": 3724000,
+    "sga": 3295000,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": -946000
+   },
+   {
+    "period": "2017-04-30",
+    "rev": 14827000,
+    "cogs": 14856000,
+    "gp": -29000,
+    "sga": 2955000,
+    "rd": 2044000,
+    "da": null,
+    "other": null,
+    "op": -4989000
+   },
+   {
+    "period": "2017-07-31",
+    "rev": 12023000,
+    "cogs": 7502000,
+    "gp": 4521000,
+    "sga": 2712000,
+    "rd": 1629000,
+    "da": null,
+    "other": null,
+    "op": 180000
+   },
+   {
+    "period": "2017-10-31",
+    "rev": 9337000,
+    "cogs": 7134000,
+    "gp": 2203000,
+    "sga": 2334000,
+    "rd": 1735000,
+    "da": null,
+    "other": null,
+    "op": -1866000
+   },
+   {
+    "period": "2018-01-31",
+    "rev": 10572000,
+    "cogs": 13424000,
+    "gp": -2852000,
+    "sga": 2749000,
+    "rd": 1708000,
+    "da": null,
+    "other": null,
+    "op": -7309000
+   },
+   {
+    "period": "2018-04-30",
+    "rev": 7475000,
+    "cogs": 6184000,
+    "gp": 1291000,
+    "sga": 2812000,
+    "rd": 1879000,
+    "da": null,
+    "other": null,
+    "op": -3400000
+   },
+   {
+    "period": "2018-07-31",
+    "rev": 11011000,
+    "cogs": 6737000,
+    "gp": 4274000,
+    "sga": 2540000,
+    "rd": 1649000,
+    "da": null,
+    "other": null,
+    "op": 85000
+   },
+   {
+    "period": "2018-10-31",
+    "rev": 12142000,
+    "cogs": 8123000,
+    "gp": 4019000,
+    "sga": 2642000,
+    "rd": 1608000,
+    "da": null,
+    "other": null,
+    "op": -231000
+   },
+   {
+    "period": "2019-01-31",
+    "rev": 13193000,
+    "cogs": 9093000,
+    "gp": 4100000,
+    "sga": 2657000,
+    "rd": 1837000,
+    "da": null,
+    "other": null,
+    "op": -394000
+   },
+   {
+    "period": "2019-04-30",
+    "rev": 13164000,
+    "cogs": 9767000,
+    "gp": 3397000,
+    "sga": 4262000,
+    "rd": 1412000,
+    "da": null,
+    "other": null,
+    "op": -2277000
+   },
+   {
+    "period": "2019-07-31",
+    "rev": 12554000,
+    "cogs": 8601000,
+    "gp": 3953000,
+    "sga": 2453000,
+    "rd": 2280000,
+    "da": null,
+    "other": null,
+    "op": -780000
+   },
+   {
+    "period": "2019-10-31",
+    "rev": 9087000,
+    "cogs": 10269000,
+    "gp": -1182000,
+    "sga": 2290000,
+    "rd": 1450000,
+    "da": null,
+    "other": null,
+    "op": -4922000
+   },
+   {
+    "period": "2020-01-31",
+    "rev": 9628000,
+    "cogs": 6488000,
+    "gp": 3140000,
+    "sga": 3619000,
+    "rd": 1082000,
+    "da": null,
+    "other": null,
+    "op": -1561000
+   },
+   {
+    "period": "2020-04-30",
+    "rev": 10237000,
+    "cogs": 10401000,
+    "gp": -164000,
+    "sga": 3231000,
+    "rd": 264000,
+    "da": null,
+    "other": null,
+    "op": -3659000
+   },
+   {
+    "period": "2020-07-31",
+    "rev": 12951000,
+    "cogs": 8863000,
+    "gp": 4088000,
+    "sga": 3228000,
+    "rd": 1197000,
+    "da": null,
+    "other": null,
+    "op": -337000
+   },
+   {
+    "period": "2020-10-31",
+    "rev": 13990000,
+    "cogs": 8668000,
+    "gp": 5322000,
+    "sga": 4124000,
+    "rd": 979000,
+    "da": null,
+    "other": null,
+    "op": 219000
+   },
+   {
+    "period": "2021-01-31",
+    "rev": 11672000,
+    "cogs": 8868000,
+    "gp": 2804000,
+    "sga": 2454000,
+    "rd": 1289000,
+    "da": null,
+    "other": null,
+    "op": -939000
+   },
+   {
+    "period": "2021-04-30",
+    "rev": 15642000,
+    "cogs": 10935000,
+    "gp": 4707000,
+    "sga": 3384000,
+    "rd": 1224000,
+    "da": null,
+    "other": null,
+    "op": 99000
+   },
+   {
+    "period": "2021-07-31",
+    "rev": 12955000,
+    "cogs": 8893000,
+    "gp": 4062000,
+    "sga": 4394000,
+    "rd": 1355000,
+    "da": null,
+    "other": null,
+    "op": -1687000
+   },
+   {
+    "period": "2021-10-31",
+    "rev": 12936000,
+    "cogs": 8845000,
+    "gp": 4091000,
+    "sga": 2411000,
+    "rd": 1377000,
+    "da": null,
+    "other": null,
+    "op": 303000
+   },
+   {
+    "period": "2022-01-31",
+    "rev": 12245000,
+    "cogs": 9005000,
+    "gp": 3240000,
+    "sga": 2832000,
+    "rd": 1129000,
+    "da": null,
+    "other": null,
+    "op": -721000
+   },
+   {
+    "period": "2022-04-30",
+    "rev": 10160000,
+    "cogs": 12953000,
+    "gp": -2793000,
+    "sga": 2025000,
+    "rd": 1114000,
+    "da": null,
+    "other": null,
+    "op": -5932000
+   },
+   {
+    "period": "2022-07-31",
+    "rev": 8204000,
+    "cogs": 8209000,
+    "gp": -5000,
+    "sga": 1992000,
+    "rd": 1110000,
+    "da": null,
+    "other": null,
+    "op": -3107000
+   },
+   {
+    "period": "2022-10-31",
+    "rev": 8949000,
+    "cogs": 8599000,
+    "gp": 350000,
+    "sga": 2034000,
+    "rd": 599000,
+    "da": null,
+    "other": null,
+    "op": -2283000
+   },
+   {
+    "period": "2023-01-31",
+    "rev": 10620000,
+    "cogs": 7155000,
+    "gp": 3465000,
+    "sga": 2357000,
+    "rd": 783000,
+    "da": null,
+    "other": null,
+    "op": 325000
+   },
+   {
+    "period": "2023-04-30",
+    "rev": 13004000,
+    "cogs": 8965000,
+    "gp": 4039000,
+    "sga": 2989000,
+    "rd": 657000,
+    "da": null,
+    "other": null,
+    "op": 393000
+   },
+   {
+    "period": "2023-07-31",
+    "rev": 12408000,
+    "cogs": 7540000,
+    "gp": 4868000,
+    "sga": 2302000,
+    "rd": 506000,
+    "da": null,
+    "other": null,
+    "op": 2060000
+   },
+   {
+    "period": "2023-10-31",
+    "rev": 13575000,
+    "cogs": 9245000,
+    "gp": 4330000,
+    "sga": 2552000,
+    "rd": 840000,
+    "da": null,
+    "other": null,
+    "op": 938000
+   },
+   {
+    "period": "2024-01-31",
+    "rev": 13714000,
+    "cogs": 10610000,
+    "gp": 3104000,
+    "sga": 2619000,
+    "rd": 958000,
+    "da": null,
+    "other": null,
+    "op": -473000
+   },
+   {
+    "period": "2024-04-30",
+    "rev": 15576000,
+    "cogs": 9295000,
+    "gp": 6281000,
+    "sga": 2711000,
+    "rd": 1076000,
+    "da": null,
+    "other": null,
+    "op": 2494000
+   },
+   {
+    "period": "2024-07-31",
+    "rev": 15077000,
+    "cogs": 8379000,
+    "gp": 6698000,
+    "sga": 2845000,
+    "rd": 1488000,
+    "da": null,
+    "other": null,
+    "op": 2365000
+   },
+   {
+    "period": "2024-10-31",
+    "rev": 15820000,
+    "cogs": 8201000,
+    "gp": 7619000,
+    "sga": 3388000,
+    "rd": 1613000,
+    "da": null,
+    "other": null,
+    "op": 2618000
+   },
+   {
+    "period": "2025-01-31",
+    "rev": 18927000,
+    "cogs": 10642000,
+    "gp": 8285000,
+    "sga": 3380000,
+    "rd": 1436000,
+    "da": null,
+    "other": null,
+    "op": 3469000
+   },
+   {
+    "period": "2025-04-30",
+    "rev": 19986000,
+    "cogs": 12492000,
+    "gp": 7494000,
+    "sga": 2675000,
+    "rd": 1540000,
+    "da": null,
+    "other": null,
+    "op": 3279000
+   },
+   {
+    "period": "2025-07-31",
+    "rev": 13812000,
+    "cogs": 8730000,
+    "gp": 5082000,
+    "sga": 3585000,
+    "rd": 1133000,
+    "da": null,
+    "other": null,
+    "op": 364000
+   },
+   {
+    "period": "2025-10-31",
+    "rev": 17127000,
+    "cogs": 10591000,
+    "gp": 6536000,
+    "sga": 3623000,
+    "rd": 1199000,
+    "da": null,
+    "other": null,
+    "op": 1714000
+   },
+   {
+    "period": "2026-01-31",
+    "rev": 16890000,
+    "cogs": 10264000,
+    "gp": 6626000,
+    "sga": 3593000,
+    "rd": 1763000,
+    "da": null,
+    "other": null,
+    "op": 1270000
+   },
+   {
+    "period": "2026-04-30",
+    "rev": 15398000,
+    "cogs": 15246000,
+    "gp": 152000,
+    "sga": 4603000,
+    "rd": 1899000,
+    "da": null,
+    "other": null,
+    "op": -6350000
+   },
+   {
+    "period": "2026-07-31",
+    "rev": 23451000,
+    "cogs": 12701000,
+    "gp": 10750000,
+    "sga": 4105000,
+    "rd": 1445000,
+    "da": null,
+    "other": null,
+    "op": 5200000
+   },
+   {
+    "period": "2026-10-31",
+    "rev": 23095000,
+    "cogs": 10158000,
+    "gp": 12937000,
+    "sga": 4517000,
+    "rd": 2127000,
+    "da": null,
+    "other": null,
+    "op": 6293000
+   }
+  ]
+ },
+ "multiples_now": {
+  "pe_fwd": 45.55,
+  "ev_ebitda_fwd": 25.95,
+  "pe_fwd2": 31.38,
+  "ev_ebitda_fwd2": 19.17,
+  "pe_fwd3": 26.26,
+  "ev_ebitda_fwd3": 16.35
+ },
+ "forward": {
+  "as_of": "2026-12-16",
+  "ntm": {
+   "eps": 1.940738,
+   "ebitda": 35483051,
+   "ebit": 27977000,
+   "revenue": 105954000,
+   "rev_ttm": 78834000
+  },
+  "horizons": {
+   "2": {
+    "eps": 2.817526,
+    "ebitda": 48026084,
+    "ext": 0
+   },
+   "3": {
+    "eps": 3.366277772756102,
+    "ebitda": 56320076.83449595,
+    "ext": 2
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "fiscal",
+   "ev_ebitda_fwd": "fiscal"
+  },
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-10-31",
+    "value": 16.93
+   },
+   {
+    "date": "2026-01-31",
+    "value": 71.16
+   },
+   {
+    "date": "2026-07-31",
+    "value": 214.46
+   },
+   {
+    "date": "2026-10-31",
+    "value": 114.94
+   }
+  ],
+  "pe_ttm_source": "Fiscal.ai company_ratios LTM ratio_price_to_earnings(분기말 가격 ÷ 최근 4개 분기 GAAP EPS)"
+ },
+ "consensus": {
+  "surprise": [
+   {
+    "period": "2026Q1",
+    "report_date": "2026-01-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 16.89,
+    "est": 19.064,
+    "est_src": "yfinance",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-03-11"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-01-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.16,
+    "est": 0.305,
+    "est_src": "yfinance",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-03-11"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-04-30",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 15.398,
+    "est": 18.575,
+    "est_src": "yfinance",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-07-15"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-04-30",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": -0.5,
+    "est": 0.265,
+    "est_src": "yfinance",
+    "est_asof": null,
+    "basis": "gaap",
+    "earnings_date": "2026-07-15"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-04-30",
+    "metric": "EBIT",
+    "unit": "M$",
+    "actual": -1.208,
+    "est": null,
+    "est_src": null,
+    "est_asof": null,
+    "basis": "adjusted",
+    "earnings_date": "2026-07-15"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-07-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 23.451,
+    "est": 15.893,
+    "est_src": "fiscal:model",
+    "est_asof": "2026-08-25",
+    "basis": "gaap",
+    "earnings_date": "2026-09-10"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-07-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.41,
+    "est": 0.322,
+    "est_src": "fiscal:model",
+    "est_asof": "2026-08-25",
+    "basis": "gaap",
+    "earnings_date": "2026-09-10"
+   },
+   {
+    "period": "2026Q4",
+    "report_date": "2026-10-31",
+    "metric": "매출",
+    "unit": "M$",
+    "actual": 23.095,
+    "est": 22.784,
+    "est_src": "fiscal:agentic_consensus",
+    "est_asof": "2026-12-03",
+    "basis": "gaap",
+    "earnings_date": "2026-12-09"
+   },
+   {
+    "period": "2026Q4",
+    "report_date": "2026-10-31",
+    "metric": "EPS",
+    "unit": "$",
+    "actual": 0.45,
+    "est": 0.35,
+    "est_src": "fiscal:agentic_consensus",
+    "est_asof": "2026-12-03",
+    "basis": "gaap",
+    "earnings_date": "2026-12-09"
+   }
+  ],
+  "ratings": {
+   "strong_buy": 0,
+   "buy": 1,
+   "hold": 1,
+   "sell": 0,
+   "strong_sell": 0,
+   "as_of": "2026-12-17",
+   "source": "yfinance",
+   "target_mean": 95.5,
+   "target_high": 100,
+   "target_low": 91
+  },
+  "rev": {
+   "FY2027": 0.097,
+   "FY2028": 0.12,
+   "FY2029": 0.148
+  },
+  "ebit_margin": {
+   "FY2027": 0.2537,
+   "FY2028": 0.275,
+   "FY2029": 0.29
+  },
+  "eps": {
+   "FY2027": 1.748,
+   "FY2028": 2.318,
+   "FY2029": 2.945
+  },
+  "rev_low": {
+   "FY2027": 0.09,
+   "FY2028": 0.1,
+   "FY2029": 0.112
+  },
+  "rev_high": {
+   "FY2027": 0.104,
+   "FY2028": 0.14,
+   "FY2029": 0.175
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "n_analysts": 2,
+  "quarters_est": {
+   "2027-01-31": 0.024478,
+   "2027-04-30": 0.025976,
+   "2027-07-31": 0.027,
+   "2027-10-31": 0.0285
+  },
+  "source": "Fiscal.ai 추정(2026-12-16, FY는 4월 결산 — FY2027 = 2026-05~2027-04). 영업이익률 = 추정 EBIT ÷ 매출(계산). Street(애널리스트 2명) FY2028 EPS $1.92 — 범위로 본다",
+  "eps_quarters_est": {
+   "2027-01-31": 0.427,
+   "2027-04-30": 0.461,
+   "2027-07-31": 0.51,
+   "2027-10-31": 0.543
+  }
+ },
+ "ops": {
+  "q": [
+   {
+    "period": "2023-01-31",
+    "rev": 10620000,
+    "cogs": 7155000,
+    "inventory": 20562000,
+    "ocf": 2414000,
+    "capex": -157000,
+    "fcf": null
+   },
+   {
+    "period": "2023-04-30",
+    "rev": 13004000,
+    "cogs": 8965000,
+    "inventory": 20526000,
+    "ocf": -773000,
+    "capex": -32000,
+    "fcf": null
+   },
+   {
+    "period": "2023-07-31",
+    "rev": 12408000,
+    "cogs": 7540000,
+    "inventory": 22604000,
+    "ocf": -2801000,
+    "capex": -187000,
+    "fcf": null
+   },
+   {
+    "period": "2023-10-31",
+    "rev": 13575000,
+    "cogs": 9245000,
+    "inventory": 23071000,
+    "ocf": -180000,
+    "capex": -173000,
+    "fcf": null
+   },
+   {
+    "period": "2024-01-31",
+    "rev": 13714000,
+    "cogs": 10610000,
+    "inventory": 23159000,
+    "ocf": 4207000,
+    "capex": -311000,
+    "fcf": null
+   },
+   {
+    "period": "2024-04-30",
+    "rev": 15576000,
+    "cogs": 9295000,
+    "inventory": 23431000,
+    "ocf": 7482000,
+    "capex": -821000,
+    "fcf": null
+   },
+   {
+    "period": "2024-07-31",
+    "rev": 15077000,
+    "cogs": 8379000,
+    "inventory": 24308000,
+    "ocf": -1458000,
+    "capex": -327000,
+    "fcf": null
+   },
+   {
+    "period": "2024-10-31",
+    "rev": 15820000,
+    "cogs": 8201000,
+    "inventory": 25480000,
+    "ocf": 3810000,
+    "capex": -521000,
+    "fcf": null
+   },
+   {
+    "period": "2025-01-31",
+    "rev": 18927000,
+    "cogs": 10642000,
+    "inventory": 25412000,
+    "ocf": -3625000,
+    "capex": -329000,
+    "fcf": null
+   },
+   {
+    "period": "2025-04-30",
+    "rev": 19986000,
+    "cogs": 12492000,
+    "inventory": 23487000,
+    "ocf": -155000,
+    "capex": -631000,
+    "fcf": null
+   },
+   {
+    "period": "2025-07-31",
+    "rev": 13812000,
+    "cogs": 8730000,
+    "inventory": 24772000,
+    "ocf": 1161000,
+    "capex": -776000,
+    "fcf": null
+   },
+   {
+    "period": "2025-10-31",
+    "rev": 17127000,
+    "cogs": 10591000,
+    "inventory": 24682000,
+    "ocf": -523000,
+    "capex": -613000,
+    "fcf": null
+   },
+   {
+    "period": "2026-01-31",
+    "rev": 16890000,
+    "cogs": 10264000,
+    "inventory": 25834000,
+    "ocf": -1417000,
+    "capex": -865000,
+    "fcf": null
+   },
+   {
+    "period": "2026-04-30",
+    "rev": 15398000,
+    "cogs": 15246000,
+    "inventory": 22618000,
+    "ocf": 2061000,
+    "capex": -605000,
+    "fcf": null
+   },
+   {
+    "period": "2026-07-31",
+    "rev": 23451000,
+    "cogs": 12701000,
+    "inventory": 22206000,
+    "ocf": 2622000,
+    "capex": -844000,
+    "fcf": null
+   },
+   {
+    "period": "2026-10-31",
+    "rev": 23095000,
+    "cogs": 10158000,
+    "inventory": 23869000,
+    "ocf": 9767000,
+    "capex": -600000,
+    "fcf": null
+   }
+  ],
+  "orders_label": null,
+  "backlog_label": null,
+  "source": "Fiscal.ai company_financials_standardized(재무상태표·현금흐름표)·company_segments_and_kpis"
+ },
+ "assets": {
+  "as_of": "4Q26",
+  "unit": "$M",
+  "source": "SEC 공시 데이터(10-K·10-Q) 자동 초안 — scripts/tenbagger/asset_pack.py",
+  "note_periods": [
+   "2026-04-30",
+   "2025-04-30"
+  ],
+  "ppe": [
+   {
+    "name": "유형자산 합계(항목 미분해)",
+    "kind": "other",
+    "gross": [
+     40.24,
+     66.27
+    ],
+    "accum": [
+     null,
+     null
+    ],
+    "split": false
+   }
+  ],
+  "ppe_accum": [
+   33.135,
+   60.082
+  ],
+  "intangibles": [
+   {
+    "name": "영업권",
+    "kind": "goodwill",
+    "gross": [
+     0.218,
+     0.617
+    ],
+    "accum": [
+     0,
+     0
+    ],
+    "acquired": true
+   }
+  ],
+  "dep_annual": [
+   {
+    "year": 2026,
+    "dep": 1.9,
+    "amort": 0.0
+   },
+   {
+    "year": 2025,
+    "dep": 2.1,
+    "amort": 0.0
+   }
+  ],
+  "quarters": [
+   {
+    "q": "4Q24",
+    "end": "2024-10-31",
+    "da": 0.55,
+    "ppe_net": 6.274,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-01-31",
+    "da": 0.458,
+    "ppe_net": 6.144,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-04-30",
+    "da": 0.586,
+    "ppe_net": 6.188,
+    "ppe_gross": 66.27
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-07-31",
+    "da": 0.47,
+    "ppe_net": 6.494,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-10-31",
+    "da": 0.433,
+    "ppe_net": 6.601,
+    "ppe_gross": null
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-01-31",
+    "da": 0.512,
+    "ppe_net": 6.955,
+    "ppe_gross": null
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-04-30",
+    "da": 0.479,
+    "ppe_net": 7.105,
+    "ppe_gross": 40.24
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-07-31",
+    "da": 0.287,
+    "ppe_net": 7.661,
+    "ppe_gross": null
+   },
+   {
+    "q": "4Q26",
+    "end": "2026-10-31",
+    "da": 0.29,
+    "ppe_net": 7.972,
+    "ppe_gross": null
+   }
+  ],
+  "da_note": "손익계산서 감가상각·상각비(SEC 공시 데이터, 4분기 = 연간 − 1~3분기)",
+  "roic": {
+   "periods": [
+    "TTM 4Q26",
+    "TTM 4Q25"
+   ],
+   "rev": [
+    78.834,
+    69.852
+   ],
+   "ebit": [
+    6.413,
+    8.826
+   ],
+   "acq_amort": [
+    0.073,
+    0.091
+   ],
+   "tax_rate": 0.21,
+   "lease_liab": [
+    7.462,
+    8.398,
+    5.345
+   ],
+   "lease_rate": 0.0669,
+   "impairment_cum": 0.0,
+   "capital": {
+    "nwc": [
+     10.164,
+     16.083,
+     4.512
+    ],
+    "ppe": [
+     7.972,
+     6.601,
+     6.274
+    ],
+    "rou": [
+     7.338,
+     8.302,
+     5.276
+    ],
+    "goodwill": [
+     0.218,
+     0.617,
+     0.617
+    ],
+    "other": [
+     1.015,
+     0.875,
+     0.875
+    ]
+   },
+   "note": "SEC 공시 데이터 자동 초안 — 운전자본 = 매출채권 + 재고 + 선급 − (매입채무 + 미지급비용 + 선수수익), 현금 제외. 손상 누계는 공시 데이터 수록분"
+  },
+  "hist": [
+   {
+    "q": "1Q23",
+    "end": "2023-01-31",
+    "rev": 10.62,
+    "ebit": 0.325,
+    "cogs": 7.155,
+    "capex": 0.157,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 5.129,
+     "inv": 20.562,
+     "prepaid": 1.056,
+     "ap": null,
+     "accrued": 3.396,
+     "deferred_rev": 18.737,
+     "ppe": 7.733,
+     "rou": 7.745,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.763
+    },
+    "lease": 8.012
+   },
+   {
+    "q": "2Q23",
+    "end": "2023-04-30",
+    "rev": 13.004,
+    "ebit": 0.393,
+    "cogs": 8.965,
+    "capex": 0.032,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 4.622,
+     "inv": 20.526,
+     "prepaid": 1.071,
+     "ap": null,
+     "accrued": 3.934,
+     "deferred_rev": 18.586,
+     "ppe": 7.093,
+     "rou": 7.382,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.753
+    },
+    "lease": 7.636
+   },
+   {
+    "q": "3Q23",
+    "end": "2023-07-31",
+    "rev": 12.408,
+    "ebit": 2.06,
+    "cogs": 7.54,
+    "capex": 0.187,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 6.385,
+     "inv": 22.604,
+     "prepaid": 1.158,
+     "ap": null,
+     "accrued": 3.967,
+     "deferred_rev": 18.356,
+     "ppe": 6.778,
+     "rou": 7.062,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.747
+    },
+    "lease": 7.284
+   },
+   {
+    "q": "4Q23",
+    "end": "2023-10-31",
+    "rev": 13.575,
+    "ebit": 0.938,
+    "cogs": 9.245,
+    "capex": 0.173,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 3.781,
+     "inv": 23.071,
+     "prepaid": 1.639,
+     "ap": null,
+     "accrued": 4.049,
+     "deferred_rev": 16.435,
+     "ppe": 6.436,
+     "rou": 6.693,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.745
+    },
+    "lease": 6.895
+   },
+   {
+    "q": "1Q24",
+    "end": "2024-01-31",
+    "rev": 13.714,
+    "ebit": -0.473,
+    "cogs": 10.61,
+    "capex": 0.311,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 5.41,
+     "inv": 23.159,
+     "prepaid": 1.252,
+     "ap": null,
+     "accrued": 4.528,
+     "deferred_rev": 18.37,
+     "ppe": 6.232,
+     "rou": 6.323,
+     "goodwill": null,
+     "intangibles": null,
+     "other": 0.742
+    },
+    "lease": 6.499
+   },
+   {
+    "q": "2Q24",
+    "end": "2024-04-30",
+    "rev": 15.576,
+    "ebit": 2.494,
+    "cogs": 9.295,
+    "capex": 0.821,
+    "da": null,
+    "amort": null,
+    "bal": {
+     "ar": 4.614,
+     "inv": 23.431,
+     "prepaid": 1.196,
+     "ap": 2.348,
+     "accrued": 4.765,
+     "deferred_rev": 21.639,
+     "ppe": 6.438,
+     "rou": 6.036,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.875
+    },
+    "lease": 6.185
+   },
+   {
+    "q": "3Q24",
+    "end": "2024-07-31",
+    "rev": 15.077,
+    "ebit": 2.365,
+    "cogs": 8.379,
+    "capex": 0.327,
+    "da": 0.461,
+    "amort": null,
+    "bal": {
+     "ar": 5.922,
+     "inv": 24.308,
+     "prepaid": 1.977,
+     "ap": 2.348,
+     "accrued": 4.938,
+     "deferred_rev": 20.854,
+     "ppe": 6.304,
+     "rou": 5.646,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.876
+    },
+    "lease": 5.769
+   },
+   {
+    "q": "4Q24",
+    "end": "2024-10-31",
+    "rev": 15.82,
+    "ebit": 2.618,
+    "cogs": 8.201,
+    "capex": 0.521,
+    "da": 0.55,
+    "amort": null,
+    "bal": {
+     "ar": 4.088,
+     "inv": 25.48,
+     "prepaid": 1.578,
+     "ap": 2.348,
+     "accrued": 3.975,
+     "deferred_rev": 22.659,
+     "ppe": 6.274,
+     "rou": 5.276,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.875
+    },
+    "lease": 5.345
+   },
+   {
+    "q": "1Q25",
+    "end": "2025-01-31",
+    "rev": 18.927,
+    "ebit": 3.469,
+    "cogs": 10.642,
+    "capex": 0.329,
+    "da": 0.458,
+    "amort": null,
+    "bal": {
+     "ar": 3.872,
+     "inv": 25.412,
+     "prepaid": 1.293,
+     "ap": 1.217,
+     "accrued": 5.011,
+     "deferred_rev": 15.218,
+     "ppe": 6.144,
+     "rou": 4.926,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.875
+    },
+    "lease": 4.996
+   },
+   {
+    "q": "2Q25",
+    "end": "2025-04-30",
+    "rev": 19.986,
+    "ebit": 3.279,
+    "cogs": 12.492,
+    "capex": 0.631,
+    "da": 0.586,
+    "amort": null,
+    "bal": {
+     "ar": 5.914,
+     "inv": 23.487,
+     "prepaid": 1.071,
+     "ap": 1.217,
+     "accrued": 5.899,
+     "deferred_rev": 13.607,
+     "ppe": 6.188,
+     "rou": 8.659,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.875
+    },
+    "lease": 8.756
+   },
+   {
+    "q": "3Q25",
+    "end": "2025-07-31",
+    "rev": 13.812,
+    "ebit": 0.364,
+    "cogs": 8.73,
+    "capex": 0.776,
+    "da": 0.47,
+    "amort": null,
+    "bal": {
+     "ar": 7.44,
+     "inv": 24.772,
+     "prepaid": 1.406,
+     "ap": 1.217,
+     "accrued": 6.213,
+     "deferred_rev": 13.105,
+     "ppe": 6.494,
+     "rou": 8.249,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.875
+    },
+    "lease": 8.359
+   },
+   {
+    "q": "4Q25",
+    "end": "2025-10-31",
+    "rev": 17.127,
+    "ebit": 1.714,
+    "cogs": 10.591,
+    "capex": 0.613,
+    "da": 0.433,
+    "amort": null,
+    "bal": {
+     "ar": 6.069,
+     "inv": 24.682,
+     "prepaid": 1.449,
+     "ap": null,
+     "accrued": 5.022,
+     "deferred_rev": 11.095,
+     "ppe": 6.601,
+     "rou": 8.302,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.875
+    },
+    "lease": 8.398
+   },
+   {
+    "q": "1Q26",
+    "end": "2026-01-31",
+    "rev": 16.89,
+    "ebit": 1.27,
+    "cogs": 10.264,
+    "capex": 0.865,
+    "da": 0.512,
+    "amort": null,
+    "bal": {
+     "ar": 10.723,
+     "inv": 25.834,
+     "prepaid": 0.993,
+     "ap": null,
+     "accrued": 4.838,
+     "deferred_rev": 9.889,
+     "ppe": 6.955,
+     "rou": 7.86,
+     "goodwill": 0.617,
+     "intangibles": null,
+     "other": 0.875
+    },
+    "lease": 8.13
+   },
+   {
+    "q": "2Q26",
+    "end": "2026-04-30",
+    "rev": 15.398,
+    "ebit": -6.35,
+    "cogs": 15.246,
+    "capex": 0.605,
+    "da": 0.479,
+    "amort": null,
+    "bal": {
+     "ar": 4.637,
+     "inv": 22.618,
+     "prepaid": 1.62,
+     "ap": null,
+     "accrued": 6.482,
+     "deferred_rev": 9.418,
+     "ppe": 7.105,
+     "rou": 7.409,
+     "goodwill": 0.218,
+     "intangibles": null,
+     "other": 0.832
+    },
+    "lease": 7.65
+   },
+   {
+    "q": "3Q26",
+    "end": "2026-07-31",
+    "rev": 23.451,
+    "ebit": 5.2,
+    "cogs": 12.701,
+    "capex": 0.844,
+    "da": 0.287,
+    "amort": null,
+    "bal": {
+     "ar": 6.224,
+     "inv": 22.206,
+     "prepaid": 1.493,
+     "ap": null,
+     "accrued": 6.005,
+     "deferred_rev": 11.519,
+     "ppe": 7.661,
+     "rou": 6.953,
+     "goodwill": 0.218,
+     "intangibles": null,
+     "other": 1.309
+    },
+    "lease": 6.962
+   },
+   {
+    "q": "4Q26",
+    "end": "2026-10-31",
+    "rev": 23.095,
+    "ebit": 6.293,
+    "cogs": 10.158,
+    "capex": 0.6,
+    "da": 0.29,
+    "amort": null,
+    "bal": {
+     "ar": 14.654,
+     "inv": 23.869,
+     "prepaid": 1.944,
+     "ap": null,
+     "accrued": 5.74,
+     "deferred_rev": 24.563,
+     "ppe": 7.972,
+     "rou": 7.338,
+     "goodwill": 0.218,
+     "intangibles": null,
+     "other": 1.015
+    },
+    "lease": 7.462
+   }
+  ],
+  "intangible_cap": {
+   "rd": [
+    [
+     2011,
+     5.081
+    ],
+    [
+     2012,
+     3.86
+    ],
+    [
+     2013,
+     5.727
+    ],
+    [
+     2014,
+     5.813
+    ],
+    [
+     2015,
+     5.666
+    ],
+    [
+     2016,
+     5.428
+    ],
+    [
+     2017,
+     6.876
+    ],
+    [
+     2018,
+     6.95
+    ],
+    [
+     2019,
+     6.506
+    ],
+    [
+     2020,
+     5.077
+    ],
+    [
+     2021,
+     4.69
+    ],
+    [
+     2022,
+     4.975
+    ],
+    [
+     2023,
+     3.149
+    ],
+    [
+     2024,
+     3.38
+    ],
+    [
+     2025,
+     6.076
+    ],
+    [
+     2026,
+     5.994
+    ]
+   ],
+   "sga": [
+    [
+     2011,
+     11.398
+    ],
+    [
+     2012,
+     14.055
+    ],
+    [
+     2013,
+     14.704
+    ],
+    [
+     2014,
+     14.064
+    ],
+    [
+     2015,
+     14.207
+    ],
+    [
+     2016,
+     11.379
+    ],
+    [
+     2017,
+     11.898
+    ],
+    [
+     2018,
+     10.608
+    ],
+    [
+     2019,
+     12.1
+    ],
+    [
+     2020,
+     11.593
+    ],
+    [
+     2021,
+     13.189
+    ],
+    [
+     2022,
+     11.662
+    ],
+    [
+     2023,
+     9.372
+    ],
+    [
+     2024,
+     10.184
+    ],
+    [
+     2025,
+     12.289
+    ],
+    [
+     2026,
+     15.403
+    ]
+   ]
+  },
+  "missing": [
+   "무형자산",
+   "유형자산 항목별 총액·내용연수(10-K 주석에서 모델이 채움)",
+   "무형자산 항목(10-K 주석에서 모델이 채움)"
+  ]
+ },
+ "people_pack": {
+  "route": "sec",
+  "cik": "39020",
+  "as_of": "2026-12-17",
+  "proxy": {
+   "form": "DEF 14A",
+   "date": "2026-08-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526003746/feimdef14a082526.htm"
+  },
+  "annual": {
+   "form": "10-K",
+   "date": "2026-07-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+  },
+  "form4_12m": {
+   "filings": 7,
+   "read": 7,
+   "buy_n": 0,
+   "buy_usd": 0,
+   "sell_n": 2,
+   "sell_usd": 37500005,
+   "sell_planned_n": 0
+  }
+ },
+ "exchange": "NASDAQ",
+ "main_metric": "eps",
+ "main_metric_why": "회사가 조정 지표 없이 GAAP 영업이익률·EPS를 목표(FY2029 영업이익률 30% 이상)로 내세우고, 감가상각이 분기 $0.3M로 작아 EPS와 EBITDA가 거의 같이 움직인다",
+ "sbc_pct_rev": 0.0355,
+ "profile": {
+  "price": 88.4,
+  "shares_basic": 0.011274628,
+  "shares_date": "2026-12-09",
+  "cash": 0.0833,
+  "debt": 0.007462,
+  "source": "가격 = 2026-12-16 종가(TradingView 일봉). 주식 수 = 2Q FY27 10-Q 표지 11,274,628주(2026-12-09). 현금 = 현금 $18.345M + 미국 국채 $64.955M = $83.300M(10/31 재무상태표). 은행 차입 없음 — 차입 칸은 운용리스 부채 $1.963M + $5.499M = $7.462M https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+ },
+ "dilution": {
+  "potential_total": 0.000311,
+  "options": null,
+  "rsu": 0.000311,
+  "warrants": null,
+  "converts_shares": 0.0,
+  "date": "2026-12-09",
+  "source": "2Q FY27 10-Q: 희석 효과 310,601주(RSU·PSU, 반희석 제외 0주) — 표지 주식 날짜에 맞춰 같은 날로 둔다. FY2026 10-K 미행사 RSU·PSU 436,148주(4/30). 전환사채·워런트·옵션 없음 https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+ },
+ "financials": {
+  "rev_ttm": 0.078834,
+  "ebit_ttm": 0.006413,
+  "invested_capital": 0.062962,
+  "capex_ttm": 0.002914,
+  "da_ttm": 0.001562,
+  "sbc_ttm": 0.0028,
+  "rev_growth_ttm": 0.1286,
+  "rnd_ttm": 0.007234,
+  "acq_ttm": 0.0005,
+  "basis": "GAAP",
+  "note": "TTM = FY26 3Q(1월)~FY27 2Q(10월). 매출 $16.890M+$15.398M+$23.451M+$23.095M = $78.834M. GAAP 영업이익 $1.270M−$6.350M+$5.200M+$6.293M = $6.413M(4Q FY26에 Elcom 정리 재고 상각 $3.8M 포함). 투하자본 = 자기자본 $138.800M + 리스 $7.462M − 현금·국채 $83.300M = $62.962M. CAPEX = $0.865M+$0.605M+$0.844M+$0.600M. 감가상각 = FY26 하반기 $0.985M(연 $1.888M − 상반기 $0.903M) + FY27 상반기 $0.577M. SBC = FY26 하반기 $1.127M + FY27 상반기 $1.673M. 인수 = Temporis 지분 25% $0.5M(지분법). 매출 증가율 = $78.834M ÷ 직전 TTM $69.852M − 1(계산)"
+ },
+ "raw": {
+  "retrieved_at": "2026-12-17T18:40:00+09:00",
+  "shares_cover_implied": 0.011274628,
+  "fiscal_profile": {
+   "price": 88.4,
+   "market_cap": 0.996677,
+   "total_cash": 0.0833,
+   "total_debt": 0.007462,
+   "balance_date": "2026-10-31",
+   "source": "Fiscal.ai calculated_market_cap $996.68M(12/16 종가 $88.40 × 11.27M주) · 재무상태표 2Q FY27 https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2026Q1": 0.01689,
+    "2026Q2": 0.015398,
+    "2026Q3": 0.023451,
+    "2026Q4": 0.023095
+   },
+   "op_income": {
+    "2026Q1": 0.00127,
+    "2026Q2": -0.00635,
+    "2026Q3": 0.0052,
+    "2026Q4": 0.006293
+   }
+  },
+  "balance_2026_10_31": {
+   "cash": 0.0833,
+   "marketable": 0.064955,
+   "debt_current": 0.0,
+   "debt_lt": 0.0,
+   "lease_current": 0.001963,
+   "lease_lt": 0.005499,
+   "equity": 0.1388,
+   "restricted_cash": 0.001345,
+   "contract_assets": 0.019834,
+   "contract_liab": 0.024563,
+   "inventory": 0.023869,
+   "ar": 0.014654,
+   "ppe": 0.007972,
+   "goodwill": 0.000218,
+   "deferred_tax": 0.01166,
+   "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+   "cash_only": 0.018345,
+   "note": "cash = 현금 $18.345M + 미국 국채(시장성 증권) $64.955M"
+  },
+  "sec_10q_2026_10_31": {
+   "url": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+   "backlog_funded": 0.123,
+   "backlog_12m_share": 0.67,
+   "backlog_2026_04_30": 0.111,
+   "backlog_2026_07_31": 0.129,
+   "backlog_2026_01_31": 0.083,
+   "satellite_share_q": 0.51,
+   "dow_nonspace_share_q": 0.47,
+   "other_share_q": 0.02,
+   "gm_one_off": 0.0015,
+   "gm_one_off_pp": 0.06,
+   "ocf_q": 0.009767,
+   "fcf_q": 0.009167,
+   "revolver": 0.01,
+   "revolver_drawn": 0.0,
+   "buyback_auth": 0.02,
+   "buyback_used": 0.0023,
+   "offering_net": 0.0722,
+   "offering_shares": 0.001347826
+  },
+  "contractual": {
+   "purchase_orders": "공시 없음(소규모 보고 회사 — 계약상 의무 표 생략)",
+   "restricted_cash": 0.001345,
+   "lc": "신용한도 중 LC 한도 $5M, 사용액 미공시",
+   "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+  },
+  "customers_10k": {
+   "us_gov_end_use_fy26": 0.91,
+   "us_gov_end_use_fy25": 0.94,
+   "over10_fy26": [
+    "Lockheed Martin",
+    "L3Harris",
+    "Boeing"
+   ],
+   "over10_fy25": [
+    "Northrop Grumman"
+   ],
+   "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+  },
+  "estimates_street_alphavantage": {
+   "fy2027_eps": 1.23,
+   "fy2028_eps": 1.92,
+   "fy2028_eps_60d": 1.56,
+   "fy2028_rev": 0.10435,
+   "n": "EPS 1명·매출 2명",
+   "source": "Alpha Vantage(데이터 허브 gather alphavantage 2026-12-17)"
+  },
+  "estimates_sales_m": {
+   "2027F1": 23.451,
+   "2027F2": 23.095,
+   "2027F3": 24.478,
+   "2027F4": 25.976,
+   "2028F1": 27.0,
+   "2028F2": 28.5,
+   "2028F3": 32.754,
+   "2028F4": 31.746,
+   "2029F1": 38.548,
+   "2029F2": 37.951,
+   "2029F3": 36.17,
+   "2029F4": 35.33
+  },
+  "estimates_sales_note": "4월 결산 회계연도 분기(F1 = 5~7월). FY2027 F1·F2는 실적, 나머지는 Fiscal.ai 추정(2026-12-16)"
+ },
+ "guidance": {
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "source": "회사는 분기·연간 숫자 가이던스를 내지 않는다. 장기 목표만 — FY2029(2029-04 결산) 매출 $150M 이상, 매출총이익률 50% 이상, 영업이익률 30% 이상(4Q FY26 실적 2026-07-15 제시, 10/21 CFO 교체 8-K에서 재확인) https://www.globenewswire.com/news-release/2026/07/15/3328093/7746/en/frequency-electronics-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results.html · https://www.sec.gov/Archives/edgar/data/39020/000118518526004889/feim8k102126.htm",
+  "targets": {
+   "FY2029": {
+    "rev": 0.15,
+    "gpm": 0.5,
+    "opm": 0.3
+   }
+  },
+  "next": {
+   "period": "FY2029 목표",
+   "rev": 150,
+   "rev_cons": 148,
+   "unit": "$M",
+   "basis": "회사 장기 목표(하한) vs 컨센서스 FY2029 매출"
+  },
+  "history": [
+   {
+    "date": "2026-07-15",
+    "rev": "FY2029 매출 $150M 이상 재확인",
+    "eps": "매출총이익률 50%·영업이익률 30% 이상 첫 제시",
+    "source": "4Q FY26 실적"
+   },
+   {
+    "date": "2026-09-10",
+    "rev": "증자 자금으로 $150M 목표를 더 일찍·더 크게 만들 수 있다",
+    "eps": "1Q 영업이익률 22%",
+    "source": "1Q FY27 어닝콜(2026-09-10)"
+   },
+   {
+    "date": "2026-10-21",
+    "rev": "FY2029 목표 재확인(CFO 교체 공시와 함께)",
+    "eps": "같음",
+    "source": "8-K(2026-10-21)"
+   },
+   {
+    "date": "2026-12-09",
+    "rev": "$150M은 현 시설로 가능, 목표 상향 여부 재검토 예정",
+    "eps": "2Q 매출총이익률 56%·영업이익률 27%",
+    "source": "2Q FY27 어닝콜(2026-12-09)"
+   }
+  ]
+ },
+ "next_event": {
+  "date": "2027-03-11",
+  "tag": "3Q FY27(11~1월) 실적(예상 — 날짜 미공지, 전년 3/11 발표 기준)"
+ },
+ "peers": [
+  {
+   "ticker": "MRCY",
+   "key": "NASDAQ_MRCY",
+   "rev": 1.0116,
+   "ebit_margin": 0.02814,
+   "mcap": 5.186916,
+   "debt": 0.412523,
+   "cash": 0.109679,
+   "growth": 0.115,
+   "ev_sales": 5.427,
+   "pe_fwd": 42.7,
+   "ev_ebitda_fwd": 38.78,
+   "hist_q": [
+    {
+     "date": "2021-12-31",
+     "pe_ttm": 128.51
+    },
+    {
+     "date": "2022-04-01",
+     "pe_ttm": 313.05
+    },
+    {
+     "date": "2022-07-01",
+     "pe_ttm": 320
+    },
+    {
+     "date": "2022-09-30",
+     "pe_ttm": 556.61
+    },
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 63.02,
+     "ev_ebitda_fwd": 28.22
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 55.87,
+     "ev_ebitda_fwd": 27.02
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 91.8,
+     "ev_ebitda_fwd": 45.54
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 51.05,
+     "ev_ebitda_fwd": 25.91
+    }
+   ],
+   "pe_fwd2": 33.46,
+   "ev_ebitda_fwd2": 31.89,
+   "pe_fwd3": 27.15,
+   "ev_ebitda_fwd3": 26.91,
+   "ntm_ebit_margin": 0.0636,
+   "ntm_growth": 0.115
+  },
+  {
+   "ticker": "KTOS",
+   "key": "NASDAQ_KTOS",
+   "rev": 1.6467,
+   "ebit_margin": 0.0039,
+   "mcap": 5.936264,
+   "debt": 0.246,
+   "cash": 1.4043,
+   "growth": 0.282,
+   "ev_sales": 2.87,
+   "pe_fwd": 32.56,
+   "ev_ebitda_fwd": 31.74,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 103.42,
+     "ev_ebitda_fwd": 75.74,
+     "pe_ttm": 597.69
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 83.77,
+     "ev_ebitda_fwd": 69.71,
+     "pe_ttm": 417.75
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 61.3,
+     "ev_ebitda_fwd": 38.24,
+     "pe_ttm": 273.33
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 44.62,
+     "ev_ebitda_fwd": 29.87,
+     "pe_ttm": 379.22
+    }
+   ],
+   "pe_fwd2": 24.66,
+   "ev_ebitda_fwd2": 25.22,
+   "pe_fwd3": 21.72,
+   "ev_ebitda_fwd3": 18.89,
+   "ntm_ebit_margin": 0.0089,
+   "ntm_growth": 0.2876
+  },
+  {
+   "ticker": "DCO",
+   "key": "NYSE_DCO",
+   "rev": 0.87767,
+   "ebit_margin": 0.1082,
+   "mcap": 2.29266,
+   "debt": 0.306859,
+   "cash": 0.043098,
+   "growth": 0.059,
+   "ev_sales": 2.913,
+   "pe_fwd": 29.9,
+   "ev_ebitda_fwd": 18.68,
+   "hist_q": [
+    {
+     "date": "2024-12-31",
+     "pe_ttm": 44.21
+    },
+    {
+     "date": "2025-03-29",
+     "pe_ttm": 52.71
+    },
+    {
+     "date": "2025-06-28",
+     "pe_ttm": 43.31
+    },
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 22.49,
+     "ev_ebitda_fwd": 10.96
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 31.52,
+     "ev_ebitda_fwd": 14.25
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 43.17,
+     "ev_ebitda_fwd": 19.84
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 36.42,
+     "ev_ebitda_fwd": 17.55
+    },
+    {
+     "date": "2026-10-03",
+     "pe_ttm": 50.9
+    }
+   ],
+   "pe_fwd2": 24.23,
+   "ev_ebitda_fwd2": 16.9,
+   "pe_fwd3": 20.77,
+   "ev_ebitda_fwd3": 14.88,
+   "ntm_ebit_margin": 0.1255,
+   "ntm_growth": 0.0744
+  },
+  {
+   "ticker": "ATRO",
+   "key": "NASDAQ_ATRO",
+   "rev": 1.002322,
+   "ebit_margin": 0.1605,
+   "mcap": 3.096066,
+   "debt": 0.326159,
+   "cash": 0.007925,
+   "growth": 0.285,
+   "ev_sales": 3.406,
+   "pe_fwd": 22.24,
+   "ev_ebitda_fwd": 15.7,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 18.52,
+     "ev_ebitda_fwd": 13.58,
+     "pe_ttm": 66.96
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 20.56,
+     "ev_ebitda_fwd": 15.86
+    },
+    {
+     "date": "2026-04-04",
+     "pe_ttm": 57.14
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 35.2,
+     "ev_ebitda_fwd": 21.61
+    },
+    {
+     "date": "2026-07-04",
+     "pe_ttm": 40.53
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 23.82,
+     "ev_ebitda_fwd": 15.16
+    },
+    {
+     "date": "2026-10-03",
+     "pe_ttm": 22.4
+    }
+   ],
+   "pe_fwd2": 18.12,
+   "ev_ebitda_fwd2": 12.89,
+   "pe_fwd3": 15.24,
+   "ev_ebitda_fwd3": 11.0,
+   "ntm_ebit_margin": 0.1868,
+   "ntm_growth": 0.1191
+  },
+  {
+   "ticker": "ISSC",
+   "key": "NASDAQ_ISSC",
+   "rev": 0.093151,
+   "ebit_margin": 0.2367,
+   "mcap": 0.443542,
+   "debt": 0.054312,
+   "cash": 0.010695,
+   "growth": 0.107,
+   "ev_sales": 5.23,
+   "pe_fwd": 17.69,
+   "ev_ebitda_fwd": 12,
+   "hist_q": [
+    {
+     "date": "2025-09-30",
+     "pe_ttm": 14.19
+    },
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 22.15,
+     "ev_ebitda_fwd": 14.79,
+     "pe_ttm": 17.92
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 22.19,
+     "ev_ebitda_fwd": 14.95,
+     "pe_ttm": 21.79
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 18.75,
+     "ev_ebitda_fwd": 13.18,
+     "pe_ttm": 17.16
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 16.58,
+     "ev_ebitda_fwd": 10.8
+    }
+   ],
+   "pe_fwd2": 13.55,
+   "ev_ebitda_fwd2": 9.99,
+   "pe_fwd3": 11.06,
+   "ev_ebitda_fwd3": 8.47,
+   "ntm_ebit_margin": 0.2325,
+   "ntm_growth": 0.3504
+  },
+  {
+   "ticker": "CW",
+   "key": "NYSE_CW",
+   "rev": 3.7373,
+   "ebit_margin": 0.19958,
+   "mcap": 17.313475,
+   "debt": 1.144302,
+   "cash": 0.281113,
+   "growth": 0.0779,
+   "ev_sales": 4.864,
+   "pe_fwd": 28.38,
+   "ev_ebitda_fwd": 19.78,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 38.31,
+     "ev_ebitda_fwd": 26.04,
+     "pe_ttm": 42.83
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 45.37,
+     "ev_ebitda_fwd": 30.91,
+     "pe_ttm": 49.91
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 46.76,
+     "ev_ebitda_fwd": 32.23,
+     "pe_ttm": 52.16
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 32.7,
+     "ev_ebitda_fwd": 22.31,
+     "pe_ttm": 36.29
+    }
+   ],
+   "pe_fwd2": 25.68,
+   "ev_ebitda_fwd2": 18.12,
+   "pe_fwd3": 22.72,
+   "ev_ebitda_fwd3": 16.09,
+   "ntm_ebit_margin": 0.1974,
+   "ntm_growth": 0.0779
+  }
+ ],
+ "peers_basis": "ttm",
+ "peers_source": "ttm Fiscal.ai Forward 배수·다음 4개 분기 추정(2026-12-16), 시가총액·차입·현금·EV/매출·TTM 영업이익률은 Easyconomics(yfinance) 2026-12-17(MRCY·CW·KTOS는 같은 날 KTOS 데이터 묶음 값). 동종 = MRCY(방산 전자·RF — 10-K가 꼽은 경쟁사), KTOS(우주·방산 전자), DCO(방산 전자 부품), ATRO(항공·방산 전자), ISSC(항공전자·항법, 비슷한 규모), CW(방산 전자 대형 기준점). 10-K가 꼽은 다른 경쟁사 Microchip은 반도체 대형이라 뺐다. Data provided by Zacks Investment Research, Inc., www.zacksdata.com",
+ "moat": {
+  "summary": "해자는 ① 65년 우주 비행 이력(heritage)과 위성 탑재 인증 ② 원자시계·초저잡음 수정 발진기 같은 정밀 시간 기술의 내재화 ③ 프라임 설계 반영(design-in)이다. 다만 경쟁사 Microchip·Mercury가 훨씬 크고, 프라임의 내부 제작도 대안이다.",
+  "items": [
+   {
+    "kind": "우주 비행 이력·위성 탑재 인증",
+    "verdict": "강함",
+    "claim": "우주에서 실패하면 바꿀 수 없어 비행 이력이 있는 공급사를 쓴다 — 마지막 GPS III 위성에 디지털 루비듐 원자시계(DRAFS)가 실렸다",
+    "evidence": "1Q FY27 어닝콜(2026-09-10): 2026-04-21 마지막 GPS III 발사, DRAFS 운용 중 · Voyager 1 탑재 이력(회사 발표 2026-11-19)",
+    "quant": "FY26 위성 프로그램 매출 37%(정부 31%+상업 6%), 2Q FY27 51%",
+    "falsifier": "확산형 위성(대량 저가)에서 비행 이력이 짧은 저가 공급사가 수주를 가져간다"
+   },
+   {
+    "kind": "정밀 시간 기술 내재화(원자시계·수정 발진기)",
+    "verdict": "보통",
+    "claim": "루비듐·수은 이온 원자시계, 저-g 감도 수정 발진기 특허를 갖고 직접 만든다",
+    "evidence": "FY2026 10-K: 수정 발진기 특허(2003)·저-g 감도 특허(2006), 우주용 원자 주파수 표준 https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+    "quant": "R&D TTM $7.2M(매출 9%)",
+    "falsifier": "Microchip 등 대형 경쟁사가 칩 규모 원자시계로 우주 등급 성능을 맞춘다"
+   },
+   {
+    "kind": "프라임 설계 반영(design-in)",
+    "verdict": "보통",
+    "claim": "Lockheed·L3Harris·Boeing 위성·미사일 방어 체계에 설계 단계부터 들어가 후속 생산이 따라온다",
+    "evidence": "FY2026 10-K: 세 회사 각 매출 10% 초과 · 7/23 '주요 프라임과의 첫 계약' $11M https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+    "quant": "잔고 $123M = TTM 매출의 1.56배(계산)",
+    "falsifier": "10-K 경쟁 항목: 프라임의 내부 제작(in-house) 전환"
+   }
+  ]
+ },
+ "multiple_view": {
+  "adj": -0.1,
+  "why": "Fwd 1Y P/E 45.5배는 동종 중앙(29.1배)보다 높다. 다음 해 EPS 성장(Fwd 2Y ÷ 1Y +45%)이 이를 설명하지만 ① 2Q 이익률에 일회성 유리 조정 6%p ② 애널리스트 2명뿐인 얕은 추정 ③ 잔고가 처음 줄어 판단 할인을 둔다",
+  "evidence": [
+   "10-Q 일회성 조정 $1.5M https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+   "Fwd P/E 45.5배·2Y 31.4배(Fiscal.ai)",
+   "잔고 $129M → $123M(10-Q)"
+  ]
+ },
+ "target_view": {
+  "adj": 0.0,
+  "why": "요인에 없는 조정은 하지 않는다"
+ },
+ "midterm": {
+  "sub": "defense",
+  "exposure": {
+   "defense_budget": 0.91
+  },
+  "why": "FY2026 매출의 91%가 미국 정부 최종 사용(10-K). 분점 정부에서 국방 세출 증가 속도가 둔화될 수 있다 — 회사는 Golden Dome이 이름을 바꿔도 필요 요소는 남는다고 했다(2Q 콜)"
+ },
+ "options_implied": {},
+ "recurring": {
+  "share": 0.0,
+  "kind": "해당 없음 — 프로그램별 개발·생산 계약 매출(진행률 인식 95%)",
+  "base": "미확인(설치 기반 공시 없음)",
+  "years_to_recurring": null,
+  "source": "2Q FY27 10-Q: 진행률(POC) 인식 $21.9M·인도 시점 $1.2M — 구독·서비스 매출 구분 없음. 같은 고객의 후속 생산(lunar 시계 후속 $8M 등)은 반복성에 가깝지만 계약 단위다 https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+ },
+ "backlog": {
+  "conversion_months": 16,
+  "coverage_next_fy": 0.77,
+  "book_to_bill": 1.52,
+  "rpo_12m_share": 0.67,
+  "revenue_growth": 0.348,
+  "top_customer_share": 0.91,
+  "source": "2Q FY27 10-Q: 자금 확보 잔고 $123M, 67%(약 $82M)가 12개월 안 인식. 전환 개월 = $123M ÷ 2Q 월평균 매출 $7.7M ≈ 16개월(계산). 12개월 인식분 $82M ÷ 다음 4개 분기 컨센서스 매출 $106M = 77%(계산). B/B = 4개 분기 추정 수주(잔고 변화 + 매출, 2025-10 잔고는 '전년 대비 +50%'로 역산한 약 $82M) $120M ÷ TTM 매출 $78.8M ≈ 1.52(추정), 2Q 단독 약 0.74. 최대 고객 = 미국 정부 최종 사용 91%(FY26) https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+ },
+ "pq": {
+  "none": "회사가 출하 대수·ASP를 공시하지 않고, 진행률로 인식하는 정부 계약 매출을 가격·물량으로 나눌 지표가 없다"
+ },
+ "sync": {
+  "none": "매출이 미국 국방·우주 예산 집행과 프로그램 단계에 따라 움직여 무역·PPI 지표와 인과가 약하다 — 예산은 정책·입법 절에서 본다"
+ },
+ "pricing": [
+  {
+   "business": "위성·국방 정밀 시간·주파수 장비",
+   "segment": "FEI-NY",
+   "index": "ppi:quartz_crystal",
+   "company": {
+    "yoy": null,
+    "basis": "계약 단가 미공시 — 고정가 계약 위주(10-K)"
+   }
+  }
+ ],
+ "ma": {
+  "none": "최근 3년 인수 없음 — 2026-07 Temporis 지분 25%($0.5M, 지분법)만. CEO는 '반드시 필요한 인수 대상은 없다'(2Q 콜)"
+ },
+ "customers": {
+  "as_of": "2026-10-31",
+  "period": "2Q FY27",
+  "summary": "2Q 매출은 위성 프로그램(상업·미국 정부) 51%, 우주 밖 국방부 47%, 상업·산업 2%다. FY2026에는 Lockheed Martin·L3Harris·Boeing이 각각 매출 10%를 넘었고 미국 정부 최종 사용이 91%다.",
+  "items": [
+   {
+    "name": "위성 프로그램(상업·미국 정부)",
+    "share": 0.51,
+    "prior": 0.27,
+    "basis": "공시",
+    "buys": "위성 탑재 원자시계·주파수 발생 장치",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+    "why": "2Q 매출 비중(10-Q) — 1년 전 27%, 금액 +$7M(+151%)"
+   },
+   {
+    "name": "우주 밖 미 국방부(전쟁부)",
+    "share": 0.47,
+    "prior": 0.7,
+    "basis": "공시",
+    "buys": "보안 통신·GPS 시간 장치·미사일 방어 배터리 부품",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+    "why": "2Q 매출 비중(10-Q) — 금액 −$1.1M(−9%)"
+   },
+   {
+    "name": "상업·산업",
+    "share": 0.02,
+    "prior": 0.03,
+    "basis": "공시",
+    "buys": "통신망 동기화(US5G 등)",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+    "why": "2Q 매출 비중(10-Q)"
+   },
+   {
+    "name": "Lockheed Martin",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "위성·미사일 방어용 정밀 시간 장치",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+    "why": "FY2026 매출 10% 초과(금액 미공시)"
+   },
+   {
+    "name": "L3Harris",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "위성 탑재 주파수 장치",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+    "why": "FY2026 매출 10% 초과(금액 미공시)"
+   },
+   {
+    "name": "Boeing",
+    "share": "미확인",
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "위성 탑재 주파수 장치",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+    "why": "FY2026 매출 10% 초과(금액 미공시). FY2025에는 Northrop Grumman이 10% 초과"
+   }
+  ]
+ },
+ "pipeline": {
+  "as_of": "2026-12-17",
+  "reported_backlog": 0.123,
+  "backlog_label": "자금 확보 잔고",
+  "summary": "회사 전체 자금 확보 잔고 $123M(67%가 12개월 안). 10월 말 뒤 $19M 수주가 더해졌다. 미사일 방어·Golden Dome·대체 PNT는 금액이 없는 기회 단계다.",
+  "new_since": {
+   "label": "10/31 이후 신규 약",
+   "total": 0.019
+  },
+  "items": [
+   {
+    "name": "회사 전체 자금 확보 잔고",
+    "kind": "backlog",
+    "status": "확정",
+    "total": 0.123,
+    "progress": "미확인",
+    "progress_basis": "67%가 12개월 안 인식(10-Q)",
+    "margin": "미확인",
+    "start": "2026-10-31",
+    "end": "2028-10-31",
+    "blockers": [
+     "프로그램 단계 지연",
+     "우주 인증 부품 수급"
+    ],
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   },
+   {
+    "name": "확산형 위성 구조용 시간·주파수 장비(약 $19M)",
+    "short": "$19M 위성 수주",
+    "status": "확정",
+    "total": "미확인",
+    "progress": 0.0,
+    "progress_basis": "12/16 수주 — 착수 전",
+    "margin": "미확인",
+    "start": "2026-12-16",
+    "blockers": [
+     "위성 발사 일정"
+    ],
+    "source": "https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html",
+    "included_in": "신규 $19M",
+    "note": "금액은 이름에 적은 회사 발표값, 잔고와 겹치거나(10월 말 전) 잔고 기준일 뒤 수주라 확정 합계에서 뺀다"
+   },
+   {
+    "name": "우주·국방 신규 수주 묶음(약 $12M)",
+    "status": "확정",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-10-28",
+    "blockers": [
+     "미확인"
+    ],
+    "source": "회사 보도자료(2026-10-28)",
+    "note": "10월 말 잔고에 포함 — 금액은 이름에 적은 회사 발표값, 잔고와 겹치거나(10월 말 전) 잔고 기준일 뒤 수주라 확정 합계에서 뺀다"
+   },
+   {
+    "name": "주요 프라임 첫 계약 — 확산형 위성 탑재 주파수 발생 장치($11M, $18M 묶음 중)",
+    "short": "프라임 첫 계약 $11M",
+    "status": "확정",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-07-23",
+    "blockers": [
+     "위성 프로그램 일정"
+    ],
+    "source": "회사 보도자료(2026-07-23)",
+    "note": "잔고에 포함 — 금액은 이름에 적은 회사 발표값, 잔고와 겹치거나(10월 말 전) 잔고 기준일 뒤 수주라 확정 합계에서 뺀다"
+   },
+   {
+    "name": "달 임무용 소형 원자시계 후속 생산(약 $8M)",
+    "status": "확정",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-07-27",
+    "blockers": [
+     "달 임무 일정"
+    ],
+    "source": "https://www.globenewswire.com/news-release/2026/07/27/3333404/7746/en/Frequency-Electronics-Inc-Announces-Space-Mission-Contract-Award-Valued-at-Approximately-8-million.html",
+    "note": "잔고에 포함 — 금액은 이름에 적은 회사 발표값, 잔고와 겹치거나(10월 말 전) 잔고 기준일 뒤 수주라 확정 합계에서 뺀다"
+   },
+   {
+    "name": "군 보안 통신 시스템 1,000대 이상 생산",
+    "status": "확정",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-09-10",
+    "speed": "고객이 월 생산 +50% 요청(1Q 콜)",
+    "blockers": [
+     "생산 램프"
+    ],
+    "source": "1Q FY27 어닝콜(2026-09-10)",
+    "note": "금액 비공개 — 잔고에 포함"
+   },
+   {
+    "name": "Patriot·THAAD 미사일 포대 부품",
+    "status": "확정",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-09-10",
+    "blockers": [
+     "미사일 증산 예산 집행"
+    ],
+    "source": "1Q FY27 어닝콜(2026-09-10)",
+    "note": "기존 주문 — 추가·동맹국 주문은 미확정"
+   },
+   {
+    "name": "미사일 탑재 부품 입찰(기존 공급사 대체)",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-09-10",
+    "blockers": [
+     "입찰 결과",
+     "인증"
+    ],
+    "source": "1Q FY27 어닝콜(2026-09-10)"
+   },
+   {
+    "name": "GPS III-F 후속 위성 DRAFS 원자시계",
+    "status": "협상",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-09-10",
+    "blockers": [
+     "고객 선정"
+    ],
+    "source": "1Q FY27 어닝콜(2026-09-10)",
+    "note": "'목표로 하고 있다' 단계"
+   },
+   {
+    "name": "수은 이온 원자시계 — 잠수함 용도",
+    "status": "파이프라인",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-09-10",
+    "blockers": [
+     "외부 자금 개발"
+    ],
+    "source": "1Q FY27 어닝콜(2026-09-10)"
+   },
+   {
+    "name": "Golden Dome 우주 미사일 방어",
+    "status": "프레임워크",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-12-09",
+    "blockers": [
+     "의회 세출·이름 변경 가능성"
+    ],
+    "source": "2Q FY27 어닝콜(2026-12-09)",
+    "note": "회사 참여 범위·금액 미공시 — 예산 → 기업 수주 금지표"
+   },
+   {
+    "name": "양자 자력계 — 육군 연구소 시험·2027 드론 시험 비행",
+    "status": "조건부",
+    "total": "미확인",
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-09-10",
+    "blockers": [
+     "시험 결과",
+     "양산 계약 없음"
+    ],
+    "source": "1Q FY27 어닝콜(2026-09-10) · 2Q FY27 어닝콜(2026-12-09)"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-10-31",
+  "basis": "GAAP",
+  "summary": "2Q 매출원가는 매출의 44.0%로 1년 전 61.8%에서 크게 줄었다. 그중 약 6%p는 계약 원가 추정·간접비 흡수·재고 충당의 순 유리 조정($1.5M)이다. R&D는 9.2%로 늘었고 판관비는 19.6%로 줄었다.",
+  "periods": [
+   {
+    "period": "2Q FY26",
+    "rev": 0.017127,
+    "cogs": 0.010591,
+    "rd": 0.001199,
+    "sga": 0.003623,
+    "other": 0.0
+   },
+   {
+    "period": "1Q FY27",
+    "rev": 0.023451,
+    "cogs": 0.012701,
+    "rd": 0.001445,
+    "sga": 0.004105,
+    "other": 0.0
+   },
+   {
+    "period": "2Q FY27",
+    "rev": 0.023095,
+    "cogs": 0.010158,
+    "rd": 0.002127,
+    "sga": 0.004517,
+    "other": 0.0
+   }
+  ],
+  "costs": [
+   {
+    "name": "FEI-NY 매출원가(내부 거래 제거 후)",
+    "stage": "매출원가",
+    "pct_rev": 0.277,
+    "prior_pct": 0.375,
+    "fixed": 0.4,
+    "driver": "엔지니어·생산 인력, 우주 인증 부품, 간접비 흡수",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm 세그먼트 표(FEI-NY $7.186M − 내부 거래 $0.793M)",
+    "input": "quartz_crystal"
+   },
+   {
+    "name": "FEI-Zyfer 매출원가",
+    "stage": "매출원가",
+    "pct_rev": 0.163,
+    "prior_pct": 0.244,
+    "fixed": 0.3,
+    "driver": "GPS 수신 모듈·보안 부품·조립 인력",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm 세그먼트 표($3.765M)",
+    "input": "logic_ic"
+   },
+   {
+    "name": "연구개발",
+    "stage": "연구개발",
+    "pct_rev": 0.092,
+    "prior_pct": 0.07,
+    "fixed": 0.9,
+    "driver": "자체 개발(양자 센서·원자시계) — 성장 대비 선투자",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   },
+   {
+    "name": "판매·관리비",
+    "stage": "판관비",
+    "pct_rev": 0.196,
+    "prior_pct": 0.212,
+    "fixed": 0.7,
+    "driver": "보상 증가, 매출 증가로 비중 하락",
+    "basis": "공시",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   }
+  ],
+  "products": [
+   {
+    "name": "FEI-NY(위성·국방 정밀 시간·주파수)",
+    "rev_share": 0.716,
+    "gpm": 0.581,
+    "gpm_basis": "2Q FY27 FEI-NY 매출 $17.167M − 매출원가 $7.186M = 58.1%(계산, 내부 거래 제거 전)",
+    "bom": [
+     {
+      "item": "엔지니어·생산 인력(우주 인증 조립·시험)",
+      "share": [
+       0.35,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "10-K: 숙련 인력 의존 — 직원 242명",
+      "pass_through": 0.2,
+      "why": "고정가 계약이라 인건비 전가 제한"
+     },
+     {
+      "item": "우주 인증 전자 부품(방사선 내성 IC·수동 부품)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "10-K: 우주 인증 부품은 소수 공급사에 의존 https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+      "pass_through": "미확인",
+      "why": "리드타임·가격 상승(10-K)",
+      "input": "logic_ic"
+     },
+     {
+      "item": "수정 결정·발진기 소재",
+      "share": [
+       0.05,
+       0.1
+      ],
+      "basis": "추정",
+      "source": "10-K: 자체 수정 발진기 기술",
+      "pass_through": "미확인",
+      "why": "자체 가공",
+      "input": "quartz_crystal"
+     },
+     {
+      "item": "원자 물리 부품(루비듐 셀·램프)",
+      "share": [
+       0.05,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "10-K: 루비듐 원자 주파수 표준 설계·제조",
+      "pass_through": "미확인",
+      "why": "자체 제작 여부 미공시"
+     }
+    ]
+   },
+   {
+    "name": "FEI-Zyfer(GPS 시간·보안 통신)",
+    "rev_share": 0.284,
+    "gpm": 0.447,
+    "gpm_basis": "2Q FY27 FEI-Zyfer 매출 $6.805M − 매출원가 $3.765M = 44.7%(계산)",
+    "bom": [
+     {
+      "item": "GPS 수신 모듈(군용 암호 신호 포함)",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "10-K: 민간·군용 GPS 신호를 쓰는 제품",
+      "pass_through": "미확인",
+      "why": "군용 수신기 공급처 미공시",
+      "input": "logic_ic"
+     },
+     {
+      "item": "발진기(자사 FEI-NY 공급 포함)",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "10-Q: 세그먼트 간 매출 $0.877M",
+      "pass_through": "미확인",
+      "why": "내부 거래"
+     },
+     {
+      "item": "조립·시험 인력",
+      "share": [
+       0.25,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "10-K: Garden Grove 시험·조립 시설",
+      "pass_through": 0.2,
+      "why": "고정가"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-10-31",
+  "summary": "가장 빠듯한 고리는 우주 인증 전자 부품이다 — 10-K는 소수 공급사 의존과 최근 견적의 납기 연장·가격 상승을 적었다. 수정 발진기와 원자시계 핵심은 자체 기술이다.",
+  "links": [
+   {
+    "item": "우주 인증 전자 부품(방사선 내성 IC·EEE 부품)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미확인",
+      "role": "우주 등급 부품",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "10-K: 최근 견적의 납기 연장·가격 상승, 대체 공급사 신속 인증이 어렵다",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미국",
+    "secured": "미확인",
+    "why": "부품이 늦으면 위성 장비 인도가 늦어진다",
+    "relief": "진행 중 — 대체 부품·재설계(10-K)",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+    "input": "logic_ic"
+   },
+   {
+    "item": "수정 결정·발진기",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "자체(FEI-NY)",
+      "role": "수정 발진기 설계·제조",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "균형",
+    "capacity_basis": "자체 기술(특허 2003·2006)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 1.0,
+    "region": "미국",
+    "secured": "내재화",
+    "why": "성능 핵심 — 저잡음·저-g 감도",
+    "relief": "해당 없음",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+    "input": "quartz_crystal"
+   },
+   {
+    "item": "원자시계 물리 부품(루비듐·수은 이온)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "자체(FEI-NY)",
+      "role": "원자 주파수 표준",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+     },
+     {
+      "name": "미확인",
+      "role": "동위원소·유리 셀 소재",
+      "status": "추정",
+      "source": "업계 구조 — 공급사 미공시"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "미공시",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "미확인",
+    "why": "GPS·달 임무 원자시계의 핵심",
+    "relief": "해당 없음",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+   },
+   {
+    "item": "숙련 인력(보안 인가 엔지니어)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "자체",
+      "role": "채용",
+      "status": "공시",
+      "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "10-K: 직원 242명, 숙련 인력 확보가 성과를 좌우",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": 0.99,
+    "region": "미국",
+    "secured": "내재화",
+    "why": "생산 속도 상한",
+    "relief": "해당 없음",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-10-31",
+  "unit": "매출 $M/년",
+  "summary": "임차 시설 4곳(뉴욕 미첼필드 9.3만 평방피트 본사·생산, 캘리포니아 가든그로브 3.7만, 뉴저지 노스베일, 콜로라도 볼더). CEO는 FY2029 매출 $150M을 현 시설로 낼 수 있고 그 뒤에 증설이 필요하다고 했다.",
+  "current": {
+   "nameplate": 150,
+   "utilization": 0.53,
+   "basis": "CEO: 현 시설로 연 매출 $150M 가능(2Q 콜) — 가동률 = TTM 매출 $78.8M ÷ $150M(계산, 매출 기준 근사)",
+   "source": "2Q FY27 어닝콜(2026-12-09)",
+   "output": {
+    "value": 0.0788,
+    "unit": "B$/년 매출(TTM)",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   }
+  },
+  "plans": [
+   {
+    "name": "증자 자금 캐파 확장(고객 요청)",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "2Q 콜에서 '현 시설로 $150M 가능, 일부 CAPEX 증가'로 범위를 낮춤",
+    "source": "1Q FY27 어닝콜(2026-09-10) · 2Q FY27 어닝콜(2026-12-09)"
+   },
+   {
+    "name": "볼더(콜로라도) 시설 개설 — 양자 센싱",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "FY2026",
+    "capex": "미확인",
+    "blocker": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY2025",
+    "capex": 0.001808,
+    "rev": 0.069811,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2026",
+    "capex": 0.002859,
+    "rev": 0.063227,
+    "kind": "실적"
+   },
+   {
+    "period": "FY2027",
+    "capex": 0.0032,
+    "rev": 0.097,
+    "kind": "컨센서스"
+   },
+   {
+    "period": "FY2028",
+    "capex": 0.005,
+    "rev": 0.12,
+    "kind": "컨센서스"
+   }
+  ],
+  "capex_source": "FY2025·26 = 분기 현금흐름표 합(Fiscal.ai), FY2027·28 = 컨센서스 CAPEX",
+  "sites_none": "위성 판독 미등록 — 시설 4곳 모두 임차이고 국방 생산 시설이며 시설별 캐파 공시가 없다",
+  "facilities": {
+   "count": 4,
+   "count_basis": "FY2026 10-K Item 2 Properties — 4곳 모두 임차",
+   "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+   "items": [
+    {
+     "name": "본사·FEI-NY 생산",
+     "location": "미국 뉴욕주 미첼필드(롱아일랜드)",
+     "owned": "임차",
+     "use": "위성·국방 정밀 시간·주파수 장비 제조·본사",
+     "capacity": "미확인",
+     "capacity_basis": "시설별 캐파 미공시 — 회사 전체 연 매출 $150M 가능(CEO)",
+     "status": "가동",
+     "area_sqft": 93000,
+     "note": "임차 2029-09 만료"
+    },
+    {
+     "name": "FEI-Zyfer",
+     "location": "미국 캘리포니아주 가든그로브",
+     "owned": "임차",
+     "use": "GPS 시간·보안 통신 장비 시험·조립",
+     "capacity": "미확인",
+     "capacity_basis": "미공시",
+     "status": "가동",
+     "area_sqft": 37463,
+     "note": "10-K"
+    },
+    {
+     "name": "FEI-Elcom(옛 RF 모듈 생산)",
+     "location": "미국 뉴저지주 노스베일",
+     "owned": "임차",
+     "use": "설계·기술 지원(생산은 2026 4분기 정리)",
+     "capacity": "미확인",
+     "capacity_basis": "생산 중단",
+     "status": "가동",
+     "area_sqft": 6548,
+     "note": "FY26 4Q 재고 상각 $3.8M"
+    },
+    {
+     "name": "볼더 시설",
+     "location": "미국 콜로라도주 볼더",
+     "owned": "임차",
+     "use": "양자 센싱 등 신규 사업(10-K '성장 핵심 기여' 언급)",
+     "capacity": "미확인",
+     "capacity_basis": "미공시",
+     "status": "가동",
+     "area_sqft": 4140,
+     "note": "FY2026 개설"
+    }
+   ]
+  }
+ },
+ "leaders": {
+  "as_of": "2026-12-17",
+  "summary": "Thomas McClelland(72세)가 사장·CEO다. 이사회에 대주주 Edenbrook Capital 운용인 Jonathan Brolin과 전 공군 4성 장군 Lance Lord가 있다. 7월 공모 때 Edenbrook 쪽이 $37.5M를 팔았다.",
+  "people": [
+   {
+    "name": "Thomas McClelland",
+    "role": "사장·CEO·이사",
+    "since": "2024(이사 선임 연도, 위임장)",
+    "profile": "우주·국방 정밀 시간 사업을 '고속 양산 회사'로 바꾸는 전환을 이끈다 — FY2026 보수 $3.26M(주식 보상 $2.63M)",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526003746/feimdef14a082526.htm"
+   },
+   {
+    "name": "Allen Kaplan",
+    "role": "CFO",
+    "since": "2026-11",
+    "profile": "Leidos 방산 부문 재무·사업 운영 부사장(2016~2026), Lockheed Martin(2005~2016) 출신",
+    "business": "Leidos·Lockheed 재무 경력",
+    "political": "미확인",
+    "alumni": "Villanova MBA·Penn State",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526004889/feim8k102126.htm"
+   },
+   {
+    "name": "Jonathan Brolin",
+    "role": "이사(Edenbrook Capital 운용)",
+    "since": "2017",
+    "profile": "Edenbrook Capital 창업(2011) — 5% 초과 주주의 운용사, 7월 공모 때 매도 주주",
+    "business": "대주주 운용사",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526003746/feimdef14a082526.htm"
+   },
+   {
+    "name": "Lance W. Lord",
+    "role": "이사",
+    "since": "2016",
+    "profile": "전 공군 우주사령부 사령관 출신 퇴역 4성 장군, L2 Aerospace 회장",
+    "business": "우주 국방 자문",
+    "political": "공군 우주 지휘 경력(공직 이력)",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526003746/feimdef14a082526.htm"
+   }
+  ],
+  "value": [
+   {
+    "network": "정계",
+    "link": "퇴역 4성 장군 이사(우주 지휘 경력) — 우주 국방 고객 이해",
+    "strength": 2,
+    "exposure": 0.0,
+    "basis": "연결이 닿는 매출을 정량화할 공개 자료 없음",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/39020/000118518526003746/feimdef14a082526.htm"
+   },
+   {
+    "network": "정계",
+    "link": "로비 공시 3Q26 Corrigan & Ussery $40K(쟁점 국방)",
+    "strength": 4,
+    "exposure": 0.0,
+    "basis": "로비 공시 — 매출 연결 미확인",
+    "evidence": "https://lda.gov/filings/public/filing/b90f84ce-20aa-440e-972f-5554d0c47a44/print/"
+   }
+  ]
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "FY2029 매출 $150M 이상 목표(TTM $78.8M의 1.9배)와 잔고 $123M, 확산형 위성·미사일 방어·대체 PNT 수요로 5년 2배는 가능한 범위다 — 단 국방·우주 예산 의존",
+    "evidence": "https://www.globenewswire.com/news-release/2026/07/15/3328093/7746/en/frequency-electronics-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results.html"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "2Q 영업이익 연환산 × (1−세율) ÷ 투하자본 $63M ≈ 31%(계산) — 증자로 현금이 늘어 투하자본이 작다. 반대 근거: TTM 영업이익률은 8.1%(4Q FY26 상각 포함)",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   },
+   "reinvestment": {
+    "verdict": "unknown",
+    "why": "증자 $72M를 국채로 두고 있다 — 캐파 확장 계획은 2Q 콜에서 범위가 줄었고 R&D는 매출 9%다. 재투자 수익을 잴 숫자가 아직 없다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "12개월 Form 4 장내 매수 0건, 매도 2건 $37.5M(대주주 Edenbrook 공모 매도). 반대 근거: CEO 주식 보상 비중이 커 주가와 이해가 묶였다",
+    "evidence": "Form 4(SEC) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000039020&type=4"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "분기 매출 $13.8M → $23.1M, 영업이익률 3% → 27%, FY2029 마진 목표를 2.5년 일찍 넘었다",
+    "evidence": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "Fwd P/E 45.5배로 동종 중앙보다 높고 1년 새 주가가 약 2배다 — 시장은 이미 전환을 반영했다. 5배(시가총액 약 $5B)는 순이익 약 $200M이 필요하다(출구 P/E 25배)",
+    "evidence": "이 리포트의 배수 경로 계산"
+   }
+  },
+  "dissent": {
+   "view": "mispricing",
+   "why": "좋은 변화는 숫자로 확인되지만 주가가 그 변화를 먼저 샀다 — 일회성 이익률과 수주 둔화가 겹치면 배수가 먼저 깎인다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 매출총이익률(일회성 제외 50% 이상)",
+    "자금 확보 잔고와 분기 수주(B/B 1.0 이상)"
+   ],
+   "rule": "3Q FY27 실적에서 잔고가 $123M 위로 다시 늘고 매출총이익률이 50% 이상이면 유지, 잔고가 두 분기 연속 줄면 재검토"
+  }
+ },
+ "ladder": {
+  "exit": {
+   "pe": 25.0,
+   "net_margin": 0.22,
+   "opm": 0.27,
+   "basis": "출구 P/E 25배 = 동종 중앙(29.1배)보다 낮게 — 성장이 식은 뒤의 방산 전자 배수 가정. 영업이익률 27%는 FY2029 목표 30%에 일회성 없는 수준을 반영, 순이익률 22%는 영업이익 27% + 이자 수익 − 세율 21%(추정)"
+  },
+  "refs": [
+   {
+    "label": "FY2027 컨센서스 EPS($)",
+    "value": 1.75
+   },
+   {
+    "label": "FY2028 컨센서스 EPS($)",
+    "value": 2.32
+   },
+   {
+    "label": "FY2029 컨센서스 EPS($)",
+    "value": 2.94
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "시가총액 약 $2.0B — 순이익 약 $80M, 매출 약 $360M(순이익률 22%)",
+    "outlook": "FY2029 목표 $150M에서 연 25%씩 4년을 더 커져야 한다 — 확산형 위성·미사일 방어 양산이 겹칠 때만"
+   },
+   "3": {
+    "verdict": "경로 미확인",
+    "path": "시가총액 약 $3.0B — 순이익 약 $120M",
+    "outlook": "양자 센서·대체 PNT가 새 사업으로 커져야 한다 — 공개 숫자 없음"
+   },
+   "5": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 $5.0B — 순이익 약 $200M",
+    "outlook": "공개 근거 없음"
+   },
+   "10": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 $10B — 순이익 약 $400M",
+    "outlook": "공개 근거 없음 — 이미 2024년 중반 $9에서 약 10배 오른 뒤다"
+   }
+  },
+  "summary": "시가총액 약 $1.0B라 사다리는 2·3·5·10배다. 2배도 FY2029 목표 이후 매출이 두 배 넘게 더 커져야 하는 조건부 경로이고 그 위는 공개 근거가 없다."
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "영업이익률 3% → 27%로 1년 만에 바뀌었고 FY2029 목표를 앞당겨 넘는다 — 이익 추정이 계속 올라간다",
+    "evidence": [
+     "2Q 매출총이익률 56%",
+     "분기 FCF $9.2M",
+     "12/16 $19M 수주"
+    ],
+    "falsifier": "3Q 매출총이익률 45% 아래"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "확산형 위성·우주 방어로 고객 수가 늘었다 — 프라임 첫 계약과 $19M이 잔고를 다시 키운다",
+    "evidence": [
+     "7/23 프라임 첫 계약 $11M",
+     "잔고 YoY +50%",
+     "순현금 $76M"
+    ],
+    "falsifier": "3Q 잔고 $123M 아래"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "변화는 맞지만 Fwd P/E 45.5배가 이미 반영했다 — 2Q 이익률 6%p는 일회성 조정이다",
+    "evidence": [
+     "10-Q 유리 조정 $1.5M",
+     "동종 중앙 29.1배",
+     "애널리스트 2명"
+    ],
+    "falsifier": "일회성 없이 매출총이익률 55% 유지"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "잔고가 처음 줄었고 B/B를 묻자 답하지 않았다 — 수주가 매출을 못 따라오면 FY2028 성장이 꺾인다",
+    "evidence": [
+     "잔고 $129M → $123M",
+     "2Q 추정 수주 약 $17M",
+     "CEO 'B/B 나중에 답'"
+    ],
+    "falsifier": "3Q B/B 1.2 이상"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "대주주가 공모로 $37.5M를 팔았고 1년에 주가가 두 배가 됐다 — 국방 예산 논쟁이 붙으면 소형주 배수가 먼저 무너진다",
+    "evidence": [
+     "Edenbrook $57.50 매도",
+     "중간선거 뒤 국방 ETF 약세",
+     "공매도 유통 11.9%"
+    ],
+    "falsifier": "FY2027 국방 세출 증액 통과"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "이익률 목표를 2.5년 일찍 넘었다"
+     },
+     {
+      "seat": "Buy",
+      "text": "고객이 프라임 3곳 밖으로 넓어진다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "그 6%p는 일회성이다"
+     },
+     {
+      "seat": "Sell",
+      "text": "수주가 매출보다 적었다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "대주주가 팔고 나갔다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "일회성 6%p를 빼면 50%로 1Q 45.8%보다 높지만 56%는 아니다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "50%도 FY2029 목표선이다 — 지속되면 목표가 오른다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "잔고 YoY +50%는 1Q 사상 최고 뒤 처음 줄어든 숫자다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "11월 $19M과 10월 $12M가 3Q 잔고에 들어간다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "애널리스트 2명 — 추정이 얇아 한 분기 실망에 배수가 크게 움직인다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "증자로 순현금 $76M — 희석 압박도 없다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "확산형 위성은 저가 대량이라 단가가 낮다 — 이익률이 유지될지 미확인"
+     },
+     {
+      "seat": "Buy",
+      "to": "Neutral",
+      "text": "고속 양산이 간접비 흡수를 키워 이익률을 받친다(콜)"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "목표 상향은 '재검토'일 뿐이다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Neutral",
+      "text": "주가가 이미 9월 종가 고점 근처다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "3Q 이익률이 가른다",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Buy",
+      "text": "잔고가 다시 늘면 유지",
+      "moved": "Buy"
+     },
+     {
+      "seat": "Neutral",
+      "text": "배수가 변화를 먼저 샀다",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Sell",
+      "text": "B/B 공개 전까지 보수적",
+      "moved": "Neutral"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "예산 위험은 남는다",
+      "moved": "Sell"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "살아남은 반박은 둘이다 — 이익률 전환은 숫자로 확인됐지만 그중 6%p가 일회성이고, 잔고가 처음 줄었는데 배수는 동종보다 높다. 3Q FY27에서 일회성 없는 이익률과 잔고 반등이 확인되기 전까지 중립",
+   "dissent": "프라임 첫 계약과 $19M 수주가 고객 기반 확대를 보여 준다(Buy)"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "양산 회사로의 전환",
+    "claim": "고속 양산이 간접비 흡수를 키워 분기 영업이익률이 3%(1년 전 1Q) → 27%(2Q FY27)로 바뀌었다",
+    "evidence": "10-Q: 2Q 매출총이익률 56.0%(일회성 6%p 포함), 영업이익률 27.2% · FY2029 목표 50%·30% https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+    "variant": "시장은 56%를 새 기준으로 보지만 일회성을 빼면 약 50%다 — 50%가 유지되는지가 배수를 지킨다",
+    "proof": "3Q FY27 매출총이익률 50% 이상·영업이익률 22% 이상",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+    "kvd": "이익률",
+    "kpi": "분기 매출총이익률(일회성 조정 제외)·GAAP 영업이익률",
+    "threshold": "3Q FY27 매출총이익률 50% 이상 + 영업이익률 22% 이상(45% 아래면 2Q는 일회성이었다)",
+    "by": "3Q FY27 실적(2027-03 예상)"
+   },
+   {
+    "title": "확산형 위성이 새 고객을 연다",
+    "claim": "주요 프라임 첫 계약($11M)과 $19M 확산형 위성 수주로 고객이 기존 3곳 밖으로 넓어지고 있다",
+    "evidence": "회사 보도자료 7/23·12/16 · 2Q 위성 매출 비중 51%(1년 전 27%) https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html",
+    "variant": "시장은 FEI를 고가 맞춤형 공급사로 보지만 대량 위성 표준 부품 공급사가 되면 물량이 커진다",
+    "proof": "3Q FY27 잔고 $135M 이상(10월 말 $123M + $19M − 인식분)",
+    "source": "https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html",
+    "kvd": "매출 성장",
+    "kpi": "자금 확보 잔고·분기 수주(잔고 변화 + 매출)",
+    "threshold": "3Q FY27 잔고 $130M 이상 + 분기 B/B 1.0 이상(잔고가 두 분기 연속 줄면 틀림)",
+    "by": "3Q FY27 실적(2027-03 예상)"
+   },
+   {
+    "title": "현금이 쌓이는 방산 소형주",
+    "claim": "분기 FCF $9.2M, 순현금 $76M — 증자 없이 FY2029 목표를 낼 수 있다",
+    "evidence": "10-Q: 상반기 영업현금흐름 $12.4M, 현금·국채 $83.3M, 차입 0 https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+    "variant": "시장은 증자 직후 희석을 걱정했지만 이제 순현금이 시가총액의 약 8%다 — 자사주 $17.7M 한도도 남았다",
+    "proof": "FY2027 연간 FCF 흑자",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+    "kvd": "현금흐름·자본",
+    "kpi": "연간 FCF·발행 주식 수",
+    "threshold": "FY2027 FCF $10M 이상 + 추가 증자 없음",
+    "by": "4Q FY27 실적(2027-07 예상)"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-07-15",
+    "status": "완료",
+    "kind": "생성",
+    "event": "4Q FY26 실적·FY2029 마진 목표 첫 제시(분기는 Elcom 정리 손실)",
+    "reaction": "−5.3%(7/16), 이튿날 +17.4%"
+   },
+   {
+    "date": "2026-07-28",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "공모 $57.50(회사 1.09M주 + 대주주 0.65M주)",
+    "reaction": "−13.2%(7/29)"
+   },
+   {
+    "date": "2026-09-10",
+    "status": "완료",
+    "kind": "생성",
+    "event": "1Q FY27 사상 최고 매출 $23.5M·잔고 $129M",
+    "reaction": "+42.4%(9/11)"
+   },
+   {
+    "date": "2026-11-04",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "중간선거 뒤 방산주 약세와 겹친 이틀 하락(개별 원인 미확인)",
+    "reaction": "−7.6%·−11.8%"
+   },
+   {
+    "date": "2026-12-09",
+    "status": "완료",
+    "kind": "생성",
+    "event": "2Q FY27 매출총이익률 56%·영업이익률 27%",
+    "reaction": "+29.5%(12/10)"
+   },
+   {
+    "date": "2027-03-11",
+    "status": "예정",
+    "kind": "확인",
+    "event": "3Q FY27 실적(날짜 미공지 — 예상)",
+    "check": "매출총이익률 50% 이상, 잔고 $130M 이상",
+    "then": "충족이면 기본 시나리오 유지, 매출총이익률 45% 아래면 약세"
+   },
+   {
+    "date": "2027-03-02",
+    "status": "예정",
+    "kind": "확인",
+    "event": "양자 센싱 서밋(뉴욕, 3/2~4)",
+    "check": "자력계 고객·시험 일정 공개",
+    "then": "양산 계약 언급이면 강세 쪽 기회 요인, 없으면 변화 없음"
+   },
+   {
+    "date": "2027-03-31",
+    "status": "예정",
+    "kind": "매크로",
+    "event": "FY2027 국방 세출(임시 예산 연장 여부)",
+    "check": "세출 통과·우주 미사일 방어 예산",
+    "then": "통과면 수주 가속, CR 연장이면 신규 착수 지연"
+   }
+  ],
+  "trade": {
+   "watch": "1년 새 주가가 약 2배이고 9/21 종가 고점 $89.00 바로 아래다 — 12/10 실적 갭($60.74 → $78.63) 위에 있다",
+   "confirm": "3Q FY27 매출총이익률 50% 이상과 잔고 $130M 이상",
+   "invalid": "매출총이익률 45% 아래로 복귀, 잔고 두 분기 연속 감소, 프라임 고객 프로그램 취소",
+   "trim": "목표주가 부근은 Fwd P/E가 동종 중앙 대비 웃돈을 더 넓히는 자리다",
+   "style": "실적 다음 날 +42%(9/11)·+30%(12/10), 원인 없는 하루 −10% 안팎(11/5·11/20) — 애널리스트 2명·일평균 거래 약 28만 주의 소형주 변동성"
+  }
+ },
+ "social": {
+  "as_of": "2026-12-17",
+  "few": true,
+  "summary": "Quantral 24시간·7일 언급 없음(마지막 점수 언급 9/11). 추적된 글은 1년에 몇 건뿐이다 — 9월 실적 급등 회고, 5월 레딧 '몰빵' 글, 7월 대주주 매도 공시 정도다.",
+  "narratives": [
+   {
+    "channel": "X",
+    "theme": "실적 뒤 +31% — 미리 신호가 있었다는 회고",
+    "expectation": "상향",
+    "vs_fact": "확인 — 9/11 실적 다음 날 큰 폭 상승은 일봉으로 확인",
+    "share": 0.5
+   },
+   {
+    "channel": "레딧",
+    "theme": "소형 우주·방산 '몰빵' 종목 언급",
+    "expectation": "상향",
+    "vs_fact": "미확인 — 근거 숫자 없음",
+    "share": 0.5
+   }
+  ],
+  "views": [],
+  "turn": "언급이 적어 전환 시점을 판단할 수 없다"
+ },
+ "narrative": {
+  "as_of": "2026-12-17",
+  "stage": "확산",
+  "crowding": "낮음 — 애널리스트 2명(Craig-Hallum 등), Quantral 7일 언급 없음, 국내 텔레그램 언급 1건. 기관 보유 90%·공매도 유통 11.9%로 기관 중심 종목이다",
+  "summary": "'방산 정밀 부품 소형주'에서 '확산형 위성·우주 방어 시대의 시간 장치 양산 회사'로 이야기가 옮겨 가며 1년에 주가가 약 2배가 됐다. 2Q 영업이익률 27%가 그 이야기를 숫자로 만들었지만, 이익률 일부가 일회성이고 잔고가 처음 줄었다.",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "의견 분포",
+      "매수 1 · 보유 1",
+      "12/17",
+      "컨센서스"
+     ],
+     [
+      "목표가",
+      "평균 $95.5, 범위 $91~$100",
+      "12/08",
+      "컨센서스"
+     ],
+     [
+      "FY2028 EPS",
+      "$1.92~$2.32",
+      "60일 전 $1.56 → $1.92(Street)",
+      "컨센서스"
+     ],
+     [
+      "질문 증권사",
+      "Craig-Hallum·Big Rock Research",
+      "2Q 콜",
+      "콜"
+     ]
+    ],
+    "read": "커버리지가 2명뿐이라 추정이 얇다. Street FY2028 EPS는 60일 새 23% 올라갔다."
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "173곳, 3Q 순증 44.7만 주(늘림 58·줄임 51)",
+      "2026Q3",
+      "13F"
+     ],
+     [
+      "신규·확대",
+      "FMR 66만 주(5.9%)·UBS·BlackRock·Invesco",
+      "2026Q3",
+      "13F"
+     ],
+     [
+      "내부자",
+      "장내 매수 0 · 대주주 Edenbrook 공모 매도 $37.5M",
+      "12개월",
+      "Form 4"
+     ],
+     [
+      "공매도",
+      "유통 주식의 11.9%",
+      "",
+      "yfinance"
+     ]
+    ],
+    "read": "공모 뒤 대형 기관(FMR·BlackRock)이 새로 들어왔고, 오래 보유한 대주주는 일부를 넘겼다."
+   },
+   "retail": {
+    "metrics": [
+     [
+      "Quantral",
+      "24시간·7일 언급 없음",
+      "마지막 점수 언급 9/11",
+      "Quantral"
+     ],
+     [
+      "텔레그램",
+      "DC 미주갤 요약에 1회 언급(12/10)",
+      "",
+      "공개 채널"
+     ],
+     [
+      "ApeWisdom",
+      "상위권 밖",
+      "",
+      "ApeWisdom"
+     ]
+    ],
+    "read": "리테일 관심은 거의 없다 — 주가는 실적일 갭으로만 움직였다."
+   },
+   "media": {
+    "metrics": [
+     [
+      "Seeking Alpha",
+      "'기록적 마진에 26% 급등'",
+      "12/10",
+      "보도 제목"
+     ],
+     [
+      "회사 보도자료",
+      "$19M 확산형 위성 수주",
+      "12/16",
+      "보도자료"
+     ]
+    ],
+    "read": "보도는 실적·수주 발표 위주이고 해석 기사는 적다."
+   }
+  },
+  "factors": [
+   {
+    "name": "양산 전환과 이익률",
+    "thesis": "맞춤형 소량 생산에서 같은 제품을 많이 만드는 회사로 바뀌며 간접비 흡수가 커진다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "분기 영업이익률 3% → 27%(1Q FY26 → 2Q FY27), 2Q 일회성 +6%p",
+    "status": "강화",
+    "falsifier": "3Q FY27 매출총이익률 45% 아래",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   },
+   {
+    "name": "확산형 위성(대량 저궤도 위성군)",
+    "thesis": "수백 기 위성마다 시간·주파수 장치가 들어간다 — 프라임 첫 계약과 $19M 수주",
+    "inputs": "성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "위성 매출 비중 27% → 51%(2Q YoY), 수주 $11M(7/23)·$19M(12/16)",
+    "status": "강화",
+    "falsifier": "3Q FY27 잔고 $123M 아래",
+    "source": "https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html"
+   },
+   {
+    "name": "우주 방어·Golden Dome",
+    "thesis": "러시아·중국 위성 위협으로 우주 방어 예산이 늘고, 보안 시간 장치가 필요하다",
+    "inputs": "성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "회사 참여 금액 미공시",
+    "status": "유지",
+    "falsifier": "FY2027 세출에서 우주 미사일 방어 예산 삭감",
+    "source": "2Q FY27 어닝콜(2026-12-09)"
+   },
+   {
+    "name": "대체 PNT·양자 센서",
+    "thesis": "GPS가 막힌 곳에서 쓰는 원자시계·자력계 항법이 새 시장이 된다",
+    "inputs": "성장",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "육군 연구소에 센서 인도, 2027 드론 시험 비행 계획 — 매출 미공시",
+    "status": "유지",
+    "falsifier": "2027 시험 뒤 양산·후속 계약 없음",
+    "source": "1Q FY27 어닝콜(2026-09-10)"
+   },
+   {
+    "name": "일회성 이익률·수주 둔화 (반대)",
+    "thesis": "2Q 이익률의 6%p가 일회성 조정이고 잔고가 처음 줄었다 — 이익 추정이 너무 앞서 나갔다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "약",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "유리 조정 $1.5M, 잔고 $129M → $123M, 2Q 추정 B/B 0.74",
+    "status": "강화",
+    "falsifier": "3Q FY27 일회성 없이 매출총이익률 50% 이상·잔고 반등",
+    "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+   }
+  ],
+  "attention": [
+   {
+    "label": "셀사이드 매수 비율(%)",
+    "value": 50.0,
+    "unit": "%"
+   },
+   {
+    "label": "목표가 평균 대비 업사이드(%)",
+    "value": 8.0,
+    "unit": "%"
+   },
+   {
+    "label": "기관 보유(%)",
+    "value": 90.3,
+    "unit": "%"
+   }
+  ],
+  "lead": {
+   "summary": "Frequency Electronics는 위성·미사일 방어·군 통신에 들어가는 원자시계·수정 발진기·GPS 시간 장치를 만드는 직원 242명의 회사다. 2Q FY27(8~10월) 매출 $23.1M(+35%), 매출총이익률 56%, 영업이익률 27%로 회사 사상 최고였고 주가는 실적 다음 날 30% 올라 $88.40이다(1년 전 $45).",
+   "value_story": "가치는 ① 확산형 위성·우주 방어 수요가 잔고 $123M을 다시 키우는지 ② 고속 양산으로 일회성 없이 매출총이익률 50%·영업이익률 25% 이상을 지키는지 ③ FY2029 매출 $150M 목표 이후에도 성장이 이어지는지로 정해진다. 주요 지표는 GAAP EPS다.",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 45.5배로 동종 중앙(MRCY·KTOS·DCO·ATRO·ISSC·CW 29.1배)보다 높다. Fwd 2Y는 31.4배 — 다음 해 EPS +45% 성장을 전제로 한다.",
+    "eps": "최근 두 분기 EPS가 발표 전 컨센서스를 크게 넘었다(1Q $0.41 vs $0.32, 2Q $0.45 vs $0.35). 그 전 두 분기는 밑돌았다."
+   },
+   "why_excited": "9월 1Q 실적에서 사상 최고 매출·잔고 $129M이 나오자 하루 +42%, 12월 2Q 실적에서 이익률 56%·27%가 나오자 +30%가 됐다. 우주 방어(러시아 핵 위성 보도)·Golden Dome·확산형 위성 이야기가 '작은 공급사의 숨은 수혜'로 읽혔다. 식었던 때는 7월 공모($57.50)와 11월 중간선거 뒤 방산주 약세였다.",
+   "products": [
+    {
+     "kind": "제품·서비스",
+     "name": "FEI-NY 위성·국방 정밀 시간·주파수",
+     "what": "위성 탑재 루비듐·디지털 루비듐(DRAFS) 원자시계, 수은 이온 시계, 초저잡음 수정 발진기, 마이크로파 주파수 합성기, 양자 자력계",
+     "use": "GPS·통신 위성(Lockheed·L3Harris·Boeing), 달 임무, 미사일 방어·국방 체계",
+     "money": "2Q FY27 $17.2M(세그먼트, +59% YoY), 매출총이익률 58%(계산)",
+     "rev_share": 0.716,
+     "rev_share_prev": 0.604,
+     "mix_basis": "2Q FY27 vs 2Q FY26 세그먼트 매출 비중(내부 거래 제거 전, 10-Q)",
+     "name_en": "space-qualified rubidium atomic frequency standard",
+     "what_en": "a compact satellite atomic clock module with gold-plated housing, exploded technical concept, no text",
+     "bom": {
+      "name_en": "space rubidium atomic frequency standard",
+      "as_of": "2026-12-17",
+      "this_company_product": true,
+      "items": [
+       {
+        "no": 1,
+        "part": "루비듐 물리 패키지(램프·공명 셀)",
+        "part_en": "rubidium physics package with lamp and resonance cell",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "자체(FEI-NY)",
+        "source": "FY2026 10-K — 우주용 원자 주파수 표준 설계·제조 https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+       },
+       {
+        "no": 2,
+        "part": "전압 제어 수정 발진기",
+        "part_en": "voltage controlled crystal oscillator",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "자체(수정 발진기 특허)",
+        "source": "FY2026 10-K — 수정 발진기 특허 https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+       },
+       {
+        "no": 3,
+        "part": "마이크로파 주파수 합성기",
+        "part_en": "microwave frequency synthesizer",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "자체",
+        "source": "Fiscal.ai 회사 개요·10-K — 마이크로파 합성기 https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+       },
+       {
+        "no": 4,
+        "part": "디지털 제어 전자(DRAFS)",
+        "part_en": "digital control electronics board",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "자체",
+        "source": "1Q FY27 어닝콜(2026-09-10)"
+       },
+       {
+        "no": 5,
+        "part": "방사선 내성 전자 부품",
+        "part_en": "radiation hardened electronic components",
+        "kind": "부품",
+        "confidence": "확인",
+        "supplier": "미확인(소수 우주 인증 공급사)",
+        "source": "FY2026 10-K — 우주 인증 부품 소수 공급사 의존 https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+       },
+       {
+        "no": 6,
+        "part": "열 제어·자기 차폐 하우징",
+        "part_en": "thermal control and magnetic shield housing",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "미확인",
+        "source": "업계 구조"
+       },
+       {
+        "no": 7,
+        "part": "전원 공급 장치",
+        "part_en": "space power supply unit",
+        "kind": "부품",
+        "confidence": "추정",
+        "supplier": "미확인",
+        "source": "업계 구조"
+       }
+      ]
+     }
+    },
+    {
+     "kind": "제품·서비스",
+     "name": "FEI-Zyfer GPS 시간·보안 통신",
+     "what": "민간·군용 암호 GPS 신호를 쓰는 시간 기준 장치, 보안 통신·지휘통제용 시간 서버, 통신망 동기화(US5G)",
+     "use": "레이더·보안 통신·지휘통제(미 국방부), 통신망",
+     "money": "2Q FY27 $6.8M(세그먼트, −3.7% YoY, 상반기 +27.6%), 매출총이익률 45%(계산)",
+     "rev_share": 0.284,
+     "rev_share_prev": 0.396,
+     "mix_basis": "2Q FY27 vs 2Q FY26 세그먼트 매출 비중(10-Q)",
+     "name_en": "military GPS timing receiver",
+     "what_en": "a rugged rack-mounted military GPS time reference unit, concept render, no text"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "맞춤형 소량 생산 → 같은 제품을 많이 만드는 고속 양산 회사(보안 통신 1,000대 이상 생산, 확산형 위성)",
+     "evidence": "2Q FY27 어닝콜(2026-12-09)",
+     "drives": "both",
+     "status": "강화",
+     "falsifier": "3Q FY27 매출총이익률이 45% 아래로 돌아간다"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "위성 매출 비중 27% → 51%(2Q YoY), FEI-NY 매출총이익률 58%(계산)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+     "drives": "revision",
+     "status": "강화",
+     "falsifier": "위성 프로그램이 개발 단계에서 저마진 생산 단계로 넘어가며 이익률 하락"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "디지털 루비듐 원자시계(DRAFS) GPS III 운용, 수은 이온 시계, 양자 자력계 — 양자 센싱 서밋 3월",
+     "evidence": "1Q FY27 어닝콜(2026-09-10)",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "2027 자력계 시험 뒤 후속 계약 없음"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(주문→인도 리드타임 수치를 공시하지 않는다) — 잔고 전환 약 16개월(계산), 보안 통신 고객이 월 생산 +50%를 요청",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "잔고 12개월 인식 비중이 67%에서 떨어진다",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "peers": {}
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "해당 없음 — 인수 없이 유기 성장, Temporis 지분 25%만($0.5M). CEO는 필요한 인수 대상이 없다고 했다",
+     "evidence": "2Q FY27 어닝콜(2026-12-09)",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "대형 인수로 이익률 희석"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "매출 91%가 미국 정부 최종 사용 — 위성은 우주군·NASA 조달·개발 예산, 국방은 미사일 방어·통신 조달 예산을 프라임을 거쳐 받는다(설비 투자가 아니라 정부 세출)",
+     "evidence": "https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "FY2027 국방 세출이 임시 예산으로 1년 묶인다",
+     "budgets": [
+      {
+       "business": "FEI-NY",
+       "budget": "혼합",
+       "line": "우주군·NASA 위성 조달·개발 예산(프라임 경유) + 미사일 방어 조달",
+       "share": 0.716,
+       "driver": "위성 발주·미사일 증산",
+       "evidence": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+      },
+      {
+       "business": "FEI-Zyfer",
+       "budget": "혼합",
+       "line": "국방부 통신·지휘통제 조달 + 통신사 망 설비(상업)",
+       "share": 0.284,
+       "driver": "보안 통신 생산 계약",
+       "evidence": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "FY2027 국방 세출 — 임시 예산(CR) 상태, 우주 미사일 방어(Golden Dome) 예산 규모 논쟁",
+     "evidence": "2Q FY27 어닝콜(2026-12-09)",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "2027-03-31 넘어 CR 연장",
+     "house": {
+      "level": 1,
+      "why": "하원 세출 단계 확인 자료 없음 — 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "상원 세출 단계 확인 자료 없음 — 미확인"
+     }
+    },
+    "orders": {
+     "change": "우주 미사일 방어(Golden Dome) 행정 구상 — 회사 참여 범위·금액 미공시",
+     "evidence": "2Q FY27 어닝콜(2026-12-09)",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "구상 축소·이름 변경 뒤 예산 이관",
+     "house": {
+      "level": 1,
+      "why": "행정부 구상 — 의회 동의 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "행정부 구상 — 의회 동의 미확인"
+     }
+    },
+    "laws": {
+     "change": "FY2027 국방수권법(NDAA) — 수권은 지출 권한이지 세출이 아니다(금지표)",
+     "evidence": "미확인 — 회사 언급 없음",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "세출이 수권보다 낮게 확정"
+    }
+   }
+  }
+ },
+ "photos": [
+  {
+   "for": "product",
+   "name": "FEI-NY 위성·국방 정밀 시간·주파수",
+   "file": "File:GPS III-SV09 Launches from Cape Canaveral Space Force Station (9496887).jpg",
+   "caption": "GPS III 위성 발사(미 우주군 사진) — FEI 원자시계가 실린 위성군의 같은 종류 예시, 이 기체 탑재 여부는 특정하지 않음"
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-07-15",
+   "tag": "4Q FY26 실적(장 마감 후)·FY2029 마진 목표 — 다음 날 −5.3%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-07-17",
+   "tag": "10-K·증권신고서(S-3) 제출일 +17.4% — 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-21",
+   "tag": "하루 +19.7%, 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-23",
+   "tag": "약 $18M 수주 발표(프라임 첫 계약 $11M 포함)",
+   "kind": "8k"
+  },
+  {
+   "date": "2026-07-27",
+   "tag": "달 임무 원자시계 후속 약 $8M 수주",
+   "kind": "8k"
+  },
+  {
+   "date": "2026-07-29",
+   "tag": "공모 가격 $57.50 확정 — −13.2%",
+   "kind": "8k"
+  },
+  {
+   "date": "2026-08-04",
+   "tag": "하루 +16.7%, 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-08-19",
+   "tag": "하루 −11.2%, 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-09-10",
+   "tag": "1Q FY27 실적(장 마감 후) — 다음 날 +42.4%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-07",
+   "tag": "하루 −9.2%, 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-21",
+   "tag": "CFO 교체·FY2029 목표 재확인",
+   "kind": "8k"
+  },
+  {
+   "date": "2026-10-28",
+   "tag": "약 $12M 우주·국방 수주 발표",
+   "kind": "8k"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "하루 −11.8% — 중간선거 뒤 방산주 약세와 같은 주, 개별 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "하루 −10.0%, 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-09",
+   "tag": "2Q FY27 실적(장 마감 후) — 다음 날 +29.5%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "약 $19M 확산형 위성 수주 발표 — +3.3%",
+   "kind": "8k"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-03-11",
+   "kind": "실적",
+   "tag": "3Q FY26 실적",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-07-15",
+   "kind": "실적",
+   "tag": "4Q FY26 실적·마진 목표",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-07-28",
+   "kind": "내러티브",
+   "tag": "공모 $72M(회사 몫, 1.35M주)",
+   "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "실적",
+   "tag": "1Q FY27 실적·잔고 최고",
+   "q": "3Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "실적",
+   "tag": "2Q FY27 실적·이익률 최고",
+   "q": "4Q26",
+   "session": "after"
+  }
+ ],
+ "segments_hist": {
+  "segments": {
+   "FEI-NY": [
+    {
+     "period": "2025-04-30",
+     "rev": 16285000
+    },
+    {
+     "period": "2025-07-31",
+     "rev": 10354000
+    },
+    {
+     "period": "2025-10-31",
+     "rev": 10794000
+    },
+    {
+     "period": "2026-01-31",
+     "rev": 12251000
+    },
+    {
+     "period": "2026-04-30",
+     "rev": 12252000
+    },
+    {
+     "period": "2026-07-31",
+     "rev": 17594000
+    },
+    {
+     "period": "2026-10-31",
+     "rev": 17167000
+    }
+   ],
+   "FEI-Zyfer": [
+    {
+     "period": "2025-04-30",
+     "rev": 4802000
+    },
+    {
+     "period": "2025-07-31",
+     "rev": 3718000
+    },
+    {
+     "period": "2025-10-31",
+     "rev": 7065000
+    },
+    {
+     "period": "2026-01-31",
+     "rev": 6975000
+    },
+    {
+     "period": "2026-04-30",
+     "rev": 3974000
+    },
+    {
+     "period": "2026-07-31",
+     "rev": 6957000
+    },
+    {
+     "period": "2026-10-31",
+     "rev": 6805000
+    }
+   ]
+  },
+  "note": "세그먼트 매출(내부 거래 제거 전). 분기 값 = 10-Q 3개월 표, 4분기·1분기 일부는 연간·6개월 − 앞 분기(계산)",
+  "source": "https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm · https://www.sec.gov/Archives/edgar/data/39020/000118518526000893/feim10q013126.htm · https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm"
+ },
+ "terms": {
+  "DRAFS": "디지털 루비듐 원자 주파수 표준(원자시계)",
+  "RAFS": "루비듐 원자 주파수 표준",
+  "PNT": "위치·항법·시간",
+  "alt-PNT": "GPS 대체 위치·항법·시간",
+  "Golden Dome": "미국 우주 미사일 방어 구상",
+  "GPS III": "3세대 GPS 위성",
+  "GPS III-F": "GPS III 후속 위성",
+  "FEI-NY": "FEI 뉴욕 사업부(위성·국방 시간·주파수)",
+  "FEI-Zyfer": "FEI 캘리포니아 사업부(GPS 시간·보안 통신)",
+  "FEI-Elcom": "FEI 뉴저지 RF 모듈 사업(2026 생산 정리)",
+  "US5G": "Zyfer 통신망 동기화 제품",
+  "THAAD": "종말 고고도 지역 방어 체계",
+  "Patriot": "패트리엇 방공 미사일 체계",
+  "Temporis": "정밀 시간 측정 잡음 제거 기술 회사(지분 25%)",
+  "POC": "진행률 기준 매출 인식",
+  "POT": "소유권 이전 시점 매출 인식",
+  "DOW": "미 전쟁부(옛 국방부)",
+  "CR": "임시 예산 결의",
+  "NDAA": "국방수권법",
+  "RPO": "잔여 이행 의무",
+  "B/B": "수주 ÷ 매출 비율",
+  "EW": "전자전",
+  "C4ISR": "지휘·통제·통신·컴퓨터·정보·감시·정찰",
+  "LEO": "저궤도",
+  "OCXO": "항온 수정 발진기",
+  "EEE": "전기·전자·전기기계 부품",
+  "ARL": "미 육군 연구소",
+  "QED-C": "양자 경제 개발 컨소시엄",
+  "SBC": "주식 보상 비용",
+  "CAPEX": "설비 투자",
+  "FCF": "잉여현금흐름",
+  "PSU": "성과 조건부 주식",
+  "RSU": "양도 제한 조건부 주식",
+  "PPI": "생산자물가지수",
+  "HS": "국제 품목 분류 코드",
+  "LD": "미 하원 로비 공시",
+  "MOU": "양해각서",
+  "KPI": "핵심 성과 지표",
+  "OPEX": "운영비",
+  "RF": "무선 주파수",
+  "GPS": "위성 항법 시스템",
+  "NASA": "미 항공우주국",
+  "IC": "집적회로"
+ },
+ "names": [
+  "Frequency Electronics",
+  "FEI",
+  "FEIM",
+  "Lockheed Martin",
+  "Lockheed",
+  "L3Harris",
+  "Boeing",
+  "Northrop Grumman",
+  "Microchip",
+  "Mercury Systems",
+  "MRCY",
+  "Kratos",
+  "KTOS",
+  "Ducommun",
+  "DCO",
+  "Astronics",
+  "ATRO",
+  "Innovative Aerosystems",
+  "ISSC",
+  "Curtiss-Wright",
+  "CW",
+  "Craig-Hallum",
+  "Big Rock Research",
+  "Morgan Stanley",
+  "Edenbrook",
+  "Edenbrook Capital",
+  "FMR",
+  "BlackRock",
+  "UBS",
+  "Invesco",
+  "Leidos",
+  "Thomas McClelland",
+  "McClelland",
+  "Allen Kaplan",
+  "Kaplan",
+  "Steven Bernstein",
+  "Bernstein",
+  "Jonathan Brolin",
+  "Brolin",
+  "Lance W. Lord",
+  "Lance Lord",
+  "Corrigan & Ussery",
+  "Seeking Alpha",
+  "Quantral",
+  "ApeWisdom",
+  "Voyager",
+  "Temporis",
+  "JPMorgan",
+  "Zyfer",
+  "Elcom",
+  "Easyconomics",
+  "Fiscal.ai",
+  "NY",
+  "III"
+ ],
+ "unknown_hunt": [
+  {
+   "item": "분기 수주(B/B)",
+   "tried": [
+    "2Q FY27 10-Q(잔고만 공시)",
+    "2Q FY27 어닝콜(B/B 질문에 '나중에 답')",
+    "회사 보도자료(수주 건별 발표만)"
+   ],
+   "found": "없음 — 잔고 변화 + 매출로 추정"
+  },
+  {
+   "item": "고객별 매출 몫(Lockheed·L3Harris·Boeing)",
+   "tried": [
+    "FY2026 10-K(10% 초과만)",
+    "2Q FY27 10-Q(시장별 비중만)",
+    "어닝콜 두 건"
+   ],
+   "found": "없음 — 금액 미공시"
+  },
+  {
+   "item": "개별 프로그램 금액(보안 통신 1,000대·Patriot·THAAD·Golden Dome)",
+   "tried": [
+    "1Q·2Q FY27 어닝콜",
+    "회사 보도자료(2026-07~12)",
+    "10-Q"
+   ],
+   "found": "없음 — 금액 비공개"
+  },
+  {
+   "item": "구매 약정·계약상 의무",
+   "tried": [
+    "FY2026 10-K(소규모 보고 회사 — 표 생략)",
+    "2Q FY27 10-Q 유동성 절",
+    "신용 약정(2026-06-12) 설명"
+   ],
+   "found": "없음 — 공시 없음"
+  },
+  {
+   "item": "우주 인증 부품 공급사·리드타임",
+   "tried": [
+    "FY2026 10-K 공급 항목",
+    "어닝콜 두 건",
+    "회사 보도자료"
+   ],
+   "found": "없음 — 공급사 미공시"
+  },
+  {
+   "item": "시설별 생산능력",
+   "tried": [
+    "FY2026 10-K Item 2",
+    "2Q 콜($150M 현 시설 가능)",
+    "1Q 콜(캐파 확장 계획)"
+   ],
+   "found": "없음 — 회사 전체 매출 기준만"
+  },
+  {
+   "item": "국방 세출 하원·상원 단계",
+   "tried": [
+    "2Q 어닝콜(중간선거 뒤 논쟁만)",
+    "레이더 수집함 21일",
+    "데이터 허브 midterm(정책 가설)"
+   ],
+   "found": "없음 — 단계 확인 자료 없음"
+  },
+  {
+   "item": "경영진 네트워크(사업·동문)",
+   "tried": [
+    "위임장(2026-08-28)",
+    "CFO 선임 8-K",
+    "로비 공시(Quantral 경유)"
+   ],
+   "found": "없음 — CFO 학력 외 공개 연결 없음"
+  },
+  {
+   "item": "커뮤니티 반응",
+   "tried": [
+    "Quantral 신호·월간 요약",
+    "공개 텔레그램 채널",
+    "ApeWisdom"
+   ],
+   "found": "없음 — 언급 적음"
+  },
+  {
+   "item": "배수 사다리 3배 경로",
+   "tried": [
+    "FY2029 회사 목표",
+    "컨센서스 FY2027~29",
+    "어닝콜 두 건"
+   ],
+   "found": "없음 — 3배 이상을 받치는 1차 숫자 없음"
+  },
+  {
+   "item": "2026-07-17 하루 +17.4%(10-K·S-3 제출일) 원인",
+   "tried": [
+    "SEC 제출 목록(해당일 전후 8-K)",
+    "Fiscal.ai 뉴스(7~12월)",
+    "Quantral 신호·레이더 수집함 21일"
+   ],
+   "found": "없음 — 1차 원인 자료 없음"
+  },
+  {
+   "item": "2026-07-21 하루 +19.7% 원인",
+   "tried": [
+    "SEC 제출 목록(해당일 전후 8-K)",
+    "Fiscal.ai 뉴스(7~12월)",
+    "Quantral 신호·레이더 수집함 21일"
+   ],
+   "found": "없음 — 1차 원인 자료 없음"
+  },
+  {
+   "item": "2026-08-04 하루 +16.7% 원인",
+   "tried": [
+    "SEC 제출 목록(해당일 전후 8-K)",
+    "Fiscal.ai 뉴스(7~12월)",
+    "Quantral 신호·레이더 수집함 21일"
+   ],
+   "found": "없음 — 1차 원인 자료 없음"
+  },
+  {
+   "item": "2026-08-19 하루 −11.2% 원인",
+   "tried": [
+    "SEC 제출 목록(해당일 전후 8-K)",
+    "Fiscal.ai 뉴스(7~12월)",
+    "Quantral 신호·레이더 수집함 21일"
+   ],
+   "found": "없음 — 1차 원인 자료 없음"
+  },
+  {
+   "item": "2026-10-07 하루 −9.2% 원인",
+   "tried": [
+    "SEC 제출 목록(해당일 전후 8-K)",
+    "Fiscal.ai 뉴스(7~12월)",
+    "Quantral 신호·레이더 수집함 21일"
+   ],
+   "found": "없음 — 1차 원인 자료 없음"
+  },
+  {
+   "item": "2026-11-05 하루 −11.8%(중간선거 주간) 원인",
+   "tried": [
+    "SEC 제출 목록(해당일 전후 8-K)",
+    "Fiscal.ai 뉴스(7~12월)",
+    "Quantral 신호·레이더 수집함 21일"
+   ],
+   "found": "없음 — 1차 원인 자료 없음"
+  },
+  {
+   "item": "2026-11-20 하루 −10.0% 원인",
+   "tried": [
+    "SEC 제출 목록(해당일 전후 8-K)",
+    "Fiscal.ai 뉴스(7~12월)",
+    "Quantral 신호·레이더 수집함 21일"
+   ],
+   "found": "없음 — 1차 원인 자료 없음"
+  },
+  {
+   "item": "반복 매출 설치 기반",
+   "tried": [
+    "FY2026 10-K 매출 인식 주석",
+    "2Q FY27 10-Q(POC·POT 구분만)",
+    "어닝콜 두 건"
+   ],
+   "found": "없음 — 설치 기반 공시 없음"
+  },
+  {
+   "item": "로비 지출과 매출 연결",
+   "tried": [
+    "로비 공시(Quantral 경유 LDA)",
+    "Easyconomics 하원 LD 집계(유니버스 밖)",
+    "위임장"
+   ],
+   "found": "없음 — 인과를 보일 자료 없음"
+  },
+  {
+   "item": "확산형 위성 단가·이익률",
+   "tried": [
+    "$19M·$11M 수주 보도자료",
+    "2Q 어닝콜",
+    "10-Q 세그먼트 표"
+   ],
+   "found": "없음 — 단가·건별 이익률 미공시"
+  },
+  {
+   "item": "FY2027 국방수권법(NDAA)·Golden Dome 의회 동의 단계",
+   "tried": [
+    "2Q 어닝콜",
+    "데이터 허브 midterm",
+    "레이더 수집함 21일"
+   ],
+   "found": "없음 — 회사 언급·단계 확인 자료 없음"
+  },
+  {
+   "item": "레딧 '몰빵' 글의 근거",
+   "tried": [
+    "Quantral 신호 원문 요약",
+    "ApeWisdom",
+    "공개 텔레그램 채널"
+   ],
+   "found": "없음 — 근거 숫자 없는 글"
+  }
+ ],
+ "sources": [
+  "2Q FY27 10-Q(2026-12-15) https://www.sec.gov/Archives/edgar/data/39020/000118518526006053/feim10q103126.htm",
+  "2Q FY27 실적 8-K(2026-12-09) https://www.sec.gov/Archives/edgar/data/39020/000118518526005898/",
+  "FY2026 10-K(2026-07-17) https://www.sec.gov/Archives/edgar/data/39020/000118518526002997/feim10k043026.htm",
+  "3Q FY26 10-Q(2026-03-17) https://www.sec.gov/Archives/edgar/data/39020/000118518526000893/feim10q013126.htm",
+  "위임장 DEF 14A(2026-08-28) https://www.sec.gov/Archives/edgar/data/39020/000118518526003746/feimdef14a082526.htm",
+  "CFO 교체 8-K(2026-10-21) https://www.sec.gov/Archives/edgar/data/39020/000118518526004889/feim8k102126.htm",
+  "2Q FY27 어닝콜 전문(2026-12-09)",
+  "1Q FY27 어닝콜 전문(2026-09-10)",
+  "회사 보도자료 — $19M 수주(2026-12-16) https://www.globenewswire.com/news-release/2026/12/16/3423156/7746/en/frequency-electronics-announces-approximately-19-million-award-supporting-next-generation-space-architectures.html",
+  "회사 보도자료 — 달 임무 $8M(2026-07-27) https://www.globenewswire.com/news-release/2026/07/27/3333404/7746/en/Frequency-Electronics-Inc-Announces-Space-Mission-Contract-Award-Valued-at-Approximately-8-million.html",
+  "회사 보도자료 — 공모 가격(2026-07-29) https://www.globenewswire.com/news-release/2026/07/29/3334929/7746/en/frequency-electronics-announces-pricing-of-public-offering.html",
+  "회사 보도자료 — FY2026 실적(2026-07-15) https://www.globenewswire.com/news-release/2026/07/15/3328093/7746/en/frequency-electronics-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results.html",
+  "회사 보도자료 — $18M 수주(2026-07-23)·$12M 수주(2026-10-28)·CFO 교체(2026-10-21)",
+  "Form 4(SEC) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000039020&type=4",
+  "로비 공시 3Q26 https://lda.gov/filings/public/filing/b90f84ce-20aa-440e-972f-5554d0c47a44/print/"
+ ],
+ "scenario_probs": {
+  "bear": 0.4,
+  "base": 0.3,
+  "bull": 0.3
+ },
+ "scenario_probs_why": "애널리스트 2명의 추정 범위(FY2028 매출 $100~140M)가 넓어 계산 분포가 지나치게 퍼졌다(σ 55%). 자금 확보 잔고 $123M 중 12개월 인식분 약 $82M이 다음 해 매출 하단을 받쳐 기본 +10%p, 약세·강세 각 −5%p로 조정"
+}
