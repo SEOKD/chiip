@@ -1,0 +1,106 @@
+auto: true
+id: us-pl
+name: Planet Labs
+ticker: PL
+unit: B$
+unit_usd: 1000000000.0
+industry: software
+region_mix:
+  US: 0.35
+  EU: 0.38
+  JP: 0.22
+  ROW: 0.05
+tax: 0.21
+horizon: 10
+as_of: '2026-12-17'
+market:
+  date: '2026-12-17'
+  price: 11.8
+  shares: 0.402057
+  net_debt: -0.287188
+  source: 가격 = 2026-12-16 종가(TradingView 일봉). 주식 수 = 3Q FY27 10-Q 표지 Class A 343,610,113주
+    + Class B 23,493,796주(2026-12-07). 현금 = 현금 $224.2M + 단기투자 $560.4M(제한 현금 $11.6M
+    제외). 차입 = 2030 전환사채 장부가 $448.9M + 운용리스 부채 $48.5M(2026-10-31 재무상태표) https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm
+rev0: 0.4325
+ic0: 0.273683
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.3064
+      end: 0.03
+      decay: 0.756
+    margin:
+      m0: -0.1893
+      target: -0.1214
+      year_target: 3
+      lr: 0.0786
+      lam: 0.35
+      anchors:
+      - -0.15
+      - -0.1214
+    s2c: 1.477
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.4913
+      end: 0.034999999999999996
+      decay: 0.806
+    margin:
+      m0: -0.1893
+      target: -0.0874
+      year_target: 3
+      lr: 0.0786
+      lam: 0.25
+      anchors:
+      - -0.15
+      - -0.1214
+    s2c: 1.699
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.1445
+      end: 0.024999999999999998
+      decay: 0.656
+    margin:
+      m0: -0.1893
+      target: -0.1553
+      year_target: 3
+      lr: 0.0786
+      lam: 0.5
+      anchors:
+      - -0.15
+      - -0.1214
+    s2c: 1.255
+mc:
+  sigma_growth: 0.0867
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.43, 0.435] (3Q FY27 실적 8-K(2026-12-10): FY2027(2027-01 결산)
+    매출 $430~435M(직전 $430~441M), 조정 EBITDA $23~28M(직전 $3~10M), 비GAAP 매출총이익률 59~60%,
+    CAPEX $100~115M. 조정 EBIT 이익률 −3.9% = 조정 EBIT −$17.2M ÷ 매출 $437.6M(컨센서스, 계산) https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm)'
+  growth: 컨센서스 1년차 30.6%, 2년차 23.9%
+  margin: 1~2년차 컨센서스 -15.0%, -12.1% 고정 → 목표 -12%(3년차) → 장기 수렴 8%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.477
+  range: 컨센서스 최저·최고 추정(FY2028) → 1년차 성장 14.5%~49.1%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.25, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +22.5% 아래·강세 +39.9% 위 확률. 내부 관점(컨센서스 +30.6%, σ 25.3%: 범위 34.7% ÷ d2(4) ×
+    1.5) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: '완전 희석 = 기본 0.367103909(2026-12-07) + 옵션·RSU·워런트·전환 0.0350 — 10-Q 주당순손실
+    주석의 반희석 제외 잠재 주식(2026-10-31): 옵션 13,204,299 · RSU · 전환사채 판정: 0.50% 2030 전환사채 외가격(전환가
+    11.95 > 가격 11.8) — 차입'
+notes:
+- 자동 생성(build_drivers) 2026-12-17 — 데이터 묶음 2026-12-17
+- '어닝콜 위험: 위성 서비스 마일스톤 시점에 따른 분기 매출·FCF 변동'
+- '어닝콜 위험: 고객 집중 — 3Q 매출 17%·10% 두 고객'
+- '어닝콜 위험: RPO 감소(1월 대비 −16%) — 신규 계약이 인식 속도를 못 따라감'
+evidence:
+- Planet 3Q FY27 실적 8-K EX-99.1(2026-12-10) https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm
+- Planet 3Q FY27 10-Q(2026-12-10) https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm
+- Planet 2Q FY27 실적 8-K EX-99.1(2026-09-03) https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm
+- Planet FY2026 10-K(2026-03-23) https://www.sec.gov/Archives/edgar/data/1836833/000119312526119957/pl-20260131.htm
+- Planet 위임장 DEF 14A(2026-05-27) https://www.sec.gov/Archives/edgar/data/1836833/000119312526241945/pl-20260527.htm
+- 3Q FY27 어닝콜(2026-12-10)
+- Morgan Stanley 우주 발사 모델 업종 자료(2026-12-10) — 라이선스 자료 요지 포함, 외부 공유 금지
