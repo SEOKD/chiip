@@ -1,0 +1,109 @@
+auto: true
+id: us-nrgv
+name: Energy Vault
+ticker: NRGV
+unit: B$
+unit_usd: 1000000000.0
+industry: electrical_equipment
+region_mix:
+  US: 0.86
+  EU: 0.14
+tax: 0.21
+horizon: 10
+as_of: '2026-12-17'
+market:
+  date: '2026-12-17'
+  price: 2.87
+  shares: 0.225706
+  net_debt: 0.1444
+  source: 가격 = 2026-12-16 종가(TradingView 일봉). 주식 수 = 3Q 10-Q 표지 184,430,566주(2026-11-05).
+    현금 $180.5M(제한 현금 $55.7M 별도 — 차입 담보·보증), 차입 장부가 $280.5M(유동 $69.8M + 장기 $210.7M)
+    + 리스 $1.9M. 고객 선수금 몫 = 계약부채 $245.5M − 공급사 선급금 $203.0M = $42.5M(계산, 4Q 납품용 선수금이라
+    영업 현금이 아니다) https://www.sec.gov/Archives/edgar/data/1828536/000182853626000119/nrgv-20260930.htm
+rev0: 0.3
+ic0: 0.1604
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 1.1667
+      end: 0.035
+      decay: 0.3
+    margin:
+      m0: -0.243
+      target: -0.038
+      year_target: 3
+      lr: 0.0953
+      lam: 0.35
+      anchors:
+      - -0.085
+      - -0.038
+    s2c: 1.282
+  bull:
+    prob: 0.25
+    growth:
+      start: 1.3333
+      end: 0.04
+      decay: 0.35
+    margin:
+      m0: -0.243
+      target: 0.042
+      year_target: 3
+      lr: 0.0953
+      lam: 0.25
+      anchors:
+      - -0.085
+      - -0.038
+    s2c: 1.474
+  bear:
+    prob: 0.5
+    growth:
+      start: 1.0
+      end: 0.030000000000000002
+      decay: 0.3
+    margin:
+      m0: -0.243
+      target: -0.118
+      year_target: 3
+      lr: 0.0953
+      lam: 0.5
+      anchors:
+      - -0.085
+      - -0.038
+    s2c: 1.09
+mc:
+  sigma_growth: 0.0833
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.29, 0.31] (3Q26 실적 8-K(2026-11-10): FY2026 매출 $290~310M(상단
+    절반으로 좁힘)·GAAP 매출총이익률 20~22%·연말 현금 $170~200M, FY2027 첫 전망 매출 $600~700M·조정 EBITDA
+    $40~50M. FY2026 조정 EBITDA는 가이던스 없음 — 이익률 −12%는 컨센서스 EBITDA −$27M − 감가상각 약 $9M을
+    매출로 나눈 계산 https://www.sec.gov/Archives/edgar/data/1828536/000182853626000116/ex991_evpressreleasex2026q.htm)'
+  growth: 컨센서스 1년차 116.7%, 2년차 26.2%
+  margin: 1~2년차 컨센서스 -8.5%, -3.8% 고정 → 목표 -4%(3년차) → 장기 수렴 10%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.282
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 100.0%~133.3%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.25, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +108.3% 아래·강세 +125.0% 위 확률. 내부 관점(컨센서스 +116.7%, σ 19.7%: 범위 33.3% ÷ d2(6)
+    × 1.5) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: '완전 희석 = 기본 0.184430566(2026-11-05) + 옵션·RSU·워런트·전환 0.0413 — 3Q 10-Q 반희석
+    증권 88,689천 주(2026-09-30): 워런트 13,739·옵션 8,426·RS · 전환사채 판정: 선순위 전환사채 외가격(전환가 5.18
+    > 가격 2.87) — 차입 · 전환 사채권(Debentures) 외가격(전환가 3.85 > 가격 2.87) — 차입'
+notes:
+- 자동 생성(build_drivers) 2026-12-17 — 데이터 묶음 2026-12-17
+- '어닝콜 위험: 4Q 한 분기에 연 매출 75~80% 집중'
+- '어닝콜 위험: 3Q 상위 고객 3곳 72%(35·25·12%)'
+- '어닝콜 위험: 보유 자산 건설 자금(프로젝트 금융·세액공제 양도) 조건 미이행'
+evidence:
+- Energy Vault 3Q26 실적 8-K EX-99.1(2026-11-10) https://www.sec.gov/Archives/edgar/data/1828536/000182853626000116/ex991_evpressreleasex2026q.htm
+- 3Q26 10-Q(2026-11-16) https://www.sec.gov/Archives/edgar/data/1828536/000182853626000119/nrgv-20260930.htm
+- FY2025 10-K(2026-03-18) https://www.sec.gov/Archives/edgar/data/1828536/000182853626000022/nrgv-20251231.htm
+- Sosa 프로젝트 금융 8-K(2026-11-20) https://www.sec.gov/Archives/edgar/data/1828536/000182853626000123/nrgv-20261116.htm
+- 이사회·감사위원 변경 8-K(2026-12-03) https://www.sec.gov/Archives/edgar/data/1828536/000182853626000128/nrgv-20261201.htm
+- Stoney Creek 계통 연결 승인 보도자료(2026-12-09) https://investors.energyvault.com/news/news-details/2026/Energy-Vault-Secures-Australian-Grid-Approval-for-1-GWh-Stoney-Creek-BESS-Advances-Construction-for-Flagship-Australian-Build-Own--Operate-Asset/default.aspx
+- 3Q26 어닝콜(2026-11-10) · 2Q26 어닝콜(2026-08-11)
+- Form 4(SEC) https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001828536&type=4
+- 노션 IB 자료 요지(GS ERCOT 데이터센터 연결 감사 2026-12-11 · GS Techtronic 2026-12-14, 라이선스 자료
+  요지 포함 — 외부 공유 금지)
