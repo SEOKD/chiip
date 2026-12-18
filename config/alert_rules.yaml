@@ -52,6 +52,9 @@ headline_alpha:   # 본문을 못 읽은 건도 헤드라인만으로 알파 요
   min_move: 0.5
 caps:
   daily_model_calls: 200
+  # 판정 몫 — 부가 호출(제목 번역·헤드라인 알파·대기열 풀이·IPO)은 상한의 이 비율까지만 쓴다. 판정·빠른 길·P0 심층은 끝까지(2026-12-18 점검:
+  # 12/17·12/18 새벽에 상한이 차서 06시 이후 실시간 판정이 멈췄다 — PANW 인수 보도자료가 자정 초기화 뒤에야 알림)
+  optional_share: 0.5
   daily_p0_deep_analysis: 10
   overflow_to: brief
 

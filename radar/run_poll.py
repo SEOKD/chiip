@@ -339,7 +339,7 @@ def headline_alpha(items, judge=None, rows=None):
             if not run_triage.claude_exe() or run_triage.calls_today() >= cap:
                 return {}
             (common.STATE / "headline_batch.json").write_text(json.dumps(batch, ensure_ascii=False, indent=1), encoding="utf-8")
-            out = run_triage.run_claude(HEADLINE_PROMPT, "haiku", HEADLINE_SCHEMA, timeout=120)
+            out = run_triage.run_claude(HEADLINE_PROMPT, "haiku", HEADLINE_SCHEMA, timeout=120, optional=True, kind="headline")
             res = (out.get("structured_output") or {}).get("results", [])
     except Exception as exc:
         common.record_health("headline-alpha", False, f"{type(exc).__name__}: {exc}"[:200])

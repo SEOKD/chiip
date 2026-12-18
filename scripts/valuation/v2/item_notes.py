@@ -85,7 +85,7 @@ def model_call(prompt):
     import run_triage
     if not run_triage.claude_exe():
         return None
-    out = run_triage.run_claude(prompt, "haiku", SCHEMA, timeout=180)
+    out = run_triage.run_claude(prompt, "haiku", SCHEMA, timeout=180, optional=True, kind="item_notes")
     res = out.get("structured_output") or out.get("result")
     if isinstance(res, str):
         try:

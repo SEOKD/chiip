@@ -212,3 +212,4 @@
 - 2026-12-17 Non-AI 밸류체인 팔로업 — 9개 매체 뉴스 질의에 감시 테마·방위·소비재 185곳 추가, Pulse 섹터 사건 어휘 20개 섹터 추가(상한 4 → 6), 마스터 지시 "Non-AI 밸류체인도 잘 팔로업하라".
 - 2026-12-18 Pulse 속보 판단 12시간 지연 해소(마스터 승인 "적용하라") — 입력(pulse.run 보낸 사건 장부)과 출력(pulse_feed.dedupe) 모두 속보 판단 원본은 이전 Pulse와만 대조. 알림 자신과의 주소 겹침으로 HOURS=12 동안 빠지던 문제. 시험 2건(test_story_ledger).
 - 2026-12-18 Consumer Trends 지표 발표 즉시 대시보드 갱신에 PCE 추가(마스터 지시) — price_release.SERIES PCEPI, consumer_trends.yaml PCE 물가·근원·명목 지출, 발표 메시지 PCE·소매 줄, consumer_dash since 버그, docs/tasks/chiip-consumer-board.md '지표 발표 즉시 갱신' 절. 시험 3건.
+- 2026-12-18 보도자료 즉시 파악 점검(마스터 지시, PANW Clutch Security 인수) — 일일 모델 상한(200)이 매일 새벽에 차 06시 이후 실시간 판정이 멈춰 있었다(P2·P3 판정 건까지 제목 번역 모델 호출 172회). 보낼 등급만 글 작성, 부가 호출 몫 caps.optional_share 0.5, 호출 종류별 집계, 판정 대상 오늘·어제 폴더만(판정 기록 3만 상한 넘침), 알파 대기열 사건 가산에 이벤트 재산정·M&A(프레스만은 절반). PANW 알파 재산정 3.25 유지.

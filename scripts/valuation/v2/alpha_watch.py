@@ -181,7 +181,7 @@ def load_queue():
     return json.loads(QUEUE.read_text(encoding="utf-8")) if QUEUE.exists() else []
 
 
-EVENT_RE = re.compile(r"실적|공시|가이던스|上方修正|下方修正|業績予想|決算|설비투자|수주|8-K")
+EVENT_RE = re.compile(r"실적|공시|가이던스|上方修正|下方修正|業績予想|決算|설비투자|수주|8-K|이벤트 재산정|M&A|인수|합병|매각|어닝")   # 이벤트 재산정(프레스/M&A 등)도 사건 — 빠져서 PANW 인수 발표가 41번째로 밀렸다(2026-12-18 마스터 지시 "M&A 같은 이벤트들은 보고 알파 점수를 재산정하라")
 
 
 REF_KEYS = ("item_id", "url", "link", "title", "source_id", "doc_type", "published_at", "saved_at", "impact", "entities_matched", "ticker", "sec_items", "language")
@@ -217,15 +217,27 @@ def enqueue(eid, name, reason, kind, refs=None):
     return True
 
 
+def event_weight(reason):
+    """사건 가산 비중 — 어닝·M&A는 전부, MOU·수주는 3/4, 일반 보도자료(프레스)만이면 절반(제품 소개·행사 글이 M&A를 앞지르지 않게, 2026-12-18)"""
+    r = str(reason or "")
+    if re.search(r"M&A|어닝|실적|가이던스|인수|합병|매각|上方修正|下方修正|業績予想|決算|8-K|공시", r):
+        return 1.0
+    if "이벤트 재산정(프레스/MOU)" in r:
+        return 0.75
+    if "이벤트 재산정(프레스)" in r:
+        return 0.5
+    return 1.0
+
+
 def priority(x, alpha, now, c=None):
     """대기열 우선순위(높을수록 먼저) — 먼저 온 순이면 적체 때 새 사건 종목이 열흘 넘게 밀린다(2026-11-08: 50건 적체, 닛토보 최고익 상향·증설 공시가 3일째 대기).
     알파 점수 + 최근 사건 가산(event_bonus, event_days일에 걸쳐 0으로) + 대기 일수 가산(age_per_day, 오래 묵은 것도 결국 나온다)"""
     q = (c or cfg()).get("queue") or {}
     s = float(alpha.get(x["id"]) or 0)
-    ev = x.get("event_at")
+    ev = x.get("event_at") or (x.get("added") if EVENT_RE.search(str(x.get("reason") or "")) else None)   # 옛 항목은 사건 시각 대신 들어온 시각
     if ev:
         days = (now - datetime.fromisoformat(ev)).total_seconds() / 86400
-        s += q.get("event_bonus", 2.0) * max(0.0, 1 - days / q.get("event_days", 5))
+        s += q.get("event_bonus", 2.0) * event_weight(x.get("reason")) * max(0.0, 1 - days / q.get("event_days", 5))
     s += q.get("age_per_day", 0.05) * (now - datetime.fromisoformat(x["added"])).total_seconds() / 86400
     s += q.get("spot_weight", 1.0) * float(x.get("spot") or 0)   # 주목 점수(radar/spotlight.py, 2026-12-01) — 알파가 없는 새 종목도 사건이 겹치면 앞으로
     return round(s, 2)

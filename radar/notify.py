@@ -657,7 +657,7 @@ def title_ko(title):
         out = run_triage.run_claude(
             "다음 기사·공시 제목을 자연스러운 한국어로 옮겨 title_ko에 쓴다. 끝의 ' - 매체'와 '：日経会社情報DIGITAL' 같은 출처 꼬리는 원문 그대로 둔다. "
             "회사명은 한국 언론 통용 표기(없으면 영문 공식명), 티커·종목코드·숫자·날짜는 그대로, 適時開示는 '적시공시'. 도구를 쓰지 않는다. 제목: " + t,
-            "haiku", TITLE_KO_SCHEMA, timeout=90)
+            "haiku", TITLE_KO_SCHEMA, timeout=90, optional=True, kind="title_ko")
         ko = ((out.get("structured_output") or {}).get("title_ko") or "").strip() or None
     except Exception:
         return None

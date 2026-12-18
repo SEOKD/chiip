@@ -260,7 +260,7 @@ def detail_message(co, detail, caller=None):
         import run_triage
         if not run_triage.claude_exe():
             return None
-        out = run_triage.run_claude(prompt, "sonnet", timeout=300)
+        out = run_triage.run_claude(prompt, "sonnet", timeout=300, optional=True, kind="ipo")
         return str(out.get("result") or "").replace("**", "").strip() or None   # 텔레그램은 일반 글 — ** 가 그대로 보인다(2026-11-12)
     except Exception as exc:
         common.record_health(SOURCE_ID, False, f"상세 풀이: {type(exc).__name__}: {exc}"[:200])

@@ -53,7 +53,10 @@ STALE_H = 6   # 판정은 수집 직후 돈다 — 6시간 넘은 항목은 Puls
 def pending_items():
     done = set(common.load_state("triaged", {"ids": []})["ids"])
     out = []
-    for f in sorted(common.INBOX.glob("[0-9]" * 8 + "/*.json")):   # 날짜 폴더의 항목만 — 하위 자료 폴더(jp_qa·notion_files·ir_audio 등)의 JSON에서 KeyError로 판정 전체가 멈췄다(2026-10-31~11-10)
+    # 오늘·어제 폴더만 — 6시간(STALE_H) 넘은 항목은 어차피 판정 없이 닫는다. 14일 보관 inbox(3.4만 건)가 판정 기록 상한(3만 id)을
+    # 넘자 밀려난 옛 id 수천 건이 매 회차 '미판정'으로 되살아나 다시 닫히며 판정이 느려졌다(2026-12-18 점검)
+    keep = {(common.now_kst() - timedelta(days=d)).strftime("%Y%m%d") for d in (0, 1)}
+    for f in sorted(p for p in common.INBOX.glob("[0-9]" * 8 + "/*.json") if p.parent.name in keep):   # 날짜 폴더의 항목만 — 하위 자료 폴더(jp_qa·notion_files·ir_audio 등)의 JSON에서 KeyError로 판정 전체가 멈췄다(2026-10-31~11-10)
         try:
             it = json.loads(f.read_text(encoding="utf-8"))
         except (OSError, ValueError):
@@ -77,19 +80,34 @@ def to_brief(item, level, note=""):
                             "at": common.iso(common.now_kst())}, ensure_ascii=False) + "\n")
 
 
-def calls_today(add=0):
+def calls_today(add=0, kind=None):
     s = common.load_state("model_calls")
     day = common.now_kst().strftime("%Y-%m-%d")
     s[day] = s.get(day, 0) + add
-    common.save_state("model_calls", {day: s[day]})
+    out = {day: s[day]}
+    kinds = s.get("kinds") if s.get("kinds_day") == day else {}   # 호출 종류별(누가 상한을 쓰나 — 2026-12-18 점검)
+    if add and kind:
+        kinds[kind] = kinds.get(kind, 0) + add
+    if kinds:
+        out.update(kinds=kinds, kinds_day=day)
+    common.save_state("model_calls", out)
     return s[day]
+
+
+def optional_blocked():
+    """부가 호출(번역·헤드라인·풀이·IPO)을 멈출 때인가 — 판정 몫을 남긴다(config/alert_rules.yaml caps.optional_share)"""
+    caps = (common.load_yaml("config/alert_rules.yaml") or {}).get("caps", {})
+    return calls_today() >= caps.get("daily_model_calls", 200) * float(caps.get("optional_share", 0.5))
 
 
 def claude_exe():
     return shutil.which("claude")
 
 
-def run_claude(prompt, model, schema=None, timeout=900):
+def run_claude(prompt, model, schema=None, timeout=900, optional=False, kind=None):
+    """optional=True: 부가 호출 — 판정 몫(caps.optional_share)을 넘으면 띄우지 않고 RuntimeError"""
+    if optional and optional_blocked():
+        raise RuntimeError("부가 모델 호출 몫 소진 — 판정 몫 보존")
     import model_budget   # 사용 한도 대기 중이면 띄우지 않는다 — Hold(RuntimeError)를 던진다(2026-11-24 점검 D1)
     model_budget.guard()
     cmd = [claude_exe(), "-p", prompt, "--model", model, "--output-format", "json",
@@ -101,7 +119,7 @@ def run_claude(prompt, model, schema=None, timeout=900):
     flags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
     proc = subprocess.run(cmd, cwd=common.ROOT, capture_output=True, text=True, encoding="utf-8",
                           stdin=subprocess.DEVNULL, timeout=timeout, creationflags=flags, env=common.claude_env())
-    calls_today(1)
+    calls_today(1, kind or ("optional" if optional else prompt.split()[0][:30]))
     out = json.loads(proc.stdout) if proc.stdout.strip().startswith("{") else {}
     if proc.returncode != 0 or out.get("is_error"):
         model_budget.check_failure(str(out.get("result", proc.stderr)), "run_claude")   # 한도 문구면 Hold
@@ -212,7 +230,9 @@ def main(argv=None):
                 notify.remember_profile(it.get("entities_matched"), r["profile"])
             if r.get("title_ko"):
                 it["title_ko"] = r["title_ko"]   # 한국어 제목(마스터 지시 2026-11-29)
-            msg = notify.format_item(lvl, it, r.get("what"), r.get("impact"), card, r.get("biz"), r.get("points"), r.get("profile"), r.get("synergy"))
+            # 보낼 등급만 글을 만든다 — format_item이 외국어 제목마다 번역 모델을 부른다(title_ko). P2·P3까지 만들다
+            # 2026-12-18 하루 172회 번역 호출로 일일 모델 상한(200)이 새벽 6시에 차서 그 뒤 판정·실시간 알림이 멈췄다
+            msg = notify.format_item(lvl, it, r.get("what"), r.get("impact"), card, r.get("biz"), r.get("points"), r.get("profile"), r.get("synergy")) if lvl in ("P0", "P1") else None
             ok, why = notify.telegram_allowed(it)
             if ok and lvl in ("P0", "P1"):   # 재색인된 옛 기사(마스터 지적 2026-11-29)
                 import freshness
