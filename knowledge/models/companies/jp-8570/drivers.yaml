@@ -1,0 +1,108 @@
+auto: true
+id: jp-8570
+name: 이온파이낸셜서비스
+ticker: '8570'
+unit: BJPY
+unit_usd: 6100000.0
+industry: consumer_finance
+region_mix:
+  JP: 0.58
+  ASIA: 0.42
+tax: 0.33
+horizon: 10
+as_of: '2026-12-18'
+market:
+  date: '2026-12-18'
+  price: 1343.5
+  shares: 0.215889
+  net_debt: 150.007
+  source: 가격 = 12/18 종가 ¥1,343.5(TradingView 일봉·Easyconomics 개요 대조). 주식 = 발행 216,010,128
+    − 자기주식 120,917(2Q 결산단신, 8/31). 현금 = 현금·예금 ¥413.0B, 차입 = 단기차입 157.4 + 1년 내 장기차입
+    251.1 + 1년 내 사채 64.0 + CP 7.9 + 사채 328.9 + 장기차입 609.1 = ¥1,418.5B(리스 ¥33.5B 제외
+    — 개요 원자료와 같은 기준). 대출 회사라 예금(¥5,435.9B)·차입·현금은 영업 자산·부채다 — 순차입 자리에 비지배 지분 장부가 ¥150.0B만
+    남도록 고객 예치금 칸에 −(차입 − 현금) + 비지배 지분 = -855.492을 둔다(홍콩·태국·말레이시아 상장 자회사 지분 43~45%·38.5%가
+    외부 주주 몫, 연결 순이익의 43%가 비지배 몫)
+rev0: 600.0
+ic0: 606.683
+scenarios:
+  base:
+    prob: 0.1
+    growth:
+      start: 0.0553
+      end: 0.02
+      decay: 0.7
+    margin:
+      m0: 0.075
+      target: 0.105
+      year_target: 6
+      lr: 0.1
+      lam: 0.3
+      anchors:
+      - 0.0946
+    s2c: 1.0
+  bull:
+    prob: 0.45
+    growth:
+      start: 0.0775
+      end: 0.025
+      decay: 0.75
+    margin:
+      m0: 0.075
+      target: 0.125
+      year_target: 6
+      lr: 0.1
+      lam: 0.25
+      anchors:
+      - 0.0946
+    s2c: 1.15
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.0332
+      end: 0.015
+      decay: 0.6
+    margin:
+      m0: 0.075
+      target: 0.085
+      year_target: 6
+      lr: 0.1
+      lam: 0.5
+      anchors:
+      - 0.0946
+    s2c: 0.85
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [600.0, 600.0] (https://www.aeonfinancial.co.jp/-/media/AeonGroup/Aeonfinancial/Files/ir/library/tanshin/2026/tanshin261009.pdf)
+  growth: 컨센서스 1년차 5.5%
+  margin: 1년차 컨센서스 9.5% 고정 → 목표 10%(6년차, 덮어쓰기) → 장기 수렴 10%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.993 → 덮어쓰기 1.0
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.1, ''bull'': 0.45} — 다음 해 매출 성장 분포로 계산
+    — 약세 +4.4% 아래·강세 +6.6% 위 확률. 내부 관점(컨센서스 +5.5%, σ 6.4%: 추정 범위 없음 — 5% + 0.25 ×
+    |성장률|) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: 장기 영업이익률은 회사 FY2030 목표 12.8%를 그대로 쓰지 않는다 — 증권사 FY2/29 추정 10.4%(¥67.3B
+    ÷ ¥645.4B)와 FY2/25~26 실적 10.7~11.5%를 근거로 10.5%에서 6년차에 닿고 장기 10%로 둔다. 대출 회사는 영업수익
+    ¥1을 늘리려면 채권 잔고와 그에 맞는 자기자본이 필요해 매출 ÷ 투하자본 1.0(TTM ¥602.4B ÷ 순자산 ¥606.7B)을 쓴다
+  shares: 완전 희석 = 기본 0.215889211(2026-08-31) + 옵션·RSU·워런트·전환 0.0000 — 2Q 결산단신 — 기본
+    EPS ¥46.56 = 희석 EPS ¥46.56. 신주예약권 ¥7M뿐, 전환사채 없음
+notes:
+- 자동 생성(build_drivers) 2026-12-19 — 데이터 묶음 2026-12-18
+- '어닝콜 위험: 예금 금리 경쟁으로 이온은행 예금 ¥48.5B 감소(1H)'
+- '어닝콜 위험: AEON Pay 회원 증가가 연간 KPI(+1,800만 명)의 15%에 그침'
+- '어닝콜 위험: 캄보디아 대손 증가로 메콩권 영업이익 −18%'
+evidence:
+- '2Q FY2/27 결산단신(2026-10-09): https://www.aeonfinancial.co.jp/-/media/AeonGroup/Aeonfinancial/Files/ir/library/tanshin/2026/tanshin261009.pdf'
+- '2Q 결산보충자료(2026-10-09): https://www.aeonfinancial.co.jp/-/media/AeonGroup/Aeonfinancial/Files/ir/library/hojyo/2026/hojyo_261009_2Q.pdf'
+- '2Q 결산 설명회 자료(2026-10-09): https://www.aeonfinancial.co.jp/-/media/AeonGroup/Aeonfinancial/Files/ir/library/setsumei/2026/setsumei_261009v2.pdf'
+- '1Q FY2/27 결산단신(2026-07-09): https://www.aeonfinancial.co.jp/-/media/AeonGroup/Aeonfinancial/Files/ir/library/tanshin/2026/tanshin260709.pdf'
+- 'FY2/26 결산단신(2026-04-08): https://www.aeonfinancial.co.jp/-/media/AeonGroup/Aeonfinancial/Files/ir/library/tanshin/2025/tanshin260408.pdf'
+- '3Q FY2/26 결산단신(2026-01-08): https://www.aeonfinancial.co.jp/-/media/AeonGroup/Aeonfinancial/Files/ir/library/tanshin/2025/tanshin260108.pdf'
+- '주주 통신(중기 계획 요약, 2026-11-13): https://www.aeonfinancial.co.jp/-/media/AeonGroup/Aeonfinancial/Files/ir/library/enterprise/2027/261113.pdf'
+- 'IR 자료실: https://www.aeonfinancial.co.jp/ir/library/'
+- GS 2026-12-14 Aeon Financial Service Q2 Review(마스터 노션 IB Report, 라이선스 — 요지만)
+- '시세: TradingView TSE:8570 일봉 760개(12/19 조회) https://www.tradingview.com/symbols/TSE-8570/'
+- '동종: Easyconomics company_profile(jp, yfinance 경유) 12/18'
