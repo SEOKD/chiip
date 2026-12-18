@@ -1,0 +1,112 @@
+auto: true
+id: it-avio
+name: Avio
+ticker: AVIO
+unit: BEUR
+unit_usd: 1086290000.0
+industry: aerospace_defense
+region_mix:
+  EU: 0.9
+  US: 0.05
+  other: 0.05
+tax: 0.24
+horizon: 10
+as_of: '2026-12-18'
+market:
+  date: '2026-12-18'
+  price: 41.65
+  shares: 0.048937
+  net_debt: -0.6145
+  source: 가격 = TradingView MIL:AVIO 2026-12-17 종가 €41.65(12/18 장중 €41.75). 주식 수 48,937,234주
+    = 공개매수 대상 50,064,811주 − 자사주 1,127,577주(Iceye 공개매수 발표, 2026-11-17 — 9월 Advent 증자
+    €109.4M 반영 뒤). 순금융포지션(순현금) €614.5M(2026-09-30, 9M26 보도) — 차입은 리스 약 €10M(6/30 리스
+    3.3M + 6.4M)이고 현금은 순현금 + 차입으로 역산(계산). 계약부채(고객 선수금) €690M(6/30)이 현금보다 크지만 진행 중
+    계약의 재고·공급사 선급으로 돌아가는 운전자본이라 따로 빼지 않았다 — 9M에 선수금 공급사 지급으로 약 €80M 현금이 빠졌다(9M26 콜)
+rev0: 0.575
+ic0: 0.1765
+scenarios:
+  base:
+    prob: 0.45
+    growth:
+      start: 0.113
+      end: 0.03
+      decay: 0.9
+    margin:
+      m0: 0.0209
+      target: 0.0444
+      year_target: 3
+      lr: 0.0865
+      lam: 0.35
+      anchors:
+      - 0.0297
+      - 0.0444
+    s2c: 3.401
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.2435
+      end: 0.034999999999999996
+      decay: 0.9
+    margin:
+      m0: 0.0209
+      target: 0.0644
+      year_target: 3
+      lr: 0.0865
+      lam: 0.25
+      anchors:
+      - 0.0297
+      - 0.0444
+    s2c: 3.911
+  bear:
+    prob: 0.3
+    growth:
+      start: -0.0087
+      end: 0.024999999999999998
+      decay: 0.8
+    margin:
+      m0: 0.0209
+      target: 0.0244
+      year_target: 3
+      lr: 0.0865
+      lam: 0.5
+      anchors:
+      - 0.0297
+      - 0.0444
+    s2c: 2.891
+mc:
+  sigma_growth: 0.063
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [0.56, 0.59] (FY2025 실적 발표(2026-03-12)에서 낸 FY2026 가이던스를 9M26(2026-11-11)에
+    유지 — Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html)
+  growth: 컨센서스 1년차 11.3%, 2년차 12.5%
+  margin: 1~2년차 컨센서스 3.0%, 4.4% 고정 → 목표 4%(3년차) → 장기 수렴 9%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 3.401
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -0.9%~24.3%
+  probs: '근거 계산 {''bear'': 0.3, ''base'': 0.45, ''bull'': 0.25} — 다음 해 매출 성장 분포로 계산
+    — 약세 +5.2% 아래·강세 +17.8% 위 확률. 내부 관점(컨센서스 +11.3%, σ 7.8%: 추정 범위 없음 — 5% + 0.25
+    × |성장률|) 70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: 완전 희석 = 기본 0.048937234(2026-11-17) + 옵션·RSU·워런트·전환 0.0000 — 희석 EPS(1H26
+    €0.19)와 기본(€0.21) 차이는 성과 주식 계획 몫으로 보이나 수량을 이번 회차
+notes:
+- 자동 생성(build_drivers) 2026-12-18 — 데이터 묶음 2026-12-18
+- '어닝콜 위험: 미국 공장 증설 자금 미확보 — 저리 대출 결정 전'
+- '어닝콜 위험: 방산 생산 램프(14개 프로그램 병행)의 품질 위험'
+- '어닝콜 위험: 4분기 이익 집중 — 연간 이익 예측이 어렵다'
+evidence:
+- Avio 9M26 실적 콜 전문(2026-11-11) https://api.fiscal.ai/v1/company/ir-events/transcript/q3-2026?companyKey=XMIL_AVIO
+- Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html
+- Avio FY2025 실적 보도자료(2026-03-12) https://www.avio.com/press-release/fy-2025-results-record-high-order-backlog-and-revenues-growth-path-continue-2026
+- Iceye(Iris 2 S.p.A.) 공개매수 발표 보도(2026-11-17) https://thenextweb.com/news/finlands-iceye-bids-e2-05bn-for-italian-rocket-maker-avio
+- Leonardo 보도자료 — 이사회, Avio 지분 최대 29.9%까지 확대 승인(2026-12-10) https://www.leonardo.com/en/press-release
+- Reuters 보도 — 이탈리아 정부, Avio-Iceye 거래에 조건 부과 방침(2026-12-04) https://www.reuters.com
+- Leonardo 지분 확대·Iceye 입장 보도(Reuters, 2026-12-10·11) https://live.euronext.com/en/financial-news/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid
+- Avio 보도자료 — Vega C IRIDE NIMBUS SAR 6기 발사 12/23(2026-12-15) https://www.avio.com/press-release
+- Avio 보도자료 — OMS Industries와 신설 법인 계약(2026-12-16) https://www.avio.com/press-release
+- Avio 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.avio.com/investor-relations
+- TradingView MIL:AVIO 일봉(2026-12-18 조회) https://www.tradingview.com/symbols/MIL-AVIO/
+- 공개 시세 개요(yfinance, 2026-12-18) https://www.avio.com/investor-relations
+- '보강 적용: D-20261216-01, R-20261126-01, X-20261121-01, R-20261107-01, R-20261103-01,
+  R-20261031-01(SEC 해당 없음 — 회사 보도·콜로 대신), R-20261030-01'

@@ -1,0 +1,3008 @@
+{
+ "id": "it-avio",
+ "name": "Avio",
+ "ticker": "AVIO",
+ "exchange": "Borsa Italiana(MIL)",
+ "as_of": "2026-12-18",
+ "unit": "BEUR",
+ "currency_symbol": "€",
+ "unit_usd": 1086290000.0,
+ "industry": "aerospace_defense",
+ "industry_why": "고체 로켓 모터와 소형 발사체(Vega C) 회사 — 9M26 매출의 60% 이상이 발사체(Launch Systems), 방산 추진 17%, 나머지가 Ariane 6용 우주 추진(9M26 콜)",
+ "region_mix": {
+  "EU": 0.9,
+  "US": 0.05,
+  "other": 0.05
+ },
+ "region_why": "고객은 유럽우주국(ESA)·ArianeGroup·MBDA·Arianespace가 대부분이다. 미국 매출은 Colleferro에서 만드는 미 육군 프로그램 2건 정도로 작다(9M26 콜 — 금액 미공시, 5%는 가정)",
+ "tax": 0.24,
+ "main_metric": "ebitda",
+ "main_metric_why": "회사가 가이던스를 매출·EBITDA(보고·조정)·순이익·잔고로 내고 실적 설명도 EBITDA 중심이다. 감가상각(FY25 €20.3M)이 EBITDA(€32.3M)의 63%라 EPS(TTM 약 €0.36)가 영업 성과를 거의 보여 주지 못한다 — 선행 P/E 190배대는 의미가 약하다",
+ "basis_rev": "gaap",
+ "profile": {
+  "price": 41.65,
+  "shares_basic": 0.048937234,
+  "shares_date": "2026-11-17",
+  "cash": 0.6245,
+  "debt": 0.01,
+  "customer_deposits": 0.0,
+  "div_yield": 0.0036,
+  "source": "가격 = TradingView MIL:AVIO 2026-12-17 종가 €41.65(12/18 장중 €41.75). 주식 수 48,937,234주 = 공개매수 대상 50,064,811주 − 자사주 1,127,577주(Iceye 공개매수 발표, 2026-11-17 — 9월 Advent 증자 €109.4M 반영 뒤). 순금융포지션(순현금) €614.5M(2026-09-30, 9M26 보도) — 차입은 리스 약 €10M(6/30 리스 3.3M + 6.4M)이고 현금은 순현금 + 차입으로 역산(계산). 계약부채(고객 선수금) €690M(6/30)이 현금보다 크지만 진행 중 계약의 재고·공급사 선급으로 돌아가는 운전자본이라 따로 빼지 않았다 — 9M에 선수금 공급사 지급으로 약 €80M 현금이 빠졌다(9M26 콜)"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "date": "2026-11-17",
+  "source": "희석 EPS(1H26 €0.19)와 기본(€0.21) 차이는 성과 주식 계획 몫으로 보이나 수량을 이번 회차에 대조하지 못했다(미확인) — 0으로 두고 위험 절에 적는다. 전환사채·워런트 없음(재무상태표 장기 차입 0)"
+ },
+ "leases": {
+  "liab": 0.0097,
+  "rate": null,
+  "in_debt": true,
+  "source": "6/30 리스 부채 유동 €3.3M + 비유동 €6.4M(표준화 재무상태표) — 할인율 미확인"
+ },
+ "financials": {
+  "rev_ttm": 0.6003,
+  "ebit_ttm": 0.0131,
+  "invested_capital": 0.1765,
+  "capex_ttm": 0.055,
+  "da_ttm": 0.021,
+  "sbc_ttm": 0.0,
+  "rev_growth_ttm": 0.159,
+  "rnd_ttm": null,
+  "acq_ttm": 0.0,
+  "basis": "IFRS 연결(순매출)",
+  "note": "TTM 순매출 = FY25 €541.7M − 9M25 €351.1M + 9M26 €409.7M = €600.3M(계산, 9M25는 9M26 +16.7%로 역산). EBIT(보고) TTM = 표준화 분기 손익 4개 합 €13.1M(회사 보고 기준으로 역산하면 약 €13.6M — 9M26 €1.7M + 4Q25). 투하자본 = 6/30 재무상태표 자기자본 €712.0M + 리스 €9.7M − 현금 €545.5M = €176.5M(계산) — 9월 Advent 증자 €109.4M은 자본과 현금에 같이 들어가 투하자본을 바꾸지 않는다. 설비투자 TTM은 FY25 유형 €28.0M + 무형 €16.2M = €44.2M과 2026년 추정 €60M 사이의 추정(9M26 분기 현금흐름 미공시). 감가상각 = 2H25 €10.3M + 1H26 €10.7M. 주식보상 미공시(작다고 보고 0)"
+ },
+ "sbc_pct_rev": 0.0,
+ "sbc_why": "주식보상 비용을 따로 공시하지 않는다 — 성과 주식 계획 규모가 작아 0으로 둔다(미확인)",
+ "consensus": {
+  "rev": {
+   "FY2026": 0.575,
+   "FY2027": 0.64,
+   "FY2028": 0.72
+  },
+  "rev_low": {
+   "FY2026": 0.56,
+   "FY2027": 0.57,
+   "FY2028": 0.61
+  },
+  "rev_high": {
+   "FY2026": 0.59,
+   "FY2027": 0.715,
+   "FY2028": 0.84
+  },
+  "ebitda": {
+   "FY2026": 0.033,
+   "FY2027": 0.044,
+   "FY2028": 0.06
+  },
+  "ebitda_low": {
+   "FY2026": 0.029,
+   "FY2027": 0.032,
+   "FY2028": 0.04
+  },
+  "ebitda_high": {
+   "FY2026": 0.037,
+   "FY2027": 0.058,
+   "FY2028": 0.082
+  },
+  "ebit_margin": {
+   "FY2026": 0.0209,
+   "FY2027": 0.0297,
+   "FY2028": 0.0444
+  },
+  "eps": {
+   "FY2026": 0.3,
+   "FY2027": 0.4,
+   "FY2028": 0.55
+  },
+  "eps_low": {
+   "FY2026": 0.17,
+   "FY2027": 0.18,
+   "FY2028": 0.2
+  },
+  "eps_high": {
+   "FY2026": 0.42,
+   "FY2027": 0.62,
+   "FY2028": 0.9
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "n_analysts": null,
+  "ebit_margin_note": "조정 EBIT 추정 ÷ 매출 추정(FY26 €12M ÷ €575M 등, 계산). FY2026 매출·EBITDA는 회사 가이던스 중간(매출 €560~590M, 조정 EBITDA €29~37M)이고 FY2027~28은 합성 추정(2026-09-30 기준, 공개매수 전)",
+  "quarters_est": {
+   "2026-12-31": 0.1653,
+   "2027-03-31": 0.14,
+   "2027-06-30": 0.155,
+   "2027-09-30": 0.1259,
+   "2027-12-31": 0.2191
+  },
+  "eps_quarters_est": {
+   "2026-12-31": 0.075,
+   "2027-03-31": 0.05,
+   "2027-06-30": 0.07
+  },
+  "quarters_note": "4Q26 = 가이던스 중간 €575M − 9M €409.7M = €165.3M(계산, 하단이면 €150.3M), 2027년 분기 = 합성 추정. 회사는 4분기에 이익의 절반가량이 몰린다고 말한다(9M26 콜)",
+  "revisions_90d": {},
+  "ratings": {},
+  "ratings_note": "애널리스트 의견 분포·목표가 집계를 얻지 못했다 — 공개 시세 개요가 커버리지 0명으로 나온다. 9M 콜에는 Mediobanca·Equita·Intesa Sanpaolo·Berenberg가 질문했다(커버리지 존재, 의견·목표가 미확인)",
+  "source": "회사 가이던스와 합성 추정(2026-09-30·11-11 기준)",
+  "note": "발표 전 분기 추정 이력·90일 수정이 없다 — EPS 리비전 그림은 빠진다",
+  "surprise": [
+   {
+    "period": "2025Q3",
+    "report_date": "2025-09-30",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 116.1,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2025-10-27"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 190.6,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-03-12",
+    "note": "FY25 €541.7M − 9M25 €351.1M(계산)"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 132.5,
+    "est": 110.1,
+    "est_src": "가이던스 역산 추정(발표 전)",
+    "basis": "gaap",
+    "earnings_date": "2026-11-11",
+    "note": "9M26 €409.7M − 1H26 €277.2M(계산)"
+   },
+   {
+    "period": "2025Q3",
+    "report_date": "2025-09-30",
+    "metric": "EBITDA",
+    "unit": "€M",
+    "actual": 5.0,
+    "est": null,
+    "basis": "adjusted",
+    "earnings_date": "2025-10-27"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "EBITDA",
+    "unit": "€M",
+    "actual": 18.4,
+    "est": null,
+    "basis": "adjusted",
+    "earnings_date": "2026-03-12",
+    "note": "FY25 조정 €34.8M − 9M25 조정 약 €16.4M(계산)"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EBITDA",
+    "unit": "€M",
+    "actual": 5.7,
+    "est": null,
+    "basis": "adjusted",
+    "earnings_date": "2026-05-12"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EBITDA",
+    "unit": "€M",
+    "actual": 6.5,
+    "est": 5.05,
+    "est_src": "가이던스 역산 추정(발표 전)",
+    "basis": "adjusted",
+    "earnings_date": "2026-09-10"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EBITDA",
+    "unit": "€M",
+    "actual": 6.4,
+    "est": 5.25,
+    "est_src": "가이던스 역산 추정(발표 전)",
+    "basis": "adjusted",
+    "earnings_date": "2026-11-11",
+    "note": "9M26 조정 €18.6M − 1H €12.2M(계산)"
+   }
+  ],
+  "surprise_note": "회사는 1·3분기에 매출·EBITDA·순금융포지션을 내고 순이익·EPS는 반기·연간에만 낸다. 1Q·2Q26 매출은 반기 합계(€277.2M)만 확인했다. 발표 전 추정은 회사 가이던스로 역산한 모델 값이라 애널리스트 컨센서스가 아니다",
+  "price_window": {
+   "from": 32.36,
+   "to": 41.65,
+   "note": "9M 발표일 11/11 종가 €32.36 → 12/17 €41.65(TradingView 일봉). 이 구간 상승은 11/17 공개매수(€41) 때문이다"
+  }
+ },
+ "guidance": {
+  "rev_fy0": [
+   0.56,
+   0.59
+  ],
+  "ebit_margin_fy0": 0.0209,
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "source": "FY2025 실적 발표(2026-03-12)에서 낸 FY2026 가이던스를 9M26(2026-11-11)에 유지 — Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html",
+  "next": {
+   "period": "FY26(2026-12 결산)",
+   "rev": 575,
+   "rev_range": [
+    560,
+    590
+   ],
+   "rev_cons": 575,
+   "ebitda": 33,
+   "ebitda_range": [
+    29,
+    37
+   ],
+   "ebitda_cons": 33,
+   "unit": "€M",
+   "basis": "회사 가이던스: 순매출 €560~590M, 조정 EBITDA €29~37M(보고 €27~35M), 순이익 €8~13M, 연말 잔고 €2.0~2.1B. 중간값 매출 €575M·EBITDA €33M(계산). CEO는 매출은 상단 쪽일 수 있고 이익은 4분기에 몰려 예측이 어렵다고 했다(9M26 콜)"
+  },
+  "trail": [
+   "2026-03-12 FY25: FY26 매출 €560~590M·보고 EBITDA €27~35M·순이익 €8~13M·잔고 €2.0~2.1B 제시",
+   "2026-09-10 1H26: 유지",
+   "2026-11-11 9M26: 유지 — 미국 사업 물량 상향 가능성을 말로만 시사(사업계획 갱신은 아직 아님)"
+  ],
+  "long_term": "2025년 10월 사업계획(미국 고체 모터 공장 포함)의 숫자 목표는 이번 회차 원문 미대조(미확인). 회사는 미국·유럽 모두 계획보다 물량이 클 수 있다고 9M 콜에서 말했다",
+  "ebit_margin_note": "가이던스는 EBITDA 기준 — 조정 EBIT 이익률 2.1%는 추정(€12M ÷ €575M)"
+ },
+ "next_event": {
+  "date": "2026-12-23",
+  "tag": "Vega C로 IRIDE 프로그램 NIMBUS SAR 위성 6기 발사(회사 발표 2026-12-15)"
+ },
+ "peers_basis": "ntm",
+ "peers_source": "ntm — Fiscal.ai 다음 4개 분기 추정·Forward 배수(2026-12-18). 달러 금액은 €로 환산(1 € = $1.0863, 12/02 Fincantieri 동인과 같은 환율 — 이번 회차 미갱신, 추정 환산). 직접 경쟁사 Northrop Grumman(고체 모터 부문)·L3Harris(Aerojet Rocketdyne)·ArianeGroup(비상장)·Nammo(비상장)·X-Bow(비상장) 중 상장사는 L3Harris만 넣었다 · Leonardo·Rheinmetall의 Fwd EV/EBITDA는 지금 값이 없어 9/30 분기말 값(9.68·11.35배)으로 채웠다",
+ "peers": [
+  {
+   "name": "Leonardo",
+   "ticker": "LDO",
+   "key": "XMIL_LDO",
+   "rev": 22.418,
+   "ebit_margin": 0.105,
+   "growth": 0.114,
+   "mcap": 32.366,
+   "pb": 3.26,
+   "debt": null,
+   "cash": null,
+   "why": "Avio 지분 18%(→ 최대 29.9%) 주주, 이탈리아 방산·우주 대형사",
+   "pe_fwd": 22.99,
+   "ev_ebitda_fwd": 9.68,
+   "hist_q": [
+    {
+     "date": "2025-12-30",
+     "pe_fwd": 18.62,
+     "ev_ebitda_fwd": 10.6,
+     "pe_ttm": 23.17
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 20.78,
+     "ev_ebitda_fwd": 11.46,
+     "pe_ttm": 33.19
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 15.92,
+     "ev_ebitda_fwd": 8.98,
+     "pe_ttm": 24.05
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 15.79,
+     "ev_ebitda_fwd": 9.68,
+     "pe_ttm": 22.49
+    }
+   ],
+   "pe_fwd2": 21.21,
+   "ev_ebitda_fwd2": null,
+   "pe_fwd3": 18.45,
+   "ev_ebitda_fwd3": null,
+   "ntm_ebit_margin": 0.1051,
+   "ntm_growth": 0.1138,
+   "ev_ebitda_note": "최근 Forward EV/EBITDA가 비어 2026-09-30 분기말 값(분기말 시가총액+순차입 ÷ 다음 4개 분기 EBITDA 추정)을 썼다"
+  },
+  {
+   "name": "Rheinmetall",
+   "ticker": "RHM",
+   "key": "XTRA_RHM",
+   "rev": 10.796,
+   "ebit_margin": 0.188,
+   "growth": 0.415,
+   "mcap": 36.613,
+   "pb": 6.87,
+   "debt": 0.0,
+   "cash": 0.636,
+   "why": "유럽 탄약·추진제 — 방산 소모품 증산 테마의 기준 종목",
+   "pe_fwd": 21.37,
+   "ev_ebitda_fwd": 11.35,
+   "hist_q": [
+    {
+     "date": "2025-12-30",
+     "pe_fwd": 41.52,
+     "ev_ebitda_fwd": 22.44,
+     "pe_ttm": 102.97
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 34.84,
+     "ev_ebitda_fwd": 18.75,
+     "pe_ttm": 93.21
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 21.84,
+     "ev_ebitda_fwd": 12.14,
+     "pe_ttm": 64.45
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 19.4,
+     "ev_ebitda_fwd": 11.35,
+     "pe_ttm": 51.83
+    }
+   ],
+   "pe_fwd2": 16.83,
+   "ev_ebitda_fwd2": null,
+   "pe_fwd3": 13.1,
+   "ev_ebitda_fwd3": null,
+   "ntm_ebit_margin": 0.1878,
+   "ntm_growth": 0.4148,
+   "ev_ebitda_note": "최근 Forward EV/EBITDA가 비어 2026-09-30 분기말 값(분기말 시가총액+순차입 ÷ 다음 4개 분기 EBITDA 추정)을 썼다"
+  },
+  {
+   "name": "Hensoldt",
+   "ticker": "HAG",
+   "key": "XTRA_HAG",
+   "rev": 2.782,
+   "ebit_margin": 0.156,
+   "growth": 0.088,
+   "mcap": 10.377,
+   "pb": 9.83,
+   "debt": 1.162,
+   "cash": 0.593,
+   "why": "유럽 방산 전자 — 중형 순수 방산주",
+   "pe_fwd": 42.12,
+   "ev_ebitda_fwd": 19.24,
+   "hist_q": [
+    {
+     "date": "2025-12-30",
+     "pe_fwd": 34.95,
+     "ev_ebitda_fwd": 18.9,
+     "pe_ttm": 95.32
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 33.27,
+     "ev_ebitda_fwd": 17.55,
+     "pe_ttm": 86.9
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 27.69,
+     "ev_ebitda_fwd": 15.21,
+     "pe_ttm": 65.15
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 29.06,
+     "ev_ebitda_fwd": 16.47,
+     "pe_ttm": 54.85
+    }
+   ],
+   "pe_fwd2": 32.69,
+   "ev_ebitda_fwd2": 17.53,
+   "pe_fwd3": 26.55,
+   "ev_ebitda_fwd3": 13.59,
+   "ntm_ebit_margin": 0.1562,
+   "ntm_growth": 0.0882
+  },
+  {
+   "name": "Rocket Lab",
+   "ticker": "RKLB",
+   "key": "NASDAQ_RKLB",
+   "rev": 0.8118,
+   "ebit_margin": 0.063,
+   "growth": 0.5,
+   "mcap": 34.352,
+   "pb": 6.43,
+   "debt": 0.0028,
+   "cash": 4.242,
+   "why": "소형 발사체 + 우주 시스템 — 발사체 사업의 시장 배수(선행 이익이 거의 없어 배수 왜곡)",
+   "pe_fwd": 482.86,
+   "ev_ebitda_fwd": 618.03,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": null,
+     "ev_ebitda_fwd": 1567.06
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": null,
+     "ev_ebitda_fwd": 1578.26
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": null,
+     "ev_ebitda_fwd": 4294.96
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 4645.33,
+     "ev_ebitda_fwd": 1241.71
+    }
+   ],
+   "pe_fwd2": null,
+   "ev_ebitda_fwd2": 286.84,
+   "pe_fwd3": null,
+   "ev_ebitda_fwd3": 205.86,
+   "ntm_ebit_margin": 0.063,
+   "ntm_growth": 1.1975
+  },
+  {
+   "name": "L3Harris",
+   "ticker": "LHX",
+   "key": "NYSE_LHX",
+   "rev": 21.48,
+   "ebit_margin": 0.155,
+   "growth": 0.066,
+   "mcap": 44.218,
+   "pb": 2.37,
+   "debt": 8.452,
+   "cash": 2.781,
+   "why": "Aerojet Rocketdyne를 가진 미국 고체 모터 양강 중 하나 — 미국 미사일 모터의 직접 경쟁자",
+   "pe_fwd": 20.06,
+   "ev_ebitda_fwd": 13.36,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_fwd": 24.78,
+     "ev_ebitda_fwd": 15.89
+    },
+    {
+     "date": "2026-01-02",
+     "pe_ttm": 35.7
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 29.13,
+     "ev_ebitda_fwd": 17.81
+    },
+    {
+     "date": "2026-04-03",
+     "pe_ttm": 38.65
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 24.14,
+     "ev_ebitda_fwd": 15.54
+    },
+    {
+     "date": "2026-07-03",
+     "pe_ttm": 30.52
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 19.12,
+     "ev_ebitda_fwd": 12.54
+    },
+    {
+     "date": "2026-10-02",
+     "pe_ttm": 22.07
+    }
+   ],
+   "pe_fwd2": 17.58,
+   "ev_ebitda_fwd2": 12.43,
+   "pe_fwd3": 15.79,
+   "ev_ebitda_fwd3": 11.4,
+   "ntm_ebit_margin": 0.1552,
+   "ntm_growth": 0.0657
+  }
+ ],
+ "halves_hist": [
+  {
+   "period": "2024H2",
+   "end": "2024-12-31",
+   "rev": 269814310,
+   "eps": 0.257669
+  },
+  {
+   "period": "2025H1",
+   "end": "2025-06-30",
+   "rev": 260363303,
+   "eps": -0.02
+  },
+  {
+   "period": "2025H2",
+   "end": "2025-12-31",
+   "rev": 323327174,
+   "eps": 0.171342
+  },
+  {
+   "period": "2026H1",
+   "end": "2026-06-30",
+   "rev": 277244056,
+   "eps": 0.19
+  }
+ ],
+ "halves_note": "Fiscal.ai 표준화 반기 손익(총수익 기준 — 회사 '순매출'과 정의가 조금 다르다: 1H25 총수익 €260.4M vs 9M25 순매출에서 역산한 1H25 약 €235M). EPS는 희석(2025H2·2024H2는 기본)",
+ "segments_hist": {
+  "none": "부문별 분기 매출을 표로 공시하지 않는다 — 콜에서 9M26 비중(발사체 60% 이상·방산 17%)만 밝혔다"
+ },
+ "call": {
+  "date": "2026-11-11",
+  "prev_date": "2026-09-10",
+  "tone": "up",
+  "tone_score": 6.5,
+  "tone_delta": 0.5,
+  "guidance_direction": "maintain",
+  "script": {
+   "kind": "전문",
+   "source": "https://api.fiscal.ai/v1/company/ir-events/transcript/q3-2026?companyKey=XMIL_AVIO",
+   "date": "2026-11-11",
+   "via": "fiscal"
+  },
+  "source": "9M26 실적 콜 전문(2026-11-11) · Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html",
+  "kpis": {
+   "rev_9m_m": 409.7,
+   "rev_growth": 0.167,
+   "ebitda_adj_9m_m": 18.6,
+   "ebitda_rep_9m_m": 17.9,
+   "ebit_rep_9m_m": 1.7,
+   "net_cash_m": 614.5,
+   "backlog_m": 1993,
+   "orders_9m_m": 237,
+   "defense_share_9m": 0.17,
+   "production_share_backlog": 0.7,
+   "us_costs_2026_m": [
+    8,
+    9
+   ]
+  },
+  "guidance_changes": [
+   "FY2026 가이던스 전 항목 유지(매출 €560~590M, 조정 EBITDA €29~37M, 순이익 €8~13M, 잔고 €2.0~2.1B)",
+   "매출은 상단 쪽 가능, 이익은 4분기 집중이라 중간 쪽일 수 있다는 말이 더해짐",
+   "미국 사업 물량이 사업계획보다 클 수 있다고 처음 공식 시사(사업계획 갱신은 아님)"
+  ],
+  "new_topics": [
+   "Lockheed Martin과 PrSM·ER GMLRS 고체 모터 장기 생산 구속력 있는 프레임워크 계약",
+   "Raytheon(SM-6·SM-3·Tomahawk)과 비슷한 계약을 연말까지 목표",
+   "미국 공장 착공 — 기본 700톤/년, 2,100톤까지 단계 증설 가능, 증설 결정은 2027년",
+   "미국 정부에 저리 대출·소규모 보조금 신청",
+   "ESA가 Ariane 6 연 15회·Vega C 연 9회로 발사 횟수 확대를 회원국에 요청 검토"
+  ],
+  "dropped_topics": [
+   "1H 콜까지의 미국 사업 '계획대로' 표현이 '물량 상향 가능'으로 바뀜"
+  ],
+  "analyst_focus": [
+   "Mediobanca: 미국 공장 규모 결정 시점·ESA 물량 경로",
+   "Equita: Tomahawk 물량과 증설 자금",
+   "Intesa Sanpaolo: 저리 대출 규모·미국 비용·가스 원가",
+   "Berenberg: 4분기 수주·Raytheon 계약 시점·가이던스 상향 여부"
+  ],
+  "qa_focus": [
+   "미국 공장 크기(700톤 vs 확장)와 결정 시점",
+   "증설 자금 — 자체 조달 여부",
+   "4분기 수주 €200M 필요분의 구성",
+   "방산 매출 가속 시점"
+  ],
+  "answer": "CEO는 증설 결정을 2027년 상반기쯤 하겠다고 했고, 믹서 하나 추가에 수천만 달러가 들어 지금은 그 돈이 없어 미국 정부 저리 대출을 신청했다고 답했다. 방산 매출은 수주가 아니라 생산 속도가 묶고 있어 2027년에 더 빨라질 것이라고 했다",
+  "risks": [
+   "미국 공장 증설 자금 미확보 — 저리 대출 결정 전",
+   "방산 생산 램프(14개 프로그램 병행)의 품질 위험",
+   "4분기 이익 집중 — 연간 이익 예측이 어렵다",
+   "유럽 각국 예산 압박(이탈리아 예산 언급)",
+   "공개매수·정부 특별권한(골든 파워) 심사"
+  ],
+  "tone_note": "가이던스는 그대로지만 미국·유럽 물량 상방을 처음 말했고 Lockheed 계약이 구체화 = up(약하게)",
+  "deltas": [
+   {
+    "id": "A1",
+    "kind": "신규",
+    "item": "Lockheed Martin 장기 생산 프레임워크 계약(PrSM·ER GMLRS 고체 모터)",
+    "label": "Lockheed 프레임워크",
+    "prior": "협상 중",
+    "latest": "구속력 있는 프레임워크 계약 서명 — 공장 캐파를 프로그램 기간 동안 예약",
+    "driver": "growth_end",
+    "shift": 0.003,
+    "confidence": 0.5,
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "id": "A2",
+    "kind": "업데이트",
+    "item": "미국 물량 상방",
+    "label": "미국 물량 상향 시사",
+    "prior": "사업계획 물량",
+    "latest": "고객 프라임의 정부 계약으로 물량이 계획보다 클 수 있다(정량 없음)",
+    "driver": "growth_start",
+    "shift": 0.005,
+    "confidence": 0.3,
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "id": "A3",
+    "kind": "신규",
+    "item": "ESA 발사 횟수 확대 검토(Ariane 6 연 15회·Vega C 연 9회)",
+    "label": "ESA 발사 확대",
+    "prior": "언급 없음",
+    "latest": "ESA 수송국장이 회원국 지원 요청을 검토한다고 밝힘",
+    "driver": "growth_end",
+    "shift": 0.002,
+    "confidence": 0.3,
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "id": "A4",
+    "kind": "부정",
+    "item": "미국 증설 자금",
+    "label": "증설 자금 미확보",
+    "prior": "자체 자금(증자) 계획",
+    "latest": "믹서 추가분 자금이 없어 저리 대출·보조금 신청",
+    "driver": "s2c",
+    "shift": -0.1,
+    "confidence": 0.8,
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "id": "A5",
+    "kind": "반복",
+    "item": "FY2026 가이던스",
+    "label": "가이던스 유지",
+    "prior": "매출 €560~590M·EBITDA €29~37M",
+    "latest": "유지 — 매출 상단 쪽 가능",
+    "driver": "rev0",
+    "shift": 0.0,
+    "confidence": 0.8,
+    "source": "Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html"
+   }
+  ]
+ },
+ "customers": {
+  "as_of": "2026-09-30",
+  "period": "9M26",
+  "summary": "고객 몫은 공시하지 않는다. 발사체·우주 추진은 ESA·Arianespace·ArianeGroup, 방산은 MBDA가 중심이고 미국은 Lockheed Martin·Raytheon·미 육군이 새로 붙는다",
+  "items": [
+   {
+    "name": "유럽우주국(ESA)·Arianespace·위성 발사 고객",
+    "share": [
+     0.4,
+     0.5
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "Vega C 발사 서비스·Vega E 개발 계약",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+    "why": "발사체 부문 60% 이상 중 개발·발사 서비스 몫(추정)"
+   },
+   {
+    "name": "ArianeGroup(Ariane 6 부스터)",
+    "share": [
+     0.15,
+     0.25
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "P120C 고체 부스터(Europropulsion 합작 경유)",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+    "why": "우주 추진 몫 = 100% − 발사체 60% 이상 − 방산 17%(계산, 추정)"
+   },
+   {
+    "name": "MBDA(Aster 30·CAMM-ER 미사일)",
+    "share": [
+     0.12,
+     0.16
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "미사일용 고체 로켓 모터",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+    "why": "방산 17% 중 유럽 몫 — Aster 30은 2034년까지 수주로 덮였다(9M26 콜)"
+   },
+   {
+    "name": "미 육군·Lockheed Martin·Raytheon",
+    "share": [
+     0.01,
+     0.05
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "미사일 고체 모터(미 육군 2개 프로그램 생산 중, Lockheed·Raytheon은 미국 공장 가동 뒤)",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+    "why": "미국 공장 가동 전이라 지금 매출은 작다(추정)"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-06-30",
+  "basis": "IFRS(반기 표준 재무)",
+  "summary": "1H26 매출원가율 94.7%(1H25 95.1%), 감가상각 3.8%(3.8%)로 영업이익률이 0.4%다. 조정 EBITDA 마진은 9M26 4.5%(9M25 4.7%)로 얇다 — 개발 계약 비중이 30%이고 미국 사업 준비 비용(2026년 €8~9M)이 들어간다. 4분기에 이익의 절반이 몰린다(9M26 콜)",
+  "periods": [
+   {
+    "period": "1H25",
+    "rev": 0.260363,
+    "cogs": 0.247516,
+    "rd": 0.0,
+    "sga": 0.0,
+    "other": 0.012819
+   },
+   {
+    "period": "1H26",
+    "rev": 0.277244,
+    "cogs": 0.262683,
+    "rd": 0.0,
+    "sga": 0.0,
+    "other": 0.013328
+   }
+  ],
+  "periods_note": "표준화 반기 손익: 매출원가에 재료·외주·인건비가 모두 들어 있다. other = 감가상각 + 기타 영업비용(1H26 €10.7M + 약 €2.7M, 1H25 €10.0M + 약 €2.9M, 계산). 연구개발비는 상당 부분이 ESA 개발 계약 매출로 상쇄돼 따로 보이지 않는다",
+  "costs": [
+   {
+    "name": "재료·부품·외주(추진제 원료·케이스·노즐·전자)",
+    "stage": "매출원가",
+    "pct_rev": 0.62,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "추진제 원료(과염소산암모늄·알루미늄 분말)·탄소섬유 케이스·외주 부품 가격, 가스 등 에너지(9M 콜에서 가스 원가 질문)",
+    "basis": "추정",
+    "input": "natural_gas",
+    "source": "매출원가 94.7% 중 인건비 추정분을 뺀 나머지(연차보고서 원가 주석 미대조)"
+   },
+   {
+    "name": "인건비(직원 약 1,640명)",
+    "stage": "매출원가",
+    "pct_rev": 0.327,
+    "prior_pct": "미확인",
+    "fixed": 0.7,
+    "driver": "인원 1,643명(공개 시세 개요) — 1인당 연 €12만 가정(추정)",
+    "basis": "추정",
+    "source": "매출원가 94.7% − 재료·외주 추정 62%"
+   },
+   {
+    "name": "감가상각",
+    "stage": "판관비",
+    "pct_rev": 0.038,
+    "prior_pct": 0.038,
+    "fixed": 1.0,
+    "driver": "Colleferro 설비·개발비 상각",
+    "basis": "공시",
+    "source": "Avio 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.avio.com/investor-relations"
+   },
+   {
+    "name": "기타 영업비용",
+    "stage": "판관비",
+    "pct_rev": 0.01,
+    "prior_pct": 0.011,
+    "fixed": 0.5,
+    "driver": "미국 사업 준비 비용 등",
+    "basis": "공시",
+    "source": "Avio 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.avio.com/investor-relations"
+   }
+  ],
+  "products": [
+   {
+    "name": "발사체(Vega C·Vega E)",
+    "rev_share": 0.62,
+    "mix_basis": "9M26 콜 '발사체가 60% 이상'(하단을 썼다, 추정)",
+    "gpm": 0.053,
+    "gpm_basis": "부문 매출총이익 미공시 — 회사 1H26 매출총이익률 5.3%(€14.6M ÷ €277.2M) 사용",
+    "bom": [
+     {
+      "item": "고체 모터 1~3단(P120C·Zefiro 40·Zefiro 9)",
+      "share": [
+       0.35,
+       0.5
+      ],
+      "basis": "추정",
+      "source": "Vega C 구성(회사 제품 소개) — 몫은 업계 구조 추정",
+      "pass_through": "미확인",
+      "why": "Vega C는 1~3단이 고체 모터라 원가의 큰 몫이다"
+     },
+     {
+      "item": "상단 액체 모듈(AVUM+)",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "Vega C 구성(회사 제품 소개)",
+      "pass_through": "미확인",
+      "why": "궤도 투입용 재점화 엔진 — 엔진은 외부 조달(공급사 미확인)"
+     },
+     {
+      "item": "항전·페어링·발사장 운영",
+      "share": [
+       0.2,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "Kourou 발사장 운영과 페어링·항전 외주"
+     }
+    ]
+   },
+   {
+    "name": "우주 추진(Ariane 6 P120C 부스터)",
+    "rev_share": 0.21,
+    "mix_basis": "100% − 발사체 62% − 방산 17%(계산, 추정)",
+    "gpm": 0.053,
+    "gpm_basis": "부문 매출총이익 미공시 — 회사 1H26 매출총이익률 5.3%(€14.6M ÷ €277.2M) 사용",
+    "bom": [
+     {
+      "item": "추진제(과염소산암모늄·알루미늄·바인더)",
+      "share": [
+       0.2,
+       0.35
+      ],
+      "basis": "추정",
+      "source": "고체 모터 원가 구조(업계 자료, 미대조)",
+      "pass_through": "미확인",
+      "why": "산화제 과염소산암모늄 공급이 좁다 — 연료인 알루미늄 분말 가격은 알루미늄 압연 PPI를 대용으로 본다(대용)",
+      "input": "aluminum"
+     },
+     {
+      "item": "탄소섬유 복합 케이스",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "P120C 케이스는 탄소섬유 필라멘트 와인딩(회사 제품 소개)",
+      "pass_through": "미확인",
+      "why": "큰 단일 케이스 — 설비 집약"
+     },
+     {
+      "item": "노즐·점화기",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "노즐은 고온 복합재"
+     }
+    ]
+   },
+   {
+    "name": "방산 추진(미사일 고체 모터)",
+    "rev_share": 0.17,
+    "rev_share_prev": 0.163,
+    "mix_basis": "9M26 콜: 방산 17%, 9M25는 방산 생산액 +22% vs 전사 +16.7%로 역산(계산)",
+    "gpm": 0.053,
+    "gpm_basis": "부문 매출총이익 미공시 — 회사 1H26 매출총이익률 5.3%(€14.6M ÷ €277.2M) 사용",
+    "bom": [
+     {
+      "item": "추진제(과염소산암모늄·알루미늄·바인더)",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "고체 모터 원가 구조(업계 자료, 미대조)",
+      "pass_through": "미확인",
+      "why": "미사일 모터 원가의 큰 몫 — 알루미늄 분말 연료(대용 지수)",
+      "input": "aluminum"
+     },
+     {
+      "item": "모터 케이스(금속·복합재)",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "공급사 인도 속도가 방산 램프를 묶는다고 CEO가 말함(9M26 콜)"
+     },
+     {
+      "item": "노즐·점화 장치",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "업계 구조(미확인)",
+      "pass_through": "미확인",
+      "why": "고온 복합재"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-18",
+  "summary": "병목은 수요가 아니라 생산 속도다 — CEO는 방산 매출이 수주가 아니라 Colleferro 생산과 공급사 인도 속도에 묶여 있다고 말했다(9M26 콜). 공급사 이름은 공시하지 않는다",
+  "links": [
+   {
+    "item": "추진제 원료(과염소산암모늄)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시",
+      "role": "고체 추진제 산화제",
+      "status": "추정",
+      "source": "업계 구조(미확인)"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "서방 과염소산암모늄 생산사가 소수라는 업계 통설(미대조, 추정)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "미확인",
+    "secured": "미확인",
+    "why": "미사일·발사체 고체 모터 증산이 동시에 몰린다",
+    "relief": "미확인",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "item": "모터 케이스·노즐 부품",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "미공시 공급망",
+      "role": "케이스·노즐·점화 장치",
+      "status": "회사 발표",
+      "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "빠듯",
+    "capacity_basis": "CEO: 성장 속도는 공급사가 제때 공급하는 능력에도 달렸다(9M26 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "유럽",
+    "secured": "미확인",
+    "why": "14개 프로그램을 병행하며 부품 수요가 겹친다",
+    "relief": "미확인",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "item": "P120C 고체 모터(Europropulsion 합작)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Europropulsion(Avio·ArianeGroup 50:50 합작)",
+      "role": "Vega C 1단·Ariane 6 부스터 공용 모터",
+      "status": "회사 발표",
+      "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "CEO: 2027년 부스터 인도가 캐파의 약 90%(9M26 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 1.0,
+    "top_share_basis": "유럽 대형 고체 부스터를 만드는 곳은 이 합작 하나(Vega C·Ariane 6 구성)",
+    "region_share": 1.0,
+    "region": "이탈리아(Colleferro)",
+    "secured": "내재화",
+    "why": "Vega C와 Ariane 6가 같은 모터를 써서 발사 횟수가 늘면 두 발사체가 같은 캐파를 두고 경쟁한다",
+    "relief": "미확인 — 유럽 증설 계획 미공시",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "item": "미국 공장 캐파(믹서)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Avio USA(자체 건설)",
+      "role": "미국 고체 모터 생산",
+      "status": "회사 발표",
+      "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+     }
+    ],
+    "qualified": 0,
+    "capacity": "미확인",
+    "capacity_basis": "착공 단계 — 기본 700톤/년, 믹서 추가로 2,100톤까지(9M26 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 1.0,
+    "region_share": 1.0,
+    "region": "미국",
+    "secured": "내재화",
+    "why": "Lockheed가 캐파를 예약했고 Raytheon이 뒤따르면 기본 캐파가 거의 찬다",
+    "relief": "미확인 — 착공만 확인(장비 반입·가동·수율 전)",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-11-11",
+  "unit": "톤/년(고체 추진제)",
+  "summary": "유럽 캐파는 공시하지 않는다. Ariane 6 부스터 인도는 2026년 +50%, 2027년 +50%로 캐파의 약 90%에 닿는다(9M26 콜). 미국 버지니아 공장은 기본 700톤/년으로 착공했고 믹서를 더해 2,100톤까지 키울 수 있다 — 증설 결정은 2027년",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": 0.9,
+   "basis": "CEO: 2027년 부스터 인도가 캐파의 약 90%(9M26 콜) — 지금 가동률은 미공시라 2027년 값",
+   "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+  },
+  "plans": [
+   {
+    "name": "Avio USA 버지니아 고체 모터 공장(기본)",
+    "add": 700,
+    "add_note": "톤/년(기본)",
+    "stage": "착공",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "증설 자금(저리 대출 심사), 고객 물량 확정, 미국 인허가·인력",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "name": "버지니아 공장 확장(믹서 추가)",
+    "add": 1400,
+    "add_note": "톤/년(최대 추가)",
+    "stage": "발표",
+    "online": "미확인",
+    "capex": "미확인",
+    "capex_note": "믹서당 수천만 달러(CEO, 금액 미공시)",
+    "blocker": "2027년 결정 — 고객 물량·정부 자금",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY24",
+    "capex": 0.0351,
+    "rev": 0.4415,
+    "kind": "실적"
+   },
+   {
+    "period": "FY25",
+    "capex": 0.0442,
+    "rev": 0.5417,
+    "kind": "실적"
+   },
+   {
+    "period": "FY26",
+    "capex": 0.06,
+    "rev": 0.575,
+    "kind": "컨센서스"
+   },
+   {
+    "period": "FY27",
+    "capex": 0.07,
+    "rev": 0.64,
+    "kind": "컨센서스"
+   }
+  ],
+  "capex_note": "실적 = 유형 + 무형자산 취득(현금흐름표: FY24 €23.1M + €12.0M, FY25 €28.0M + €16.2M). FY24 매출은 FY25 €541.7M ÷ 1.227(계산). FY26·27 설비투자는 합성 추정이고 미국 공장 지출을 다 담았는지 미확인 — 버지니아 주정부가 최대 $97M을 세제 혜택 등으로 지원한다(9M26 콜)",
+  "facilities": {
+   "count": 4,
+   "count_basis": "이번 회차 1차 자료로 이름을 확인한 거점만 센다(연차보고서 설비 항목 미대조 — 전체 거점 수 미확인)",
+   "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+   "items": [
+    {
+     "name": "Colleferro 본사·생산 단지",
+     "location": "이탈리아 라치오 Colleferro",
+     "owned": "미확인",
+     "use": "고체 모터·발사체 단 생산, 미사일 모터",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음 — 2027년 부스터 기준 가동률 약 90%(콜)",
+     "status": "가동"
+    },
+    {
+     "name": "Avio USA 공장",
+     "location": "미국 버지니아",
+     "owned": "미확인",
+     "use": "미사일 고체 모터(PrSM·ER GMLRS·SM 계열·Tomahawk 후보)",
+     "capacity": {
+      "value": 700,
+      "unit": "톤/년(기본)",
+      "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+     },
+     "status": "건설 중"
+    },
+    {
+     "name": "Kourou 발사장(Vega 발사대)",
+     "location": "프랑스령 기아나 Kourou",
+     "owned": "위탁",
+     "owned_note": "ESA·프랑스 우주청 시설",
+     "use": "Vega C 조립·발사",
+     "capacity": "미확인",
+     "capacity_basis": "연 발사 횟수 — 2026년 Vega 3회 목표(콜)",
+     "status": "가동"
+    },
+    {
+     "name": "Salto di Quirra 시험장",
+     "location": "이탈리아 사르데냐",
+     "owned": "미확인",
+     "owned_note": "이탈리아 국방부 시설로 알려짐(미대조)",
+     "use": "모터 지상 시험",
+     "capacity": "미확인",
+     "capacity_basis": "공시 없음",
+     "status": "가동"
+    }
+   ]
+  },
+  "sites_none": "시설 좌표를 1차 자료(연차보고서 설비 항목)로 확인하지 못해 위성 판독 등록을 하지 않았다"
+ },
+ "pipeline": {
+  "as_of": "2026-09-30",
+  "reported_backlog": 1.993,
+  "backlog_label": "수주잔고",
+  "summary": "잔고 €1,993M(2025년 매출의 3.7배) — 생산 몫 70%, 개발 30%. 9M 수주 €237M은 우주·방산 반반이고, 4분기에는 우주 발사 서비스·ESA 계약이 주로 들어온다(9M26 콜). 미국 계약은 프레임워크라 잔고에 들지 않았다",
+  "items": [
+   {
+    "name": "수주잔고 전체(9/30)",
+    "short": "수주잔고",
+    "kind": "backlog",
+    "status": "확정",
+    "total": 1.993,
+    "progress": "미확인",
+    "margin": 0.045,
+    "margin_kind": "EBITDA",
+    "margin_basis": "9M26 조정 EBITDA 마진 4.5%(€18.6M ÷ €409.7M, 계산)",
+    "start": "2026-10",
+    "end": "2034-12",
+    "speed": "9M 수주 €237M·매출 €409.7M — book-to-bill 약 0.58(계산)",
+    "blockers": [
+     "생산 램프 속도",
+     "공급사 인도"
+    ],
+    "source": "Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html"
+   },
+   {
+    "name": "Lockheed Martin PrSM·ER GMLRS 고체 모터 장기 생산(프레임워크)",
+    "short": "Lockheed 프레임워크",
+    "status": "파이프라인",
+    "total": "미확인",
+    "no_sum": true,
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "구속력 있는 프레임워크 서명 — 개별 발주(call-off)는 공장 가동 뒤",
+    "blockers": [
+     "미국 공장 건설·가동",
+     "개별 발주 금액·물량"
+    ],
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "name": "Raytheon SM-6·SM-3·Mk 104·Tomahawk 모터 계약(협상)",
+    "short": "Raytheon 협상",
+    "status": "파이프라인",
+    "total": "미확인",
+    "no_sum": true,
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "CEO: 연말까지 서명 희망, Lockheed 계약과 비슷한 형태",
+    "blockers": [
+     "계약 서명",
+     "Tomahawk 물량 배분 미정"
+    ],
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "name": "MBDA Aster 30 추가 발주",
+    "short": "Aster 30",
+    "status": "확정",
+    "total": "미확인",
+    "note": "최근 발주 약 €55M(9M26 콜) — 9/30 잔고에 이미 들어 있어 금액을 따로 더하지 않는다",
+    "no_sum": true,
+    "included_in": "수주잔고 €1,993M",
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "몇 달마다 €55~70M 단위 발주(CEO), 2034년까지 수주로 덮임",
+    "blockers": [
+     "생산 속도"
+    ],
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "name": "ESA 발사 횟수 확대(Ariane 6 연 15회·Vega C 연 9회 검토)",
+    "short": "ESA 확대 검토",
+    "status": "파이프라인",
+    "total": "미확인",
+    "no_sum": true,
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "ESA가 회원국 지원 요청을 검토하는 단계",
+    "blockers": [
+     "ESA 각료회의 예산",
+     "회원국 분담"
+    ],
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   }
+  ]
+ },
+ "backlog": {
+  "conversion_months": 40,
+  "coverage_next_fy": null,
+  "book_to_bill": 0.58,
+  "revenue_growth": 0.159,
+  "rpo_12m_share": null,
+  "cancel_rate": null,
+  "top_customer_share": null,
+  "source": "잔고 €1,993M ÷ 월평균 매출(TTM €600.3M ÷ 12) = 약 40개월(계산). 9M26 book-to-bill = 수주 €237M ÷ 매출 €409.7M(계산) — 우주 추진은 3년마다 큰 묶음으로 수주해 분기 비율이 출렁인다(9M26 콜) · Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html"
+ },
+ "recurring": {
+  "none": "발사 서비스·모터 납품은 건별 계약이다 — 반복 매출 비중을 회사가 따로 공시하지 않는다(미확인)"
+ },
+ "moat": {
+  "summary": "해자는 '유럽 고체 모터의 사실상 유일 공급 위치'와 '미국 고체 모터 양강 구조를 깨는 세 번째 공급자 자리'다. 다만 이익률이 얇아(조정 EBITDA 마진 4~6%) 해자가 이익으로 아직 보이지 않는다",
+  "items": [
+   {
+    "kind": "유럽 고체 모터 공급 위치",
+    "verdict": "강함",
+    "claim": "Vega C 주계약자이고 Ariane 6의 P120C 부스터를 ArianeGroup과 함께 만든다 — 유럽 발사체의 고체 추진을 대체할 공급사가 없다",
+    "evidence": "Ariane 6 부스터 인도 2026년 +50%·2027년 +50%, 캐파 약 90%(9M26 콜 Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations)",
+    "quant": "잔고 €1,993M 중 생산 몫 70%",
+    "falsifier": "ESA가 Vega C 후속 발사체를 다른 회사(소형 발사체 경쟁 사업)로 돌린다"
+   },
+   {
+    "kind": "미사일 모터 인증·장기 수주",
+    "verdict": "보통",
+    "claim": "MBDA Aster 30·CAMM-ER 모터를 만들고 Aster 30은 2034년까지 수주로 덮였다",
+    "evidence": "CEO: Aster 30은 2034년까지 수주로 덮였다, 방산 프로그램 14개 병행(9M26 콜 Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations)",
+    "quant": "방산 매출 비중 17%(9M26)",
+    "falsifier": "방산 매출 성장률이 2027년에도 20%대 초반에 머문다"
+   },
+   {
+    "kind": "미국 세 번째 고체 모터 공급자",
+    "verdict": "보통",
+    "claim": "미국 고체 모터 재고가 바닥이고 공급이 양강(Northrop·L3Harris)이라 프라임들이 Avio 공장 캐파를 예약했다",
+    "evidence": "Lockheed Martin 장기 생산 프레임워크 계약, 미 해군 장관·Raytheon·Lockheed가 착공식 참석(9M26 콜 Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations)",
+    "quant": "기본 캐파 700톤/년 대부분을 핵심 고객이 채운다(CEO)",
+    "falsifier": "Raytheon 계약이 2027년 상반기까지 서명되지 않거나 공장 가동이 2029년 뒤로 밀린다"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-18",
+  "summary": "Giulio Ranzo CEO가 2015년부터 회사를 이끌며 2017년 상장과 미국 진출을 주도했다. 정계 연결은 공개 기록상 미확인이다. 지금 지배구조의 변수는 경영진이 아니라 주주(Leonardo 18%→최대 29.9%, Advent, Iceye 공개매수)다",
+  "people": [
+   {
+    "name": "Giulio Ranzo",
+    "role": "CEO·총괄 이사",
+    "since": "2015",
+    "profile": "Avio 경영진 출신으로 2015년 CEO — 이전 경력 이번 회차 미대조",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "name": "Roberto Carassai",
+    "role": "CFO",
+    "since": "미확인",
+    "profile": "미확인",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "미국 착공식에 버지니아 주지사·미 해군 장관·Lockheed·Raytheon 참석 — 주정부 최대 $97M 지원",
+    "strength": 3,
+    "exposure": 0.0,
+    "basis": "아직 매출과 연결되지 않는다 — 미국 공장 가동 뒤의 일",
+    "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   }
+  ]
+ },
+ "narrative": {
+  "as_of": "2026-12-18",
+  "stage": "과밀",
+  "crowding": "중간(공개매수 차익 거래 — 11/17 거래량 787만 주, 평소의 약 8배)",
+  "summary": "'유럽 발사체 회사가 미국 미사일 모터 부족을 메운다'는 이야기가 주가를 1년(252거래일) 동안 €29.40에서 €41.65(+42%)로 올렸다. 지금 가격은 이야기보다 Iceye의 주당 €41 현금 공개매수에 붙어 있다 — 공개매수 가격을 조금 넘어 거래된다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "FY2027 EBITDA 추정",
+      "€44M",
+      "선행 EV/EBITDA 약 32배",
+      "9/30"
+     ],
+     [
+      "FY2027 EPS 추정",
+      "€0.40",
+      "범위 €0.18~0.62",
+      "9/30"
+     ],
+     [
+      "애널리스트 의견·목표가",
+      "미확인",
+      "집계 없음",
+      "12/18"
+     ]
+    ],
+    "read": "의견 분포와 목표가 집계를 얻지 못했다. 9M 콜 질문(Mediobanca·Equita·Intesa Sanpaolo·Berenberg)은 미국 공장 규모·증설 자금·Raytheon 계약에 몰렸다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "Leonardo 지분",
+      "18.04% → 최대 29.9%",
+      "이사회 승인",
+      "12/10"
+     ],
+     [
+      "Advent 증자",
+      "€109.4M",
+      "9월 완료",
+      "9/30"
+     ],
+     [
+      "기관 보유",
+      "45.3%",
+      "공개 시세 개요",
+      "12/18"
+     ]
+    ],
+    "read": "Leonardo가 지분을 29.9%(의무 공개매수 문턱 바로 아래)까지 올리면 Iceye의 66.67% 문턱은 Leonardo가 응하지 않는 한 사실상 닿기 어렵다(계산). 9월 Advent 증자는 미국 사업 자금이다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "커뮤니티 언급",
+      "집계 없음",
+      "Quantral 미수록",
+      "12/18"
+     ],
+     [
+      "평균 거래량",
+      "약 92만 주",
+      "공개 시세 개요",
+      "12/18"
+     ]
+    ],
+    "read": "영어권 커뮤니티 집계 대상 밖이다. 공개 텔레그램 채널에는 Iceye 공개매수·Leonardo 지분 뉴스 중계만 있다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "Iceye €2.05B 공개매수",
+      "Reuters·Bloomberg",
+      "11/17"
+     ],
+     [
+      "보도 초점",
+      "Leonardo 지분 확대·정부 조건",
+      "Reuters·WSJ",
+      "12/4~12/11"
+     ],
+     [
+      "보도 초점",
+      "Vega C IRIDE 6기 발사 12/23",
+      "회사 발표",
+      "12/15"
+     ]
+    ],
+    "read": "12월 보도는 회사 실적보다 지배권 다툼(Iceye vs Leonardo·정부 골든 파워)에 몰렸다"
+   }
+  },
+  "factors": [
+   {
+    "name": "미국 고체 모터 공급 부족",
+    "thesis": "미국 미사일 재고가 바닥이고 공급사가 둘뿐이라 세 번째 공급자의 캐파가 비싸게 팔린다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "Lockheed 프레임워크, Raytheon Tomahawk 수주 약 $23~24B(CEO 인용)",
+    "status": "강화",
+    "falsifier": "Raytheon 계약 미서명·공장 가동 지연",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "name": "유럽 발사 주권·재무장",
+    "thesis": "ESA가 Ariane 6·Vega C 발사를 늘리고 유럽 미사일 증산이 모터 수요를 키운다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "both",
+    "quant": "부스터 인도 +50%/년, 유럽 모터 물량 +35~40%/년(CEO)",
+    "status": "유지",
+    "falsifier": "ESA 각료회의 예산 축소",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   {
+    "name": "인수 프리미엄(Iceye €41 공개매수)",
+    "thesis": "현금 공개매수가 가격 바닥이 되고 경쟁 입찰·가격 상향을 기대한다",
+    "inputs": "할인율",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "€41(11/16 종가 대비 +21.3%, 회사 발표 기준), 66.67% 응모 조건",
+    "status": "유지",
+    "falsifier": "골든 파워 불허·Leonardo 불응으로 공개매수 철회",
+    "source": "Iceye(Iris 2 S.p.A.) 공개매수 발표 보도(2026-11-17) https://thenextweb.com/news/finlands-iceye-bids-e2-05bn-for-italian-rocket-maker-avio"
+   },
+   {
+    "name": "반대: 얇은 이익률과 자금 부족",
+    "thesis": "매출은 늘어도 EBITDA 마진 5% 안팎이고, 미국 증설 자금이 없다",
+    "inputs": "할인율",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "9M26 조정 EBITDA 마진 4.5%, 선행 EV/EBITDA 약 38배",
+    "status": "유지",
+    "falsifier": "조정 EBITDA 마진 8% 이상이 두 해 이어진다",
+    "source": "Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html"
+   }
+  ],
+  "lead": {
+   "summary": "Avio는 이탈리아 Colleferro의 고체 로켓 모터·소형 발사체 회사다. 9M26 순매출 €409.7M(+16.7%), 조정 EBITDA €18.6M(마진 4.5%), 순현금 €614.5M, 잔고 €1,993M다. 11/17 Iceye가 주당 €41 현금 공개매수를 냈고 주가는 12/17 €41.65다",
+   "value_story": "가치를 정하는 것은 ① 미국 버지니아 공장이 언제 얼마나 큰 캐파로 가동되는지 ② 유럽 방산·부스터 물량이 이익률을 5%대에서 끌어올리는지 ③ Iceye 공개매수가 정부·Leonardo 문턱을 넘는지다. 지금 주가는 ③에 붙어 있다",
+   "premium": {
+    "multiple": "선행 EV/EBITDA 약 38배 vs 동종 중앙 약 19배(Hensoldt 19.2·L3Harris 13.4, Rocket Lab은 이익이 거의 없어 수백 배)",
+    "eps": "희석 EPS TTM 약 €0.36(2H25 €0.17 + 1H26 €0.19). FY2027 추정 €0.40·FY2028 €0.55"
+   },
+   "why_excited": "2025년 미국 고체 모터 사업 계획과 €400M 증자로 주가가 오르기 시작했다. 2026년 5월 28일 종가 €43.86(장중 €44.85)이 고점이고, 9월 10일 1H 실적 날 종가 €28.01(장중 €26.04)까지 −36% 내려갔다. 11/11 9M 실적 뒤 미국 물량 상방 언급과 Lockheed 계약으로 €32대를 회복했고, 11/17 Iceye 공개매수로 하루 +14.9%(€34.10 → €39.18) 뛰었다. 12/10 Leonardo의 지분 확대 승인 뒤 공개매수 가격 위인 €41.6~41.7에서 거래된다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "발사체(Vega C·Vega E)",
+     "what": "소형 위성을 궤도에 올리는 4단 발사체와 메탄 상단 차세대형",
+     "use": "ESA·유럽 기관·상업 위성 고객",
+     "money": "발사 서비스 계약과 ESA 개발 계약",
+     "rev_share": 0.62,
+     "mix_basis": "9M26 콜 '60% 이상'(하단, 추정)",
+     "name_en": "Vega C small satellite launch vehicle on the launch pad",
+     "what_en": "A slender four stage white rocket standing on a coastal launch pad with a service tower beside it",
+     "bom": [
+      {
+       "item": "P120C 1단 고체 모터",
+       "part_en": "first stage solid rocket motor",
+       "supplier": "Europropulsion(Avio·ArianeGroup 합작)",
+       "status": "확인",
+       "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+      },
+      {
+       "item": "Zefiro 40 2단 고체 모터",
+       "part_en": "second stage solid rocket motor",
+       "supplier": "Avio",
+       "status": "확인",
+       "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+      },
+      {
+       "item": "Zefiro 9 3단 고체 모터",
+       "part_en": "third stage solid rocket motor",
+       "supplier": "Avio",
+       "status": "확인",
+       "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+      },
+      {
+       "item": "AVUM+ 상단 액체 모듈",
+       "part_en": "liquid propellant upper stage module",
+       "supplier": "Avio(엔진 공급사 미확인)",
+       "status": "확인",
+       "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+      },
+      {
+       "item": "페어링",
+       "part_en": "payload fairing",
+       "supplier": "미확인",
+       "status": "확인",
+       "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+      },
+      {
+       "item": "항전 장비",
+       "part_en": "avionics bay",
+       "supplier": "미확인",
+       "status": "확인",
+       "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+      }
+     ]
+    },
+    {
+     "kind": "제품",
+     "name": "우주 추진(Ariane 6 P120C 부스터)",
+     "what": "Ariane 6 옆에 붙는 대형 고체 부스터",
+     "use": "ArianeGroup(Ariane 6 주계약자)",
+     "money": "몇 년마다 큰 묶음으로 받는 부스터 생산 계약",
+     "rev_share": 0.21,
+     "mix_basis": "100% − 발사체 62% − 방산 17%(계산, 추정)",
+     "name_en": "large solid rocket booster segment",
+     "what_en": "A tall cylindrical carbon fibre rocket booster with a nozzle at the bottom inside an assembly hall"
+    },
+    {
+     "kind": "제품",
+     "name": "방산 추진(미사일 고체 모터)",
+     "what": "방공·장거리 미사일을 밀어 주는 고체 로켓 모터",
+     "use": "MBDA(Aster 30·CAMM-ER), 미 육군, Lockheed·Raytheon(미국 공장 뒤)",
+     "money": "모터 납품 계약 — 생산 속도가 매출을 정한다",
+     "rev_share": 0.17,
+     "rev_share_prev": 0.163,
+     "mix_basis": "9M26 콜 17%, 9M25는 방산 +22%로 역산(계산)",
+     "name_en": "tactical missile solid rocket motor",
+     "what_en": "A cylindrical missile rocket motor casing with a nozzle lying on a factory cradle"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "유럽 우주 발사체 회사 → 미국·유럽 미사일 모터 회사로 무게 이동(방산 17%, 미국 공장 착공)",
+     "evidence": "Lockheed 프레임워크, 미국 공장 착공, 방산 생산 +22%(9M26 콜 Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations)",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "2027년 방산 성장률이 30% 아래"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "생산 계약 몫이 매출의 67%(전년보다 상승)로 — 개발 계약보다 마진이 낫다고 회사가 설명",
+     "evidence": "9M26 매출 중 생산 몫 67%, 잔고 생산 몫 70%(9M26 콜 Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations)",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "조정 EBITDA 마진이 2027년에도 6% 아래"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "Vega E 메탄 상단(M10 엔진) 개발 — 친환경 액체 추진",
+     "evidence": "9M 수주 중 Vega C·Vega E 개발 계약(9M26 보도 Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html)",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "Vega E 일정 지연"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(주문→인도 기간을 프로그램별로 공시하지 않는다) — 실행 속도는 생산 증가율로 본다: 9M 방산 생산액 +22%, CEO 목표 30~35%, 부스터 인도 +50%/년",
+     "evidence": "CEO 9M26 콜 Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "2027년 방산 성장 25% 미만",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "unit": "개월",
+      "basis": "주문→인도 — 모터 프로그램별 납기 미공시",
+      "peers": [
+       {
+        "name": "L3Harris(Aerojet Rocketdyne)",
+        "value": "미확인"
+       },
+       {
+        "name": "Rheinmetall",
+        "value": "미확인"
+       }
+      ]
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "피인수 대상 — Iceye가 주당 €41 현금 공개매수(66.67% 조건, 골든 파워·CFIUS 등 승인 필요), Leonardo는 지분을 최대 29.9%로 확대 승인",
+     "evidence": "Iceye(Iris 2 S.p.A.) 공개매수 발표 보도(2026-11-17) https://thenextweb.com/news/finlands-iceye-bids-e2-05bn-for-italian-rocket-maker-avio · Leonardo 보도자료 — 이사회, Avio 지분 최대 29.9%까지 확대 승인(2026-12-10) https://www.leonardo.com/en/press-release",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "정부 불허·공개매수 철회"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "발사체·부스터는 ESA·각국 우주 예산(공공 CAPEX), 미사일 모터는 국방 조달 예산이다",
+     "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "ESA·국방 예산 삭감",
+     "budgets": [
+      {
+       "business": "발사체(Vega C·Vega E)",
+       "budget": "혼합",
+       "line": "ESA 개발 프로그램(회원국 분담금) · 기관·상업 위성 발사 서비스",
+       "share": 0.62,
+       "driver": "ESA 각료회의 예산·발사 수요",
+       "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+      },
+      {
+       "business": "우주 추진(Ariane 6 P120C 부스터)",
+       "budget": "CAPEX",
+       "line": "ArianeGroup의 Ariane 6 생산 조달(ESA 개발·회원국 예산)",
+       "share": 0.21,
+       "driver": "Ariane 6 발사 횟수",
+       "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+      },
+      {
+       "business": "방산 추진(미사일 고체 모터)",
+       "budget": "CAPEX",
+       "line": "유럽·미국 국방부 미사일 조달 예산(프라임 경유)",
+       "share": 0.17,
+       "driver": "미사일 재고 보충·우크라이나 지원 재원",
+       "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "미국 FY27 의회 승인 예산에서 Tomahawk·SM-3·SM-6 등 미사일 조달이 크게 늘었다고 회사가 제3자 자료를 인용했다 — 예산 증액을 이 회사 수주로 바로 잇지 않는다(금지표). 유럽은 국방비/GDP 확대 압력이 있지만 이탈리아 등은 예산이 빠듯하다(CEO)",
+     "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "FY28 미사일 조달 예산 축소",
+     "house": {
+      "level": 1,
+      "why": "이 회사 프로그램을 특정한 세출 조항을 이번 회차에 확인하지 못했다(미확인) — 회사가 인용한 FY27 미사일 예산 증액은 프라임 프로그램 단위"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음 — 이 회사를 직접 겨냥한 미국 행정명령은 확인하지 못했다. 공개매수는 이탈리아 골든 파워(특별권한)와 미국 CFIUS 심사를 받는다",
+     "evidence": "Iceye(Iris 2 S.p.A.) 공개매수 발표 보도(2026-11-17) https://thenextweb.com/news/finlands-iceye-bids-e2-05bn-for-italian-rocket-maker-avio",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "골든 파워 불허",
+     "house": {
+      "level": 1,
+      "why": "해당 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "해당 없음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음 — 미국 법안 중 이 회사를 특정한 조항 미확인. 버지니아 주정부가 최대 $97M을 세제 혜택 등으로 지원한다(주 단위)",
+     "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "주정부 지원 철회"
+    }
+   }
+  }
+ },
+ "social": {
+  "none": "Quantral 미수록(이탈리아 상장) — 영어권 커뮤니티 집계 대상 밖"
+ },
+ "sector_kpis": {
+  "none": "원천 장부 sector_data가 해당 없음 — 수주 사업 틀(수주·잔고·전환·마진)로 본다"
+ },
+ "sync": {
+  "none": "분기 손익 이력이 짧고(1·3분기는 매출·EBITDA만), 고체 모터·발사체는 다년 진행률 매출이라 월·분기 무역·물가 지표와의 동행이 약하다"
+ },
+ "pq": {
+  "none": "발사체·모터는 계약마다 사양이 다른 주문 생산이고 회사가 출하량·평균 단가를 공시하지 않는다 — 가격·물량 분해를 하지 않는다"
+ },
+ "pricing": [],
+ "midterm": {
+  "exposure": {
+   "defense_budget": 0.1
+  },
+  "sub": "defense",
+  "etf": "ITA",
+  "why": "미국 정책은 미국 공장(PrSM·GMLRS·SM 계열 모터)과 Colleferro의 미 육군 프로그램으로 닿는다 — 지금 미국 매출은 작아(5% 가정) 노출 0.1은 가정이다(추정). CEO는 중간선거 결과와 무관하게 고체 모터 증산 필요가 크다고 봤다(9M26 콜)"
+ },
+ "ma": {
+  "none": "최근 3년 안 Avio가 인수한 회사 없음 — 오히려 피인수 대상(Iceye 공개매수)이라 내러티브·약세 논리에서 다룬다"
+ },
+ "events": [
+  {
+   "date": "2026-03-12",
+   "tag": "FY2025 실적·2026 가이던스 — 장중 −17%, 종가 −8.8%(37.05 → 33.80)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-05-12",
+   "tag": "1Q26 실적",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-05-28",
+   "tag": "1년 종가 고점 €43.86(장중 €44.85)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-09-10",
+   "tag": "1H26 실적 — 1년 종가 저점 €28.01(장중 €26.04)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-09-30",
+   "tag": "Advent 증자 €109.4M 완료(9M26 보도)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-11-11",
+   "tag": "9M26 실적·Lockheed 프레임워크",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-17",
+   "tag": "Iceye 주당 €41 공개매수 — 하루 +14.9%(34.10 → 39.18)",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-12-04",
+   "tag": "이탈리아 정부, 거래에 조건 부과 방침(Reuters)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "Leonardo 이사회, Avio 지분 최대 29.9% 확대 승인",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "OMS Industries와 신설 법인 설립 계약(회사 발표, 세부 미확인)",
+   "kind": "8-K"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-03-12",
+   "kind": "실적",
+   "tag": "FY2025 실적·2026 가이던스",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-12",
+   "kind": "실적",
+   "tag": "1Q26 실적",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-09-10",
+   "kind": "실적",
+   "tag": "1H26 실적",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "실적",
+   "tag": "9M26·Lockheed 계약",
+   "q": "3Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-17",
+   "kind": "내러티브",
+   "tag": "Iceye 공개매수 €41"
+  }
+ ],
+ "terms": {
+  "Vega C": "Avio가 주계약자인 유럽 소형 위성 발사체",
+  "Vega E": "Vega C의 상단을 메탄 액체 엔진으로 바꾸는 차세대형",
+  "Ariane 6": "유럽 대형 발사체(ArianeGroup 주계약)",
+  "P120C": "Vega C 1단과 Ariane 6 부스터로 함께 쓰는 대형 고체 모터",
+  "Zefiro 40": "Vega C 2단 고체 모터",
+  "Zefiro 9": "Vega C 3단 고체 모터",
+  "AVUM+": "Vega C의 재점화 상단 액체 모듈",
+  "M10": "Vega E 상단용 메탄 엔진",
+  "Europropulsion": "Avio와 ArianeGroup의 P120C 생산 합작사",
+  "Aster 30": "MBDA의 유럽 방공 미사일",
+  "CAMM-ER": "MBDA의 사거리 연장형 방공 미사일",
+  "PrSM": "Lockheed Martin의 미 육군 정밀 타격 탄도 미사일",
+  "ER GMLRS": "Lockheed Martin의 사거리 연장 유도 다연장 로켓",
+  "SM-6": "Raytheon의 함대공·탄도탄 요격 미사일",
+  "SM-3": "Raytheon의 탄도탄 요격 미사일",
+  "Mk 104": "SM 계열 미사일의 이중 추력 로켓 모터",
+  "Tomahawk": "Raytheon의 함정 발사 순항 미사일",
+  "IRIDE": "이탈리아 지구 관측 위성군 사업",
+  "NIMBUS": "IRIDE 사업의 소형 합성개구레이더(SAR) 위성",
+  "SAR": "구름·밤에도 지표를 찍는 합성개구레이더",
+  "골든 파워": "이탈리아 정부가 전략 기업 인수를 막거나 조건을 붙이는 특별권한",
+  "CFIUS": "미국 외국인투자위원회",
+  "ESA": "유럽우주국",
+  "Colleferro": "Avio 본사·생산 단지가 있는 이탈리아 도시",
+  "Kourou": "프랑스령 기아나의 유럽 발사장",
+  "과염소산암모늄": "고체 추진제의 산화제",
+  "믹서": "고체 추진제를 섞는 대형 설비 — 공장 캐파 단위",
+  "MBDA": "유럽 미사일 합작사",
+  "BEUR": "십억 유로",
+  "MTG-I2": "기상위성 Meteosat 3세대 영상 위성 2호",
+  "Sentinel-3C": "유럽 코페르니쿠스 해양·지표 관측 위성",
+  "FLEX": "ESA의 식생 형광 관측 위성",
+  "AVUM": "Vega 발사체의 상단 액체 추진 모듈",
+  "ER": "사거리 연장형",
+  "GMLRS": "유도 다연장 로켓",
+  "SM": "Raytheon의 함대공 미사일 계열",
+  "GDP": "국내총생산",
+  "MAR": "EU 시장 남용 규정(경영진 거래 공시 근거)"
+ },
+ "names": [
+  "Avio",
+  "AVIO",
+  "Avio USA",
+  "USA",
+  "NIMBU",
+  "OMS",
+  "Iceye",
+  "ICEYE",
+  "Iris 2",
+  "Leonardo",
+  "Advent",
+  "Lockheed Martin",
+  "Lockheed",
+  "Raytheon",
+  "RTX",
+  "MBDA",
+  "ArianeGroup",
+  "Arianespace",
+  "Northrop Grumman",
+  "L3Harris",
+  "Aerojet Rocketdyne",
+  "Rheinmetall",
+  "Hensoldt",
+  "Rocket Lab",
+  "Nammo",
+  "X-Bow",
+  "OMS Industries",
+  "Mediobanca",
+  "Equita",
+  "Intesa Sanpaolo",
+  "Berenberg",
+  "Reuters",
+  "Bloomberg",
+  "WSJ",
+  "Teleborsa",
+  "Fincantieri",
+  "Thales",
+  "Safran"
+ ],
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "pass",
+    "why": "미국 미사일 모터 수요(Tomahawk 수주 약 $23~24B — CEO 인용)와 ESA 발사 확대가 지금 매출(€600M)보다 훨씬 큰 시장이다. 반대 근거: 컨센서스 매출 경로는 연 11.9%로 5년 2배(연 14.9%)에 못 미친다 — 통과는 컨센서스에 아직 없는 미국 계약 물량에 기댄 판정이고, Avio 몫은 계약 전이라 정량화되지 않았다",
+    "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "조정 EBITDA 마진 4.5%·EBIT 마진 0.4%(9M26) — 해자가 있다고 보는 위치에서도 자본수익률이 자본비용에 못 미친다",
+    "evidence": "Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html"
+   },
+   "reinvestment": {
+    "verdict": "unknown",
+    "why": "€400M 증자·€109M Advent 자금을 미국 공장에 넣는 중이다 — 가동 전이라 재투자 수익을 잴 재료가 없다",
+    "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   "people": {
+    "verdict": "pass",
+    "why": "CEO가 2015년부터 같은 전략(고체 추진 확장·미국 진출)을 밀어 계약까지 끌고 왔다. 반대 근거: 증설 자금을 확보하지 못한 채 물량 상방만 시사했다",
+    "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "11월 Lockheed 프레임워크 서명과 미국 물량 상향 시사 — 방향은 위다",
+    "evidence": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "선행 EV/EBITDA 약 38배로 동종 중앙(약 19배)의 두 배이고 가격이 공개매수가 €41에 붙어 있다 — 시장이 모르는 숫자가 아니라 인수 가격이 주가를 정한다",
+    "evidence": "knowledge/models/companies/it-avio/datapack.json(multiples_now·peers)"
+   }
+  },
+  "dissent": {
+   "view": "moat_returns",
+   "why": "고체 모터 위치는 강하지만 이익률이 4~5%라 해자가 이익으로 보이지 않는다 — 미국 공장이 돌아야 비로소 수익성 개선을 잴 수 있다"
+  },
+  "hold": {
+   "kpis": [
+    "조정 EBITDA 마진 6% 이상(FY2027)",
+    "Raytheon 장기 계약 서명",
+    "미국 공장 가동 일정(기계 반입·첫 모터)"
+   ],
+   "rule": "공개매수 결과와 무관하게 마진·미국 공장 일정이 지켜지면 투자 논리는 유지된다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "주가는 공개매수가 €41에 묶여 있다",
+    "claim": "11/17 Iceye가 주당 €41 현금 공개매수를 냈고 주가는 €41.65로 그보다 1.6% 높다",
+    "evidence": "11/16 €34.10 → 11/17 €39.18(+14.9%), 12/17 €41.65",
+    "variant": "시장은 가격 상향이나 경쟁 입찰을 조금 넣고 있다. 제 판단은 Leonardo 29.9%와 골든 파워가 66.67% 문턱을 막을 위험이 더 크다는 것이다",
+    "proof": "골든 파워 결정·Leonardo 응모 여부",
+    "source": "Iceye(Iris 2 S.p.A.) 공개매수 발표 보도(2026-11-17) https://thenextweb.com/news/finlands-iceye-bids-e2-05bn-for-italian-rocket-maker-avio",
+    "kvd": "위험 해소",
+    "kpi": "공개매수 성사 여부",
+    "threshold": "Leonardo 응모 또는 66.67% 달성(실패면 공개매수 전 가격 €34대로 되돌아갈 위험)",
+    "by": "2027-1Q(공개매수 종결 목표)"
+   },
+   {
+    "title": "미국 공장이 이익률을 바꿀 수 있나",
+    "claim": "Lockheed가 버지니아 공장 캐파를 프로그램 기간 동안 예약했고 Raytheon 계약이 뒤따른다",
+    "evidence": "기본 700톤/년, 2,100톤까지 확장 가능 — 증설 결정 2027년",
+    "variant": "가동 전이라 지금 이익에는 비용(2026년 €8~9M)만 있다. 계약 형태가 프레임워크라 매출로 바로 읽지 않는다(금지표)",
+    "proof": "Raytheon 계약 서명·첫 개별 발주 금액",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+    "kvd": "매출 성장",
+    "kpi": "미국 계약 서명·개별 발주액",
+    "threshold": "Raytheon 계약 2027-06까지 서명(미서명이면 훼손)",
+    "by": "2027-06"
+   },
+   {
+    "title": "4분기가 연간 이익의 절반",
+    "claim": "9M 조정 EBITDA €18.6M — 가이던스 €29~37M을 채우려면 4분기에 €10~18M이 필요하다",
+    "evidence": "FY25 4분기 조정 EBITDA 약 €18.4M(계산)",
+    "variant": "매출은 상단 쪽이지만 이익은 중간 쪽일 수 있다고 CEO가 말했다 — 마진 개선이 숫자로 보이는지가 갈림길",
+    "proof": "FY2026 조정 EBITDA €33M 이상",
+    "source": "Avio 9M26 실적 콜 전문(2026-11-11) https://www.avio.com/investor-relations",
+    "kvd": "이익률",
+    "kpi": "조정 EBITDA 마진",
+    "threshold": "FY2026 5.7% 이상(€33M ÷ €575M)",
+    "by": "FY2026 실적(2027-03)"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-09-10",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "1H26 실적 — 1년 종가 저점",
+    "reaction": "9/9 €28.80 → 9/10 €28.01(−2.7%)"
+   },
+   {
+    "date": "2026-11-11",
+    "status": "완료",
+    "kind": "생성",
+    "event": "9M26·Lockheed 프레임워크·미국 물량 상방 시사",
+    "reaction": "11/10 €32.28 → 11/12 €32.67(+1.2%)"
+   },
+   {
+    "date": "2026-11-17",
+    "status": "완료",
+    "kind": "생성",
+    "event": "Iceye €41 공개매수",
+    "reaction": "11/16 €34.10 → 11/17 €39.18(+14.9%)"
+   },
+   {
+    "date": "2026-12-10",
+    "status": "완료",
+    "kind": "확인",
+    "event": "Leonardo 지분 최대 29.9% 확대 승인",
+    "reaction": "12/9 €40.43 → 12/11 €40.90(+1.2%)"
+   },
+   {
+    "date": "2026-12-23",
+    "status": "예정",
+    "kind": "확인",
+    "event": "Vega C IRIDE 6기 발사",
+    "check": "발사 성공",
+    "then": "성공 → 2026년 Vega 3회 달성, 실패 → 발사체 신뢰도 훼손(약세)"
+   },
+   {
+    "date": "2027-1Q(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "골든 파워 결정·공개매수 기간",
+    "check": "정부 조건과 Leonardo 응모 여부",
+    "then": "성사 → €41 현금화, 실패 → 펀더멘털 가격으로(약세)"
+   },
+   {
+    "date": "2027-03(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY2026 실적·2027 가이던스",
+    "check": "조정 EBITDA €33M 이상, 미국 증설 결정",
+    "then": "이상이면 기본, 미만이면 약세"
+   }
+  ],
+  "trade": {
+   "watch": "공개매수가 €41과 11월 공개매수 전 €32~34 사이가 핵심 가격대다",
+   "confirm": "골든 파워 승인과 Leonardo 응모, 또는 Raytheon 계약·마진 개선",
+   "invalid": "공개매수 철회 또는 미국 공장 일정 지연",
+   "trim": "€41 위는 경쟁 입찰을 전제로 한 가격이다 — 공개 근거가 없다",
+   "style": "인수 이벤트가 걸린 가격 — 가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "미국 고체 모터 부족의 유일한 신규 공급자 — 공장이 차면 이익이 몇 배가 된다",
+    "evidence": [
+     "Lockheed 프레임워크",
+     "Tomahawk 수주 약 $23~24B(CEO 인용)"
+    ],
+    "falsifier": "Raytheon 계약 무산"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "€41 현금 공개매수가 바닥이고 Leonardo 개입으로 가격 상향 여지가 있다",
+    "evidence": [
+     "공개매수 €41",
+     "Leonardo 29.9% 확대 승인"
+    ],
+    "falsifier": "공개매수 철회"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "가격이 공개매수가에 붙어 있어 위아래가 다 막혀 있다",
+    "evidence": [
+     "주가 €41.65 vs €41",
+     "66.67% 응모 조건"
+    ],
+    "falsifier": "경쟁 입찰 등장"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "선행 EV/EBITDA 38배에 마진 4.5% — 공개매수가 깨지면 펀더멘털로는 €30대 초반",
+    "evidence": [
+     "9M 조정 EBITDA 마진 4.5%",
+     "공개매수 전 종가 €34.10"
+    ],
+    "falsifier": "FY27 EBITDA 마진 8% 이상"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "Leonardo 29.9%와 정부가 거래를 막으면 차익 매수가 한꺼번에 빠진다",
+    "evidence": [
+     "11/17 거래량 787만 주(평소 약 8배)",
+     "정부 조건 부과 방침(12/4)"
+    ],
+    "falsifier": "골든 파워 무조건 승인"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "미국 모터 재고가 바닥이고 공급자는 둘뿐이다"
+     },
+     {
+      "seat": "Buy",
+      "text": "€41 현금 공개매수가 있다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "가격이 공개매수가에 붙어 있다"
+     },
+     {
+      "seat": "Sell",
+      "text": "마진 4.5%에 EV/EBITDA 38배다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "Leonardo 29.9%가 66.67%를 막는다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "프레임워크는 매출이 아니다 — 공장은 착공 단계다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "Lockheed가 캐파를 예약한 것 자체가 수요의 증거다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "Iceye는 Leonardo의 지분 유지·지배구조 참여에 열려 있다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "Leonardo CEO는 Iceye 지분 교환을 우선순위가 아니라고 했다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "증설 자금이 없어 저리 대출을 기다린다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "공개매수 전 €34도 미국 사업 기대가 이미 든 가격이다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "Raytheon 계약이 나오면 이야기가 숫자가 된다"
+     },
+     {
+      "seat": "Buy",
+      "text": "현금 공개매수가 하방을 받친다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "골든 파워 결정이 먼저다"
+     },
+     {
+      "seat": "Sell",
+      "text": "공개매수가 깨지면 펀더멘털 가격은 훨씬 낮다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "차익 매수 물량이 위험이다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Neutral",
+    "Neutral": "Neutral",
+    "Sell": "Sell",
+    "Strong Sell": "Sell"
+   },
+   "reason": "살아남은 논거는 둘이다 — 미국 모터 부족이 진짜 수요라는 것과, 지금 가격은 펀더멘털이 아니라 공개매수 성사 확률에 달렸다는 것. 골든 파워·Leonardo 응모가 가른다",
+   "dissent": "Sell 자리: 공개매수가 깨지면 선행 EV/EBITDA 38배를 받칠 이익이 없다"
+  }
+ },
+ "ladder": {
+  "exit": {
+   "ev_ebitda": 18.0,
+   "ebitda_margin": 0.12,
+   "opm": 0.08,
+   "net_margin": 0.055,
+   "basis": "출구 EV/EBITDA 18배는 동종 중앙(약 19배) 바로 아래. EBITDA 마진 12%는 미국 공장이 가동돼 생산 계약 몫이 커진 성숙기를 가정(지금 4.5~6%, Hensoldt·Rheinmetall 15~19%보다 낮게). 감가상각 약 4%를 빼 영업이익률 8%, 순이익률 5.5%(추정)"
+  },
+  "base": {
+   "ebitda_margin": 0.058,
+   "eps": 0.36,
+   "basis": "FY25 조정 EBITDA 마진 6.4%(€34.8M ÷ €541.7M)와 9M26 4.5% 사이 — TTM 조정 EBITDA 약 €37.0M(FY25 €34.8M − 9M25 약 €16.4M + 9M26 €18.6M, 계산) ÷ TTM 매출 €600.3M = 6.2%에서 미국 비용 반영해 5.8%(추정). EPS = 2H25 €0.17 + 1H26 €0.19(희석)"
+  },
+  "refs": [
+   {
+    "label": "FY26 EBITDA 가이던스 중간(€M)",
+    "value": 33
+   },
+   {
+    "label": "FY27 EBITDA 추정(€M)",
+    "value": 44
+   },
+   {
+    "label": "FY28 EBITDA 추정(€M)",
+    "value": 60
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "경로 미확인",
+    "path": "시가총액 약 €4.1B — EBITDA 약 €200M(지금의 5배) 필요",
+    "outlook": "미국 공장 2,100톤 확장과 Raytheon·Lockheed 물량이 다 들어와야 한다 — 공개 근거 없음"
+   },
+   "3": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 €6.1B — EBITDA 약 €310M",
+    "outlook": "경로 없음"
+   },
+   "5": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 €10B",
+    "outlook": "경로 없음"
+   },
+   "10": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 €20B — Rheinmetall의 절반 크기",
+    "outlook": "10배는 희귀 사건이고 이 회사엔 공개 근거가 없다"
+   }
+  },
+  "summary": "시가총액 약 €2.04B($2.2B)라 사다리는 2·3·5·10배다. 2배부터 이익이 지금의 다섯 배가 돼야 해 경로가 보이지 않는다"
+ },
+ "multiple_view": {
+  "adj": -0.05,
+  "why": "−5%: 이익률이 동종(EBIT 10~19%)보다 훨씬 얇고(조정 EBIT 2% 안팎) 4분기에 이익이 몰려 추정 오차가 크다. 공개매수 프리미엄은 배수가 아니라 별도 위험으로 다룬다(약세 시나리오에 공개매수 철회를 넣었다)",
+  "evidence": [
+   "9M26 조정 EBIT €2.3M ÷ 매출 €409.7M = 0.6%(계산)",
+   "CEO: 이익의 절반이 4분기에 쌓여 연말까지 예측이 어렵다(9M26 콜)"
+  ]
+ },
+ "target_view": {
+  "adj": 0.0,
+  "why": "요인에 없는 조정은 하지 않는다 — 공개매수가 €41은 목표주가에 넣지 않고 본문에서 따로 다룬다"
+ },
+ "scenario_probs": {},
+ "scenario_probs_why": "계산값 그대로 — 조정 이유 없음",
+ "overrides": {},
+ "photos": [],
+ "people_pack": {
+  "route": "none",
+  "as_of": "2026-12-18",
+  "note": "해당 없음(이탈리아 상장 — SEC Form 4 없음). 이탈리아 내부자 거래 공시(MAR 경영진 거래)는 이번 회차 미대조"
+ },
+ "unknown_hunt": [
+  {
+   "item": "애널리스트 의견 분포·목표주가",
+   "tried": [
+    "Fiscal.ai 애널리스트 의견",
+    "Easyconomics 공개 시세 개요(0명)",
+    "노션 IB Report 검색(0건)"
+   ],
+   "found": "없음 — 9M 콜 질문 증권사 4곳만 확인"
+  },
+  {
+   "item": "부문별 이익·매출총이익",
+   "tried": [
+    "9M26 실적 보도(Teleborsa)",
+    "9M26 콜 전문",
+    "Fiscal.ai 부문 데이터"
+   ],
+   "found": "없음 — 부문 비중(발사체 60% 이상·방산 17%)만"
+  },
+  {
+   "item": "고객별 매출 몫",
+   "tried": [
+    "9M26 콜 전문",
+    "FY2025 실적 보도",
+    "Fiscal.ai 프로필"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "공급사 이름(추진제·케이스·노즐)",
+   "tried": [
+    "9M26 콜 전문",
+    "FY2025 실적 보도",
+    "업계 보도 검색"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "유럽 캐파(톤/년)·가동률",
+   "tried": [
+    "9M26 콜 전문",
+    "FY2025 실적 보도",
+    "회사 소개"
+   ],
+   "found": "없음 — 2027년 부스터 기준 약 90%만"
+  },
+  {
+   "item": "미국 공장 CAPEX·가동 시점",
+   "tried": [
+    "9M26 콜 전문",
+    "Reuters 보도",
+    "회사 사업계획 보도"
+   ],
+   "found": "없음 — 믹서당 수천만 달러(정성)"
+  },
+  {
+   "item": "희석 증권 수량",
+   "tried": [
+    "Fiscal.ai 반기 손익(희석 EPS)",
+    "공개매수 발표(주식 수)",
+    "Easyconomics 개요"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "OMS Industries 신설 법인 세부",
+   "tried": [
+    "레이더 수집함(회사 발표 제목)",
+    "Easyconomics 뉴스(0건)",
+    "웹 검색"
+   ],
+   "found": "없음 — 제목만 확인"
+  },
+  {
+   "item": "리드타임",
+   "tried": [
+    "9M26 콜 전문",
+    "FY2025 실적 보도",
+    "업계 보도"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "리스 할인율",
+   "tried": [
+    "Fiscal.ai 표준화 재무상태표",
+    "9M26 실적 보도",
+    "FY2025 실적 보도자료"
+   ],
+   "found": "없음 — 연차보고서 리스 주석 미대조"
+  },
+  {
+   "item": "주식보상 비용",
+   "tried": [
+    "Fiscal.ai 반기 현금흐름표",
+    "FY2025 실적 보도자료",
+    "Easyconomics 개요"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "2025년 10월 사업계획 숫자 목표",
+   "tried": [
+    "9M26 콜 전문",
+    "Reuters·ilsole24ore 보도 검색",
+    "FY2025 실적 보도자료"
+   ],
+   "found": "없음 — 물량 상방 정성 언급만"
+  },
+  {
+   "item": "AVUM+ 엔진·페어링·항전 공급사",
+   "tried": [
+    "9M26 콜 전문",
+    "회사 제품 소개",
+    "업계 보도 검색"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "반복 매출 비중",
+   "tried": [
+    "9M26 콜 전문",
+    "9M26 실적 보도",
+    "FY2025 실적 보도자료"
+   ],
+   "found": "없음 — 건별 계약"
+  },
+  {
+   "item": "미국 세출 조항(이 회사 프로그램 특정)",
+   "tried": [
+    "9M26 콜(회사 인용 FY27 예산 자료)",
+    "midterm 원천(정책 채널 0)",
+    "Reuters 보도 검색"
+   ],
+   "found": "없음 — 프라임 프로그램 단위만"
+  },
+  {
+   "item": "미국 공장 장비 반입·가동 일정",
+   "tried": [
+    "9M26 콜 전문",
+    "착공식 보도",
+    "Reuters 보도"
+   ],
+   "found": "없음 — 착공만 확인"
+  },
+  {
+   "item": "유럽 증설 계획",
+   "tried": [
+    "9M26 콜 전문",
+    "FY2025 실적 보도자료",
+    "9M26 실적 보도"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "전체 거점 수",
+   "tried": [
+    "회사 소개",
+    "9M26 콜",
+    "Easyconomics 개요(직원 1,643명만)"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "2배 경로 근거(EBITDA 5배)",
+   "tried": [
+    "합성 추정 FY2028",
+    "9M26 콜 물량 언급",
+    "회사 사업계획 보도"
+   ],
+   "found": "없음 — 공개 근거 없음"
+  },
+  {
+   "item": "CFO 이력·경영진 정계 연결",
+   "tried": [
+    "9M26 콜",
+    "회사 소개",
+    "언론 검색"
+   ],
+   "found": "없음"
+  }
+ ],
+ "sources": [
+  "Avio 9M26 실적 콜 전문(2026-11-11) https://api.fiscal.ai/v1/company/ir-events/transcript/q3-2026?companyKey=XMIL_AVIO",
+  "Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html",
+  "Avio FY2025 실적 보도자료(2026-03-12) https://www.avio.com/press-release/fy-2025-results-record-high-order-backlog-and-revenues-growth-path-continue-2026",
+  "Iceye(Iris 2 S.p.A.) 공개매수 발표 보도(2026-11-17) https://thenextweb.com/news/finlands-iceye-bids-e2-05bn-for-italian-rocket-maker-avio",
+  "Leonardo 보도자료 — 이사회, Avio 지분 최대 29.9%까지 확대 승인(2026-12-10) https://www.leonardo.com/en/press-release",
+  "Reuters 보도 — 이탈리아 정부, Avio-Iceye 거래에 조건 부과 방침(2026-12-04) https://www.reuters.com",
+  "Leonardo 지분 확대·Iceye 입장 보도(Reuters, 2026-12-10·11) https://live.euronext.com/en/financial-news/leonardo-eyes-bigger-stake-avio-italy-reviews-iceyes-bid",
+  "Avio 보도자료 — Vega C IRIDE NIMBUS SAR 6기 발사 12/23(2026-12-15) https://www.avio.com/press-release",
+  "Avio 보도자료 — OMS Industries와 신설 법인 계약(2026-12-16) https://www.avio.com/press-release",
+  "Avio 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.avio.com/investor-relations",
+  "TradingView MIL:AVIO 일봉(2026-12-18 조회) https://www.tradingview.com/symbols/MIL-AVIO/",
+  "공개 시세 개요(yfinance, 2026-12-18) https://www.avio.com/investor-relations",
+  "보강 적용: D-20261216-01, R-20261126-01, X-20261121-01, R-20261107-01, R-20261103-01, R-20261031-01(SEC 해당 없음 — 회사 보도·콜로 대신), R-20261030-01"
+ ],
+ "raw": {
+  "retrieved_at": "2026-12-18T18:30:00+09:00",
+  "source_note": "원자료 = Fiscal.ai 표준화 재무(반기·분기)·자체 추정(애널리스트 커버리지 없음), 9M26 콜 전문, 회사 실적 보도(Teleborsa), 공개 시세 개요(yfinance via Easyconomics 12/18), TradingView 일봉",
+  "fiscal_profile": {
+   "price": 41.65,
+   "market_cap": 2.0383,
+   "total_cash": 0.6245,
+   "total_debt": 0.01,
+   "shares_outstanding": 0.048937234,
+   "as_of": "2026-12-17",
+   "balance_date": "2026-09-30",
+   "auditUrl": "https://fiscal.ai/company/BIT-AVIO"
+  },
+  "shares_cover_implied": 0.048937234,
+  "estimates_sales_m": {
+   "2026-03-31": 138.62,
+   "2026-06-30": 138.62,
+   "2026-09-30": 132.46,
+   "2026-12-31": 165.3,
+   "2027-03-31": 140.0,
+   "2027-06-30": 155.0,
+   "2027-09-30": 125.95,
+   "2027-12-31": 219.05
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025-09-30": 0.116125,
+    "2025-12-31": 0.207202,
+    "2026-03-31": 0.138622,
+    "2026-06-30": 0.138622
+   },
+   "op_income": {
+    "2025-09-30": 2.7e-05,
+    "2025-12-31": 0.01179,
+    "2026-03-31": 0.000617,
+    "2026-06-30": 0.000617
+   },
+   "note": "1Q·2Q26 = 반기 ÷ 2(표준화 재무). 4Q25 총수익 €207.2M은 순매출 역산 €190.6M과 정의 차이"
+  },
+  "periods": {
+   "FY25": {
+    "rev": 541.7,
+    "ebitda_rep": 32.3,
+    "ebitda_adj": 34.8,
+    "ni": 11.6,
+    "backlog": 2166,
+    "nfp": 591.7
+   },
+   "9M26": {
+    "rev": 409.7,
+    "ebitda_rep": 17.9,
+    "ebitda_adj": 18.6,
+    "ebit_rep": 1.7,
+    "ebit_adj": 2.3,
+    "nfp": 614.5,
+    "backlog": 1993,
+    "orders": 237
+   },
+   "unit": "€M"
+  },
+  "balance_2026_06_30": {
+   "cash": 0.545467,
+   "inventories": 0.371769,
+   "ppe": 0.232511,
+   "intangibles": 0.136161,
+   "goodwill": 0.062829,
+   "unearned_revenue": 0.690292,
+   "lease_current": 0.003335,
+   "lease_lt": 0.00641,
+   "equity": 0.711969,
+   "total_assets": 1.670325,
+   "source": "Avio 반기·연간 재무제표(표준화 재무, 2026-06-30까지) https://www.avio.com/investor-relations"
+  },
+  "balance_2026_09_30": {
+   "net_cash": 0.6145,
+   "note": "회사 순금융포지션(9M26 보도) — 현금·차입 분해 미공시",
+   "source": "Avio 9M26 실적 보도(Teleborsa, 2026-11-11) https://www.teleborsa.it/DettaglioNews/181_2026-11-11_TLB/Avio-nove-mesi-solidi-con-ricavi-ed-Ebitda-in-crescita-a-doppia-cifra.html"
+  },
+  "contractual": {
+   "purchase_orders": "미공시(이탈리아 회사 — 이번 회차 연차보고서 약정 주석 미대조)",
+   "restricted_cash": "미확인",
+   "source": "Avio FY2025 실적 보도자료(2026-03-12) https://www.avio.com/press-release/fy-2025-results-record-high-order-backlog-and-revenues-growth-path-continue-2026"
+  },
+  "offer": {
+   "price": 41.0,
+   "shares": 50064811,
+   "treasury": 1127577,
+   "equity_value_b": 2.053,
+   "min_acceptance": 0.6667,
+   "premium_1d": 0.213,
+   "premium_1m_vwap": 0.296,
+   "source": "Iceye(Iris 2 S.p.A.) 공개매수 발표 보도(2026-11-17) https://thenextweb.com/news/finlands-iceye-bids-e2-05bn-for-italian-rocket-maker-avio"
+  }
+ },
+ "multiples_now": {
+  "pe_fwd": 193.63,
+  "ev_ebitda_fwd": 38.16,
+  "pe_fwd2": null,
+  "ev_ebitda_fwd2": 29.31,
+  "pe_fwd3": null,
+  "ev_ebitda_fwd3": 21.49
+ },
+ "forward": {
+  "as_of": "2026-12-18",
+  "ntm": {
+   "eps": 0.21500000000000002,
+   "ebitda": 38800000,
+   "ebit": 14371614,
+   "revenue": 592755944,
+   "rev_ttm": 600571230
+  },
+  "horizons": {
+   "2": {
+    "eps": null,
+    "ebitda": 50511952,
+    "ext": 0
+   },
+   "3": {
+    "eps": null,
+    "ebitda": 68913437.0909091,
+    "ext": 2
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": true
+  },
+  "src": {
+   "pe_fwd": "fiscal",
+   "ev_ebitda_fwd": "fiscal"
+  },
+  "source": "Fiscal.ai Forward 배수(다음 4개 분기 추정) → Street Forward. 과거 = 월말 가격 ÷ 그 시점 다음 4개 분기 추정(company_analyst_estimates history). Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-06-30",
+    "value": 104.28
+   },
+   {
+    "date": "2025-09-30",
+    "value": 171.42
+   },
+   {
+    "date": "2025-12-31",
+    "value": 127.61
+   },
+   {
+    "date": "2026-06-30",
+    "value": 84.41
+   }
+  ],
+  "pe_ttm_source": "Fiscal.ai company_ratios LTM ratio_price_to_earnings(분기말 가격 ÷ 최근 4개 분기 GAAP EPS)"
+ },
+ "quarters_hist": {
+  "source": "Fiscal.ai company_financials_standardized",
+  "key": "BIT_AVIO",
+  "currency": "EUR",
+  "q": [
+   {
+    "period": "2015-12-31",
+    "rev": 104308451,
+    "cogs": 89293509,
+    "gp": 15014942,
+    "sga": null,
+    "rd": null,
+    "da": 4528504,
+    "other": 6083346,
+    "op": 4403092
+   },
+   {
+    "period": "2016-09-30",
+    "rev": 199057000,
+    "cogs": 181040850,
+    "gp": 18016150,
+    "sga": null,
+    "rd": null,
+    "da": 12143000,
+    "other": 2144716,
+    "op": 3728434
+   },
+   {
+    "period": "2017-03-31",
+    "rev": 50643632,
+    "cogs": 46716856,
+    "gp": 3926776,
+    "sga": null,
+    "rd": null,
+    "da": 1664860,
+    "other": 632247,
+    "op": 1629669
+   },
+   {
+    "period": "2017-06-30",
+    "rev": 50643632,
+    "cogs": 46716856,
+    "gp": 3926776,
+    "sga": null,
+    "rd": null,
+    "da": 1664860,
+    "other": 632247,
+    "op": 1629669
+   },
+   {
+    "period": "2017-09-30",
+    "rev": 112022211,
+    "cogs": 95392251,
+    "gp": 16629960,
+    "sga": null,
+    "rd": null,
+    "da": 3649546,
+    "other": 2616788,
+    "op": 10363627
+   },
+   {
+    "period": "2017-12-31",
+    "rev": 112022211,
+    "cogs": 95392251,
+    "gp": 16629960,
+    "sga": null,
+    "rd": null,
+    "da": 3649546,
+    "other": 2616788,
+    "op": 10363627
+   },
+   {
+    "period": "2018-03-31",
+    "rev": 101002464,
+    "cogs": 91257748,
+    "gp": 9744716,
+    "sga": null,
+    "rd": null,
+    "da": 3420630,
+    "other": 2491957,
+    "op": 3832130
+   },
+   {
+    "period": "2018-06-30",
+    "rev": 101002464,
+    "cogs": 91257748,
+    "gp": 9744716,
+    "sga": null,
+    "rd": null,
+    "da": 3420630,
+    "other": 2491957,
+    "op": 3832130
+   },
+   {
+    "period": "2018-09-30",
+    "rev": 118845214,
+    "cogs": 102616447,
+    "gp": 16228767,
+    "sga": null,
+    "rd": null,
+    "da": 3595299,
+    "other": 2204923,
+    "op": 10428546
+   },
+   {
+    "period": "2018-12-31",
+    "rev": 118845214,
+    "cogs": 102616447,
+    "gp": 16228767,
+    "sga": null,
+    "rd": null,
+    "da": 3595299,
+    "other": 2204923,
+    "op": 10428546
+   },
+   {
+    "period": "2019-03-31",
+    "rev": 95498500,
+    "cogs": 85817500,
+    "gp": 9681000,
+    "sga": null,
+    "rd": null,
+    "da": 4009500,
+    "other": 1633500,
+    "op": 4038000
+   },
+   {
+    "period": "2019-06-30",
+    "rev": 95498500,
+    "cogs": 85817500,
+    "gp": 9681000,
+    "sga": null,
+    "rd": null,
+    "da": 4009500,
+    "other": 1633500,
+    "op": 4038000
+   },
+   {
+    "period": "2019-09-30",
+    "rev": 100062000,
+    "cogs": 84644000,
+    "gp": 15418000,
+    "sga": null,
+    "rd": null,
+    "da": 4019000,
+    "other": 2171000,
+    "op": 9228000
+   },
+   {
+    "period": "2019-12-31",
+    "rev": 100062000,
+    "cogs": 84644000,
+    "gp": 15418000,
+    "sga": null,
+    "rd": null,
+    "da": 4019000,
+    "other": 2171000,
+    "op": 9228000
+   },
+   {
+    "period": "2020-03-31",
+    "rev": 87655500,
+    "cogs": 77630000,
+    "gp": 10025500,
+    "sga": null,
+    "rd": null,
+    "da": 4194500,
+    "other": 1564000,
+    "op": 4267000
+   },
+   {
+    "period": "2020-06-30",
+    "rev": 87655500,
+    "cogs": 77630000,
+    "gp": 10025500,
+    "sga": null,
+    "rd": null,
+    "da": 4194500,
+    "other": 1564000,
+    "op": 4267000
+   },
+   {
+    "period": "2020-09-30",
+    "rev": 88139500,
+    "cogs": 76538500,
+    "gp": 11601000,
+    "sga": null,
+    "rd": null,
+    "da": 5448000,
+    "other": 2479000,
+    "op": 3674000
+   },
+   {
+    "period": "2020-12-31",
+    "rev": 88139500,
+    "cogs": 76538500,
+    "gp": 11601000,
+    "sga": null,
+    "rd": null,
+    "da": 5448000,
+    "other": 2479000,
+    "op": 3674000
+   },
+   {
+    "period": "2021-03-31",
+    "rev": 66439377,
+    "cogs": 61239768,
+    "gp": 5199610,
+    "sga": null,
+    "rd": null,
+    "da": 5238643,
+    "other": 1166107,
+    "op": -1205140
+   },
+   {
+    "period": "2021-06-30",
+    "rev": 66439377,
+    "cogs": 61239768,
+    "gp": 5199610,
+    "sga": null,
+    "rd": null,
+    "da": 5238643,
+    "other": 1166107,
+    "op": -1205140
+   },
+   {
+    "period": "2021-09-30",
+    "rev": 93607835,
+    "cogs": 81713327,
+    "gp": 11894508,
+    "sga": null,
+    "rd": null,
+    "da": 5337093,
+    "other": 922832,
+    "op": 5634584
+   },
+   {
+    "period": "2021-12-31",
+    "rev": 93607835,
+    "cogs": 81713327,
+    "gp": 11894508,
+    "sga": null,
+    "rd": null,
+    "da": 5337093,
+    "other": 922832,
+    "op": 5634584
+   },
+   {
+    "period": "2022-03-31",
+    "rev": 66758126,
+    "cogs": 64192558,
+    "gp": 2565568,
+    "sga": null,
+    "rd": null,
+    "da": 4687637,
+    "other": 986702,
+    "op": -3108771
+   },
+   {
+    "period": "2022-06-30",
+    "rev": 66758126,
+    "cogs": 64192558,
+    "gp": 2565568,
+    "sga": null,
+    "rd": null,
+    "da": 4687637,
+    "other": 986702,
+    "op": -3108771
+   },
+   {
+    "period": "2022-09-30",
+    "rev": 118930440,
+    "cogs": 106650591,
+    "gp": 12279849,
+    "sga": null,
+    "rd": null,
+    "da": 4905679,
+    "other": 3144083,
+    "op": 4230087
+   },
+   {
+    "period": "2022-12-31",
+    "rev": 118930440,
+    "cogs": 106650591,
+    "gp": 12279849,
+    "sga": null,
+    "rd": null,
+    "da": 4905679,
+    "other": 3144083,
+    "op": 4230087
+   },
+   {
+    "period": "2023-03-31",
+    "rev": 78860455,
+    "cogs": 74930100,
+    "gp": 3930355,
+    "sga": null,
+    "rd": null,
+    "da": 4525304,
+    "other": 1352938,
+    "op": -1947887
+   },
+   {
+    "period": "2023-06-30",
+    "rev": 78860455,
+    "cogs": 74930100,
+    "gp": 3930355,
+    "sga": null,
+    "rd": null,
+    "da": 4525304,
+    "other": 1352938,
+    "op": -1947887
+   },
+   {
+    "period": "2023-09-30",
+    "rev": 92987690,
+    "cogs": 84299931,
+    "gp": 8687759,
+    "sga": null,
+    "rd": null,
+    "da": 3116389,
+    "other": 1009488,
+    "op": 4561882
+   },
+   {
+    "period": "2023-12-31",
+    "rev": 92987690,
+    "cogs": 84299931,
+    "gp": 8687759,
+    "sga": null,
+    "rd": null,
+    "da": 3116389,
+    "other": 1009488,
+    "op": 4561882
+   },
+   {
+    "period": "2024-09-30",
+    "rev": 97271594,
+    "cogs": 91536967,
+    "gp": 5734627,
+    "sga": null,
+    "rd": null,
+    "da": 4268558,
+    "other": 1749104,
+    "op": -283035
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 172542716,
+    "cogs": 157087670,
+    "gp": 15455046,
+    "sga": null,
+    "rd": null,
+    "da": 4708726,
+    "other": 1702336,
+    "op": 9043984
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 116124925,
+    "cogs": 110053082,
+    "gp": 6071843,
+    "sga": null,
+    "rd": null,
+    "da": 5046400,
+    "other": 998644,
+    "op": 26799
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 207202249,
+    "cogs": 187841430,
+    "gp": 19360819,
+    "sga": null,
+    "rd": null,
+    "da": 5282946,
+    "other": 2288030,
+    "op": 11789843
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 138622028,
+    "cogs": 131341381,
+    "gp": 7280648,
+    "sga": null,
+    "rd": null,
+    "da": 5336135,
+    "other": 1327917,
+    "op": 616596
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 138622028,
+    "cogs": 131341381,
+    "gp": 7280648,
+    "sga": null,
+    "rd": null,
+    "da": 5336135,
+    "other": 1327917,
+    "op": 616596
+   }
+  ]
+ }
+}
