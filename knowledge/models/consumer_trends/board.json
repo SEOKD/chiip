@@ -1,18 +1,18 @@
 {
- "day": "2026-12-13",
- "macro_as_of": "2026-12-13T05:40:58+09:00",
- "discovery_as_of": "2026-12-12T13:53:23+09:00",
+ "day": "2026-12-18",
+ "macro_as_of": "2026-12-18T09:12:08+09:00",
+ "discovery_as_of": "2026-12-17T16:43:11+09:00",
  "heat": {
   "us": [
    {
     "id": "us-sporting",
     "name": "스포츠·취미·악기·서점",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.0914,
-    "accel_pp": -1.55,
-    "z": 1.7,
-    "real_yoy3": null,
+    "month": "2026-11",
+    "yoy3": 0.1037,
+    "accel_pp": 0.21,
+    "z": 1.98,
+    "real_yoy3": 0.023,
     "flag": null,
     "noisy": false,
     "exposure": [
@@ -27,10 +27,10 @@
     "id": "us-nonstore",
     "name": "무점포(온라인 포함)",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.1037,
-    "accel_pp": 1.72,
-    "z": 1.49,
+    "month": "2026-11",
+    "yoy3": 0.1108,
+    "accel_pp": 2.62,
+    "z": 1.79,
     "real_yoy3": null,
     "flag": null,
     "noisy": false,
@@ -44,31 +44,14 @@
     ]
    },
    {
-    "id": "us-misc",
-    "name": "기타 소매(펫·선물 등)",
-    "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.1374,
-    "accel_pp": 3.67,
-    "z": 1.05,
-    "real_yoy3": null,
-    "flag": null,
-    "noisy": false,
-    "exposure": [
-     "CHWY",
-     "PETS",
-     "FIVE"
-    ]
-   },
-   {
     "id": "us-electronics",
     "name": "전자·가전점",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.0824,
-    "accel_pp": 2.01,
-    "z": 0.94,
-    "real_yoy3": null,
+    "month": "2026-11",
+    "yoy3": 0.084,
+    "accel_pp": 1.73,
+    "z": 1.16,
+    "real_yoy3": 0.0464,
     "flag": null,
     "noisy": false,
     "exposure": [
@@ -76,29 +59,13 @@
     ]
    },
    {
-    "id": "us-building",
-    "name": "건자재·원예",
-    "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.05,
-    "accel_pp": -0.27,
-    "z": 0.59,
-    "real_yoy3": null,
-    "flag": null,
-    "noisy": false,
-    "exposure": [
-     "HD",
-     "LOW"
-    ]
-   },
-   {
     "id": "us-furniture",
     "name": "가구·인테리어",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.0319,
-    "accel_pp": 4.43,
-    "z": 0.57,
+    "month": "2026-11",
+    "yoy3": 0.0466,
+    "accel_pp": 6.2,
+    "z": 0.9,
     "real_yoy3": null,
     "flag": null,
     "noisy": false,
@@ -109,13 +76,46 @@
     ]
    },
    {
+    "id": "us-building",
+    "name": "건자재·원예",
+    "region": "미국",
+    "month": "2026-11",
+    "yoy3": 0.0506,
+    "accel_pp": -0.32,
+    "z": 0.62,
+    "real_yoy3": null,
+    "flag": null,
+    "noisy": false,
+    "exposure": [
+     "HD",
+     "LOW"
+    ]
+   },
+   {
+    "id": "us-misc",
+    "name": "기타 소매(펫·선물 등)",
+    "region": "미국",
+    "month": "2026-11",
+    "yoy3": 0.0911,
+    "accel_pp": -3.36,
+    "z": 0.42,
+    "real_yoy3": null,
+    "flag": null,
+    "noisy": false,
+    "exposure": [
+     "CHWY",
+     "PETS",
+     "FIVE"
+    ]
+   },
+   {
     "id": "us-total",
     "name": "소매+외식 합계",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.0637,
-    "accel_pp": 0.66,
-    "z": 0.31,
+    "month": "2026-11",
+    "yoy3": 0.0657,
+    "accel_pp": 1.17,
+    "z": 0.4,
     "real_yoy3": null,
     "flag": null,
     "noisy": false,
@@ -125,10 +125,10 @@
     "id": "us-genmerch",
     "name": "종합소매(할인점·창고형)",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.0416,
-    "accel_pp": 0.2,
-    "z": 0.07,
+    "month": "2026-11",
+    "yoy3": 0.0385,
+    "accel_pp": -0.03,
+    "z": 0.03,
     "real_yoy3": null,
     "flag": null,
     "noisy": false,
@@ -147,11 +147,11 @@
     "id": "us-clothing",
     "name": "의류·잡화점",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.044,
-    "accel_pp": -0.43,
-    "z": -0.14,
-    "real_yoy3": null,
+    "month": "2026-11",
+    "yoy3": 0.0439,
+    "accel_pp": 0.16,
+    "z": -0.08,
+    "real_yoy3": 0.0079,
     "flag": null,
     "noisy": false,
     "exposure": [
@@ -169,11 +169,11 @@
     "id": "us-foodsvc",
     "name": "외식·주점",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.0652,
-    "accel_pp": 1.96,
-    "z": -0.32,
-    "real_yoy3": null,
+    "month": "2026-11",
+    "yoy3": 0.0739,
+    "accel_pp": 2.32,
+    "z": -0.18,
+    "real_yoy3": 0.037,
     "flag": null,
     "noisy": false,
     "exposure": [
@@ -189,14 +189,27 @@
     ]
    },
    {
+    "id": "us-pce",
+    "name": "개인소비지출(PCE·명목·서비스 포함)",
+    "region": "미국",
+    "month": "2026-10",
+    "yoy3": 0.0642,
+    "accel_pp": 0.21,
+    "z": -0.31,
+    "real_yoy3": null,
+    "flag": null,
+    "noisy": false,
+    "exposure": []
+   },
+   {
     "id": "us-grocery",
     "name": "식품·음료점",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": 0.0076,
-    "accel_pp": -0.54,
-    "z": -1.07,
-    "real_yoy3": null,
+    "month": "2026-11",
+    "yoy3": 0.0155,
+    "accel_pp": 0.93,
+    "z": -0.74,
+    "real_yoy3": -0.0082,
     "flag": null,
     "noisy": false,
     "exposure": [
@@ -209,10 +222,10 @@
     "id": "us-health",
     "name": "건강·개인용품점(드럭·화장품)",
     "region": "미국",
-    "month": "2026-10",
-    "yoy3": -0.0016,
-    "accel_pp": 1.73,
-    "z": -1.65,
+    "month": "2026-11",
+    "yoy3": 0.0103,
+    "accel_pp": 2.7,
+    "z": -1.22,
     "real_yoy3": null,
     "flag": null,
     "noisy": false,
@@ -595,9 +608,9 @@
     "id": "jp-inb-hk",
     "name": "방일객 홍콩",
     "region": "일본",
-    "month": "2026-10",
-    "yoy3": 0.0406,
-    "accel_pp": -25.59,
+    "month": "2026-11",
+    "yoy3": 0.0227,
+    "accel_pp": -26.78,
     "z": -0.32,
     "real_yoy3": null,
     "flag": null,
@@ -608,9 +621,9 @@
     "id": "jp-inb-kr",
     "name": "방일객 한국",
     "region": "일본",
-    "month": "2026-10",
-    "yoy3": 0.241,
-    "accel_pp": 6.25,
+    "month": "2026-11",
+    "yoy3": 0.2046,
+    "accel_pp": -1.91,
     "z": -0.34,
     "real_yoy3": null,
     "flag": null,
@@ -621,9 +634,9 @@
     "id": "jp-inb-tw",
     "name": "방일객 대만",
     "region": "일본",
-    "month": "2026-10",
-    "yoy3": 0.0875,
-    "accel_pp": -9.97,
+    "month": "2026-11",
+    "yoy3": 0.0994,
+    "accel_pp": -6.09,
     "z": -0.4,
     "real_yoy3": null,
     "flag": null,
@@ -634,9 +647,9 @@
     "id": "jp-inb-total",
     "name": "방일객 합계",
     "region": "일본",
-    "month": "2026-10",
-    "yoy3": -0.045,
-    "accel_pp": -1.1,
+    "month": "2026-11",
+    "yoy3": -0.0039,
+    "accel_pp": 5.01,
     "z": -0.44,
     "real_yoy3": null,
     "flag": null,
@@ -653,10 +666,10 @@
     "id": "jp-inb-us",
     "name": "방일객 미국",
     "region": "일본",
-    "month": "2026-10",
-    "yoy3": 0.0151,
-    "accel_pp": -2.79,
-    "z": -0.47,
+    "month": "2026-11",
+    "yoy3": 0.0335,
+    "accel_pp": 0.73,
+    "z": -0.46,
     "real_yoy3": null,
     "flag": null,
     "noisy": false,
@@ -666,10 +679,10 @@
     "id": "jp-inb-cn",
     "name": "방일객 중국",
     "region": "일본",
-    "month": "2026-10",
-    "yoy3": -0.5106,
-    "accel_pp": 6.71,
-    "z": -0.83,
+    "month": "2026-11",
+    "yoy3": -0.4396,
+    "accel_pp": 13.5,
+    "z": -0.8,
     "real_yoy3": null,
     "flag": null,
     "noisy": false,
@@ -855,6 +868,22 @@
     ]
    },
    {
+    "id": "eu-de-sporting_hobby",
+    "name": "독일 문화·레저 용품(책·스포츠·장난감)",
+    "region": "독일",
+    "month": "2026-10",
+    "yoy3": 0.0318,
+    "accel_pp": 2.98,
+    "z": 0.35,
+    "real_yoy3": null,
+    "flag": null,
+    "noisy": false,
+    "exposure": [
+     "ADS.DE 아디다스",
+     "PUM.DE 푸마"
+    ]
+   },
+   {
     "id": "eu-fr-furniture",
     "name": "프랑스 가정용품 전문점(가구·가전·철물)",
     "region": "프랑스",
@@ -886,29 +915,13 @@
     ]
    },
    {
-    "id": "eu-de-sporting_hobby",
-    "name": "독일 문화·레저 용품(책·스포츠·장난감)",
-    "region": "독일",
-    "month": "2026-10",
-    "yoy3": 0.0287,
-    "accel_pp": 2.6,
-    "z": 0.31,
-    "real_yoy3": null,
-    "flag": null,
-    "noisy": false,
-    "exposure": [
-     "ADS.DE 아디다스",
-     "PUM.DE 푸마"
-    ]
-   },
-   {
     "id": "eu-de-nonstore",
     "name": "독일 통신판매·온라인",
     "region": "독일",
     "month": "2026-10",
-    "yoy3": 0.0472,
-    "accel_pp": 0.17,
-    "z": 0.25,
+    "yoy3": 0.0478,
+    "accel_pp": 0.23,
+    "z": 0.26,
     "real_yoy3": null,
     "flag": null,
     "noisy": false,
@@ -982,14 +995,30 @@
     "name": "독일 가정용품 전문점(가구·가전·철물)",
     "region": "독일",
     "month": "2026-10",
-    "yoy3": -0.0076,
-    "accel_pp": 0.67,
-    "z": 0.17,
+    "yoy3": -0.0042,
+    "accel_pp": 1.04,
+    "z": 0.2,
     "real_yoy3": null,
     "flag": null,
     "noisy": false,
     "exposure": [
      "KGF.L 킹피셔"
+    ]
+   },
+   {
+    "id": "eu-de-grocery",
+    "name": "독일 식품·음료·담배",
+    "region": "독일",
+    "month": "2026-10",
+    "yoy3": -0.0127,
+    "accel_pp": -1.2,
+    "z": 0.03,
+    "real_yoy3": null,
+    "flag": null,
+    "noisy": false,
+    "exposure": [
+     "CA.PA 까르푸",
+     "AD.AS 아홀드델레이즈"
     ]
    },
    {
@@ -1004,22 +1033,6 @@
     "flag": null,
     "noisy": false,
     "exposure": []
-   },
-   {
-    "id": "eu-de-grocery",
-    "name": "독일 식품·음료·담배",
-    "region": "독일",
-    "month": "2026-10",
-    "yoy3": -0.013,
-    "accel_pp": -1.27,
-    "z": 0.02,
-    "real_yoy3": null,
-    "flag": null,
-    "noisy": false,
-    "exposure": [
-     "CA.PA 까르푸",
-     "AD.AS 아홀드델레이즈"
-    ]
    },
    {
     "id": "eu-it-sporting_hobby",
@@ -1155,6 +1168,22 @@
     "exposure": []
    },
    {
+    "id": "eu-de-electronics",
+    "name": "독일 정보통신기기 전문점",
+    "region": "독일",
+    "month": "2026-10",
+    "yoy3": 0.0057,
+    "accel_pp": -5.97,
+    "z": -0.26,
+    "real_yoy3": null,
+    "flag": null,
+    "noisy": false,
+    "exposure": [
+     "CEC.DE 세코노미(미디어마크트)",
+     "FNAC.PA 프낙다르티"
+    ]
+   },
+   {
     "id": "eu-nl-electronics",
     "name": "네덜란드 정보통신기기 전문점",
     "region": "네덜란드",
@@ -1191,6 +1220,19 @@
     ]
    },
    {
+    "id": "eu-de-total",
+    "name": "독일 소매 합계(연료 제외)",
+    "region": "독일",
+    "month": "2026-10",
+    "yoy3": -0.0106,
+    "accel_pp": -1.79,
+    "z": -0.42,
+    "real_yoy3": null,
+    "flag": null,
+    "noisy": false,
+    "exposure": []
+   },
+   {
     "id": "eu-es-grocery",
     "name": "스페인 식품·음료·담배",
     "region": "스페인",
@@ -1205,19 +1247,6 @@
      "CA.PA 까르푸",
      "AD.AS 아홀드델레이즈"
     ]
-   },
-   {
-    "id": "eu-de-total",
-    "name": "독일 소매 합계(연료 제외)",
-    "region": "독일",
-    "month": "2026-10",
-    "yoy3": -0.0126,
-    "accel_pp": -2.05,
-    "z": -0.48,
-    "real_yoy3": null,
-    "flag": null,
-    "noisy": false,
-    "exposure": []
    },
    {
     "id": "eu-fr-specialty",
@@ -1240,6 +1269,19 @@
     ]
    },
    {
+    "id": "eu-de-nonfood",
+    "name": "독일 비식품(연료 제외)",
+    "region": "독일",
+    "month": "2026-10",
+    "yoy3": -0.0095,
+    "accel_pp": -2.13,
+    "z": -0.53,
+    "real_yoy3": null,
+    "flag": null,
+    "noisy": false,
+    "exposure": []
+   },
+   {
     "id": "eu-es-furniture",
     "name": "스페인 가정용품 전문점(가구·가전·철물)",
     "region": "스페인",
@@ -1252,35 +1294,6 @@
     "noisy": false,
     "exposure": [
      "KGF.L 킹피셔"
-    ]
-   },
-   {
-    "id": "eu-de-nonfood",
-    "name": "독일 비식품(연료 제외)",
-    "region": "독일",
-    "month": "2026-10",
-    "yoy3": -0.0124,
-    "accel_pp": -2.45,
-    "z": -0.59,
-    "real_yoy3": null,
-    "flag": null,
-    "noisy": false,
-    "exposure": []
-   },
-   {
-    "id": "eu-de-electronics",
-    "name": "독일 정보통신기기 전문점",
-    "region": "독일",
-    "month": "2026-10",
-    "yoy3": -0.0274,
-    "accel_pp": -9.24,
-    "z": -0.67,
-    "real_yoy3": null,
-    "flag": null,
-    "noisy": false,
-    "exposure": [
-     "CEC.DE 세코노미(미디어마크트)",
-     "FNAC.PA 프낙다르티"
     ]
    },
    {
@@ -1369,9 +1382,9 @@
     "name": "독일 기타 상품 전문점(의류·신발·화장품·약국·시계 등)",
     "region": "독일",
     "month": "2026-10",
-    "yoy3": -0.0597,
-    "accel_pp": -6.12,
-    "z": -1.57,
+    "yoy3": -0.0582,
+    "accel_pp": -5.88,
+    "z": -1.54,
     "real_yoy3": null,
     "flag": "down",
     "noisy": false,
@@ -1559,9 +1572,9 @@
    "name": "독일 기타 상품 전문점(의류·신발·화장품·약국·시계 등)",
    "region": "독일",
    "month": "2026-10",
-   "yoy3": -0.0597,
-   "accel_pp": -6.12,
-   "z": -1.57,
+   "yoy3": -0.0582,
+   "accel_pp": -5.88,
+   "z": -1.54,
    "real_yoy3": null,
    "flag": "down",
    "noisy": false,
@@ -1591,92 +1604,242 @@
    ]
   }
  ],
+ "near": [
+  {
+   "id": "jp-watch",
+   "name": "일본 손목시계",
+   "region": "일본",
+   "month": "2026-10",
+   "yoy3": 0.9781,
+   "accel_pp": 33.86,
+   "z": 0.57,
+   "real_yoy3": null,
+   "flag": null,
+   "noisy": true,
+   "exposure": [
+    "8050.T 세이코",
+    "7762.T 시티즌",
+    "6952.T 카시오"
+   ],
+   "lack": "5년 z +0.57 < +1.5",
+   "score": 4.6125
+  },
+  {
+   "id": "jp-alcohol",
+   "name": "일본 주류",
+   "region": "일본",
+   "month": "2026-10",
+   "yoy3": 0.0569,
+   "accel_pp": 6.21,
+   "z": 1.49,
+   "real_yoy3": null,
+   "flag": null,
+   "noisy": false,
+   "exposure": [
+    "2502.T 아사히",
+    "2503.T 기린",
+    "2587.T 산토리식품"
+   ],
+   "lack": "5년 z +1.49 < +1.5",
+   "score": 3.063333333333333
+  },
+  {
+   "id": "us-furniture",
+   "name": "미국 가구·인테리어",
+   "region": "미국",
+   "month": "2026-11",
+   "yoy3": 0.0466,
+   "accel_pp": 6.2,
+   "z": 0.9,
+   "real_yoy3": null,
+   "flag": null,
+   "noisy": false,
+   "exposure": [
+    "RH",
+    "WSM",
+    "W"
+   ],
+   "lack": "5년 z +0.90 < +1.5",
+   "score": 2.666666666666667
+  },
+  {
+   "id": "us-nonstore",
+   "name": "미국 무점포(온라인 포함)",
+   "region": "미국",
+   "month": "2026-11",
+   "yoy3": 0.1108,
+   "accel_pp": 2.62,
+   "z": 1.79,
+   "real_yoy3": null,
+   "flag": null,
+   "noisy": false,
+   "exposure": [
+    "AMZN",
+    "ETSY",
+    "CHWY",
+    "W",
+    "EBAY",
+    "PDD"
+   ],
+   "lack": "가속 +2.6%p < +3%p",
+   "score": 2.066666666666667
+  },
+  {
+   "id": "us-sporting",
+   "name": "미국 스포츠·취미·악기·서점",
+   "region": "미국",
+   "month": "2026-11",
+   "yoy3": 0.1037,
+   "accel_pp": 0.21,
+   "z": 1.98,
+   "real_yoy3": 0.023,
+   "flag": null,
+   "noisy": false,
+   "exposure": [
+    "DKS",
+    "ASO",
+    "HAS",
+    "MAT",
+    "FNKO"
+   ],
+   "lack": "가속 +0.2%p < +3%p",
+   "score": 1.3900000000000001
+  },
+  {
+   "id": "uk-nonstore",
+   "name": "영국 무점포 판매액(원계열 지수)",
+   "region": "영국",
+   "month": "2026-10",
+   "yoy3": 0.1133,
+   "accel_pp": 0.17,
+   "z": 1.8,
+   "real_yoy3": null,
+   "flag": null,
+   "noisy": false,
+   "exposure": [],
+   "lack": "가속 +0.2%p < +3%p",
+   "score": 1.2566666666666666
+  }
+ ],
  "prices": [
   {
    "id": "us-cpi-toys",
    "name": "물가 장난감",
-   "month": "2026-09",
-   "yoy3": 0.043,
-   "accel_pp": 1.41,
-   "z": 1.74
+   "month": "2026-11",
+   "yoy3": 0.0807,
+   "accel_pp": 4.81,
+   "z": 3.0
   },
   {
    "id": "us-cpi-video",
    "name": "물가 영상·음향기기",
-   "month": "2026-09",
-   "yoy3": 0.0364,
-   "accel_pp": 0.93,
-   "z": 1.49
+   "month": "2026-11",
+   "yoy3": 0.0376,
+   "accel_pp": 0.42,
+   "z": 1.71
   },
   {
    "id": "us-cpi-footwear",
    "name": "물가 신발",
-   "month": "2026-09",
-   "yoy3": 0.0347,
-   "accel_pp": -1.02,
-   "z": 0.58
+   "month": "2026-11",
+   "yoy3": 0.0396,
+   "accel_pp": 0.24,
+   "z": 0.88
   },
   {
    "id": "us-cpi-apparel",
    "name": "물가 의류",
-   "month": "2026-09",
-   "yoy3": 0.0362,
-   "accel_pp": -0.67,
-   "z": 0.49
+   "month": "2026-11",
+   "yoy3": 0.036,
+   "accel_pp": -0.19,
+   "z": 0.55
   },
   {
    "id": "us-cpi-recreation",
    "name": "물가 레저",
-   "month": "2026-09",
-   "yoy3": 0.0269,
-   "accel_pp": 0.09,
-   "z": -0.29
+   "month": "2026-11",
+   "yoy3": 0.0366,
+   "accel_pp": 0.97,
+   "z": 0.51
+  },
+  {
+   "id": "us-ppi-final",
+   "name": "물가 PPI 최종수요",
+   "month": "2026-11",
+   "yoy3": 0.0614,
+   "accel_pp": 0.81,
+   "z": 0.44
+  },
+  {
+   "id": "us-ppi-core",
+   "name": "물가 PPI 근원(식품·에너지 제외)",
+   "month": "2026-11",
+   "yoy3": 0.0492,
+   "accel_pp": 0.27,
+   "z": 0.18
+  },
+  {
+   "id": "us-pce-price",
+   "name": "물가 PCE 전체",
+   "month": "2026-10",
+   "yoy3": 0.0366,
+   "accel_pp": 0.11,
+   "z": -0.2
+  },
+  {
+   "id": "us-cpi-all",
+   "name": "물가 CPI 전체",
+   "month": "2026-11",
+   "yoy3": 0.038,
+   "accel_pp": 0.43,
+   "z": -0.31
   },
   {
    "id": "us-cpi-foodhome",
    "name": "물가 가정 식품",
-   "month": "2026-09",
-   "yoy3": 0.0217,
-   "accel_pp": -0.63,
-   "z": -0.64
+   "month": "2026-11",
+   "yoy3": 0.0237,
+   "accel_pp": -0.11,
+   "z": -0.58
   },
   {
-   "id": "us-cpi-alcohol",
-   "name": "물가 주류",
-   "month": "2026-09",
-   "yoy3": 0.0171,
-   "accel_pp": -0.31,
-   "z": -0.92
+   "id": "us-pce-core",
+   "name": "물가 PCE 근원(식품·에너지 제외)",
+   "month": "2026-10",
+   "yoy3": 0.0315,
+   "accel_pp": 0.08,
+   "z": -0.63
   },
   {
    "id": "us-cpi-foodaway",
    "name": "물가 외식",
-   "month": "2026-09",
-   "yoy3": 0.0341,
-   "accel_pp": -0.08,
-   "z": -1.17
+   "month": "2026-11",
+   "yoy3": 0.0369,
+   "accel_pp": 0.32,
+   "z": -0.93
+  },
+  {
+   "id": "us-cpi-core",
+   "name": "물가 CPI 근원(식품·에너지 제외)",
+   "month": "2026-11",
+   "yoy3": 0.0276,
+   "accel_pp": 0.26,
+   "z": -1.06
+  },
+  {
+   "id": "us-cpi-alcohol",
+   "name": "물가 주류",
+   "month": "2026-11",
+   "yoy3": 0.0125,
+   "accel_pp": -0.67,
+   "z": -1.25
   }
  ],
  "alerts": [
   {
-   "source": "apple",
-   "country": "gb",
-   "feed": "top-free",
-   "rank": 2,
-   "prev_rank": null,
-   "kind": "신규 진입",
-   "name": "Netflix",
-   "artist": "Netflix, Inc.",
-   "issuer": {
-    "ticker": "NFLX",
-    "company": "넷플릭스"
-   },
-   "headline": "넷플릭스 앱 'Netflix' GB 무료 2위 신규 진입"
-  },
-  {
    "source": "steam",
-   "country": "jp",
-   "rank": 2,
+   "country": "us",
+   "rank": 10,
    "kind": "신규 진입",
    "name": "ACE COMBAT 8: WINGS OF THEVE",
    "publisher": "Bandai Namco Entertainment Inc.",
@@ -1684,28 +1847,41 @@
     "ticker": "7832.T",
     "company": "반다이남코"
    },
-   "headline": "반다이남코 게임 'ACE COMBAT 8: WINGS OF THEVE' 스팀 JP 판매 2위 신규 진입"
+   "headline": "반다이남코 게임 'ACE COMBAT 8: WINGS OF THEVE' 스팀 US 판매 10위 신규 진입"
   },
   {
    "source": "steam",
-   "country": "de",
-   "rank": 5,
+   "country": "jp",
+   "rank": 4,
    "kind": "신규 진입",
-   "name": "Gothic 1 Remake",
-   "publisher": "Alkimia Interactive|THQ Nordic",
+   "name": "ACE COMBAT 8: WINGS OF THEVE",
+   "publisher": "Bandai Namco Entertainment Inc.",
    "issuer": {
-    "ticker": "EMBRAC-B.ST",
-    "company": "엠브레이서"
+    "ticker": "7832.T",
+    "company": "반다이남코"
    },
-   "headline": "엠브레이서 게임 'Gothic 1 Remake' 스팀 DE 판매 5위 신규 진입"
+   "headline": "반다이남코 게임 'ACE COMBAT 8: WINGS OF THEVE' 스팀 JP 판매 4위 신규 진입"
+  },
+  {
+   "source": "steam",
+   "country": "jp",
+   "rank": 6,
+   "kind": "신규 진입",
+   "name": "Monster Hunter Wilds",
+   "publisher": "CAPCOM Co., Ltd.",
+   "issuer": {
+    "ticker": "9697.T",
+    "company": "캡콤"
+   },
+   "headline": "캡콤 게임 'Monster Hunter Wilds' 스팀 JP 판매 6위 신규 진입"
   },
   {
    "source": "wiki",
    "project": "en.wikipedia",
    "title": "Sonic the Hedgehog 4 (film)",
-   "views7": 172662,
-   "base7": 0,
-   "accel": 172663.0,
+   "views7": 116454,
+   "base7": 27582,
+   "accel": 4.2,
    "brand": {
     "ticker": "6460.T",
     "company": "세가사미",
@@ -1713,9 +1889,9 @@
     "group": "f6"
    },
    "kind": "브랜드",
-   "through": "2026-12-11",
+   "through": "2026-12-16",
    "also_wikis": [],
-   "headline": "세가사미 'Sonic the Hedgehog 4 (film)' 위키(en) 7일 조회 172,662 ×172663.0"
+   "headline": "세가사미 'Sonic the Hedgehog 4 (film)' 위키(en) 7일 조회 116,454 ×4.2"
   }
  ],
  "rising": {
@@ -1724,11 +1900,11 @@
     "source": "apple",
     "country": "us",
     "feed": "top-free",
-    "rank": 3,
+    "rank": 11,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Claude Duet by Anthropic",
-    "artist": "Anthropic PBC",
+    "name": "DFAS myPay",
+    "artist": "Defense Finance & Accounting Service",
     "issuer": null
    },
    {
@@ -1738,15 +1914,15 @@
     "rank": 12,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Tesla Robotaxi",
-    "artist": "Tesla, Inc.",
+    "name": "BlinkDrama - HD Short Dramas",
+    "artist": "Atlas Ventures Culture & Technology Limited",
     "issuer": null
    },
    {
     "source": "apple",
     "country": "us",
     "feed": "top-free",
-    "rank": 22,
+    "rank": 15,
     "prev_rank": null,
     "kind": "신규 진입",
     "name": "Netflix Game Controller",
@@ -1760,22 +1936,33 @@
     "source": "apple",
     "country": "us",
     "feed": "top-free",
-    "rank": 25,
+    "rank": 18,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Health100",
-    "artist": "Health100 LLC",
+    "name": "KICK - Live Streaming",
+    "artist": "Kick Streaming",
     "issuer": null
    },
    {
     "source": "apple",
     "country": "us",
     "feed": "top-paid",
-    "rank": 19,
-    "prev_rank": 93,
+    "rank": 9,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Sheeran Looper",
+    "artist": "InTime Audio Ltd",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "us",
+    "feed": "top-paid",
+    "rank": 15,
+    "prev_rank": 91,
     "kind": "급상승",
-    "name": "Face Witness",
-    "artist": "Denis Michkarev",
+    "name": "ipodME: Retro Music Player",
+    "artist": "Ecologicalm UAB",
     "issuer": null
    },
    {
@@ -1783,17 +1970,17 @@
     "country": "us",
     "feed": "top-paid",
     "rank": 21,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "YoungPhoto - Aesthetic Camera",
-    "artist": "Seungyun Kim",
+    "prev_rank": 86,
+    "kind": "급상승",
+    "name": "Ripple Player",
+    "artist": "Recital Records Ltd",
     "issuer": null
    },
    {
     "source": "apple",
     "country": "jp",
     "feed": "top-free",
-    "rank": 2,
+    "rank": 11,
     "prev_rank": null,
     "kind": "신규 진입",
     "name": "Claude Duet by Anthropic",
@@ -1804,194 +1991,152 @@
     "source": "apple",
     "country": "jp",
     "feed": "top-free",
-    "rank": 23,
-    "prev_rank": 74,
-    "kind": "급상승",
-    "name": "DramaBox（ドラマボックス） -ショートドラマ見放題",
-    "artist": "STORYMATRIX PTE. LTD.",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "jp",
-    "feed": "top-paid",
-    "rank": 1,
+    "rank": 21,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "YoungPhoto - エモい構図カメラ",
-    "artist": "Seungyun Kim",
+    "name": "【警察庁推奨】詐欺対策 by NTTタウンページ",
+    "artist": "NTT DIRECTORY SERVICES Co.",
     "issuer": null
    },
    {
     "source": "apple",
     "country": "jp",
     "feed": "top-paid",
-    "rank": 10,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "mute - 音のしない高画質マナーカメラ",
-    "artist": "forYou inc.",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "jp",
-    "feed": "top-paid",
-    "rank": 23,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "IMAGON",
-    "artist": "Ryo Nagara",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "jp",
-    "feed": "top-paid",
-    "rank": 24,
-    "prev_rank": 76,
-    "kind": "급상승",
-    "name": "AdGuard Pro - 本格的な広告ブロック",
-    "artist": "Adguard Software Limited",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "gb",
-    "feed": "top-free",
     "rank": 2,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "Netflix",
-    "artist": "Netflix, Inc.",
-    "issuer": {
-     "ticker": "NFLX",
-     "company": "넷플릭스"
-    }
-   },
-   {
-    "source": "apple",
-    "country": "gb",
-    "feed": "top-free",
-    "rank": 5,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "bet365 - Sports Betting",
-    "artist": "Hillside Technology Limited",
+    "name": "銀河特急 ミルキーサブウェイアラーム",
+    "artist": "株式会社Pop Mint",
     "issuer": null
    },
    {
     "source": "apple",
-    "country": "gb",
-    "feed": "top-free",
-    "rank": 6,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "Sky Bet - Sports Betting",
-    "artist": "Sky Betting & Gaming",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "gb",
-    "feed": "top-free",
-    "rank": 15,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "Paddy Power Sports Betting",
-    "artist": "Paddy Power PLC",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "gb",
-    "feed": "top-free",
-    "rank": 16,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "Netflix Game Controller",
-    "artist": "Netflix, Inc.",
-    "issuer": {
-     "ticker": "NFLX",
-     "company": "넷플릭스"
-    }
-   },
-   {
-    "source": "apple",
-    "country": "de",
-    "feed": "top-free",
-    "rank": 1,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "Muse von Meta",
-    "artist": "Meta Platforms, Inc.",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "de",
-    "feed": "top-free",
-    "rank": 21,
-    "prev_rank": 96,
-    "kind": "급상승",
-    "name": "Netflix",
-    "artist": "Netflix, Inc.",
-    "issuer": {
-     "ticker": "NFLX",
-     "company": "넷플릭스"
-    }
-   },
-   {
-    "source": "apple",
-    "country": "de",
+    "country": "jp",
     "feed": "top-paid",
-    "rank": 15,
+    "rank": 23,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "MobileFamilyTree 11",
-    "artist": "Synium Software GmbH",
+    "name": "Tactly：AIキーボード＆返信",
+    "artist": "威 任",
     "issuer": null
    },
    {
     "source": "apple",
-    "country": "de",
-    "feed": "top-paid",
-    "rank": 16,
-    "prev_rank": 74,
-    "kind": "급상승",
-    "name": "miCal - der Kalender",
-    "artist": "entwicklungsschmiede UG & Co KG",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "fr",
-    "feed": "top-free",
-    "rank": 1,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "Muse de Meta",
-    "artist": "Meta Platforms, Inc.",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "fr",
-    "feed": "top-free",
-    "rank": 5,
-    "prev_rank": null,
-    "kind": "신규 진입",
-    "name": "Hello bank! par BNP Paribas",
-    "artist": "BNP Paribas",
-    "issuer": null
-   },
-   {
-    "source": "apple",
-    "country": "fr",
+    "country": "gb",
     "feed": "top-free",
     "rank": 10,
     "prev_rank": null,
     "kind": "신규 진입",
+    "name": "BlinkDrama - HD Short Dramas",
+    "artist": "Atlas Ventures Culture & Technology Limited",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "gb",
+    "feed": "top-free",
+    "rank": 15,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "FlickReels - AI Story & Drama",
+    "artist": "FARSUN PTE. LTD.",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "gb",
+    "feed": "top-free",
+    "rank": 17,
+    "prev_rank": 95,
+    "kind": "급상승",
+    "name": "Microsoft Edge",
+    "artist": "Microsoft Corporation",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "gb",
+    "feed": "top-paid",
+    "rank": 7,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Sheeran Looper",
+    "artist": "InTime Audio Ltd",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
+    "feed": "top-free",
+    "rank": 1,
+    "prev_rank": 77,
+    "kind": "급상승",
+    "name": "i-Kfz",
+    "artist": "Kraftfahrt-Bundesamt",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
+    "feed": "top-paid",
+    "rank": 5,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "SportVitals: Daily Readiness",
+    "artist": "Luca Pasut",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
+    "feed": "top-paid",
+    "rank": 7,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Sheeran Looper",
+    "artist": "InTime Audio Ltd",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
+    "feed": "top-paid",
+    "rank": 16,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Manager for Scooters",
+    "artist": "Radoslaw Marciniak",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
+    "feed": "top-paid",
+    "rank": 23,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Neukirchener Kalender 2027",
+    "artist": "Neukirchener Kalenderverlag",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "de",
+    "feed": "top-paid",
+    "rank": 24,
+    "prev_rank": 85,
+    "kind": "급상승",
+    "name": "Railmap for Open Railway Map",
+    "artist": "Florian Chrometz",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "fr",
+    "feed": "top-free",
+    "rank": 17,
+    "prev_rank": 68,
+    "kind": "급상승",
     "name": "DramaWave - Courts & Reels",
     "artist": "SKYWORK AI PTE LTD",
     "issuer": null
@@ -2001,10 +2146,21 @@
     "country": "fr",
     "feed": "top-paid",
     "rank": 7,
-    "prev_rank": 63,
-    "kind": "급상승",
-    "name": "AutoSleep - Tracker de sommeil",
-    "artist": "Tantsissa",
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Sheeran Looper",
+    "artist": "InTime Audio Ltd",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "fr",
+    "feed": "top-paid",
+    "rank": 12,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "WikiCamps Australia",
+    "artist": "WikiCamps pty ltd",
     "issuer": null
    },
    {
@@ -2012,10 +2168,21 @@
     "country": "fr",
     "feed": "top-paid",
     "rank": 19,
-    "prev_rank": 94,
-    "kind": "급상승",
-    "name": "Ripple Player",
-    "artist": "Recital Records Ltd",
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Manager for Scooters",
+    "artist": "Radoslaw Marciniak",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "fr",
+    "feed": "top-paid",
+    "rank": 20,
+    "prev_rank": null,
+    "kind": "신규 진입",
+    "name": "Moon Sweepers!",
+    "artist": "Talez Brian",
     "issuer": null
    },
    {
@@ -2023,10 +2190,21 @@
     "country": "fr",
     "feed": "top-paid",
     "rank": 23,
+    "prev_rank": 82,
+    "kind": "급상승",
+    "name": "Folium",
+    "artist": "Jarrod Norwell",
+    "issuer": null
+   },
+   {
+    "source": "apple",
+    "country": "fr",
+    "feed": "top-paid",
+    "rank": 25,
     "prev_rank": null,
     "kind": "신규 진입",
-    "name": "QZ Fitness",
-    "artist": "Roberto Viola",
+    "name": "Ripple Player",
+    "artist": "Recital Records Ltd",
     "issuer": null
    }
   ],
@@ -2034,25 +2212,34 @@
    {
     "source": "steam",
     "country": "us",
+    "rank": 7,
+    "kind": "신규 진입",
+    "name": "Defilade",
+    "publisher": "RBGames",
+    "issuer": null
+   },
+   {
+    "source": "steam",
+    "country": "us",
     "rank": 8,
     "kind": "신규 진입",
-    "name": "BioShock: Legacy Collection",
-    "publisher": "",
+    "name": "Steam Controller",
+    "publisher": "Valve",
     "issuer": null
    },
    {
     "source": "steam",
-    "country": "jp",
-    "rank": 1,
+    "country": "us",
+    "rank": 9,
     "kind": "신규 진입",
-    "name": "Drunken Goddess Reflux",
-    "publisher": " Alliance Arts",
+    "name": "Marathon",
+    "publisher": "Bungie",
     "issuer": null
    },
    {
     "source": "steam",
-    "country": "jp",
-    "rank": 2,
+    "country": "us",
+    "rank": 10,
     "kind": "신규 진입",
     "name": "ACE COMBAT 8: WINGS OF THEVE",
     "publisher": "Bandai Namco Entertainment Inc.",
@@ -2064,28 +2251,61 @@
    {
     "source": "steam",
     "country": "jp",
+    "rank": 2,
+    "kind": "신규 진입",
+    "name": "DJMAX RESPECT V - V STAGE PACK",
+    "publisher": "NEOWIZ",
+    "issuer": null
+   },
+   {
+    "source": "steam",
+    "country": "jp",
+    "rank": 3,
+    "kind": "신규 진입",
+    "name": "Nioh 3 Bloody Insurrection",
+    "publisher": "KOEI TECMO GAMES CO., LTD.",
+    "issuer": null
+   },
+   {
+    "source": "steam",
+    "country": "jp",
     "rank": 4,
     "kind": "신규 진입",
-    "name": "Professor Layton and the New World of Steam",
-    "publisher": "LEVEL5 Inc.",
-    "issuer": null
+    "name": "ACE COMBAT 8: WINGS OF THEVE",
+    "publisher": "Bandai Namco Entertainment Inc.",
+    "issuer": {
+     "ticker": "7832.T",
+     "company": "반다이남코"
+    }
    },
    {
     "source": "steam",
     "country": "jp",
     "rank": 5,
     "kind": "신규 진입",
-    "name": "SPECIAL DARLING EDITION",
+    "name": "MONSTER HUNTER SERIES PACK",
     "publisher": "",
     "issuer": null
    },
    {
     "source": "steam",
     "country": "jp",
-    "rank": 8,
+    "rank": 6,
     "kind": "신규 진입",
-    "name": "ARK: Dragontopia",
-    "publisher": "Studio Wildcard|Snail Games USA",
+    "name": "Monster Hunter Wilds",
+    "publisher": "CAPCOM Co., Ltd.",
+    "issuer": {
+     "ticker": "9697.T",
+     "company": "캡콤"
+    }
+   },
+   {
+    "source": "steam",
+    "country": "jp",
+    "rank": 7,
+    "kind": "신규 진입",
+    "name": "DELUXE EDITION - DJMAX RESPECT V",
+    "publisher": "",
     "issuer": null
    },
    {
@@ -2093,8 +2313,8 @@
     "country": "jp",
     "rank": 9,
     "kind": "신규 진입",
-    "name": "OUTLIER",
-    "publisher": "PEPPERTUNA",
+    "name": "ASTRONEER",
+    "publisher": "System Era Softworks",
     "issuer": null
    },
    {
@@ -2102,8 +2322,8 @@
     "country": "jp",
     "rank": 10,
     "kind": "신규 진입",
-    "name": "Drunken Goddess Reflux SOUNDTRACK",
-    "publisher": "Alliance Arts",
+    "name": "How to Train Your Spirit: The Exorcism of a Busty Ghost",
+    "publisher": "Alice Publication|Eternal Alice Media",
     "issuer": null
    },
    {
@@ -2129,20 +2349,26 @@
     "country": "de",
     "rank": 5,
     "kind": "신규 진입",
-    "name": "Gothic 1 Remake",
-    "publisher": "Alkimia Interactive|THQ Nordic",
-    "issuer": {
-     "ticker": "EMBRAC-B.ST",
-     "company": "엠브레이서"
-    }
+    "name": "Defilade",
+    "publisher": "RBGames",
+    "issuer": null
    },
    {
     "source": "steam",
     "country": "de",
-    "rank": 9,
+    "rank": 6,
     "kind": "신규 진입",
-    "name": "Citystate Metropolis",
-    "publisher": "Andy Sztark",
+    "name": "ARK: Survival Ascended",
+    "publisher": "Studio Wildcard|Snail Games USA",
+    "issuer": null
+   },
+   {
+    "source": "steam",
+    "country": "de",
+    "rank": 10,
+    "kind": "신규 진입",
+    "name": "Dirt Town",
+    "publisher": "Skyturns",
     "issuer": null
    }
   ],
@@ -2151,9 +2377,9 @@
     "source": "wiki",
     "project": "en.wikipedia",
     "title": "Sonic the Hedgehog 4 (film)",
-    "views7": 172662,
-    "base7": 0,
-    "accel": 172663.0,
+    "views7": 116454,
+    "base7": 27582,
+    "accel": 4.2,
     "brand": {
      "ticker": "6460.T",
      "company": "세가사미",
@@ -2161,16 +2387,16 @@
      "group": "f6"
     },
     "kind": "브랜드",
-    "through": "2026-12-11"
+    "through": "2026-12-16"
    }
   ],
   "trends": []
  },
  "baseline_days": {
-  "apple": 29,
-  "steam": 29,
-  "wiki": 64,
-  "trends": 29
+  "apple": 34,
+  "steam": 34,
+  "wiki": 69,
+  "trends": 34
  },
  "series_file": "knowledge/models/consumer_trends/macro_series.csv",
  "sources": "출처: 미국 Census·BLS(FRED 경유) · 総務省統計局 家計調査(e-Stat) · 日本政府観光局（JNTO） · Eurostat · ONS · 애플 앱 순위 RSS · 스팀 상점 · Wikimedia 조회수 · Google Trends 급상승"

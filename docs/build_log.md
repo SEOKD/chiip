@@ -211,3 +211,4 @@
 - 2026-12-16 미국 엔터테인먼트 21종목 발굴 테마 `us_entertainment` 추가(마스터 지시 "Live Nation 같은 미국 엔터테인먼트 종목들도 발굴 종목군에") — 티커는 Finnhub·TradingView 시세로 확인, EA·MSGS·PSKY 보류.
 - 2026-12-17 Non-AI 밸류체인 팔로업 — 9개 매체 뉴스 질의에 감시 테마·방위·소비재 185곳 추가, Pulse 섹터 사건 어휘 20개 섹터 추가(상한 4 → 6), 마스터 지시 "Non-AI 밸류체인도 잘 팔로업하라".
 - 2026-12-18 Pulse 속보 판단 12시간 지연 해소(마스터 승인 "적용하라") — 입력(pulse.run 보낸 사건 장부)과 출력(pulse_feed.dedupe) 모두 속보 판단 원본은 이전 Pulse와만 대조. 알림 자신과의 주소 겹침으로 HOURS=12 동안 빠지던 문제. 시험 2건(test_story_ledger).
+- 2026-12-18 Consumer Trends 지표 발표 즉시 대시보드 갱신에 PCE 추가(마스터 지시) — price_release.SERIES PCEPI, consumer_trends.yaml PCE 물가·근원·명목 지출, 발표 메시지 PCE·소매 줄, consumer_dash since 버그, docs/tasks/chiip-consumer-board.md '지표 발표 즉시 갱신' 절. 시험 3건.

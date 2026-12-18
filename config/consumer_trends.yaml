@@ -41,6 +41,10 @@ macro:
     - {id: us-cpi-core, series: CPILFESL, name: 물가 CPI 근원(식품·에너지 제외), cat: price}
     - {id: us-ppi-final, series: PPIFIS, name: 물가 PPI 최종수요, cat: price}
     - {id: us-ppi-core, series: PPIFES, name: 물가 PPI 근원(식품·에너지 제외), cat: price}
+    # PCE(BEA 개인소득·지출, FRED 경유) — 2026-12-18 마스터 지시 "CPI, PPI, Retail Sales, PCE 등 지표가 업데이트되는 즉시 대시보드에 업데이트"
+    - {id: us-pce-price, series: PCEPI, name: 물가 PCE 전체, cat: price}
+    - {id: us-pce-core, series: PCEPILFE, name: 물가 PCE 근원(식품·에너지 제외), cat: price}
+    - {id: us-pce, series: PCE, name: 개인소비지출(PCE·명목·서비스 포함), cat: total}
   jp:   # 총무성 家計調査 家計収支編 二人以上の世帯 品目分類(2025年改定) 総数 금액, 전국 — e-Stat 0004023601(1985~). 명목 엔/가구, 표본 조사라 품목 단위는 잡음이 크다(noisy)
     table: "0004023601"
     household: "03"

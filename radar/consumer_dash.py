@@ -1,6 +1,6 @@
 """소비 대시보드 즉시 갱신 표시 (마스터 지시 2026-12-13 "앞으로 새로운 리포트가 나올 때마다 대시보드에 업로드해")
 
-공식 통계(미국 CPI·PPI·소매, 각국 CPI)가 새 달을 내면 수집기(radar/pollers/price_release.py·radar/cpi_world.py)가
+공식 통계(미국 CPI·PPI·소매·PCE, 각국 CPI)가 새 달을 내면 수집기(radar/pollers/price_release.py·radar/cpi_world.py)가
 mark()로 '올릴 것 있음'을 남긴다. 대시보드(Artifact) 업로드는 Artifact 도구가 있는 앱 예약 회차만 할 수 있어서,
 다음 Pulse 회차가 펄스 파일의 consumer_dash.due를 보고 올린다(docs/tasks/chiip-pulse.md 2-7h). 올린 뒤 `py radar/consumer_dash.py --done`.
 """
@@ -20,7 +20,8 @@ def mark(reason):
     st.setdefault("pending", [])
     if reason not in st["pending"]:
         st["pending"].append(reason)
-    st.setdefault("since", common.iso(common.now_kst()))
+    if not st.get("since"):   # --done이 since를 None으로 비우면 setdefault가 채우지 못했다(12/18 일본 CPI 대기 since=None)
+        st["since"] = common.iso(common.now_kst())
     common.save_state(STATE, st)
 
 

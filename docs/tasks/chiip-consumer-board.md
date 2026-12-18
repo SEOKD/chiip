@@ -5,6 +5,14 @@
 
 수집은 run_hourly가 이미 한다(radar/consumer_macro.py 6시간·radar/consumer_discovery.py 하루 1회). 이 작업은 보드를 다시 만들고 올리기만 한다 — 해석·텔레그램 발송 없음.
 
+## 지표 발표 즉시 갱신 (2026-12-18 마스터 지시 "Consumer Trends 대시보드에서 CPI, PPI, Retail Sales, PCE 등 지표가 업데이트되는 즉시 대시보드에 업데이트하는 명령을 Chiip Consumer Trends 기능에 넣어줘")
+주간 회차를 기다리지 않는다. 흐름:
+1. 감지(결정론, 10분마다): `radar/pollers/price_release.py`가 FRED 최신 달을 본다 — CPI(CPIAUCSL)·PPI(PPIFIS)·소매판매(RSAFS)·PCE(PCEPI, BEA 개인소득·지출 — PCE 물가·근원·명목 지출이 한 발표). 각국 CPI는 `radar/cpi_world.py`.
+2. 새 달이면 즉시: 소비 통계 전부 다시 받기(`consumer_macro.run`) → 보드 md·board.json(`trends_board.py`) → 개인 봇 한 통(CPI·PPI·PCE 전체·근원, 소매·PCE 지출) → `radar/consumer_dash.py` 대기 표시.
+3. 대시보드 올리기(모델, Artifact 도구가 있는 앱 예약 회차): 다음 Pulse 회차(주중 10분·주말 1시간)가 펄스 파일 `consumer_dash.due`를 보고 `docs/tasks/chiip-pulse.md` 2-7h대로 heat·series·discovery·cpiworld 자료 파일을 바꾸고 `py radar/consumer_dash.py --done`. 실패하면 --done 하지 않아 다음 회차가 다시 한다.
+4. 이 주간 작업이 돌 때 `py radar/consumer_dash.py`가 due이면 절차 2~6이 그 몫까지 한 번에 처리하므로 끝에 `--done`도 부른다.
+지표를 더 붙일 때: `config/consumer_trends.yaml` us 목록에 FRED 시계열(물가는 cat: price)을 넣고, 발표 감지가 필요하면 `price_release.SERIES`에 대표 시계열 하나를 넣는다(처음 실행은 기준만 잡는다).
+
 ## 절차
 1. 저장소 `C:\Users\석진\chiip`에서 `py scripts/consumer/trends_board.py` → `outputs/consumer/trends_<오늘>.md`.
 2. `py scripts/consumer/board_export.py <스크래치 폴더>\ctrend_dash` → heat.json · series.json · discovery.json · cpiworld.json(각국 CPI, radar/cpi_world.py — 2026-12-13).

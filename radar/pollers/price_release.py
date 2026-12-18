@@ -1,4 +1,4 @@
-"""미국 물가(CPI·PPI) 발표 즉시 반영 (마스터 지시 2026-12-13 "US BLS의 2611 CPI가 업데이트됐는데 왜 이 지표는 반영하지 않은 거야?
+"""미국 물가(CPI·PPI)·소매판매·PCE 발표 즉시 반영 (마스터 지시 2026-12-13 "US BLS의 2611 CPI가 업데이트됐는데 왜 이 지표는 반영하지 않은 거야?
 물가(CPI, PPI) 지표가 뜨면 바로 반영하도록 시스템을 설계하라")
 
 run_poll이 10분마다 부른다(config/source_registry.yaml src-price-release). 모델 없음.
@@ -19,7 +19,8 @@ sys.path.insert(0, str(ROOT / "radar"))
 from pollers import common  # noqa: E402
 
 STATE = "price_release"
-SERIES = {"CPI": "CPIAUCSL", "PPI": "PPIFIS", "소매판매": "RSAFS"}   # 소매(Census) 추가 — 2026-12-13 마스터 지시 "새로운 리포트가 나올 때마다 대시보드에 업로드"
+SERIES = {"CPI": "CPIAUCSL", "PPI": "PPIFIS", "소매판매": "RSAFS", "PCE": "PCEPI"}   # 소매(Census) 추가 — 2026-12-13 마스터 지시 "새로운 리포트가 나올 때마다 대시보드에 업로드"
+# PCE(BEA 개인소득·지출 — 물가·지출이 한 발표) 추가 — 2026-12-18 마스터 지시 "CPI, PPI, Retail Sales, PCE 등 지표가 업데이트되는 즉시 대시보드에 업데이트"
 FRED = "https://api.stlouisfed.org/fred/series"
 LATEST = ROOT / "knowledge" / "models" / "consumer_trends" / "macro_latest.json"
 
@@ -39,8 +40,9 @@ def message(changed):
     d = json.loads(LATEST.read_text(encoding="utf-8")).get("series", {})
     def g(i):
         return d.get(i) or {}
-    L = ["[Chiip 물가 발표] " + " · ".join(f"미국 {n} {m} 반영" for n, m in changed), ""]
-    for i, lab in (("us-cpi-all", "CPI 전체"), ("us-cpi-core", "CPI 근원"), ("us-ppi-final", "PPI 최종수요"), ("us-ppi-core", "PPI 근원")):
+    L = ["[Chiip 소비·물가 지표 발표] " + " · ".join(f"미국 {n} {m} 반영" for n, m in changed), ""]
+    for i, lab in (("us-cpi-all", "CPI 전체"), ("us-cpi-core", "CPI 근원"), ("us-ppi-final", "PPI 최종수요"), ("us-ppi-core", "PPI 근원"),
+                   ("us-pce-price", "PCE 물가"), ("us-pce-core", "PCE 근원"), ("us-total", "소매+외식 판매"), ("us-pce", "개인소비지출(명목)")):
         r = g(i)
         if r:
             L.append(f"· {lab} {r.get('latest', r.get('month'))}: 전년 대비 {_pct(r.get('yoy1'))} · 3개월 YoY {_pct(r.get('yoy3'))}"
