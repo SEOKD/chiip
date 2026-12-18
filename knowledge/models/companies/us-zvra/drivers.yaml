@@ -1,0 +1,109 @@
+auto: true
+id: us-zvra
+name: Zevra Therapeutics
+ticker: ZVRA
+unit: B$
+unit_usd: 1000000000.0
+industry: biotech
+region_mix:
+  US: 0.85
+  EU: 0.1
+  other: 0.05
+tax: 0.21
+horizon: 10
+as_of: '2026-12-18'
+market:
+  date: '2026-12-18'
+  price: 9.72
+  shares: 0.06177
+  net_debt: -0.2709
+  source: 가격 = 2026-12-17 나스닥 종가 $9.72(일봉, 실제 고가·저가). 주식 수 59,439,959주(10-Q 재무상태표
+    유통 주식, 2026-09-30 — 희석 증권과 같은 날짜. 10-Q 표지 2026-10-30은 59,504,621주). 현금 = 현금·현금성
+    $122.1M + 단기 투자 $73.4M + 장기 투자 $75.3M = $270.9M(10-Q 2026-09-30, 회사 발표와 같음). 차입
+    0 — 2025년 말 장기차입 $61.9M을 1Q26에 상환(조기상환 손실 $2.8M)
+rev0: 0.1524
+ic0: -0.0308
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.1024
+      end: 0.035
+      decay: 0.806
+    margin:
+      m0: 0.31
+      target: 0.42
+      year_target: 4
+      lr: 0.25
+      lam: 0.35
+      anchors:
+      - 0.291
+      - 0.317
+    s2c: 0.5
+  bull:
+    prob: 0.35
+    growth:
+      start: 0.2572
+      end: 0.04
+      decay: 0.8560000000000001
+    margin:
+      m0: 0.31
+      target: 0.455
+      year_target: 4
+      lr: 0.25
+      lam: 0.25
+      anchors:
+      - 0.291
+      - 0.317
+    s2c: 0.575
+  bear:
+    prob: 0.4
+    growth:
+      start: -0.0157
+      end: 0.030000000000000002
+      decay: 0.7060000000000001
+    margin:
+      m0: 0.31
+      target: 0.385
+      year_target: 4
+      lr: 0.25
+      lam: 0.5
+      anchors:
+      - 0.291
+      - 0.317
+    s2c: 0.425
+mc:
+  sigma_growth: 0.0682
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 0.1524
+  growth: 컨센서스 1년차 10.2%, 2년차 8.9%
+  margin: 1~2년차 컨센서스 29.1%, 31.7% 고정 → 목표 42%(4년차, 덮어쓰기) → 장기 수렴 25%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.5
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -1.6%~25.7%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.25, ''bull'': 0.35} — 다음 해 매출 성장 분포로 계산
+    — 약세 +4.3% 아래·강세 +18.0% 위 확률. 내부 관점(컨센서스 +10.2%, σ 19.9%: 범위 27.3% ÷ d2(4) × 1.5)
+    70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  overrides: 출발 이익률 31% = 일회성 제외 TTM 영업이익률 31.5%(자산 매각 이익 $43.3M 제외, 계산). 장기 42% =
+    매출원가 5%·판관비 동결(2027 CFO 발언) 가정의 성숙 희귀질환 단일 제품 이익률 — 업종 표 대신 회사 비용 구조로 둠
+  shares: 완전 희석 = 기본 0.059439959(2026-09-30) + 옵션·RSU·워런트·전환 0.0023 — 3Q26 희석 가중 주식
+    61,732,366 − 기본 59,407,392 = 232만 주(옵션·RSU·워런트
+notes:
+- 자동 생성(build_drivers) 2026-12-18 — 데이터 묶음 2026-12-18
+- '어닝콜 위험: 유럽 허가 거절 확정(EC 1월)'
+- '어닝콜 위험: 경쟁 약(레바세틸류신, Shionogi 인수) 확산'
+- '어닝콜 위험: 미국 진단 환자 풀 소진 — 신규 등록 분기 13건으로 둔화'
+evidence:
+- Zevra 3Q26 10-Q(2026-11-03) https://www.sec.gov/Archives/edgar/data/1434647/000143464726000087/zvra-20260930.htm
+- Zevra 3Q26 실적 8-K(Item 2.02, 2026-11-03) https://www.sec.gov/Archives/edgar/data/1434647/000143464726000085/zvra-20261103.htm
+- Zevra FY2025 10-K(2026-03-09) https://www.sec.gov/Archives/edgar/data/1434647/000143464726000011/zvra-20251231.htm
+- Commave 자산 매각·합의 8-K(2026-03-16) https://www.sec.gov/Archives/edgar/data/1434647/000143464726000015/zvra-20260312.htm
+- Zevra 위임장(2026-04-20) https://www.sec.gov/Archives/edgar/data/1434647/000143464726000025/zvra-20260416.htm
+- EMA Meplyffa 평가 https://www.ema.europa.eu/en/medicines/human/EPAR/meplyffa
+- Zevra 3Q26 어닝콜(2026-11-03, TradingView Quartr 전문)
+- Piper Sandler 헬스케어 콘퍼런스(2026-12-02, Quartr 요약·IB 콘퍼런스 노트)
+- EMA 부정 의견 보도(2026-07-24) https://elite.finviz.com/news/372442/zevra-therapeutics-receives-ema-negative-opinion-on-arimoclomol-marketing-application-nasdaq-zvra
+- Fiscal.ai 재무·추정 https://fiscal.ai/company/NASDAQ-ZVRA
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
