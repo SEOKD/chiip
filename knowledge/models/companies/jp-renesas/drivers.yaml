@@ -1,0 +1,111 @@
+auto: true
+id: jp-renesas
+name: Renesas Electronics
+ticker: '6723'
+unit: BJPY
+unit_usd: 6369427.0
+industry: semiconductor
+region_mix:
+  JP: 0.15
+  CN: 0.25
+  ASIA: 0.25
+  EU: 0.2
+  US: 0.15
+tax: 0.25
+horizon: 10
+as_of: '2026-12-18'
+market:
+  date: '2026-12-18'
+  price: 2659.5
+  shares: 1.861004
+  net_debt: 510.318
+  source: 가격 = 12/18 종가 ¥2,659.5(yfinance 개요). 주식 = 발행 1,870,614,885 − 자기주식 40,410,807(3Q
+    결산 보고서 4.3). 현금 ¥637.2B = 3Q 재무상태표. 차입 = 유이자부채 ¥1,147.5B(사채·차입 ¥1,126.3B + 리스
+    ¥21.2B, 설명자료 14쪽)
+rev0: 1666.8
+ic0: 3415.3
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.12
+      end: 0.06
+      decay: 0.5
+    margin:
+      m0: 0.309
+      target: 0.32
+      year_target: 5
+      lr: 0.15
+      lam: 0.3
+      anchors:
+      - 0.312
+    s2c: 1.2
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.168
+      end: 0.034999999999999996
+      decay: 0.55
+    margin:
+      m0: 0.309
+      target: 0.34
+      year_target: 5
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.312
+    s2c: 1.38
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.072
+      end: 0.024999999999999998
+      decay: 0.4
+    margin:
+      m0: 0.309
+      target: 0.3
+      year_target: 5
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.312
+    s2c: 1.02
+mc:
+  sigma_growth: 0.03
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [1659.3, 1674.3] (https://www.renesas.com/document/ppt/2026-3q-presentation-material)
+  growth: 컨센서스 1년차 10.4% → 덮어쓰기 1년차 12.0%
+  margin: 1년차 컨센서스 31.2% 고정 → 목표 32%(5년차, 덮어쓰기) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.5 → 덮어쓰기 1.2
+  range: 고·저 추정 없음 — 1년차 성장 ±40%
+  probs: '근거 계산 {''bear'': 0.5, ''base'': 0.2, ''bull'': 0.3} → 모델 조정 {''bear'': 0.4,
+    ''base'': 0.3, ''bull'': 0.3}(다음 해 매출 컨센서스 범위가 없어 계산 구간이 좁게 잘린다. 데이터센터가 2027년
+    상반기까지 수주잔고로 덮였다는 회사 발언과 디지털 전원 생산능력 증설이 기본 구간을 받쳐 기본 +10%p, 자동차 재고 보충 되돌림 위험이
+    약세를 지킨다) — 다음 해 매출 성장 분포로 계산 — 약세 +9.6% 아래·강세 +14.4% 위 확률. 내부 관점(컨센서스 +12.0%,
+    σ 8.0%: 추정 범위 없음 — 5% + 0.25 × |성장률|) 70% + 외부 관점(같은 규모 100~500억$ 실제 1년 성장, 중앙값
+    +3.4%) 30%'
+  overrides: FY2026 매출 +26%는 엔화 약세(약 6%p)와 재고 보충이 섞였다 — 2027년은 데이터센터(+10%대 중반 QoQ
+    동력)와 28nm MCU로 12%에서 출발해 반도체 장기 성장 6%로 줄인다. 장기 영업이익률 32%는 4Q 가이던스 32.0%와 같게 —
+    3Q 34.6%는 믹스 정점이고 회사가 판관비 ¥110B/분기를 새 수준으로 말했다. 자본 회전 1.2는 영업권(¥1.95T)을 뺀 실물 자산
+    기준 반도체 설계·제조 혼합형 추정
+  shares: 완전 희석 = 기본 1.830204078(2026-09-30) + 옵션·RSU·워런트·전환 0.0308 — 3Q 결산 보고서 9M
+    기본 EPS ¥323.53 vs 희석 ¥318.18 — 희석 효과 1.7%를 주식 보
+notes:
+- 자동 생성(build_drivers) 2026-12-19 — 데이터 묶음 2026-12-18
+- '어닝콜 위험: 가격 인상 효과는 아직 작다(0.5%p 미만)'
+- '어닝콜 위험: 디지털 전원 신제품 수율이 낮아 믹스로 이익률이 흔들린다'
+- '어닝콜 위험: 자동차 생산량 약세 — 자동차 매출 증가의 절반은 채널 재고 보충'
+evidence:
+- '3Q26 결산 설명자료(2026-10-29): https://www.renesas.com/document/ppt/2026-3q-presentation-material'
+- '3Q26 결산 설명회 요지·질의응답(2026-10-29): https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa'
+- '3Q26 결산 보고서(재무제표): https://www.renesas.com/document/rep/earnings-report-3rd-quarter-ended-september-30-2026'
+- '3Q26 실적 발표: https://www.renesas.com/en/about/newsroom/renesas-reports-financial-results-third-quarter-ended-september-30-2026'
+- '2Q26 실적 발표: https://www.renesas.com/en/about/newsroom/renesas-reports-financial-results-second-quarter-ended-june-30-2026'
+- '아라스 주식 취득 적시공시(2026-12-18): https://finance.biggo.jp/news/jpx_tdnet_140120261217598853'
+- '아라스 인수 보도(EE Times Japan 12/18): https://eetimes.itmedia.co.jp/ee/articles/2612/18/news087.html'
+- 'Capital Market Day 2026 요지·질의응답: https://www.renesas.com/document/ppt/2026-capital-market-day-presentation-minutes-and-qa-2nd-half'
+- '주가·개요·동종 배수: yfinance(Easyconomics company_profile·price_history, 12/18) https://finance.yahoo.com/quote/6723.T/'
+- '라이선스 자료 요지 포함 — 외부 공유 금지(마스터 노션 IB Report: 씨티 12/18 노트)'

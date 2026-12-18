@@ -1,0 +1,2264 @@
+{
+ "id": "jp-renesas",
+ "name": "Renesas Electronics",
+ "ticker": "6723",
+ "as_of": "2026-12-18",
+ "unit": "BJPY",
+ "currency_symbol": "¥",
+ "unit_usd": 6369427.0,
+ "industry": "semiconductor",
+ "industry_why": "매출 전부가 반도체(MCU·SoC·아날로그·전원·메모리 인터페이스)다 — 업종 베타는 반도체를 쓴다",
+ "region_mix": {
+  "JP": 0.15,
+  "CN": 0.25,
+  "ASIA": 0.25,
+  "EU": 0.2,
+  "US": 0.15
+ },
+ "region_why": "지역별 매출은 이번 회차 자료(3Q 설명자료·결산 보고서)에 없다 — 회사 소개(일본·중국·아시아·유럽·북미 판매)와 28nm MCU 중국 OEM 확산 발언으로 잡은 추정",
+ "tax": 0.25,
+ "main_metric": "eps",
+ "main_metric_why": "회사는 분기 매출·비GAAP 매출총이익률·영업이익률을 가이던스로 내고, 컨센서스는 EPS로 모인다(비GAAP 기준이 시장 추정과 같은 축). IFRS EPS는 3Q 타이밍 사업 매각 이익(¥450.3B)으로 부풀어 있어 쓰지 않는다",
+ "profile": {
+  "price": 2659.5,
+  "shares_basic": 1.830204078,
+  "shares_date": "2026-09-30",
+  "cash": 637.182,
+  "debt": 1147.5,
+  "customer_deposits": 0.0,
+  "source": "가격 = 12/18 종가 ¥2,659.5(yfinance 개요). 주식 = 발행 1,870,614,885 − 자기주식 40,410,807(3Q 결산 보고서 4.3). 현금 ¥637.2B = 3Q 재무상태표. 차입 = 유이자부채 ¥1,147.5B(사채·차입 ¥1,126.3B + 리스 ¥21.2B, 설명자료 14쪽)"
+ },
+ "leases": {
+  "liab": 21.2,
+  "in_debt": true,
+  "source": "설명자료 14쪽 유이자부채 ¥1,147.5B − 결산 보고서 사채·차입금(유동 ¥251.0B + 비유동 ¥875.3B) = 리스 약 ¥21.2B(차감 추정) — 할인율은 결산 보고서에 없음"
+ },
+ "dilution": {
+  "potential_total": 0.0308,
+  "options": 0.0,
+  "rsu": 0.0308,
+  "warrants": 0,
+  "converts_shares": 0.0,
+  "date": "2026-09-30",
+  "source": "3Q 결산 보고서 9M 기본 EPS ¥323.53 vs 희석 ¥318.18 — 희석 효과 1.7%를 주식 보상(RSU·성과연동 주식)으로 보고 1.8222B × (323.53 ÷ 318.18 − 1) ≈ 0.031B주로 환산(추정). 전환사채 없음"
+ },
+ "financials": {
+  "rev_ttm": 1563.7,
+  "ebit_ttm": 516.6,
+  "invested_capital": 3415.3,
+  "capex_ttm": 132.7,
+  "da_ttm": 85.1,
+  "sbc_ttm": 36.3,
+  "acq_ttm": 4.5,
+  "rnd_ttm": 232.3,
+  "basis": "비GAAP(코어) — 타이밍 사업 제외",
+  "note": "TTM = 4Q25~3Q26 비GAAP 합. 매출 350.9 + 372.3 + 405.3 + 435.2 = ¥1,563.7B, 영업이익 108.0 + 125.4 + 132.7 + 150.5 = ¥516.6B, 연구개발 58.1 + 54.5 + 58.1 + 61.6 = ¥232.3B(설명자료 11쪽). 감가상각(비GAAP) = EBITDA − 영업이익 = 19.8 + 20.8 + 21.6 + 22.9 = ¥85.1B(인수 무형자산 상각 제외). 주식 보상 = 9M26 ¥28.3B + 4Q25 ¥8.0B(FY25 ¥37.1B − 9M25 ¥29.1B). 투하자본 = 자본 ¥2,905.0B + 사채·차입 ¥1,126.3B + 리스 ¥21.2B − 현금 ¥637.2B. 설비투자 = 9M26 유형 ¥63.0B + 무형 ¥36.5B = ¥99.5B에 4Q25 현금흐름을 열지 못해 9M × 4/3로 근사(¥132.7B — 연환산 근사, 경고). 인수 지출 9M ¥3.5B + 지분 취득 ¥1.0B"
+ },
+ "sbc_pct_rev": 0.023,
+ "peers_basis": "ntm",
+ "peers_source": "미국·유럽 아날로그·MCU·전력 반도체 6사. Fwd 1Y P/E = yfinance forward P/E(Easyconomics company_profile, 12/18). 매출·이익률·시총·현금·차입 = yfinance 개요(TTM). 엔화 환산 $1 = ¥157(회사 4Q 전제 환율) — 환산 추정. 인피니언·마이크로칩 외 일본 동종사는 Fwd 배수 원천 없음(TradingView 일일 한도)",
+ "peers": [
+  {
+   "ticker": "NXP",
+   "key": "NASDAQ:NXPI",
+   "rev": 2166.3,
+   "ebit_margin": 0.338,
+   "mcap": 10826.6,
+   "pb": 5.7,
+   "debt": 1723.5,
+   "cash": 619.1,
+   "ev_sales": 5.52,
+   "growth": 0.193,
+   "pe_fwd": 14.92,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "Microchip",
+   "key": "NASDAQ:MCHP",
+   "rev": 879.7,
+   "ebit_margin": 0.216,
+   "mcap": 5511.9,
+   "pb": 5.29,
+   "debt": 872.1,
+   "cash": 71.7,
+   "ev_sales": 7.09,
+   "growth": 0.422,
+   "pe_fwd": 14.49,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "onsemi",
+   "key": "NASDAQ:ON",
+   "rev": 1000.0,
+   "ebit_margin": 0.204,
+   "mcap": 4388.2,
+   "pb": 3.7,
+   "debt": 739.1,
+   "cash": 685.7,
+   "ev_sales": 4.38,
+   "growth": 0.111,
+   "pe_fwd": 15.16,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "Texas Instruments",
+   "key": "NASDAQ:TXN",
+   "rev": 3260.3,
+   "ebit_margin": 0.411,
+   "mcap": 43024.2,
+   "pb": 14.29,
+   "debt": 2128.1,
+   "cash": 1278.3,
+   "ev_sales": 13.06,
+   "growth": 0.277,
+   "pe_fwd": 25.47,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "Analog Devices",
+   "key": "NASDAQ:ADI",
+   "rev": 2383.1,
+   "ebit_margin": 0.387,
+   "mcap": 27822.7,
+   "pb": 5.23,
+   "debt": 1852.4,
+   "cash": 817.3,
+   "ev_sales": 11.97,
+   "growth": 0.422,
+   "pe_fwd": 18.55,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "STMicroelectronics",
+   "key": "NYSE:STM",
+   "rev": 2146.0,
+   "ebit_margin": 0.079,
+   "mcap": 6592.8,
+   "pb": 2.36,
+   "debt": 538.0,
+   "cash": 834.0,
+   "ev_sales": 2.94,
+   "growth": 0.179,
+   "pe_fwd": 16.98,
+   "ev_ebitda_fwd": null
+  }
+ ],
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "multiple_view": {
+  "adj": -0.05,
+  "why": "아라스 인수($2.25B, 약 ¥364.5B, 2027 상반기 완료)로 2027년 잉여현금흐름이 0 근처로 줄고 연말 주주환원 확대 기대가 꺾였다 — 주주환원으로 배수를 받치던 경로가 1년 미뤄져 −5%. 데이터센터 생산능력 병목·자동차 재고 보충은 시나리오 확률로 다루고 배수에서 다시 빼지 않는다",
+  "evidence": [
+   {
+    "fact": "아라스 인수 금액 $2.25B 현금, 완료 2027년 상반기 예정, 2026년 실적 영향 없음",
+    "source": "https://finance.biggo.jp/news/jpx_tdnet_140120261217598853"
+   },
+   {
+    "fact": "3Q 콜: 매각 대금 사용 우선순위는 설비투자, 주주환원 판단 시점은 연말",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   }
+  ]
+ },
+ "next_event": {
+  "date": "2027-02-11",
+  "tag": "4Q26 결산(예상 — 전년 일정 기준, 시세 원천 다음 발표일 2027-02-11) — 1Q27 가이던스에서 데이터센터 매출 증가율과 디지털 전원 생산능력 가동, 연말 주주환원 결정"
+ },
+ "guidance": {
+  "rev_fy0": [
+   1659.3,
+   1674.3
+  ],
+  "op_fy0": 553.4,
+  "ebit_margin_fy0": 0.332,
+  "rev_basis": "core",
+  "margin_basis": "non_gaap",
+  "long_term": "Capital Market Day(2026-06): 2035년 시가총액 6배 포부(중기 계획 실행 2배 × 밸류에이션 격차 해소·배수 확장 3배), 매출 구성 산업·인프라·IoT 50%+, 설비투자 중기 평균 매출의 5%, 순차입/EBITDA 1배 이하, 주주환원 FCF의 30% 이상으로 단계 확대",
+  "history": "4Q26 가이던스(10/29): 매출 ¥454.0B ± ¥7.5B(+29.4% YoY, +4.3% QoQ), 비GAAP 매출총이익률 58.0%, 영업이익률 32.0%, 전제 환율 $1 = ¥157. 통기 매출 ¥1,666.8B(+26.4%), 영업이익률 33.2%. 3Q 실적은 가이던스 중간값 대비 매출 +1.2%, 영업이익률 +2.1%p",
+  "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material",
+  "next": {
+   "period": "4Q26",
+   "rev": 454000,
+   "rev_cons": 451900,
+   "eps_cons": 74.44,
+   "unit": "¥M",
+   "note": "매출 ¥454.0B ± ¥7.5B, 비GAAP 매출총이익률 58.0%·영업이익률 32.0%, 전제 환율 $1 = ¥157·€1 = ¥178. 컨센서스는 시세 원천 추정",
+   "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material"
+  }
+ },
+ "consensus": {
+  "rev": {
+   "FY2026": 1664.7,
+   "FY2027": 1840.0
+  },
+  "rev_basis": "core",
+  "margin_basis": "non_gaap",
+  "ebit_margin": {
+   "FY2026": 0.332,
+   "FY2027": 0.335
+  },
+  "n_analysts": null,
+  "revisions_90d": {},
+  "quarters_est": {
+   "2026Q4": 451.9
+  },
+  "quarters_act": {
+   "2025Q4": 350.9,
+   "2026Q1": 372.3,
+   "2026Q2": 405.3,
+   "2026Q3": 435.2
+  },
+  "eps_quarters_est": {
+   "2026Q4": 74.44
+  },
+  "ratings": {
+   "strong_buy": 0,
+   "buy": 2,
+   "hold": 1,
+   "sell": 0,
+   "strong_sell": 0,
+   "as_of": "2026-12-18",
+   "source": "확인된 3곳만(분포 아님): 유럽계 대형 증권 강세 유지·목표가 ¥4,900으로 하향(12/10 보도), 미국계 대형 증권 중립 유지·목표가 ¥3,000으로 하향(12/16 보도·12/18 노트), 모건스탠리 MUFG 비중확대(11/13 투자자 자료). 전체 의견 분포·평균 목표가는 미확인"
+  },
+  "note": "Fiscal.ai·Zacks 일본 추정 미지원, 카부요호 403, TradingView 일일 한도. FY2026 매출 ¥1,664.7B = 1~3Q 비GAAP 실적 ¥1,212.8B + 4Q 시세 원천 추정 ¥451.9B(시세 원천 연간 추정 ¥1,673.7B는 IFRS 기준이라 타이밍 사업 1월분이 섞임). 4Q EPS ¥74.44 = 시세 원천 추정(jp_consensus.csv 11/15 저장분). FY2027 매출 ¥1,840.0B는 공개 컨센서스가 없어 추정: 씨티 FY12/27 EBITDA 추정 ¥727B ÷ 3Q26 비GAAP EBITDA 마진 39.5%(분모·분자 다른 원천 — 추정). FY2027 이익률 33.5%도 추정(4Q 가이던스 32.0%와 통기 33.2% 사이 + 규모 효과). Fwd 1Y EPS ¥286.6 = yfinance forward EPS(기간 표기 없음 — FY2027로 읽음)",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "metric": "매출",
+    "unit": "십억 엔",
+    "actual": 350.9,
+    "est": null,
+    "est_src": null,
+    "basis": "core"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "매출",
+    "unit": "십억 엔",
+    "actual": 372.3,
+    "est": null,
+    "est_src": null,
+    "basis": "core"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "매출",
+    "unit": "십억 엔",
+    "actual": 405.3,
+    "est": null,
+    "est_src": null,
+    "basis": "core"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "매출",
+    "unit": "십억 엔",
+    "actual": 435.2,
+    "est": 436.1,
+    "est_src": "시세 원천(IFRS 매출 추정 ¥436.1B, 실제 IFRS ¥435.9B)",
+    "basis": "core"
+   },
+   {
+    "period": "2025Q4",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 49.64,
+    "est": null,
+    "est_src": null,
+    "basis": "non_gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 56.73,
+    "est": null,
+    "est_src": null,
+    "basis": "non_gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 62.15,
+    "est": null,
+    "est_src": null,
+    "basis": "non_gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 68.34,
+    "est": 68.24,
+    "est_src": "시세 원천",
+    "basis": "non_gaap"
+   }
+  ],
+  "price_window": {
+   "from": 3100.0,
+   "to": 2659.5,
+   "note": "3Q 발표(10/29) 직전 거래일 10/28 종가 ¥3,100.0 → 12/18 ¥2,659.5"
+  }
+ },
+ "call": {
+  "date": "2026-10-29",
+  "prev_date": "2026-07-31",
+  "tone": "up",
+  "tone_delta": null,
+  "guidance_direction": "raise",
+  "source": "3Q 결산 설명회 요지·질의응답(회사 IR 게시)",
+  "script": {
+   "source": "company",
+   "kind": "녹취 요약",
+   "date": "2026-10-29",
+   "url": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+  },
+  "kpis": {
+   "rev_3q_b": 435.2,
+   "gpm_3q": 0.594,
+   "opm_3q": 0.346,
+   "auto_rev_3q_b": 189.5,
+   "iiot_rev_3q_b": 243.8,
+   "dc_share_3q": 0.21,
+   "dc_qoq_4q": "10%대 중반",
+   "digital_power_capa_2027": "2~2.5배",
+   "fe_util_3q": 0.59,
+   "capex_decision_3q_b": 111.2,
+   "capex_fy26_b": "200+"
+  },
+  "guidance_changes": [
+   "4Q26 매출 ¥454.0B(+29.4% YoY) — 3Q 실적 ¥435.2B 대비 +4.3%",
+   "4Q 비GAAP 매출총이익률 58.0%(3Q 59.4% 대비 −1.4%p: 믹스 절반 이상 + 증설 관련 비용·연말 정비)",
+   "4Q 영업이익률 32.0%(3Q 34.6%) — 사무·IT·사내 AI 인프라, 연말 연구개발 집중",
+   "통기 매출 ¥1,666.8B(+26.4%), 영업이익률 33.2%"
+  ],
+  "new_topics": [
+   "데이터센터 매출 비중 3Q 21%, 4Q 전 분기 대비 10%대 중반 증가",
+   "디지털 전원 생산능력 2027년 2~2.5배(사이조 증설 1Q27부터 본격 가동, 파운드리 증설 포함) — 매출 기여는 순차",
+   "데이터센터 리드타임이 길어져 2027년 상반기까지 수주잔고로 덮였다",
+   "28nm MCU 중국 다수 OEM 채택, R-Car Gen4 일본 고객부터 양산",
+   "800V 직류 데이터센터용 질화갈륨(GaN) 전원 — 고객 아키텍처 후보, 매출은 아직",
+   "타이밍 사업 SiTime 매각 완료(7/1) — 대가 절반 현금·절반 주식"
+  ],
+  "dropped_topics": [
+   "상반기에 말한 매각 대금의 자사주 매입 가능성 — 3Q에는 설비투자 우선, 판단은 연말"
+  ],
+  "risks": [
+   "가격 인상 효과는 아직 작다(0.5%p 미만)",
+   "디지털 전원 신제품 수율이 낮아 믹스로 이익률이 흔들린다",
+   "자동차 생산량 약세 — 자동차 매출 증가의 절반은 채널 재고 보충",
+   "구마모토 가와시리 지진 영향(작음)"
+  ],
+  "analyst_focus": [
+   "데이터센터·디지털 전원 생산능력과 1Q27 매출",
+   "매각 대금 사용·자사주 매입",
+   "자동차 실수요 vs 재고 보충",
+   "가격 인상 효과",
+   "800V 직류 전원 일정",
+   "설비투자·판관비 새 수준"
+  ],
+  "deltas": [
+   {
+    "kind": "신규",
+    "item": "데이터센터 매출 비중 21%·4Q 10%대 중반 증가",
+    "label": "DC 매출 21%",
+    "prev": "미공시",
+    "now": "3Q 21%, 4Q +10%대 중반 QoQ",
+    "driver": "growth_start",
+    "shift": 0.02,
+    "conf": 0.8,
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "kind": "신규",
+    "item": "디지털 전원 생산능력 2027년 2~2.5배",
+    "label": "전원 캐파 2~2.5배",
+    "prev": "미공시",
+    "now": "사이조 1Q27 본격 가동",
+    "driver": "growth_end",
+    "shift": 0.01,
+    "conf": 0.5,
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "kind": "업데이트",
+    "item": "3Q 이익률 계획 대비 +2.1%p",
+    "label": "3Q OPM 34.6%",
+    "prev": "2Q 32.7%·3Q 계획 32.5%",
+    "now": "34.6%",
+    "driver": "margin_m0",
+    "shift": 0.01,
+    "conf": 1.0,
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material"
+   },
+   {
+    "kind": "부정",
+    "item": "4Q 영업이익률 32.0%로 하락 가이드",
+    "label": "4Q OPM 32%",
+    "prev": "3Q 34.6%",
+    "now": "32.0%",
+    "driver": "margin_target",
+    "shift": -0.005,
+    "conf": 0.8,
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material"
+   },
+   {
+    "kind": "부정",
+    "item": "판관비·연구개발 분기 ¥110B를 새 수준으로",
+    "label": "OPEX ¥110B/분기",
+    "prev": "상반기 분기 약 ¥100B",
+    "now": "하반기 약 ¥110B — 일회성 아님",
+    "driver": "margin_target",
+    "shift": -0.005,
+    "conf": 0.8,
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   }
+  ]
+ },
+ "customers": {
+  "as_of": "2026-09-30",
+  "period": "3Q26",
+  "summary": "단일 고객 10% 공시는 결산 보고서에 없다. 매출은 자동차 43.5%(Tier1·완성차, 대리점 경유 포함)와 산업·인프라·IoT 56.0%(데이터센터 21% 포함)로 나뉜다. 고객명은 공시되지 않는다",
+  "items": [
+   {
+    "name": "자동차 Tier1·완성차(일본·중국 OEM)",
+    "share": 0.435,
+    "prior": 0.475,
+    "basis": "공시",
+    "buys": "자동차용 MCU(RH850·28nm)·R-Car SoC·아날로그·전원",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material",
+    "why": "3Q26 자동차 매출 ¥189.5B ÷ 비GAAP 매출 ¥435.2B, 전년 ¥158.8B ÷ ¥334.2B(부문 매출 — 고객 묶음)"
+   },
+   {
+    "name": "데이터센터 서버·전원 고객(하이퍼스케일러 공급망)",
+    "share": 0.21,
+    "prior": "미확인",
+    "basis": "공시",
+    "buys": "메모리 인터페이스(DDR5 RCD 등)·디지털 전원(다상 컨트롤러·전력단)",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa",
+    "why": "3Q 콜 — 데이터센터가 전사 매출의 21%. 고객사 이름은 공시 없음"
+   },
+   {
+    "name": "산업·IoT 일반(대리점 경유 대중 시장)",
+    "share": 0.35,
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "범용 MCU·아날로그·전원·무선",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material",
+    "why": "산업·인프라·IoT 56.0% − 데이터센터 21% = 약 35%(차감 추정)"
+   }
+  ]
+ },
+ "pipeline": {
+  "none": "개별 수주를 공시하지 않는 반도체 판매 사업이다. 회사는 '데이터센터는 2027년 상반기까지 수주잔고로 덮였다'고만 하고 잔고 금액을 내지 않는다(3Q 콜)"
+ },
+ "moat": {
+  "summary": "해자는 자동차 MCU의 설계 채택(한 번 들어가면 차량 수명 동안 바꾸기 어렵다)과 서버 메모리 인터페이스의 소수 공급 구조다. 산업용 범용 MCU·전원은 경쟁이 넓어 보통이다. 소프트웨어(Altium·아라스)로 설계 단계 고객을 묶는 시도는 아직 숫자로 확인되지 않았다",
+  "items": [
+   {
+    "kind": "자동차 MCU 설계 채택",
+    "verdict": "강함",
+    "claim": "RH850·28nm MCU가 완성차 설계에 들어가면 차량 생애 동안 공급한다 — 28nm는 중국 다수 OEM으로 확산",
+    "evidence": "3Q 콜 — 28nm MCU 중국 다수 OEM 채택, R-Car Gen4 일본 고객 양산(설명자료 9쪽 4Q 동인)",
+    "quant": "자동차 비GAAP 영업이익률 3Q 32.9%, 9M 34.4%",
+    "falsifier": "자동차 부문 영업이익률 2분기 연속 28% 미만"
+   },
+   {
+    "kind": "서버 메모리 인터페이스 소수 공급",
+    "verdict": "강함",
+    "claim": "DDR5 서버 메모리 인터페이스는 소수 회사가 공급하고 회사는 전공정 능력을 확보하는 중",
+    "evidence": "3Q 콜 — 메모리 인터페이스 이익률이 계획보다 좋아 3Q 이익률을 끌어올렸고 생산능력이 병목",
+    "quant": "산업·인프라·IoT 영업이익률 3Q 36.2%(+4.3%p QoQ)",
+    "falsifier": "산업·인프라·IoT 영업이익률 30% 미만 복귀"
+   },
+   {
+    "kind": "범용 MCU·전원(대중 시장)",
+    "verdict": "보통",
+    "claim": "제품 수가 많아 대리점 경유로 넓게 팔리지만 TI·마이크로칩·ST와 경쟁한다",
+    "evidence": "3Q 콜 — 대중 시장 제품이 가격 인상이 쉽다, 다만 인상 효과는 0.5%p 미만",
+    "quant": "가격 인상 기여 0.5%p 미만(3Q)",
+    "falsifier": "채널 재고 주수 급증과 가격 인하"
+   },
+   {
+    "kind": "설계 소프트웨어 묶음(Altium·아라스)",
+    "verdict": "약함",
+    "claim": "PCB 설계(Altium)와 제품 수명 관리(아라스)로 설계 단계 고객을 잡는다는 구상",
+    "evidence": "아라스 인수 공시(12/18) — 시너지 수치 미공개",
+    "quant": "Altium 인수 약 ¥890B + 아라스 약 ¥364.5B = 약 ¥1.25T 투입, 시너지 공시 없음",
+    "falsifier": "2027년 말까지 소프트웨어 매출·시너지 숫자 미공개"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-18",
+  "summary": "대표이사 사장 겸 CEO는 시바타 히데토시(柴田英利), 분기 실적 설명은 CFO 신카이 슈헤이(新開崇平)가 맡는다(3Q 콜). 경영진의 정계·동문 연결은 공개 기록에서 확인하지 못했다",
+  "people": [
+   {
+    "name": "시바타 히데토시(柴田英利)",
+    "role": "대표이사 사장 겸 CEO",
+    "since": "2019",
+    "profile": "중장기 진척은 연간 결산과 Capital Market Day에서 직접 설명(3Q 콜). 경력 세부는 유가증권보고서 미열람",
+    "business": "공개 기록 미대조",
+    "political": "공개 기록 없음",
+    "alumni": "공개 기록 없음",
+    "social": "공개 기록 없음",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "name": "신카이 슈헤이(新開崇平)",
+    "role": "CFO",
+    "since": "미확인",
+    "profile": "3Q부터 분기 실적 설명 담당",
+    "business": "공개 기록 미대조",
+    "political": "공개 기록 없음",
+    "alumni": "공개 기록 없음",
+    "social": "공개 기록 없음",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "공개 연결 기록 없음",
+    "strength": 0,
+    "exposure": 0.0,
+    "basis": "공개 자료에 없음",
+    "evidence": "3Q 결산 자료"
+   }
+  ]
+ },
+ "sync": {
+  "why": "르네사스가 파는 로직 반도체(MCU·SoC)의 일본 수출과 반도체 물가를 본다. 상관은 인과가 아니다",
+  "indicators": [
+   {
+    "label": "일본 프로세서·컨트롤러 IC 수출(HS 854231)",
+    "source": "hs",
+    "reporter": "jp",
+    "flow": "export",
+    "hs": "854231",
+    "segment": "자동차",
+    "why": "일본 공장에서 나가는 MCU·SoC의 거울"
+   },
+   {
+    "label": "미국 반도체 제조업 PPI",
+    "source": "ppi",
+    "input": "logic-ic",
+    "country": "us",
+    "segment": "산업·인프라·IoT",
+    "why": "반도체 판가 방향"
+   }
+  ],
+  "products": [
+   {
+    "name": "자동차",
+    "segment": "자동차",
+    "hs": "854231",
+    "share": 0.435,
+    "inputs": [
+     "logic-ic"
+    ]
+   }
+  ]
+ },
+ "pq": {
+  "none": "회사가 출하 수량·평균 판매가를 공시하지 않는다(가격 인상 효과는 '0.5%p 미만'이라는 말뿐)"
+ },
+ "ma": {
+  "none": "아라스($2.25B)는 아직 완료 전(2027 상반기)이고 시너지 수치가 공개되지 않아 시너지 모델을 쓰지 않는다. 최근 3년 인수 Altium(2024)은 시너지·실적 공시가 단편적이다 — 본문 약세 논리에서 다룬다"
+ },
+ "midterm": {
+  "exposure": {
+   "tariff_codify": 0.05,
+   "chips_act": 0.0
+  },
+  "sub": "semis",
+  "etf": "SOXX",
+  "why": "미국 매출 비중이 작은 편(추정 15%)이고 미국 내 생산 거점 정책과 직접 연결이 약하다 — 관세 정책만 작게 반영(가설)"
+ },
+ "events": [
+  {
+   "date": "2026-02-05",
+   "tag": "FY25 결산·타이밍 사업 매각 발표(+7.5%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-04-23",
+   "tag": "1Q26 결산 직전 급등(+6.7%)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-05-14",
+   "tag": "+7.8% 장중 ¥4,183(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-06-23",
+   "tag": "장중 고점 ¥5,284 — Capital Market Day(6/25) 직전",
+   "kind": "회사"
+  },
+  {
+   "date": "2026-06-25",
+   "tag": "Capital Market Day — 2035 시총 6배 포부",
+   "kind": "회사"
+  },
+  {
+   "date": "2026-07-17",
+   "tag": "−7.7%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-28",
+   "tag": "구마모토 지진·가와시리 공장 영향 조사 −10.4%",
+   "kind": "회사"
+  },
+  {
+   "date": "2026-07-31",
+   "tag": "2Q26 결산(+7.7%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-03",
+   "tag": "결산 뒤 +13.5%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-15",
+   "tag": "−10.0%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-29",
+   "tag": "3Q26 결산 — 장중 −9.2%, 종가 −4.6%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-06",
+   "tag": "갭 하락 시가 ¥2,228.5 → 종가 ¥2,477.5(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-15",
+   "tag": "샤프 가메야마 제2공장 ¥85B 인수 계약",
+   "kind": "회사"
+  },
+  {
+   "date": "2026-12-16",
+   "tag": "미국계 증권 중립 유지·목표가 ¥3,000",
+   "kind": "의견"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "아라스 $2.25B 인수 발표 −8.0%",
+   "kind": "회사"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-05",
+   "kind": "실적",
+   "tag": "FY25 결산·1Q26 가이던스",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-04-24",
+   "kind": "실적",
+   "tag": "1Q26 결산",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-06-25",
+   "kind": "내러티브",
+   "tag": "Capital Market Day 2035 포부"
+  },
+  {
+   "date": "2026-07-31",
+   "kind": "실적",
+   "tag": "2Q26 결산",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-10-29",
+   "kind": "실적",
+   "tag": "3Q26 결산·데이터센터 21%",
+   "q": "3Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "내러티브",
+   "tag": "아라스 인수(주주환원 기대 후퇴)"
+  }
+ ],
+ "sources": [
+  "3Q26 결산 설명자료(2026-10-29): https://www.renesas.com/document/ppt/2026-3q-presentation-material",
+  "3Q26 결산 설명회 요지·질의응답(2026-10-29): https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa",
+  "3Q26 결산 보고서(재무제표): https://www.renesas.com/document/rep/earnings-report-3rd-quarter-ended-september-30-2026",
+  "3Q26 실적 발표: https://www.renesas.com/en/about/newsroom/renesas-reports-financial-results-third-quarter-ended-september-30-2026",
+  "2Q26 실적 발표: https://www.renesas.com/en/about/newsroom/renesas-reports-financial-results-second-quarter-ended-june-30-2026",
+  "아라스 주식 취득 적시공시(2026-12-18): https://finance.biggo.jp/news/jpx_tdnet_140120261217598853",
+  "아라스 인수 보도(EE Times Japan 12/18): https://eetimes.itmedia.co.jp/ee/articles/2612/18/news087.html",
+  "Capital Market Day 2026 요지·질의응답: https://www.renesas.com/document/ppt/2026-capital-market-day-presentation-minutes-and-qa-2nd-half",
+  "주가·개요·동종 배수: yfinance(Easyconomics company_profile·price_history, 12/18) https://finance.yahoo.com/quote/6723.T/",
+  "라이선스 자료 요지 포함 — 외부 공유 금지(마스터 노션 IB Report: 씨티 12/18 노트)"
+ ],
+ "overrides": {
+  "growth_base": {
+   "start": 0.12,
+   "end": 0.06,
+   "decay": 0.5
+  },
+  "margin_base": {
+   "target": 0.32,
+   "year_target": 5,
+   "lr": 0.15,
+   "lam": 0.3
+  },
+  "s2c": 1.2,
+  "why": "FY2026 매출 +26%는 엔화 약세(약 6%p)와 재고 보충이 섞였다 — 2027년은 데이터센터(+10%대 중반 QoQ 동력)와 28nm MCU로 12%에서 출발해 반도체 장기 성장 6%로 줄인다. 장기 영업이익률 32%는 4Q 가이던스 32.0%와 같게 — 3Q 34.6%는 믹스 정점이고 회사가 판관비 ¥110B/분기를 새 수준으로 말했다. 자본 회전 1.2는 영업권(¥1.95T)을 뺀 실물 자산 기준 반도체 설계·제조 혼합형 추정"
+ },
+ "multiples_now": {
+  "pe_fwd": 9.28,
+  "pe_fwd2": 8.29,
+  "pe_fwd3": 7.53
+ },
+ "forward": {
+  "as_of": "2026-12-18",
+  "ntm": {
+   "eps": 286.6,
+   "revenue": 1840.0,
+   "ebit": 616.4,
+   "ebitda": 727.0,
+   "rev_ttm": 1563.7
+  },
+  "horizons": {
+   "2": {
+    "eps": 321.0,
+    "ext": 4
+   },
+   "3": {
+    "eps": 353.0,
+    "ext": 4
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "yfinance forward"
+  },
+  "source": "NTM EPS ¥286.6 = yfinance forward EPS(12/18, 기간 미표기 — 시점상 FY2027로 읽음). NTM 매출 ¥1,840.0B·EBIT ¥616.4B(33.5%) = 추정, EBITDA ¥727B = 씨티 FY12/27 추정(단일 증권사). Fwd 2Y ¥321.0 = NTM × 1.12, Fwd 3Y ¥353.0 = × 1.10 — 공개 컨센서스 없어 데이터센터 생산능력 증설 경로로 외삽(추정, ext 4)"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-30",
+    "value": 11.8
+   },
+   {
+    "date": "2026-03-31",
+    "value": 10.9
+   },
+   {
+    "date": "2026-06-30",
+    "value": 22.2
+   },
+   {
+    "date": "2026-09-30",
+    "value": 14.7
+   }
+  ]
+ },
+ "quarters_hist": {
+  "source": "설명자료 6·11쪽 비GAAP 분기(십억 엔 → 엔). 4Q24는 매출만(영업이익은 이번 자료에 없음). 타이밍 사업은 2026년 2월부터 제외",
+  "key": "TSE:6723",
+  "currency": "JPY",
+  "q": [
+   {
+    "period": "2024-12-31",
+    "rev": 292600000000.0,
+    "cogs": null,
+    "gp": null,
+    "sga": null,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": null
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 308800000000.0,
+    "cogs": 133600000000.0,
+    "gp": 175200000000.0,
+    "sga": 37600000000.0,
+    "rd": 53800000000.0,
+    "da": 19700000000.0,
+    "other": null,
+    "op": 83800000000.0
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 324600000000.0,
+    "cogs": 140200000000.0,
+    "gp": 184400000000.0,
+    "sga": 38500000000.0,
+    "rd": 54000000000.0,
+    "da": 18300000000.0,
+    "other": null,
+    "op": 91900000000.0
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 334200000000.0,
+    "cogs": 141700000000.0,
+    "gp": 192500000000.0,
+    "sga": 36900000000.0,
+    "rd": 52400000000.0,
+    "da": 19300000000.0,
+    "other": null,
+    "op": 103200000000.0
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 350900000000.0,
+    "cogs": 143000000000.0,
+    "gp": 207900000000.0,
+    "sga": 41800000000.0,
+    "rd": 58100000000.0,
+    "da": 19800000000.0,
+    "other": null,
+    "op": 108000000000.0
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 372300000000.0,
+    "cogs": 152000000000.0,
+    "gp": 220300000000.0,
+    "sga": 40300000000.0,
+    "rd": 54500000000.0,
+    "da": 20800000000.0,
+    "other": null,
+    "op": 125400000000.0
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 405300000000.0,
+    "cogs": 170000000000.0,
+    "gp": 235300000000.0,
+    "sga": 44500000000.0,
+    "rd": 58100000000.0,
+    "da": 21600000000.0,
+    "other": null,
+    "op": 132700000000.0
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 435200000000.0,
+    "cogs": 176900000000.0,
+    "gp": 258300000000.0,
+    "sga": 46200000000.0,
+    "rd": 61600000000.0,
+    "da": 22900000000.0,
+    "other": null,
+    "op": 150500000000.0
+   }
+  ]
+ },
+ "segments_hist": {
+  "segments": {
+   "자동차": [
+    {
+     "period": "2024-12-31",
+     "rev": 148800000000.0
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 154900000000.0
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 161400000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 158800000000.0
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 162900000000.0
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 171600000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 187100000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 189500000000.0
+    }
+   ],
+   "산업·인프라·IoT": [
+    {
+     "period": "2024-12-31",
+     "rev": 140800000000.0
+    },
+    {
+     "period": "2025-03-31",
+     "rev": 143900000000.0
+    },
+    {
+     "period": "2025-06-30",
+     "rev": 154500000000.0
+    },
+    {
+     "period": "2025-09-30",
+     "rev": 166500000000.0
+    },
+    {
+     "period": "2025-12-31",
+     "rev": 177600000000.0
+    },
+    {
+     "period": "2026-03-31",
+     "rev": 195900000000.0
+    },
+    {
+     "period": "2026-06-30",
+     "rev": 216300000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 243800000000.0
+    }
+   ]
+  },
+  "source": "설명자료 6·12쪽 비GAAP 부문 매출(타이밍 사업은 '기타'로 재분류 — 기타는 빼고 두 부문만)"
+ },
+ "terms": {
+  "IT": "정보기술",
+  "IoT": "사물인터넷",
+  "RCD": "서버 메모리 모듈의 신호 재구동 칩",
+  "EDINET": "일본 금융청 전자공시 시스템",
+  "MCU": "마이크로컨트롤러 — 기기를 제어하는 작은 컴퓨터 칩",
+  "SoC": "여러 기능을 한 칩에 묶은 반도체",
+  "R-Car": "르네사스의 자동차용 SoC 제품군",
+  "R-Car Gen4": "R-Car 4세대 — 운전 보조·차량 통합 제어용",
+  "RH850": "르네사스의 자동차용 MCU 제품군",
+  "28nm MCU": "28나노 공정으로 만든 차세대 자동차 MCU",
+  "IIoT": "산업·인프라·IoT 부문",
+  "메모리 인터페이스": "서버 D램 모듈과 CPU 사이 신호를 정리하는 칩(DDR5 RCD 등)",
+  "DDR5 RCD": "DDR5 서버 메모리 모듈의 명령·주소 신호를 재구동하는 칩",
+  "디지털 전원": "서버 CPU·GPU에 전력을 공급하는 다상 컨트롤러·전력단",
+  "GaN": "질화갈륨 — 고전압·고효율 전력 반도체 소재",
+  "800V 직류": "데이터센터 랙에 800V 직류로 전력을 보내는 차세대 구조",
+  "PLM": "제품 수명 주기 관리 소프트웨어",
+  "Altium": "르네사스가 2024년 인수한 PCB 설계 소프트웨어 회사",
+  "PCB": "인쇄회로기판",
+  "ELM": "전자 제품 수명 주기 관리 — 르네사스 소프트웨어 사업 묶음",
+  "DOI": "재고 일수",
+  "WOI": "채널 재고 주수",
+  "다이뱅크": "웨이퍼를 잘라 둔 반제품 칩 재고",
+  "Ship and Debit": "대리점 판매가 보전 정산 방식",
+  "PPA": "인수 가격 배분 — 인수 무형자산 상각",
+  "IFRS": "국제회계기준",
+  "BJPY": "십억 엔 단위",
+  "JP": "일본",
+  "CN": "중국",
+  "US": "미국",
+  "EU": "유럽",
+  "ASIA": "일본·중국 밖 아시아",
+  "OSAT": "반도체 후공정 외주 회사",
+  "FCF": "잉여현금흐름",
+  "Capital Market Day": "회사 중장기 전략 설명회",
+  "SOXX": "미국 반도체 ETF",
+  "가와시리": "구마모토현 르네사스 전공정 공장",
+  "사이조": "에히메현 르네사스 공장",
+  "나카": "이바라키현 르네사스 300mm 전공정 공장",
+  "가메야마 제2공장": "샤프가 르네사스에 파는 미에현 공장"
+ },
+ "names": [
+  "Renesas",
+  "르네사스",
+  "SiTime",
+  "Aras",
+  "아라스",
+  "GI Partners",
+  "Altium",
+  "Intersil",
+  "IDT",
+  "Dialog",
+  "Transphorm",
+  "Wolfspeed",
+  "샤프",
+  "NXP",
+  "Microchip",
+  "onsemi",
+  "Texas Instruments",
+  "TI",
+  "Analog Devices",
+  "ADI",
+  "STMicroelectronics",
+  "ST",
+  "인피니언",
+  "Infineon",
+  "MPS",
+  "TSMC",
+  "씨티",
+  "모건스탠리 MUFG",
+  "MUFG",
+  "yfinance",
+  "Easyconomics",
+  "TradingView",
+  "닛케이",
+  "블룸버그",
+  "로이터",
+  "카부요호"
+ ],
+ "social": {
+  "none": "Quantral 미수록 — 일본 상장 종목"
+ },
+ "people_pack": {
+  "route": "edinet",
+  "note": "접속 키 대기 — 유가증권보고서 '役員の状況'은 이번 회차 미열람"
+ },
+ "unknown_hunt": [
+  {
+   "item": "FY2027·FY2028 매출·EPS 컨센서스와 범위·애널리스트 수",
+   "tried": [
+    "카부요호 애널리스트 페이지(403)",
+    "yfinance 개요(Easyconomics jp — forward EPS만, 애널리스트 수 0)",
+    "Fiscal.ai(일본 추정 미지원 — jp_consensus_routes)",
+    "TradingView 예측(일일 한도)"
+   ],
+   "found": "없음 — FY2027 EPS는 yfinance forward ¥286.6 하나, 매출은 씨티 EBITDA에서 역산한 추정"
+  },
+  {
+   "item": "전체 의견 분포·평균 목표가",
+   "tried": [
+    "카부요호(403)",
+    "보도 제목(아이피스 株予報 경유 Yahoo 12/10·12/16)",
+    "노션 IB Report(씨티 12/18)"
+   ],
+   "found": "확인된 3곳(강세 2·중립 1)만"
+  },
+  {
+   "item": "생산 거점 전체 수와 거점별 능력",
+   "tried": [
+    "3Q 설명자료 8쪽(가동률·설비투자만)",
+    "3Q 콜 요지(나카·사이조·가와시리·말레이시아)",
+    "가메야마 제2공장 보도(MONOist 12/18)"
+   ],
+   "found": "없음 — 유가증권보고서 '설비의 상황' 미열람(전자공시 키 대기), 거점별 웨이퍼 능력 미공시"
+  },
+  {
+   "item": "지역별 매출",
+   "tried": [
+    "3Q 결산 보고서",
+    "3Q 설명자료",
+    "3Q 콜 요지"
+   ],
+   "found": "없음 — 분기 자료에 지역 분해 없음(연간 유가증권보고서에만 있을 것으로 추정)"
+  },
+  {
+   "item": "아라스 시너지·완료 후 이익 영향",
+   "tried": [
+    "적시공시 요약(BigGo 경유)",
+    "EE Times Japan·MONOist 보도",
+    "씨티 12/18 노트(노션 IB)"
+   ],
+   "found": "회사 미공개 — 아라스 CY25 매출 $175M·영업손실 $2.4M(씨티 요지), 회사 말 EBITDA 마진 약 30%"
+  },
+  {
+   "item": "6~11월 급락일 원인(5/14·7/17·10/15·11/6)",
+   "tried": [
+    "레이더 수집함 21일(닛케이·적시공시 제목)",
+    "웹 검색(일본어, 2026-07·11 급락 이유)",
+    "회사 적시공시 목록(3Q 결산 보고서·설명자료)"
+   ],
+   "found": "없음 — 7/28만 구마모토 지진 영향 조사로 특정, 나머지는 원인 미확인"
+  },
+  {
+   "item": "가격 전가(pass-through) 비율",
+   "tried": [
+    "3Q 콜 질의응답(가격 인상 0.5%p 미만)",
+    "3Q 설명자료 매출총이익률 요인",
+    "Capital Market Day 질의응답"
+   ],
+   "found": "없음 — 원칙만 공개"
+  },
+  {
+   "item": "파운드리 확보 물량·말레이시아 후공정 가동 시점",
+   "tried": [
+    "3Q 콜 질의응답",
+    "3Q 설명자료 8쪽(설비투자)",
+    "가메야마 제2공장 보도(MONOist)"
+   ],
+   "found": "없음 — 회사는 투자 방향만 밝혔다"
+  },
+  {
+   "item": "생산 거점 전체 수(유가증권보고서 설비의 상황)",
+   "tried": [
+    "3Q 결산 보고서",
+    "회사 IR 자료실(분기 자료)",
+    "일본 전자공시(키 대기)"
+   ],
+   "found": "없음 — 이번 회차 미열람"
+  },
+  {
+   "item": "공급 리드타임(주 단위)·재인증 기간",
+   "tried": [
+    "3Q 콜 질의응답(데이터센터 리드타임 길어짐)",
+    "3Q 설명자료",
+    "Capital Market Day 질의응답"
+   ],
+   "found": "없음 — 주 단위 값 미공시"
+  },
+  {
+   "item": "동종 분기말 후행 P/E(멀티플 프리미엄 추이)",
+   "tried": [
+    "Fiscal.ai company_ratios LTM(동종은 GAAP EPS 기준)",
+    "TradingView 재무 이력(일일 한도)",
+    "yfinance 개요(현재값만)"
+   ],
+   "found": "같은 잣대 불가 — 동종 GAAP P/E와 대상 비GAAP P/E를 섞으면 할인이 과장돼 넣지 않음(대상 4개 분기만)"
+  },
+  {
+   "item": "BOM·원가 요인별 비중",
+   "tried": [
+    "3Q 설명자료",
+    "결산 보고서 손익",
+    "3Q 콜(매출총이익률 변동 요인 비율만)"
+   ],
+   "found": "없음 — 원가 분해 미공시, 마진 절은 추정 범위"
+  }
+ ],
+ "scenario_probs": {
+  "bear": 0.3,
+  "base": 0.4,
+  "bull": 0.3
+ },
+ "scenario_probs_why": "다음 해 매출 컨센서스 범위가 없어 계산 구간이 좁게 잘린다. 데이터센터가 2027년 상반기까지 수주잔고로 덮였다는 회사 발언과 디지털 전원 생산능력 증설이 기본 구간을 받쳐 기본 +10%p, 자동차 재고 보충 되돌림 위험이 약세를 지킨다",
+ "raw": {
+  "retrieved_at": "2026-12-19T06:40:00+09:00",
+  "shares_cover_implied": 1.827489,
+  "fiscal_profile": {
+   "companyKey": "TSE:6723",
+   "price": 2659.5,
+   "market_cap": 4860.21,
+   "total_cash": 637.182,
+   "total_debt": 1147.5,
+   "shares_outstanding": 1.827489239,
+   "as_of": "2026-12-18",
+   "balance_date": "2026-09-30",
+   "note": "Fiscal.ai는 일본 추정·재무를 내지 않는다(jp_consensus_routes). 가격·시총은 yfinance 개요(Easyconomics company_profile jp: ¥2,659.5·¥4,860.2B·주식 1,827.5M), 현금·차입은 3Q 결산(현금 ¥637.2B, 유이자부채 ¥1,147.5B). yfinance 개요의 현금 ¥675.4B·차입 ¥1,141.7B는 다른 집계 기준이라 회사 값을 쓴다",
+   "auditUrl": "https://finance.yahoo.com/quote/6723.T/"
+  },
+  "yfinance_profile": {
+   "price": 2659.5,
+   "market_cap": 4860.21,
+   "total_cash": 675.383,
+   "total_debt": 1141.74,
+   "forward_pe": 9.278951,
+   "eps_forward": 286.61646,
+   "eps_trailing": 327.81,
+   "revenue": 1586.196,
+   "shares_outstanding": 1.827489239,
+   "high_52w": 5284.0,
+   "low_52w": 2018.5
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025Q4": 350.9,
+    "2026Q1": 372.3,
+    "2026Q2": 405.3,
+    "2026Q3": 435.2
+   },
+   "op_income": {
+    "2025Q4": 108.0,
+    "2026Q1": 125.4,
+    "2026Q2": 132.7,
+    "2026Q3": 150.5
+   },
+   "note": "리포트 기준(core·비GAAP) 분기 — 설명자료 11쪽. IFRS 값은 quarters_ifrs"
+  },
+  "quarters_ifrs": {
+   "rev": {
+    "2025Q4": 350.5,
+    "2026Q1": 380.3,
+    "2026Q2": 418.4,
+    "2026Q3": 435.9
+   },
+   "op_income": {
+    "2026Q2": 102.1,
+    "2026Q3": 565.3
+   },
+   "note": "IFRS 분기 매출(2025Q4 = FY25 ¥1,320.2B − 9M25 ¥969.7B 차감 근사, 2026Q1 = 상반기 ¥798.7B − 2Q). 3Q 영업이익에 타이밍 사업 매각 이익 ¥450.3B 포함"
+  },
+  "balance_2026_09_30": {
+   "equity": 2905.0,
+   "cash": 637.182,
+   "debt_current": 251.002,
+   "debt_lt": 875.321,
+   "lease_lt": 21.2,
+   "inventory": 231.888,
+   "receivables": 203.06,
+   "goodwill": 1953.475,
+   "intangibles": 509.994,
+   "ppe": 372.526,
+   "other_nc_fin_assets": 587.741,
+   "total_assets": 4702.337,
+   "income_tax_payable_current": 151.03,
+   "source": "https://www.renesas.com/document/rep/earnings-report-3rd-quarter-ended-september-30-2026"
+  },
+  "cashflow_9m26": {
+   "ocf": 383.958,
+   "capex_ppe": 63.048,
+   "capex_intangible": 36.488,
+   "proceeds_business_sale": 234.568,
+   "dividends": 50.805,
+   "debt_repay": 81.148,
+   "da_gaap": 139.028,
+   "sbc": 28.345,
+   "source": "https://www.renesas.com/document/rep/earnings-report-3rd-quarter-ended-september-30-2026"
+  },
+  "nongaap_3q26": {
+   "rev": 435.2,
+   "gp": 258.3,
+   "op": 150.5,
+   "ni": 125.0,
+   "ebitda": 173.4,
+   "source": "https://www.renesas.com/en/about/newsroom/renesas-reports-financial-results-third-quarter-ended-september-30-2026"
+  },
+  "estimates_sales_m": {
+   "2026Q1": 372300,
+   "2026Q2": 405300,
+   "2026Q3": 435200,
+   "2026Q4": 451900
+  },
+  "estimates_note": "2026Q1~Q3 = 비GAAP 실적(설명자료), 2026Q4 = 시세 원천 추정",
+  "rev_basis": "core(비GAAP — 타이밍 사업 제외)",
+  "margin_basis": "non_gaap"
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "비GAAP",
+  "summary": "3Q 비GAAP 매출총이익률 59.4%(전년 57.6%), 연구개발 14.2%(전년 15.7%), 판관비 등 10.6%(전년 11.0%), 영업이익률 34.6%(전년 30.9%). 계획 대비 매출총이익률 +1.9%p는 엔화 약세 20%·믹스(데이터센터 메모리 인터페이스·디지털 전원) 50%·생산 원가 30%(재고 평가 손실 적음)라고 회사가 나눴다",
+  "periods": [
+   {
+    "period": "3Q25",
+    "rev": 334.2,
+    "cogs": 141.7,
+    "rd": 52.4,
+    "sga": 36.9,
+    "other": 0.0
+   },
+   {
+    "period": "3Q26",
+    "rev": 435.2,
+    "cogs": 176.9,
+    "rd": 61.6,
+    "sga": 46.2,
+    "other": 0.0
+   }
+  ],
+  "costs": [
+   {
+    "name": "웨이퍼·파운드리 구매",
+    "stage": "매출원가",
+    "pct_rev": 0.14,
+    "prior_pct": "미확인",
+    "fixed": 0.2,
+    "driver": "28nm MCU·메모리 인터페이스 전공정 외주(파운드리) 물량 — 범위 11~17%의 중간(추정)",
+    "basis": "추정",
+    "source": "3Q 콜 — 메모리 인터페이스 전공정은 파운드리에서 확보",
+    "input": "logic-ic"
+   },
+   {
+    "name": "후공정·테스트(자사·OSAT)",
+    "stage": "매출원가",
+    "pct_rev": 0.08,
+    "prior_pct": "미확인",
+    "fixed": 0.4,
+    "driver": "데이터센터 제품 후공정 공급 개선, 말레이시아 후공정 증설(추정)",
+    "basis": "추정",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "name": "소재·부자재(실리콘 웨이퍼·가스·화학)",
+    "stage": "매출원가",
+    "pct_rev": 0.07,
+    "prior_pct": "미확인",
+    "fixed": 0.1,
+    "driver": "자사 전공정 가동률 59%(3Q) 물량",
+    "basis": "추정",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material",
+    "input": "doped_wafer"
+   },
+   {
+    "name": "감가상각(제조)",
+    "stage": "매출원가",
+    "pct_rev": 0.04,
+    "prior_pct": "미확인",
+    "fixed": 1.0,
+    "driver": "비GAAP 감가상각 분기 ¥22.9B 중 제조 몫(추정 75%)",
+    "basis": "추정",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material"
+   },
+   {
+    "name": "제조 인건비·기타 제조원가",
+    "stage": "매출원가",
+    "pct_rev": 0.0765,
+    "prior_pct": "미확인",
+    "fixed": 0.8,
+    "driver": "공장 인력·정비(4Q 연말 정비 집중)",
+    "basis": "추정",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "name": "연구개발",
+    "stage": "연구개발",
+    "pct_rev": 0.142,
+    "prior_pct": 0.157,
+    "fixed": 0.9,
+    "driver": "공정 개발·소프트웨어(Altium)·신제품",
+    "basis": "공시",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material"
+   },
+   {
+    "name": "판관비 등",
+    "stage": "판관비",
+    "pct_rev": 0.106,
+    "prior_pct": 0.11,
+    "fixed": 0.7,
+    "driver": "사무·IT·사내 AI 인프라 투자, 성과급 충당",
+    "basis": "공시",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material"
+   }
+  ],
+  "products": [
+   {
+    "name": "자동차",
+    "rev_share": 0.435,
+    "gpm": 0.553,
+    "gpm_basis": "부문 비GAAP 매출총이익률 공시(설명자료 12쪽)",
+    "bom": [
+     {
+      "item": "웨이퍼·파운드리 구매",
+      "share": [
+       0.3,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "3Q 설명자료·콜 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "28nm MCU 파운드리 단가·물량"
+     },
+     {
+      "item": "후공정·테스트(자사·OSAT)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "3Q 설명자료·콜 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "패키지·테스트 단가"
+     },
+     {
+      "item": "감가상각(제조)",
+      "share": [
+       0.1,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "3Q 설명자료·콜 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "자사 팹 가동률"
+     }
+    ]
+   },
+   {
+    "name": "산업·인프라·IoT",
+    "rev_share": 0.56,
+    "gpm": 0.628,
+    "gpm_basis": "부문 비GAAP 매출총이익률 공시(설명자료 12쪽)",
+    "bom": [
+     {
+      "item": "웨이퍼·파운드리 구매",
+      "share": [
+       0.35,
+       0.45
+      ],
+      "basis": "추정",
+      "source": "3Q 설명자료·콜 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "메모리 인터페이스 전공정 파운드리 확보"
+     },
+     {
+      "item": "후공정·테스트(자사·OSAT)",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "3Q 설명자료·콜 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "데이터센터 제품 테스트 능력"
+     },
+     {
+      "item": "소재·부자재(실리콘 웨이퍼·가스·화학)",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "3Q 설명자료·콜 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "실리콘 웨이퍼·화학 단가"
+     }
+    ]
+   }
+  ],
+  "pass_through": "미확인 — 회사는 '원가 상승을 공급망과 나눈다'는 원칙과 3Q 가격 인상 효과 0.5%p 미만만 밝혔다"
+ },
+ "supply": {
+  "as_of": "2026-12-18",
+  "summary": "약한 고리는 데이터센터 제품의 생산능력이다 — 디지털 전원은 자사 전·중·후공정 증설(사이조 1Q27 본격), 메모리 인터페이스는 전공정을 파운드리에서 확보 중이라 회사 스스로 '능력이 병목'이라고 했다. 자동차 28nm MCU도 파운드리 의존이다",
+  "links": [
+   {
+    "item": "웨이퍼·파운드리 구매",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "외부 파운드리(28nm MCU·메모리 인터페이스 — 회사명 공시 없음)",
+      "role": "전공정 위탁 생산",
+      "status": "회사 발표",
+      "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "빠듯",
+    "capacity_basis": "3Q 콜 — 메모리 인터페이스 전공정 능력 확보가 병목",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 12,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "대만(추정)",
+    "secured": "장기계약",
+    "why": "자동차·서버용 칩은 공정 변경 시 고객 재인증이 길다(추정 12개월)",
+    "relief": "회사가 파운드리 능력 확대를 추진 중 — 확보 물량 미확인",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa",
+    "input": "logic-ic"
+   },
+   {
+    "item": "후공정·테스트(자사·OSAT)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "르네사스 말레이시아 후공정(자사)",
+      "role": "디지털 전원 후공정 증설",
+      "status": "회사 발표",
+      "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+     },
+     {
+      "name": "OSAT(회사명 공시 없음)",
+      "role": "후공정 외주",
+      "status": "추정",
+      "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "빠듯",
+    "capacity_basis": "3Q 콜 — 데이터센터 제품 후공정 공급이 개선돼 3Q 출하가 늘었다",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 6,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "동남아",
+    "secured": "자체 증설",
+    "why": "테스트 능력이 데이터센터 출하를 묶는다",
+    "relief": "말레이시아 후공정 증설 진행 — 가동 시점 미확인",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "item": "300mm 전력 반도체 전공정",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "샤프 가메야마 제2공장(2027-04 인수 예정, ¥85B)",
+      "role": "300mm 전력 반도체 라인 구축",
+      "status": "회사 발표",
+      "source": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news082.html"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "여유",
+    "capacity_basis": "인수 전 — 장비 반입·가동 전",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "일본",
+    "secured": "인수",
+    "why": "자사 전력 반도체 능력 확충",
+    "relief": "인수 계약만 — 장비 반입·가동·수율 확인 전",
+    "source": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news082.html"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-10-29",
+  "unit": "가동률(웨이퍼 투입 기준) — 웨이퍼 능력 수치는 미공시",
+  "summary": "전공정 가동률 3Q 59%(웨이퍼 투입 기준, 구 Intersil·Transphorm 제외), 4Q 소폭 상승 예상. 설비투자 결정액 3Q ¥111.2B(2Q ¥22.6B)로 크게 늘었고 FY2026 ¥200B 이상 — 나카(MCU)·사이조(전원 전·중공정)·말레이시아(후공정) 증설, 2027-04 샤프 가메야마 제2공장 인수로 300mm 전력 반도체 라인",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": 0.59,
+   "basis": "공시(웨이퍼 투입 기준 가동률)",
+   "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-material"
+  },
+  "plans": [
+   {
+    "name": "사이조 공장 디지털 전원 전·중공정 증설",
+    "add": "미확인",
+    "stage": "장비 반입",
+    "online": "2027-01",
+    "capex": "미확인",
+    "blocker": "신제품 수율",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "name": "나카 공장 MCU 증산",
+    "add": "미확인",
+    "stage": "장비 반입",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "28nm MCU 파운드리 의존",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "name": "말레이시아 후공정 전원 증산",
+    "add": "미확인",
+    "stage": "장비 반입",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "테스트 장비 리드타임",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "name": "샤프 가메야마 제2공장 인수(300mm 전력 반도체)",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2027-04",
+    "capex": 85.0,
+    "blocker": "라인 구축·인력",
+    "source": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news082.html"
+   }
+  ],
+  "capex": [
+   {
+    "period": "9M25 현금 기준",
+    "capex": 105.8,
+    "rev": 967.6,
+    "kind": "실적"
+   },
+   {
+    "period": "TTM 3Q26(근사)",
+    "capex": 132.7,
+    "rev": 1563.7,
+    "kind": "추정"
+   },
+   {
+    "period": "FY2026 결정 기준",
+    "capex": 200.0,
+    "rev": 1666.8,
+    "kind": "가이던스"
+   }
+  ],
+  "facilities": {
+   "count": 5,
+   "count_basis": "이번 회차 자료(3Q 콜·설명자료·보도)에서 이름이 나온 생산 거점만 센다 — 유가증권보고서 '설비의 상황' 미열람이라 전체 거점 수는 미확인",
+   "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa",
+   "items": [
+    {
+     "name": "나카 공장",
+     "location": "일본 이바라키현 히타치나카시",
+     "owned": "미확인",
+     "use": "MCU 전공정(증산)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 능력 미공시",
+     "status": "증설 중"
+    },
+    {
+     "name": "사이조 공장",
+     "location": "일본 에히메현 사이조시",
+     "owned": "미확인",
+     "use": "디지털 전원 전·중공정",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 능력 미공시 — 디지털 전원 전체 능력 2027년 2~2.5배(콜)",
+     "status": "증설 중"
+    },
+    {
+     "name": "가와시리 공장",
+     "location": "일본 구마모토현 구마모토시",
+     "owned": "미확인",
+     "use": "전공정(지진 영향 작음, 3Q 콜)",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "말레이시아 후공정 공장",
+     "location": "말레이시아",
+     "owned": "미확인",
+     "use": "전원 제품 후공정",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 능력 미공시",
+     "status": "증설 중"
+    },
+    {
+     "name": "가메야마 제2공장(샤프로부터 인수 예정)",
+     "location": "일본 미에현 가메야마시",
+     "owned": "미확인",
+     "use": "300mm 전력 반도체 라인 예정",
+     "capacity": "미확인",
+     "capacity_basis": "인수 전, 라인 구축 계획만 보도",
+     "status": "계획"
+    }
+   ]
+  },
+  "sites_none": "결산 자료는 거점 좌표·부지 면적을 밝히지 않는다"
+ },
+ "narrative": {
+  "as_of": "2026-12-18",
+  "stage": "소멸",
+  "crowding": "낮음",
+  "summary": "AI 데이터센터 전원·메모리 인터페이스로 체질이 바뀌는 일본 반도체라는 이야기다. 6월 Capital Market Day 직전 장중 ¥5,284까지 갔다가 절반이 됐다. 이익은 계획을 넘는데 배수가 무너졌고, 12/18 아라스 인수가 '현금이 주주에게 온다'는 기대를 1년 뒤로 밀었다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "씨티",
+      "중립 유지, 목표가 ¥3,000(EV/EBITDA 7.9배)",
+      "아라스 인수 부정적",
+      "2026-12-18"
+     ],
+     [
+      "유럽계 대형 증권",
+      "강세 유지, 목표가 ¥4,900으로 하향",
+      "보도 제목",
+      "2026-12-10"
+     ],
+     [
+      "모건스탠리 MUFG",
+      "비중확대(일본 반도체 업종은 중립)",
+      "투자자 자료",
+      "2026-11-13"
+     ]
+    ],
+    "read": "강세 쪽도 목표가를 내리고 있다. 씨티는 아라스가 비싸고(EBITDA 약 43배) 시너지 공시가 없어 2027년 FCF가 0 근처로 줄고 주주환원 확대 기대가 꺾인다고 본다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "56.8%",
+      "yfinance 개요",
+      "2026-12-18"
+     ],
+     [
+      "내부자 보유",
+      "5.2%",
+      "yfinance 개요",
+      "2026-12-18"
+     ]
+    ],
+    "read": "13F·대량 보유 변동 자료는 이번 회차에 확인하지 못했다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "일 거래량",
+      "12/18 4,164만 주(평균 1,333만 주의 3.1배)",
+      "yfinance 개요",
+      "2026-12-18"
+     ],
+     [
+      "텔레그램 공개 채널",
+      "언급 없음",
+      "tg_channels·딘스티커",
+      "2026-12-19"
+     ]
+    ],
+    "read": "인수 발표 날 거래량이 평소의 3배였다. 한국 공개 채널에서는 다뤄지지 않았다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "아라스 3,645억 엔 인수·주가 하락",
+      "닛케이·블룸버그·로이터 제목",
+      "2026-12-18"
+     ],
+     [
+      "보도 초점",
+      "샤프 가메야마 제2공장 ¥85B 인수 — '팹라이트' 전환",
+      "닛케이 제목",
+      "2026-12-15"
+     ]
+    ],
+    "read": "일본 매체는 '자금 부담 경계'(피스코 제목)와 '갖지 않는 경영의 전환'(닛케이 제목)을 같은 주에 올렸다 — 설비와 소프트웨어 양쪽에 현금이 나간다"
+   }
+  },
+  "factors": [
+   {
+    "name": "AI 데이터센터 전원·메모리 인터페이스",
+    "thesis": "서버 플랫폼마다 디지털 전원·메모리 인터페이스 콘텐츠가 늘고 생산능력이 2027년 2~2.5배가 된다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "데이터센터 매출 비중 3Q 21%, 4Q 전 분기 대비 10%대 중반 증가",
+    "status": "강화",
+    "falsifier": "4Q 데이터센터 증가율 한 자릿수",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "name": "자동차 28nm MCU·R-Car Gen4",
+    "thesis": "중국 다수 OEM의 28nm MCU 채택과 R-Car Gen4 양산으로 자동차가 시장보다 빨리 큰다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "revision",
+    "quant": "자동차 매출 +19.3% YoY(환율 제외 +13.3%, 절반은 재고 보충)",
+    "status": "유지",
+    "falsifier": "채널 재고 보충이 끝난 뒤 자동차 매출 전 분기 대비 감소",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "name": "현금·SiTime 주식의 주주환원",
+    "thesis": "매각 대금과 순현금 개선으로 연말 자사주 매입·증배",
+    "inputs": "자본",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "현금 ¥637.2B, 순차입/EBITDA 0.8배(3Q)",
+    "status": "약화",
+    "falsifier": "연말 결산에서 자사주 매입 발표",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   {
+    "name": "인수 중독(반대 내러티브)",
+    "thesis": "Intersil·IDT·Dialog·Altium에 이어 아라스 — 시너지 공시 없이 현금을 소프트웨어 인수에 쓴다",
+    "inputs": "자본",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "multiple",
+    "quant": "영업권 ¥1,953.5B(총자산의 42%), 아라스 EBITDA 약 43배",
+    "status": "강화",
+    "falsifier": "2027년 Altium·아라스 매출·시너지 정량 공시",
+    "source": "https://finance.biggo.jp/news/jpx_tdnet_140120261217598853"
+   }
+  ],
+  "lead": {
+   "summary": "르네사스는 자동차 MCU 회사에서 데이터센터 전원·메모리 인터페이스 회사로 무게가 옮겨 가는 중이다. 3Q 데이터센터가 매출의 21%가 됐고 산업·인프라·IoT 영업이익률이 36.2%로 자동차(32.9%)를 넘었다. 그런데 주가는 6월 장중 고점 ¥5,284에서 절반이 됐다 — 이익 추정보다 배수가 무너졌고, 12/18 아라스 인수가 연말 주주환원 기대를 꺾었다",
+   "value_story": "기업가치는 ① 데이터센터 매출이 디지털 전원 생산능력 2~2.5배 증설만큼 자라는지 ② 자동차 28nm MCU·R-Car Gen4 채택이 재고 보충이 끝난 뒤에도 실수요로 남는지 ③ 쌓인 현금(¥637.2B)과 SiTime 주식이 주주환원으로 가는지, 인수(Altium·아라스)로 가는지에 달렸다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 9.3배, 동종 6곳 중앙값 16.1배(TI 25.5 · ADI 18.5 · ST 17.0 · onsemi 15.2 · NXP 14.9 · Microchip 14.5). 비GAAP 후행 P/E 2026-06 22.2배 → 2026-09 14.7배 → 지금 약 10.5배. 할인 몫은 인수 이력(영업권 ¥1.95T)·자동차 비중·일본 상장으로 읽힌다(추정)",
+    "eps": "비GAAP EPS 2025년 ¥182.27 → 2026년 약 ¥252(3Q까지 실적 + 4Q 추정) → 2027년 추정 ¥286.6. 이익은 늘고 배수만 줄었다"
+   },
+   "why_excited": "4~6월에는 AI 데이터센터 전원·메모리 인터페이스 기대로 주가가 2배 가까이 올랐다(4/1 ¥2,323 → 6/23 장중 ¥5,284). 식은 이유: 7월 이후 원인을 특정하지 못한 급락이 여러 번 있었고, 3Q 결산 날 4Q 이익률 하락 가이드(32.0%)에 장중 −9.2%, 12/18 아라스 인수(약 EBITDA 43배)에 −8.0%",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "자동차",
+     "what": "자동차용 MCU(RH850·28nm)와 R-Car SoC·아날로그·전원",
+     "use": "차량 제어·운전 보조·전동화",
+     "money": "완성차 설계에 채택되면 차량 생애 동안 칩을 판다",
+     "rev_share": 0.435,
+     "rev_share_prev": 0.475,
+     "mix_basis": "3Q26 ¥189.5B ÷ ¥435.2B, 전년 ¥158.8B ÷ ¥334.2B",
+     "name_en": "automotive microcontroller",
+     "what_en": "An automotive microcontroller chip package on a circuit board",
+     "use_en": "automotive control unit board",
+     "part_en": "microcontroller package"
+    },
+    {
+     "kind": "제품",
+     "name": "산업·인프라·IoT",
+     "what": "데이터센터 메모리 인터페이스·디지털 전원, 산업용 MCU·아날로그·무선",
+     "use": "AI 서버 전원·메모리 모듈, 공장 자동화, 가전",
+     "money": "서버 플랫폼마다 칩 콘텐츠를 늘리고 대리점으로 범용 칩을 넓게 판다",
+     "rev_share": 0.56,
+     "rev_share_prev": 0.498,
+     "mix_basis": "3Q26 ¥243.8B ÷ ¥435.2B, 전년 ¥166.5B ÷ ¥334.2B",
+     "name_en": "server power and memory interface chips",
+     "what_en": "A server motherboard with multiphase voltage regulator modules and DDR5 memory modules",
+     "use_en": "AI server board",
+     "part_en": "voltage regulator module"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "산업·인프라·IoT 매출 비중 3Q 56.0%(전년 49.8%), 부문 영업이익률 36.2%가 자동차 32.9%를 넘었다 — 데이터센터 21%",
+     "evidence": "설명자료 12·13쪽, 3Q 콜",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "데이터센터 매출 비중 20% 아래로 후퇴"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "계획 대비 매출총이익률 +1.9%p 중 50%가 믹스(메모리 인터페이스·디지털 전원)",
+     "evidence": "3Q 콜",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "4Q 매출총이익률 57% 미만"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "800V 직류 데이터센터용 GaN 전원(800V→48V·12V·6V) 전시, 주요 고객 아키텍처 후보 — 매출은 아직",
+     "evidence": "3Q 콜",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "2028년까지 800V 제품 양산 수주 공시 없음"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(이유: 회사가 주문→출하 리드타임을 주 단위로 공시하지 않는다 — 데이터센터는 리드타임이 길어져 2027년 상반기까지 수주잔고로 덮였다고만 했다)",
+     "evidence": "3Q 콜",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "리드타임 단축과 수주잔고 감소 발언"
+    },
+    {
+     "lens": "M&A",
+     "change": "아라스($2.25B, PLM) 인수 계약(12/18) — Altium(2024, 약 ¥890B)과 합쳐 설계·수명 관리 소프트웨어에 약 ¥1.25T. 타이밍 사업은 SiTime에 매각(7/1, 이익 ¥450.3B)",
+     "evidence": "적시공시 12/18, 설명자료 3쪽",
+     "drives": "multiple",
+     "status": "약화",
+     "falsifier": "2027년 말까지 소프트웨어 시너지 숫자 공시"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "데이터센터 제품은 하이퍼스케일러 설비투자(CAPEX), 자동차는 완성차 부품 구매(차량 원가), 산업 범용은 장비 회사 원가로 들어간다",
+     "evidence": "3Q 콜·설명자료 12쪽",
+     "budgets": [
+      {
+       "business": "데이터센터 전원·메모리 인터페이스",
+       "budget": "CAPEX",
+       "line": "하이퍼스케일러 서버·데이터센터 투자",
+       "share": 0.21,
+       "driver": "AI 서버 출하·플랫폼 콘텐츠",
+       "evidence": "3Q 콜 — 매출의 21%"
+      },
+      {
+       "business": "자동차",
+       "budget": "혼합",
+       "line": "완성차 부품 구매(차량 원가)",
+       "share": 0.435,
+       "driver": "차량 생산량·전장화",
+       "evidence": "설명자료 12쪽"
+      },
+      {
+       "business": "산업·IoT 범용",
+       "budget": "혼합",
+       "line": "장비·가전 회사 부품 원가",
+       "share": 0.35,
+       "driver": "산업 경기·반도체 장비",
+       "evidence": "설명자료 12쪽(차감 추정)"
+      }
+     ],
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "하이퍼스케일러 설비투자 감속 발표"
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(이유: 일본 기업이고 미국 재정정책과 직접 연결된 보조금·계약 공시가 없다)",
+     "evidence": "3Q 결산 자료",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "미국 내 생산 보조금 수령 공시",
+     "house": {
+      "level": 1,
+      "why": "관련 미국 의회 논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음(이유: 미국 반도체 관세는 자동차·데이터센터 고객을 거친 간접 영향 — 회사 공시 없음)",
+     "evidence": "3Q 콜",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "반도체 품목 관세 시행과 회사의 영향 공시",
+     "house": {
+      "level": 1,
+      "why": "미국 행정명령 직접 대상 아님"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(이유: 연관 입법 공시 없음)",
+     "evidence": "3Q 결산 자료",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "관련 법안 발의"
+    }
+   }
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "동종보다 40% 싼데 데이터센터는 생산능력이 병목일 만큼 수요가 넘친다",
+    "evidence": [
+     "Fwd 1Y P/E 9.3배 vs 동종 중앙값 16.1배",
+     "데이터센터 매출 21%, 4Q +10%대 중반 QoQ"
+    ],
+    "falsifier": "1Q27 가이던스에서 데이터센터 증가 둔화"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "3Q는 계획을 넘었고 2027년 상반기까지 데이터센터 잔고가 있다 — 이익 추정은 올라갈 쪽이다",
+    "evidence": [
+     "3Q 영업이익률 34.6% vs 계획 32.5%",
+     "데이터센터 2027 상반기 잔고 커버(콜)"
+    ],
+    "falsifier": "4Q 매출 가이던스 하단 미달"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "싸 보이는 것은 인수와 자본 배분 할인 때문이다 — 아라스로 그 할인이 1년 더 간다",
+    "evidence": [
+     "아라스 EBITDA 약 43배",
+     "씨티 2027 FCF 0 근처 추정"
+    ],
+    "falsifier": "연말 자사주 매입 발표"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "자동차 증가의 절반이 재고 보충이고 4Q 이익률은 이미 내려간다",
+    "evidence": [
+     "자동차 +13.3% 중 절반 재고(콜)",
+     "4Q 영업이익률 32.0% 가이드"
+    ],
+    "falsifier": "1Q27 자동차 실수요 증가 확인"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "영업권이 자산의 42%다 — 인수가 계속되면 배수는 회복하지 못한다",
+    "evidence": [
+     "영업권 ¥1,953.5B",
+     "Altium + 아라스 약 ¥1.25T"
+    ],
+    "falsifier": "소프트웨어 매출 성장 20% 이상 공시"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "선행 P/E 9.3배다. 동종 중앙값 16.1배보다 40% 이상 낮은데 데이터센터는 매출의 21%까지 왔다"
+     },
+     {
+      "seat": "Buy",
+      "text": "3Q 영업이익률이 계획보다 2.1%p 높았다. 데이터센터는 2027년 상반기까지 잔고가 있다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "할인은 이유가 있다. 아라스를 EBITDA 약 43배에 산다"
+     },
+     {
+      "seat": "Sell",
+      "text": "자동차 증가의 절반은 채널 재고다. 4Q 이익률은 32.0%로 내려간다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "영업권이 총자산의 42%다. 인수가 또 나왔다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "9.3배는 2027년 EPS 하나에 기댄 숫자다. 그 추정을 받치는 애널리스트 수도 모른다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "아라스는 ¥364.5B로 시가총액의 7.5%다. 배수를 절반으로 깎을 크기가 아니다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "잔고 커버는 데이터센터만이다. 나머지는 '혼재'라고 회사가 말했다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "4Q 이익률 하락의 절반은 증설 비용과 연말 정비라 일회성이다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "판관비 ¥110B/분기는 일회성이 아니라고 회사가 직접 말했다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Strong Sell",
+      "text": "순차입/EBITDA 0.8배다. 인수 뒤에도 1배 근처로 재무 위험은 작다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "가격 인상 효과는 0.5%p도 안 된다. 이익률을 올린 것은 믹스와 환율이다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "디지털 전원 신제품 수율이 낮다. 능력이 2배가 돼도 이익률은 먼저 내려간다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Neutral",
+      "text": "연말이 주주환원 판단 시점이라고 CFO가 말했다. 아라스 뒤에도 여력은 남는다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "Altium 실적은 아직 단편적이다. 시장은 두 번째 소프트웨어 인수를 믿지 않는다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "데이터센터 21%와 동종 대비 40% 할인 — 시간은 이 쪽 편이다"
+     },
+     {
+      "seat": "Buy",
+      "text": "이익 추정 상향이 배수를 되돌린다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "자본 배분 신뢰가 돌아오기 전에는 할인이 남는다"
+     },
+     {
+      "seat": "Sell",
+      "text": "재고 보충이 끝나면 자동차가 꺾인다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "인수가 이어지는 한 배수 회복은 없다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Neutral"
+   },
+   "reason": "이익 경로(데이터센터·3Q 계획 초과)는 살아남았지만, 아라스로 주주환원이 1년 밀린다는 반박과 판관비 새 수준 반박이 배수 회복 시점을 늦췄다",
+   "dissent": "강세 자리는 동종 대비 40% 할인이 이미 그 위험을 넘게 반영했다고 끝까지 주장"
+  },
+  "max_shift": 1
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "매출 경로가 연 10%대 초반이라 5년 2배(연 약 15%)에 못 미친다 — 2026년 +26%에는 엔화 약세(약 6%p)와 재고 보충이 섞였고, 장기 경로는 반도체 평균 쪽으로 줄어든다. 반대 근거: 데이터센터(21%)는 2027년 디지털 전원 능력 2~2.5배로 그보다 빨리 큰다",
+    "evidence": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "영업권(¥1.95T)을 포함한 투하자본 기준 ROIC가 약 11%로 자본비용보다 낮다 — 연이은 인수가 자본수익률을 깎았다. 반대 근거: 비GAAP 영업이익률 3Q 34.6%, 두 부문 모두 30% 이상으로 사업 자체의 해자(자동차 설계 채택·서버 메모리 인터페이스)는 강하다",
+    "evidence": "https://www.renesas.com/document/ppt/2026-3q-presentation-material"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "재투자가 설비(FY2026 ¥200B+)와 소프트웨어 인수(아라스 ¥364.5B)로 나뉘고, 인수 쪽 수익은 공시되지 않는다 — 씨티는 2027년 FCF를 0 근처로 본다. 반대 근거: 9M 영업현금흐름 ¥384.0B",
+    "evidence": "https://finance.biggo.jp/news/jpx_tdnet_140120261217598853"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "인수 시너지·Altium 실적을 단편적으로만 공개해 왔고 아라스도 시너지 없이 발표했다 — 자본 배분 소통이 약하다. 반대 근거: 분기마다 질의응답 요지를 공개하고 순차입/EBITDA 목표를 지켰다",
+    "evidence": "https://finance.biggo.jp/news/jpx_tdnet_140120261217598853"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "2027년 EPS 추정(¥286.6)이 2026년(약 ¥252)보다 약 14% 높다 — 데이터센터 비중 상승이 이익 방향을 위로 바꾼다. 반대 근거: 추정 원천이 하나이고 애널리스트 수 미확인",
+    "evidence": "https://finance.yahoo.com/quote/6723.T/"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배는 시가총액 약 ¥24T로 TI(약 ¥43T)의 절반을 넘는다 — 회사 포부(2035년 6배)도 10년 경로다. 5년 5배는 회사 계획 밖이다",
+    "evidence": "https://www.renesas.com/document/ppt/2026-capital-market-day-presentation-minutes-and-qa-2nd-half"
+   }
+  },
+  "dissent": {
+   "view": "reinvestment",
+   "why": "현금이 주주환원보다 인수로 간다 — 이익 성장이 주당 가치로 이어지는 고리가 약하다"
+  },
+  "hold": {
+   "kpis": [
+    "데이터센터 매출 비중(분기)",
+    "산업·인프라·IoT 영업이익률",
+    "연말 주주환원 결정"
+   ],
+   "years": 3
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "데이터센터가 이익의 엔진이다",
+    "claim": "데이터센터 매출이 4Q에 전 분기 대비 10%대 중반 늘고 1Q27에 디지털 전원 증설이 더해진다",
+    "evidence": "3Q 데이터센터 매출 비중 21%, 산업·인프라·IoT 영업이익률 36.2%",
+    "variant": "시장은 할인 이유(인수)를 보지만 제 판단은 이익의 질이 데이터센터로 바뀌는 중이라는 쪽이다",
+    "proof": "4Q 산업·인프라·IoT 매출 ¥260B 이상(2027-02)",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa",
+    "kvd": "매출 성장",
+    "kpi": "산업·인프라·IoT 분기 매출",
+    "threshold": "4Q26 ¥260B 이상(맞음) · ¥245B 미만(틀림)",
+    "by": "4Q26 실적(2027-02)",
+    "status": "확인 대기"
+   },
+   {
+    "title": "4Q 이익률 하락은 일회성 몫이 절반이다",
+    "claim": "4Q 영업이익률 32.0% 가이드의 절반은 증설 비용·연말 정비라 1Q27에 33% 이상으로 돌아온다",
+    "evidence": "4Q 매출총이익률 −1.4%p 중 믹스 절반 이상, 나머지는 증설 비용·연말 정비(콜)",
+    "variant": "판관비 ¥110B/분기가 새 수준이라 이익률 회복은 매출 성장에 달렸다",
+    "proof": "1Q27 비GAAP 영업이익률 가이드 33% 이상",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa",
+    "kvd": "이익률",
+    "kpi": "비GAAP 영업이익률",
+    "threshold": "1Q27 가이드 33% 이상(맞음) · 31% 미만(틀림)",
+    "by": "4Q26 실적·1Q27 가이던스(2027-02)",
+    "status": "확인 대기"
+   },
+   {
+    "title": "주주환원 결정이 배수를 가른다",
+    "claim": "연말 결산에서 자사주 매입·증배가 나오면 아라스 할인이 줄어든다",
+    "evidence": "CFO — 연말이 판단 시점, 순차입/EBITDA 0.8배",
+    "variant": "씨티는 아라스로 2027년 환원 확대 기대가 크게 꺾인다고 본다",
+    "proof": "FY2026 결산 때 자사주 매입 발표",
+    "source": "https://www.renesas.com/document/ppt/2026-3q-presentation-minutes-and-qa",
+    "kvd": "현금흐름·자본",
+    "kpi": "주주환원(자사주 매입·배당) 금액",
+    "threshold": "자사주 매입 ¥100B 이상 발표(맞음) · 발표 없음(틀림)",
+    "by": "FY2026 결산(2027-02)",
+    "status": "확인 대기"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-06-25",
+    "status": "완료",
+    "kind": "생성",
+    "event": "Capital Market Day — 2035 시총 6배 포부(직전 6/23 장중 고점 ¥5,284)",
+    "reaction": "+3.0%"
+   },
+   {
+    "date": "2026-07-31",
+    "status": "완료",
+    "kind": "확인",
+    "event": "2Q26 결산",
+    "reaction": "+7.7%"
+   },
+   {
+    "date": "2026-10-29",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q26 결산 — 데이터센터 21%, 4Q 이익률 하락 가이드",
+    "reaction": "-4.6%"
+   },
+   {
+    "date": "2026-12-15",
+    "status": "완료",
+    "kind": "확인",
+    "event": "샤프 가메야마 제2공장 인수 계약",
+    "reaction": "+0.5%(다음 날)"
+   },
+   {
+    "date": "2026-12-18",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "아라스 $2.25B 인수 발표",
+    "reaction": "-8.0%"
+   },
+   {
+    "date": "2027-02-11(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "4Q26 결산·1Q27 가이던스·주주환원",
+    "check": "데이터센터 증가율, 1Q27 영업이익률 가이드, 자사주 매입 여부",
+    "then": "셋 중 둘 이상이면 기본 시나리오 위쪽"
+   },
+   {
+    "date": "2027 상반기(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "아라스 인수 완료",
+    "check": "시너지·매출 성장 숫자 공시 여부",
+    "then": "숫자가 나오면 자본 배분 할인이 줄어든다"
+   }
+  ],
+  "trade": {
+   "watch": "6월 장중 고점 대비 −50% — 이익 추정은 오르는데 배수가 9배대로 내려온 자리다",
+   "confirm": "4Q 결산에서 데이터센터 증가와 주주환원 발표",
+   "invalid": "1Q27 매출 가이던스가 전 분기 대비 감소"
+  }
+ }
+}
