@@ -1,0 +1,96 @@
+auto: true
+id: co-marvell
+name: Marvell Technology
+ticker: MRVL
+unit: B$
+unit_usd: 1000000000.0
+industry: semiconductor
+region_mix:
+  US: 1.0
+tax: 0.13
+horizon: 10
+as_of: '2026-12-18'
+market:
+  date: '2026-12-18'
+  price: 176.69
+  shares: 0.9233
+  net_debt: 1.0427
+  source: 가격 = TradingView NASDAQ:MRVL 2026-12-17 종가 $176.69 · 기본 주식 899.8M주(3Q FY27
+    10-Q, 2026-10-31) · 현금 $3.922B · 장기차입 $4.965B(10-Q 2026-10-31, Fiscal.ai 표준화와
+    일치). 운용리스 $332M는 leases로 따로
+rev0: 12.2123
+ic0: 20.4395
+scenarios:
+  base:
+    prob: 0.35
+    growth:
+      start: 0.8506
+      end: 0.035
+      decay: 0.63
+    margin:
+      m0: 0.3
+      target: 0.3843
+      year_target: 3
+      lr: 0.4043
+      lam: 0.35
+      anchors:
+      - 0.3614
+      - 0.3843
+    s2c: 1.5
+  bull:
+    prob: 0.2
+    growth:
+      start: 1.0062
+      end: 0.04
+      decay: 0.68
+    margin:
+      m0: 0.3
+      target: 0.4264
+      year_target: 3
+      lr: 0.4043
+      lam: 0.25
+      anchors:
+      - 0.3614
+      - 0.3843
+    s2c: 1.725
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.6388
+      end: 0.030000000000000002
+      decay: 0.53
+    margin:
+      m0: 0.3
+      target: 0.3421
+      year_target: 3
+      lr: 0.4043
+      lam: 0.5
+      anchors:
+      - 0.3614
+      - 0.3843
+    s2c: 1.275
+mc:
+  sigma_growth: 0.0918
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [12.0173, 12.4073] (3Q FY27 실적 보도자료·콜(2026-12-01): 4Q 매출 $3.9B±5%,
+    비GAAP 총이익률 59~60%, 비GAAP 영업비용 약 $760M, 비GAAP EPS $1.38~1.56, 희석 922M주 → FY2027
+    = 1~3Q 실적 $8.312B + 4Q. FY2028 매출 $22B 초과(+80%), 비GAAP EPS 약 $9 접근, 영업비용 증가율은
+    매출 증가율의 절반)'
+  growth: 컨센서스 1년차 85.1%, 2년차 54.9%
+  margin: 1~2년차 컨센서스 36.1%, 38.4% 고정 → 목표 38%(3년차) → 장기 수렴 40%
+  s2c: 재무 재구성 증분 매출/투하자본 1.5
+  range: 컨센서스 최저·최고 추정(FY2028) → 1년차 성장 63.9%~100.6%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.35, ''bull'': 0.2} — 다음 해 매출 성장 분포로 계산
+    — 약세 +74.5% 아래·강세 +92.8% 위 확률. 내부 관점(컨센서스 +85.1%, σ 14.0%: 범위 36.7% ÷ d2(36) ×
+    1.5) 70% + 외부 관점(같은 규모 100~500억$ 실제 1년 성장, 중앙값 +3.4%) 30%'
+  shares: '완전 희석 = 기본 0.8998(2026-10-31) + 옵션·RSU·워런트·전환 0.0235 — 3Q FY27 희석 가중 922.3M주
+    − 기본 가중 898.8M주 = 23.5M주(RSU·PSU·옵션). '
+notes:
+- 자동 생성(build_drivers) 2026-12-18 — 데이터 묶음 2026-12-18
+- '어닝콜 위험: 공급능력 매우 부족 — 선급금·재고($1.64B, +21% QoQ)로 현금이 먼저 나간다'
+- '어닝콜 위험: 2028년 이후 하이퍼스케일러 CAPEX 둔화(회사는 15~20% 성장 정상화를 가정)'
+- '어닝콜 위험: Lumentum 인수 규제 승인(중국 포함)·통합 실행, 외부 기한 2028-06'
+evidence: []
