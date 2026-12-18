@@ -1,0 +1,2756 @@
+{
+ "id": "cz-csg",
+ "name": "CSG N.V. (Czechoslovak Group)",
+ "ticker": "CSG",
+ "exchange": "Euronext Amsterdam(AMS)",
+ "as_of": "2026-12-18",
+ "unit": "BEUR",
+ "currency_symbol": "€",
+ "unit_usd": 1086290000.0,
+ "industry": "aerospace_defense",
+ "industry_why": "155mm 등 중·대구경 탄약이 9M26 매출의 64%, 군용 차량(Land Systems) 14%, 소구경 탄약(Ammo+) 20%인 방산 그룹(9M26 트레이딩 스테이트먼트)",
+ "region_mix": {
+  "EU": 0.8,
+  "US": 0.15,
+  "other": 0.05
+ },
+ "region_why": "NATO·동맹국(우크라이나 제외) 매출 83%, 우크라이나 17%(9M26 콜). 미국은 Ammo+(Federal·Remington·CCI·Speer) 민수 탄약이 중심 — 지역 매출 분해는 미공시라 비중은 추정",
+ "tax": 0.23,
+ "main_metric": "eps",
+ "main_metric_why": "흑자이고 감가상각이 EBITDA의 약 10%(9M26 EBITDA €1,221M vs 영업 EBIT €1,102M)라 EPS가 영업 성과를 잘 보여 준다. 회사는 영업 EBIT 마진으로 가이던스를 낸다",
+ "basis_rev": "gaap",
+ "profile": {
+  "price": 8.034,
+  "shares_basic": 1.0,
+  "shares_date": "2026-12-18",
+  "cash": 1.188,
+  "debt": 5.508,
+  "customer_deposits": 0.0,
+  "source": "가격 = TradingView EURONEXT:CSG 2026-12-17 종가 €8.034(12/18 장중 €7.55, −6.0%). 주식 수 1,000,000,000주(공개 시세 개요 shares_outstanding — 시총 ÷ 가격과 일치). 총차입 €5,508M(2026-09-30), 보고 현금 €1,188M = 총차입 − 보고 순차입 €4,320M(계산). 회사 '조정 현금' €2,619M에는 합작·전략 지분 €731M과 하청 단기 금융 €700M이 더해져 있다 — 이 둘은 동인 nonop로 따로 더한다(9M26 트레이딩 스테이트먼트)"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "date": "2026-12-18",
+  "source": "IPO(2026-01) 때 주식 1,000,000,000주 — 장기 성과 보상·전환 증권 수량은 연차보고서 미발행(첫 연차보고서는 FY2026)이라 미확인, 0으로 두고 위험 절에 적는다"
+ },
+ "leases": {
+  "liab": 0.086,
+  "rate": null,
+  "in_debt": true,
+  "source": "리스 €86M은 순차입에 포함(9M26 트레이딩 스테이트먼트) — 할인율 미확인"
+ },
+ "financials": {
+  "rev_ttm": 7.017,
+  "ebit_ttm": 1.63,
+  "invested_capital": 6.24,
+  "capex_ttm": 0.365,
+  "da_ttm": 0.16,
+  "sbc_ttm": 0.0,
+  "rev_growth_ttm": 0.1,
+  "rnd_ttm": null,
+  "acq_ttm": 0.731,
+  "basis": "IFRS 연결(영업 EBIT = PPA 조정)",
+  "note": "TTM 매출 = 9M26 €4,761M + 4Q25 €2,256M(공개 시세 개요 TTM €7,017M − 9M26, 계산). 영업 EBIT TTM = 9M26 €1,102M + 4Q25 약 €528M(FY25 마진 24.1% × €6,741M − 9M25 €1,097M, 계산). 투하자본 = 자기자본 약 €3.35B(총차입 ÷ 부채비율 1.35, 공개 시세 개요) + 보고 순차입 €4.32B − 비영업 자산 €1.431B(합작·전략 지분 + 하청 금융) = €6.24B(계산, 근사). 설비투자 TTM = 9M26 €255M + 4Q25 약 €110M(추정). 감가상각 = 9M26 EBITDA − EBIT €119M 연환산 근사(추정). 인수 지출 = 합작·전략 지분(MDA Space 등) €731M(9M26). 연구개발비 미공시"
+ },
+ "sbc_pct_rev": 0.0,
+ "sbc_why": "주식보상 비용 미공시 — IPO 첫해라 작다고 보고 0(미확인)",
+ "consensus": {
+  "rev": {
+   "FY2026": 7.5,
+   "FY2027": 8.4,
+   "FY2028": 9.5
+  },
+  "rev_low": {
+   "FY2026": 7.4,
+   "FY2027": 7.8,
+   "FY2028": 8.4
+  },
+  "rev_high": {
+   "FY2026": 7.6,
+   "FY2027": 9.0,
+   "FY2028": 10.4
+  },
+  "ebit_margin": {
+   "FY2026": 0.21,
+   "FY2027": 0.225,
+   "FY2028": 0.245
+  },
+  "eps": {
+   "FY2026": 0.89,
+   "FY2027": 1.12,
+   "FY2028": 1.42
+  },
+  "eps_low": {
+   "FY2026": 0.85,
+   "FY2027": 0.95,
+   "FY2028": 1.1
+  },
+  "eps_high": {
+   "FY2026": 0.93,
+   "FY2027": 1.3,
+   "FY2028": 1.7
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "n_analysts": null,
+  "ebit_margin_note": "FY2026 = 회사 가이던스(매출 €7.4~7.6B·영업 EBIT 마진 약 21%). FY2027~28은 합성 추정 — 중기 가이던스(유기 성장 연 10%대 중반·마진 26~28%, 1H26 콜에서 제시하고 9M26 콜에서 재확인)로 가되 표준 탄약 재고 소진이 2027년까지 이어진다는 CFO 발언을 반영해 마진을 22.5%·24.5%로 낮춰 잡았다. EPS = (EBIT − 순이자 약 €0.22B) × (1 − 23%) − 비지배 지분(FY26 가이던스 €150M) ÷ 10억 주(계산). 공개 시세 개요의 선행 EPS €1.15와 FY2027 €1.12가 가깝다",
+  "quarters_est": {
+   "2026-12-31": 2.739,
+   "2027-03-31": 1.75,
+   "2027-06-30": 1.95,
+   "2027-09-30": 1.85,
+   "2027-12-31": 2.85
+  },
+  "eps_quarters_est": {
+   "2026-12-31": 0.28,
+   "2027-03-31": 0.23,
+   "2027-06-30": 0.27,
+   "2027-09-30": 0.25,
+   "2027-12-31": 0.37
+  },
+  "quarters_note": "4Q26 = 가이던스 중간 €7.5B − 9M €4.761B = €2.739B(계산), 영업 EBIT 약 €473M(마진 17%대 — 연 21%를 맞추는 값, 콜에서 Morgan Stanley가 짚은 '4분기 10%대 중반'). 2027년 분기는 합성 추정",
+  "revisions_90d": {},
+  "ratings": {},
+  "ratings_note": "의견 분포·목표가 집계를 얻지 못했다(공개 시세 개요 0명 표시). 11/11 보도: JPMorgan·Oddo BHF가 중립으로 하향(JPMorgan 목표가 €27.5 → €12), Jefferies 매수·€25 유지. 9M 콜 질문 증권사 = Jefferies·Morgan Stanley·JPMorgan·BNP Paribas·Deutsche Bank·Kepler Cheuvreux·J&T Banka",
+  "source": "회사 가이던스(FY2026)와 합성 추정(2026-12-18)",
+  "note": "발표 전 분기 추정 이력이 없다 — EPS 리비전 그림은 빠진다",
+  "surprise": [
+   {
+    "period": "2025Q3",
+    "report_date": "2025-09-30",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 1710,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2025-11-11",
+    "note": "상장 전 — 2026 트레이딩 스테이트먼트의 비교 값"
+   },
+   {
+    "period": "2025Q4",
+    "report_date": "2025-12-31",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 2256,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-03-26",
+    "note": "TTM €7,017M − 9M26 €4,761M(계산)"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 1544,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-05-20",
+    "note": "영업 EBIT €372M ÷ 마진 24.1%(1Q26 콜, 계산)"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 1707,
+    "est": null,
+    "basis": "gaap",
+    "earnings_date": "2026-08-07",
+    "note": "9M €4,761M − 3Q €1,510M − 1Q(계산)"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "매출",
+    "unit": "€M",
+    "actual": 1510,
+    "est": 1810,
+    "est_src": "회사 계획 역산 — 3Q에서 4Q로 약 €300M이 밀렸다(CFO, 발표 당일)",
+    "basis": "gaap",
+    "earnings_date": "2026-11-11"
+   },
+   {
+    "period": "2026Q1",
+    "report_date": "2026-03-31",
+    "metric": "EBIT",
+    "unit": "€M",
+    "actual": 372,
+    "est": null,
+    "basis": "non_gaap",
+    "earnings_date": "2026-05-20"
+   },
+   {
+    "period": "2026Q2",
+    "report_date": "2026-06-30",
+    "metric": "EBIT",
+    "unit": "€M",
+    "actual": 413,
+    "est": null,
+    "basis": "non_gaap",
+    "earnings_date": "2026-08-07"
+   },
+   {
+    "period": "2026Q3",
+    "report_date": "2026-09-30",
+    "metric": "EBIT",
+    "unit": "€M",
+    "actual": 317,
+    "est": null,
+    "basis": "non_gaap",
+    "earnings_date": "2026-11-11"
+   }
+  ]
+ },
+ "guidance": {
+  "rev_fy0": [
+   7.4,
+   7.6
+  ],
+  "ebit_margin_fy0": 0.21,
+  "rev_basis": "gaap",
+  "margin_basis": "non_gaap",
+  "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70",
+  "next": {
+   "period": "FY26(2026-12 결산)",
+   "rev": 7500,
+   "rev_range": [
+    7400,
+    7600
+   ],
+   "rev_cons": 7500,
+   "ebit_margin": 0.21,
+   "unit": "€M",
+   "basis": "회사 가이던스: 매출 €7.4~7.6B(유지), 영업 EBIT 마진 약 21%(24~25%에서 하향), 순운전자본 매출 35% 미만(20% 미만에서 후퇴), 설비투자 매출 약 8.5%, 보고 순차입/EBITDA 2배 미만·조정 1.5배 미만"
+  },
+  "trail": [
+   "2026-05-20 1Q26: 매출 €7.4~7.6B·마진 24~25%·순운전자본 20% 미만·순차입 1.3배 미만",
+   "2026-08-07 1H26: 유지 + 중기(유기 성장 연 10%대 중반·마진 26~28%·설비투자 4~5%) 제시",
+   "2026-11-11 9M26: 매출 유지, 마진 약 21%로 하향, 순운전자본 35% 미만, 순차입 2배 미만으로 완화 — 중기는 재확인"
+  ],
+  "long_term": "중기: 유기 매출 성장 연 10%대 중반, 영업 EBIT 마진 26~28%, 설비투자 매출 4~5%(1H26 콜) — 9M26 콜에서 CFO가 마진 26~28%를 다시 말했다. 근거는 2027년 말(또는 2028년 초) 추진제·폭약 완전 자체 생산"
+ },
+ "next_event": {
+  "date": "2026-12-21",
+  "tag": "STOXX Europe 600 편출 시행(지수 추종 매도) — 다음 실적은 FY2026(날짜 미확인, 작년 FY25 발표는 3월)"
+ },
+ "peers_basis": "ntm",
+ "peers_source": "ntm — Fiscal.ai 다음 4개 분기 추정·Forward 배수(2026-12-18). 달러·크로네 금액은 €로 환산(1 € = $1.0863, NOK/EUR 약 10.86 — 12/02 환율 근사, 추정). 직접 경쟁 탄약사 Nammo(비상장)·KNDS(비상장)·Rheinmetall 중 상장사는 Rheinmetall만. Kongsberg·Hensoldt·Leonardo는 유럽 방산 배수 기준",
+ "segments_hist": {
+  "segments": {
+   "중·대구경 탄약(M/L Ammo)": [
+    {
+     "period": "2025-09-30",
+     "rev": 979000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 913000000.0
+    }
+   ],
+   "육상 시스템(Land Systems)": [
+    {
+     "period": "2025-09-30",
+     "rev": 359000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 233000000.0
+    }
+   ],
+   "소구경 탄약(Ammo+)": [
+    {
+     "period": "2025-09-30",
+     "rev": 306000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 340000000.0
+    }
+   ],
+   "방산 전자·첨단 시스템": [
+    {
+     "period": "2025-09-30",
+     "rev": 57000000.0
+    },
+    {
+     "period": "2026-09-30",
+     "rev": 21000000.0
+    }
+   ]
+  },
+  "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70 — 분기 부문 매출은 3Q만 공시, 1·2Q는 누적으로만"
+ },
+ "call": {
+  "date": "2026-11-11",
+  "prev_date": "2026-08-07",
+  "tone": "down",
+  "tone_score": 3.5,
+  "tone_delta": -2.5,
+  "guidance_direction": "cut",
+  "script": {
+   "kind": "전문",
+   "source": "TradingView EURONEXT:CSG Q3 2026 call transcript",
+   "date": "2026-11-11",
+   "via": "tradingview"
+  },
+  "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/ · CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70",
+  "kpis": {
+   "rev_9m_m": 4761,
+   "rev_growth_9m": 0.061,
+   "rev_q3_m": 1510,
+   "rev_growth_q3": -0.117,
+   "ebit_9m_m": 1102,
+   "ebit_margin_9m": 0.231,
+   "ebit_margin_q3": 0.21,
+   "ds_margin_9m": 0.279,
+   "ammo_plus_margin_9m": 0.081,
+   "land_margin_9m": 0.155,
+   "backlog_b": 18,
+   "fixed_backlog_b": 7,
+   "frame_backlog_b": 8,
+   "soft_backlog_b": 3,
+   "pipeline_b": 29,
+   "nwc_pct_ltm": 0.42,
+   "net_debt_m": 4320,
+   "adj_net_debt_m": 2889,
+   "ukraine_share": 0.17,
+   "capex_9m_m": 255,
+   "own_rounds_2027": 1100000
+  },
+  "guidance_changes": [
+   "FY2026 영업 EBIT 마진 24~25% → 약 21%(하향)",
+   "순운전자본 매출 20% 미만 → 35% 미만(후퇴)",
+   "보고 순차입/EBITDA 1.3배 미만 → 2배 미만(조정 1.5배 미만)",
+   "매출 €7.4~7.6B 유지 — 약 €300M이 3Q에서 4Q로 이월",
+   "중기 마진 26~28% 재확인"
+  ],
+  "new_topics": [
+   "표준 사거리 155mm 가격이 3Q에 약 20% 떨어졌고 재고를 낮은 가격에 서둘러 판매",
+   "자체 생산을 100% 사거리 연장탄으로 전환 — 2027년 말 자체 생산 110만 발 목표",
+   "하청사 단기 금융 €700M(2027-09까지) — 추진제·폭약 하청 증설 지원",
+   "MDA Space 최대 주주로 우주 진출",
+   "미 육군 탄약 공장 현대화 계약(상한 $4.2B) 자격 업체 선정",
+   "Gnaschwitz(독일) 부지 인수 — €100M 넘게 투자해 니트로글리세린·탄약 부품 생산"
+  ],
+  "dropped_topics": [
+   "1H 콜의 '가격 압박 없음' 표현이 사라짐",
+   "연말 순운전자본 20% 미만 약속이 사라짐",
+   "1Q 콜의 '설비투자는 잉여현금으로' 문구가 사라짐(9M 잉여현금 −€777M)"
+  ],
+  "analyst_focus": [
+   "Jefferies: 표준 탄약 가격 하락 폭과 재고가 왜 쌓였나",
+   "Morgan Stanley: 4분기 함축 마진(10%대 중반)과 탄약 잔고 감소",
+   "JPMorgan: 잉여현금흐름·하청 대출의 회계 처리",
+   "BNP Paribas: 사전 공시 없이 가이던스를 바꾼 이유, 사거리 연장탄 가격",
+   "Deutsche Bank: 중기 순운전자본, 사거리 연장탄 마진 30%가 고점인지",
+   "Kepler Cheuvreux: 재고 정리 vs 부품 부족",
+   "J&T Banka: 체코 방산 초과이윤세 가능성·배당 정책"
+  ],
+  "qa_focus": [
+   "표준 탄약 가격 하락 폭(처음 약 20%, 지금은 변동)",
+   "4분기 마진과 부문별 가이던스",
+   "하청 대출 €700M의 성격",
+   "MDA Space 활용 방법",
+   "배당 정책 유지 여부"
+  ],
+  "answer": "CFO는 표준탄 가격이 처음 약 20% 떨어졌고 지금은 변동이 크다고 답했다. 사거리 연장탄 가격은 안정적이거나 소폭 오를 것으로 보고, 자체 추진제·폭약 생산이 끝나면 중기 마진 26~28%로 간다고 했다. 순운전자본은 수직 통합 뒤 매출의 20% 수준으로 돌아간다는 개인적 전망을 냈다. 2027년 가이던스는 연말에 낸다",
+  "risks": [
+   "표준 사거리 탄약 가격 하락이 2027년까지 재고 소진과 겹친다",
+   "사거리 연장탄 부품(추진제·폭약) 하청 공급 부족 — 인도 지연",
+   "순운전자본 매출 42%·9M 잉여현금 −€777M",
+   "체코 방산 초과이윤세 논의(정부 접촉은 없다고 답변)",
+   "대주주 지분 약 85% — 유동 주식이 적다"
+  ],
+  "tone_note": "매출은 지켰지만 마진·순운전자본·레버리지 가이던스를 동시에 물렀고, 1H에 '가격 압박 없음'이라던 말이 3개월 만에 뒤집혔다 = down",
+  "deltas": [
+   {
+    "id": "C1",
+    "kind": "부정",
+    "item": "FY2026 영업 EBIT 마진 가이던스",
+    "label": "마진 24~25%→21%",
+    "prior": "24~25%",
+    "latest": "약 21%",
+    "driver": "margin_m0",
+    "shift": -0.035,
+    "confidence": 1.0,
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   {
+    "id": "C2",
+    "kind": "부정",
+    "item": "표준 사거리 155mm 가격",
+    "label": "표준탄 가격 −20%",
+    "prior": "가격 압박 없음(1H 콜)",
+    "latest": "3Q 약 −20%, 지금은 변동 — 재고는 2027년까지 소진",
+    "driver": "margin_target",
+    "shift": -0.01,
+    "confidence": 0.8,
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "id": "C3",
+    "kind": "부정",
+    "item": "순운전자본 가이던스",
+    "label": "운전자본 20%→35%",
+    "prior": "연말 매출 20% 미만",
+    "latest": "35% 미만(9월 42%)",
+    "driver": "s2c",
+    "shift": -0.3,
+    "confidence": 1.0,
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   {
+    "id": "C4",
+    "kind": "반복",
+    "item": "중기 마진 26~28%",
+    "label": "중기 마진 재확인",
+    "prior": "26~28%(1H 콜)",
+    "latest": "26~28% 재확인 — 2027년 말 자체 추진제·폭약 전제",
+    "driver": "margin_target",
+    "shift": 0.0,
+    "confidence": 0.5,
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "id": "C5",
+    "kind": "업데이트",
+    "item": "수주잔고",
+    "label": "잔고 €17B→€18B",
+    "prior": "€17B(6월), 육상 46%",
+    "latest": "€18B(9월), 육상 57% — 확정 €7B·기본계약 €8B·소프트 €3B",
+    "driver": "growth_end",
+    "shift": 0.002,
+    "confidence": 0.5,
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   {
+    "id": "C6",
+    "kind": "신규",
+    "item": "미 육군 탄약 공장 현대화 계약 자격",
+    "label": "미 육군 자격 선정",
+    "prior": "언급 없음",
+    "latest": "5년 상한 $4.2B 계약의 경쟁 자격 — 상한은 매출이 아니다",
+    "driver": "growth_end",
+    "shift": 0.001,
+    "confidence": 0.3,
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "id": "C7",
+    "kind": "신규",
+    "item": "하청 단기 금융",
+    "label": "하청 대출 €700M",
+    "prior": "없음",
+    "latest": "€700M을 2027-09까지 하청사에 빌려줌",
+    "driver": "net_debt",
+    "shift": 0.7,
+    "confidence": 1.0,
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   }
+  ]
+ },
+ "customers": {
+  "as_of": "2026-09-30",
+  "period": "9M26",
+  "summary": "고객은 각국 정부(국방부)다. 회사가 밝힌 몫은 우크라이나 17%(2025년 말 27%)뿐이고 나머지는 NATO·동맹국 83%다. 개별 국가 몫은 공시하지 않는다",
+  "items": [
+   {
+    "name": "우크라이나(직접·제3국 재원)",
+    "share": 0.17,
+    "prior": 0.27,
+    "basis": "공시",
+    "buys": "155mm·122mm 포탄, 차량",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+    "why": "9M26 그룹 매출의 17%(2025년 말 27%)"
+   },
+   {
+    "name": "유럽 NATO 회원국 정부(체코·슬로바키아·폴란드·라트비아 등)",
+    "share": [
+     0.4,
+     0.55
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "탄약·Tatra 트럭·장갑차·자주포(MORANA)",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+    "why": "NATO·동맹 83% 중 미국 민수(Ammo+)와 아시아를 뺀 몫(추정)"
+   },
+   {
+    "name": "미국 민수·법집행(Federal·Remington·CCI·Speer 유통)",
+    "share": [
+     0.12,
+     0.17
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "권총·소총·산탄총 탄약",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+    "why": "Ammo+ 20% 중 미국 민수 몫이 대부분이라는 회사 설명(추정)"
+   },
+   {
+    "name": "동남아·중동·남아시아 정부",
+    "share": [
+     0.05,
+     0.1
+    ],
+    "prior": "미확인",
+    "basis": "추정",
+    "buys": "방공 레이더·교량 전차·탄약",
+    "source": "CSG 1Q 2026 트레이딩 스테이트먼트(2026-05-20) https://live.euronext.com/en/products/equities/company-news/2026-05-20-csg-q1-2026-trading-statement-strong-start-year-q1-fy",
+    "why": "1Q26 동남아 방공 €2.5B 수주 — 매출 인식 초기(추정)"
+   }
+  ]
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "IFRS(공개 시세 개요 TTM + 회사 영업 EBIT)",
+  "summary": "TTM 매출총이익률 43.3%, 영업 EBIT 마진 23.4%(공개 시세 개요). 9M26 영업 EBIT 마진 23.1% — 방산 시스템 27.9%, Ammo+ 8.1%, 육상 약 15.5%. 3Q는 표준탄 재고를 낮은 가격에 팔아 21.0%였다",
+  "periods": [
+   {
+    "period": "FY2025",
+    "rev": 6.741,
+    "cogs": 3.74,
+    "rd": 0.0,
+    "sga": 1.25,
+    "other": 0.145
+   },
+   {
+    "period": "TTM 3Q26",
+    "rev": 7.017,
+    "cogs": 3.978,
+    "rd": 0.0,
+    "sga": 1.235,
+    "other": 0.161
+   }
+  ],
+  "periods_note": "공개 재무 집계(stockanalysis, IFRS 손익): FY2025 매출 €6,741M·매출총이익 €3,001M·영업이익 €1,606M, TTM 매출 €7,017M·매출총이익 €3,039M·영업이익 €1,643M. 판관비와 기타(감가상각 추정)는 매출총이익 − 영업이익을 나눈 추정. 회사 영업 EBIT(PPA 조정)과 조금 다르다",
+  "costs": [
+   {
+    "name": "재료·부품(추진제·폭약·탄체 강재·신관·섀시·구리)",
+    "stage": "매출원가",
+    "pct_rev": 0.45,
+    "prior_pct": "미확인",
+    "fixed": 0.0,
+    "driver": "추진제·폭약 하청 가격, 강재, 구리(Ammo+ 탄피), Tatra 섀시 선급",
+    "basis": "추정",
+    "input": "hot_rolled_steel",
+    "source": "TTM 매출원가 56.7%(공개 시세 개요) 중 재료 몫 추정"
+   },
+   {
+    "name": "제조 인건비·간접비",
+    "stage": "매출원가",
+    "pct_rev": 0.117,
+    "prior_pct": "미확인",
+    "fixed": 0.6,
+    "driver": "체코·슬로바키아·이탈리아·미국 공장 인력",
+    "basis": "추정",
+    "source": "매출원가 56.7% − 재료 추정 45%"
+   },
+   {
+    "name": "판관비·기타 영업비용",
+    "stage": "판관비",
+    "pct_rev": 0.176,
+    "prior_pct": 0.185,
+    "fixed": 0.5,
+    "driver": "Ammo+ 유통·브랜드, 그룹 본사, IPO 뒤 상장 비용",
+    "basis": "추정",
+    "source": "매출총이익 43.3% − 영업 EBIT 23.4% − 감가상각 2.3%(계산)"
+   },
+   {
+    "name": "감가상각",
+    "stage": "판관비",
+    "pct_rev": 0.023,
+    "prior_pct": 0.022,
+    "fixed": 1.0,
+    "driver": "설비 투자 확대(FY26 매출 8.5%)로 늘어날 몫",
+    "basis": "공시",
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70 — 9M EBITDA €1,221M − 영업 EBIT €1,102M"
+   }
+  ],
+  "products": [
+   {
+    "name": "중·대구경 탄약(M/L Ammo)",
+    "rev_share": 0.637,
+    "rev_share_prev": 0.613,
+    "mix_basis": "9M26 €3,034M ÷ €4,761M, 9M25 €2,751M ÷ €4,485M(계산)",
+    "gpm": 0.433,
+    "gpm_basis": "부문 매출총이익 미공시 — 회사 TTM 매출총이익률 43.3%(€3,039M ÷ €7,017M) 사용. 부문 이익 미공시 — 1Q 콜에서 '마진 30% 이상', 9M 콜 슬라이드 사거리 연장탄 EBIT 약 30%",
+    "bom": [
+     {
+      "item": "추진제(니트로셀룰로스 모듈 장약)",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": "미확인",
+      "why": "사거리 연장탄은 추진제가 더 많이 든다 — 하청 공급이 병목이라 €700M을 빌려줬다"
+     },
+     {
+      "item": "고폭약(TNT·RDX 충전)",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": "미확인",
+      "why": "그리스 Lavrio TNT 2027년, 독일 Gnaschwitz 니트로글리세린으로 내재화"
+     },
+     {
+      "item": "탄체(강철 단조·가공)",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": "미확인",
+      "why": "강재 가격 연동",
+      "input": "hot_rolled_steel"
+     },
+     {
+      "item": "신관·기폭 부품",
+      "share": [
+       0.1,
+       0.15
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": "미확인",
+      "why": "폴란드 Dezamet(PGZ)과 €100M 넘는 부품 계약"
+     }
+    ]
+   },
+   {
+    "name": "육상 시스템(Land Systems)",
+    "rev_share": 0.142,
+    "rev_share_prev": 0.13,
+    "mix_basis": "9M26 €678M ÷ €4,761M, 9M25 €585M ÷ €4,485M(계산)",
+    "gpm": 0.433,
+    "gpm_basis": "부문 매출총이익 미공시 — 회사 TTM 매출총이익률 43.3%(€3,039M ÷ €7,017M) 사용. 영업 EBIT 마진 약 15.5%(9M26), 15~20%(CFO)",
+    "bom": [
+     {
+      "item": "Tatra 섀시·구동계",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": "미확인",
+      "why": "섀시 선급금이 순운전자본을 키웠다",
+      "input": "diesel_engine"
+     },
+     {
+      "item": "장갑 강판·차체",
+      "share": [
+       0.15,
+       0.25
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": "미확인",
+      "why": "강재 가격 연동",
+      "input": "hot_rolled_steel"
+     },
+     {
+      "item": "무장·포 시스템(MORANA 155mm 등)",
+      "share": [
+       0.15,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": "미확인",
+      "why": "자주포·다연장 사업 비중 확대"
+     }
+    ]
+   },
+   {
+    "name": "소구경 탄약(Ammo+)",
+    "rev_share": 0.204,
+    "rev_share_prev": 0.227,
+    "mix_basis": "9M26 €971M ÷ €4,761M, 9M25 €1,019M ÷ €4,485M(계산)",
+    "gpm": 0.433,
+    "gpm_basis": "부문 매출총이익 미공시 — 회사 TTM 매출총이익률 43.3%(€3,039M ÷ €7,017M) 사용. 영업 EBIT 마진 8.1%(9M26)",
+    "bom": [
+     {
+      "item": "탄피용 황동(구리·아연)",
+      "share": [
+       0.25,
+       0.4
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": 0.5,
+      "why": "CFO: 구리 가격 변동이 수익성을 눌렀지만 가격 인상으로 일부 상쇄 — 전가 몫 0.5는 '일부 상쇄' 발언의 추정",
+      "input": "copper"
+     },
+     {
+      "item": "탄두 납·피복",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": "미확인",
+      "why": "원자재 연동"
+     },
+     {
+      "item": "뇌관·발사 화약",
+      "share": [
+       0.1,
+       0.2
+      ],
+      "basis": "추정",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+      "pass_through": "미확인",
+      "why": "Gnaschwitz 니트로글리세린이 Ammo+에도 공급"
+     }
+    ]
+   }
+  ]
+ },
+ "supply": {
+  "as_of": "2026-12-18",
+  "summary": "병목은 수요가 아니라 사거리 연장탄 부품, 곧 추진제·폭약이다. 하청이 빨리 못 늘려 약 €300M 인도가 밀렸고, 회사는 하청사에 €700M을 빌려주고 2027년 말 자체 생산을 목표로 한다(9M26 콜)",
+  "links": [
+   {
+    "item": "추진제(니트로셀룰로스 모듈 장약)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "MSM Walsrode(자체, 독일 니트로셀룰로스)",
+      "role": "니트로셀룰로스",
+      "status": "회사 발표",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+     },
+     {
+      "name": "유럽 하청사 여러 곳(이름 비공개)",
+      "role": "추진제",
+      "status": "회사 발표",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "부족",
+    "capacity_basis": "CFO: 사거리 연장탄 전환 속도를 하청 공급망이 따라가지 못했다(9M26 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "유럽",
+    "secured": "선급·대출",
+    "why": "사거리 연장탄은 추진제가 더 많이 들고 리드타임이 길다",
+    "relief": "미확인 — 자체 생산 2027년 말(또는 2028년 초) 목표, 장비 반입·가동 전",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "item": "고폭약(TNT·니트로글리세린)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Lavrio(그리스 합작, TNT 2027년)",
+      "role": "TNT",
+      "status": "회사 발표",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+     },
+     {
+      "name": "Gnaschwitz(독일, 3Q 인수)",
+      "role": "니트로글리세린",
+      "status": "회사 발표",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+     },
+     {
+      "name": "EURENCO 슬로바키아 합작(2028-2Q 가동 예정)",
+      "role": "폭약",
+      "status": "회사 발표",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "부족",
+    "capacity_basis": "자체 공장이 모두 건설·전환 단계(9M26 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "유럽",
+    "secured": "내재화 진행",
+    "why": "유럽 전체 폭약 부족 — 12/10 에스토니아와 폭약 공장 건설 발표",
+    "relief": "미확인 — 착공·인수 단계",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "item": "신관·기폭 부품",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Dezamet(PGZ, 폴란드)",
+      "role": "155mm 신관 하위 조립·화공품",
+      "status": "회사 발표",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+     }
+    ],
+    "qualified": "미확인",
+    "capacity": "미확인",
+    "capacity_basis": "€100M 넘는 계약(9M26 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "폴란드",
+    "secured": "장기 계약",
+    "why": "신관은 인증이 필요한 부품",
+    "relief": "미확인",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "item": "Tatra 섀시",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "Tatra Trucks(그룹 내, 지분 약 65%)",
+      "role": "군용 트럭·장갑차 섀시",
+      "status": "회사 발표",
+      "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "회사가 섀시 확보에 선급금을 냈다(9M26 콜)",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 1.0,
+    "top_share_basis": "그룹 내 조달",
+    "region_share": 1.0,
+    "region": "체코(Kopřivnice)",
+    "secured": "내재화",
+    "why": "육상 시스템 잔고 57%가 섀시를 기다린다",
+    "relief": "미확인",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-11-11",
+  "unit": "발/년(대구경 포탄, 자체 생산)",
+  "summary": "자체 대구경 포탄 생산은 2026년 약 85만 발에서 2027년 말 110만 발로 늘린다(9M26 콜). 육상 시스템은 지금까지 1,500대 넘게 만들었고 연 3,000대가 목표다. 2026년 설비투자는 매출의 약 8.5%",
+  "current": {
+   "nameplate": 850000,
+   "utilization": "미확인",
+   "basis": "2026년 자체 생산 목표 85만 발(1Q 말 80만 발 이상) — 가동률 미공시",
+   "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+  },
+  "plans": [
+   {
+    "name": "대구경 포탄 자체 생산 증설(2027년 말 110만 발)",
+    "add": 250000,
+    "add_note": "발/년",
+    "stage": "가동",
+    "online": "2027-12",
+    "capex": "미확인",
+    "blocker": "추진제·폭약 하청 공급, 표준탄 수요 감소",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "Gnaschwitz 니트로글리세린·탄약 부품(독일)",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "2027-12",
+    "capex": 0.1,
+    "capex_note": "€100M 넘게(CFO)",
+    "blocker": "독일 인허가·인력",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "MSM Walsrode 니트로셀룰로스(독일)",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "2027-12",
+    "capex": "미확인",
+    "blocker": "일정",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "EURENCO 슬로바키아 합작 폭약 공장",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "2028-04",
+    "capex": "미확인",
+    "blocker": "합작 일정",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "미 육군 아이오와 포탄 단지(건설 계약 $635M)",
+    "add": "미확인",
+    "stage": "착공",
+    "online": "미확인",
+    "capex": "미확인",
+    "capex_note": "미 육군 발주 건설 계약 — 회사 CAPEX가 아니라 수주",
+    "blocker": "미국 정부 일정",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY25",
+    "capex": 0.236,
+    "rev": 6.741,
+    "kind": "추정"
+   },
+   {
+    "period": "9M26",
+    "capex": 0.255,
+    "rev": 4.761,
+    "kind": "실적"
+   },
+   {
+    "period": "FY26",
+    "capex": 0.6375,
+    "rev": 7.5,
+    "kind": "가이던스"
+   },
+   {
+    "period": "FY27",
+    "capex": 0.42,
+    "rev": 8.4,
+    "kind": "추정"
+   }
+  ],
+  "capex_note": "FY26 = 가이던스 매출 €7.5B × 8.5%(계산). 9M26 실적 €255M(5.3%). FY25는 9M25 강도 2.8%·연간 추정 3.5%(추정). FY27은 중기 가이던스 4~5% 중 5%(추정)",
+  "facilities": {
+   "count": 39,
+   "count_basis": "회사 설명: 체코·슬로바키아·이탈리아·스페인·독일·영국·세르비아·인도·미국에 생산 시설 39곳(회사 개요)",
+   "source": "CSG 회사 개요(Fiscal.ai 회사 설명 2026-12) https://investors.csg.com/en",
+   "items": [
+    {
+     "name": "Tatra Trucks 공장",
+     "location": "체코 Kopřivnice",
+     "owned": "소유",
+     "use": "군용 트럭·장갑차 섀시",
+     "capacity": "미확인",
+     "capacity_basis": "공장별 캐파 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "MSM Group 탄약 공장",
+     "location": "슬로바키아",
+     "owned": "미확인",
+     "use": "중·대구경 탄약",
+     "capacity": "미확인",
+     "capacity_basis": "공장별 캐파 미공시(그룹 85만 발)",
+     "status": "가동"
+    },
+    {
+     "name": "Fiocchi Munizioni",
+     "location": "이탈리아 Lecco",
+     "owned": "소유",
+     "use": "소구경 탄약",
+     "capacity": "미확인",
+     "capacity_basis": "미공시",
+     "status": "가동"
+    },
+    {
+     "name": "The Kinetic Group(Federal·CCI·Speer·Remington)",
+     "location": "미국 미네소타 Anoka·아이다호 Lewiston·아칸소 Lonoke",
+     "owned": "소유",
+     "use": "소구경 탄약",
+     "capacity": "미확인",
+     "capacity_basis": "미공시",
+     "status": "가동"
+    },
+    {
+     "name": "Gnaschwitz 부지",
+     "location": "독일 작센",
+     "owned": "소유",
+     "use": "니트로글리세린·탄약 부품",
+     "capacity": "미확인",
+     "capacity_basis": "건설 중",
+     "status": "건설 중"
+    },
+    {
+     "name": "MSM Walsrode",
+     "location": "독일 니더작센 Walsrode",
+     "owned": "소유",
+     "use": "니트로셀룰로스(추진제 원료)",
+     "capacity": "미확인",
+     "capacity_basis": "2027년 말 가동 목표",
+     "status": "건설 중"
+    },
+    {
+     "name": "Lavrio(그리스 합작)",
+     "location": "그리스 Lavrio",
+     "owned": "미확인",
+     "use": "155mm 포탄·TNT(2027)",
+     "capacity": "미확인",
+     "capacity_basis": "미공시",
+     "status": "가동",
+     "owned_note": "Hellenic Defence Systems와 합작"
+    }
+   ]
+  },
+  "sites_none": "시설 좌표를 1차 자료(연차보고서 설비 항목 — 첫 연차보고서 전)로 확인하지 못해 위성 판독 등록을 하지 않았다"
+ },
+ "pipeline": {
+  "as_of": "2026-09-30",
+  "reported_backlog": 18.0,
+  "backlog_label": "수주잔고",
+  "summary": "잔고 €18B 중 서명·발효된 확정 계약은 €7B(9M 매출의 1.0배)이고 기본계약 €8B·소프트 €3B는 개별 발주 전이다. 협상 중 파이프라인 €29B를 더한 '총 기회' €47B는 매출이 아니다(방위 금지표)",
+  "items": [
+   {
+    "name": "확정 잔고(서명·발효 계약)",
+    "short": "확정 잔고",
+    "kind": "backlog",
+    "status": "확정",
+    "total": 7.0,
+    "progress": "미확인",
+    "margin": 0.231,
+    "margin_kind": "영업 EBIT",
+    "margin_basis": "9M26 그룹 영업 EBIT 마진",
+    "start": "2026-10",
+    "end": "2028-12",
+    "speed": "3Q 청구 약 €1B·매출 인식 €1.5B(CFO)",
+    "blockers": [
+     "추진제·폭약 하청",
+     "수출 허가 시점"
+    ],
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   {
+    "name": "기본계약 잔고(프레임워크)",
+    "short": "기본계약 €8B",
+    "status": "프레임워크",
+    "total": 8.0,
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "개별 발주(call-off) 시점 미공시",
+    "blockers": [
+     "개별 발주 금액·시점"
+    ],
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   {
+    "name": "소프트 잔고",
+    "short": "소프트 €3B",
+    "status": "조건부",
+    "total": 3.0,
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "미확인",
+    "blockers": [
+     "계약 발효 조건"
+    ],
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   {
+    "name": "동남아 방공 시스템 계약(1Q26)",
+    "short": "동남아 방공 €2.5B",
+    "status": "확정",
+    "total": 2.5,
+    "no_sum": true,
+    "included_in": "수주잔고 €18B",
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "인도 일정 미공시",
+    "blockers": [
+     "레이더·시스템 통합 일정"
+    ],
+    "source": "CSG 1Q 2026 트레이딩 스테이트먼트(2026-05-20) https://live.euronext.com/en/products/equities/company-news/2026-05-20-csg-q1-2026-trading-statement-strong-start-year-q1-fy"
+   },
+   {
+    "name": "미 육군 아이오와 포탄 단지 건설(1Q26)",
+    "short": "아이오와 $635M",
+    "status": "확정",
+    "total": 0.585,
+    "no_sum": true,
+    "included_in": "수주잔고 €18B",
+    "note": "$635M ÷ 1.0863(계산)",
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "3Q 착공",
+    "blockers": [
+     "미국 정부 일정"
+    ],
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "라트비아 MORANA 자주포·다연장 사업",
+    "short": "라트비아 MORANA",
+    "status": "확정",
+    "total": "미확인",
+    "no_sum": true,
+    "included_in": "수주잔고 €18B",
+    "note": "수억 유로(CEO)",
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "3Q 수주",
+    "blockers": [
+     "개발·양산 전환"
+    ],
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "미 육군 탄약 공장 현대화 5년 계약(상한 $4.2B)",
+    "short": "미 육군 IDIQ 자격",
+    "status": "파이프라인",
+    "total": "미확인",
+    "no_sum": true,
+    "note": "경쟁 자격 획득 — IDIQ 상한은 매출 규모가 아니다",
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "개별 과제 입찰 전",
+    "blockers": [
+     "개별 과제 수주"
+    ],
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "협상 중 파이프라인",
+    "short": "파이프라인 €29B",
+    "status": "파이프라인",
+    "total": 29.0,
+    "no_sum": true,
+    "progress": "미확인",
+    "margin": "미확인",
+    "speed": "회사는 전환 실적이 있다고만 말함",
+    "blockers": [
+     "예산 성립·계약"
+    ],
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   }
+  ]
+ },
+ "backlog": {
+  "conversion_months": 31,
+  "coverage_next_fy": 0.83,
+  "book_to_bill": 1.6,
+  "revenue_growth": 0.061,
+  "top_customer_share": 0.17,
+  "source": "잔고 €18B ÷ 월평균 매출(TTM €7.017B ÷ 12) = 약 31개월(계산). 다음 해 덮음 = 확정 €7B ÷ FY27 추정 €8.4B(계산, 기본계약 제외). 9M book-to-bill = (잔고 증가 €3B + 매출 €4.761B) ÷ €4.761B ≈ 1.6(계산, 반올림된 잔고로 근사) · CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+ },
+ "recurring": {
+  "share": 0.2,
+  "kind": "소모품(탄약)·차량 애프터마켓",
+  "base": "Ammo+ 미국 민수 유통망(Federal·Remington·CCI·Speer) — 설치 기반 수치 미공시",
+  "years_to_recurring": 0,
+  "source": "Ammo+ 매출 20%(9M26)를 반복 소모품으로 본다. CFO: 육상 시스템은 애프터마켓 매출이 커지면 마진이 오른다(9M26 콜) — 애프터마켓 비중 미공시 · CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+ },
+ "moat": {
+  "summary": "해자는 '유럽에서 드물게 155mm 포탄을 자체 생산하는 규모'와 '추진제·폭약까지 내재화하는 수직 통합(진행 중)'이다. 다만 3Q에 표준탄 가격이 20% 빠지며 가격 결정력이 제품 세대(사거리 연장탄)에 한정된다는 것이 드러났다",
+  "items": [
+   {
+    "kind": "대구경 포탄 생산 규모",
+    "verdict": "강함",
+    "claim": "자체 대구경 포탄 85만 발(2026) → 110만 발(2027년 말) — 유럽 최대급",
+    "evidence": "CFO 9M26 콜(CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/)",
+    "quant": "M/L Ammo 매출 €3,034M(9M26, +10.3%)",
+    "falsifier": "Rheinmetall 등 경쟁사 증설로 2027년 사거리 연장탄 가격도 떨어진다"
+   },
+   {
+    "kind": "수직 통합(추진제·폭약)",
+    "verdict": "보통",
+    "claim": "니트로셀룰로스(Walsrode)·니트로글리세린(Gnaschwitz)·TNT(Lavrio)를 자체로 — 유럽에서 이걸 가진 곳이 몇 안 된다(CFO)",
+    "evidence": "9M26 콜 — 2027년 말(또는 2028년 초) 완전 자체 생산 목표(CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/)",
+    "quant": "사거리 연장탄 EBIT 마진 약 30%(9M 콜 슬라이드, Deutsche Bank 질문)",
+    "falsifier": "자체 추진제 가동이 2028년 하반기 뒤로 밀린다"
+   },
+   {
+    "kind": "육상 시스템 잔고와 Tatra 섀시",
+    "verdict": "보통",
+    "claim": "Tatra 섀시를 그룹 안에 갖고 있어 트럭·장갑차·자주포를 한 번에 공급한다",
+    "evidence": "육상 잔고 비중 57%, 잔고 연초 대비 +77%(9M26 콜 CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/)",
+    "quant": "육상 매출 €678M(+15.8%), 마진 약 15.5%",
+    "falsifier": "육상 마진이 2027년에도 15% 아래"
+   },
+   {
+    "kind": "가격 결정력(표준탄)",
+    "verdict": "약함",
+    "claim": "표준 사거리 탄은 시장 가격을 받는 상품이 됐다",
+    "evidence": "3Q 표준탄 가격 약 −20%(CFO, CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/)",
+    "quant": "3Q 영업 EBIT 마진 21.0%(전년 23.5%)",
+    "falsifier": "표준탄 가격이 2027년 상반기에 회복"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-18",
+  "summary": "Michal Strnad(1992년생)가 CEO·이사회 의장이자 지배주주(CSG FIN a.s. 경유, 지분 약 85%)다. 아버지 Jaroslav Strnad가 세운 그룹을 2010년대부터 이끌며 Kinetic Group·Fiocchi 인수와 2026년 IPO를 했다. 경영권과 소유가 한 사람에게 모여 있어 소수주주 보호가 할인 요인이다",
+  "people": [
+   {
+    "name": "Michal Strnad",
+    "role": "CEO·이사회 의장·지배주주",
+    "since": "2014(그룹 경영)",
+    "profile": "CSG 창업자 가문 2세 — 그룹을 체코 최대 방산사로 키웠다",
+    "business": "Tatra Trucks·Fiocchi·The Kinetic Group 인수 주도, MDA Space 최대 주주 투자(2026-10)",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "Zdeněk Jurák",
+    "role": "CFO",
+    "since": "미확인",
+    "profile": "미확인",
+    "business": "미확인",
+    "political": "미확인",
+    "alumni": "미확인",
+    "social": "미확인",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "폴란드 PGZ와 전략적 협력(섀시 €50M+ 계약, Dezamet 부품 €100M+)",
+    "strength": 3,
+    "exposure": 0.01,
+    "basis": "계약 금액 ÷ TTM 매출(계산, 하한)",
+    "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   }
+  ]
+ },
+ "narrative": {
+  "as_of": "2026-12-18",
+  "stage": "붕괴",
+  "crowding": "낮음(유동 주식 약 15%, 기관 보유 5.4% — 12/21 STOXX Europe 600 편출로 지수 추종 매도가 겹친다)",
+  "summary": "'유럽 재무장 수혜 최대 탄약사'라는 이야기로 1월 공모가 €25에 상장해 장중 €35.50까지 갔지만, 3월 FY25 실적·5월 급락·11월 마진 가이던스 하향(24~25% → 약 21%)을 거치며 12/17 €8.03까지 내려왔다(공모가 대비 −68%). 지금 가격은 '잔고는 크지만 표준탄 가격이 꺾였고 현금이 안 들어온다'는 이야기에 묶여 있다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "JPMorgan",
+      "중립 하향·목표가 €27.5 → €12",
+      "보도",
+      "11/11"
+     ],
+     [
+      "Oddo BHF",
+      "중립 하향",
+      "보도",
+      "11/11"
+     ],
+     [
+      "Jefferies",
+      "매수·€25 유지",
+      "보도",
+      "11/11"
+     ],
+     [
+      "의견 집계",
+      "미확인",
+      "집계 없음",
+      "12/18"
+     ]
+    ],
+    "read": "9M 콜 질문 7곳(Jefferies·Morgan Stanley·JPMorgan·BNP Paribas·Deutsche Bank·Kepler Cheuvreux·J&T Banka)은 표준탄 가격·4분기 마진·하청 대출·사전 공시 없는 가이던스 변경에 몰렸다. BNP는 '사전 공시하지 않은 것이 놀랍다'고 했다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "대주주(CSG FIN, Strnad 가문)",
+      "약 84.8%",
+      "공개 시세 개요",
+      "12/18"
+     ],
+     [
+      "기관 보유",
+      "5.4%",
+      "공개 시세 개요",
+      "12/18"
+     ],
+     [
+      "STOXX Europe 600",
+      "12/21 편출",
+      "지수 사업자 결정",
+      "12/2"
+     ]
+    ],
+    "read": "유동 주식이 약 15%뿐이라 지수 편출 매도·기관 이탈이 가격에 바로 실린다. 11/11 거래량 665만 주로 평소(60일 중앙 약 74만 주)의 약 9배"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "커뮤니티 언급",
+      "집계 없음",
+      "Quantral 미수록",
+      "12/18"
+     ],
+     [
+      "체코 개인 투자자",
+      "프라하 증권거래소 동시 상장 — 공모 참여",
+      "프라하 거래소 보도",
+      "1/23"
+     ]
+    ],
+    "read": "영어권 커뮤니티 집계 대상 밖이다. 체코 언론은 공모가 하회·신저가 기사를 이어 냈다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "마진 하향 뒤 −20% 넘게 급락",
+      "Expats.cz",
+      "11/11"
+     ],
+     [
+      "보도 초점",
+      "STOXX 600 편출·신저가",
+      "프라하 거래소",
+      "12/2"
+     ],
+     [
+      "보도 초점",
+      "에스토니아 폭약 공장",
+      "회사·업계 보도",
+      "12/10"
+     ]
+    ],
+    "read": "12월 보도는 신저가·지수 편출 같은 가격 이야기가 중심이고, 사업 쪽은 폭약 내재화(에스토니아·Gnaschwitz) 소식이 이어진다"
+   }
+  },
+  "factors": [
+   {
+    "name": "유럽 재무장 탄약 보충",
+    "thesis": "유럽 각국이 155mm 재고를 채우고 SAFE 같은 EU 공동 재원이 생겨 수요가 몇 년 이어진다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "revision",
+    "quant": "잔고 €18B(연초 대비 +24%), 파이프라인 €29B",
+    "status": "유지",
+    "falsifier": "2027년 확정 잔고가 €7B 아래로 줄어든다",
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   {
+    "name": "사거리 연장탄 전환과 수직 통합",
+    "thesis": "자체 추진제·폭약을 갖추면 마진 30% 사거리 연장탄을 원하는 만큼 만든다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "약",
+     "retail": "미확인"
+    },
+    "drives": "both",
+    "quant": "자체 생산 100% 사거리 연장탄(3Q), 110만 발(2027년 말), 중기 마진 26~28%",
+    "status": "약화",
+    "falsifier": "Walsrode·Gnaschwitz 가동이 2028년 하반기로 밀린다",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "육상 시스템 성장 엔진",
+    "thesis": "Tatra 섀시·MORANA·장갑차로 탄약 의존을 줄인다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "미확인"
+    },
+    "drives": "revision",
+    "quant": "육상 잔고 비중 57%, 잔고 +77%(연초 대비)",
+    "status": "강화",
+    "falsifier": "육상 마진 15% 아래 지속",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   {
+    "name": "반대: 표준탄 가격 하락과 현금 없는 성장",
+    "thesis": "표준탄 가격이 20% 빠졌고 9M 잉여현금 −€777M, 순운전자본 42% — 이익이 현금이 되지 않는다",
+    "inputs": "할인율",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "3Q 마진 21.0%, 보고 순차입 2.4배",
+    "status": "강화",
+    "falsifier": "4Q 순운전자본 35% 미만·순차입 2배 미만 달성",
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   {
+    "name": "반대: 지배구조·유동성 할인",
+    "thesis": "지배주주 약 85%·사전 공시 없는 가이던스 변경·Tatra 소수주주 논란이 할인을 키운다",
+    "inputs": "할인율",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "미확인"
+    },
+    "drives": "multiple",
+    "quant": "Fwd 1Y P/E 약 7.8배 vs 동종 중앙 약 32배",
+    "status": "강화",
+    "falsifier": "유통 주식 확대(대주주 지분 매각)나 배당 개시",
+    "source": "프라하 증권거래소 보도 — CSG STOXX Europe 600 편출(12/21 시행) https://www.pse.cz/en/news/csg-shares-on-amsterdam-bourse-continue-to-fall-hit-record-low"
+   }
+  ],
+  "lead": {
+   "summary": "CSG(Czechoslovak Group)는 프라하에 본사를 둔 방산 그룹으로, 155mm 포탄 등 중·대구경 탄약(9M26 매출 64%), Tatra 트럭·장갑차·자주포(14%), Federal·Remington·CCI·Speer·Fiocchi 브랜드의 소구경 탄약(20%)을 만든다. 9M26 매출 €4,761M(+6.1%), 영업 EBIT €1,102M(마진 23.1%), 수주잔고 €18B다. 2026년 1월 유로넥스트 암스테르담에 공모가 €25로 상장했고 12/17 종가는 €8.03이다",
+   "value_story": "가치를 정하는 것은 ① 표준탄 가격 하락이 2027년 안에 끝나고 사거리 연장탄 마진(약 30%)이 전체 마진을 다시 24%+로 올리는지 ② 순운전자본(매출 42%)이 풀려 이익이 현금이 되는지 ③ 확정 잔고 €7B 밖의 기본계약 €8B가 개별 발주로 바뀌는지다. 지금 가격(Fwd 1Y P/E 약 7.8배)은 셋 다 실패한다는 쪽에 가깝다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 약 7.8배(합성 추정 다음 4개 분기 EPS €1.03) vs 동종 중앙 약 32배(Rheinmetall 21.3·Leonardo 23.1·Hensoldt 41.9·Kongsberg 48.8)",
+    "eps": "FY2026 EPS 약 €0.89(가이던스 기반 추정), FY2027 €1.12(공개 시세 개요 선행 EPS €1.15와 비슷)"
+   },
+   "why_excited": "1/23 상장일 +27%, 1/26 장중 €35.50이 고점이었다. 3/26 FY25 실적(매출 +72%) 뒤 이틀 동안 €28.72에서 €23.39로 19% 빠졌고, 5월 초 €16 아래까지 밀렸다. 5/20 1Q 실적(매출 +13.8%·마진 24.1%)으로 하루 +8.7% 반등했지만 6~10월 €13~19에서 횡보했다. 11/11 9M 실적에서 마진 가이던스를 내리자 하루 −21.6%(€13.44 → €10.54), 그 뒤 €8대까지 내려왔다. 12/2 STOXX Europe 600 편출 발표가 이어졌다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "중·대구경 탄약(M/L Ammo)",
+     "what": "155mm·122mm 포탄, 전차탄, 박격포탄, 로켓 — 사거리 연장탄으로 전환 중",
+     "use": "유럽·우크라이나·동맹국 국방부",
+     "money": "탄약 납품 계약(확정·기본계약)",
+     "rev_share": 0.637,
+     "rev_share_prev": 0.613,
+     "mix_basis": "9M26 €3,034M ÷ €4,761M(계산)",
+     "name_en": "155mm extended range artillery shell",
+     "what_en": "A single olive drab 155 millimetre artillery projectile standing upright on a plain factory workbench, with a modular propellant charge cylinder beside it",
+     "bom": [
+      {
+       "item": "탄체(강철 포탄 몸체)",
+       "part_en": "forged steel projectile body",
+       "supplier": "CSG 자체(MSM Group 등)",
+       "status": "확인",
+       "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+      },
+      {
+       "item": "고폭약 충전(TNT)",
+       "part_en": "high explosive fill inside the body",
+       "supplier": "자체·Lavrio 합작(TNT 2027)",
+       "status": "확인",
+       "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+      },
+      {
+       "item": "신관",
+       "part_en": "nose fuze",
+       "supplier": "Dezamet(PGZ) 하위 조립 포함",
+       "status": "확인",
+       "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+      },
+      {
+       "item": "모듈 장약(추진제)",
+       "part_en": "modular propellant charge",
+       "supplier": "하청 여러 곳·MSM Walsrode(2027)",
+       "status": "확인",
+       "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+      },
+      {
+       "item": "베이스 플레이트·사거리 연장 장치",
+       "part_en": "base plate with base bleed unit",
+       "supplier": "Lavrio(베이스 플레이트)",
+       "status": "확인",
+       "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+      },
+      {
+       "item": "구리 탄대(구동 밴드)",
+       "part_en": "copper driving band",
+       "supplier": "미확인",
+       "status": "확인",
+       "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+      }
+     ]
+    },
+    {
+     "kind": "제품",
+     "name": "육상 시스템(Land Systems)",
+     "what": "Tatra 군용 트럭·섀시, 장갑차, MORANA 자주포·다연장, 교량 전차",
+     "use": "유럽(라트비아·폴란드 등)·중동·남아시아 국방부, 미국 진출 중",
+     "money": "차량 계약의 마일스톤 매출 + 애프터마켓",
+     "rev_share": 0.142,
+     "rev_share_prev": 0.13,
+     "mix_basis": "9M26 €678M ÷ €4,761M(계산)",
+     "name_en": "8x8 military truck mounted self propelled howitzer",
+     "what_en": "A large eight wheeled military truck with an armored cab carrying a long artillery gun on its rear deck, parked on gravel"
+    },
+    {
+     "kind": "제품",
+     "name": "소구경 탄약(Ammo+)",
+     "what": "권총·소총·산탄총 탄약(Federal·Remington·CCI·Speer·Fiocchi)",
+     "use": "미국 민수·법집행(FBI·북유럽 5개국 경찰)·군",
+     "money": "유통 판매·기관 계약",
+     "rev_share": 0.204,
+     "rev_share_prev": 0.227,
+     "mix_basis": "9M26 €971M ÷ €4,761M(계산)",
+     "name_en": "small caliber rifle cartridges",
+     "what_en": "A neat row of brass rifle cartridges with copper bullets lying on a plain grey surface"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "우크라이나 의존 탄약사 → NATO 다변화·육상 시스템 그룹(우크라이나 27% → 17%, 육상 잔고 57%)",
+     "evidence": "9M26 콜(CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/)",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "2027년 육상 매출 성장 15% 미만"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "표준탄 → 사거리 연장탄(마진 약 30%) 전환 — 지금은 재고 정리로 마진이 오히려 내려갔다",
+     "evidence": "3Q 자체 생산 100% 사거리 연장탄, 3Q 마진 21.0%(CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/)",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "2027년 영업 EBIT 마진 22% 미만"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "드론용 제트엔진(Firecrest, 미국 위스콘신), 대드론(SwarmShot), MDA Space 투자 — 매출은 아직 1.7%",
+     "evidence": "ADE €77M·첨단 시스템 €4M(9M26, CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70)",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "2027년 첨단 시스템 매출 €50M 미만"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(주문→인도 기간을 공시하지 않는다) — 실행 속도는 인도 이월로 본다: 약 €300M이 3Q에서 4Q로, 일부는 2027년으로 밀렸다(하청 추진제·폭약 부족)",
+     "evidence": "CFO 9M26 콜(CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/)",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "4Q 매출 €2.7B 이상(가이던스 중간 달성)",
+     "lead_time": {
+      "now": "미확인",
+      "prior": "미확인",
+      "prior_when": "미확인",
+      "unit": "개월",
+      "basis": "주문→인도 — 사거리 연장탄 리드타임이 길다는 정성 설명만",
+      "peers": [
+       {
+        "name": "Rheinmetall",
+        "value": "미확인"
+       },
+       {
+        "name": "Nammo",
+        "value": "미확인"
+       }
+      ]
+     }
+    },
+    {
+     "lens": "M&A",
+     "change": "2024년 The Kinetic Group($2.2B) 인수로 Ammo+ 확장, 2026년 MDA Space 최대 주주·North Vector Dynamics 지분·Gnaschwitz 부지 인수",
+     "evidence": "합작·전략 지분 €731M(9M26, CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70)",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "Ammo+ 마진이 두 자릿수로 못 돌아온다"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "방산은 국방 조달 예산(CAPEX 성격), Ammo+ 민수는 소비자 지출이다",
+     "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+     "drives": "both",
+     "status": "유지",
+     "falsifier": "EU SAFE·각국 국방 예산 축소",
+     "budgets": [
+      {
+       "business": "중·대구경 탄약(M/L Ammo)",
+       "budget": "CAPEX",
+       "line": "각국 국방부 탄약 조달(우크라이나 지원 재원 포함)",
+       "share": 0.637,
+       "driver": "재고 보충·우크라이나 전쟁",
+       "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+      },
+      {
+       "business": "육상 시스템(Land Systems)",
+       "budget": "CAPEX",
+       "line": "국방부 장비 획득 예산(EU SAFE 대출 재원 포함)",
+       "share": 0.142,
+       "driver": "NATO 국방비 증액",
+       "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+      },
+      {
+       "business": "소구경 탄약(Ammo+)",
+       "budget": "OPEX",
+       "line": "미국 소비자 사격·사냥 지출, 경찰 훈련 예산",
+       "share": 0.204,
+       "driver": "미국 민수 수요·법집행 계약",
+       "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+      }
+     ]
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "EU SAFE(유럽 공동 방위 대출 €150B)로 폴란드 섀시 계약 €50M+가 나왔다 — 예산을 이 회사 수주로 바로 잇지 않는다(금지표). 체코에서는 방산 초과이윤세 논의가 언론에 나왔다(회사: 정부 접촉 없음)",
+     "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "체코 초과이윤세 입법",
+     "house": {
+      "level": 1,
+      "why": "미국 의회 조치 아님 — 이 회사를 특정한 미국 세출 조항 미확인"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음 — 이 회사를 겨냥한 미국 행정명령 미확인. 미 육군 탄약 공장 현대화 계약(상한 $4.2B) 경쟁 자격은 행정 조달 단계",
+     "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "미 육군 개별 과제 미수주",
+     "house": {
+      "level": 1,
+      "why": "해당 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "해당 없음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음 — 이 회사를 특정한 미국 법안 미확인. 유럽 쪽은 EU ASAP(탄약 생산 지원)·SAFE가 연관",
+     "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+     "drives": "revision",
+     "status": "유지",
+     "falsifier": "EU 탄약 지원 예산 축소"
+    }
+   }
+  }
+ },
+ "social": {
+  "none": "Quantral 미수록(유로넥스트 암스테르담 상장) — 영어권 커뮤니티 집계 대상 밖"
+ },
+ "sector_kpis": {
+  "none": "원천 장부 sector_data가 해당 없음 — 수주 사업 틀(잔고·전환·마진·운전자본)로 본다"
+ },
+ "sync": {
+  "none": "상장 1년이 안 돼 분기 매출 이력이 7개 분기뿐이고, 탄약·차량은 정부 계약 마일스톤 매출이라 월·분기 무역·물가 지표와 동행을 잴 표본이 없다"
+ },
+ "pq": {
+  "none": "회사가 출하 발 수·평균 단가를 분기로 공시하지 않는다(연간 자체 생산 목표만) — 가격·물량 분해를 하지 않는다. 3Q 표준탄 가격 약 −20%는 CFO 정성 발언"
+ },
+ "pricing": [],
+ "midterm": {
+  "exposure": {
+   "defense_budget": 0.15
+  },
+  "sub": "defense",
+  "etf": "ITA",
+  "why": "미국 노출은 Ammo+ 민수(정책 영향 작음)와 미 육군 아이오와 포탄 단지·탄약 공장 현대화 계약 자격이다 — 미국 국방 예산 노출 0.15는 가정(추정)"
+ },
+ "ma": {
+  "deals": [
+   {
+    "target": "The Kinetic Group(Federal·Remington·CCI·Speer)",
+    "closed": "2024-11-29",
+    "price": 2.05,
+    "target_rev": 1.2,
+    "financing": {
+     "cash": 0.0,
+     "debt": 2.05,
+     "rate": 0.065,
+     "new_shares": 0
+    },
+    "synergies": [
+     {
+      "type": "원가",
+      "name": "Fiocchi와 원자재·뇌관 공동 조달",
+      "run_rate": 0.03,
+      "full_year": 2027,
+      "prob": 0.4,
+      "mechanism": "구리·황동·뇌관을 Fiocchi(이탈리아)와 묶어 사고, Gnaschwitz 니트로글리세린을 Ammo+에도 공급",
+      "source": "추정 — 회사가 시너지 규모를 밝히지 않았다(9M26 콜: Gnaschwitz가 Ammo+에도 공급)"
+     },
+     {
+      "type": "매출",
+      "name": "법집행·군 기관 판매 확대",
+      "run_rate": 0.1,
+      "full_year": 2027,
+      "prob": 0.4,
+      "margin": 0.1,
+      "mechanism": "Federal 브랜드로 FBI 소총탄·북유럽 5개국 경찰 계약 — 민수 밖 기관 매출",
+      "source": "추정 — FBI·북유럽 수주는 회사 발표, 금액 비공개(9M26 콜)"
+     }
+    ]
+   }
+  ],
+  "acquirer": {
+   "eps": 1.12,
+   "shares": 1.0,
+   "tax": 0.23,
+   "year0": 2026
+  },
+  "note": "인수가 $2.225B(약 €2.05B, Vista Outdoor 발표 기준 환산 근사). 인수 뒤 Ammo+ 마진은 2026년 1분기 약세 뒤 8.1%(9M26)로 회복 중 — 1Q 콜의 '두 자릿수 마진·매출 €1.25B+' 목표 대비 미달. 통합 비용·대상 EBITDA·순이익은 미공시(미확인)라 넣지 않았다"
+ },
+ "events": [
+  {
+   "date": "2026-01-23",
+   "tag": "유로넥스트 암스테르담 상장(공모가 €25) — 첫날 종가 €32.85",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-01-26",
+   "tag": "장중 고점 €35.50",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-03-26",
+   "tag": "FY2025 실적(매출 €6.7B·마진 24.1%) — 이틀간 −18.6%(28.72 → 23.39)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-05-04",
+   "tag": "장중 €13.62까지 급락 — 원인 미확인",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-05-20",
+   "tag": "1Q26 실적(매출 +13.8%·마진 24.1%) — 하루 +8.7%(17.20 → 18.70)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-07",
+   "tag": "1H26 실적·중기 가이던스(마진 26~28%)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-11",
+   "tag": "9M26 실적·마진 가이던스 하향 — 하루 −21.6%(13.44 → 10.54), 거래량 665만 주",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-11",
+   "tag": "JPMorgan·Oddo BHF 중립 하향(보도)",
+   "kind": "의견"
+  },
+  {
+   "date": "2026-12-02",
+   "tag": "STOXX Europe 600 편출 발표(12/21 시행)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-10",
+   "tag": "에스토니아와 폭약 공장 건설 발표",
+   "kind": "8-K"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "장중 €7.53 신저가(−6.0%, 12/18 장중)",
+   "kind": "업종"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-03-26",
+   "kind": "실적",
+   "tag": "FY2025 실적·2026 가이던스",
+   "q": "4Q25",
+   "session": "before"
+  },
+  {
+   "date": "2026-05-20",
+   "kind": "실적",
+   "tag": "1Q26 실적",
+   "q": "1Q26",
+   "session": "before"
+  },
+  {
+   "date": "2026-08-07",
+   "kind": "실적",
+   "tag": "1H26 실적·중기 가이던스",
+   "q": "2Q26",
+   "session": "before"
+  },
+  {
+   "date": "2026-11-11",
+   "kind": "실적",
+   "tag": "9M26·마진 하향",
+   "q": "3Q26",
+   "session": "before"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "내러티브",
+   "tag": "STOXX 600 편출 발표"
+  }
+ ],
+ "terms": {
+  "M/L Ammo": "CSG의 중·대구경 탄약 사업부",
+  "Land Systems": "CSG의 군용 차량·자주포 사업부",
+  "Ammo+": "CSG의 소구경 탄약 사업부(Federal·Remington·CCI·Speer·Fiocchi)",
+  "Defence Systems": "CSG의 방산 시스템 부문(탄약·차량·전자·첨단 시스템)",
+  "ADE": "CSG의 항공우주·방산 전자 사업",
+  "MORANA": "CSG의 차륜형 155mm 자주포",
+  "Tatra": "CSG 계열 체코 군용 트럭·섀시 제조사",
+  "SAFE": "EU 공동 방위 조달 대출 기금",
+  "ASAP": "EU 탄약 생산 지원법",
+  "PGZ": "폴란드 국영 방산 그룹",
+  "Dezamet": "PGZ 계열 탄약 부품 회사",
+  "EURENCO": "유럽 화약·폭약 제조사",
+  "Gnaschwitz": "CSG가 3Q26 인수한 독일 작센 화약 부지",
+  "Walsrode": "CSG의 독일 니트로셀룰로스 공장 소재지",
+  "Lavrio": "CSG 그리스 합작 탄약 공장 소재지",
+  "니트로셀룰로스": "추진제의 주원료",
+  "니트로글리세린": "이중기제 추진제·폭약 원료",
+  "TNT": "포탄 충전 고폭약",
+  "SwarmShot": "CSG와 미국 협력사의 자율 대드론 체계 개발 사업",
+  "Firecrest Aerospace": "CSG의 미국 위스콘신 드론용 제트엔진 합작사",
+  "IDIQ": "미국 정부의 수량·납기 미정 상한 계약",
+  "STOXX Europe 600": "유럽 대형·중형주 600종목 지수",
+  "BEUR": "십억 유로",
+  "NATO": "북대서양조약기구",
+  "ISR": "정보·감시·정찰",
+  "UAS": "무인 항공 체계",
+  "SEA": "동남아시아",
+  "LTIP": "장기 성과 보상 제도",
+  "사거리 연장탄": "추진제를 더 넣고 베이스 블리드 등으로 사거리를 늘린 포탄",
+  "표준탄": "사거리 연장 장치가 없는 기본 포탄",
+  "베이스 블리드": "포탄 꼬리에서 가스를 내 항력을 줄이는 장치",
+  "Bavovna": "무인체 자율·항법 기술 회사",
+  "North Vector Dynamics": "CSG가 지분을 산 캐나다 요격·극초음속 기술 회사",
+  "Hunterbrook": "공매도 성향 탐사 보도 매체",
+  "MAR": "EU 시장 남용 규정(경영진 거래 공시 근거)",
+  "RDX": "포탄·폭탄에 쓰는 고성능 폭약"
+ },
+ "names": [
+  "CSG",
+  "Czechoslovak Group",
+  "CSG N.V.",
+  "CSG FIN",
+  "Tatra Trucks",
+  "Fiocchi",
+  "Fiocchi Munizioni",
+  "The Kinetic Group",
+  "Federal",
+  "Remington",
+  "CCI",
+  "Speer",
+  "MSM Group",
+  "MDA Space",
+  "Vista Outdoor",
+  "Rheinmetall",
+  "Leonardo",
+  "Hensoldt",
+  "Kongsberg",
+  "Nammo",
+  "KNDS",
+  "BAE Systems",
+  "Saab",
+  "General Dynamics",
+  "RENK",
+  "PGZ",
+  "EURENCO",
+  "FNSS",
+  "Hellenic Defence Systems",
+  "Mossberg",
+  "Palladyne AI",
+  "Jefferies",
+  "Morgan Stanley",
+  "JPMorgan",
+  "BNP Paribas",
+  "Deutsche Bank",
+  "Kepler Cheuvreux",
+  "J&T Banka",
+  "Oddo BHF",
+  "Moody's",
+  "Fitch",
+  "Expats.cz",
+  "Renaissance",
+  "Alzchem",
+  "Euronext",
+  "FBI",
+  "BHF",
+  "BNP",
+  "FIN",
+  "MDA",
+  "MSM",
+  "STOXX"
+ ],
+ "raw": {
+  "retrieved_at": "2026-12-18T22:30:00+09:00",
+  "source_note": "원자료 = 회사 트레이딩 스테이트먼트(1Q·9M26)·FY2025 실적 발표·9M26 콜 전문·1H26 콜 요약, 공개 시세 개요(yfinance via Easyconomics 12/18), TradingView 일봉. Fiscal.ai는 회사 개요만 있고 재무·추정이 없다(XAMS_CSG)",
+  "fiscal_profile": {
+   "price": 8.034,
+   "market_cap": 8.034,
+   "total_cash": 1.188,
+   "total_debt": 5.508,
+   "shares_outstanding": 1.0,
+   "as_of": "2026-12-17",
+   "balance_date": "2026-09-30",
+   "auditUrl": "https://fiscal.ai/company/ENXTAM-CSG",
+   "note": "Fiscal.ai에 가격·재무가 없어 TradingView 종가와 회사 9/30 재무 수치를 넣었다"
+  },
+  "yf_profile": {
+   "price": 7.56,
+   "market_cap": 7.56,
+   "pe_ratio": 7.56,
+   "forward_pe": 6.6,
+   "pb_ratio": 2.27,
+   "eps_trailing": 1.0,
+   "eps_forward": 1.146,
+   "revenue_ttm": 7.017,
+   "net_income_ttm": 0.9,
+   "gross_margin": 0.433,
+   "operating_margin": 0.234,
+   "ebitda_margin": 0.257,
+   "total_cash": 1.617,
+   "total_debt": 4.531,
+   "insider_own": 0.848,
+   "inst_own": 0.054,
+   "debt_to_equity": 1.352,
+   "as_of": "2026-12-18 장중"
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025-12-31": 2.256,
+    "2026-03-31": 1.544,
+    "2026-06-30": 1.707,
+    "2026-09-30": 1.51
+   },
+   "op_income": {
+    "2025-12-31": 0.528,
+    "2026-03-31": 0.372,
+    "2026-06-30": 0.413,
+    "2026-09-30": 0.317
+   },
+   "note": "영업 EBIT(PPA 조정). 1Q = EBIT €372M ÷ 24.1%, 2Q = 9M − 1Q − 3Q(계산). 4Q25 = TTM − 9M26(계산)"
+  },
+  "periods": {
+   "FY25": {
+    "rev": 6741,
+    "ebit_adj": 1626,
+    "ni_cont": 872,
+    "net_debt": 3004,
+    "backlog": 15000
+   },
+   "9M25": {
+    "rev": 4485,
+    "ebit_adj": 1097,
+    "ebitda_adj": 1215,
+    "ni": 513
+   },
+   "9M26": {
+    "rev": 4761,
+    "ebit_adj": 1102,
+    "ebitda_adj": 1221,
+    "pbt": 939,
+    "ni": 721,
+    "fcf": -777,
+    "capex": 255,
+    "nwc": 2949
+   },
+   "unit": "€M"
+  },
+  "balance_2026_09_30": {
+   "gross_debt": 5.508,
+   "cash_reported": 1.188,
+   "cash_adjusted": 2.619,
+   "net_debt": 4.32,
+   "adj_net_debt": 2.889,
+   "jv_stakes": 0.731,
+   "supplier_loans": 0.7,
+   "nwc": 2.949,
+   "lease_in_net_debt": 0.086,
+   "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70",
+   "equity": 3.35,
+   "debt_lt": 5.508,
+   "cash": 1.188,
+   "st_investments": 1.431,
+   "equity_note": "자기자본 약 €3.35B = 총차입 €4.53B ÷ 부채비율 1.352(공개 시세 개요, 최근 재무상태표 기준 — 회사는 트레이딩 스테이트먼트에서 자기자본을 내지 않는다, 근사). st_investments = 합작·전략 지분 €731M + 하청 단기 금융 €700M(비영업 자산으로 분류)"
+  },
+  "minority": {
+   "pl_fy26_guide": 0.15,
+   "q1_pl": 0.0325,
+   "source": "1Q26 콜 — 비지배 지분 손익 FY26 가이던스 €150M"
+  },
+  "shares_cover_implied": 1.0,
+  "estimates_sales_m": {
+   "2026-03-31": 1544,
+   "2026-06-30": 1707,
+   "2026-09-30": 1510,
+   "2026-12-31": 2739,
+   "2027-03-31": 1750,
+   "2027-06-30": 1950,
+   "2027-09-30": 1850,
+   "2027-12-31": 2850
+  }
+ },
+ "sources": [
+  "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70",
+  "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+  "CSG 1H 2026 실적 콜 요약(2026-08-07) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+  "CSG 1Q 2026 트레이딩 스테이트먼트(2026-05-20) https://live.euronext.com/en/products/equities/company-news/2026-05-20-csg-q1-2026-trading-statement-strong-start-year-q1-fy",
+  "CSG FY2025 실적 발표(2026-03-26) https://csg.com/en/news/csg-full-year-2025-results-statement",
+  "공개 시세 개요(yfinance, 2026-12-18) https://csg.com",
+  "프라하 증권거래소 보도 — CSG STOXX Europe 600 편출(12/21 시행) https://www.pse.cz/en/news/csg-shares-on-amsterdam-bourse-continue-to-fall-hit-record-low",
+  "Expats.cz — 마진 전망 하향 뒤 주가 20% 넘게 급락(2026-11-11) https://www.expats.cz/czech-news/article/csg-shares-plunge-more-than-20-percent-as-czech-arms-giant-cuts-margin-outlook",
+  "CSG·에스토니아 폭약 공장 건설 보도(2026-12-10, 레이더 수집) https://csg.com/en/news",
+  "TradingView EURONEXT:CSG 일봉(2026-12-18 조회) https://www.tradingview.com/symbols/EURONEXT-CSG/",
+  "CSG 회사 개요(Fiscal.ai 회사 설명) https://fiscal.ai/company/ENXTAM-CSG",
+  "CSG 손익 집계(stockanalysis, 2026-12-18 조회) https://stockanalysis.com/quote/ams/CSG/financials/"
+ ],
+ "photos": [],
+ "people_pack": {
+  "route": "none",
+  "as_of": "2026-12-18",
+  "note": "해당 없음(네덜란드 법인·유로넥스트 상장 — SEC Form 4 없음). EU MAR 경영진 거래 공시는 이번 회차 미대조"
+ },
+ "scenario_probs": {},
+ "overrides": {},
+ "target_view": {
+  "adj": 0.0,
+  "why": "요인에 없는 조정은 하지 않는다"
+ },
+ "multiples_now": {
+  "pe_fwd": 7.8,
+  "ev_ebitda_fwd": 6.31,
+  "pe_fwd2": 6.09,
+  "ev_ebitda_fwd2": null,
+  "pe_fwd3": 5.18,
+  "ev_ebitda_fwd3": null
+ },
+ "forward": {
+  "as_of": "2026-12-17",
+  "ntm": {
+   "eps": 1.03,
+   "ebitda": 1.92,
+   "ebit": 1.72,
+   "revenue": 8.289,
+   "rev_ttm": 7.017
+  },
+  "horizons": {
+   "2": {
+    "eps": 1.32,
+    "ebitda": null,
+    "ext": 0
+   },
+   "3": {
+    "eps": 1.55,
+    "ebitda": null,
+    "ext": 3
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "합성 추정",
+   "ev_ebitda_fwd": "합성 추정"
+  },
+  "source": "애널리스트 추정 집계를 얻지 못해 합성 추정(회사 FY26 가이던스 + 중기 가이던스 하향 반영)으로 다음 4개 분기 EPS €1.03(4Q26 €0.28 + 2027년 1~3Q €0.75), Fwd 2Y €1.32, Fwd 3Y €1.55(2029년 분기 3개는 성장률 연장)를 만들었다. EV = 시가총액 €8.034B + 보고 순차입 €4.32B − 비영업 자산 €1.431B + 비지배 지분 약 €1.2B = €12.12B(계산). 동종 배수는 Fiscal.ai Forward 배수(2026-12-18) — Data provided by Zacks Investment Research, Inc., www.zacksdata.com"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2026-03-31",
+    "value": 26.83
+   },
+   {
+    "date": "2026-06-30",
+    "value": 11.21
+   },
+   {
+    "date": "2026-09-30",
+    "value": 13.57
+   }
+  ],
+  "pe_ttm_source": "분기말 종가(TradingView) ÷ 최근 4개 분기 순이익(비지배 포함, 회사 발표) ÷ 10억 주(계산) — 상장 2026-01이라 3개 분기. 동종은 Fiscal.ai LTM P/E"
+ },
+ "peers": [
+  {
+   "name": "Rheinmetall",
+   "ticker": "RHM",
+   "key": "XTRA_RHM",
+   "rev": 10.796,
+   "ebit_margin": 0.188,
+   "growth": 0.415,
+   "mcap": 36.613,
+   "pb": 6.87,
+   "debt": 0.0,
+   "cash": 0.636,
+   "why": "유럽 최대 155mm 탄약·추진제·군용 차량 — 사업 구성이 가장 가까운 직접 경쟁사",
+   "pe_fwd": 21.26,
+   "ev_ebitda_fwd": 11.35,
+   "hist_q": [
+    {
+     "date": "2025-12-30",
+     "pe_fwd": 41.52,
+     "ev_ebitda_fwd": 22.44,
+     "pe_ttm": 102.97
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 34.84,
+     "ev_ebitda_fwd": 18.75,
+     "pe_ttm": 93.21
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 21.84,
+     "ev_ebitda_fwd": 12.14,
+     "pe_ttm": 64.45
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 19.4,
+     "ev_ebitda_fwd": 11.35,
+     "pe_ttm": 51.83
+    }
+   ],
+   "pe_fwd2": 16.74,
+   "ev_ebitda_fwd2": null,
+   "pe_fwd3": 13.04,
+   "ev_ebitda_fwd3": null,
+   "ntm_ebit_margin": 0.1878,
+   "ntm_growth": 0.4148,
+   "ev_ebitda_note": "최근 Forward EV/EBITDA가 비어 2026-09-30 분기말 값을 썼다"
+  },
+  {
+   "name": "Leonardo",
+   "ticker": "LDO",
+   "key": "XMIL_LDO",
+   "rev": 22.418,
+   "ebit_margin": 0.105,
+   "growth": 0.114,
+   "mcap": 32.366,
+   "pb": 3.26,
+   "debt": null,
+   "cash": null,
+   "why": "유럽 대형 방산 — 육상·전자·항공 복합",
+   "pe_fwd": 23.06,
+   "ev_ebitda_fwd": 9.68,
+   "hist_q": [
+    {
+     "date": "2025-12-30",
+     "pe_fwd": 18.62,
+     "ev_ebitda_fwd": 10.6,
+     "pe_ttm": 23.17
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 20.78,
+     "ev_ebitda_fwd": 11.46,
+     "pe_ttm": 33.19
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 15.92,
+     "ev_ebitda_fwd": 8.98,
+     "pe_ttm": 24.05
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 15.79,
+     "ev_ebitda_fwd": 9.68,
+     "pe_ttm": 22.49
+    }
+   ],
+   "pe_fwd2": 21.28,
+   "ev_ebitda_fwd2": null,
+   "pe_fwd3": 18.51,
+   "ev_ebitda_fwd3": null,
+   "ntm_ebit_margin": 0.1051,
+   "ntm_growth": 0.1138,
+   "ev_ebitda_note": "최근 Forward EV/EBITDA가 비어 2026-09-30 분기말 값을 썼다"
+  },
+  {
+   "name": "Hensoldt",
+   "ticker": "HAG",
+   "key": "XTRA_HAG",
+   "rev": 2.782,
+   "ebit_margin": 0.156,
+   "growth": 0.088,
+   "mcap": 10.377,
+   "pb": 9.83,
+   "debt": 1.162,
+   "cash": 0.593,
+   "why": "유럽 방산 전자 — 레이더(CSG ADE와 겹침)",
+   "pe_fwd": 41.9,
+   "ev_ebitda_fwd": 19.15,
+   "hist_q": [
+    {
+     "date": "2025-12-30",
+     "pe_fwd": 34.95,
+     "ev_ebitda_fwd": 18.9,
+     "pe_ttm": 95.32
+    },
+    {
+     "date": "2026-03-31",
+     "pe_fwd": 33.27,
+     "ev_ebitda_fwd": 17.55,
+     "pe_ttm": 86.9
+    },
+    {
+     "date": "2026-06-30",
+     "pe_fwd": 27.69,
+     "ev_ebitda_fwd": 15.21,
+     "pe_ttm": 65.15
+    },
+    {
+     "date": "2026-09-30",
+     "pe_fwd": 29.06,
+     "ev_ebitda_fwd": 16.47,
+     "pe_ttm": 54.85
+    }
+   ],
+   "pe_fwd2": 32.52,
+   "ev_ebitda_fwd2": 17.45,
+   "pe_fwd3": 26.41,
+   "ev_ebitda_fwd3": 13.52,
+   "ntm_ebit_margin": 0.1562,
+   "ntm_growth": 0.0882
+  },
+  {
+   "name": "Kongsberg",
+   "ticker": "KOG",
+   "key": "OB_KOG",
+   "rev": 3.615,
+   "ebit_margin": 0.166,
+   "growth": 0.29,
+   "mcap": 30.85,
+   "pb": 23.2,
+   "debt": 0.32,
+   "cash": 0.586,
+   "why": "북유럽 방산 — 미사일·방공·Nammo 지분 50%(탄약 노출)",
+   "fx_note": "NOK → € 환산(NOK/EUR 약 10.86, 추정)",
+   "pe_fwd": 48.76,
+   "ev_ebitda_fwd": 33.11,
+   "pe_fwd2": 36.11,
+   "ev_ebitda_fwd2": 24.99,
+   "pe_fwd3": 31.21,
+   "ev_ebitda_fwd3": 21.78,
+   "ntm_ebit_margin": 0.1659,
+   "ntm_growth": 0.2896,
+   "hist_q": [
+    {
+     "date": "2025-12-31",
+     "pe_ttm": 28.61
+    },
+    {
+     "date": "2026-03-31",
+     "pe_ttm": 49.31
+    },
+    {
+     "date": "2026-06-30",
+     "pe_ttm": 35.77
+    },
+    {
+     "date": "2026-09-30",
+     "pe_ttm": 39.49
+    }
+   ]
+  }
+ ],
+ "multiple_view": {
+  "adj": -0.1,
+  "why": "−10%(상한): 지배주주 약 85%로 유통 주식이 적고, 11/11 사전 공시 없이 마진·운전자본·레버리지 가이던스를 동시에 물렀으며(BNP Paribas 지적), 이익이 현금으로 오지 않는다(9M 잉여현금 −€777M). 이 위험은 약세 시나리오 확률과 별개로 배수 자체에 붙는 할인이다",
+  "evidence": [
+   "9M26 잉여현금흐름 −€777M, 순운전자본 매출 42%(CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70)",
+   "대주주 지분 84.8%·기관 5.4%(공개 시세 개요 2026-12-18)",
+   "BNP Paribas: 결과·새 가이던스를 사전 공시하지 않은 것이 놀랍다(9M26 콜)"
+  ]
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "매출 경로 FY2026→FY2028 연 12.6%로 5년 2배(연 14.9%)에 못 미친다. 반대 근거: 잔고 €18B·파이프라인 €29B와 중기 가이던스(연 10%대 중반)는 그 이상을 말하지만, 확정 잔고는 €7B뿐이다",
+    "evidence": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   "moat_returns": {
+    "verdict": "pass",
+    "why": "ROIC 약 20%(계산)로 자본비용을 크게 넘고, 유럽에서 드물게 155mm 포탄을 자체 생산하는 규모가 있다. 반대 근거: 표준탄 가격 −20%로 가격 결정력이 사거리 연장탄에만 남았다",
+    "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "재투자율 약 16%·지속 가능 성장 약 3%(계산)이고, 9M 잉여현금 −€777M — 성장이 운전자본과 하청 대출(€700M)을 삼킨다",
+    "evidence": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "창업 가문 2세 CEO가 의장·지배주주를 겸하고(약 85%), 1H에 '가격 압박 없음'이라던 말을 석 달 만에 뒤집으며 사전 공시 없이 가이던스를 내렸다. 반대 근거: Kinetic Group 인수·수직 통합으로 그룹을 키운 실행 기록은 있다",
+    "evidence": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/"
+   },
+   "change": {
+    "verdict": "fail",
+    "why": "11/11 마진·운전자본·레버리지 가이던스를 동시에 물렀다 — 방향은 아래다. 반대 근거: 2년 뒤 EPS가 다음 12개월보다 +28%(합성 추정)라 숫자 경로는 위를 가리킨다",
+    "evidence": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70"
+   },
+   "mispricing": {
+    "verdict": "pass",
+    "why": "Fwd 1Y P/E 약 7.8배로 동종 중앙(약 32배)의 4분의 1이다 — 표준탄 가격·현금 전환·지배구조 위험을 감안해도 할인 폭이 크다. 반대 근거: 상장 1년이 안 됐고 애널리스트 추정 집계를 확인하지 못해 '시장이 간과했다'고는 쓸 수 없다",
+    "evidence": "knowledge/models/companies/cz-csg/datapack.json(multiples_now·peers)"
+   }
+  },
+  "dissent": {
+   "view": "people",
+   "why": "지배주주가 의장·CEO를 겸하고 가이던스 소통이 신뢰를 잃었다 — 배수 할인이 숫자보다 사람에서 온다"
+  },
+  "hold": {
+   "kpis": [
+    "4Q26 순운전자본 매출 35% 미만·보고 순차입 2배 미만",
+    "FY2027 영업 EBIT 마진 가이던스 22% 이상",
+    "Walsrode·Gnaschwitz 자체 추진제·폭약 가동(2027년 말)"
+   ],
+   "rule": "현금 전환과 수직 통합 일정이 지켜지면 할인이 줄어든다 — 매매·비중 지시가 아니다"
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "이익이 현금이 되는가",
+    "claim": "9M26 영업 EBIT €1,102M인데 잉여현금은 −€777M이다 — 순운전자본이 매출의 42%(€2,949M)",
+    "evidence": "회사는 4Q에 운전자본이 풀린다고 했고 연말 35% 미만을 가이던스로 냈다",
+    "variant": "시장은 '현금이 안 들어오는 성장'으로 본다. 제 판단은 4Q 인도(€2.7B)가 나오면 운전자본 일부가 풀리지만 20% 복귀는 2028년 수직 통합 뒤라는 것이다",
+    "proof": "FY2026 순운전자본 비율·보고 순차입/EBITDA",
+    "source": "CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70",
+    "kvd": "현금흐름·자본",
+    "kpi": "연말 순운전자본 ÷ 매출",
+    "threshold": "35% 미만(넘으면 훼손)",
+    "by": "FY2026 실적(2027-03 예상)"
+   },
+   {
+    "title": "표준탄 가격 하락이 언제 끝나나",
+    "claim": "3Q 표준탄 가격이 약 20% 빠졌고 재고는 2027년까지 판다",
+    "evidence": "3Q 영업 EBIT 마진 21.0%(전년 23.5%), FY26 가이던스 약 21%",
+    "variant": "회사는 일시적이라고 하지만 같은 말을 1H에 '가격 압박 없음'으로 했다. 2027년 가이던스 마진이 22% 아래면 중기 26~28%는 멀어진다",
+    "proof": "FY2027 마진 가이던스",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+    "kvd": "이익률",
+    "kpi": "FY2027 영업 EBIT 마진 가이던스",
+    "threshold": "22% 이상(미만이면 훼손)",
+    "by": "FY2026 실적(2027-03 예상)"
+   },
+   {
+    "title": "Fwd P/E 7.8배 할인이 줄어드는 조건",
+    "claim": "동종 중앙 약 32배 대비 4분의 1 — 지수 편출(12/21) 매도까지 겹쳤다",
+    "evidence": "12/17 €8.03, 장중 신저가 €7.53(12/18)",
+    "variant": "할인은 숫자보다 지배구조·소통 신뢰에서 온다. 배당 개시(FY2026분)나 유통 주식 확대가 재평가 계기다",
+    "proof": "배당 정책 유지 여부·대주주 지분 변화",
+    "source": "CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/",
+    "kvd": "배수 재평가",
+    "kpi": "Fwd 1Y P/E",
+    "threshold": "10배 이상 회복(지금 7.8배)",
+    "by": "2027-06"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-03-26",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "FY2025 실적",
+    "reaction": "3/25 €28.72 → 3/27 €23.39(−18.6%)"
+   },
+   {
+    "date": "2026-05-20",
+    "status": "완료",
+    "kind": "생성",
+    "event": "1Q26 실적(마진 24.1%)",
+    "reaction": "5/19 €17.20 → 5/20 €18.70(+8.7%)"
+   },
+   {
+    "date": "2026-11-11",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "9M26 마진 가이던스 하향",
+    "reaction": "11/10 €13.44 → 11/11 €10.54(−21.6%)"
+   },
+   {
+    "date": "2026-12-02",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "STOXX Europe 600 편출 발표",
+    "reaction": "12/1 €9.02 → 12/17 €8.03(−11.0%)"
+   },
+   {
+    "date": "2026-12-21",
+    "status": "예정",
+    "kind": "확인",
+    "event": "STOXX 600 편출 시행",
+    "check": "지수 추종 매도 소화",
+    "then": "편출 뒤 거래량이 평소로 돌아오면 수급 압력 해소"
+   },
+   {
+    "date": "2027-03(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY2026 실적·2027 가이던스·배당 결정",
+    "check": "순운전자본 35% 미만, 2027 마진 22% 이상, 배당 유지",
+    "then": "충족이면 기본, 미달이면 약세"
+   },
+   {
+    "date": "2027-12",
+    "status": "예정",
+    "kind": "확인",
+    "event": "자체 추진제·폭약 생산(Walsrode·Gnaschwitz)",
+    "check": "가동 공시",
+    "then": "중기 마진 26~28% 경로"
+   }
+  ],
+  "trade": {
+   "watch": "€7.5~8.0(신저가 구간)과 11/11 급락 전 €13.4 사이",
+   "confirm": "4Q 운전자본 해소·2027 마진 가이던스 22% 이상",
+   "invalid": "운전자본 35% 초과·2027 마진 가이던스 21% 이하",
+   "trim": "근거 없음 — 목표주가는 규칙 계산값",
+   "style": "가격·조건 틀이며 매매·비중 지시가 아니다"
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "Fwd P/E 7.8배는 잔고 €18B·ROIC 20% 회사에 터무니없이 낮다 — 동종 절반만 받아도 두 배",
+    "evidence": [
+     "Fwd 1Y P/E 7.8배 vs 동종 중앙 약 32배",
+     "잔고 €18B(+24% 연초 대비)"
+    ],
+    "falsifier": "FY2027 마진 가이던스 21% 이하"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "표준탄 재고 정리는 일회성이고 사거리 연장탄 마진 30%가 2027년부터 보인다",
+    "evidence": [
+     "3Q 자체 생산 100% 사거리 연장탄",
+     "사거리 연장탄 가격 안정(CFO)"
+    ],
+    "falsifier": "사거리 연장탄 가격도 하락"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "싸지만 현금이 안 들어온다 — 4Q 운전자본을 봐야 한다",
+    "evidence": [
+     "9M 잉여현금 −€777M",
+     "순운전자본 42%"
+    ],
+    "falsifier": "연말 순운전자본 30% 미만"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "가이던스 신뢰가 깨졌고 지배주주 85%라 할인은 구조적이다",
+    "evidence": [
+     "1H '가격 압박 없음' → 9M 마진 하향",
+     "기관 보유 5.4%"
+    ],
+    "falsifier": "배당 개시·유통 주식 확대"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "탄약 사이클이 꺾였다 — 표준탄 가격 하락이 사거리 연장탄으로 번지고 우크라이나 휴전이면 수요가 준다",
+    "evidence": [
+     "표준탄 수요 비중 40~50% → 30% 이하(CFO)",
+     "우크라이나 매출 17%"
+    ],
+    "falsifier": "2027년 확정 잔고 증가"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "동종 배수의 4분의 1이다"
+     },
+     {
+      "seat": "Buy",
+      "text": "사거리 연장탄 마진이 30%다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "현금 전환을 먼저 봐야 한다"
+     },
+     {
+      "seat": "Sell",
+      "text": "가이던스 신뢰가 깨졌다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "탄약 가격 사이클이 꺾였다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "확정 잔고는 €7B뿐이고 나머지는 기본계약·소프트다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "기본계약도 3Q에 €1B 청구로 바뀌고 있다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Buy",
+      "text": "자체 추진제는 2027년 말이라 그 전까지 하청 병목이 남는다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "CFO는 사거리 연장탄 가격이 안정적이거나 소폭 오른다고 했다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "1H에도 가격 압박이 없다고 했다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "하청 대출 €700M은 2027-09에 돌아온다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "할인이 너무 깊다"
+     },
+     {
+      "seat": "Buy",
+      "text": "2027년 마진 가이던스가 가른다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "4Q 운전자본이 먼저다"
+     },
+     {
+      "seat": "Sell",
+      "text": "지배구조 할인은 사라지지 않는다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "가격 사이클 위험이 크다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Buy",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Sell"
+   },
+   "reason": "살아남은 논거는 둘이다 — 배수 할인은 실제로 깊다는 것과, 그 할인이 현금 전환·가이던스 신뢰가 돌아와야 줄어든다는 것. 4Q 순운전자본과 2027 마진 가이던스가 가른다",
+   "dissent": "Sell 자리: 지배주주 85%와 깨진 소통은 숫자가 좋아져도 배수를 묶는다"
+  }
+ },
+ "ladder": {
+  "exit": {
+   "pe": 14.0,
+   "net_margin": 0.12,
+   "opm": 0.22,
+   "basis": "출구 P/E 14배는 동종 중앙(약 32배)의 절반 아래 — 지배구조·유동성 할인이 남는다고 본다. 영업 EBIT 마진 22%(FY26 21%와 중기 26~28% 사이), 순이익률 12%(이자·세금·비지배 지분 뒤, FY27 추정 €1.12B ÷ €8.4B ≈ 13%보다 보수적)"
+  },
+  "base": {
+   "eps": 0.9,
+   "opm": 0.232,
+   "basis": "TTM 순이익 약 €0.90B(공개 시세 개요, 지배 기준 근사) ÷ 10억 주. 영업 EBIT TTM €1.63B ÷ 매출 €7.017B"
+  },
+  "refs": [
+   {
+    "label": "FY26 EPS 추정(€)",
+    "value": 0.89
+   },
+   {
+    "label": "FY27 EPS 추정(€)",
+    "value": 1.12
+   },
+   {
+    "label": "FY28 EPS 추정(€)",
+    "value": 1.42
+   }
+  ],
+  "steps": {
+   "2": {
+    "verdict": "조건부",
+    "path": "시가총액 약 €16B — 출구 P/E 14배면 순이익 약 €1.15B, 매출 약 €9.6B(2028년 합성 추정 수준)",
+    "outlook": "운전자본이 풀리고 2027 마진이 22% 이상이면 2028년에 닿는 경로다 — 할인 축소(P/E 7.8→14배)가 핵심"
+   },
+   "3": {
+    "verdict": "조건부",
+    "path": "시가총액 약 €24B — 순이익 약 €1.7B, 매출 약 €14B",
+    "outlook": "중기 가이던스(연 10%대 중반·마진 26~28%)가 2030년까지 그대로 이뤄져야 한다 — 공모가 €25 수준 복귀"
+   },
+   "5": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 €40B — Rheinmetall보다 크다",
+    "outlook": "탄약 사이클 정점에서도 공개 근거가 없다"
+   },
+   "10": {
+    "verdict": "닫힘",
+    "path": "시가총액 약 €80B",
+    "outlook": "10배는 희귀 사건이고 이 회사엔 공개 근거가 없다"
+   }
+  },
+  "summary": "시가총액 약 €8.0B($8.7B)라 사다리는 2·3·5·10배다. 2배는 할인 축소와 2028년 매출 €9.6B가 함께면 열리고, 3배는 공모가 수준 복귀라 중기 가이던스 전부가 필요하다"
+ },
+ "unknown_hunt": [
+  {
+   "item": "애널리스트 의견 분포·목표가·추정 집계",
+   "tried": [
+    "Fiscal.ai 애널리스트 의견(빈 값)",
+    "Easyconomics 공개 시세 개요(0명)",
+    "노션 IB Report 검색(0건)",
+    "웹 검색 — 11/11 하향 보도 2건만"
+   ],
+   "found": "없음 — JPMorgan €12·Jefferies €25 등 보도된 개별 의견만"
+  },
+  {
+   "item": "부문별 영업이익(M/L Ammo·ADE)",
+   "tried": [
+    "9M26 트레이딩 스테이트먼트",
+    "9M26 콜 전문",
+    "1H26 콜 요약"
+   ],
+   "found": "없음 — 방산 시스템 합계 27.9%·육상 약 15.5%·Ammo+ 8.1%만"
+  },
+  {
+   "item": "국가별 고객 몫",
+   "tried": [
+    "9M26 콜",
+    "FY2025 실적 발표",
+    "회사 개요"
+   ],
+   "found": "없음 — 우크라이나 17%만"
+  },
+  {
+   "item": "추진제·폭약 하청사 이름",
+   "tried": [
+    "9M26 콜(비공개 합의라고 답변)",
+    "9M26 트레이딩 스테이트먼트",
+    "업계 보도 검색"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "공장별 캐파·가동률",
+   "tried": [
+    "9M26 콜",
+    "1Q26 콜 요약",
+    "회사 개요"
+   ],
+   "found": "없음 — 그룹 자체 포탄 85만 발·110만 발 목표만"
+  },
+  {
+   "item": "자기자본(9/30)",
+   "tried": [
+    "9M26 트레이딩 스테이트먼트(자기자본 미기재)",
+    "Fiscal.ai 재무(없음)",
+    "공개 시세 개요(부채비율로 역산)"
+   ],
+   "found": "근사값만 — €3.35B(역산)"
+  },
+  {
+   "item": "희석 증권 수량",
+   "tried": [
+    "IPO 자료 요약 보도",
+    "공개 시세 개요",
+    "9M26 트레이딩 스테이트먼트"
+   ],
+   "found": "없음 — 첫 연차보고서(FY2026) 전"
+  },
+  {
+   "item": "리스 할인율",
+   "tried": [
+    "9M26 트레이딩 스테이트먼트",
+    "FY2025 실적 발표 요약",
+    "Fiscal.ai"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "주식보상 비용",
+   "tried": [
+    "9M26 트레이딩 스테이트먼트",
+    "FY2025 실적 발표 요약",
+    "공개 시세 개요"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "리드타임(주문→인도)",
+   "tried": [
+    "9M26 콜",
+    "1H26 콜 요약",
+    "업계 보도"
+   ],
+   "found": "없음 — '사거리 연장탄 리드타임이 길다'는 정성 설명만"
+  },
+  {
+   "item": "FY2026 실적 발표일",
+   "tried": [
+    "회사 IR 일정 검색",
+    "Euronext 공시 목록",
+    "Alpha Vantage 일정(없음)"
+   ],
+   "found": "없음 — 작년 FY25는 3/26 발표"
+  },
+  {
+   "item": "5/4 장중 급락(€13.62) 원인",
+   "tried": [
+    "프라하 거래소 보도 검색",
+    "Euronext 회사 공시 목록",
+    "레이더 수집함"
+   ],
+   "found": "없음 — 원인 미확인"
+  },
+  {
+   "item": "Kinetic Group 인수 시너지 규모",
+   "tried": [
+    "9M26 콜",
+    "1Q26 콜 요약",
+    "FY2025 실적 발표 요약"
+   ],
+   "found": "없음 — 회사 비공개, 추정으로만"
+  },
+  {
+   "item": "MDA Space 지분 취득가",
+   "tried": [
+    "9M26 콜",
+    "9M26 트레이딩 스테이트먼트",
+    "웹 검색"
+   ],
+   "found": "없음 — 합작·전략 지분 합계 €731M 안"
+  },
+  {
+   "item": "경영진 정계 연결·CFO 이력",
+   "tried": [
+    "9M26 콜",
+    "회사 개요",
+    "언론 검색"
+   ],
+   "found": "없음"
+  },
+  {
+   "item": "2배 경로 근거",
+   "tried": [
+    "중기 가이던스",
+    "합성 추정 FY2028",
+    "동종 배수"
+   ],
+   "found": "조건부 — 할인 축소 전제"
+  }
+ ]
+}

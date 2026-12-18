@@ -1,0 +1,112 @@
+auto: true
+id: cz-csg
+name: CSG N.V. (Czechoslovak Group)
+ticker: CSG
+unit: BEUR
+unit_usd: 1086290000.0
+industry: aerospace_defense
+region_mix:
+  EU: 0.8
+  US: 0.15
+  other: 0.05
+tax: 0.23
+horizon: 10
+as_of: '2026-12-18'
+market:
+  date: '2026-12-18'
+  price: 8.034
+  shares: 1.0
+  net_debt: 4.32
+  source: 가격 = TradingView EURONEXT:CSG 2026-12-17 종가 €8.034(12/18 장중 €7.55, −6.0%).
+    주식 수 1,000,000,000주(공개 시세 개요 shares_outstanding — 시총 ÷ 가격과 일치). 총차입 €5,508M(2026-09-30),
+    보고 현금 €1,188M = 총차입 − 보고 순차입 €4,320M(계산). 회사 '조정 현금' €2,619M에는 합작·전략 지분 €731M과
+    하청 단기 금융 €700M이 더해져 있다 — 이 둘은 동인 nonop로 따로 더한다(9M26 트레이딩 스테이트먼트)
+rev0: 7.5
+ic0: 6.24
+scenarios:
+  base:
+    prob: 0.3
+    growth:
+      start: 0.12
+      end: 0.03
+      decay: 0.9
+    margin:
+      m0: 0.21
+      target: 0.245
+      year_target: 3
+      lr: 0.195
+      lam: 0.35
+      anchors:
+      - 0.225
+      - 0.245
+    s2c: 1.125
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.2
+      end: 0.034999999999999996
+      decay: 0.9
+    margin:
+      m0: 0.21
+      target: 0.265
+      year_target: 3
+      lr: 0.195
+      lam: 0.25
+      anchors:
+      - 0.225
+      - 0.245
+    s2c: 1.294
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.04
+      end: 0.024999999999999998
+      decay: 0.8
+    margin:
+      m0: 0.21
+      target: 0.225
+      year_target: 3
+      lr: 0.195
+      lam: 0.5
+      anchors:
+      - 0.225
+      - 0.245
+    s2c: 0.956
+mc:
+  sigma_growth: 0.04
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 회사 가이던스 중간값 [7.4, 7.6] (CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70)
+  growth: 컨센서스 1년차 12.0%, 2년차 13.1%
+  margin: 1~2년차 컨센서스 22.5%, 24.5% 고정 → 목표 24%(3년차) → 장기 수렴 20%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.125
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 4.0%~20.0%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.3, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +8.0% 아래·강세 +16.0% 위 확률. 내부 관점(컨센서스 +12.0%, σ 8.0%: 추정 범위 없음 — 5% + 0.25
+    × |성장률|) 70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  shares: '완전 희석 = 기본 1.0(2026-12-18) + 옵션·RSU·워런트·전환 0.0000 — IPO(2026-01) 때 주식 1,000,000,000주
+    — 장기 성과 보상·전환 증권 수량은 연차보고서 '
+  nonop_minority: 비영업 자산 €1.431B = 합작·전략 지분(MDA Space 등) €731M + 하청 단기 금융 €700M(2027-09
+    회수 예정, 9M26 트레이딩 스테이트먼트) — 장부가. 비지배 지분 €1.2B = FY26 비지배 손익 가이던스 €150M × 8배(지금
+    그룹 Fwd P/E 근사, 추정) — 그룹 EBIT 전체로 DCF를 하므로 소수주주 몫을 뺀다
+notes:
+- 자동 생성(build_drivers) 2026-12-18 — 데이터 묶음 2026-12-18
+- '어닝콜 위험: 표준 사거리 탄약 가격 하락이 2027년까지 재고 소진과 겹친다'
+- '어닝콜 위험: 사거리 연장탄 부품(추진제·폭약) 하청 공급 부족 — 인도 지연'
+- '어닝콜 위험: 순운전자본 매출 42%·9M 잉여현금 −€777M'
+evidence:
+- CSG 9M 2026 트레이딩 스테이트먼트(2026-11-11) https://mfn.se/all/a/csg/csg-9m-2026-trading-statement-da551d70
+- CSG 9M 2026 실적 콜 전문(2026-11-11) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/
+- CSG 1H 2026 실적 콜 요약(2026-08-07) https://www.tradingview.com/symbols/EURONEXT-CSG/documents/
+- CSG 1Q 2026 트레이딩 스테이트먼트(2026-05-20) https://live.euronext.com/en/products/equities/company-news/2026-05-20-csg-q1-2026-trading-statement-strong-start-year-q1-fy
+- CSG FY2025 실적 발표(2026-03-26) https://csg.com/en/news/csg-full-year-2025-results-statement
+- 공개 시세 개요(yfinance, 2026-12-18) https://csg.com
+- 프라하 증권거래소 보도 — CSG STOXX Europe 600 편출(12/21 시행) https://www.pse.cz/en/news/csg-shares-on-amsterdam-bourse-continue-to-fall-hit-record-low
+- Expats.cz — 마진 전망 하향 뒤 주가 20% 넘게 급락(2026-11-11) https://www.expats.cz/czech-news/article/csg-shares-plunge-more-than-20-percent-as-czech-arms-giant-cuts-margin-outlook
+- CSG·에스토니아 폭약 공장 건설 보도(2026-12-10, 레이더 수집) https://csg.com/en/news
+- TradingView EURONEXT:CSG 일봉(2026-12-18 조회) https://www.tradingview.com/symbols/EURONEXT-CSG/
+- CSG 회사 개요(Fiscal.ai 회사 설명) https://fiscal.ai/company/ENXTAM-CSG
+nonop: 1.431
+minority: 1.2
