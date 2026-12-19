@@ -1,0 +1,302 @@
+[
+ {
+  "region": "EU",
+  "rank": 1,
+  "pct_change": 61.1,
+  "name_en": "IQM Quantum Computers Oyj Class A",
+  "ticker": "IQMX",
+  "exchange": "OMXHEX",
+  "currency": "EUR",
+  "avg_turnover_usd_m": 10.3
+ },
+ {
+  "region": "EU",
+  "rank": 2,
+  "pct_change": 20.0,
+  "name_en": "OVH Groupe S.A.",
+  "ticker": "OVH",
+  "exchange": "EURONEXT",
+  "currency": "EUR",
+  "avg_turnover_usd_m": 3.7
+ },
+ {
+  "region": "EU",
+  "rank": 3,
+  "pct_change": 18.9,
+  "name_en": "Hunter Group ASA",
+  "ticker": "HUNT",
+  "exchange": "OSL",
+  "currency": "NOK",
+  "avg_turnover_usd_m": 13.1
+ },
+ {
+  "region": "EU",
+  "rank": 4,
+  "pct_change": 18.4,
+  "name_en": "Raspberry PI Holdings plc",
+  "ticker": "RPI",
+  "exchange": "LSE",
+  "currency": "GBX",
+  "avg_turnover_usd_m": 3.3
+ },
+ {
+  "region": "EU",
+  "rank": 5,
+  "pct_change": 18.2,
+  "name_en": "Renishaw plc",
+  "ticker": "RSW",
+  "exchange": "LSE",
+  "currency": "GBX",
+  "avg_turnover_usd_m": 7.4
+ },
+ {
+  "region": "EU",
+  "rank": 6,
+  "pct_change": 16.4,
+  "name_en": "Yubico AB",
+  "ticker": "YUBICO",
+  "exchange": "OMXSTO",
+  "currency": "SEK",
+  "avg_turnover_usd_m": 19.0
+ },
+ {
+  "region": "EU",
+  "rank": 7,
+  "pct_change": 15.0,
+  "name_en": "ams-OSRAM AG",
+  "ticker": "AMS",
+  "exchange": "SIX",
+  "currency": "CHF",
+  "avg_turnover_usd_m": 19.9
+ },
+ {
+  "region": "EU",
+  "rank": 8,
+  "pct_change": 13.9,
+  "name_en": "SINGULUS TECHNOLOGIES AG",
+  "ticker": "SNG",
+  "exchange": "XETR",
+  "currency": "EUR",
+  "avg_turnover_usd_m": 11.7
+ },
+ {
+  "region": "EU",
+  "rank": 9,
+  "pct_change": 13.8,
+  "name_en": "Computacenter Plc",
+  "ticker": "CCC",
+  "exchange": "LSE",
+  "currency": "GBX",
+  "avg_turnover_usd_m": 16.4
+ },
+ {
+  "region": "EU",
+  "rank": 10,
+  "pct_change": 13.7,
+  "name_en": "STMicroelectronics NV",
+  "ticker": "STMPA",
+  "exchange": "EURONEXT",
+  "currency": "EUR",
+  "avg_turnover_usd_m": 125.4
+ },
+ {
+  "region": "JP",
+  "rank": 1,
+  "pct_change": 27.5,
+  "name_en": "SoftBank Group Corp.",
+  "ticker": "9984",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 2469.4
+ },
+ {
+  "region": "JP",
+  "rank": 2,
+  "pct_change": 26.8,
+  "name_en": "Harmonic Drive Systems Inc.",
+  "ticker": "6324",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 85.6
+ },
+ {
+  "region": "JP",
+  "rank": 3,
+  "pct_change": 18.5,
+  "name_en": "MinebeaMitsumi Inc.",
+  "ticker": "6479",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 117.6
+ },
+ {
+  "region": "JP",
+  "rank": 4,
+  "pct_change": 18.2,
+  "name_en": "Tokyo Electric Power Company Holdings, Incorporated",
+  "ticker": "9501",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 100.6
+ },
+ {
+  "region": "JP",
+  "rank": 5,
+  "pct_change": 15.6,
+  "name_en": "Resonac Holdings Corporation",
+  "ticker": "4004",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 427.3
+ },
+ {
+  "region": "JP",
+  "rank": 6,
+  "pct_change": 14.8,
+  "name_en": "Advantest Corp.",
+  "ticker": "6857",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 4461.8
+ },
+ {
+  "region": "JP",
+  "rank": 7,
+  "pct_change": 14.1,
+  "name_en": "Kokusai Electric Corporation",
+  "ticker": "6525",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 404.4
+ },
+ {
+  "region": "JP",
+  "rank": 8,
+  "pct_change": 13.9,
+  "name_en": "Tokyo Seimitsu Co., Ltd",
+  "ticker": "7729",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 48.6
+ },
+ {
+  "region": "JP",
+  "rank": 9,
+  "pct_change": 13.0,
+  "name_en": "SUMCO Corporation",
+  "ticker": "3436",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 206.4
+ },
+ {
+  "region": "JP",
+  "rank": 10,
+  "pct_change": 12.9,
+  "name_en": "CKD Corporation",
+  "ticker": "6407",
+  "exchange": "TSE",
+  "currency": "JPY",
+  "avg_turnover_usd_m": 34.9
+ },
+ {
+  "region": "KR",
+  "rank": 1,
+  "pct_change": 60.0,
+  "name_en": "Lablup, Inc.",
+  "ticker": "0147B0",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 18.3
+ },
+ {
+  "region": "KR",
+  "rank": 2,
+  "pct_change": 51.2,
+  "name_en": "AhnLab, Inc.",
+  "ticker": "053800",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 200.5
+ },
+ {
+  "region": "KR",
+  "rank": 3,
+  "pct_change": 48.3,
+  "name_en": "coocon Corporation",
+  "ticker": "294570",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 6.3
+ },
+ {
+  "region": "KR",
+  "rank": 4,
+  "pct_change": 47.1,
+  "name_en": "WINS Technet Co. Ltd",
+  "ticker": "136540",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 19.4
+ },
+ {
+  "region": "KR",
+  "rank": 5,
+  "pct_change": 40.9,
+  "name_en": "YEST Co.,Ltd.",
+  "ticker": "122640",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 9.6
+ },
+ {
+  "region": "KR",
+  "rank": 6,
+  "pct_change": 37.8,
+  "name_en": "Chin Yang Chemical Corp.",
+  "ticker": "051630",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 5.3
+ },
+ {
+  "region": "KR",
+  "rank": 7,
+  "pct_change": 36.6,
+  "name_en": "SemiFive Inc.",
+  "ticker": "490470",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 16.1
+ },
+ {
+  "region": "KR",
+  "rank": 8,
+  "pct_change": 36.2,
+  "name_en": "KBI Dong Yang Steel Pipe",
+  "ticker": "008970",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 5.2
+ },
+ {
+  "region": "KR",
+  "rank": 9,
+  "pct_change": 35.8,
+  "name_en": "KONA I CO., LTD.",
+  "ticker": "052400",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 11.5
+ },
+ {
+  "region": "KR",
+  "rank": 10,
+  "pct_change": 32.8,
+  "name_en": "Rznomics Inc.",
+  "ticker": "476830",
+  "exchange": "KRX",
+  "currency": "KRW",
+  "avg_turnover_usd_m": 12.2
+ }
+]

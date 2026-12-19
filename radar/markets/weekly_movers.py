@@ -154,6 +154,72 @@ def put(src, wid=None, merge=False):
     return path, len(rows)
 
 
+# ---- TradingView 한 번 호출로 지역 상위 뽑기(2026-12-19 마스터 지시 "Weekly Report에서 유럽&영국과 일본, 한국 주식종목의 주간상승률 상위순도 표기하라")
+# 49~51주차 3주 연속 미수록. TradingView 스크리너는 이제 시가총액(market_cap_basic)을 주지 않고 거르지도 않는다("cannot be offered") — 시총 하한 대신
+# 30일 평균 거래대금(average_volume_30d_calc × close, 달러 환산) 하한과 주가 하한으로 동전주·초소형주를 거른다(대리 지표, 보고서 각주에 밝힌다).
+# 유럽은 market "global" + exchange 목록으로 한 번에(나라별 10번 대신). 일본·한국은 market japan·korea 한 번씩. 각 limit 100~150, sort change|1W.
+TV_EXCLUDE = re.compile(r"Special Purpose|SPAC|Acquisition Co|\bPref|Preferred|우선주|Trust\b|Investment Trust|\bETF\b|\bETN\b|Fund\b", re.I)
+
+
+JP_SIZE_KEEP = {"1", "2", "4"}   # TOPIX Core30·Large70·Mid400 ≈ 시총 상위 500(하한 약 2천억 엔) — 일본은 공식 규모 구분으로 시총을 대신한다
+
+
+def jp_sizes():
+    """{종목코드: 규모코드} — JPX 上場銘柄一覧(data_j.xlsx, robots 허용, scripts/discovery/universe.py와 같은 원천). 7일 캐시"""
+    st = common.load_state("jpx_size")
+    if st.get("at") and (common.now_kst() - __import__("datetime").datetime.fromisoformat(st["at"])).days < 7:
+        return st.get("size") or {}
+    sys.path.insert(0, str(common.ROOT / "scripts" / "discovery"))
+    import universe
+    rows = list(universe._xlsx_rows(common.http_get(universe.JPX, timeout=60)))
+    size = {str(r.get("B") or "").strip(): str(r.get("I") or "").strip() for r in rows[1:] if r.get("B")}
+    common.save_state("jpx_size", {"at": common.iso(common.now_kst()), "size": size})
+    return size
+
+
+def tv_filter(rows, region, cfg=None, sizes=None):
+    """TradingView 스크리너 행(description·close·change|1W·currency·average_volume_30d_calc·symbol) → 거른 상위 count개"""
+    cfg = cfg or common.load_yaml(CONFIG) or {}
+    tv = cfg.get("tradingview") or {}
+    fx = cfg.get("fx_fallback_per_usd") or {}
+    floor = (tv.get("min_turnover_usd") or {}).get(region, 5_000_000)
+    pmin = tv.get("min_price") or {}
+    count = next((r.get("count", 10) for r in cfg.get("regions") or [] if r.get("key") == region), 10)
+    out = []
+    for r in sorted(rows, key=lambda r: -(r.get("change|1W") or -1e9)):
+        cur, px, vol = r.get("currency") or "USD", r.get("close"), r.get("average_volume_30d_calc")
+        if px is None or vol is None or not fx.get(cur) or TV_EXCLUDE.search(str(r.get("description") or "")):
+            continue
+        if px < float(pmin.get(cur, 0)):
+            continue
+        usd = px * vol / float(fx[cur])
+        if usd < floor:
+            continue
+        sym = str(r.get("symbol") or "")
+        if region == "JP":
+            sizes = sizes if sizes is not None else jp_sizes()
+            if sizes.get(sym.split(":")[-1]) not in JP_SIZE_KEEP:
+                continue
+        out.append({"region": region, "rank": len(out) + 1, "pct_change": round(float(r["change|1W"]), 1), "name_en": r.get("description"),
+                    "ticker": sym.split(":")[-1], "exchange": sym.split(":")[0], "currency": cur, "avg_turnover_usd_m": round(usd / 1e6, 1)})
+        if len(out) >= count:
+            break
+    return out
+
+
+def tv_pending(files_regions, wid=None):
+    """[(TradingView 응답 JSON 파일, 지역)] → knowledge/models/weekly_movers/<주차>_tv_pending.json(이름·업종은 Weekly 모델이 붙인다)"""
+    rows = []
+    for f, region in files_regions:
+        d = json.loads(Path(f).read_text(encoding="utf-8"))
+        d = d.get("data", d)
+        rows += tv_filter(d.get("rows") or [], region)
+    path = OUT_DIR / f"{wid or week_id()}_tv_pending.json"
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
+    return path, len(rows)
+
+
 def run():  # run_hourly 진입점 — provider가 eodhd일 때만 스스로 수집한다
     return collect() if (common.load_yaml(CONFIG) or {}).get("provider") == "eodhd" else (0, 0)
 
@@ -169,6 +235,10 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     if "--exchanges" in sys.argv:
         list_exchanges()
+    elif "--tv-pending" in sys.argv:   # --tv-pending <주차> <응답.json>=EU <응답.json>=JP ...
+        i = sys.argv.index("--tv-pending")
+        pairs = [tuple(a.rsplit("=", 1)) for a in sys.argv[i + 2:] if "=" in a]
+        print(tv_pending(pairs, sys.argv[i + 1]))
     elif "--put" in sys.argv:
         i = sys.argv.index("--put")
         wid = sys.argv[i + 2] if len(sys.argv) > i + 2 and not sys.argv[i + 2].startswith("--") else None

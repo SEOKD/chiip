@@ -17,6 +17,11 @@ day_start_hour: 6
 # 시간대 독점(2026-11-21 마스터 지시 "이번 주 Weekly에 유럽·일본·한국·대만·홍콩 주간 상승률 순위가 빠졌다") — 그 시간에는 only 작업(예약 작업 이름 앞부분)만 부른다.
 # 47주차: 토 07:00~07:15 Pulse Weekend 5건·Industry 5건이 먼저 쓰고 Weekly는 1건째에 계정 한도(11건)로 막혔다. 사람 세션은 막지 않는다. weekdays: 월=0 … 토=5·일=6
 holds:
+  # 금요일 하루를 비운다(2026-12-19 마스터 지시 "Weekly Report에서 유럽&영국과 일본, 한국 주식종목의 주간상승률 상위순도 표기하라"):
+  # 49~51주차 3주 연속 Europe·Japan·Korea 미수록 — 금요일 09·18·23시 작업이 21건을 써서 계정 한도(약 11건/24시간, 직전 24시간 누적으로 보임)가 차
+  # 토요일 06~07시 Weekly 첫 호출부터 한도였다. 금 06:00~토 06:00 예약 작업은 TradingView 대신 대체 경로(market_data·Easyconomics)를 쓴다. 사람 세션은 막지 않는다.
+  - {weekdays: [4], from: "06:00", until: "24:00", only: [chiip-weekly]}
+  - {weekdays: [5], from: "00:00", until: "06:00", only: [chiip-weekly]}
   - {weekdays: [5], from: "06:00", until: "10:30", only: [chiip-weekly]}
   - {weekdays: [6], from: "06:00", until: "06:40", only: [chiip-weekly]}   # 일요일 보충 회차 chiip-weekly-fill(docs/tasks/chiip-weekly-fill.md) — 마스터가 앱에서 직접 등록(2026-11-21)
 # 공용 응답 캐시(2026-11-22 마스터 지시 "TradingView 호출을 효율적으로") — 같은 도구·같은 인자는 이 분 안에 다시 부르지 않고 radar/state/tv_cache/ 파일을 읽는다.
