@@ -1,0 +1,111 @@
+auto: true
+id: us-npki
+name: NPK International
+ticker: NPKI
+unit: B$
+unit_usd: 1000000000.0
+industry: industrial_distribution
+region_mix:
+  US: 0.85
+  EU: 0.15
+tax: 0.21
+horizon: 10
+as_of: '2026-12-19'
+market:
+  date: '2026-12-19'
+  price: 8.74
+  shares: 0.084873
+  net_debt: 0.031844
+  source: 가격 = 2026-12-18 종가(TradingView). 주식 수 = 3Q26 10-Q 표지 83,923,121주(2026-10-28).
+    현금 $4.23M·차입 $36.1M(리볼버 $15.9M + 금융리스 $10.4M + 운영리스 $9.8M, 9/30) https://www.sec.gov/Archives/edgar/data/71829/000007182926000059/nr-20260930.htm
+rev0: 0.3025
+ic0: 0.3979
+scenarios:
+  base:
+    prob: 0.2
+    growth:
+      start: 0.0777
+      end: 0.035
+      decay: 0.9
+    margin:
+      m0: 0.1515
+      target: 0.1855
+      year_target: 3
+      lr: 0.16
+      lam: 0.35
+      anchors:
+      - 0.1855
+      - 0.1855
+    s2c: 0.774
+  bull:
+    prob: 0.4
+    growth:
+      start: 0.1537
+      end: 0.04
+      decay: 0.9
+    margin:
+      m0: 0.1515
+      target: 0.2055
+      year_target: 3
+      lr: 0.16
+      lam: 0.25
+      anchors:
+      - 0.1855
+      - 0.1855
+    s2c: 0.89
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.0017
+      end: 0.030000000000000002
+      decay: 0.8
+    margin:
+      m0: 0.1515
+      target: 0.1655
+      year_target: 3
+      lr: 0.16
+      lam: 0.5
+      anchors:
+      - 0.1855
+      - 0.1855
+    s2c: 0.658
+mc:
+  sigma_growth: 0.038
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.3, 0.305] (3Q26 실적 8-K(2026-10-29): FY2026 매출 $300~305M·조정
+    EBITDA $90~93M·순 CAPEX $70~75M(임대 매트 증설 $40~45M·루이지애나 공장 약 $20M 포함) https://www.sec.gov/Archives/edgar/data/71829/000007182926000056/a2026q38k-erex991.htm)'
+  growth: 컨센서스 1년차 7.8%, 2년차 10.7%
+  margin: 1~2년차 컨센서스 18.6%, 18.6% 고정 → 목표 19%(3년차) → 장기 수렴 16%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.774
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 0.2%~15.4%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.2, ''bull'': 0.4} — 다음 해 매출 성장 분포로 계산
+    — 약세 +4.0% 아래·강세 +11.6% 위 확률. 내부 관점(컨센서스 +7.8%, σ 13.5%: 범위 15.2% ÷ d2(3) × 1.5)
+    70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  shares: 완전 희석 = 기본 0.083923(2026-10-28) + 옵션·RSU·워런트·전환 0.0009 — https://www.sec.gov/Archives/edgar/data/71829/00000718292600
+notes:
+- 자동 생성(build_drivers) 2026-12-19 — 데이터 묶음 2026-12-19
+- '어닝콜 위험: 날씨 — 건조하면 매트 수요가 줄어 텍사스처럼 렌탈이 밀린다'
+- '어닝콜 위험: 유틸리티 고객 집중 — 상위 20곳 74%, 최대 고객 19%'
+- '어닝콜 위험: 제품 판매 변동 — 고객이 장납기 품목(변압기 등)을 먼저 사면 매트 구매를 미룬다'
+evidence:
+- FY2025 10-K(2026-02-27) https://www.sec.gov/Archives/edgar/data/71829/000007182926000009/nr-20251231.htm
+- 3Q26 10-Q(2026-10-30) https://www.sec.gov/Archives/edgar/data/71829/000007182926000059/nr-20260930.htm
+- 3Q26 실적 8-K(2026-10-29) https://www.sec.gov/Archives/edgar/data/71829/000007182926000056/a2026q38k-erex991.htm
+- 3Q26 투자자 자료 8-K(2026-10-30) https://www.sec.gov/Archives/edgar/data/71829/000007182926000061/npkq32026investorpresent.htm
+- 2Q26 실적 8-K(2026-07-29) https://www.sec.gov/Archives/edgar/data/71829/000007182926000039/a2026q28k-erex991.htm
+- 1Q26 실적 8-K(2026-04-30) https://www.sec.gov/Archives/edgar/data/71829/000007182926000026/a2026q18k-erex991.htm
+- 4Q25 실적 8-K(2026-02-25) https://www.sec.gov/Archives/edgar/data/71829/000007182926000004/a2025q48kerexhibit991.htm
+- Grassform 인수 8-K(2025-11-24) https://www.sec.gov/Archives/edgar/data/71829/000007182925000143/nr-20251124.htm
+- 위임장(2026-04-09) https://www.sec.gov/Archives/edgar/data/71829/000007182926000017/nr-20260409.htm
+- 3Q26 어닝콜(2026-10-30) 전문
+- Fiscal.ai 재무·추정·배수(2026-12-19 조회)
+- Easyconomics company_profile(yfinance)
+- Quantral 커뮤니티 신호(2026-12-19)
+- SEC Form 4(people_pack, 12개월)
+- TradingView 일봉
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
+- '보강 적용: D-20261216-01 · R-20261209-01 · R-20261126-01 · X-20261121-01 · R-20261107-01
+  · R-20261103-01 · R-20261031-01 · R-20261030-01'
