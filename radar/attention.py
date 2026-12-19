@@ -27,6 +27,7 @@ OUT = common.ROOT / "knowledge" / "models" / "discovery"
 CSV = OUT / "attention.csv"
 LATEST = OUT / "attention_latest.json"
 INVESTOR_SOURCES = ("news_global", "seeking_alpha", "substack", "research_feeds", "x", "telegram", "reddit_mentions", "wsb_comments", "hn", "lemmy", "bluesky")   # bluesky 2026-12-19(retail_channels, 수만)
+SCALED_SOURCES = ("bluesky",)   # 규모가 커서 원 수 합계·포화 판정에서 빼는 원천(쏠림 백분위에는 들어간다)
 LEVEL_SOURCES = ("wiki_views", "margin_tw")   # 조회 수·잔고는 언급 수와 단위가 달라 쏠림·상한 판정에 넣지 않는다(가속은 본다)
 X_COUNTS = "https://api.x.com/2/tweets/counts/recent"   # 2026-10-29 공식 문서 docs.x.com/x-api/posts/get-count-of-recent-posts
 TG_PAGE = "https://t.me/s/{ch}"
@@ -251,7 +252,7 @@ def collect():
     if src.get("retail"):   # 레딧·X 직접 접속 없이 모으는 리테일 채널(마스터 지시 2026-11-01, radar/retail_channels.py)
         if not cur.done("retail"):
             import retail_channels
-            more, nt, snap = retail_channels.collect(cands, today, srcs["retail"])
+            more, nt, snap = retail_channels.collect(cands, today, srcs["retail"], cur=cur)
             retail_channels.save(snap)
             cur.mark("retail", {"rows": more, "note": f"리테일 {len(more)}행" + (f"({', '.join(nt)})" if nt else "")})
         rows += [tuple(r) for r in cur.get("retail")["rows"]]
@@ -282,12 +283,26 @@ def summarize(all_rows, today):
         acc = [v["accel"] for v in o["by_source"].values() if v["accel"] is not None]
         o["accel"] = sum(acc) / len(acc) if acc else None
     # 쏠림은 투자자 원천으로만 — 현지 언론은 Google News 상한(100건)에 자주 걸리고 투자자 관심과 다르다(2026-10-29 첫 기준선)
+    # 원천마다 규모가 몇 자릿수 다르다(Bluesky 엔비디아 2만 건 vs HN 수십 건) — 원 수 합계(investor)에서는 Bluesky를 빼고,
+    # 쏠림은 원천별 후보 내 백분위의 평균으로 잰다(2026-12-19 마스터 승인 Bluesky 1단계 — 합계가 한 원천 규모에 끌려가지 않게)
     for o in out.values():
-        o["investor"] = sum(v["n"] for s, v in o["by_source"].items() if s in INVESTOR_SOURCES)
-        o["saturated"] = [s for s, v in o["by_source"].items() if v["n"] >= 100 and s not in LEVEL_SOURCES]
-    inv = sorted(o["investor"] for o in out.values())
+        o["investor"] = sum(v["n"] for s, v in o["by_source"].items() if s in INVESTOR_SOURCES and s not in SCALED_SOURCES)
+        o["saturated"] = [s for s, v in o["by_source"].items() if v["n"] >= 100 and s not in LEVEL_SOURCES and s not in SCALED_SOURCES]
+    per = {}
     for o in out.values():
-        o["crowding_pct"] = round(100 * sum(1 for x in inv if x <= o["investor"]) / len(inv)) if inv else None
+        for s, v in o["by_source"].items():
+            if s in INVESTOR_SOURCES:
+                per.setdefault(s, []).append(v["n"])
+    per = {s: sorted(v) for s, v in per.items()}
+    means = {}
+    for cid, o in out.items():
+        ps = [sum(1 for x in per[s] if x <= v["n"]) / len(per[s]) for s, v in o["by_source"].items() if s in per]
+        if ps:
+            means[cid] = sum(ps) / len(ps)
+    mv = sorted(means.values())
+    for cid, o in out.items():
+        m = means.get(cid)
+        o["crowding_pct"] = round(100 * sum(1 for x in mv if x <= m) / len(mv)) if m is not None and mv else None
     return out
 
 

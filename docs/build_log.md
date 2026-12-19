@@ -214,3 +214,4 @@
 - 2026-12-18 Consumer Trends 지표 발표 즉시 대시보드 갱신에 PCE 추가(마스터 지시) — price_release.SERIES PCEPI, consumer_trends.yaml PCE 물가·근원·명목 지출, 발표 메시지 PCE·소매 줄, consumer_dash since 버그, docs/tasks/chiip-consumer-board.md '지표 발표 즉시 갱신' 절. 시험 3건.
 - 2026-12-18 보도자료 즉시 파악 점검(마스터 지시, PANW Clutch Security 인수) — 일일 모델 상한(200)이 매일 새벽에 차 06시 이후 실시간 판정이 멈춰 있었다(P2·P3 판정 건까지 제목 번역 모델 호출 172회). 보낼 등급만 글 작성, 부가 호출 몫 caps.optional_share 0.5, 호출 종류별 집계, 판정 대상 오늘·어제 폴더만(판정 기록 3만 상한 넘침), 알파 대기열 사건 가산에 이벤트 재산정·M&A(프레스만은 절반). PANW 알파 재산정 3.25 유지.
 - 2026-12-19 Bluesky 리테일 관심도 연결(마스터 승인 "Connect, counts only") — retail_channels.bsky_session·bsky_count, attention 투자자 원천에 bluesky. 시험 5건.
+- 2026-12-19 Bluesky 1단계(마스터 승인 "Go with stage 1") — 쏠림은 원천별 백분위 평균(원 수 합계·포화에서 Bluesky 제외), 리테일 집계 종목별 이어 가기(604종목 한 덩어리가 25분 한도에 걸려 12/09부터 관심도 집계 정지), radar/bluesky_view.py(한 줄·급증 수렴), Pulse bluesky_surge, Analysis 커뮤니티 절 통계 줄, 기사 소재 풀 bluesky 참고 칸. 시험 6건.

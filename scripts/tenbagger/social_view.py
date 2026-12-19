@@ -95,6 +95,14 @@ def stat_line(so, r):
     w = _weekly(r.get("ticker"))
     if w:   # Quantral 주간 리테일 순위(2026-11-14, ADR-032)
         parts.append(f"리테일 관심 {w['week']} {w['rank']}위(이야기 게시 {w['posts']}건" + (f", 묶음 테마 {'·'.join(w['themes'])}" if w["themes"] else "") + ")")
+    try:   # Bluesky 7일 글 수·4주 증감(2026-12-19 마스터 승인 — radar/bluesky_view.py, 수만 집계)
+        sys.path.insert(0, str(ROOT / "radar"))
+        import bluesky_view
+        b = bluesky_view.line(r.get("id")) if r.get("id") else None
+        if b:
+            parts.append(b)
+    except Exception:
+        pass
     return "통계: " + (", ".join(parts) if parts else "집계 없음") + "."
 
 
@@ -118,6 +126,7 @@ def section(dp, eid):
     check(so)
     r = latest(eid) or {}
     r.setdefault("ticker", (dp or {}).get("ticker"))
+    r.setdefault("id", eid)
     B = [{"type": "p", "text": stat_line(so, r)}]
     if so.get("summary"):
         B.append({"type": "hl", "text": f"**{so['summary']}**"})

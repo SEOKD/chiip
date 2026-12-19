@@ -1099,6 +1099,11 @@ def run(now=None, peek=False):
         rreq = report_request.status(now)
     except Exception as exc:
         rreq = {"due": False, "error": type(exc).__name__}
+    try:   # Bluesky 관심 급증(2026-12-19 마스터 승인 — radar/bluesky_view.py): 4주 기준선 대비 2배 이상이고 다른 투자자 원천과 수렴한 종목만
+        import bluesky_view
+        bsky = bluesky_view.surges().get("converge") or []
+    except Exception as exc:
+        bsky = [{"error": type(exc).__name__}]
     try:   # 소비 대시보드 즉시 갱신(2026-12-13 마스터 지시 — radar/consumer_dash.py, 공식 통계 새 달)
         import consumer_dash
         cdash = consumer_dash.status(now)
@@ -1144,7 +1149,7 @@ def run(now=None, peek=False):
             "earnings_unsent": _earnings_unsent(),   # 콜 반영 정리 파일을 쓰고 안 보낸 건(2일 안) — 이 회차에 보내고 --done(2026-12-06 세일즈포스 누락)
             "candidates": candidates(sources, watch)[:20],
             "queue": {"alpha": [{"id": x["id"], "name": x.get("name"), "reason": x.get("reason")} for x in q], "busy": busy},
-            "transcripts": tw, "consumer_dash": cdash, "ib_conf": ibc, "jp_transcripts": jp, "exclusive": ex, "repair": heal, "social": soc, "inst13f": i13, "fiscal_ir_docs": fdocs, "industry_quarter": iq, "industry_event": iev, "ib_digest": ibd, "daily_new": dnw, "channel_check": mcc, "gpu_weekly": gpu, "token_index": tki, "memory_spot": mspot, "spot_report": rdm, "breadth": brd, "gpu_daily": gday, "report_requests": rreq, "body_hold": body_hold, "tg_other": st.pop("tg_other", []), "deliver_max": DELIVER_MAX, "earnings_max": EARNINGS_MAX}
+            "transcripts": tw, "consumer_dash": cdash, "bluesky_surge": bsky, "ib_conf": ibc, "jp_transcripts": jp, "exclusive": ex, "repair": heal, "social": soc, "inst13f": i13, "fiscal_ir_docs": fdocs, "industry_quarter": iq, "industry_event": iev, "ib_digest": ibd, "daily_new": dnw, "channel_check": mcc, "gpu_weekly": gpu, "token_index": tki, "memory_spot": mspot, "spot_report": rdm, "breadth": brd, "gpu_daily": gday, "report_requests": rreq, "body_hold": body_hold, "tg_other": st.pop("tg_other", []), "deliver_max": DELIVER_MAX, "earnings_max": EARNINGS_MAX}
     ir_ledger.offered([s["url"] for s in data["sources"] if s.get("source_class") == ir_ledger.CLASS], now)
     if body_hold:
         fulltext.offered([h["item"]["item_id"] for h in body_hold], now)

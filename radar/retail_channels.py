@@ -212,8 +212,9 @@ def _safe(fn, *a, **k):
         return None, f"{fn.__name__} {type(exc).__name__}"
 
 
-def collect(cands, today, cfg=None, fetch=None, pause=0.15):
-    """(rows, notes, 시장 스냅숏) — rows는 attention.csv와 같은 (날짜, id, 원천, 수). 원천 하나가 실패해도 나머지는 간다"""
+def collect(cands, today, cfg=None, fetch=None, pause=0.15, cur=None):
+    """(rows, notes, 시장 스냅숏) — rows는 attention.csv와 같은 (날짜, id, 원천, 수). 원천 하나가 실패해도 나머지는 간다.
+    cur(resume.Cursor): 종목마다 끝난 줄을 남겨 다음 회차가 이어 간다 — 604종목 한 덩어리가 25분 한도에 걸려 12/09부터 관심도 집계가 멈췄다(2026-12-19)"""
     cfg = cfg or {}
     notes = []
     ape, e1 = _safe(ape_all, fetch)
@@ -233,7 +234,13 @@ def collect(cands, today, cfg=None, fetch=None, pause=0.15):
     notes += [e for e in (e1, e2, e3, e6) if e]
     wsb_n, wsb_sent = wsb or ({}, {})
     rows = []
+    bsky_at = time.monotonic()
     for cid, c in cands.items():
+        key = f"rt {cid}"
+        if cur is not None and cur.done(key):
+            rows += [tuple(r) for r in cur.get(key) or []]
+            continue
+        n0 = len(rows)
         name, tick, tw = c.get("name"), us_ticker(c), tw_code(c)
         if tick and ape is not None:
             rows.append((today, cid, "reddit_mentions", ape.get(tick, 0)))
@@ -245,10 +252,14 @@ def collect(cands, today, cfg=None, fetch=None, pause=0.15):
             rows.append((today, cid, "wiki_views", wiki_views(c.get("wiki") or name, fetch=fetch)))
             rows.append((today, cid, "hn", hn_count(short_name(name), fetch=fetch)))
             rows.append((today, cid, "lemmy", lemmy_count(short_name(name), fetch=fetch)))
-            if bsky:
+            if bsky and fetch is None and time.monotonic() - bsky_at > 240:   # 접근 토큰은 몇 분짜리 — 4분마다 다시 로그인(계정당 5분 30회 한도 안)
+                bsky, bsky_at = _safe(bsky_session)[0] or bsky, time.monotonic()
+            if bsky and str(c.get("market") or "us") not in ("kr", "jp", "tw"):   # 한·일·대만 종목은 표본이 너무 작아 '해당 없음'(행을 남기지 않는다)
                 rows.append((today, cid, "bluesky", bsky_count(short_name(name), bsky, fetch=fetch)))
             if titles:
                 rows.append((today, cid, "reddit_titles", title_hits(titles, short_name(name), tick)))
+        if cur is not None:
+            cur.mark(key, [list(r) for r in rows[n0:]])
         if pause:
             time.sleep(pause)
     hot, e4 = _safe(trends, cfg.get("trend_geos") or ["US", "KR", "JP", "TW"], fetch)

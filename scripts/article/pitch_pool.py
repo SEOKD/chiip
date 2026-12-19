@@ -323,6 +323,17 @@ def gather(now):
     return cands, (by_code, info, ind_of, korea_ind)
 
 
+def _bsky(ids, _cache={}):
+    try:
+        if "ser" not in _cache:
+            sys.path.insert(0, str(ROOT / "radar"))
+            import bluesky_view
+            _cache["mod"], _cache["ser"] = bluesky_view, bluesky_view.series()
+        return next((x for x in (_cache["mod"].line(i, _cache["ser"]) for i in ids or []) if x), None)
+    except Exception:
+        return None
+
+
 def score(cands, maps, today):
     _, info, ind_of, korea_ind = maps
     pitched, dt = recent_pitched(today), recent_dticker()
@@ -355,7 +366,8 @@ def score(cands, maps, today):
         if any(n and n in dt for n in names):
             s -= 2
             notes.append("마스터 딘스티커 최근 7일에 씀 — 후속 각도만")
-        out.append({**c, "names": names, "korea": why, "score": round(s, 2), "notes": notes})
+        b = _bsky(c.get("ids"))   # 대중 관심(2026-12-19 마스터 승인) — 점수는 바꾸지 않는 참고 칸: 크면 '이미 많이 다뤄짐', 조용하면 '선점 여지'
+        out.append({**c, "names": names, "korea": why, "score": round(s, 2), "notes": notes, **({"bluesky": b} if b else {})})
     return sorted(out, key=lambda x: -x["score"])
 
 
