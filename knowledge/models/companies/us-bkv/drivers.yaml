@@ -1,0 +1,124 @@
+auto: true
+id: us-bkv
+name: BKV Corp
+ticker: BKV
+unit: B$
+unit_usd: 1000000000.0
+industry: oil_gas_ep
+region_mix:
+  US: 1.0
+tax: 0.22
+horizon: 10
+as_of: '2026-12-19'
+market:
+  date: '2026-12-19'
+  price: 10.66
+  shares: 0.136066
+  net_debt: 1.0869
+  source: 가격 = 2026-12-18 종가(TradingView·Fiscal.ai 일치). 주식 수 = 10-Q 표지 107,991,704주(10/30).
+    현금 = 9/30 현금 $619.6M + Banpu 의무전환 우선주 $300M(12/16 약정, 1/4 납입 목표 — 인수와 무관하게 납입)
+    프로포마. 12/7 인수 계약금 $200M은 에스크로(인수 대금에서 차감)라 현금에 남겨 두었다 — 인수가 무산되고 회사 귀책이면 잃을 수
+    있다. 4Q 전력 성장 CAPEX $240~270M에서 파트너 출자 $80~100M을 뺀 순지출(약 $0.16B)과 4Q 영업현금흐름(3Q
+    $164.5M)은 서로 상쇄된다고 보고 넣지 않았다(추정). 차입 = 9/30 장기차입 $1,997.1M + 유동 $9.4M(2030 선순위채
+    $500M·2031 전환사채 $575M·RBL·Temple 대출). 기본값은 인수 전(독립 회사) — 선행 컨센서스가 인수 전 기준이라 같은
+    기준으로 맞췄다. 인수 효과는 시나리오·별도 표
+rev0: 1.877
+ic0: 3.808
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.0389
+      end: 0.035
+      decay: 0.7
+    margin:
+      m0: 0.173
+      target: 0.198
+      year_target: 3
+      lr: 0.2
+      lam: 0.35
+      anchors:
+      - 0.166
+      - 0.198
+    s2c: 0.5
+  bull:
+    prob: 0.4
+    growth:
+      start: 0.1987
+      end: 0.04
+      decay: 0.75
+    margin:
+      m0: 0.173
+      target: 0.218
+      year_target: 3
+      lr: 0.2
+      lam: 0.25
+      anchors:
+      - 0.166
+      - 0.198
+    s2c: 0.575
+  bear:
+    prob: 0.35
+    growth:
+      start: -0.0943
+      end: 0.030000000000000002
+      decay: 0.6
+    margin:
+      m0: 0.173
+      target: 0.178
+      year_target: 3
+      lr: 0.2
+      lam: 0.5
+      anchors:
+      - 0.166
+      - 0.198
+    s2c: 0.425
+mc:
+  sigma_growth: 0.0733
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2026 1.877
+  growth: 컨센서스 1년차 3.9%, 2년차 15.4%
+  margin: 1~2년차 컨센서스 16.6%, 19.8% 고정 → 목표 20%(3년차, 덮어쓰기) → 장기 수렴 20%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 0.5
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 -9.4%~19.9%
+  probs: '근거 계산 {''bear'': 0.35, ''base'': 0.25, ''bull'': 0.4} — 다음 해 매출 성장 분포로 계산
+    — 약세 -2.8% 아래·강세 +11.9% 위 확률. 내부 관점(컨센서스 +3.9%, σ 39.0%: 범위 29.3% ÷ d2(2) × 1.5)
+    70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: 장기 수렴 EBIT 이익률 기본값(25%)은 가스 E&P에 높다 — 감모상각(DD&A)이 매출의 약 12%이고 가스 가격 순환으로
+    이익률이 흔들린다. FY2028 컨센서스 EBIT 이익률 약 21%(조정 EBITDA − D&A 추정), 프로포마 LTM 영업이익률(파생 제외)
+    약 14~20%를 보고 20%에 둔다. 발전·CCUS 확대 몫은 강세 시나리오에
+  shares: '완전 희석 = 기본 0.107992(2026-10-30) + 옵션·RSU·워런트·전환 0.0281 — RSU·옵션 = 3Q 가중
+    희석 109,382천 − 기본 109,108천 = 약 0.27M주(10-Q 손익계 · 전환사채 판정: 2031 전환사채(1.625%) 외가격(전환가
+    31.93 > 가격 10.66) — 차입'
+notes:
+- 자동 생성(build_drivers) 2026-12-19 — 데이터 묶음 2026-12-19
+- '어닝콜 위험: PPA 미체결 — CRA 시한 12/21, 텍사스 정치·규제 변화로 일정 지연 가능'
+- '어닝콜 위험: 4Q 전력 CAPEX $240~270M 선투입 — PPA·프로젝트 파이낸스 전 자본 위험'
+- '어닝콜 위험: ERCOT 피크 가격 약세로 Temple 실적 기대 미달(3Q 전력 EBITDA $34M)'
+- 비지배지분(Power JV 25% BPPUS·CCUS 49% CIP) 장부가 $175.3M(10-Q 9/30)을 minority로 뺐다 — 시가는
+  더 클 수 있다(근거 약함)
+- '기본값 = 인수 전 독립 회사 + Banpu 우선주 $300M(선행 컨센서스와 같은 기준). 12/16 손으로 만든 프로포마(인수 종결 가정)
+  동인은 drivers.proforma_20261216.yaml로 보존 — 그 계산의 기본 시나리오 가치/시총: 무산 1.28 · 인수+증자 0.60'
+evidence:
+- https://www.sec.gov/Archives/edgar/data/1838406/000162828026070977/bkv-20260930.htm
+- https://www.sec.gov/Archives/edgar/data/1838406/000162828026070548/a3q26pressrelease.htm
+- https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_8k.htm
+- https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-3.htm
+- https://www.sec.gov/Archives/edgar/data/1838406/000110465926135363/tm2631459d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1838406/000110465926137646/tm2632053d1_ex99-1.htm
+- https://www.sec.gov/Archives/edgar/data/1838406/000110465926137646/tm2632053d1_ex99-2.htm
+- https://www.sec.gov/Archives/edgar/data/1838406/000110465926114193/tm2626974d1_8k.htm
+- 3Q26 어닝콜 전문(2026-11-05) — 요지만
+- Easyconomics 실적 정리 2Q26(2026-08-06)·3Q26(2026-11-05) — 요지만
+- Easyconomics company_profile(yfinance, 2026-12-19)
+- Fiscal.ai company_estimates·analyst_estimates·analyst_ratings·stock_prices·financials_standardized·institutional_holders(2026-12-19
+  조회)
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
+- TradingView NYSE:BKV 일봉(2026-12-19)
+- Quantral get_company_score·signals·recaps(2026-12-19)
+- 노션 IB 요지 Citi 텍사스 데이터센터 허가(2026-11-18, 라이선스 — 외부 공유 금지)
+minority: 0.1753
