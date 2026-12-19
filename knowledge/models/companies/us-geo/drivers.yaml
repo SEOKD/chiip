@@ -1,0 +1,115 @@
+auto: true
+id: us-geo
+name: The GEO Group
+ticker: GEO
+unit: B$
+unit_usd: 1000000000.0
+industry: business_services
+region_mix:
+  US: 0.917
+  Other: 0.083
+tax: 0.27
+horizon: 10
+as_of: '2026-12-19'
+market:
+  date: '2026-12-19'
+  price: 34.41
+  shares: 0.1214
+  net_debt: 0.925
+  source: '가격 = 2026-12-18 종가(TradingView). 주식 수 = 10-Q 표지 132,369,628주(2026-11-03)
+    − ASR 1차 인도 12.97M주(11/30·12/1) = 약 119.4M주(계산, ASR 최종 정산 2027-04-15 전 추가 인도분
+    미반영). 현금·차입은 추정: 9/30 현금 $216M·리볼버 $236.5M·담보채 $650M·무담보채 $625M에서 Adelanto 순매각대금
+    약 $705M으로 담보채 상환(10월), Northwest 순매각대금 약 $340M + 영업현금으로 ASR $500M 지급(11/30) —
+    콜에서 ''남은 회사채는 2031 무담보 $625M뿐''이라 했고 ASR 지급분 일부를 리볼버로 메웠다고 보고 차입 약 $0.85B + 운영리스
+    $0.125B = $0.975B·현금 약 $0.05B로 둔다(추정) https://www.sec.gov/Archives/edgar/data/923796/000119312526451881/geo-20260930.htm'
+rev0: 3.0
+ic0: 2.785
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.1333
+      end: 0.035
+      decay: 0.392
+    margin:
+      m0: 0.1265
+      target: 0.1345
+      year_target: 3
+      lr: 0.15
+      lam: 0.35
+      anchors:
+      - 0.1265
+      - 0.1345
+    s2c: 1.043
+  bull:
+    prob: 0.3
+    growth:
+      start: 0.2267
+      end: 0.04
+      decay: 0.442
+    margin:
+      m0: 0.1265
+      target: 0.1545
+      year_target: 3
+      lr: 0.15
+      lam: 0.25
+      anchors:
+      - 0.1265
+      - 0.1345
+    s2c: 1.199
+  bear:
+    prob: 0.45
+    growth:
+      start: 0.04
+      end: 0.030000000000000002
+      decay: 0.3
+    margin:
+      m0: 0.1265
+      target: 0.1145
+      year_target: 3
+      lr: 0.15
+      lam: 0.5
+      anchors:
+      - 0.1265
+      - 0.1345
+    s2c: 0.887
+mc:
+  sigma_growth: 0.0467
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [2.975, 3.025] (3Q26 실적 8-K(2026-11-05): 4Q26 매출 $777~827M·조정
+    EBITDA $149~154M·조정 EPS $0.35~0.39, FY2026 매출 $2.975~3.025B·조정 EBITDA $568~573M·조정
+    EPS $1.40~1.44, 미상환 CAPEX $140~150M(2027년 약 $100M) https://www.sec.gov/Archives/edgar/data/923796/000119312526448438/d311130d8k.htm)'
+  growth: 컨센서스 1년차 13.3%, 2년차 7.4%
+  margin: 1~2년차 컨센서스 12.7%, 13.5% 고정 → 목표 13%(3년차) → 장기 수렴 15%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.043
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 4.0%~22.7%
+  probs: '근거 계산 {''bear'': 0.45, ''base'': 0.25, ''bull'': 0.3} — 다음 해 매출 성장 분포로 계산
+    — 약세 +8.7% 아래·강세 +18.0% 위 확률. 내부 관점(컨센서스 +13.3%, σ 12.0%: 범위 18.7% ÷ d2(5) × 1.5)
+    70% + 외부 관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  shares: 완전 희석 = 기본 0.1194(2026-12-01) + 옵션·RSU·워런트·전환 0.0020 — https://www.sec.gov/Archives/edgar/data/923796/0001193125264
+notes:
+- 자동 생성(build_drivers) 2026-12-19 — 데이터 묶음 2026-12-19
+- '어닝콜 위험: 정책·예산 — 민주 의회의 FY2027 이후 ICE 세출, 계약 편의 해지 조항'
+- '어닝콜 위험: 시설 매각 뒤 소유 비용분 일당 인하(Adelanto 협상 중)'
+- '어닝콜 위험: ISAP 계약 잔여 약 1년 — 재입찰'
+evidence:
+- FY2025 10-K(2026-02-25) https://www.sec.gov/Archives/edgar/data/923796/000119312526071747/geo-20251231.htm
+- 3Q26 10-Q(2026-11-06) https://www.sec.gov/Archives/edgar/data/923796/000119312526451881/geo-20260930.htm
+- 3Q26 실적 8-K(2026-11-05) https://www.sec.gov/Archives/edgar/data/923796/000119312526448438/d311130d8k.htm
+- Adelanto 매각 8-K(2026-10-05) https://www.sec.gov/Archives/edgar/data/923796/000119312526413085/d212275d8k.htm
+- 리볼버·담보채 8-K(2026-10-08) https://www.sec.gov/Archives/edgar/data/923796/000119312526417979/d246793d8k.htm
+- Northwest 매각 8-K(2026-11-19) https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/d167150d8k.htm
+- ASR 8-K(2026-11-30) https://www.sec.gov/Archives/edgar/data/923796/000119312526480809/d199035d8k.htm
+- 3Q26 어닝콜(2026-11-05) 전문
+- 2Q26 어닝콜(2026-08-06)
+- Fiscal.ai 재무·추정·배수(2026-12-19 조회)
+- Easyconomics 실적 정리·company_profile(yfinance)
+- Quantral 커뮤니티 신호(2026-12-19)
+- SEC Form 4(people_pack, 12개월)
+- TradingView 일봉
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
+- '보강 적용: D-20261216-01 · R-20261209-01 · R-20261126-01 · X-20261121-01 · R-20261107-01
+  · R-20261103-01 · R-20261031-01 · R-20261030-01'
