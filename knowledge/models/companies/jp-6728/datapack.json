@@ -1,0 +1,2181 @@
+{
+ "id": "jp-6728",
+ "name": "ULVAC",
+ "ticker": "6728",
+ "as_of": "2026-12-18",
+ "unit": "BJPY",
+ "currency_symbol": "¥",
+ "unit_usd": 6369427.0,
+ "industry": "semicap",
+ "industry_why": "매출의 3분의 2가 진공 증착·식각·애싱 장비(반도체·전자부품·디스플레이·일반 산업)이고 나머지가 진공 부품·재료다 — 업종 베타는 반도체 장비를 쓴다",
+ "region_mix": {
+  "JP": 0.3,
+  "CN": 0.25,
+  "ASIA": 0.35,
+  "US": 0.05,
+  "EU": 0.05
+ },
+ "region_why": "지역별 매출은 이번 회차에 연 자료(FY26 결산 설명자료·3Q 결산 단신)에 없다 — 회사 개요(일본·중국·한국·대만 판매)와 디스플레이·반도체 고객 분포로 잡은 추정",
+ "tax": 0.3,
+ "main_metric": "eps",
+ "main_metric_why": "회사는 매출·영업이익·경상이익·순이익과 1주당 순이익 예상을 내고, 시세 원천 컨센서스도 EPS로 모인다. 일본 기준(J-GAAP)이라 조정 EPS가 따로 없다 — 보고 EPS를 쓴다",
+ "profile": {
+  "price": 7028.0,
+  "shares_basic": 0.049173805,
+  "shares_date": "2026-09-30",
+  "cash": 130.869,
+  "debt": 48.02,
+  "customer_deposits": 0.0,
+  "source": "가격 = 12/18 종가 ¥7,028(Easyconomics 일봉·yfinance 개요). 주식 = 발행주식 − 자기주식 49,173,805주(yfinance 개요 — 1Q 순이익 ¥5,680M ÷ EPS ¥115.50 = 49.18M주와 같다). 현금 ¥130.9B·차입 ¥48.0B = yfinance 개요(9월 말 분기 재무상태표로 읽음). 6월 말 회사 값은 현금·예금 ¥105.0B·유이자부채 ¥44.2B(FY26 결산 설명자료 8쪽)"
+ },
+ "leases": {
+  "liab": 0.0,
+  "in_debt": true,
+  "source": "일본 기준(J-GAAP) — 리스 부채는 유이자부채에 포함된 것으로 보고 따로 더하지 않는다(설명자료 8쪽 유이자부채 ¥44.2B)"
+ },
+ "dilution": {
+  "potential_total": 0.0,
+  "options": 0.0,
+  "rsu": 0.0,
+  "warrants": 0,
+  "converts_shares": 0.0,
+  "date": "2026-09-30",
+  "source": "전환사채·신주예약권 공시 없음. 1Q 기본 EPS ¥115.50만 확인 — 희석 EPS 차이는 확인하지 못해 0으로 둔다(주식 보상 신탁 규모는 작은 것으로 추정)"
+ },
+ "financials": {
+  "rev_ttm": 289.7,
+  "ebit_ttm": 23.59,
+  "invested_capital": 188.4,
+  "capex_ttm": 18.0,
+  "da_ttm": 10.81,
+  "sbc_ttm": 0.3,
+  "acq_ttm": 0.0,
+  "rnd_ttm": 13.1,
+  "basis": "일본 기준(J-GAAP) 보고 값",
+  "note": "TTM = 4Q25~3Q26(회사 회계 2Q FY26~1Q FY27) 합. 매출 71.2 + 67.7 + 77.5 + 73.3 = ¥289.7B, 영업이익 6.2 + 6.3 + 4.9 + 6.19 = ¥23.59B(설명자료 33쪽 분기 추이 + 1Q FY27 결산 요약). 투하자본 = 6월 말 순자산 ¥249.2B + 유이자부채 ¥44.2B − 현금·예금 ¥105.0B = ¥188.4B(설명자료 8쪽, 비지배지분 포함 — 근사). 설비투자 ¥18.0B·감가상각 ¥10.81B = FY26 실적(유가증권보고서 인용 2차 자료) — 분기 현금흐름을 열지 못해 연간 값으로 대신(경고). 연구개발 ¥13.1B = FY26 판관비 내 연구개발(설명자료 7쪽). 주식 보상은 공시 없음 — 판관비 대비 작다고 보고 ¥0.3B 추정"
+ },
+ "sbc_pct_rev": 0.001,
+ "peers_basis": "ntm",
+ "peers_source": "일본·미국 반도체 전공정 장비 6사. 일본 4사 Fwd 1Y P/E = 12/18 종가 ÷ 시세 원천 다음 회계연도 EPS 추정(jp_consensus.csv 11/13~15 저장분: TEL FY3/27 ¥365.34·고쿠사이 ¥254.34·SCREEN ¥632.19·시바우라 ¥228.88). 미국 2사 = yfinance forward P/E(Easyconomics company_profile, 12/18). 매출·이익률·시총·현금·차입 = yfinance 개요(TTM). 달러 환산 $1 = ¥157(추정). yfinance의 일본 종목 forward EPS는 주식 분할 반영이 어긋나(TEL forward P/E 6.7배 등) 쓰지 않았다",
+ "peers": [
+  {
+   "ticker": "Tokyo Electron",
+   "key": "TSE:8035",
+   "rev": 2931.3,
+   "ebit_margin": 0.283,
+   "mcap": 19424.0,
+   "pb": 8.88,
+   "debt": 0.0,
+   "cash": 579.8,
+   "ev_sales": 6.45,
+   "growth": 0.484,
+   "pe_fwd": 23.56,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "Kokusai Electric",
+   "key": "TSE:6525",
+   "rev": 281.9,
+   "ebit_margin": 0.198,
+   "mcap": 1248.4,
+   "pb": 5.26,
+   "debt": 44.5,
+   "cash": 69.7,
+   "ev_sales": 4.34,
+   "growth": 0.355,
+   "pe_fwd": 21.03,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "SCREEN",
+   "key": "TSE:7735",
+   "rev": 639.9,
+   "ebit_margin": 0.204,
+   "mcap": 1494.9,
+   "pb": 2.86,
+   "debt": 8.4,
+   "cash": 197.4,
+   "ev_sales": 2.04,
+   "growth": 0.348,
+   "pe_fwd": 12.49,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "Shibaura Mechatronics",
+   "key": "TSE:6590",
+   "rev": 89.0,
+   "ebit_margin": 0.155,
+   "mcap": 173.1,
+   "pb": 3.09,
+   "debt": 8.6,
+   "cash": 46.7,
+   "ev_sales": 1.52,
+   "growth": 0.117,
+   "pe_fwd": 11.51,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "Applied Materials",
+   "key": "NASDAQ:AMAT",
+   "rev": 5408.0,
+   "ebit_margin": 0.329,
+   "mcap": 40566.0,
+   "pb": 9.93,
+   "debt": 1147.2,
+   "cash": 1466.2,
+   "ev_sales": 7.44,
+   "growth": 0.531,
+   "pe_fwd": 13.24,
+   "ev_ebitda_fwd": null
+  },
+  {
+   "ticker": "Lam Research",
+   "key": "NASDAQ:LRCX",
+   "rev": 4102.1,
+   "ebit_margin": 0.37,
+   "mcap": 38671.0,
+   "pb": 17.71,
+   "debt": 586.5,
+   "cash": 1167.7,
+   "ev_sales": 9.29,
+   "growth": 0.544,
+   "pe_fwd": 16.21,
+   "ev_ebitda_fwd": null
+  }
+ ],
+ "target_view": {
+  "adj": 0,
+  "why": "조정 없음"
+ },
+ "multiple_view": {
+  "adj": -0.05,
+  "why": "수주는 분기 최고(1Q ¥116.6B)인데 매출·이익 전환이 늦다는 것을 회사가 스스로 '명확한 과제'로 적었다 — 부재 공급·생산 능력 제약이 풀리는 증거(리드타임 단축) 전까지 동종 중앙값만큼 받기 어렵다고 보고 −5%. 디스플레이 반동·사업 매각은 시나리오 확률로 다루고 배수에서 다시 빼지 않는다",
+  "evidence": [
+   {
+    "fact": "FY26 결산 설명자료: 수주 성장 대비 매출·영업이익 성장이 제한적 — 부재 공급 위험 현실화, 제조 리드타임 단축은 진행 중, 생산 능력 제약",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "fact": "FY27 계획: 장비 리드타임 장기화로 다음 기(FY28)로 매출 이연",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   }
+  ]
+ },
+ "next_event": {
+  "date": "2027-02-09",
+  "tag": "2Q FY27(10~12월) 결산(예상 — 시세 원천 다음 발표일) — 상반기 예상(매출 ¥147B·영업이익 ¥14.5B) 달성과 수주·리드타임 단축 진척"
+ },
+ "guidance": {
+  "rev_fy0": [
+   283.0,
+   283.0
+  ],
+  "op_fy0": 30.0,
+  "ebit_margin_fy0": 0.106,
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "long_term": "중장기 계획(밸류업 플랜): FY28(2028년 6월기) 매출 ¥260B 이상·영업이익 ¥39B 이상(이익률 15%), FY31 매출 ¥360B·영업이익 ¥79B(22%)·반도체전자 비중 60% 이상. 6년 누적(FY26~FY31) 현금 유입의 약 70%를 성장 투자, 약 30%를 주주환원",
+  "history": "8/14 FY27 계획 매출 ¥255.0B·영업이익 ¥28.0B(11.0%)·순이익 ¥19.0B → 11/10 1Q 결산 때 매출 ¥283.0B·영업이익 ¥30.0B(10.6%)·경상이익 ¥30.0B·순이익 ¥20.0B·EPS ¥406.68로 상향, 상반기 매출 ¥147B·영업이익 ¥14.5B·EPS ¥183.00. 배당 ¥152 유지",
+  "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+  "next": {
+   "period": "2Q FY27(4Q26)",
+   "rev": 73701,
+   "rev_cons": 69030,
+   "eps_cons": 117.58,
+   "unit": "¥M",
+   "note": "상반기 예상 매출 ¥147.0B − 1Q 실적 ¥73.3B = 2Q 내포 ¥73.7B, 영업이익 ¥14.5B − ¥6.19B = ¥8.31B. 컨센서스는 시세 원천 다음 분기 추정(11/15 저장)",
+   "source": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH"
+  }
+ },
+ "consensus": {
+  "rev": {
+   "FY2027": 272.6,
+   "FY2028": 310.0
+  },
+  "rev_basis": "gaap",
+  "margin_basis": "gaap",
+  "ebit_margin": {
+   "FY2027": 0.106,
+   "FY2028": 0.13
+  },
+  "eps": {
+   "FY2027": 441.03,
+   "FY2028": 573.0
+  },
+  "n_analysts": null,
+  "revisions_90d": {},
+  "quarters_est": {
+   "2026Q4": 69.03
+  },
+  "quarters_act": {
+   "2025Q4": 71.2,
+   "2026Q1": 67.7,
+   "2026Q2": 77.5,
+   "2026Q3": 73.3
+  },
+  "eps_quarters_est": {
+   "2026Q4": 117.58
+  },
+  "ratings": {},
+  "note": "Fiscal.ai·Zacks 일본 추정 미지원, Easyconomics(yfinance) 애널리스트 수 0, TradingView 일일 한도. FY2027(2027년 6월기) 매출 ¥272.6B·EPS ¥441.03 = 시세 원천 연간 추정(jp_consensus.csv 11/15 저장분 — 1Q 결산 뒤). 회사 수정 예상(매출 ¥283.0B·EPS ¥406.68)과 방향이 엇갈린다(매출은 회사가 높고 EPS는 컨센서스가 높다). FY2028 매출 ¥310B·이익률 13%·EPS ¥573은 공개 컨센서스가 없어 추정: EPS = FY27 컨센서스 × 회사 FY28 영업이익 목표 ¥39B ÷ FY27 예상 ¥30B, 매출 = FY26 수주 ¥324.2B·1Q 수주 ¥116.6B와 리드타임 이연을 보고 잡은 추정. yfinance forward EPS ¥655.65는 기간 표기가 없고 일본 동종에서 단위가 어긋나 쓰지 않았다",
+  "surprise": [
+   {
+    "period": "2025Q4",
+    "metric": "매출",
+    "unit": "십억 엔",
+    "actual": 71.2,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "매출",
+    "unit": "십억 엔",
+    "actual": 67.7,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "매출",
+    "unit": "십억 엔",
+    "actual": 77.5,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "매출",
+    "unit": "십억 엔",
+    "actual": 73.3,
+    "est": 62.27,
+    "est_src": "시세 원천(11/15 저장, 발표 전 분기 추정)",
+    "basis": "gaap"
+   },
+   {
+    "period": "2025Q4",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 92.3,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q1",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 59.2,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q2",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 162.24,
+    "est": null,
+    "est_src": null,
+    "basis": "gaap"
+   },
+   {
+    "period": "2026Q3",
+    "metric": "EPS",
+    "unit": "엔",
+    "actual": 115.5,
+    "est": 88.48,
+    "est_src": "시세 원천(11/15 저장, 발표 전 분기 추정)",
+    "basis": "gaap"
+   }
+  ],
+  "surprise_note": "분기 EPS: 2026Q3(1Q FY27) ¥115.50 = 결산 요약 기본 EPS. 2026Q2(4Q FY26) ¥162.24 = 통기 EPS ¥347.41 − 3Q 누계 ¥185.17. 2026Q1(3Q FY26) ¥59.2 = 3Q 누계 ¥185.17 − 중간 누계 약 ¥126.0(중간 순이익 ¥6.2B ÷ 49.2M주 — 반올림 값이라 추정). 2025Q4(2Q FY26) ¥92.3 = 중간 누계 약 ¥126.0 − 1Q FY26 ¥33.76. 매출은 설명자료 33쪽 분기 추이(억 엔 반올림)",
+  "price_window": {
+   "from": 6667.0,
+   "to": 7028.0,
+   "note": "1Q FY27 결산(11/10 장 마감 뒤) 직전 거래일 11/9 종가 ¥6,667 → 12/18 ¥7,028"
+  }
+ },
+ "call": {
+  "date": "2026-11-10",
+  "prev_date": "2026-08-14",
+  "tone": "up",
+  "tone_delta": null,
+  "guidance_direction": "raise",
+  "source": "콜 원천 없음(①②③ 확인) — 회사 IR에 질의응답 미공개(jp_ir_profile qa_format 없음). 1Q FY27 결산 요약·업적 예상 수정과 FY26 결산 설명자료로 쓴다",
+  "kpis": {
+   "orders_1q_b": 116.6,
+   "orders_yoy_1q": 0.931,
+   "rev_1q_b": 73.3,
+   "gpm_1q": 0.292,
+   "opm_1q": 0.084,
+   "fx_gain_1q_b": 2.34,
+   "fcf_1q_b": 23.0,
+   "fy27_rev_guide_b": 283.0,
+   "fy27_op_guide_b": 30.0,
+   "fy27_eps_guide": 406.68
+  },
+  "guidance_changes": [
+   "FY27 매출 예상 ¥255.0B → ¥283.0B(+11%)",
+   "FY27 영업이익 예상 ¥28.0B → ¥30.0B, 이익률 11.0% → 10.6%",
+   "FY27 순이익 예상 ¥19.0B → ¥20.0B, EPS ¥406.68",
+   "상반기 예상 매출 ¥147B·영업이익 ¥14.5B·EPS ¥183.00"
+  ],
+  "new_topics": [
+   "1Q 수주 ¥116.6B(+93.1% YoY) 분기 최고 — 반도체·전자·희토류 관련 수요",
+   "1Q 경상이익에 환차익 ¥2.34B 포함",
+   "1Q 잉여현금흐름 ¥23.0B(전년 ¥2.5B) — 사업 매각 대금 포함으로 읽힘",
+   "12/18 연결 자회사 주식 양도 완료 공시(사업 정리 계속)"
+  ],
+  "dropped_topics": [
+   "8월 계획의 '디스플레이 관련 반동 감소'는 11월 수정에서 언급 크기가 줄었다(1Q 요약에 디스플레이 언급 없음)"
+  ],
+  "risks": [
+   "부재 공급·생산 능력 제약으로 수주가 매출로 늦게 전환(회사가 '명확한 과제'로 적음)",
+   "진공응용 사업 이익 1Q 감소",
+   "판매 관련 비용 ¥3.0B 증가 예상",
+   "환율(1Q 경상이익의 환차익 ¥2.34B)"
+  ],
+  "analyst_focus": [
+   "질의응답 미공개 — 애널리스트 질문 초점 미확인"
+  ],
+  "deltas": [
+   {
+    "kind": "업데이트",
+    "item": "FY27 매출 예상 ¥255.0B → ¥283.0B",
+    "label": "FY27 매출 ¥283B",
+    "prev": "¥255.0B(8/14)",
+    "now": "¥283.0B(11/10)",
+    "driver": "growth_start",
+    "shift": 0.03,
+    "conf": 0.8,
+    "source": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH"
+   },
+   {
+    "kind": "신규",
+    "item": "1Q 수주 ¥116.6B 분기 최고",
+    "label": "1Q 수주 ¥116.6B",
+    "prev": "FY26 분기 평균 ¥81.1B",
+    "now": "¥116.6B(+93.1%)",
+    "driver": "growth_end",
+    "shift": 0.01,
+    "conf": 1.0,
+    "source": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH"
+   },
+   {
+    "kind": "부정",
+    "item": "FY27 영업이익률 예상 11.0% → 10.6%",
+    "label": "FY27 OPM 10.6%",
+    "prev": "11.0%",
+    "now": "10.6%",
+    "driver": "margin_m0",
+    "shift": -0.004,
+    "conf": 0.8,
+    "source": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH"
+   },
+   {
+    "kind": "부정",
+    "item": "진공응용 사업 1Q 이익 감소",
+    "label": "진공응용 이익↓",
+    "prev": "미공시",
+    "now": "1Q 감소(정성)",
+    "driver": "margin_target",
+    "shift": -0.003,
+    "conf": 0.5,
+    "source": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH"
+   },
+   {
+    "kind": "반복",
+    "item": "장비 리드타임 장기화로 FY28로 매출 이연",
+    "label": "리드타임 이연",
+    "prev": "8/14 계획에 명시",
+    "now": "11/10 수정 뒤에도 유지(매출만 상향)",
+    "driver": "growth_decay",
+    "shift": 0.0,
+    "conf": 0.8,
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   }
+  ]
+ },
+ "customers": {
+  "as_of": "2026-06-30",
+  "period": "FY26",
+  "summary": "단일 고객 10% 공시는 이번에 연 자료에 없다. 매출은 품목별로 반도체·전자부품 장비 32.8%, 디스플레이·에너지 장비 23.7%, 진공 부품 13.6%, 재료 10.4%, 일반 산업 장비 8.2%, 기타 11.3%다. 고객명은 공시되지 않는다",
+  "items": [
+   {
+    "name": "반도체·전자부품 제조사(로직·메모리·파워·패키징)",
+    "share": 0.328,
+    "prior": 0.354,
+    "basis": "공시",
+    "buys": "스퍼터링·애싱·식각 장비",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+    "why": "FY26 반도체·전자부품 장비 매출 ¥88.3B ÷ ¥269.1B, 전년 ¥89.0B ÷ ¥251.2B(품목 매출 — 고객 묶음)"
+   },
+   {
+    "name": "디스플레이·에너지 장비 고객(OLED·전지)",
+    "share": 0.237,
+    "prior": 0.211,
+    "basis": "공시",
+    "buys": "대형 기판 증착 장비",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+    "why": "FY26 디스플레이·에너지 장비 매출 ¥63.7B ÷ ¥269.1B, 전년 ¥53.1B ÷ ¥251.2B"
+   },
+   {
+    "name": "일반 산업(희토류 자석·리크 테스트 등)",
+    "share": 0.082,
+    "prior": 0.054,
+    "basis": "공시",
+    "buys": "진공 용해로·연속 소결로·리크 테스트 장비",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+    "why": "FY26 일반 산업 장비 매출 ¥22.2B ÷ ¥269.1B, 전년 ¥13.5B ÷ ¥251.2B"
+   }
+  ]
+ },
+ "pipeline": {
+  "as_of": "2026-09-30",
+  "reported_backlog": "미확인",
+  "backlog_label": "수주잔고",
+  "summary": "FY26 수주 ¥324.2B가 매출 ¥269.1B를 ¥55.1B 넘었고 1Q FY27 수주 ¥116.6B가 매출 ¥73.3B를 ¥43.3B 넘었다 — 잔고 금액은 이번에 연 자료에 없다",
+  "items": [
+   {
+    "name": "1Q FY27 수주(7~9월)",
+    "short": "1Q 수주",
+    "status": "확정",
+    "total": 116.6,
+    "progress": "미확인",
+    "margin": "미확인",
+    "start": "2026-07",
+    "end": "2028-06",
+    "blockers": [
+     "부재 공급",
+     "생산 능력"
+    ],
+    "source": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH"
+   },
+   {
+    "name": "희토류 자석 진공로 FY27 수주 목표",
+    "short": "진공로 목표",
+    "status": "파이프라인",
+    "total": 20.0,
+    "progress": "미확인",
+    "margin": "미확인",
+    "no_sum": true,
+    "start": "2026-07",
+    "end": "2027-06",
+    "blockers": [
+     "미국 공급망 재편 투자 시점"
+    ],
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "반도체전자 FY27 수주 계획",
+    "short": "반도체전자 계획",
+    "status": "파이프라인",
+    "total": 115.5,
+    "progress": "미확인",
+    "margin": "미확인",
+    "no_sum": true,
+    "start": "2026-07",
+    "end": "2027-06",
+    "blockers": [
+     "고객 투자 시점"
+    ],
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   }
+  ]
+ },
+ "moat": {
+  "summary": "해자는 PVD(스퍼터링) 장비의 공정 채택과 표면 분석 장비의 높은 점유율, 희토류 자석용 진공 용해로·연속 소결로의 높은 점유율이다. 다만 반도체 전공정 장비 전체로는 대형 장비사보다 작고, 디스플레이 장비는 주문이 출렁여 보통이다",
+  "items": [
+   {
+    "kind": "PVD 공정 채택(하드마스크·금속 배선)",
+    "verdict": "보통",
+    "claim": "메모리·로직 하드마스크막·금속 공정막에 스퍼터링이 채택되면 그 공정 세대 동안 반복 주문이 나온다",
+    "evidence": "FY26 설명자료 22쪽 — 하드마스크 적용 확대, 메모리 배선 공정 확대(BEOL·RDL), 로직 구리 배선 공정 채택(POR) 목표 FY28~",
+    "quant": "반도체전자 수주 FY26 ¥113.3B(+61% YoY) → FY27 계획 ¥115.5B",
+    "falsifier": "FY27 반도체전자 수주 ¥100B 미만"
+   },
+   {
+    "kind": "표면 분석 장비 점유율",
+    "verdict": "강함",
+    "claim": "연구개발부터 양산 라인까지 표면 분석 장비 시장 점유율 50% 이상",
+    "evidence": "FY26 설명자료 21쪽 — 분석 기기 시장 50% 강의 점유율(회사 주장)",
+    "quant": "점유율 50% 강(회사 자료)",
+    "falsifier": "반도체 검사 장비 신제품(FY27 출시 예정) 매출 미발생"
+   },
+   {
+    "kind": "희토류 자석 진공로 점유율",
+    "verdict": "보통",
+    "claim": "진공 용해로·연속 소결로 점유율이 높아 공급망 다변화 투자의 첫 수혜",
+    "evidence": "FY26 설명자료 26쪽 — 진공로 수주 FY25 ¥7.6B → FY26 ¥18.2B, FY27 목표 ¥20B 이상",
+    "quant": "진공로 수주 +139% YoY(FY26)",
+    "falsifier": "FY27 진공로 수주 ¥15B 미만"
+   }
+  ]
+ },
+ "leaders": {
+  "as_of": "2026-12-18",
+  "summary": "FY27을 '총점검·변혁'의 해로 정하고 새 경영 체제로 실행한다고 결산 자료에 적었다. 대표이사 이름·경력과 정계·동문 연결은 이번에 연 자료에서 확인하지 못했다",
+  "people": [
+   {
+    "name": "대표이사 사장(이름 미대조)",
+    "role": "대표이사 사장",
+    "since": "미확인",
+    "profile": "FY26 결산 설명자료에 '새 체제'로만 표기",
+    "business": "공개 기록 미대조",
+    "political": "공개 기록 없음",
+    "alumni": "공개 기록 없음",
+    "social": "공개 기록 없음",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   }
+  ],
+  "value": [
+   {
+    "network": "비즈니스",
+    "link": "공개 연결 기록 없음",
+    "strength": 0,
+    "exposure": 0.0,
+    "basis": "공개 자료에 없음",
+    "evidence": "FY26 결산 설명자료"
+   }
+  ]
+ },
+ "sync": {
+  "why": "알박이 파는 반도체 제조 장비의 일본 수출과 장비 물가를 본다. 상관은 인과가 아니다",
+  "indicators": [
+   {
+    "label": "일본 반도체 제조 장비 수출(HS 8486)",
+    "source": "hs",
+    "reporter": "jp",
+    "flow": "export",
+    "hs": "8486",
+    "segment": "반도체·전자부품 장비",
+    "why": "일본 공장에서 나가는 반도체 장비의 거울"
+   },
+   {
+    "label": "미국 반도체 제조 장비 PPI",
+    "source": "ppi",
+    "input": "semicap",
+    "country": "us",
+    "segment": "반도체·전자부품 장비",
+    "why": "장비 판가 방향"
+   }
+  ],
+  "products": [
+   {
+    "name": "반도체·전자부품 장비",
+    "segment": "반도체·전자부품 장비",
+    "hs": "8486",
+    "share": 0.328,
+    "inputs": [
+     "semicap"
+    ]
+   }
+  ]
+ },
+ "pq": {
+  "none": "회사가 장비 출하 대수·평균 판가를 공시하지 않는다"
+ },
+ "ma": {
+  "none": "최근 3년 큰 인수가 없다 — 반대로 사업 매각(중국 재료 사업·펌프용 모터 사업, 연결 자회사 4곳 비연결화, FY27 4곳 추가)이 진행 중이라 시너지 모델 대상이 아니다"
+ },
+ "midterm": {
+  "exposure": {
+   "tariff_codify": 0.03,
+   "chips_act": 0.02
+  },
+  "sub": "semis",
+  "etf": "SOXX",
+  "why": "미국 매출 비중이 작다(추정 5%). 희토류 자석 공급망 미국 회귀 투자가 진공로 수요로 이어질 수 있지만 회사 공시는 정성뿐이다(가설)"
+ },
+ "events": [
+  {
+   "date": "2026-07-28",
+   "tag": "−10.6%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-07-29",
+   "tag": "−6.0%, 장중 ¥7,629(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-08-14",
+   "tag": "FY26 결산·FY27 계획(장 마감 뒤)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-08-17",
+   "tag": "결산 뒤 −16.0%(갭 하락)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-10-01",
+   "tag": "+4.6%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-10-22",
+   "tag": "−5.9%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-05",
+   "tag": "−8.2%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-06",
+   "tag": "갭 하락 시가 ¥6,107(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-11-10",
+   "tag": "1Q FY27 결산·예상 상향(장 마감 뒤)",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-11",
+   "tag": "결산 뒤 +2.7%",
+   "kind": "earnings"
+  },
+  {
+   "date": "2026-11-20",
+   "tag": "−7.2%(원인 미확인)",
+   "kind": "업종"
+  },
+  {
+   "date": "2026-12-18",
+   "tag": "연결 자회사 주식 양도 완료 공시",
+   "kind": "회사"
+  }
+ ],
+ "revision_events": [
+  {
+   "date": "2026-02-10",
+   "kind": "실적",
+   "tag": "중간 결산(2Q FY26)",
+   "q": "4Q25",
+   "session": "after"
+  },
+  {
+   "date": "2026-05-12",
+   "kind": "실적",
+   "tag": "3Q FY26 결산·이익 예상 하향",
+   "q": "1Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-08-14",
+   "kind": "실적",
+   "tag": "FY26 결산·FY27 계획",
+   "q": "2Q26",
+   "session": "after"
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "실적",
+   "tag": "1Q FY27 결산·예상 상향",
+   "q": "3Q26",
+   "session": "after"
+  }
+ ],
+ "sources": [
+  "FY26(2026년 6월기) 결산 설명자료(2026-08-14): https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+  "3Q FY26 결산 단신(2026-05-12): https://www2.infomart.co.jp/web/jp/images/upload/3690/010120260512525588_22881543.pdf",
+  "1Q FY27 결산·업적 예상 수정 요약(2026-11-10): https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH",
+  "중간 결산 요약(2026-02-10): https://nikkeiyosoku.com/stock/tanshin/081220260210553956/",
+  "FY26 결산 요약(매출·영업이익·수주 백만 엔): https://www.gyokaidigest.com/companies/ulvac/report/2026-FY",
+  "FY26 설비투자·감가상각(유가증권보고서 인용): https://the-shashi.com/tse/6728/financials/capex/",
+  "연결 자회사 주식 양도 완료 적시공시(2026-12-18): https://news.google.com/rss/articles/CBMiakFVX3lxTE8wRlZHNlRlUEx6SUJsd0thdFpfX2JwRi1BdFhUNGRMUWl6UTh1MGlwakRxdkJCVmx4QkpGWjVkaWtYZXlDbHRKeGVXb0pDSUljSEhmUnY3dGY3MzRWeWxoOG9Rc0VQOE9TcWc?oc=5",
+  "주가·개요·동종 배수: yfinance(Easyconomics company_profile·price_history, 12/18) https://finance.yahoo.com/quote/6728.T/"
+ ],
+ "quarters_hist": {
+  "source": "FY26 결산 설명자료 33쪽 분기 추이(억 엔 반올림 → 엔), 2026-09-30은 1Q FY27 결산 요약(백만 엔). 판관비에 연구개발 포함 — 연구개발 분기 값 미공시",
+  "key": "TSE:6728",
+  "currency": "JPY",
+  "q": [
+   {
+    "period": "2024-09-30",
+    "rev": 61000000000.0,
+    "cogs": 41900000000,
+    "gp": 19100000000.0,
+    "sga": 13400000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 5800000000.0
+   },
+   {
+    "period": "2024-12-31",
+    "rev": 73900000000.0,
+    "cogs": 50100000000,
+    "gp": 23800000000.0,
+    "sga": 14200000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 9600000000.0
+   },
+   {
+    "period": "2025-03-31",
+    "rev": 52900000000.0,
+    "cogs": 35300000000,
+    "gp": 17600000000.0,
+    "sga": 12200000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 5400000000.0
+   },
+   {
+    "period": "2025-06-30",
+    "rev": 63500000000.0,
+    "cogs": 44200000000,
+    "gp": 19300000000.0,
+    "sga": 13600000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 5800000000.0
+   },
+   {
+    "period": "2025-09-30",
+    "rev": 52700000000.0,
+    "cogs": 37000000000,
+    "gp": 15700000000.0,
+    "sga": 13400000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 2300000000.0
+   },
+   {
+    "period": "2025-12-31",
+    "rev": 71200000000.0,
+    "cogs": 50500000000,
+    "gp": 20700000000.0,
+    "sga": 14500000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 6200000000.0
+   },
+   {
+    "period": "2026-03-31",
+    "rev": 67700000000.0,
+    "cogs": 46000000000,
+    "gp": 21700000000.0,
+    "sga": 15400000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 6300000000.0
+   },
+   {
+    "period": "2026-06-30",
+    "rev": 77500000000.0,
+    "cogs": 57800000000,
+    "gp": 19700000000.0,
+    "sga": 14800000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 4900000000.0
+   },
+   {
+    "period": "2026-09-30",
+    "rev": 73299000000.0,
+    "cogs": 51875000000,
+    "gp": 21424000000.0,
+    "sga": 15233000000.0,
+    "rd": null,
+    "da": null,
+    "other": null,
+    "op": 6191000000.0
+   }
+  ]
+ },
+ "terms": {
+  "PVD": "물리 기상 증착 — 금속·막을 진공에서 입혀 붙이는 공정(스퍼터링이 대표)",
+  "스퍼터링": "진공에서 이온으로 표적 금속을 때려 웨이퍼에 얇은 막을 입히는 공정",
+  "애싱": "플라즈마로 감광막·잔여물을 태워 없애는 공정",
+  "하드마스크": "미세 패턴을 깎을 때 아래층을 지키는 단단한 막",
+  "BEOL": "트랜지스터 위 금속 배선 공정",
+  "RDL": "칩 위에 배선을 다시 까는 재배선층",
+  "POR": "고객 양산 공정 표준으로 채택된 상태",
+  "WLP": "웨이퍼 단위 패키징",
+  "PLP": "패널 단위 패키징 — 큰 사각 기판에서 여러 칩을 한 번에 패키징",
+  "CPO": "광 부품을 칩 패키지에 함께 넣는 광전 융합 패키징",
+  "HBM": "D램을 쌓아 만든 고대역폭 메모리",
+  "OLED": "유기발광다이오드 디스플레이",
+  "IGBT": "고전압 전력 반도체 소자",
+  "SiC": "탄화규소 전력 반도체",
+  "GaN": "질화갈륨 전력·통신 반도체",
+  "MHM": "금속 하드마스크",
+  "J-GAAP": "일본 회계 기준",
+  "BJPY": "십억 엔 단위",
+  "JP": "일본",
+  "CN": "중국",
+  "US": "미국",
+  "EU": "유럽",
+  "ASIA": "일본·중국 밖 아시아",
+  "SOXX": "미국 반도체 ETF",
+  "FCF": "잉여현금흐름",
+  "L/T": "리드타임 — 주문에서 납품까지 걸리는 시간",
+  "진공 용해로": "진공에서 금속을 녹여 합금을 만드는 노 — 희토류 자석 원료 합금용",
+  "연속 소결로": "자석 분말을 연속으로 구워 굳히는 진공 노",
+  "리크 테스트": "진공·가스로 부품의 미세한 새는 곳을 찾는 검사",
+  "밸류업 플랜": "알박의 FY26~FY31 중장기 경영 계획",
+  "반도체전자": "알박의 반도체·전자부품 제조 장비 품목",
+  "진공기기": "알박의 장비 사업 부문",
+  "진공응용": "알박의 부품·재료·분석 등 응용 사업 부문",
+  "모듈러 디자인": "장비를 표준 모듈로 나눠 설계하는 방식 — 설계 공수·리드타임을 줄인다",
+  "지가사키": "가나가와현 알박 본사·공장",
+  "규슈 공장": "알박의 규슈 생산 거점",
+  "도호쿠 공장": "알박의 도호쿠 생산 거점",
+  "도미사토 공장": "지바현 알박 재료 공장(재료 생산 철수)"
+ },
+ "names": [
+  "ULVAC",
+  "알박",
+  "Tokyo Electron",
+  "TEL",
+  "도쿄일렉트론",
+  "Kokusai Electric",
+  "고쿠사이",
+  "SCREEN",
+  "Shibaura Mechatronics",
+  "시바우라",
+  "Applied Materials",
+  "AMAT",
+  "Lam Research",
+  "LRCX",
+  "Canon",
+  "캐논",
+  "TSMC",
+  "삼성전자",
+  "SK하이닉스",
+  "Gartner",
+  "ADL",
+  "yfinance",
+  "Easyconomics",
+  "TradingView",
+  "Quartr",
+  "닛케이"
+ ],
+ "social": {
+  "none": "Quantral 미수록 — 일본 상장 종목"
+ },
+ "people_pack": {
+  "route": "edinet",
+  "note": "접속 키 대기 — 유가증권보고서 '役員の状況'은 이번 회차 미열람"
+ },
+ "scenario_probs": {
+  "bear": 0.3,
+  "base": 0.4,
+  "bull": 0.3
+ },
+ "scenario_probs_why": "다음 해 컨센서스 범위·애널리스트 수가 없어 계산 구간이 좁게 잘린다. 1Q 수주 ¥116.6B(분기 최고)와 FY27 예상 상향이 기본 구간을 받쳐 기본 +10%p, 리드타임 이연과 디스플레이 반동이 약세를 지킨다",
+ "overrides": {
+  "growth_base": {
+   "start": 0.08,
+   "end": 0.06,
+   "decay": 0.5
+  },
+  "margin_base": {
+   "target": 0.14,
+   "year_target": 5,
+   "lr": 0.15,
+   "lam": 0.3
+  },
+  "s2c": 1.4,
+  "why": "FY27 회사 예상 매출 ¥283.0B(+5%)에서 리드타임 이연분이 FY28로 넘어가 8%에서 출발해 반도체 장비 장기 성장 6%로 줄인다. 장기 영업이익률 14%는 회사 FY28 목표 15%와 FY27 예상 10.6% 사이 — FY31 22% 목표는 사업 매각·반도체전자 비중 60%가 전제라 넣지 않았다. 자본 회전 1.4는 FY26 매출 ¥269.1B ÷ 투하자본 ¥188.4B"
+ },
+ "multiples_now": {
+  "pe_fwd": 14.99,
+  "pe_fwd2": 11.82,
+  "pe_fwd3": 10.36
+ },
+ "forward": {
+  "as_of": "2026-12-18",
+  "ntm": {
+   "eps": 468.8,
+   "revenue": 274.3,
+   "ebit": 31.5,
+   "ebitda": 42.3,
+   "rev_ttm": 289.7
+  },
+  "horizons": {
+   "2": {
+    "eps": 594.6,
+    "ext": 4
+   },
+   "3": {
+    "eps": 678.7,
+    "ext": 4
+   }
+  },
+  "guided": {
+   "eps": false,
+   "ebitda": false
+  },
+  "src": {
+   "pe_fwd": "시세 원천 연간 추정 + 외삽"
+  },
+  "source": "NTM(2027-01~2027-12) EPS ¥468.8 = FY27 컨센서스 ¥441.03 − 1Q 실적 ¥115.50(남은 3개 분기 ¥325.53) + FY28 추정 ¥573 ÷ 4(¥143.3). NTM 매출 ¥274.3B = FY27 컨센서스 ¥272.6B − 1Q ¥73.3B + FY28 1분기 약 ¥75B(추정), EBIT ¥31.5B(11.5%, 추정), EBITDA = EBIT + 감가상각 약 ¥10.8B. Fwd 2Y ¥594.6 = FY28 남은 3개 분기(¥573 × 0.75) + FY29 1분기(FY28 × 1.15 ÷ 4), Fwd 3Y ¥678.7 = FY29 남은 3개 분기 + FY30 1분기(× 1.12) — 공개 컨센서스 없어 회사 FY28 목표·FY31 목표 사이로 외삽(추정, ext 4)"
+ },
+ "history": {
+  "pe_fwd": [],
+  "ev_ebitda_fwd": [],
+  "pe_ttm": [
+   {
+    "date": "2025-12-30",
+    "value": 27.9
+   },
+   {
+    "date": "2026-03-31",
+    "value": 31.5
+   },
+   {
+    "date": "2026-06-30",
+    "value": 29.8
+   },
+   {
+    "date": "2026-09-30",
+    "value": 18.5
+   }
+  ]
+ },
+ "raw": {
+  "retrieved_at": "2026-12-19T23:10:00+09:00",
+  "shares_cover_implied": 0.049178,
+  "fiscal_profile": {
+   "companyKey": "TSE:6728",
+   "price": 7028.0,
+   "market_cap": 345.593,
+   "total_cash": 130.869,
+   "total_debt": 48.02,
+   "shares_outstanding": 0.049173805,
+   "as_of": "2026-12-18",
+   "balance_date": "2026-09-30",
+   "note": "Fiscal.ai는 일본 종목 키가 없다('Company not found' — XJPX_6728·TSE_6728). 가격·시총·현금·차입은 yfinance 개요(Easyconomics company_profile jp: ¥7,028·¥345.6B·주식 49.17M)",
+   "auditUrl": "https://finance.yahoo.com/quote/6728.T/"
+  },
+  "yfinance_profile": {
+   "price": 7028.0,
+   "market_cap": 345.593,
+   "total_cash": 130.869,
+   "total_debt": 48.02,
+   "forward_pe": 10.72,
+   "eps_forward": 655.65,
+   "eps_trailing": 428.93,
+   "revenue": 289.7,
+   "shares_outstanding": 0.049173805,
+   "high_52w": 11420.0,
+   "low_52w": 5964.0
+  },
+  "quarters_gaap": {
+   "rev": {
+    "2025Q4": 71.2,
+    "2026Q1": 67.7,
+    "2026Q2": 77.5,
+    "2026Q3": 73.3
+   },
+   "op_income": {
+    "2025Q4": 6.2,
+    "2026Q1": 6.3,
+    "2026Q2": 4.9,
+    "2026Q3": 6.191
+   },
+   "net_income": {
+    "2025Q4": 4.5,
+    "2026Q1": 2.9,
+    "2026Q2": 8.0,
+    "2026Q3": 5.68
+   },
+   "note": "일본 기준 보고 값 — 설명자료 33쪽(억 엔), 2026Q3 = 1Q FY27 결산 요약(백만 엔)"
+  },
+  "balance_2026_06_30": {
+   "equity": 249.2,
+   "cash": 105.0,
+   "debt_current": 0.0,
+   "debt_lt": 44.2,
+   "lease_lt": 0.0,
+   "debt_note": "유이자부채 합계 ¥44.2B(유동·비유동 구분 미대조 — 비유동에 몰아 적음), 순자산은 비지배지분 포함",
+   "receivables": 89.5,
+   "inventory": 71.1,
+   "other_current": 36.5,
+   "ppe": 80.4,
+   "investments_other": 31.7,
+   "total_assets": 414.0,
+   "payables": 39.2,
+   "contract_liabilities": 39.9,
+   "other_current_liab": 73.9,
+   "other_noncurrent_liab": 7.5,
+   "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+  },
+  "bs_q3fy26_2026_03_31": {
+   "total_assets": 390.851,
+   "net_assets": 237.007,
+   "equity_ratio": 0.588,
+   "source": "https://www2.infomart.co.jp/web/jp/images/upload/3690/010120260512525588_22881543.pdf"
+  },
+  "cashflow_1q27": {
+   "ocf": 15.997,
+   "investing": 7.001,
+   "fcf": 23.0,
+   "source": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH",
+   "note": "투자활동 부호는 요약에서 확인 못 함 — FCF ¥23.0B와 맞추면 유입"
+  },
+  "annual_fy26": {
+   "rev": 269.13,
+   "op": 19.598,
+   "orders": 324.228,
+   "ni": 17.1,
+   "eps": 347.41,
+   "capex": 17.99,
+   "da": 10.807,
+   "dps": 152,
+   "source": "https://www.gyokaidigest.com/companies/ulvac/report/2026-FY"
+  },
+  "estimates_sales_m": {
+   "2026Q1": 67700,
+   "2026Q2": 77500,
+   "2026Q3": 73299,
+   "2026Q4": 69030
+  },
+  "estimates_note": "2026Q1~Q3 = 실적(회계 3Q FY26~1Q FY27), 2026Q4(2Q FY27) = 시세 원천 추정(11/15 저장)",
+  "rev_basis": "gaap(일본 기준)",
+  "margin_basis": "gaap"
+ },
+ "margin": {
+  "as_of": "2026-09-30",
+  "basis": "일본 기준(보고)",
+  "summary": "1Q FY27 매출총이익률 29.2%(전년 1Q 29.7%), 판관비율 20.8%(전년 25.4%), 영업이익률 8.4%(전년 4.3%). FY26 매출총이익률 28.9%는 EV 관련 일회성 비용과 디스플레이 비중 상승으로 2.9%p 내려갔고, 회사는 FY27에 반도체·희토류 고수익 안건으로 33.7%를 계획한다",
+  "periods": [
+   {
+    "period": "1Q FY26",
+    "rev": 52.7,
+    "cogs": 37.0,
+    "rd": 3.2,
+    "sga": 10.2,
+    "other": 0.0
+   },
+   {
+    "period": "1Q FY27",
+    "rev": 73.3,
+    "cogs": 51.9,
+    "rd": 3.5,
+    "sga": 11.7,
+    "other": 0.0
+   }
+  ],
+  "costs": [
+   {
+    "name": "부재·모듈 구매(진공 펌프·전원·로봇·밸브·챔버)",
+    "stage": "매출원가",
+    "pct_rev": 0.42,
+    "prior_pct": "미확인",
+    "fixed": 0.1,
+    "driver": "장비 BOM 대부분이 외부 부재 — 부재 공급 제약이 FY26 병목(회사)",
+    "basis": "추정",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+    "input": "semicap"
+   },
+   {
+    "name": "가공·조립 외주·제조 인건비",
+    "stage": "매출원가",
+    "pct_rev": 0.15,
+    "prior_pct": "미확인",
+    "fixed": 0.6,
+    "driver": "공장 인력·조립 공수 — 모듈러 디자인으로 설계 공수 20% 절감",
+    "basis": "추정",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "재료(타깃·금속)",
+    "stage": "매출원가",
+    "pct_rev": 0.07,
+    "prior_pct": "미확인",
+    "fixed": 0.1,
+    "driver": "재료 사업 매출(FY26 10.4%)의 원재료 — 중국·한국 재료 사업 매각으로 줄어듦",
+    "basis": "추정",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "감가상각(제조)",
+    "stage": "매출원가",
+    "pct_rev": 0.028,
+    "prior_pct": "미확인",
+    "fixed": 1.0,
+    "driver": "FY26 감가상각 ¥10.8B 중 제조 몫(추정 75%)",
+    "basis": "추정",
+    "source": "https://the-shashi.com/tse/6728/financials/capex/"
+   },
+   {
+    "name": "연구개발",
+    "stage": "연구개발",
+    "pct_rev": 0.048,
+    "prior_pct": 0.061,
+    "fixed": 0.9,
+    "driver": "FY26 연구개발 ¥13.1B(판관비 내) — 분기 값 미공시라 연간 값을 분기로 나눔(추정)",
+    "basis": "추정",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "판관비(연구개발 제외)",
+    "stage": "판관비",
+    "pct_rev": 0.16,
+    "prior_pct": 0.194,
+    "fixed": 0.7,
+    "driver": "판매 관련 비용 ¥3.0B 증가 예상, 인원 적정화로 약 ¥2B 감소",
+    "basis": "추정",
+    "source": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH"
+   },
+   {
+    "name": "기타 제조원가",
+    "stage": "매출원가",
+    "pct_rev": 0.04,
+    "prior_pct": "미확인",
+    "fixed": 0.5,
+    "driver": "보증·물류 등 — 분해 미공시",
+    "basis": "추정",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   }
+  ],
+  "products": [
+   {
+    "name": "반도체·전자부품 장비",
+    "rev_share": 0.328,
+    "gpm": 0.34,
+    "gpm_basis": "추정 — 품목별 이익률 수치 미공시. FY27 계획 매출총이익률 33.7%를 반도체·희토류가 끌어올린다는 회사 설명(설명자료 13쪽)으로 전사 평균보다 높게 잡음",
+    "bom": [
+     {
+      "item": "부재·모듈 구매(진공 펌프·전원·로봇·밸브·챔버)",
+      "share": [
+       0.5,
+       0.65
+      ],
+      "basis": "추정",
+      "source": "FY26 설명자료 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "펌프·고주파 전원·진공 이송 로봇 일부는 자사 부품(진공응용) — 나머지 외부 조달"
+     },
+     {
+      "item": "가공·조립 외주·제조 인건비",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "FY26 설명자료 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "조립·시험 공수"
+     },
+     {
+      "item": "감가상각(제조)",
+      "share": [
+       0.03,
+       0.06
+      ],
+      "basis": "추정",
+      "source": "FY26 설명자료 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "규슈·지가사키 공장 설비"
+     }
+    ]
+   },
+   {
+    "name": "디스플레이·에너지 장비",
+    "rev_share": 0.237,
+    "gpm": 0.24,
+    "gpm_basis": "추정 — FY26 매출총이익률 하락 이유로 디스플레이 비중 증가를 든 회사 설명(설명자료 7쪽)으로 전사 평균(28.9%)보다 낮게 잡음",
+    "bom": [
+     {
+      "item": "부재·모듈 구매(진공 펌프·전원·로봇·밸브·챔버)",
+      "share": [
+       0.55,
+       0.7
+      ],
+      "basis": "추정",
+      "source": "FY26 설명자료 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "대형 기판 챔버·이송계"
+     },
+     {
+      "item": "가공·조립 외주·제조 인건비",
+      "share": [
+       0.2,
+       0.3
+      ],
+      "basis": "추정",
+      "source": "FY26 설명자료 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "대형 장비 현장 설치"
+     },
+     {
+      "item": "감가상각(제조)",
+      "share": [
+       0.02,
+       0.05
+      ],
+      "basis": "추정",
+      "source": "FY26 설명자료 — 원가 분해 미공시(추정 범위)",
+      "pass_through": "미확인",
+      "why": "공장 설비"
+     }
+    ]
+   }
+  ],
+  "pass_through": "미확인 — 회사는 장비 가격 전가 조항을 공시하지 않는다. FY26 매출총이익률 하락 이유로 EV 관련 일회성 비용과 믹스만 들었다"
+ },
+ "supply": {
+  "as_of": "2026-12-18",
+  "summary": "약한 고리는 장비 부재(진공 펌프·전원·로봇·밸브 등) 공급과 자사 조립 능력이다 — 회사가 FY26 결산 자료에 '부재 공급 위험 현실화'와 '생산 능력 제약'을 직접 적었고, FY27을 공급·생산 제약 해소에 집중하는 해로 정했다",
+  "links": [
+   {
+    "item": "부재·모듈 구매(진공 펌프·전원·로봇·밸브·챔버)",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "외부 부재 공급사(회사명 공시 없음)",
+      "role": "장비 부재·모듈",
+      "status": "회사 발표",
+      "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+     },
+     {
+      "name": "알박 진공응용 부문(자사 펌프·게이지·전원)",
+      "role": "자사 부품 내재화",
+      "status": "회사 발표",
+      "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+     }
+    ],
+    "qualified": 2,
+    "capacity": "부족",
+    "capacity_basis": "FY26 설명자료 15쪽 — 부재 공급 위험 현실화, 공급망 제약 표면화",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": 6,
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "일본(추정)",
+    "secured": "내재화",
+    "why": "부재 하나가 늦으면 장비 출하가 통째로 밀린다",
+    "relief": "FY27 공급사 전략 재검토·부품 공통화·계획 일괄 발주 — 효과 확인 전",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+    "input": "semicap"
+   },
+   {
+    "item": "가공·조립 외주·제조 인건비",
+    "critical": true,
+    "suppliers": [
+     {
+      "name": "알박 자사 공장(지가사키·규슈·도호쿠·한국)",
+      "role": "조립·시험",
+      "status": "회사 발표",
+      "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "빠듯",
+    "capacity_basis": "FY26 설명자료 15·28쪽 — 생산 능력 제약, 물류 공간을 생산 공간으로 전환",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": 1.0,
+    "region_share": "미확인",
+    "region": "일본",
+    "secured": "내재화",
+    "why": "조립 능력이 수주의 매출 전환 속도를 정한다",
+    "relief": "규슈 공장 증강 투자 검토·지가사키 희토류 장비 생산 개시 — 증강은 검토 단계",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "item": "재료(타깃·금속)",
+    "critical": false,
+    "suppliers": [
+     {
+      "name": "알박 재료 사업(일본·한국)",
+      "role": "스퍼터링 타깃",
+      "status": "회사 발표",
+      "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+     }
+    ],
+    "qualified": 1,
+    "capacity": "여유",
+    "capacity_basis": "중국 재료 사업 양도·일본 도미사토 재료 생산 철수 — 축소 중",
+    "lead_weeks": "미확인",
+    "lead_normal": "미확인",
+    "requal_months": "미확인",
+    "top_share": "미확인",
+    "region_share": "미확인",
+    "region": "일본·한국",
+    "secured": "내재화",
+    "why": "재료는 축소 사업이라 병목이 아니다",
+    "relief": "해당 없음 — 축소",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   }
+  ]
+ },
+ "capacity": {
+  "as_of": "2026-08-14",
+  "unit": "장비 조립 능력 — 대수·면적 수치는 미공시",
+  "summary": "회사는 생산 능력 수치를 내지 않는다. FY26에 도호쿠 공장 재구축을 끝냈고 FY27에 한국 공장 재구축, 지가사키 공장 희토류 장비 생산 개시, 규슈 공장 반도체전자 증강 투자 검토, 물류 공간의 생산 공간 전환을 진행한다. 설비투자 FY26 ¥18.0B(+14.5%)",
+  "current": {
+   "nameplate": "미확인",
+   "utilization": "미확인",
+   "basis": "회사 미공시",
+   "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+  },
+  "plans": [
+   {
+    "name": "규슈 공장 반도체전자 증강",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "미확인",
+    "capex": "미확인",
+    "blocker": "투자 결정 전(검토 단계)",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "지가사키 공장 희토류 장비 생산",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "2026-08",
+    "capex": "미확인",
+    "blocker": "진공로 수주 시점",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "한국 공장 재구축",
+    "add": "미확인",
+    "stage": "발표",
+    "online": "2027-06",
+    "capex": "미확인",
+    "blocker": "사업 재편 일정",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "도호쿠 공장 재구축",
+    "add": "미확인",
+    "stage": "가동",
+    "online": "2026-06",
+    "capex": "미확인",
+    "blocker": "인원 적정화",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   }
+  ],
+  "capex": [
+   {
+    "period": "FY25 실적",
+    "capex": 15.71,
+    "rev": 251.2,
+    "kind": "실적"
+   },
+   {
+    "period": "FY26 실적",
+    "capex": 17.99,
+    "rev": 269.13,
+    "kind": "실적"
+   }
+  ],
+  "facilities": {
+   "count": 5,
+   "count_basis": "FY26 결산 설명자료에 이름이 나온 생산 거점만 센다 — 유가증권보고서 '설비의 상황' 미열람이라 전체 거점 수는 미확인",
+   "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+   "items": [
+    {
+     "name": "지가사키 본사 공장",
+     "location": "일본 가나가와현 지가사키시",
+     "owned": "미확인",
+     "use": "본사·장비 조립, FY27 희토류 장비 생산 개시",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "규슈 공장",
+     "location": "일본 규슈(세부 위치 미대조)",
+     "owned": "미확인",
+     "use": "반도체전자 장비 — 증강 투자 검토",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "도호쿠 공장",
+     "location": "일본 도호쿠(세부 위치 미대조)",
+     "owned": "미확인",
+     "use": "재구축 완료(FY26) — 인원 적정화 동반",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 능력 미공시",
+     "status": "가동"
+    },
+    {
+     "name": "도미사토 공장",
+     "location": "일본 지바현 도미사토시",
+     "owned": "미확인",
+     "use": "재료 관련 생산 철수(FY26)",
+     "capacity": "미확인",
+     "capacity_basis": "철수",
+     "status": "매각·폐쇄 예정"
+    },
+    {
+     "name": "한국 공장",
+     "location": "한국(세부 위치 미대조)",
+     "owned": "미확인",
+     "use": "FY27 재구축 — 한국 재료 사업 양도 예정",
+     "capacity": "미확인",
+     "capacity_basis": "거점별 능력 미공시",
+     "status": "증설 중"
+    }
+   ]
+  },
+  "sites_none": "결산 자료는 거점 좌표·부지 면적을 밝히지 않는다"
+ },
+ "narrative": {
+  "as_of": "2026-12-18",
+  "stage": "소멸",
+  "crowding": "낮음",
+  "summary": "AI 데이터센터 투자로 PVD 공정과 희토류 자석 진공로가 함께 크는 일본 진공 장비사라는 이야기다. 수주는 FY26 ¥324.2B·1Q FY27 ¥116.6B로 최고인데, 매출·이익 전환이 늦다는 것이 8월 결산에서 드러나 주가는 5월 장중 고점 ¥11,420에서 40% 가까이 내려왔다",
+  "layers": {
+   "sell_side": {
+    "metrics": [
+     [
+      "시세 원천 컨센서스",
+      "FY27 EPS ¥441.03(회사 예상 ¥406.68보다 높다)",
+      "jp_consensus.csv",
+      "2026-11-15"
+     ],
+     [
+      "애널리스트 의견 분포",
+      "미확인(yfinance 0명)",
+      "Easyconomics",
+      "2026-12-18"
+     ]
+    ],
+    "read": "컨센서스 EPS가 회사 예상보다 8% 높다 — 시장은 회사가 보수적으로 잡았다고 본다(추정). 의견 분포·목표가는 확인하지 못했다"
+   },
+   "buy_side": {
+    "metrics": [
+     [
+      "기관 보유",
+      "73.3%",
+      "yfinance 개요",
+      "2026-12-18"
+     ],
+     [
+      "내부자 보유",
+      "0.7%",
+      "yfinance 개요",
+      "2026-12-18"
+     ]
+    ],
+    "read": "대량 보유 변동 자료는 이번 회차에 확인하지 못했다"
+   },
+   "retail": {
+    "metrics": [
+     [
+      "일 거래량",
+      "12/18 48.3만 주(평균 53.1만 주의 0.9배)",
+      "yfinance 개요",
+      "2026-12-18"
+     ],
+     [
+      "텔레그램 공개 채널",
+      "언급 없음",
+      "tg_channels·딘스티커",
+      "2026-12-19"
+     ]
+    ],
+    "read": "리테일 관심은 낮다. 한국 공개 채널에서 다뤄지지 않았다"
+   },
+   "media": {
+    "metrics": [
+     [
+      "보도 초점",
+      "FY26 수주 최고·영업이익 −26%",
+      "업계 요약 매체 제목",
+      "2026-08-14"
+     ],
+     [
+      "보도 초점",
+      "1Q 수주 +93%·예상 상향",
+      "결산 요약",
+      "2026-11-10"
+     ]
+    ],
+    "read": "8월에는 '수주 최고, 이익 감소', 11월에는 '수주 급증·예상 상향'이 제목이었다"
+   }
+  },
+  "factors": [
+   {
+    "name": "AI 데이터센터 반도체 공정(PVD·패키징)",
+    "thesis": "하드마스크·금속 배선·패키징 공정 증가로 PVD·애싱 장비 채택이 넓어진다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "약"
+    },
+    "drives": "both",
+    "quant": "반도체전자 수주 FY26 ¥113.3B(+61%), FY27 계획 ¥115.5B, FY28 ¥140B 목표",
+    "status": "강화",
+    "falsifier": "FY27 반도체전자 수주 ¥100B 미만",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "희토류 자석 공급망 재편",
+    "thesis": "미국 중심 공급망 재구축으로 진공 용해로·소결로 주문이 는다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "중",
+     "buy": "중",
+     "retail": "중"
+    },
+    "drives": "revision",
+    "quant": "진공로 수주 FY25 ¥7.6B → FY26 ¥18.2B → FY27 목표 ¥20B 이상",
+    "status": "강화",
+    "falsifier": "FY27 진공로 수주 ¥15B 미만",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "사업 정리·고정비 개혁",
+    "thesis": "저수익 사업 매각과 인원 적정화(약 ¥2B)로 이익률이 FY28 15%로 오른다",
+    "inputs": "이익률",
+    "who": {
+     "sell": "중",
+     "buy": "강",
+     "retail": "약"
+    },
+    "drives": "multiple",
+    "quant": "FY26 4개사·FY27 4개사 비연결화, FY27 영업이익률 예상 10.6%(8월 계획 11.0%에서 낮아짐)",
+    "status": "약화",
+    "falsifier": "FY28 영업이익률 12% 미만",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   {
+    "name": "수주는 쌓이는데 매출이 안 나온다(반대 내러티브)",
+    "thesis": "부재 공급·생산 능력 제약으로 수주가 이익으로 늦게 바뀌고, 디스플레이 반동이 겹친다",
+    "inputs": "매출 성장",
+    "who": {
+     "sell": "강",
+     "buy": "강",
+     "retail": "중"
+    },
+    "drives": "both",
+    "quant": "FY26 수주 +44%인데 영업이익 −26%, FY27 계획에 리드타임 장기화로 FY28 이연 명시",
+    "status": "강화",
+    "falsifier": "2Q FY27 매출 ¥73.7B(상반기 예상 내포) 초과와 리드타임 단축 발언",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   }
+  ],
+  "lead": {
+   "summary": "알박은 디스플레이·전지 장비 회사에서 AI 반도체 공정·희토류 자석 장비 회사로 무게를 옮기는 중이다. FY26 수주 ¥324.2B(+44%)와 1Q FY27 수주 ¥116.6B(+93%)로 주문은 최고인데, 부재 공급·생산 능력 제약 때문에 FY26 영업이익은 26% 줄었다. 주가는 5월 장중 고점 ¥11,420에서 ¥7,028까지 내려왔다 — 수주가 이익으로 바뀌는 속도를 시장이 의심한다",
+   "value_story": "기업가치는 ① 쌓인 수주가 부재 공급·조립 능력 제약을 넘어 FY28 매출·이익으로 바뀌는지 ② 반도체 PVD·패키징 공정 채택이 FY28 반도체전자 수주 ¥140B 목표로 이어지는지 ③ 희토류 자석 진공로가 일회성 주문이 아니라 연 ¥20B 이상 사업이 되는지 ④ 사업 매각 뒤 영업이익률이 15%로 오르는지에 달렸다",
+   "premium": {
+    "multiple": "Fwd 1Y P/E 15.0배, 동종 6곳 중앙값 14.7배(TEL 23.6 · 고쿠사이 21.0 · Lam 16.2 · AMAT 13.2 · SCREEN 12.5 · 시바우라 11.5). 후행 P/E 2026-03 31.5배 → 2026-09 18.5배 → 지금 16.4배. 이익은 늘었는데 배수가 절반 가까이 줄었다",
+    "eps": "EPS FY26 ¥347.41 → FY27 컨센서스 ¥441.03(회사 ¥406.68) → FY28 추정 ¥573. 1Q FY27 EPS ¥115.50은 발표 전 추정 ¥88.48을 30.5% 넘었다"
+   },
+   "why_excited": "1~5월에는 AI 반도체 공정 수혜와 2월 중간 결산(수주 증가)으로 주가가 ¥7,080(2025-12-30 종가)에서 5/12 장중 ¥11,420까지 올랐다. 식은 이유: 5/13 3Q 결산(영업이익 예상 하향) 다음 날 −7.8%, 8/17 FY26 결산 뒤 −16.0% — 수주 최고인데 이익이 줄고 FY27 매출 일부가 FY28로 밀린다는 계획이 나왔다",
+   "products": [
+    {
+     "kind": "제품",
+     "name": "반도체·전자부품 장비",
+     "what": "스퍼터링(PVD)·애싱·식각·이온 주입 장비",
+     "use": "로직·메모리 배선·하드마스크, 첨단 패키징, 파워 반도체",
+     "money": "공정에 채택되면 고객 증설마다 장비를 판다",
+     "rev_share": 0.328,
+     "rev_share_prev": 0.354,
+     "mix_basis": "FY26 ¥88.3B ÷ ¥269.1B, 전년 ¥89.0B ÷ ¥251.2B",
+     "name_en": "semiconductor sputtering system",
+     "what_en": "A multi-chamber vacuum sputtering deposition tool for 300mm wafers in a cleanroom",
+     "use_en": "semiconductor fab",
+     "part_en": "vacuum process chamber"
+    },
+    {
+     "kind": "제품",
+     "name": "디스플레이·에너지 장비",
+     "what": "대형 기판 증착 장비(OLED·전지)",
+     "use": "OLED 패널·이차전지",
+     "money": "패널 공장 신설 때 대형 주문",
+     "rev_share": 0.237,
+     "rev_share_prev": 0.211,
+     "mix_basis": "FY26 ¥63.7B ÷ ¥269.1B, 전년 ¥53.1B ÷ ¥251.2B",
+     "name_en": "large-area display deposition system",
+     "what_en": "A large in-line vacuum deposition system for glass display panels",
+     "use_en": "display panel factory",
+     "part_en": "substrate transfer chamber"
+    },
+    {
+     "kind": "제품",
+     "name": "진공 부품",
+     "what": "진공 펌프·게이지·리크 디텍터·고주파 전원",
+     "use": "반도체 장비·연구소·일반 산업",
+     "money": "장비 설치 기반에 소모·교체 수요",
+     "rev_share": 0.136,
+     "rev_share_prev": 0.159,
+     "mix_basis": "FY26 ¥36.5B ÷ ¥269.1B, 전년 ¥39.9B ÷ ¥251.2B",
+     "name_en": "vacuum pump",
+     "what_en": "An industrial dry vacuum pump unit",
+     "use_en": "vacuum equipment",
+     "part_en": "pump rotor housing"
+    }
+   ],
+   "lenses": [
+    {
+     "lens": "구조적 체질 변화",
+     "change": "반도체전자 수주가 FY26 ¥113.3B로 전체의 35%, FY31 반도체전자 비중 60% 이상이 목표 — 디스플레이·재료는 축소·매각",
+     "evidence": "FY26 설명자료 6·17·24쪽",
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "FY27 반도체전자 매출 ¥100B 미만"
+    },
+    {
+     "lens": "고부가 믹스 확장",
+     "change": "FY27 매출총이익률 계획 33.7%(FY26 28.9%) — 반도체·희토류 고수익 안건",
+     "evidence": "FY26 설명자료 10·13쪽",
+     "drives": "revision",
+     "status": "정황",
+     "falsifier": "1Q~2Q FY27 매출총이익률 30% 미만 지속(1Q 29.2%)"
+    },
+    {
+     "lens": "기술 혁신",
+     "change": "하이브리드 본딩용 플라즈마 표면 활성화, CPO용 박막 니오브산리튬 성막, 유리 기판 패널 성막 — FY29 이후 적용",
+     "evidence": "FY26 설명자료 23쪽",
+     "drives": "multiple",
+     "status": "정황",
+     "falsifier": "FY28까지 하이브리드 본딩·CPO 장비 수주 공시 없음"
+    },
+    {
+     "lens": "실행 속도",
+     "change": "해당 없음(이유: 회사가 주문→출하 리드타임을 개월 수로 공시하지 않는다 — FY26 결산 자료는 장비 리드타임 장기화로 FY27 매출 일부가 FY28로 이연되고 제조 리드타임 단축은 진행 중이라고만 했다)",
+     "evidence": "FY26 설명자료 11·15쪽",
+     "drives": "revision",
+     "status": "약화",
+     "falsifier": "2Q FY27 결산에서 리드타임 단축과 매출 예상 상향"
+    },
+    {
+     "lens": "M&A",
+     "change": "인수가 아니라 매각 — 중국 재료 사업·펌프용 모터 사업 양도, 연결 자회사 FY26 4곳·FY27 4곳 비연결화, 12/18 자회사 주식 양도 완료",
+     "evidence": "FY26 설명자료 27쪽, 12/18 적시공시",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "추가 매각 뒤에도 FY28 영업이익률 12% 미만"
+    },
+    {
+     "lens": "고객의 지출 예산",
+     "change": "장비는 전부 고객 설비투자(CAPEX)다 — 반도체·디스플레이·희토류 자석 공장 신증설. 부품·재료 일부만 고객 운영비",
+     "evidence": "FY26 설명자료 6쪽 품목 매출",
+     "budgets": [
+      {
+       "business": "반도체·전자부품 장비",
+       "budget": "CAPEX",
+       "line": "반도체 제조사 팹 설비투자",
+       "share": 0.328,
+       "driver": "AI 데이터센터용 로직·메모리·패키징 증설",
+       "evidence": "FY26 품목 매출 32.8%"
+      },
+      {
+       "business": "디스플레이·에너지 장비",
+       "budget": "CAPEX",
+       "line": "패널·전지 공장 설비투자",
+       "share": 0.237,
+       "driver": "OLED 라인 투자 주기",
+       "evidence": "FY26 품목 매출 23.7%"
+      },
+      {
+       "business": "진공 부품·재료",
+       "budget": "혼합",
+       "line": "장비사 부품 원가·고객 소모품",
+       "share": 0.24,
+       "driver": "설치 기반·장비 생산량",
+       "evidence": "FY26 품목 매출(부품 13.6% + 재료 10.4%)"
+      }
+     ],
+     "drives": "multiple",
+     "status": "강화",
+     "falsifier": "주요 메모리·로직 고객의 2027년 설비투자 감액 발표"
+    }
+   ],
+   "policy": {
+    "fiscal": {
+     "change": "해당 없음(이유: 일본 기업이고 미국 재정정책과 직접 연결된 보조금·계약 공시가 없다)",
+     "evidence": "FY26 결산 자료",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "미국 희토류 자석 공장 보조금 사업의 알박 장비 수주 공시",
+     "house": {
+      "level": 1,
+      "why": "관련 미국 의회 논의 없음"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "orders": {
+     "change": "해당 없음(이유: 미국 희토류 공급망 행정 조치는 고객의 진공로 투자를 거친 간접 영향 — 회사 공시는 정성뿐)",
+     "evidence": "FY26 설명자료 25·26쪽",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "미국 고객의 진공로 대형 수주 공시",
+     "house": {
+      "level": 1,
+      "why": "미국 행정명령 직접 대상 아님"
+     },
+     "senate": {
+      "level": 1,
+      "why": "같음"
+     }
+    },
+    "laws": {
+     "change": "해당 없음(이유: 연관 입법 공시 없음)",
+     "evidence": "FY26 결산 자료",
+     "drives": "multiple",
+     "status": "유지",
+     "falsifier": "관련 법안 발의"
+    }
+   }
+  }
+ },
+ "debate": {
+  "panel": [
+   {
+    "seat": "Strong Buy",
+    "thesis": "수주가 분기 최고이고 1Q EPS가 추정을 30% 넘었다 — 이익 추정은 아직 올라갈 쪽이다",
+    "evidence": [
+     "1Q 수주 ¥116.6B(+93%)",
+     "1Q EPS ¥115.50 vs 추정 ¥88.48"
+    ],
+    "falsifier": "2Q FY27 수주 ¥70B 미만"
+   },
+   {
+    "seat": "Buy",
+    "thesis": "FY27은 고정비 개혁의 해, FY28이 성장의 해다 — 회사 목표 영업이익 ¥39B는 지금 배수로 싸다",
+    "evidence": [
+     "FY28 영업이익 목표 ¥39B 이상",
+     "Fwd 1Y P/E 15.0배 vs 동종 14.7배"
+    ],
+    "falsifier": "FY28 목표 철회"
+   },
+   {
+    "seat": "Neutral",
+    "thesis": "수주와 매출 사이의 병목(부재·조립)이 풀리기 전에는 배수가 오르기 어렵다",
+    "evidence": [
+     "회사: 수주를 매출·이익으로 바꾸지 못한 것이 명확한 과제",
+     "리드타임 장기화로 FY28 이연"
+    ],
+    "falsifier": "2Q FY27 매출 ¥73.7B 초과·리드타임 단축"
+   },
+   {
+    "seat": "Sell",
+    "thesis": "1Q 이익의 일부는 환차익이고 이익률 예상은 오히려 내려갔다",
+    "evidence": [
+     "1Q 환차익 ¥2.34B",
+     "FY27 영업이익률 예상 11.0% → 10.6%"
+    ],
+    "falsifier": "2Q 영업이익률 11% 이상"
+   },
+   {
+    "seat": "Strong Sell",
+    "thesis": "디스플레이 반동과 사업 매각으로 매출 기반이 줄어 FY28 성장이 꺼진다",
+    "evidence": [
+     "FY27 계획 디스플레이 매출 −24%",
+     "매각에 따른 영업이익 박리"
+    ],
+    "falsifier": "FY27 매출 예상 추가 상향"
+   }
+  ],
+  "rounds": [
+   {
+    "round": "개회",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "1Q 수주 ¥116.6B는 분기 최고다. EPS ¥115.50은 추정 ¥88.48을 30% 넘었다"
+     },
+     {
+      "seat": "Buy",
+      "text": "회사 FY28 영업이익 목표 ¥39B다. 지금 배수는 동종 중앙값과 같다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "회사 스스로 수주를 매출로 못 바꾼 것을 과제로 적었다"
+     },
+     {
+      "seat": "Sell",
+      "text": "1Q 경상이익에 환차익 ¥2.34B가 있다. 이익률 예상은 내려갔다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "디스플레이는 FY27 계획에서 24% 줄고 매각으로 이익도 빠진다"
+     }
+    ]
+   },
+   {
+    "round": "반박1",
+    "remarks": [
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "수주 최고는 FY26에도 있었다. 그때 영업이익은 26% 줄었다"
+     },
+     {
+      "seat": "Strong Buy",
+      "to": "Sell",
+      "text": "환차익은 경상이익 얘기다. 영업이익 ¥6.19B는 전년 1Q ¥2.3B의 2.7배다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Buy",
+      "text": "FY28 목표는 FY27 계획이 ¥255B일 때 만든 숫자다. 매출 상향 뒤 갱신이 없다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Strong Sell",
+      "text": "디스플레이 감소는 이미 8월 계획에 있었다. 11월에 매출 예상을 오히려 ¥28B 올렸다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Buy",
+      "text": "매출 상향 ¥28B에 영업이익은 ¥2B만 늘었다. 늘어난 매출의 이익률이 7%다"
+     }
+    ]
+   },
+   {
+    "round": "반박2",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "to": "Neutral",
+      "text": "1Q 잉여현금흐름 ¥23.0B다. 현금이 먼저 들어오고 있다"
+     },
+     {
+      "seat": "Neutral",
+      "to": "Strong Buy",
+      "text": "그 현금에는 사업 매각 대금이 섞였다. 영업현금흐름은 ¥16.0B다"
+     },
+     {
+      "seat": "Sell",
+      "to": "Strong Buy",
+      "text": "1Q 매출총이익률 29.2%는 계획 33.7%에 못 미친다"
+     },
+     {
+      "seat": "Buy",
+      "to": "Sell",
+      "text": "고수익 반도체·희토류 안건은 하반기 매출 비중이 크다고 회사가 계획했다"
+     },
+     {
+      "seat": "Strong Sell",
+      "to": "Strong Buy",
+      "text": "애널리스트 수도 모르는 컨센서스 하나로 30% 서프라이즈를 말하기 어렵다"
+     }
+    ]
+   },
+   {
+    "round": "최종",
+    "remarks": [
+     {
+      "seat": "Strong Buy",
+      "text": "수주와 1Q 서프라이즈 — 이익 추정은 위로 간다"
+     },
+     {
+      "seat": "Buy",
+      "text": "FY28 이익 목표가 지금 배수를 정당화한다"
+     },
+     {
+      "seat": "Neutral",
+      "text": "병목이 풀리는 증거를 2월에 본 뒤 판단해도 늦지 않다"
+     },
+     {
+      "seat": "Sell",
+      "text": "늘어난 매출의 이익률이 낮다"
+     },
+     {
+      "seat": "Strong Sell",
+      "text": "매출 기반이 줄어 성장이 꺼진다"
+     }
+    ]
+   }
+  ],
+  "final": {
+   "rating": "Neutral",
+   "votes": {
+    "Strong Buy": "Buy",
+    "Buy": "Buy",
+    "Neutral": "Neutral",
+    "Sell": "Neutral",
+    "Strong Sell": "Neutral"
+   },
+   "reason": "수주·1Q 서프라이즈는 살아남았지만, '늘어난 매출의 이익률 7%'와 'FY26에도 수주 최고였는데 이익이 줄었다'는 반박이 배수 재평가 시점을 2Q 결산 뒤로 늦췄다",
+   "dissent": "강세 자리는 FY28 영업이익 목표 ¥39B가 지금 배수에 반영되지 않았다고 끝까지 주장"
+  },
+  "max_shift": 1
+ },
+ "guru": {
+  "horizon_years": 5,
+  "views": {
+   "runway": {
+    "verdict": "fail",
+    "why": "회사 FY31 매출 목표 ¥360B는 FY26 ¥269.1B의 1.34배(연 약 6%)라 5년 2배에 못 미친다. 반대 근거: 사업 매각 뒤 반도체전자만 보면 FY26 ¥88.3B → FY27 계획 ¥107.0B(+21%)로 빠르다",
+    "evidence": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   "moat_returns": {
+    "verdict": "fail",
+    "why": "TTM 영업이익 ¥23.6B × (1 − 30%) ÷ 투하자본 ¥188.4B = ROIC 약 8.8%로 자본비용 근처다. 반대 근거: 표면 분석 장비 점유율 50% 이상, 진공로 높은 점유율",
+    "evidence": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   "reinvestment": {
+    "verdict": "fail",
+    "why": "설비투자 FY26 ¥18.0B는 감가상각 ¥10.8B의 1.7배지만 늘어난 수주가 이익으로 바뀌지 않아 재투자 수익이 아직 낮다. 반대 근거: 6년 누적 현금의 약 70%를 AI·데이터센터 성장 투자에 쓴다는 계획",
+    "evidence": "https://the-shashi.com/tse/6728/financials/capex/"
+   },
+   "people": {
+    "verdict": "fail",
+    "why": "FY26 영업이익 예상을 5월에 ¥28.5B에서 ¥19.0B로 크게 낮췄고 FY27을 '총점검·변혁'의 해로 다시 잡았다 — 실행 신뢰가 약하다. 반대 근거: 과제(부재·생산 제약)를 결산 자료에 스스로 적고 새 체제를 꾸렸다",
+    "evidence": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   },
+   "change": {
+    "verdict": "pass",
+    "why": "FY27 EPS 컨센서스 ¥441.03이 FY26 ¥347.41보다 27% 높고 1Q가 추정을 30% 넘었다 — 이익 방향이 위로 바뀌었다. 반대 근거: 추정 원천이 하나이고 애널리스트 수 미확인",
+    "evidence": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH"
+   },
+   "mispricing": {
+    "verdict": "fail",
+    "why": "5배는 시가총액 약 ¥1.7T로 회사 FY31 영업이익 목표 ¥79B에 P/E 30배를 줘야 닿는다 — 회사 계획을 넘는 경로다",
+    "evidence": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf"
+   }
+  },
+  "dissent": {
+   "view": "people",
+   "why": "수주 최고에도 이익 예상을 크게 낮춘 이력이 있어 FY28 목표의 실행을 숫자로 확인해야 한다"
+  },
+  "hold": {
+   "kpis": [
+    "분기 수주(반도체전자·진공로)",
+    "분기 매출총이익률",
+    "리드타임 단축 발언"
+   ],
+   "years": 3
+  }
+ },
+ "playbook": {
+  "points": [
+   {
+    "title": "수주가 매출로 바뀌는 속도가 주가를 정한다",
+    "claim": "부재 공급·조립 제약이 풀리면 2Q FY27 매출이 상반기 예상 내포치 ¥73.7B를 넘는다",
+    "evidence": "1Q 수주 ¥116.6B, 매출 ¥73.3B — 차이 ¥43.3B가 잔고로 쌓였다",
+    "variant": "시장은 수주 최고에 익숙해져 매출 전환을 의심하지만, 제 판단은 1Q 매출 +39%가 전환이 시작됐다는 신호라는 쪽이다",
+    "proof": "2Q FY27 매출 ¥73.7B 초과(2027-02)",
+    "source": "https://quartr.com/events/ulvac-inc-6728-q1-2027_FLco2TkH",
+    "kvd": "매출 성장",
+    "kpi": "2Q FY27 분기 매출",
+    "threshold": "¥75B 이상(맞음) · ¥68B 미만(틀림)",
+    "by": "2Q FY27 결산(2027-02)",
+    "status": "확인 대기"
+   },
+   {
+    "title": "매출총이익률이 계획 33.7%로 가는지",
+    "claim": "반도체·희토류 고수익 안건이 하반기에 몰려 매출총이익률이 30%를 넘는다",
+    "evidence": "FY27 계획 33.7%, 1Q 29.2%",
+    "variant": "늘어난 매출의 이익률이 낮아(매출 +¥28B에 영업이익 +¥2B) 계획 달성이 어렵다는 반론",
+    "proof": "2Q FY27 매출총이익률 30% 이상",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+    "kvd": "이익률",
+    "kpi": "분기 매출총이익률",
+    "threshold": "2Q 30% 이상(맞음) · 28% 미만(틀림)",
+    "by": "2Q FY27 결산(2027-02)",
+    "status": "확인 대기"
+   },
+   {
+    "title": "희토류 진공로가 두 번째 성장축이 되는지",
+    "claim": "미국 중심 공급망 재편으로 진공로 수주가 FY27 ¥20B 이상",
+    "evidence": "진공로 수주 FY25 ¥7.6B → FY26 ¥18.2B",
+    "variant": "공급망 재편 투자는 정책 의존이라 한두 해 몰렸다 끊길 수 있다",
+    "proof": "상반기 진공로 수주 ¥10B 이상 언급",
+    "source": "https://ir.ulvac.co.jp/ja/ir/newsrelease/pressrelease2026051201/main/0/link/(JP)FY2026.06_FinancialResultsPresentation.pdf",
+    "kvd": "매출 성장",
+    "kpi": "진공로(희토류) 수주",
+    "threshold": "FY27 ¥20B 이상(맞음) · ¥15B 미만(틀림)",
+    "by": "FY27 결산(2027-08)",
+    "status": "확인 대기"
+   }
+  ],
+  "momentum": [
+   {
+    "date": "2026-02-10",
+    "status": "완료",
+    "kind": "생성",
+    "event": "중간 결산 — 수주 증가",
+    "reaction": "+17.0%(2/10 → 2/12)"
+   },
+   {
+    "date": "2026-05-12",
+    "status": "완료",
+    "kind": "확인",
+    "event": "3Q FY26 결산 — 수주 예상 상향·영업이익 예상 하향",
+    "reaction": "-7.8%"
+   },
+   {
+    "date": "2026-08-14",
+    "status": "완료",
+    "kind": "소멸",
+    "event": "FY26 결산·FY27 계획(리드타임 이연)",
+    "reaction": "-16.0%"
+   },
+   {
+    "date": "2026-11-10",
+    "status": "완료",
+    "kind": "확인",
+    "event": "1Q FY27 결산 — 수주 최고·예상 상향",
+    "reaction": "+2.7%"
+   },
+   {
+    "date": "2027-02-09(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "2Q FY27 결산",
+    "check": "2Q 매출 ¥73.7B 초과, 매출총이익률 30% 이상, 리드타임 단축 발언",
+    "then": "셋 중 둘 이상이면 기본 시나리오 위쪽"
+   },
+   {
+    "date": "2027-08(예상)",
+    "status": "예정",
+    "kind": "확인",
+    "event": "FY27 결산·FY28 계획",
+    "check": "FY28 영업이익 목표 ¥39B 이상 유지·갱신 여부",
+    "then": "갱신되면 배수 재평가 근거"
+   }
+  ],
+  "trade": {
+   "watch": "5월 장중 고점 대비 −38% — 이익 추정은 오르는데 후행 배수가 30배대에서 16배대로 내려온 자리다",
+   "confirm": "2Q FY27 결산에서 매출 전환과 매출총이익률 회복",
+   "invalid": "2Q 수주 급감과 상반기 예상 미달"
+  }
+ },
+ "unknown_hunt": [
+  {
+   "item": "FY2027·FY2028 매출·EPS 컨센서스 범위·애널리스트 수·의견 분포·목표가",
+   "tried": [
+    "카부요호 애널리스트 페이지(robots 크롤 지연 20시간 — 자동 수집 안 함)",
+    "yfinance 개요(Easyconomics jp — 애널리스트 0명)",
+    "Fiscal.ai(일본 종목 키 없음)",
+    "TradingView 예측(일일 한도)"
+   ],
+   "found": "FY27 시세 원천 추정 하나(11/15 저장) — FY28은 회사 목표로 외삽"
+  },
+  {
+   "item": "수주잔고 금액(reported_backlog)",
+   "tried": [
+    "FY26 결산 설명자료",
+    "1Q FY27 결산 요약(Quartr)",
+    "3Q FY26 결산 단신"
+   ],
+   "found": "없음 — 결산 단신 본문(JPX)은 자동 접속 403"
+  },
+  {
+   "item": "수주 건별 진척·마진(progress·margin)",
+   "tried": [
+    "FY26 결산 설명자료",
+    "1Q 결산 요약",
+    "적시공시 목록(레이더 수집함)"
+   ],
+   "found": "없음 — 장비 수주는 건별 공시가 없다"
+  },
+  {
+   "item": "품목별 매출총이익률",
+   "tried": [
+    "FY26 설명자료 34쪽(품목별 이익률 순위)",
+    "3Q 결산 단신",
+    "1Q 결산 요약"
+   ],
+   "found": "순위만 공개 — 수치 미공시라 추정값으로 씀"
+  },
+  {
+   "item": "가격 전가(pass_through)·원가 요인별 비중(prior_pct)",
+   "tried": [
+    "FY26 설명자료 7·13쪽(이익률 요인)",
+    "1Q 결산 요약",
+    "3Q 결산 단신"
+   ],
+   "found": "없음 — 원가 분해 미공시, 추정 범위로 씀"
+  },
+  {
+   "item": "공급 리드타임(lead_weeks·lead_normal)·재인증 기간·1위 점유율·지역 비중",
+   "tried": [
+    "FY26 설명자료 15·28쪽(부재 조달 L/T 단축 목표)",
+    "1Q 결산 요약",
+    "회사 개요(yfinance)"
+   ],
+   "found": "주 단위 값 미공시"
+  },
+  {
+   "item": "장비 납기 리드타임(실행 속도)",
+   "tried": [
+    "FY26 설명자료 11·15쪽('L/T 장기화')",
+    "1Q 결산 요약",
+    "도쿄일렉트론 공개 자료(동종 납기 — 같은 기준 없음)"
+   ],
+   "found": "없음 — 회사가 개월 수를 공개하지 않아 실행 속도 렌즈는 해당 없음으로 둔다"
+  },
+  {
+   "item": "생산 거점 소유 형태·능력·가동률·세부 위치·증설 CAPEX(owned·nameplate·utilization·capex)",
+   "tried": [
+    "FY26 설명자료 27·28쪽",
+    "유가증권보고서 '설비의 상황'(전자공시 키 대기)",
+    "회사 개요(yfinance)"
+   ],
+   "found": "없음 — 이번 회차 미열람"
+  },
+  {
+   "item": "경영진 이름·경력(since)",
+   "tried": [
+    "FY26 결산 설명자료",
+    "유가증권보고서 '役員の状況'(전자공시 키 대기)",
+    "1Q 결산 요약"
+   ],
+   "found": "없음 — 이번 회차 미대조"
+  },
+  {
+   "item": "지역별 매출",
+   "tried": [
+    "FY26 설명자료",
+    "3Q 결산 단신",
+    "회사 개요(yfinance)"
+   ],
+   "found": "없음 — 분기 자료에 지역 분해 없음"
+  },
+  {
+   "item": "급락일 원인(7/28·8/17 외·10/22·11/5·11/20)",
+   "tried": [
+    "레이더 수집함 21일",
+    "웹 검색(일본어 결산·주가 기사)",
+    "적시공시 제목"
+   ],
+   "found": "8/17만 FY26 결산으로 특정 — 나머지는 원인 미확인"
+  },
+  {
+   "item": "동종 분기말 후행 P/E(멀티플 프리미엄 추이)",
+   "tried": [
+    "TradingView 재무 이력(일일 한도)",
+    "yfinance 개요(현재값만)",
+    "Fiscal.ai(일본 동종 키 없음)"
+   ],
+   "found": "없음 — 대상 4개 분기만 실음"
+  },
+  {
+   "item": "분기 연구개발비·감가상각",
+   "tried": [
+    "FY26 설명자료(연간만)",
+    "3Q 결산 단신",
+    "1Q 결산 요약"
+   ],
+   "found": "연간 값만 — 분기는 연간 ÷ 4 추정"
+  }
+ ]
+}
