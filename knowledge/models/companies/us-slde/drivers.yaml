@@ -1,0 +1,111 @@
+auto: true
+id: us-slde
+name: Slide Insurance Holdings
+ticker: SLDE
+unit: B$
+unit_usd: 1000000000.0
+industry: insurance_pc
+region_mix:
+  US: 1.0
+tax: 0.25
+horizon: 10
+as_of: '2026-12-19'
+market:
+  date: '2026-12-19'
+  price: 26.67
+  shares: 0.127522
+  net_debt: 0.027613
+  source: 가격 = 2026-12-18 종가(TradingView 일봉). 주식 = 3Q26 10-Q 표지 117,248,652주(2026-10-29).
+    현금 = 9/30 현금 $700.6M + 제한 현금 $0.8M + 변동지분실체 제한 현금 $1,015.7M(Fiscal.ai 현금 합 $1.717B).
+    차입 = 장기 차입 $27.6M(리스 $8.5M은 leases로 따로). 보험사라 현금·투자는 보험 부채(미경과 보험료 $983.6M·손해
+    준비금 $503.9M·재보험료 미지급 $324.2M)를 받치는 영업 자산이다 — 현금 전액을 customer_deposits로 넣어 순현금을
+    0으로 둔다(지분 현금흐름 방식). 10/26 새 대출 계약으로 기존 차입을 상환하고 $50M을 빌렸다(8-K) — 차입은 약 $50M으로
+    늘었다(차이 $22M, 시가총액의 0.7%) https://www.sec.gov/Archives/edgar/data/1886428/000119312526437802/slde-20260930.htm
+rev0: 1.6
+ic0: 1.338739
+scenarios:
+  base:
+    prob: 0.35
+    growth:
+      start: 0.0875
+      end: 0.035
+      decay: 0.7
+    margin:
+      m0: 0.424
+      target: 0.36
+      year_target: 3
+      lr: 0.3
+      lam: 0.35
+      anchors:
+      - 0.418
+    s2c: 1.109
+  bull:
+    prob: 0.25
+    growth:
+      start: 0.2
+      end: 0.04
+      decay: 0.75
+    margin:
+      m0: 0.424
+      target: 0.38
+      year_target: 3
+      lr: 0.3
+      lam: 0.25
+      anchors:
+      - 0.418
+    s2c: 1.275
+  bear:
+    prob: 0.4
+    growth:
+      start: -0.0125
+      end: 0.030000000000000002
+      decay: 0.6
+    margin:
+      m0: 0.424
+      target: 0.34
+      year_target: 3
+      lr: 0.3
+      lam: 0.5
+      anchors:
+      - 0.418
+    s2c: 0.943
+mc:
+  sigma_growth: 0.0531
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: 컨센서스 FY2027 1.6
+  growth: 컨센서스 1년차 8.7%
+  margin: 1년차 컨센서스 41.8% 고정 → 목표 36%(3년차, 덮어쓰기) → 장기 수렴 30%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 1.109
+  range: 컨센서스 최저·최고 추정(FY2028) → 1년차 성장 -1.2%~20.0%
+  probs: '근거 계산 {''bear'': 0.35, ''base'': 0.35, ''bull'': 0.3} → 모델 조정 {''bear'':
+    0.4, ''base'': 0.35, ''bull'': 0.25}(플로리다 직접 원수보험료 96% 집중 — 대형 허리케인 해 확률을 반영해
+    약세 +5%p, 강세 −5%p(근거: 10-Q 지역 집중·재해 손실 3Q $34.2M)) — 다음 해 매출 성장 분포로 계산 — 약세 +3.7%
+    아래·강세 +14.4% 위 확률. 내부 관점(컨센서스 +8.7%, σ 11.8%: 범위 21.2% ÷ d2(7) × 1.5) 70% + 외부
+    관점(같은 규모 10~100억$ 실제 1년 성장, 중앙값 +5.0%) 30%'
+  overrides: 보험사 세전이익률 41.8%(2027 컨센서스)는 대형 허리케인이 없던 해의 값이다 — 3Q에 대류성 폭풍 $34M만으로 합산비율이
+    10.8%p 올랐다. 장기 수렴값은 재해 평균(자기 부담 손실·재보험 재설정)을 섞어 30%, 3년차 목표 36%로 낮춘다(판단값, 근거 약함
+    — 회사 순보유액 미공시)
+  shares: 완전 희석 = 기본 0.117249(2026-10-29) + 옵션·RSU·워런트·전환 0.0103 — https://www.sec.gov/Archives/edgar/data/1886428/000119312526
+notes:
+- 자동 생성(build_drivers) 2026-12-19 — 데이터 묶음 2026-12-19
+- '어닝콜 위험: 플로리다 원수보험료 96% — 대형 허리케인 1회가 1년 이익을 크게 줄일 수 있다'
+- '어닝콜 위험: 재보험 가격 — 2027-06 갱신'
+- '어닝콜 위험: 신규 주 인가 지연(뉴욕)'
+evidence:
+- 3Q26 10-Q(2026-10-29) https://www.sec.gov/Archives/edgar/data/1886428/000119312526437802/slde-20260930.htm
+- 3Q26 실적 8-K EX-99.1(2026-10-27) https://www.sec.gov/Archives/edgar/data/1886428/000119312526434282/slde-ex99_1.htm
+- 대출 약정 8-K(2026-10-27) https://www.sec.gov/Archives/edgar/data/1886428/000119312526434282/slde-20261027.htm
+- CEO Form 4(2026-11-24) https://www.sec.gov/Archives/edgar/data/1886428/000119312526473141/0001193125-26-473141-index.htm
+- 3Q26 어닝콜(2026-10-28) 전문
+- 2Q26 어닝콜(2026-07-28) 요약
+- Fiscal.ai 재무·추정·배수(2026-12-19 조회)
+- Easyconomics 실적 정리·company_profile(yfinance)(2026-12-19)
+- TradingView 일봉(2026-12-19)
+- Quantral 커뮤니티 신호(2026-12-19)
+- SEC Form 4(people_pack, 12개월)
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
+- '보강 적용: D-20261216-01 · R-20261209-01 · R-20261126-01 · X-20261121-01 · R-20261107-01
+  · R-20261103-01 · R-20261031-01 · R-20261030-01'
