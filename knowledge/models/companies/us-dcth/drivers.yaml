@@ -1,0 +1,115 @@
+auto: true
+id: us-dcth
+name: Delcath Systems
+ticker: DCTH
+unit: B$
+unit_usd: 1000000000.0
+industry: biotech
+region_mix:
+  US: 0.93
+  EU: 0.07
+tax: 0.21
+horizon: 10
+as_of: '2026-12-19'
+market:
+  date: '2026-12-19'
+  price: 20.88
+  shares: 0.043144
+  net_debt: -0.101907
+  source: 가격 = 2026-12-18 종가. 주식 수 = 3Q26 10-Q 표지 34,788,068주(2026-10-30). 현금·투자 $104.3M(현금
+    $55.5M + 단기 투자 $48.8M), 차입 없음 — 리스 부채 $2.4M만(9/30) https://www.sec.gov/Archives/edgar/data/872912/000162828026071915/dcth-20260930.htm
+rev0: 0.116
+ic0: 0.03163
+scenarios:
+  base:
+    prob: 0.25
+    growth:
+      start: 0.206
+      end: 0.035
+      decay: 0.9
+    margin:
+      m0: 0.0388
+      target: 0.22
+      year_target: 4
+      lr: 0.22
+      lam: 0.35
+      anchors:
+      - 0.0979
+      - 0.177
+    s2c: 3.476
+  bull:
+    prob: 0.35
+    growth:
+      start: 0.2655
+      end: 0.04
+      decay: 0.9
+    margin:
+      m0: 0.0388
+      target: 0.2891
+      year_target: 4
+      lr: 0.22
+      lam: 0.25
+      anchors:
+      - 0.0979
+      - 0.177
+    s2c: 3.997
+  bear:
+    prob: 0.4
+    growth:
+      start: 0.1164
+      end: 0.030000000000000002
+      decay: 0.8
+    margin:
+      m0: 0.0388
+      target: 0.1509
+      year_target: 4
+      lr: 0.22
+      lam: 0.5
+      anchors:
+      - 0.0979
+      - 0.177
+    s2c: 2.955
+mc:
+  sigma_growth: 0.0373
+  sigma_margin: 0.02
+  sigma_s2c: 0.2
+  sigma_wacc: 0.005
+provenance:
+  rev0: '회사 가이던스 중간값 [0.115, 0.117] (3Q26 실적 8-K(2026-11-09): FY2026 매출 $115~117M(HEPZATO
+    물량 +41% 이상), 매출총이익률 87~89%, 조정 EBITDA 흑자 https://www.sec.gov/Archives/edgar/data/872912/000162828026071894/dcth-q32026erex991.htm)'
+  growth: 컨센서스 1년차 20.6%, 2년차 28.0%
+  margin: 1~2년차 컨센서스 9.8%, 17.7% 고정 → 목표 22%(4년차, 덮어쓰기) → 장기 수렴 22%
+  s2c: TTM 매출 ÷ 투하자본(평균 근사) 3.476
+  range: 컨센서스 최저·최고 추정(FY2027) → 1년차 성장 11.6%~26.6%
+  probs: '근거 계산 {''bear'': 0.4, ''base'': 0.25, ''bull'': 0.35} — 다음 해 매출 성장 분포로 계산
+    — 약세 +16.1% 아래·강세 +23.6% 위 확률. 내부 관점(컨센서스 +20.6%, σ 9.6%: 범위 14.9% ÷ d2(5) × 1.5)
+    70% + 외부 관점(같은 규모 <10억$ 실제 1년 성장, 중앙값 +8.4%) 30%'
+  overrides: 규칙의 장기 수렴 15%는 매출총이익률 89% 단일 의약품 회사에 낮다. 장기 GAAP 영업이익률 22% = 3Q26 실제
+    20.3%(주식보상 매출의 12% 포함)에서 판관비 평탄(회사, 3Q 콜)·연구개발 비중 하락을 반영한 값 — 출구 가정 영업이익률 25%보다
+    보수적으로 둔다(추정)
+  shares: 완전 희석 = 기본 0.034788068(2026-10-30) + 옵션·RSU·워런트·전환 0.0084 — https://www.sec.gov/Archives/edgar/data/872912/0001628280260
+notes:
+- 자동 생성(build_drivers) 2026-12-19 — 데이터 묶음 2026-12-19
+- '어닝콜 위험: 단일 제품·단일 적응증(전이성 포도막흑색종) 매출 93%'
+- '어닝콜 위험: 치료 센터 수용 능력 — REMS 인증 팀(체외순환사·마취·중재영상의) 부족이 곧 매출 한도'
+- '어닝콜 위험: 4Q 계절성(휴일·신규 환자 감소)'
+evidence:
+- 3Q26 10-Q(2026-11-09) https://www.sec.gov/Archives/edgar/data/872912/000162828026071915/dcth-20260930.htm
+- 3Q26 실적 8-K(2026-11-09) https://www.sec.gov/Archives/edgar/data/872912/000162828026071894/dcth-q32026erex991.htm
+- 2Q26 실적 8-K(2026-08-06) https://www.sec.gov/Archives/edgar/data/872912/000162828026053902/dcth-q22026erex991.htm
+- 1Q26 실적 8-K(2026-05-07) https://www.sec.gov/Archives/edgar/data/872912/000162828026031725/dcth-q126erex991.htm
+- 4Q25 실적 8-K(2026-02-26) https://www.sec.gov/Archives/edgar/data/872912/000162828026012004/dcth-q425erex991.htm
+- FY2025 10-K(2026-02-26) https://www.sec.gov/Archives/edgar/data/872912/000162828026012019/dcth-20251231.htm
+- CHOPIN Lancet 게재 8-K(2026-03-03) https://www.sec.gov/Archives/edgar/data/872912/000119312526088527/d16781dex991.htm
+- 4Q25 잠정 실적 8-K(2026-01-12) https://www.sec.gov/Archives/edgar/data/872912/000119312526010498/d52022dex991.htm
+- 2026 위임장(2026-04-02) https://www.sec.gov/Archives/edgar/data/872912/000162828026022948/dcth-20260401.htm
+- 3Q26 어닝콜(2026-11-09) 전문
+- 2Q26 어닝콜(2026-08-06) 전문
+- Fiscal.ai 재무·추정·배수(2026-12-19 조회)
+- Easyconomics company_profile(yfinance)·일봉
+- Alpha Vantage EPS·매출 추정(gather)
+- Quantral 커뮤니티 신호(2026-12-19)
+- SEC Form 4(people_pack, 12개월)
+- Data provided by Zacks Investment Research, Inc., www.zacksdata.com
+- '보강 적용: D-20261216-01 · R-20261209-01 · R-20261126-01 · X-20261121-01 · R-20261107-01
+  · R-20261103-01 · R-20261031-01 · R-20261030-01'
