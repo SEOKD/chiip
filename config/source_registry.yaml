@@ -399,6 +399,23 @@
   verified: true
   enabled: true
 
+- id: src-press-miss
+  name: 원문 누락 감지·승격 — 회사 발표 2차 보도가 원문보다 먼저 들어오면 그 회사 IR 채널을 바로 읽는다
+  category: P-보도자료
+  module: press_miss
+  entry: poll
+  method: derived
+  endpoint_doc: "radar/press_miss.py 맨 위 — 기록 evals/press_miss.csv"
+  auth: none
+  scope: [T0, T1, T2, 글로벌]
+  interval_min: 10
+  run_on: local
+  language: en
+  terms_note: "2026-12-19 마스터 지시 'IREN 원문이 나온 지 한참 지났는데 원문도 안 가져오고 2차 보도를 가져왔다'. inbox 대조 + 회사 IR(ir_press.fetch_one, robots 준수). 회사당 하루 1번 다시 찾기. 낸 글의 source_id는 src-ir-press"
+  reliability_default: 1차(회사 발표)
+  verified: true
+  enabled: true
+
 - id: src-uk-ir
   name: 영국 상장사 규제 공시(RNS)·보도자료 — 회사 IR 페이지 공개 피드(Investis XML·RSS·Design Portfolio JSON·뉴스 목록)
   category: B-기업1차
