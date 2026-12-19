@@ -26,7 +26,7 @@ import resume  # noqa: E402
 OUT = common.ROOT / "knowledge" / "models" / "discovery"
 CSV = OUT / "attention.csv"
 LATEST = OUT / "attention_latest.json"
-INVESTOR_SOURCES = ("news_global", "seeking_alpha", "substack", "research_feeds", "x", "telegram", "reddit_mentions", "wsb_comments", "hn", "lemmy")
+INVESTOR_SOURCES = ("news_global", "seeking_alpha", "substack", "research_feeds", "x", "telegram", "reddit_mentions", "wsb_comments", "hn", "lemmy", "bluesky")   # bluesky 2026-12-19(retail_channels, 수만)
 LEVEL_SOURCES = ("wiki_views", "margin_tw")   # 조회 수·잔고는 언급 수와 단위가 달라 쏠림·상한 판정에 넣지 않는다(가속은 본다)
 X_COUNTS = "https://api.x.com/2/tweets/counts/recent"   # 2026-10-29 공식 문서 docs.x.com/x-api/posts/get-count-of-recent-posts
 TG_PAGE = "https://t.me/s/{ch}"

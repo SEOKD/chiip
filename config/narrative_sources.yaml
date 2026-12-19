@@ -40,5 +40,5 @@ excluded:                    # 2026-10-28 점검 — 자동 수집하지 않는�
   motley_fool_direct: "robots.txt가 Claude 계열 차단 → Google News 제목만"
   seekingalpha_direct: "robots.txt가 Claude 등 AI 수집기 차단 → Google News 제목만"
   stocktwits: "공개 API는 응답하나 robots.txt가 AI 수집기 다수를 광범위 차단 — 취지 존중해 보류(마스터 판단)"
-  bluesky: "공개 검색 API 403(2026-10-28)"
+  bluesky: "공개 검색 API 403(2026-10-28) — 2026-12-19 마스터 승인으로 앱 비밀번호 로그인, 언급 수만 집계(radar/retail_channels.py bsky_count). 내러티브 근거(글 제목·본문)로는 쓰지 않는다"
   x_twitter: "유료 API — 비용 승인 대기(TODO 21-3). 승인 시 config/research_watch.yaml 계정 수집이 켜짐"

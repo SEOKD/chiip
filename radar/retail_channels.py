@@ -2,6 +2,7 @@
 
 키 없이 쓰고 robots.txt를 확인한 원천만 쓴다(2026-11-01 접속 점검). 수만 저장하고 글 본문·작성자는 저장하지 않는다.
   종목별: reddit_mentions(ApeWisdom 집계) · wsb_comments(Tradestie 집계) · wiki_views(Wikimedia 7일 조회) · hn(Hacker News 7일 글 수) · lemmy(7일 글 수) · margin_tw(TWSE 공식 신용잔고)
+          · bluesky(7일 글 수 — 2026-12-19 마스터 승인 "Connect, counts only". 앱 비밀번호 로그인, 수만 세고 본문·작성자는 버린다. 키 없으면 건너뜀)
   시장별: trends(Google Trends 급상승 RSS) · kalshi(개인 베팅 시장 확률) → knowledge/models/discovery/retail_latest.json
 radar/attention.py가 하루 1회 부른다. 설정 config/discovery.yaml attention.sources.retail.
 """
@@ -88,6 +89,54 @@ def lemmy_count(name, days=7, fetch=None, now=None):
         return None
 
 
+BSKY = "https://bsky.social/xrpc/"   # 엔트리웨이(인증 요청) — 로그인 계정당 5분 30회·하루 300회, IP당 5분 3,000회(bsky-docs rate-limits)
+
+
+def bsky_session(env=None, post=None):
+    """앱 비밀번호 로그인 → 접근 토큰(몇 분짜리). BLUESKY_HANDLE·BLUESKY_APP_PASSWORD(D:\\local-only\\secrets\\.env)가 없으면 None"""
+    env = env if env is not None else common.load_env()
+    h, pw = env.get("BLUESKY_HANDLE"), env.get("BLUESKY_APP_PASSWORD")
+    if not h or not pw:
+        return None
+    body = json.dumps({"identifier": h, "password": pw}).encode("utf-8")
+    if post:
+        d = post(BSKY + "com.atproto.server.createSession", body)
+    else:
+        import urllib.request
+        req = urllib.request.Request(BSKY + "com.atproto.server.createSession", data=body, method="POST",
+                                     headers={"Content-Type": "application/json", "User-Agent": common.contact_ua()})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            d = json.loads(r.read().decode("utf-8"))
+    return d.get("accessJwt")
+
+
+def bsky_count(name, token, days=7, fetch=None, now=None, pages=3):
+    """최근 days일 글 수(최대 pages×100) — 응답의 글 본문·작성자는 저장하지 않고 시각만 센다(ADR-011과 같은 집계 규칙)"""
+    if not token:
+        return None
+    cut = datetime.fromtimestamp((now or time.time()) - days * 86400, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    n, cursor, oldest = 0, None, None
+    get = fetch or (lambda u: common.http_get(u, headers={"Authorization": f"Bearer {token}", "User-Agent": common.contact_ua()}, timeout=25))
+    try:
+        for _ in range(pages):
+            q = {"q": f'"{name}"', "since": cut, "limit": 100, "sort": "latest"}
+            if cursor:
+                q["cursor"] = cursor
+            d = json.loads(get(BSKY + "app.bsky.feed.searchPosts?" + urllib.parse.urlencode(q)))
+            posts = d.get("posts") or []
+            ts = [str(p.get("indexedAt") or "")[:19] for p in posts]
+            n += sum(1 for t in ts if t >= cut[:19])
+            oldest = min([t for t in ts if t] + ([oldest] if oldest else []), default=oldest)
+            cursor = d.get("cursor")
+            if not cursor or not posts or (oldest and oldest < cut[:19]):
+                return n
+        # 쪽 한도 안에 기간을 다 못 덮은 큰 종목(엔비디아 등) — 덮은 시간 비율로 7일 수를 추정한다(한 쪽이 100이 아니라 99로 오는 일이 있어 쪽 크기로 끝을 판단하지 않는다)
+        span = ((now or time.time()) - datetime.fromisoformat(oldest + "+00:00").timestamp()) if oldest else 0
+        return int(round(n * days * 86400 / span)) if span > 0 else n
+    except Exception:
+        return None
+
+
 ARCTIC = "https://arctic-shift.photon-reddit.com/api/posts/search"
 
 
@@ -170,6 +219,16 @@ def collect(cands, today, cfg=None, fetch=None, pause=0.15):
     ape, e1 = _safe(ape_all, fetch)
     wsb, e2 = _safe(tradestie_all, fetch)
     margin, e3 = _safe(twse_margin, fetch)
+    if cfg.get("bluesky") is False:
+        bsky, e7 = None, None
+    elif fetch is not None:   # 시험(가짜 fetch)은 실제 로그인을 하지 않는다 — cfg bsky_token으로만
+        bsky, e7 = cfg.get("bsky_token"), None
+    else:
+        bsky, e7 = _safe(bsky_session)
+    if e7:
+        notes.append(e7)
+    elif bsky is None and cfg.get("bluesky") is not False and fetch is None:
+        notes.append("bluesky 키 대기(BLUESKY_HANDLE·BLUESKY_APP_PASSWORD)")
     titles, e6 = _safe(arctic_titles, cfg.get("arctic_subs") or ["wallstreetbets", "stocks", "investing", "semiconductors", "SkincareAddiction", "gaming"], 7, fetch)
     notes += [e for e in (e1, e2, e3, e6) if e]
     wsb_n, wsb_sent = wsb or ({}, {})
@@ -186,6 +245,8 @@ def collect(cands, today, cfg=None, fetch=None, pause=0.15):
             rows.append((today, cid, "wiki_views", wiki_views(c.get("wiki") or name, fetch=fetch)))
             rows.append((today, cid, "hn", hn_count(short_name(name), fetch=fetch)))
             rows.append((today, cid, "lemmy", lemmy_count(short_name(name), fetch=fetch)))
+            if bsky:
+                rows.append((today, cid, "bluesky", bsky_count(short_name(name), bsky, fetch=fetch)))
             if titles:
                 rows.append((today, cid, "reddit_titles", title_hits(titles, short_name(name), tick)))
         if pause:

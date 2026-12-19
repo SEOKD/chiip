@@ -923,7 +923,7 @@ attention:
       enabled: true
       trend_geos: [US, KR, JP, TW]
       kalshi_keywords: [Fed, tariff, recession, defense, Nvidia, AI, oil]
-      note: "ApeWisdom·Tradestie 레딧 집계, Wikimedia 조회, Hacker News, Lemmy, TWSE 신용잔고, Google Trends 급상승 RSS, Kalshi 공개 시장. 2026-11-01 robots·무인증 접속 확인. Tradestie·Kalshi 약관은 미확인"
+      note: "ApeWisdom·Tradestie 레딧 집계, Wikimedia 조회, Hacker News, Lemmy, TWSE 신용잔고, Google Trends 급상승 RSS, Kalshi 공개 시장. 2026-11-01 robots·무인증 접속 확인. Tradestie·Kalshi 약관은 미확인. Bluesky(2026-12-19 마스터 승인) — 앱 비밀번호 로그인(BLUESKY_HANDLE·BLUESKY_APP_PASSWORD), 7일 글 수만 집계·본문·작성자 미저장, 쪽 한도 넘는 큰 종목은 덮은 시간 비율로 추정. bluesky: false로 끔"
     # X·텔레그램 — 2026-10-29 마스터 허용(ADR-011): 회사명 언급 수만. 글 본문·작성자·계정은 저장하지 않는다.
     x:
       enabled: true
